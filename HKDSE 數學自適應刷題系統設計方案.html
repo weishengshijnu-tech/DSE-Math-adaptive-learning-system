@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HKDSE 數學自適應刷題系統設計方案 (模式A)</title>
+    <style>
+        :root {
+            --primary-color: #1a365d;
+            --secondary-color: #2b6cb0;
+            --accent-color: #d69e2e;
+            --bg-color: #f7fafc;
+            --text-color: #2d3748;
+            --border-color: #e2e8f0;
+            --code-bg: #edf2f7;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text-color);
+            background-color: #fff;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        h1, h2, h3 {
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+        h1 {
+            font-size: 2.2rem;
+            border-bottom: 3px solid var(--secondary-color);
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        h2 {
+            font-size: 1.6rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+        h3 {
+            font-size: 1.2rem;
+            margin-top: 20px;
+        }
+        p {
+            margin-bottom: 1.2rem;
+        }
+        ul, ol {
+            margin-bottom: 1.5rem;
+            padding-left: 25px;
+        }
+        li {
+            margin-bottom: 0.5rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 0.95rem;
+        }
+        th, td {
+            border: 1px solid var(--border-color);
+            padding: 12px 15px;
+            text-align: left;
+        }
+        th {
+            background-color: var(--bg-color);
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+        tr:nth-child(even) {
+            background-color: #fcfcfc;
+        }
+        pre {
+            background-color: var(--code-bg);
+            padding: 20px;
+            border-radius: 6px;
+            overflow-x: auto;
+            font-family: "Fira Code", Consolas, Monaco, monospace;
+            font-size: 0.9rem;
+            border: 1px solid #cbd5e0;
+            margin: 20px 0;
+        }
+        code {
+            font-family: Consolas, Monaco, monospace;
+            background-color: var(--bg-color);
+            padding: 2px 6px;
+            border-radius: 4px;
+            color: #b7791f;
+            font-size: 0.95em;
+        }
+        pre code {
+            padding: 0;
+            background-color: transparent;
+            color: inherit;
+            font-size: inherit;
+        }
+        .note {
+            background-color: #fffaf0;
+            border-left: 4px solid var(--accent-color);
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 6px 6px 0;
+        }
+        .section-summary {
+            font-style: italic;
+            color: #718096;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>HKDSE 數學自適應刷題系統設計方案<br><small style="font-size: 1.2rem; color: #4a5568;">(模式 A：大模型純實時生成架構)</small></h1>
+
+    <div class="note">
+        <strong>項目核心定位：</strong>本系統專為香港中學文憑考試（HKDSE）數學科（必修部分）設計。採用大語言模型（LLM）<b>純實時在線生成（Mode A）</b>技術，剔除冗長的故事性情境污染，100% 還原香港考評局（HKEAA）嚴謹、精煉的 Paper 2 選擇題風格。系統通過項目反應理論（IRT）算法，實現動態難度匹配與 90% 正確率的知識點鎖定解鎖閉環。
+    </div>
+
+    <h2>一、 系統全局架構與全生命周期狀態機</h2>
+    <p class="section-summary">本系統由前端展示層、後端業務引擎、大模型校驗層及數據庫構成。核心交互圍繞學生的能力狀態動態流轉。</p>
+    
+    <h3>1. 業務流轉流水線 (Pipeline)</h3>
+    <ol>
+        <li><strong>參數配置：</strong> 學生選擇知識點、指定題目數量（≥5 題）及預設難度。</li>
+        <li><strong>動態出題：</strong> 後端根據學生的最新能力值（Theta），從數據庫檢索對應考點的 2 道 Few-Shot 真題作為樣本，連同 Prompt 一併發送給 Gemini API。</li>
+        <li><strong>結構化校驗：</strong> 採用強類型 Schema 攔截 AI 響應，校验证券格式與 LaTeX 閉合性。校驗通過則寫入流水表並推送到前端；失敗則觸發自動重試（上限 2 次）。</li>
+        <li><strong>即時反饋答題：</strong> 學生逐題作答。每提交一題，系統<b>立刻顯示</b>正確答案、經典陷阱剖析及純正港式步驟解析。</li>
+        <li><strong>結算分流：</strong> 5 道題結束後，系統重新計算學生能力值。若正確率達到 90% 或以上，解鎖下一階段知識點；否則留在本章節並推薦弱點鞏固練習。</li>
+    </ol>
+
+    <h2>二、 DSE 數學知識圖譜與依賴關係設計 (DAG)</h2>
+    <p class="section-summary">系統嚴格遵循 HKEAA 必修部分大綱，將考點拆解為具備前後置依賴關係的有向無環圖。以下為核心模塊示例：</p>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>知識點編碼</th>
+                <th>知識點名稱 (HKDSE Syllabus)</th>
+                <th>前置依賴編碼</th>
+                <th>核心考核點 (Core Exam Points)</th>
+                <th>DSE 題型占比</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><b>A-01</b></td>
+                <td>多項式與因式定理 (Polynomials)</td>
+                <td>無</td>
+                <td>因式定理、餘數定理、最高公因式(HCF)/最低公倍式(LCM)</td>
+                <td>約 4% - 6%</td>
+            </tr>
+            <tr>
+                <td><b>A-02</b></td>
+                <td>一元二次方程 (Quadratic Equations)</td>
+                <td>A-01</td>
+                <td>判別式 $\Delta$、根與係數的關係 (韋達定理)、複數概念</td>
+                <td>約 6% - 8%</td>
+            </tr>
+            <tr>
+                <td><b>A-03</b></td>
+                <td>等差與等比數列 (AS / GS)</td>
+                <td>A-02</td>
+                <td>通項公式、前 n 項和、無限項之和 $S_{\infty}$</td>
+                <td>約 6%</td>
+            </tr>
+            <tr>
+                <td><b>G-01</b></td>
+                <td>直線方程 (Equations of Straight Lines)</td>
+                <td>無</td>
+                <td>斜率、兩點式、點斜式、平行與垂直判定條件</td>
+                <td>約 4%</td>
+            </tr>
+            <tr>
+                <td><b>G-02</b></td>
+                <td>圓的方程與性質 (Equations of Circles)</td>
+                <td>G-01, A-02</td>
+                <td>圓心與半徑、直線與圓的交點($\Delta$應用)、切線方程</td>
+                <td>約 6% - 8%</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>三、 AI 命題引擎與去情境化 Prompt 規範</h2>
+    <p class="section-summary">為確保實時生成題目的純正 DSE 风格，嚴禁大模型輸出任何生活化或情境化的故事描述，聚焦於數學邏輯變異。後端使用 Pydantic 聲明強類型結構。</p>
+    
+    <h3>1. 後端強類型聲明 (Python Pydantic Schema)</h3>
+    <pre><code>from pydantic import BaseModel, Field
+from typing import Dict, List
+
+class SingleDSEQuestion(BaseModel):
+    question: str = Field(description="題干文本，必須使用標準香港數學繁體術語（如：恆等式、實根），公式用 LaTeX $ 包裹")
+    options: Dict[str, str] = Field(description="必須精確包含 A, B, C, D 四個鍵值對")
+    correct_answer: str = Field(description="正確選項，只能是 'A', 'B', 'C' 或 'D'")
+    hkdse_trap: str = Field(description="針對 DSE 考生的經典計算或概念陷阱分析")
+    solution: str = Field(description="極其詳盡的純正港式步驟解析，分行邏輯清晰")
+
+class DSEQuizPackage(BaseModel):
+    knowledge_code: str = Field(description="知識點編碼")
+    difficulty_level: str = Field(description="DSE預估難度分級")
+    questions: List[SingleDSEQuestion] = Field(description="實時生成的題目列表")</code></pre>
+
+    <h3>2. 系統核心提示詞 (System Prompt)</h3>
+    <pre><code>System Role:
+妳是香港考試及評核局（HKEAA）數學科必修部分試卷二（選擇題）的資深命題專家。妳生成的題目必須使用標準香港中學數學書面語（例如：未知數、共軛複數、外心、軌跡、共線）。
+
+Task:
+請根據傳入的【知識點編碼】與【目標難度】，參考歷年DSE真題的拓撲結構，通過“參數變異”、“調換已知與未知條件”的方式，實時生成高仿真的 DSE 選擇題。
+
+Constraints:
+1. 嚴禁加入任何故事性、生活情境化的描述。題干必須極簡、嚴謹，直接切入數學問題。
+2. 幹擾項（錯誤選項）的數值必須基於學生的典型錯誤設計（如：判別式漏掉等號、半徑公式忘記開方、移項漏負號）。
+3. 所有數學公式、變量、符號必須嚴格使用 LaTeX 格式包裹（行內用 $...$，獨立塊級用 $$...$$）。</code></pre>
+
+    <h2>四、 自適應評估算法内核 (Python 實現)</h2>
+    <p class="section-summary">基於項目反應理論（IRT 1PL 模型）動態修訂學生的能力值 Theta ($\theta$)。以下代碼負責實時調分與分流判定：</p>
+    
+    <pre><code>import math
+
+class DSEAdaptiveEngine:
+    def __init__(self):
+        self.K_FACTOR = 0.4  # 能力值修訂步長
+
+    def _get_expected_score(self, theta: float, difficulty_b: float) -> float:
+        """計算學生答對某道題的理論概率"""
+        return 1.0 / (1.0 + math.exp(-(theta - difficulty_b)))
+
+    def update_student_theta(self, current_theta: float, question_difficulty: float, is_correct: bool) -> float:
+        """根據單題答題結果動態更新學生能力值"""
+        actual_score = 1.0 if is_correct else 0.0
+        expected_score = self._get_expected_score(current_theta, question_difficulty)
+        
+        new_theta = current_theta + self.K_FACTOR * (actual_score - expected_score)
+        return max(-3.0, min(3.0, round(new_theta, 2)))
+
+    def evaluate_session_flow(self, correct_count: int, total_questions: int) -> dict:
+        """一組練習結束後的智能分流決策 (90% 正確率閾值)"""
+        accuracy = correct_count / total_questions
+        if accuracy >= 0.90:
+            return {
+                "action": "UNLOCK_NEXT",
+                "message": f"正確率達 {accuracy*100:.0f}%！表現優異，已成功解鎖下一個知識點。"
+            }
+        else:
+            return {
+                "action": "REMEDIAL_PRACTICE",
+                "message": f"正確率為 {accuracy*100:.0f}%，未達 90% 解鎖閾值。系統已為您定制薄弱盲區的專項鞏固練習。"
+            }</code></pre>
+
+    <h2>五、 前端數學公式渲染規範 (KaTeX)</h2>
+    <p class="section-summary">為杜絕大模型實時輸出公式時頁面發生的閃爍與錯位，前端棄用 MathJax，強制指定 <b>KaTeX</b> 進行同步渲染，並對 AI 文本實施預清洗。</p>
+    
+    <h3>1. 全局樣式引入</h3>
+    <p>在前端入口文件（<code>main.js</code> / <code>index.tsx</code>）中必須引入 css，否則符號將發生位移：</p>
+    <pre><code>import 'katex/dist/katex.min.css';</code></pre>
+
+    <h3>2. Vue 3 渲染與容錯組件實現</h3>
+    <pre><code>&lt;template&gt;
+  &lt;div ref="mathContainer" class="dse-math-box" v-html="sanitizedHtml"&gt;&lt;/div&gt;
+&lt;/template&gt;
+
+&lt;script setup&gt;
+import { computed, ref, onMounted, watch, nextTick } from 'vue';
+import renderMathInElement from 'katex/dist/contrib/auto-render.js';
+
+const props = defineProps({ text: { type: String, required: true } });
+const mathContainer = ref(null);
+
+// 清洗大模型可能不規範輸出的 LaTeX 轉義符
+const sanitizedHtml = computed(() => {
+  if (!props.text) return '';
+  let cleanText = props.text;
+  cleanText = cleanText.replace(/\\\[/g, '$$$$').replace(/\\\]/g, '$$$$');
+  cleanText = cleanText.replace(/\\\(/g, '$').replace(/\\\)/g, '$');
+  return cleanText;
+});
+
+const executeRender = () => {
+  if (mathContainer.value) {
+    renderMathInElement(mathContainer.value, {
+      delimiters: [
+        { left: '$$', right: '$$', display: true },
+        { left: '$', right: '$', display: false }
+      ],
+      throwOnError: false, // 格式出錯時保留源碼不崩潰
+      errorColor: '#cc0000'
+    });
+  }
+};
+
+watch(() => props.text, () => { nextTick(executeRender); });
+onMounted(executeRender);
+&lt;/script&gt;
+
+&lt;style scoped&gt;
+.dse-math-box {
+  font-family: "Times New Roman", "MingLiU", serif; /* 模擬真實 DSE 試卷字體 */
+  font-size: 1.15rem;
+  color: #1a1a1a;
+}
+:deep(.katex-display) {
+  margin: 1.2em 0;
+  overflow-x: auto; /* 移動端屏幕過窄時支持橫向滾動，防止截斷 */
+}
+&lt;/style&gt;</code></pre>
+
+    <h2>六、 後端數據庫結構設計 (PostgreSQL DDL)</h2>
+    <p class="section-summary">生產環境關係型數據庫建表腳本，包含完整的約束與依賴鏈條：</p>
+    
+    <pre><code>-- 1. 知識大綱拓撲表
+CREATE TABLE dse_knowledge_graph (
+    code VARCHAR(10) PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    module VARCHAR(50) NOT NULL, -- Number & Algebra / Shape & Space / Data Handling
+    parent_code VARCHAR(10) REFERENCES dse_knowledge_graph(code),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- 2. 學生知識點掌握度實時狀態表
+CREATE TABLE student_knowledge_states (
+    student_id INT NOT NULL,
+    knowledge_code VARCHAR(10) REFERENCES dse_knowledge_graph(code),
+    theta_ability FLOAT DEFAULT 0.0, -- θ 值
+    is_unlocked BOOLEAN DEFAULT FALSE,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (student_id, knowledge_code)
+);
+
+-- 3. 練習會話主表
+CREATE TABLE practice_sessions (
+    session_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    student_id INT NOT NULL,
+    knowledge_code VARCHAR(10) REFERENCES dse_knowledge_graph(code),
+    target_difficulty VARCHAR(20) NOT NULL,
+    status VARCHAR(20) DEFAULT 'GENERATING', -- GENERATING, ACTIVE, COMPLETED
+    total_questions INT DEFAULT 5,
+    correct_count INT DEFAULT 0,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- 4. 實時生成題目流水表記錄
+CREATE TABLE session_questions (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    session_id UUID REFERENCES practice_sessions(session_id) ON DELETE CASCADE,
+    order_index INT NOT NULL, -- 題號 1-5
+    question_difficulty FLOAT NOT NULL, -- 該題對應的 IRT 難度 b
+    raw_ai_json JSONB NOT NULL, -- 存儲結構化題目、選項及港式解析
+    student_answer VARCHAR(1) DEFAULT NULL, -- 'A', 'B', 'C', 'D'
+    is_correct BOOLEAN DEFAULT NULL,
+    answered_at TIMESTAMP DEFAULT NULL
+);
+
+CREATE INDEX idx_student_state ON student_knowledge_states (student_id, knowledge_code);</code></pre>
+
+    <h2>七、 項目實施里程碑與交付計劃</h2>
+    <p class="section-summary">本方案採用敏捷開發模式，整體研發週期預計為 4 週：</p>
+    <ul>
+        <li><strong>第 1 週 (基礎建設階段)：</strong> 初始化 PostgreSQL 數據庫與 DSE 依賴數據；前端腳手架搭建與 KaTeX 核心組件封裝。</li>
+        <li><strong>第 2 週 (AI 引擎與算法對接)：</strong> 聯調 Gemini API 結構化輸出功能；部署 Python <code>DSEAdaptiveEngine</code> 的核心調分邏輯，打通實時出題流。</li>
+        <li><strong>第 3 週 (UI 精細化交互)：</strong> 還原 DSE 試卷風格排版（一頁一題、提交後即時展開 Feedback 面板、高亮錯因陷阱）。</li>
+        <li><strong>第 4 週 (結算分流與優化)：</strong> 上線結束後的綜合練習報告（雷達圖與薄弱點歸納）；實施正確率 ≥90% 的自動解鎖機制；完成高並發下的自動重試（Auto-Retry）容错測試。</li>
+    </ul>
+
+</body>
+</html>

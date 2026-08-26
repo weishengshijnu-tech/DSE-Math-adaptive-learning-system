@@ -1,0 +1,37 @@
+# ── Python ──────────────────────────────
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ── 数据与用户产出（含隐私/可重建）────────
+backend/dse_math.db
+backend/uploads/
+students.csv
+
+# ── 密钥与环境 ───────────────────────────
+.env
+backend/.env
+*.key
+
+# ── 版权材料：HKEAA 真题 PDF 与渲染页图 ──
+# 考评局试卷受版权保护，请勿公开分发；本地使用请自行放置
+frontend/DSE真题/
+
+# ── 前端第三方库（可按需保留）─────────────
+# 本项目为免构建直接 <script> 引用，故 lib 保留入库；
+# 如体积敏感可取消下一行注释
+# frontend/js/lib/
+
+# ── IDE / 系统 ───────────────────────────
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+
+# ── 打包产物 ─────────────────────────────
+dist/
+build/
+*.zip

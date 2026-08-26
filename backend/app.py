@@ -1,0 +1,3803 @@
+"""
+Flask application for the HKDSE Math Adaptive Practice System.
+"""
+
+import functools
+import hashlib
+import json
+import math
+import os
+import secrets
+import time
+import uuid as uuid_mod
+from datetime import datetime, timezone
+
+from flask import Flask, Response, g, jsonify, request, send_from_directory
+from flask_cors import CORS
+from sqlalchemy import text, func
+from werkzeug.security import generate_password_hash, check_password_hash
+
+from config import Config
+from models import (
+    db,
+    KnowledgeGraph,
+    StudentKnowledgeState,
+    PracticeSession,
+    SessionQuestion,
+    LLMSettings,
+    ImageParseLLMSettings,
+    MinerUSettings,
+    ParseCache,
+    User,
+    UserQuestion,
+    PromptSettings,
+)
+from adaptive_engine import DSEAdaptiveEngine
+
+# Bump this when parsing logic changes to invalidate old caches
+PARSE_CACHE_VERSION = 3  # bump for four-level difficulty
+from llm_service import LLMService
+from question_bank import get_questions as get_bank_questions
+from knowledge_graph import KNOWLEDGE_GRAPH, get_topic_by_code
+
+# DSE官方四档难度 → IRT b 锚 (2:3:3:2)
+DIFFICULTY_TO_B = {
+    "easy": -1.3,           # 1 程度浅 25-35%
+    "moderate": -0.3,       # 2a 程度中-普通
+    "demanding": 0.6,        # 2b 程度中-偏难
+    "very_demanding": 1.6,  # 3 程度深 20-25%
+    # 兼容旧三档
+    "medium": -0.3,
+    "hard": 1.2,
+    "very_easy": -1.3,
+}
+B_TO_DIFFICULTY = {v: k for k, v in DIFFICULTY_TO_B.items()}
+
+def _normalize_difficulty(level: str) -> str:
+    """Normalize any difficulty string to four-level standard."""
+    if not level:
+        return "moderate"
+    lvl = level.strip().lower().replace(" ", "_").replace("-", "_")
+    # 精确匹配优先（四档标准）— 仅四档直接返回，旧档需映射
+    if lvl in ("easy", "moderate", "demanding", "very_demanding"):
+        return lvl
+    # 处理中文或混合 — 按键长降序避免 very_demanding 被 demanding 截胡
+    mapping = {
+        "very_demanding": "very_demanding", "3": "very_demanding", "深": "very_demanding", "hard": "very_demanding",
+        "demanding": "demanding", "2b": "demanding", "偏难": "demanding",
+        "moderate": "moderate", "2a": "moderate", "普通": "moderate", "medium": "moderate",
+        "easy": "easy", "1": "easy", "浅": "easy",
+    }
+    for k in sorted(mapping.keys(), key=len, reverse=True):
+        if k == lvl or (len(k) > 1 and k in lvl):
+            # 单字符 "1"/"3" 仅精确匹配，避免误触
+            if k in ("1", "3") and k != lvl:
+                continue
+            return mapping[k]
+    # 中文单字“中”需精确避免误匹配 very_demanding 中的“中”？
+    if "中" in lvl and "偏" not in lvl:
+        # 粗略：含“中”且不含“偏”视为 moderate
+        return "moderate"
+    return "moderate"
+
+def _qdata_difficulty(q_data: dict):
+    """Extract four-level difficulty from q_data and map to b."""
+    lvl_raw = q_data.get("difficulty") or q_data.get("difficulty_level") or q_data.get("difficulty_b") or "moderate"
+    # if difficulty_b is numeric, keep it
+    if isinstance(lvl_raw, (int, float)):
+        try:
+            b = float(lvl_raw)
+            # infer level from b
+            if b <= -0.8:
+                return "easy", b
+            elif b <= 0.15:
+                return "moderate", b
+            elif b <= 1.1:
+                return "demanding", b
+            else:
+                return "very_demanding", b
+        except Exception:
+            pass
+    norm = _normalize_difficulty(str(lvl_raw))
+    b = DIFFICULTY_TO_B.get(norm, 0.0)
+    # allow explicit difficulty_b override
+    if "difficulty_b" in q_data:
+        try:
+            b = float(q_data["difficulty_b"])
+        except Exception:
+            pass
+    return norm, b
+
+
+def _parse_uuid(val):
+    """Parse a string into a UUID object safely."""
+    if isinstance(val, uuid_mod.UUID):
+        return val
+    return uuid_mod.UUID(str(val))
+
+
+# ── App setup ───────────────────────────────────────────────────────────
+app = Flask(__name__, static_folder="../frontend", static_url_path="")
+app.config.from_object(Config)
+CORS(app, origins=Config.CORS_ORIGINS)
+db.init_app(app)
+engine = DSEAdaptiveEngine()
+
+# Ensure uploads directory exists
+os.makedirs(Config.UPLOAD_FOLDER, exist_ok=True)
+
+# ── Auth token store (in-memory, resets on restart) ─────────────────────
+_auth_tokens: dict[str, int] = {}  # token -> user_id
+
+
+def _generate_token(user_id: int) -> str:
+    token = secrets.token_hex(32)
+    _auth_tokens[token] = user_id
+    return token
+
+
+# ── Auth decorators ─────────────────────────────────────────────────────
+def require_auth(f):
+    @functools.wraps(f)
+    def decorated(*a, **kw):
+        if g.get("user") is None:
+            return jsonify({"error": "請先登入"}), 401
+        return f(*a, **kw)
+    return decorated
+
+
+def require_teacher(f):
+    @functools.wraps(f)
+    def decorated(*a, **kw):
+        if g.get("user") is None:
+            return jsonify({"error": "請先登入"}), 401
+        if g.user.role != "teacher":
+            return jsonify({"error": "權限不足，僅教師可操作"}), 403
+        return f(*a, **kw)
+    return decorated
+
+
+# ── Auth middleware (runs before every request) ─────────────────────────
+@app.before_request
+def _load_current_user():
+    g.user = None
+    auth_header = request.headers.get("Authorization", "")
+    if auth_header.startswith("Bearer "):
+        token = auth_header[7:]
+        user_id = _auth_tokens.get(token)
+        if user_id:
+            g.user = db.session.get(User, user_id)
+
+
+# ── Migration: create users table + default admin ───────────────────────
+def _migrate_users():
+    with app.app_context():
+        db.create_all()  # idempotent: creates users table if not exists
+
+        # Migrate: add wx_openid column if missing
+        try:
+            cols = [r[1] for r in db.session.execute(text("PRAGMA table_info(users)")).fetchall()]
+            if "wx_openid" not in cols:
+                db.session.execute(text("ALTER TABLE users ADD COLUMN wx_openid VARCHAR(64)"))
+                db.session.commit()
+        except Exception:
+            pass
+
+        admin = User.query.filter_by(username="admin").first()
+        if not admin:
+            admin = User(
+                username="admin",
+                password_hash=generate_password_hash("admin123"),
+                role="teacher",
+                display_name="管理員",
+            )
+            db.session.add(admin)
+            db.session.commit()
+            print("Created default teacher account: admin / admin123")
+
+        # Migrate: add initial_theta to practice_sessions if missing
+        try:
+            cols = [r[1] for r in db.session.execute(text("PRAGMA table_info(practice_sessions)")).fetchall()]
+            if "initial_theta" not in cols:
+                db.session.execute(text("ALTER TABLE practice_sessions ADD COLUMN initial_theta FLOAT DEFAULT 0.0"))
+                db.session.commit()
+                print("Migrated practice_sessions.initial_theta")
+        except Exception:
+            pass
+
+        # Migrate: add difficulty columns to user_questions if missing (four-level 2:3:3:2)
+        try:
+            cols = [r[1] for r in db.session.execute(text("PRAGMA table_info(user_questions)")).fetchall()]
+            if "difficulty_level" not in cols:
+                db.session.execute(text("ALTER TABLE user_questions ADD COLUMN difficulty_level VARCHAR(20) DEFAULT 'moderate'"))
+                db.session.commit()
+                print("Migrated user_questions.difficulty_level")
+            if "difficulty_b" not in cols:
+                db.session.execute(text("ALTER TABLE user_questions ADD COLUMN difficulty_b FLOAT DEFAULT 0.0"))
+                db.session.commit()
+                print("Migrated user_questions.difficulty_b")
+        except Exception:
+            pass
+
+        # Migrate: add review prompts to prompt_settings if missing
+        try:
+            cols = [r[1] for r in db.session.execute(text("PRAGMA table_info(prompt_settings)")).fetchall()]
+            if "review_system_zh" not in cols:
+                db.session.execute(text("ALTER TABLE prompt_settings ADD COLUMN review_system_zh TEXT DEFAULT ''"))
+                db.session.commit()
+                print("Migrated prompt_settings.review_system_zh")
+            if "review_system_en" not in cols:
+                db.session.execute(text("ALTER TABLE prompt_settings ADD COLUMN review_system_en TEXT DEFAULT ''"))
+                db.session.commit()
+                print("Migrated prompt_settings.review_system_en")
+        except Exception:
+            pass
+
+        # Ensure prompt_settings table and defaults
+        try:
+            from prompt_defaults import get_defaults
+            defaults = get_defaults()
+            cfg = PromptSettings.query.first()
+            if not cfg:
+                cfg = PromptSettings(
+                    vision_system_zh=defaults["vision_system_zh"],
+                    vision_system_en=defaults["vision_system_en"],
+                    markdown_system_zh=defaults["markdown_system_zh"],
+                    markdown_system_en=defaults["markdown_system_en"],
+                    review_system_zh=defaults.get("review_system_zh", ""),
+                    review_system_en=defaults.get("review_system_en", ""),
+                )
+                db.session.add(cfg)
+            else:
+                # Migrate review columns if empty or outdated (four-level 2:3:3:2)
+                needs_update = False
+                if not (getattr(cfg, "review_system_zh", "") or "").strip() or "very_demanding" not in (getattr(cfg, "review_system_zh", "") or "").lower():
+                    cfg.review_system_zh = defaults.get("review_system_zh", "")
+                    cfg.review_system_en = defaults.get("review_system_en", "")
+                    needs_update = True
+                # Migrate vision/markdown if empty or outdated (missing difficulty)
+                for k in ["vision_system_zh", "vision_system_en", "markdown_system_zh", "markdown_system_en"]:
+                    val = getattr(cfg, k, "") or ""
+                    if not val.strip() or "difficulty" not in val.lower():
+                        setattr(cfg, k, defaults.get(k, ""))
+                        needs_update = True
+                if needs_update:
+                    db.session.commit()
+                    print("Updated prompt_settings to four-level difficulty (2:3:3:2)")
+                else:
+                    print("Seeded prompt_settings with defaults")
+        except Exception as e:
+            print(f"prompt_settings seed skipped: {e}")
+
+
+_migrate_users()
+
+
+# ── Serve frontend ──────────────────────────────────────────────────────
+@app.route("/")
+def index():
+    return send_from_directory("../frontend", "index.html")
+
+
+# ════════════════════════════════════════════════════════════════════════
+# Authentication
+# ════════════════════════════════════════════════════════════════════════
+@app.route("/api/auth/login", methods=["POST"])
+def auth_login():
+    data = request.json
+    if not data or "username" not in data or "password" not in data:
+        return jsonify({"error": "請提供用戶名和密碼"}), 400
+
+    user = User.query.filter_by(username=data["username"], is_active=True).first()
+    if not user or not check_password_hash(user.password_hash, data["password"]):
+        return jsonify({"error": "用戶名或密碼錯誤"}), 401
+
+    token = _generate_token(user.id)
+    return jsonify({
+        "token": token,
+        "user": {
+            "id": user.id,
+            "username": user.username,
+            "role": user.role,
+            "display_name": user.display_name or user.username,
+        },
+    })
+
+
+@app.route("/api/auth/wx-login", methods=["POST"])
+def auth_wx_login():
+    data = request.json
+    if not data or "code" not in data:
+        return jsonify({"error": "請提供微信登入碼"}), 400
+
+    code = data["code"]
+    appid = app.config.get("WX_APPID", "")
+    secret = app.config.get("WX_SECRET", "")
+
+    if not appid or not secret:
+        return jsonify({"error": "微信登入未配置"}), 500
+
+    # Exchange code for openid via WeChat API
+    try:
+        import requests as req
+        wx_resp = req.get(
+            "https://api.weixin.qq.com/sns/jscode2session",
+            params={
+                "appid": appid,
+                "secret": secret,
+                "js_code": code,
+                "grant_type": "authorization_code",
+            },
+            timeout=10,
+        )
+        wx_data = wx_resp.json()
+    except Exception as e:
+        return jsonify({"error": f"微信服務請求失敗: {str(e)}"}), 502
+
+    openid = wx_data.get("openid")
+    if not openid:
+        return jsonify({"error": "微信登入失敗", "detail": wx_data.get("errmsg", "")}), 401
+
+    # Find or create user by openid
+    user = User.query.filter_by(wx_openid=openid).first()
+    if not user:
+        # Generate a unique username from openid
+        username = f"wx_{openid[:8]}"
+        user = User(
+            username=username,
+            password_hash=generate_password_hash(secrets.token_hex(16)),
+            wx_openid=openid,
+            role="student",
+            display_name="微信用戶",
+        )
+        db.session.add(user)
+        db.session.commit()
+        # Initialize knowledge states for new user
+        from knowledge_graph import KNOWLEDGE_GRAPH
+        for topic in KNOWLEDGE_GRAPH:
+            state = StudentKnowledgeState(
+                student_id=user.id,
+                knowledge_code=topic["code"],
+                is_unlocked=True,
+                theta_ability=0.0,
+            )
+            db.session.add(state)
+        db.session.commit()
+
+    if not user.is_active:
+        return jsonify({"error": "帳號已被停用"}), 403
+
+    token = _generate_token(user.id)
+    return jsonify({
+        "token": token,
+        "user": {
+            "id": user.id,
+            "username": user.username,
+            "role": user.role,
+            "display_name": user.display_name or user.username,
+        },
+    })
+
+
+@app.route("/api/auth/profile", methods=["GET"])
+@require_auth
+def auth_profile():
+    return jsonify({
+        "id": g.user.id,
+        "username": g.user.username,
+        "role": g.user.role,
+        "display_name": g.user.display_name or g.user.username,
+    })
+
+
+@app.route("/api/auth/students", methods=["GET"])
+@require_teacher
+def list_students():
+    students = User.query.filter_by(role="student").order_by(User.id).all()
+    return jsonify([{
+        "id": s.id,
+        "username": s.username,
+        "display_name": s.display_name or s.username,
+        "is_active": s.is_active,
+        "created_at": s.created_at.isoformat() if s.created_at else None,
+    } for s in students])
+
+
+@app.route("/api/auth/students", methods=["POST"])
+@require_teacher
+def create_student():
+    data = request.json
+    if not data or "username" not in data or "password" not in data:
+        return jsonify({"error": "請提供用戶名和密碼"}), 400
+
+    if User.query.filter_by(username=data["username"]).first():
+        return jsonify({"error": "用戶名已存在"}), 409
+
+    student = User(
+        username=data["username"],
+        password_hash=generate_password_hash(data["password"]),
+        role="student",
+        display_name=data.get("display_name", data["username"]),
+    )
+    db.session.add(student)
+    db.session.commit()
+    return jsonify({"id": student.id, "username": student.username}), 201
+
+
+@app.route("/api/auth/students/<int:student_id>", methods=["DELETE"])
+@require_teacher
+def delete_student(student_id):
+    student = User.query.filter_by(id=student_id, role="student").first()
+    if not student:
+        return jsonify({"error": "學生不存在"}), 404
+    db.session.delete(student)
+    db.session.commit()
+    return jsonify({"message": "已刪除"})
+
+
+@app.route("/api/auth/students/<int:student_id>/password", methods=["PUT"])
+@require_teacher
+def reset_student_password(student_id):
+    student = User.query.filter_by(id=student_id, role="student").first()
+    if not student:
+        return jsonify({"error": "學生不存在"}), 404
+    data = request.json
+    if not data or "password" not in data:
+        return jsonify({"error": "請提供新密碼"}), 400
+    student.password_hash = generate_password_hash(data["password"])
+    db.session.commit()
+    return jsonify({"message": "密碼已重置"})
+
+
+@app.route("/api/auth/students/export", methods=["POST"])
+@require_teacher
+def export_students():
+    """Generate new passwords for all students and export as CSV."""
+    import csv, io
+    students = User.query.filter_by(role="student", is_active=True).order_by(User.id).all()
+    if not students:
+        return jsonify({"error": "暫無學生"}), 404
+
+    output = io.StringIO()
+    writer = csv.writer(output)
+    writer.writerow(["username", "password", "display_name"])
+    for s in students:
+        new_pw = secrets.token_hex(4)  # 8-char random password
+        s.password_hash = generate_password_hash(new_pw)
+        writer.writerow([s.username, new_pw, s.display_name or ""])
+    db.session.commit()
+
+    csv_content = output.getvalue()
+    output.close()
+    return Response(
+        csv_content,
+        mimetype="text/csv",
+        headers={"Content-Disposition": "attachment; filename=students.csv"},
+    )
+
+
+# ════════════════════════════════════════════════════════════════════════
+# Knowledge Graph
+# ════════════════════════════════════════════════════════════════════════
+@app.route("/api/knowledge-graph")
+@require_auth
+def get_knowledge_graph():
+    # Teachers can view any student; students see themselves
+    sid = request.args.get("student_id", None, type=int)
+    if sid is None or g.user.role != "teacher":
+        sid = g.user.id
+    topics = []
+    for topic in KNOWLEDGE_GRAPH:
+        state = StudentKnowledgeState.query.filter_by(
+            student_id=sid, knowledge_code=topic["code"]
+        ).first()
+        theta = state.theta_ability if state else 0.0
+        # Use engine's mastery (logistic) + SE for UI confidence
+        mastery = engine.get_mastery(theta) if state else 0.0
+        # Information at b=0 as proxy for confidence; more accurate SE needs avg difficulty
+        se = engine.get_standard_error(theta, 0.0, 1.0, 0.0) if state else 1.0
+        # Count answered history for stability indicator
+        answered_count = 0
+        if state:
+            # approximate attempts from sessions
+            answered_count = (
+                SessionQuestion.query.join(PracticeSession, SessionQuestion.session_id == PracticeSession.session_id)
+                .filter(PracticeSession.student_id == sid, PracticeSession.knowledge_code == topic["code"])
+                .filter(SessionQuestion.is_correct.isnot(None))
+                .count()
+            )
+        topics.append(
+            {
+                **topic,
+                "is_unlocked": state.is_unlocked if state else False,
+                "theta": theta,
+                "mastery": mastery,
+                "se": round(se, 3),
+                "answered_count": answered_count,
+                "confidence": "high" if se < 0.35 else "medium" if se < 0.6 else "low",
+            }
+        )
+    return jsonify(topics)
+
+
+# ════════════════════════════════════════════════════════════════════════
+# Practice Sessions
+# ════════════════════════════════════════════════════════════════════════
+@app.route("/api/sessions", methods=["POST"])
+@require_auth
+def create_session():
+    data = request.json
+    if not data or "knowledge_code" not in data:
+        return jsonify({"error": "請提供知識點編碼"}), 400
+    student_id = g.user.id
+    knowledge_code = data["knowledge_code"]
+    count = data.get("count", 5)
+    lang = data.get("lang", "zh-HK")
+
+    # Get student state (create if not exists)
+    state = StudentKnowledgeState.query.filter_by(
+        student_id=student_id, knowledge_code=knowledge_code
+    ).first()
+    if not state:
+        state = StudentKnowledgeState(
+            student_id=student_id,
+            knowledge_code=knowledge_code,
+            is_unlocked=True,
+            theta_ability=0.0,
+        )
+        db.session.add(state)
+        db.session.flush()
+
+    # Get LLM settings (DB first, then config fallback)
+    llm_config = LLMSettings.query.first()
+
+    # Create session — information-optimal difficulty (3PL correction for 4-option MCQ)
+    # DSE Paper2 is 4-option → guessing c=0.25 gives slightly easier optimum for max information
+    target_b = engine.get_next_difficulty(state.theta_ability, discrimination_a=1.0, guessing_c=0.25)
+    session = PracticeSession(
+        student_id=student_id,
+        knowledge_code=knowledge_code,
+        target_difficulty=target_b,
+        initial_theta=state.theta_ability,
+        total_questions=count,
+        status="GENERATING",
+    )
+    db.session.add(session)
+    db.session.flush()
+
+    # ── Question selection: 真題 first, then AI, then others ──
+    topic = get_topic_by_code(knowledge_code)
+    mode = data.get("mode", "start")  # "start" | "continue"
+    questions = []       # final list of question dicts
+    question_sources = []  # parallel list: 'user_q' or 'ai' (for metadata injection)
+    user_q_objs = []     # parallel list of UserQuestion objects (for metadata)
+
+    # For continue mode, exclude questions the student has already seen
+    seen_ids = set()
+    if mode == "continue":
+        past_sessions = (
+            PracticeSession.query
+            .filter_by(student_id=student_id, knowledge_code=knowledge_code)
+            .all()
+        )
+        past_session_ids = [ps.session_id for ps in past_sessions]
+        if past_session_ids:
+            past_qs = (
+                SessionQuestion.query
+                .filter(SessionQuestion.session_id.in_(past_session_ids))
+                .all()
+            )
+            for pq in past_qs:
+                try:
+                    pq_data = json.loads(pq.raw_ai_json)
+                    uid = pq_data.get("user_question_id")
+                    if uid:
+                        seen_ids.add(uid)
+                except Exception:
+                    pass
+
+    # Step 1: prioritize 真題 from UserQuestion (wrong ones first; continue mode: unseen first)
+    real_qs = (
+        UserQuestion.query
+        .filter_by(knowledge_code=knowledge_code, is_approved=True, question_type='真題')
+        .order_by(UserQuestion.times_wrong.desc())
+        .all()
+    )
+    # In continue mode, put unseen questions first, then seen ones
+    if mode == "continue" and seen_ids:
+        unseen = [uq for uq in real_qs if str(uq.id) not in seen_ids]
+        seen = [uq for uq in real_qs if str(uq.id) in seen_ids]
+        real_qs = unseen + seen
+    real_qs = real_qs[:count]
+    for uq in real_qs:
+        q = json.loads(uq.raw_ai_json)
+        q['source'] = f"{uq.exam_year or ''} {q.get('question_number', '')}".strip()
+        q['question_type'] = uq.question_type
+        q['times_wrong'] = uq.times_wrong
+        q['user_question_id'] = str(uq.id)
+        # 四档难度 b 锚：优先用题库存储的 difficulty_b / difficulty_level
+        try:
+            lvl = getattr(uq, 'difficulty_level', None) or q.get('difficulty') or q.get('difficulty_level') or 'moderate'
+            norm = _normalize_difficulty(lvl)
+            q['difficulty_level'] = norm
+            q['difficulty_b'] = getattr(uq, 'difficulty_b', None)
+            if q['difficulty_b'] is None or q['difficulty_b'] == 0:
+                q['difficulty_b'] = DIFFICULTY_TO_B.get(norm, 0.0)
+        except Exception:
+            q['difficulty_level'] = 'moderate'
+            q['difficulty_b'] = 0.0
+        questions.append(q)
+        question_sources.append('user_q')
+        user_q_objs.append(uq)
+
+    # Step 2: fill remaining with AI generation
+    remaining = count - len(questions)
+    if remaining > 0 and llm_config and llm_config.api_key:
+        try:
+            llm = LLMService(
+                llm_config.api_url, llm_config.api_key, llm_config.model_name
+            )
+            # Fetch real DSE questions as style references for AI
+            ref_examples = []
+            ref_qs = (
+                UserQuestion.query
+                .filter_by(knowledge_code=knowledge_code, is_approved=True, question_type='真題')
+                .order_by(func.random())
+                .limit(3)
+                .all()
+            )
+            for rq in ref_qs:
+                ref_examples.append(json.loads(rq.raw_ai_json))
+
+            ai_qs = llm.generate_questions(
+                knowledge_code,
+                topic["name"],
+                topic["core_points"],
+                str(session.target_difficulty),
+                remaining,
+                lang=lang,
+                examples=ref_examples if ref_examples else None,
+            )
+            if ai_qs:
+                for q in ai_qs:
+                    q['question_type'] = 'AI題'
+                    q['times_wrong'] = 0
+                    questions.append(q)
+                    question_sources.append('ai')
+        except Exception as e:
+            print(f"[create_session] AI generation failed: {e}")
+
+    # Step 3: if still not enough, try other UserQuestion types
+    remaining = count - len(questions)
+    if remaining > 0:
+        other_qs = (
+            UserQuestion.query
+            .filter_by(knowledge_code=knowledge_code, is_approved=True)
+            .filter(UserQuestion.question_type != '真題')
+            .order_by(UserQuestion.times_wrong.desc())
+            .limit(remaining)
+            .all()
+        )
+        for uq in other_qs:
+            q = json.loads(uq.raw_ai_json)
+            q['source'] = f"{uq.exam_year or ''} {q.get('question_number', '')}".strip()
+            q['question_type'] = uq.question_type
+            q['times_wrong'] = uq.times_wrong
+            q['user_question_id'] = str(uq.id)
+            try:
+                lvl = getattr(uq, 'difficulty_level', None) or q.get('difficulty') or q.get('difficulty_level') or 'moderate'
+                norm = _normalize_difficulty(lvl)
+                q['difficulty_level'] = norm
+                q['difficulty_b'] = getattr(uq, 'difficulty_b', None)
+                if q['difficulty_b'] is None or q['difficulty_b'] == 0:
+                    q['difficulty_b'] = DIFFICULTY_TO_B.get(norm, 0.0)
+            except Exception:
+                q['difficulty_level'] = 'moderate'
+                q['difficulty_b'] = 0.0
+            questions.append(q)
+            question_sources.append('user_q')
+            user_q_objs.append(uq)
+
+    # Step 4: final fallback to static question bank
+    if not questions:
+        questions = get_bank_questions(knowledge_code, count, lang=lang)
+        question_sources = ['ai'] * len(questions)
+
+    if not questions:
+        return jsonify({"error": "無法生成題目，請稍後重試"}), 500
+
+    # Store questions — 逐题 b 值（四档 2:3:3:2 对齐）
+    for i, q in enumerate(questions):
+        # 优先用题自身难度，否则用会话目标难度
+        try:
+            b_val = q.get('difficulty_b', None)
+            if b_val is None:
+                b_val = session.target_difficulty
+            b_val = float(b_val)
+        except Exception:
+            b_val = session.target_difficulty
+        b_val = max(-3.0, min(3.0, b_val))
+        sq = SessionQuestion(
+            session_id=session.session_id,
+            order_index=i + 1,
+            question_difficulty=b_val,
+            raw_ai_json=json.dumps(q, ensure_ascii=False),
+        )
+        db.session.add(sq)
+
+    session.status = "ACTIVE"
+    db.session.commit()
+
+    return jsonify(
+        {
+            "session_id": str(session.session_id),
+            "knowledge_code": knowledge_code,
+            "total_questions": len(questions),
+            "target_difficulty": session.target_difficulty,
+            "status": "ACTIVE",
+        }
+    )
+
+
+@app.route("/api/sessions/<session_id>/questions")
+@require_auth
+def get_session_questions(session_id):
+    sid = _parse_uuid(session_id)
+    session = PracticeSession.query.filter_by(session_id=sid).first_or_404()
+    if session.student_id != g.user.id:
+        return jsonify({"error": "無權訪問此會話"}), 403
+    questions = (
+        SessionQuestion.query.filter_by(session_id=sid)
+        .order_by(SessionQuestion.order_index)
+        .all()
+    )
+
+    result = []
+    for q in questions:
+        qdata = json.loads(q.raw_ai_json)
+        result.append(
+            {
+                "id": str(q.id),
+                "order_index": q.order_index,
+                "question": qdata["question"],
+                "options": qdata["options"],
+                "correct_answer": qdata["correct_answer"],
+                "hkdse_trap": qdata["hkdse_trap"],
+                "solution": qdata["solution"],
+                "source": qdata.get("source", ""),
+                "question_type": qdata.get("question_type", ""),
+                "times_wrong": qdata.get("times_wrong", 0),
+                "question_difficulty": q.question_difficulty,
+                "student_answer": q.student_answer,
+                "is_correct": q.is_correct,
+            }
+        )
+
+    return jsonify(
+        {
+            "session_id": str(session.session_id),
+            "knowledge_code": session.knowledge_code,
+            "status": session.status,
+            "questions": result,
+        }
+    )
+
+
+# ════════════════════════════════════════════════════════════════════════
+# Answer Submission
+# ════════════════════════════════════════════════════════════════════════
+@app.route("/api/questions/<question_id>/answer", methods=["POST"])
+@require_auth
+def submit_answer(question_id):
+    data = request.json
+    if not data or "answer" not in data:
+        return jsonify({"error": "請提供答案"}), 400
+    answer = data["answer"]
+    if answer not in ("A", "B", "C", "D"):
+        return jsonify({"error": "答案必須為 A、B、C 或 D"}), 400
+
+    qid = _parse_uuid(question_id)
+    question = SessionQuestion.query.filter_by(id=qid).first_or_404()
+    session = PracticeSession.query.filter_by(session_id=question.session_id).first()
+    if not session or session.student_id != g.user.id:
+        return jsonify({"error": "無權操作此題目"}), 403
+    qdata = json.loads(question.raw_ai_json)
+    is_correct = answer == qdata["correct_answer"]
+
+    question.student_answer = answer
+    question.is_correct = is_correct
+    question.answered_at = datetime.now(timezone.utc)
+    db.session.flush()  # Flush question changes to DB before counting
+
+    # Update session correct count (after flush so query sees current state)
+    session.correct_count = SessionQuestion.query.filter_by(
+        session_id=session.session_id, is_correct=True
+    ).count()
+
+    # Update student theta — optimized 3PL with adaptive K
+    state = StudentKnowledgeState.query.filter_by(
+        student_id=session.student_id, knowledge_code=session.knowledge_code
+    ).first()
+    # Count prior attempts on this topic for decay (stability)
+    prior_attempts = (
+        SessionQuestion.query.join(PracticeSession, SessionQuestion.session_id == PracticeSession.session_id)
+        .filter(PracticeSession.student_id == session.student_id, PracticeSession.knowledge_code == session.knowledge_code)
+        .filter(SessionQuestion.is_correct.isnot(None))
+        .count()
+    )
+    # Per-question discrimination / guessing if stored in raw_ai_json (future-proof)
+    q_disc = float(qdata.get("discrimination", 1.0))
+    q_guess = float(qdata.get("guessing", 0.25))  # DSE 4-option default
+    # Clamp guessing to [0,0.35]
+    q_guess = max(0.0, min(0.35, q_guess))
+    theta_before = state.theta_ability
+    state.theta_ability = engine.update_theta(
+        theta_before,
+        question.question_difficulty,
+        is_correct,
+        discrimination_a=q_disc,
+        guessing_c=q_guess,
+        attempts=prior_attempts,
+    )
+    state.updated_at = datetime.now(timezone.utc)
+    # Compute post-update diagnostics for frontend
+    se_after = engine.get_standard_error(state.theta_ability, question.question_difficulty, q_disc, q_guess)
+    mastery_after = engine.get_mastery(state.theta_ability)
+    expected_before = engine.get_expected_score(theta_before, question.question_difficulty, q_disc, q_guess)
+
+    # Track wrong answers on UserQuestion
+    if not is_correct:
+        uq_id = qdata.get("user_question_id")
+        if uq_id:
+            uq = UserQuestion.query.filter_by(id=_parse_uuid(uq_id)).first()
+            if uq:
+                uq.times_wrong = (uq.times_wrong or 0) + 1
+
+    db.session.commit()
+
+    return jsonify(
+        {
+            "is_correct": is_correct,
+            "correct_answer": qdata["correct_answer"],
+            "hkdse_trap": qdata["hkdse_trap"],
+            "solution": qdata["solution"],
+            "new_theta": state.theta_ability,
+            "theta_before": theta_before,
+            "theta_gain": round(state.theta_ability - theta_before, 2),
+            "expected_p": round(expected_before, 3),
+            "se": round(se_after, 3),
+            "mastery": mastery_after,
+            "attempts": prior_attempts + 1,
+        }
+    )
+
+
+# ════════════════════════════════════════════════════════════════════════
+# Session Completion
+# ════════════════════════════════════════════════════════════════════════
+@app.route("/api/sessions/<session_id>/complete", methods=["POST"])
+@require_auth
+def complete_session(session_id):
+    sid = _parse_uuid(session_id)
+    session = PracticeSession.query.filter_by(session_id=sid).first_or_404()
+    if session.student_id != g.user.id:
+        return jsonify({"error": "無權操作此會話"}), 403
+    session.status = "COMPLETED"
+
+    # --- Enriched batch MAP re-estimation for this session ---
+    all_qs_for_map = (
+        SessionQuestion.query.filter_by(session_id=sid)
+        .order_by(SessionQuestion.order_index)
+        .all()
+    )
+    if all_qs_for_map:
+        # Build arrays for MAP (3PL: Use DSE 4-option guessing 0.25 by default)
+        responses_map = []
+        diffs_map = []
+        discs_map = []
+        guesses_map = []
+        for q in all_qs_for_map:
+            if q.is_correct is not None:
+                qd = json.loads(q.raw_ai_json)
+                responses_map.append(bool(q.is_correct))
+                diffs_map.append(q.question_difficulty)
+                discs_map.append(float(qd.get("discrimination", 1.0)))
+                guesses_map.append(float(qd.get("guessing", 0.25)))
+
+        state_now = StudentKnowledgeState.query.filter_by(
+            student_id=session.student_id, knowledge_code=session.knowledge_code
+        ).first()
+        theta_after = state_now.theta_ability if state_now else 0.0
+
+        # MAP estimate purely from this session (with prior N(0,1)) — more stable than SGD for reporting
+        if responses_map:
+            map_result = engine.estimate_theta_map(responses_map, diffs_map, discs_map, guesses_map)
+            total_info_map = sum(engine.get_information(map_result["theta"], b, a, c) for b, a, c in zip(diffs_map, discs_map, guesses_map))
+            avg_se_map = 1.0 / math.sqrt(max(total_info_map + 1.0 / engine.PRIOR_VAR, 1e-9))
+        else:
+            map_result = {"theta": theta_after, "se": 1.0, "iterations": 0, "converged": True}
+            avg_se_map = engine.get_standard_error(theta_after, session.target_difficulty, 1.0, 0.25)
+
+        # Accurate gain from snapshot stored at session creation (fallback to heuristic for old sessions)
+        theta_before = getattr(session, "initial_theta", None)
+        if theta_before is None:
+            # legacy fallback
+            accuracy_tmp = session.correct_count / session.total_questions if session.total_questions else 0
+            theta_before = max(-3.0, min(3.0, round(theta_after - (accuracy_tmp - 0.5) * 0.6, 2)))
+
+        result = engine.evaluate_session(
+            session.correct_count,
+            session.total_questions,
+            theta_before=theta_before,
+            theta_after=theta_after,
+            avg_se=avg_se_map,
+        )
+        # Attach diagnostics (backward compatible)
+        result["theta_after"] = theta_after
+        result["theta_before"] = theta_before
+        result["theta_gain"] = round(theta_after - theta_before, 2)
+        result["map_theta"] = map_result["theta"]
+        result["map_se"] = map_result["se"]
+        result["mastery"] = engine.get_mastery(theta_after)
+        result["next_difficulty"] = engine.get_next_difficulty(theta_after, 1.0, 0.25)
+        result["se"] = round(avg_se_map, 3)
+
+        # ── Auto-unlock DAG children on EXCELLENT (90%+)
+        if result["action"] == "EXCELLENT":
+            from knowledge_graph import get_children
+            try:
+                unlocked_codes = {
+                    s.knowledge_code
+                    for s in StudentKnowledgeState.query.filter_by(student_id=session.student_id, is_unlocked=True).all()
+                }
+                unlocked_codes.add(session.knowledge_code)
+                for child in get_children(session.knowledge_code):
+                    if child["code"] not in unlocked_codes:
+                        # check if all prerequisites are now satisfied
+                        from knowledge_graph import can_unlock
+                        if can_unlock(child["code"], unlocked_codes):
+                            st = StudentKnowledgeState.query.filter_by(
+                                student_id=session.student_id, knowledge_code=child["code"]
+                            ).first()
+                            if st:
+                                st.is_unlocked = True
+                            else:
+                                st = StudentKnowledgeState(
+                                    student_id=session.student_id,
+                                    knowledge_code=child["code"],
+                                    is_unlocked=True,
+                                    theta_ability=0.0,
+                                )
+                                db.session.add(st)
+                            unlocked_codes.add(child["code"])
+                # also record unlocked list for frontend
+                result["unlocked_next"] = [c["code"] for c in get_children(session.knowledge_code) if c["code"] in unlocked_codes]
+            except Exception as e:
+                print(f"[complete_session] auto-unlock failed: {e}")
+    else:
+        result = engine.evaluate_session(session.correct_count, session.total_questions)
+
+    # Answers summary
+    questions = all_qs_for_map
+
+    answers_summary = []
+    for q in questions:
+        qdata = json.loads(q.raw_ai_json)
+        answers_summary.append(
+            {
+                "order_index": q.order_index,
+                "question": qdata["question"],
+                "options": qdata.get("options"),
+                "student_answer": q.student_answer,
+                "correct_answer": qdata["correct_answer"],
+                "is_correct": q.is_correct,
+                "trap_analysis": qdata.get("trap_analysis"),
+                "solution_steps": qdata.get("solution_steps"),
+            }
+        )
+
+    result["correct_count"] = session.correct_count
+    result["total_questions"] = session.total_questions
+    result["answers"] = answers_summary
+
+    db.session.commit()
+    return jsonify(result)
+
+
+@app.route("/api/sessions/<session_id>/retry-wrong", methods=["POST"])
+@require_auth
+def retry_wrong_session(session_id):
+    """Create a new session containing only wrong questions from a completed session."""
+    sid = _parse_uuid(session_id)
+    old_session = PracticeSession.query.filter_by(session_id=sid).first_or_404()
+    if old_session.student_id != g.user.id:
+        return jsonify({"error": "無權操作此會話"}), 403
+
+    wrong_qs = (
+        SessionQuestion.query
+        .filter_by(session_id=sid, is_correct=False)
+        .order_by(SessionQuestion.order_index)
+        .all()
+    )
+    if not wrong_qs:
+        return jsonify({"error": "沒有錯誤題目可重新練習"}), 400
+
+    new_session = PracticeSession(
+        student_id=g.user.id,
+        knowledge_code=old_session.knowledge_code,
+        target_difficulty=old_session.target_difficulty,
+        total_questions=len(wrong_qs),
+        status="ACTIVE",
+    )
+    db.session.add(new_session)
+    db.session.flush()
+
+    for i, wq in enumerate(wrong_qs):
+        sq = SessionQuestion(
+            session_id=new_session.session_id,
+            order_index=i + 1,
+            question_difficulty=wq.question_difficulty,
+            raw_ai_json=wq.raw_ai_json,
+        )
+        db.session.add(sq)
+
+    db.session.commit()
+    return jsonify({
+        "session_id": str(new_session.session_id),
+        "knowledge_code": new_session.knowledge_code,
+        "total_questions": len(wrong_qs),
+        "target_difficulty": new_session.target_difficulty,
+        "status": "ACTIVE",
+    })
+
+
+# ════════════════════════════════════════════════════════════════════════
+# LLM Settings
+# ════════════════════════════════════════════════════════════════════════
+@app.route("/api/settings/llm", methods=["GET", "POST"])
+@require_teacher
+def llm_settings():
+    if request.method == "GET":
+        config = LLMSettings.query.first()
+        if config:
+            return jsonify(
+                {
+                    "api_url": config.api_url,
+                    "api_key": config.api_key[:8] + "****" if config.api_key else "",
+                    "model_name": config.model_name,
+                    "has_key": bool(config.api_key),
+                }
+            )
+        return jsonify(
+            {
+                "api_url": "https://api.deepseek.com/chat/completions",
+                "api_key": "",
+                "model_name": "deepseek-chat",
+                "has_key": False,
+            }
+        )
+
+    data = request.json
+    config = LLMSettings.query.first()
+    if not config:
+        config = LLMSettings()
+        db.session.add(config)
+
+    if "api_url" in data:
+        config.api_url = data["api_url"]
+    if "api_key" in data and data.get("api_key") is not None and not data["api_key"].endswith("****"):
+        config.api_key = data["api_key"]
+    if "model_name" in data:
+        config.model_name = data["model_name"]
+
+    config.updated_at = datetime.now(timezone.utc)
+    db.session.commit()
+    return jsonify({"message": "設置已更新"})
+
+
+@app.route("/api/settings/llm/test", methods=["POST"])
+@require_teacher
+def test_llm_connection():
+    """Test the LLM API connection by sending a minimal request.
+
+    Expects JSON: { api_url, api_key, model_name }
+    """
+    data = request.json
+    if not data:
+        return jsonify({"error": "請提供設置信息"}), 400
+
+    api_url = data.get("api_url", "")
+    api_key = data.get("api_key", "")
+    model_name = data.get("model_name", "")
+
+    if not api_url or not api_key or not model_name:
+        return jsonify({"error": "請填寫完整的 API 地址、Key 和模型名稱"}), 400
+
+    # If key is masked, look up the real key from database
+    if api_key.endswith("****"):
+        stored = LLMSettings.query.first()
+        if stored and stored.api_key:
+            api_key = stored.api_key
+
+    # Auto-append /chat/completions if missing (OpenAI-compatible convention)
+    if not api_url.rstrip("/").endswith("/chat/completions"):
+        api_url = api_url.rstrip("/") + "/chat/completions"
+
+    try:
+        import requests as req
+        headers = {
+            "Content-Type": "application/json",
+            "Authorization": f"Bearer {api_key}",
+        }
+        payload = {
+            "model": model_name,
+            "messages": [{"role": "user", "content": "Reply with: OK"}],
+            "max_tokens": 10,
+            "temperature": 0,
+        }
+        resp = req.post(api_url, headers=headers, json=payload, timeout=30)
+
+        if resp.status_code == 401:
+            return jsonify({"error": "API Key 無效或已過期"}), 400
+        if resp.status_code == 404:
+            return jsonify({"error": "API 地址或模型名稱不正確，請確認已填寫完整地址（如 https://api.deepseek.com/chat/completions）及正確的模型名稱"}), 400
+        if resp.status_code == 400:
+            try:
+                err = resp.json().get("error", {}).get("message", resp.text[:200])
+            except Exception:
+                err = resp.text[:200]
+            return jsonify({"error": f"API 請求失敗: {err}"}), 400
+
+        resp.raise_for_status()
+        result = resp.json()
+
+        if "choices" in result and result["choices"]:
+            reply = result["choices"][0].get("message", {}).get("content", "")
+            return jsonify({"message": f"連接成功！模型回覆: {reply[:100]}"})
+
+        return jsonify({"message": "連接成功（回覆格式異常但連接正常）"})
+
+    except req.exceptions.Timeout:
+        return jsonify({"error": "連接超時（30秒），請檢查 API 地址"}), 400
+    except req.exceptions.ConnectionError:
+        return jsonify({"error": f"無法連接 {api_url}，請檢查地址是否正確"}), 400
+    except Exception as e:
+        return jsonify({"error": f"連接失敗: {type(e).__name__}: {str(e)[:200]}"}), 400
+
+
+# ════════════════════════════════════════════════════════════════════════
+# Image Parse LLM Settings (separate from question generation LLM)
+# ════════════════════════════════════════════════════════════════════════
+@app.route("/api/settings/image-parse-llm", methods=["GET", "POST"])
+@require_teacher
+def image_parse_llm_settings():
+    if request.method == "GET":
+        config = ImageParseLLMSettings.query.first()
+        if config:
+            return jsonify({
+                "api_url": config.api_url,
+                "api_key": config.api_key[:8] + "****" if config.api_key else "",
+                "model_name": config.model_name,
+                "has_key": bool(config.api_key),
+            })
+        return jsonify({
+            "api_url": "",
+            "api_key": "",
+            "model_name": "",
+            "has_key": False,
+        })
+
+    data = request.json
+    config = ImageParseLLMSettings.query.first()
+    if not config:
+        config = ImageParseLLMSettings()
+        db.session.add(config)
+
+    if "api_url" in data:
+        config.api_url = data["api_url"]
+    if "api_key" in data and data.get("api_key") is not None and not data["api_key"].endswith("****"):
+        config.api_key = data["api_key"]
+    if "model_name" in data:
+        config.model_name = data["model_name"]
+
+    config.updated_at = datetime.now(timezone.utc)
+    db.session.commit()
+    return jsonify({"message": "設置已更新"})
+
+
+@app.route("/api/settings/image-parse-llm/test", methods=["POST"])
+@require_teacher
+def test_image_parse_llm_connection():
+    data = request.json
+    if not data:
+        return jsonify({"error": "請提供設置信息"}), 400
+
+    api_url = data.get("api_url", "")
+    api_key = data.get("api_key", "")
+    model_name = data.get("model_name", "")
+
+    if not api_url or not api_key or not model_name:
+        return jsonify({"error": "請填寫完整的 API 地址、Key 和模型名稱"}), 400
+
+    try:
+        import requests as req
+        headers = {
+            "Content-Type": "application/json",
+            "Authorization": f"Bearer {api_key}",
+        }
+        # Send a tiny image to test vision capability
+        import base64 as b64mod
+        tiny_png = b64mod.b64encode(
+            b"\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR\x00\x00\x00\x01\x00\x00\x00\x01\x08\x02\x00\x00\x00\x90wS\xde\x00\x00\x00\x0cIDATx\x9cc\xf8\x0f\x00\x00\x01\x01\x00\x05\x18\xd8N\x00\x00\x00\x00IEND\xaeB`\x82"
+        ).decode()
+        payload = {
+            "model": model_name,
+            "messages": [{
+                "role": "user",
+                "content": [
+                    {"type": "text", "text": "Reply with: OK"},
+                    {"type": "image_url", "image_url": {"url": f"data:image/png;base64,{tiny_png}"}},
+                ],
+            }],
+            "max_tokens": 10,
+            "temperature": 0,
+        }
+        resp = req.post(api_url, headers=headers, json=payload, timeout=30)
+
+        if resp.status_code == 401:
+            return jsonify({"error": "API Key 無效或已過期"}), 400
+        if resp.status_code == 404:
+            return jsonify({"error": "API 地址無效或模型不支援圖片輸入"}), 400
+        if resp.status_code == 400:
+            try:
+                err = resp.json().get("error", {}).get("message", resp.text[:200])
+            except Exception:
+                err = resp.text[:200]
+            return jsonify({"error": f"API 請求失敗: {err}"}), 400
+
+        resp.raise_for_status()
+        result = resp.json()
+
+        if "choices" in result and result["choices"]:
+            reply = result["choices"][0].get("message", {}).get("content", "")
+            return jsonify({"message": f"連接成功！模型回覆: {reply[:100]}"})
+
+        return jsonify({"message": "連接成功（回覆格式異常但連接正常）"})
+
+    except req.exceptions.Timeout:
+        return jsonify({"error": "連接超時（30秒），請檢查 API 地址"}), 400
+    except req.exceptions.ConnectionError:
+        return jsonify({"error": f"無法連接 {api_url}，請檢查地址是否正確"}), 400
+    except Exception as e:
+        return jsonify({"error": f"連接失敗: {type(e).__name__}: {str(e)[:200]}"}), 400
+
+
+# ════════════════════════════════════════════════════════════════════════
+# MinerU Settings
+# ════════════════════════════════════════════════════════════════════════
+@app.route("/api/settings/mineru", methods=["GET", "POST"])
+@require_teacher
+def mineru_settings():
+    if request.method == "GET":
+        config = MinerUSettings.query.first()
+        if config:
+            return jsonify({
+                "api_url": config.api_url,
+                "api_key": config.api_key[:8] + "****" if config.api_key else "",
+                "enabled": config.enabled,
+                "has_key": bool(config.api_key),
+            })
+        return jsonify({
+            "api_url": "",
+            "api_key": "",
+            "enabled": False,
+            "has_key": False,
+        })
+
+    data = request.json
+    config = MinerUSettings.query.first()
+    if not config:
+        config = MinerUSettings()
+        db.session.add(config)
+
+    if "api_url" in data:
+        config.api_url = data["api_url"]
+    if "api_key" in data and data.get("api_key") is not None and not data["api_key"].endswith("****"):
+        config.api_key = data["api_key"]
+    if "enabled" in data:
+        config.enabled = bool(data["enabled"])
+
+    config.updated_at = datetime.now(timezone.utc)
+    db.session.commit()
+    return jsonify({"message": "設置已更新"})
+
+
+@app.route("/api/settings/mineru/test", methods=["POST"])
+@require_teacher
+def test_mineru_connection():
+    data = request.json
+    if not data:
+        return jsonify({"error": "請提供設置信息"}), 400
+
+    api_url = data.get("api_url", "")
+    api_key = data.get("api_key", "")
+
+    if not api_url:
+        return jsonify({"error": "請填寫 MinerU API 地址"}), 400
+
+    try:
+        import requests as req
+
+        base_url = api_url.rstrip("/")
+        api_key_for_test = api_key
+
+        if "/v4/" in base_url:
+            # Precise API: test with batch endpoint
+            v4_base = base_url.split("/extract")[0] if "/extract" in base_url else base_url.rstrip("/task")
+            auth_headers = {"Content-Type": "application/json"}
+            if api_key_for_test:
+                auth_headers["Authorization"] = f"Bearer {api_key_for_test}"
+            try:
+                resp = req.post(
+                    f"{v4_base.rstrip('/task')}/file-urls/batch",
+                    headers=auth_headers,
+                    json={"files": [{"name": "test.pdf"}], "model_version": "vlm"},
+                    timeout=10,
+                )
+                if resp.status_code == 200:
+                    return jsonify({"message": f"Precise API 連接成功！"})
+                elif resp.status_code == 401:
+                    return jsonify({"error": "API Key 無效或已過期"}), 400
+                return jsonify({"error": f"Precise API 返回 ({resp.status_code})"}), 400
+            except Exception as e:
+                return jsonify({"error": f"Precise API 連接失敗: {type(e).__name__}"}), 400
+        elif "mineru.net" in base_url:
+            # Agent API
+            resp = req.post(
+                "https://mineru.net/api/v1/agent/parse/file",
+                headers={"Content-Type": "application/json"},
+                json={"file_name": "test.pdf"},
+                timeout=10,
+            )
+            if resp.status_code in (200, 400):
+                return jsonify({"message": "Agent API 連接成功！"})
+            return jsonify({"error": f"Agent API 返回 ({resp.status_code})"}), 400
+        else:
+            # Local MinerU: health check
+            headers = {}
+            if api_key_for_test:
+                headers["Authorization"] = f"Bearer {api_key_for_test}"
+            parse_url = base_url if base_url.endswith("/file_parse") else base_url + "/file_parse"
+            health_url = base_url.rstrip("/") + "/health"
+            try:
+                resp = req.get(health_url, headers=headers, timeout=10)
+                if resp.status_code == 200:
+                    return jsonify({"message": f"本地 MinerU 連接成功：{parse_url}"})
+            except Exception:
+                pass
+            try:
+                resp = req.post(parse_url, headers=headers, timeout=10)
+                if resp.status_code < 500:
+                    return jsonify({"message": f"本地 MinerU 連接成功：{parse_url}"})
+            except Exception:
+                pass
+            return jsonify({"error": "本地 MinerU 服務不可達"}), 400
+
+    except req.exceptions.Timeout:
+        return jsonify({"error": "連接超時，請檢查 API 地址"}), 400
+    except req.exceptions.ConnectionError:
+        return jsonify({"error": f"無法連接 {api_url}，請檢查地址是否正確"}), 400
+    except Exception as e:
+        return jsonify({"error": f"連接失敗: {type(e).__name__}: {str(e)[:200]}"}), 400
+
+
+# ════════════════════════════════════════════════════════════════════════
+# Prompt Settings (editable AI prompts for DSE upload)
+# ════════════════════════════════════════════════════════════════════════
+def _get_default_prompts():
+    try:
+        from prompt_defaults import get_defaults
+        return get_defaults()
+    except Exception:
+        return {"vision_system_zh": "", "vision_system_en": "", "markdown_system_zh": "", "markdown_system_en": "", "review_system_zh": "", "review_system_en": ""}
+
+def _ensure_prompt_settings():
+    cfg = PromptSettings.query.first()
+    if not cfg:
+        cfg = PromptSettings()
+        defaults = _get_default_prompts()
+        cfg.vision_system_zh = defaults.get("vision_system_zh", "")
+        cfg.vision_system_en = defaults.get("vision_system_en", "")
+        cfg.markdown_system_zh = defaults.get("markdown_system_zh", "")
+        cfg.markdown_system_en = defaults.get("markdown_system_en", "")
+        cfg.review_system_zh = defaults.get("review_system_zh", "")
+        cfg.review_system_en = defaults.get("review_system_en", "")
+        db.session.add(cfg)
+        db.session.commit()
+    return cfg
+
+def _get_effective_prompt(prompt_type: str, lang: str) -> str:
+    """Get effective prompt: custom if saved, else default."""
+    defaults = _get_default_prompts()
+    cfg = PromptSettings.query.first()
+    if not cfg:
+        return defaults.get(f"{prompt_type}_{'en' if lang=='en' else 'zh'}", "")
+    key = f"{prompt_type}_{'en' if lang=='en' else 'zh'}"
+    val = getattr(cfg, key, "") or ""
+    if val.strip():
+        return val
+    return defaults.get(key, "")
+
+
+@app.route("/api/settings/prompts", methods=["GET", "POST"])
+@require_auth
+def prompt_settings():
+    if request.method == "GET":
+        cfg = PromptSettings.query.first()
+        defaults = _get_default_prompts()
+        if not cfg:
+            return jsonify({
+                "vision_system_zh": defaults["vision_system_zh"],
+                "vision_system_en": defaults["vision_system_en"],
+                "markdown_system_zh": defaults["markdown_system_zh"],
+                "markdown_system_en": defaults["markdown_system_en"],
+                "review_system_zh": defaults.get("review_system_zh", ""),
+                "review_system_en": defaults.get("review_system_en", ""),
+                "is_custom": False,
+            })
+        return jsonify({
+            "vision_system_zh": cfg.vision_system_zh or defaults["vision_system_zh"],
+            "vision_system_en": cfg.vision_system_en or defaults["vision_system_en"],
+            "markdown_system_zh": cfg.markdown_system_zh or defaults["markdown_system_zh"],
+            "markdown_system_en": cfg.markdown_system_en or defaults["markdown_system_en"],
+            "review_system_zh": getattr(cfg, "review_system_zh", "") or defaults.get("review_system_zh", ""),
+            "review_system_en": getattr(cfg, "review_system_en", "") or defaults.get("review_system_en", ""),
+            "is_custom": bool((cfg.vision_system_zh or "").strip() or (cfg.markdown_system_zh or "").strip() or (getattr(cfg, "review_system_zh", "") or "").strip()),
+            "updated_at": cfg.updated_at.isoformat() if cfg.updated_at else None,
+        })
+    # POST — save (teacher only)
+    if g.user.role != "teacher":
+        return jsonify({"error": "權限不足，僅教師可編輯提示詞"}), 403
+    data = request.json or {}
+    cfg = PromptSettings.query.first()
+    if not cfg:
+        cfg = PromptSettings()
+        db.session.add(cfg)
+    for key in ["vision_system_zh", "vision_system_en", "markdown_system_zh", "markdown_system_en", "review_system_zh", "review_system_en"]:
+        if key in data:
+            setattr(cfg, key, data[key])
+    cfg.updated_at = datetime.now(timezone.utc)
+    db.session.commit()
+    return jsonify({"message": "提示詞已更新"})
+
+@app.route("/api/settings/prompts/defaults", methods=["GET"])
+@require_auth
+def prompt_defaults_api():
+    return jsonify(_get_default_prompts())
+
+@app.route("/api/settings/prompts/reset", methods=["POST"])
+@require_teacher
+def prompt_reset():
+    cfg = PromptSettings.query.first()
+    if cfg:
+        defaults = _get_default_prompts()
+        cfg.vision_system_zh = defaults["vision_system_zh"]
+        cfg.vision_system_en = defaults["vision_system_en"]
+        cfg.markdown_system_zh = defaults["markdown_system_zh"]
+        cfg.markdown_system_en = defaults["markdown_system_en"]
+        if "review_system_zh" in defaults:
+            cfg.review_system_zh = defaults["review_system_zh"]
+            cfg.review_system_en = defaults["review_system_en"]
+        cfg.updated_at = datetime.now(timezone.utc)
+        db.session.commit()
+    return jsonify({"message": "已重置為默認提示詞"})
+
+
+# ════════════════════════════════════════════════════════════════════════
+# File Upload & Image Serving
+# ════════════════════════════════════════════════════════════════════════
+def _allowed_file(filename):
+    """Check if a filename has an allowed extension."""
+    return "." in filename and filename.rsplit(".", 1)[1].lower() in Config.ALLOWED_EXTENSIONS
+
+
+@app.route("/api/upload/image", methods=["POST"])
+@require_teacher
+def upload_image():
+    """Upload an image or PDF file. PDFs are converted to PNG pages.
+
+    Accepts multipart/form-data with a 'file' field.
+    Returns JSON: { filenames: [...], urls: [...] }
+    """
+    if "file" not in request.files:
+        return jsonify({"error": "沒有文件"}), 400
+
+    file = request.files["file"]
+    if file.filename == "":
+        return jsonify({"error": "未選擇文件"}), 400
+
+    if not _allowed_file(file.filename):
+        return jsonify({"error": "不支援的文件格式，請上傳圖片、PDF 或 MD 文件"}), 400
+
+    ext = file.filename.rsplit(".", 1)[1].lower()
+    filenames = []
+
+    if ext == "pdf":
+        # Convert each PDF page to PNG using PyMuPDF
+        import fitz
+
+        pdf_bytes = file.read()
+        try:
+            doc = fitz.open(stream=pdf_bytes, filetype="pdf")
+        except Exception:
+            return jsonify({"error": "無法解析 PDF 文件"}), 400
+
+        for page_num in range(len(doc)):
+            page = doc[page_num]
+            pix = page.get_pixmap(dpi=200)
+            img_name = f"{uuid_mod.uuid4().hex}.png"
+            pix.save(os.path.join(Config.UPLOAD_FOLDER, img_name))
+            filenames.append(img_name)
+        doc.close()
+
+        if not filenames:
+            return jsonify({"error": "PDF 沒有可提取的頁面"}), 400
+    else:
+        # Image file — save directly with UUID name
+        img_name = f"{uuid_mod.uuid4().hex}.{ext}"
+        file.save(os.path.join(Config.UPLOAD_FOLDER, img_name))
+        filenames.append(img_name)
+
+    urls = [f"/api/images/{f}" for f in filenames]
+    return jsonify({"filenames": filenames, "urls": urls})
+
+
+@app.route("/api/images/<filename>")
+def serve_image(filename):
+    """Serve an uploaded image file with path-traversal protection."""
+    if ".." in filename or "/" in filename or "\\" in filename:
+        return jsonify({"error": "非法文件名"}), 400
+    return send_from_directory(Config.UPLOAD_FOLDER, filename)
+
+
+# ════════════════════════════════════════════════════════════════════════
+# User Question CRUD
+# ════════════════════════════════════════════════════════════════════════
+@app.route("/api/questions/upload", methods=["POST"])
+@require_teacher
+def upload_question():
+    """Upload images and parse the question using AI.
+
+    Expects JSON: { image_filenames: [...], student_id, lang }
+    Creates a UserQuestion with AI-parsed content.
+    """
+    try:
+        data = request.json
+        if not data:
+            return jsonify({"error": "請求格式錯誤，請提供 JSON 數據"}), 400
+
+        image_filenames = data.get("image_filenames", [])
+        student_id = g.user.id
+        lang = data.get("lang", "zh-HK")
+
+        if not image_filenames:
+            return jsonify({"error": "沒有圖片"}), 400
+
+        # Build full paths for the images
+        image_paths = [
+            os.path.join(Config.UPLOAD_FOLDER, f) for f in image_filenames
+        ]
+        # Filter out non-existent files
+        image_paths = [p for p in image_paths if os.path.exists(p)]
+        if not image_paths:
+            return jsonify({"error": "找不到圖片文件"}), 400
+
+        # Check parse cache
+        file_hash = _compute_file_hash(image_filenames)
+        cached = _check_cache(file_hash, "vision")
+
+        if cached:
+            print(f"[upload_question] Cache hit for hash={file_hash[:12]}...")
+            questions = cached["questions"]
+            llm_raw = cached["llm_raw_response"]
+        else:
+            # Get image parse LLM settings (separate from question generation)
+            llm_config = ImageParseLLMSettings.query.first()
+            if not llm_config or not llm_config.api_key:
+                return jsonify({"error": "請先在設置中配置圖片解析模型的 API Key"}), 400
+
+            llm = LLMService(llm_config.api_url, llm_config.api_key, llm_config.model_name)
+            result, error_msg, llm_raw = llm.parse_question_from_image(image_paths, lang=lang, upload_folder=Config.UPLOAD_FOLDER, custom_system_prompt=_get_effective_prompt("vision_system", lang))
+
+            if not result:
+                return jsonify({"error": error_msg or "AI 解析失敗，請稍後重試"}), 500
+
+            questions = result.get("questions", [])
+            print(f"[upload_question] LLM returned {len(questions)} question(s)")
+
+            # Save to cache (no auto figure extraction)
+            cache_items = []
+            for q_data in questions:
+                q_data.pop("_cropped_figures", None)
+                cache_items.append({
+                    "parsed_data": {k: v for k, v in q_data.items()},
+                    "image_filenames": [],
+                })
+            _save_cache(file_hash, "vision", "", llm_raw or "", cache_items)
+
+        # Build UserQuestion entries
+        items_to_save = []
+        if cached:
+            items_to_save = questions  # already [{parsed_data, image_filenames}, ...]
+        else:
+            for q_data in questions:
+                q_data.pop("_cropped_figures", None)
+                items_to_save.append({"parsed_data": q_data, "image_filenames": []})
+
+        saved_questions = []
+
+        for item in items_to_save:
+            q_data = item["parsed_data"]
+            final_filenames = item["image_filenames"]
+            # four-level difficulty (2:3:3:2)
+            lvl, b_val = _qdata_difficulty(q_data)
+            q_data["difficulty_level"] = lvl
+            q_data["difficulty"] = lvl
+            q_data["difficulty_b"] = b_val
+
+            uq = UserQuestion(
+                student_id=student_id,
+                raw_ai_json=json.dumps(q_data, ensure_ascii=False),
+                knowledge_code=q_data.get("knowledge_code", "A-01"),
+                exam_year=q_data.get("exam_year", ""),
+                question_number=q_data.get("question_number", ""),
+                image_filenames="[]",
+                difficulty_level=lvl,
+                difficulty_b=b_val,
+                is_parsed=True,
+                is_approved=False,
+            )
+            db.session.add(uq)
+            db.session.flush()
+            saved_questions.append({
+                "id": str(uq.id),
+                "parsed_data": q_data,
+                "image_filenames": [],
+            })
+
+        db.session.commit()
+
+        return jsonify({
+            "questions": saved_questions,
+            "cached": bool(cached),
+            "llm_raw_response": llm_raw or "",
+        })
+    except Exception as e:
+        db.session.rollback()
+        print(f"[upload_question] Error: {type(e).__name__}: {e}")
+        return jsonify({"error": f"伺服器錯誤: {type(e).__name__}: {str(e)[:200]}"}), 500
+
+
+@app.route("/api/questions/upload-mineru", methods=["POST"])
+@require_teacher
+def upload_question_mineru():
+    """Upload images/PDF, parse with MinerU first, then extract JSON with LLM.
+
+    Expects JSON: { image_filenames: [...], student_id, lang }
+    """
+    try:
+        data = request.json
+        if not data:
+            return jsonify({"error": "請求格式錯誤，請提供 JSON 數據"}), 400
+
+        image_filenames = data.get("image_filenames", [])
+        student_id = g.user.id
+        lang = data.get("lang", "zh-HK")
+
+        if not image_filenames:
+            return jsonify({"error": "沒有文件"}), 400
+
+        # Check parse cache
+        file_hash = _compute_file_hash(image_filenames)
+        cached = _check_cache(file_hash, "mineru")
+
+        if cached:
+            print(f"[upload_question_mineru] Cache hit for hash={file_hash[:12]}...")
+            saved_questions = []
+            for item in cached["questions"]:
+                q_data = item.get("parsed_data", item)
+                final_filenames = item.get("image_filenames", [])
+                uq = UserQuestion(
+                    student_id=student_id,
+                    raw_ai_json=json.dumps(q_data, ensure_ascii=False),
+                    knowledge_code=q_data.get("knowledge_code", "A-01"),
+                    exam_year=q_data.get("exam_year", ""),
+                    question_number=q_data.get("question_number", ""),
+                    image_filenames="[]",
+                    is_parsed=True,
+                    is_approved=False,
+                )
+                db.session.add(uq)
+                db.session.flush()
+                saved_questions.append({
+                    "id": str(uq.id),
+                    "parsed_data": q_data,
+                    "image_filenames": [],
+                })
+            db.session.commit()
+            return jsonify({
+                "questions": saved_questions,
+                "cached": True,
+                "mineru_markdown": cached["mineru_markdown"][:2000],
+                "llm_raw_response": cached["llm_raw_response"],
+            })
+
+        # Step 1: Parse with MinerU
+        mineru_config = MinerUSettings.query.first()
+        if not mineru_config or not mineru_config.api_url:
+            return jsonify({"error": "請先在設置中配置 MinerU API 地址"}), 400
+
+        import requests as req
+
+        mineru_headers = {}
+        if mineru_config.api_key:
+            mineru_headers["Authorization"] = f"Bearer {mineru_config.api_key}"
+
+        # Send each file to MinerU and collect markdown
+        all_markdown = []
+
+        # Detect online vs local MinerU API
+        base_url = mineru_config.api_url.rstrip("/")
+        is_online = "mineru.net" in base_url
+
+        if is_online:
+            # ── Online MinerU API (Agent Lightweight) ────────────────
+            # Two-step: POST to get upload URL, PUT file, then poll for result
+            agent_base = "https://mineru.net/api/v1/agent"
+
+            for fname in image_filenames:
+                fpath = os.path.join(Config.UPLOAD_FOLDER, fname)
+                if not os.path.exists(fpath):
+                    continue
+
+                # Step 1: Get signed upload URL
+                step1_resp = req.post(
+                    f"{agent_base}/parse/file",
+                    headers={"Content-Type": "application/json"},
+                    json={"file_name": fname, "language": "ch"},
+                    timeout=30,
+                )
+                if step1_resp.status_code != 200:
+                    try:
+                        err = step1_resp.json().get("msg", step1_resp.text[:200])
+                    except Exception:
+                        err = step1_resp.text[:200]
+                    return jsonify({"error": f"MinerU 上傳準備失敗 ({step1_resp.status_code}): {err}"}), 500
+
+                step1_data = step1_resp.json().get("data", {})
+                task_id = step1_data.get("task_id")
+                upload_url = step1_data.get("file_url")
+                if not task_id or not upload_url:
+                    return jsonify({"error": "MinerU 未返回上傳地址"}), 500
+
+                # Step 2: PUT file to signed URL
+                with open(fpath, "rb") as f:
+                    put_resp = req.put(upload_url, data=f, timeout=120)
+                if put_resp.status_code not in (200, 201):
+                    return jsonify({"error": f"MinerU 文件上傳失敗 ({put_resp.status_code})"}), 500
+
+                # Step 3: Poll for result
+                for _ in range(30):  # max ~60s
+                    time.sleep(2)
+                    poll_resp = req.get(
+                        f"{agent_base}/parse/{task_id}",
+                        timeout=30,
+                    )
+                    if poll_resp.status_code != 200:
+                        continue
+                    poll_data = poll_resp.json().get("data", {})
+                    state = poll_data.get("state", "")
+                    if state == "done":
+                        # Get markdown content (may be inline or CDN URL)
+                        md = poll_data.get("md_content", "")
+                        if not md:
+                            md = poll_data.get("markdown", poll_data.get("content", ""))
+                        if not md:
+                            md_url = poll_data.get("markdown_url", "")
+                            if md_url:
+                                md_resp = req.get(md_url, timeout=30)
+                                if md_resp.status_code == 200:
+                                    md = md_resp.text
+                        if not md:
+                            for url_key in ("full_zip_url", "result_url", "cdn_url", "md_url"):
+                                url_val = poll_data.get(url_key, "")
+                                if not url_val:
+                                    continue
+                                md_resp = req.get(url_val, timeout=30)
+                                if md_resp.status_code == 200:
+                                    md = md_resp.text
+                                    break
+                        if md:
+                            all_markdown.append(md)
+                        break
+                    elif state == "failed":
+                        err_msg = poll_data.get("err_msg", "未知錯誤")
+                        return jsonify({"error": f"MinerU 解析失敗: {err_msg}"}), 500
+                    # pending/running/converting — keep polling
+                else:
+                    return jsonify({"error": "MinerU 解析超時，請稍後重試"}), 500
+        else:
+            # ── Local MinerU API ──────────────────────────────────────
+            if base_url.endswith("/file_parse"):
+                mineru_parse_url = base_url
+            else:
+                mineru_parse_url = base_url + "/file_parse"
+
+            for fname in image_filenames:
+                fpath = os.path.join(Config.UPLOAD_FOLDER, fname)
+                if not os.path.exists(fpath):
+                    continue
+
+                with open(fpath, "rb") as f:
+                    files = {"files": (fname, f)}
+                    resp = req.post(
+                        mineru_parse_url,
+                        headers=mineru_headers,
+                        files=files,
+                        data={"return_md": "true"},
+                        timeout=120,
+                    )
+
+                if resp.status_code != 200:
+                    try:
+                        err_data = resp.json()
+                        err = err_data.get("error", err_data.get("msg", resp.text[:200]))
+                    except Exception:
+                        err = resp.text[:200]
+                    return jsonify({"error": f"MinerU 解析失敗 ({resp.status_code}): {err}"}), 500
+
+                result = resp.json()
+                md = ""
+                if isinstance(result, dict):
+                    md = result.get("md", result.get("markdown", result.get("text", "")))
+                    if not md and "results" in result:
+                        for r in (result["results"] if isinstance(result["results"], list) else [result["results"]]):
+                            if isinstance(r, dict):
+                                md += r.get("md", r.get("markdown", ""))
+                elif isinstance(result, str):
+                    md = result
+
+                if md:
+                    all_markdown.append(md)
+
+        if not all_markdown:
+            return jsonify({"error": "MinerU 未返回有效內容，請檢查文件是否為有效的 PDF/圖片"}), 500
+
+        markdown_content = "\n\n---\n\n".join(all_markdown)
+
+        # Step 2: Extract structured JSON with LLM (use text generation model, not vision)
+        gen_config = LLMSettings.query.first()
+        if not gen_config or not gen_config.api_key:
+            return jsonify({"error": "請先在設置中配置出題模型的 API Key"}), 400
+
+        llm = LLMService(
+            gen_config.api_url,
+            gen_config.api_key,
+            gen_config.model_name,
+        )
+        result, error_msg, llm_raw = None, "", ""
+        for item in llm.parse_question_from_markdown(markdown_content, lang=lang, custom_system_prompt=_get_effective_prompt("markdown_system", lang)):
+            if isinstance(item, tuple):
+                result, error_msg, llm_raw = item
+
+        if not result:
+            return jsonify({"error": error_msg or "LLM 提取題目失敗"}), 500
+
+        # result is {"questions": [q1, q2, ...]}
+        questions = result.get("questions", [])
+
+        saved_questions = []
+        for q_data in questions:
+            uq = UserQuestion(
+                student_id=student_id,
+                raw_ai_json=json.dumps(q_data, ensure_ascii=False),
+                knowledge_code=q_data.get("knowledge_code", "A-01"),
+                exam_year=q_data.get("exam_year", ""),
+                question_number=q_data.get("question_number", ""),
+                image_filenames="[]",
+                is_parsed=True,
+                is_approved=False,
+            )
+            db.session.add(uq)
+            db.session.flush()
+            saved_questions.append({
+                "id": str(uq.id),
+                "parsed_data": q_data,
+                "image_filenames": [],
+            })
+
+        db.session.commit()
+
+        # Save to cache
+        cache_items = []
+        for sq in saved_questions:
+            cache_items.append({
+                "parsed_data": sq["parsed_data"],
+                "image_filenames": sq["image_filenames"],
+            })
+        _save_cache(file_hash, "mineru", markdown_content, llm_raw or "", cache_items)
+
+        return jsonify({
+            "questions": saved_questions,
+            "cached": False,
+            "mineru_markdown": markdown_content[:2000],
+            "llm_raw_response": llm_raw or "",
+        })
+    except Exception as e:
+        db.session.rollback()
+        print(f"[upload_question_mineru] Error: {type(e).__name__}: {e}")
+        return jsonify({"error": f"伺服器錯誤: {type(e).__name__}: {str(e)[:200]}"}), 500
+
+
+@app.route("/api/questions/upload-mineru-stream", methods=["POST"])
+@require_teacher
+def upload_question_mineru_stream():
+    """SSE streaming version of MinerU parse — sends progress events."""
+    try:
+        data = request.json
+        if not data:
+            return jsonify({"error": "請求格式錯誤"}), 400
+
+        image_filenames = data.get("image_filenames", [])
+        student_id = g.user.id
+        lang = data.get("lang", "zh-HK")
+        convert_only = data.get("convert_only", False)
+
+        if not image_filenames:
+            return jsonify({"error": "沒有文件"}), 400
+
+        # Check parse cache
+        file_hash = _compute_file_hash(image_filenames)
+        cached = _check_cache(file_hash, "mineru")
+
+        if cached:
+            # Cache hit — return cached results via SSE
+            def generate_cached():
+                ctx = app.app_context()
+                ctx.push()
+                try:
+                    yield _sse_event("progress", "已找到緩存，跳過解析")
+                    if cached["mineru_markdown"]:
+                        yield _sse_event("raw_output", json.dumps({
+                            "type": "mineru_md", "content": cached["mineru_markdown"],
+                        }, ensure_ascii=False))
+                    # If convert_only, return markdown only
+                    if convert_only:
+                        yield _sse_event("done", json.dumps({
+                            "markdown": cached["mineru_markdown"],
+                            "cached": True,
+                        }, ensure_ascii=False))
+                        return
+                    if cached["llm_raw_response"]:
+                        yield _sse_event("raw_output", json.dumps({
+                            "type": "llm_response", "content": cached["llm_raw_response"],
+                        }, ensure_ascii=False))
+
+                    # Create UserQuestion entries from cached data
+                    saved_questions = []
+                    for item in cached["questions"]:
+                        q_data = item.get("parsed_data", item)
+                        final_filenames = item.get("image_filenames", [])
+                        uq = UserQuestion(
+                            student_id=student_id,
+                            raw_ai_json=json.dumps(q_data, ensure_ascii=False),
+                            knowledge_code=q_data.get("knowledge_code", "A-01"),
+                            exam_year=q_data.get("exam_year", ""),
+                            question_number=q_data.get("question_number", ""),
+                            image_filenames="[]",
+                            is_parsed=True,
+                            is_approved=False,
+                        )
+                        db.session.add(uq)
+                        db.session.flush()
+                        saved_questions.append({
+                            "id": str(uq.id),
+                            "parsed_data": q_data,
+                            "image_filenames": [],
+                        })
+                    db.session.commit()
+
+                    final_data = json.dumps({
+                        "questions": saved_questions,
+                        "cached": True,
+                    }, ensure_ascii=False)
+                    yield _sse_event("done", final_data)
+                except Exception as e:
+                    db.session.rollback()
+                    yield _sse_event("error", f"伺服器錯誤: {type(e).__name__}: {str(e)[:200]}")
+                finally:
+                    ctx.pop()
+
+            return Response(generate_cached(), mimetype="text/event-stream", headers={
+                "Cache-Control": "no-cache",
+                "X-Accel-Buffering": "no",
+                "Connection": "keep-alive",
+            })
+
+        mineru_config = MinerUSettings.query.first()
+        if not mineru_config or not mineru_config.api_url:
+            return jsonify({"error": "請先在設置中配置 MinerU API 地址"}), 400
+
+        import requests as req
+
+        def generate():
+            ctx = app.app_context()
+            ctx.push()
+            try:
+                yield _sse_event("progress", "正在連接 MinerU 服務...")
+
+                all_markdown = []
+                base_url = mineru_config.api_url.rstrip("/")
+                api_key = mineru_config.api_key
+
+                # Determine API type and try in order: Precise → Agent → Local
+                is_online = "mineru.net" in base_url
+                is_precise_api = "/v4/" in base_url
+                precise_failed = False
+
+                # ── Attempt 1: Precise API (batch upload with token) ──
+                if is_precise_api:
+                    v4_base = base_url.split("/extract")[0] if "/extract" in base_url else base_url.rstrip("/task")
+                    yield _sse_event("progress", "正在使用 Precise API 上傳...")
+
+                    auth_headers = {"Content-Type": "application/json"}
+                    if api_key:
+                        auth_headers["Authorization"] = f"Bearer {api_key}"
+
+                    total = len(image_filenames)
+                    files_payload = [{"name": fname, "data_id": fname} for fname in image_filenames if os.path.exists(os.path.join(Config.UPLOAD_FOLDER, fname))]
+                    if files_payload:
+                        yield _sse_event("progress", f"正在創建上傳任務（{len(files_payload)} 個文件）...")
+                        batch_resp = req.post(
+                            f"{v4_base.rstrip('/task')}/file-urls/batch",
+                            headers=auth_headers,
+                            json={"files": files_payload, "model_version": "vlm"},
+                            timeout=30,
+                        )
+
+                        if batch_resp.status_code == 200:
+                            batch_data = batch_resp.json().get("data", {})
+                            print(f"[mineru-debug] Precise batch: {json.dumps(batch_data, ensure_ascii=False)[:500]}")
+
+                            batch_task_id = batch_data.get("task_id", "")
+                            records = batch_data.get("records", []) or batch_data.get("files", []) or batch_data.get("upload_urls", [])
+                            if records and not isinstance(records[0], dict):
+                                records = [{"name": image_filenames[i] if i < len(image_filenames) else f"file_{i}", "upload_urls": [records[i]]} for i in range(min(len(records), len(image_filenames)))]
+                            if not records:
+                                url = batch_data.get("upload_url", batch_data.get("file_url", ""))
+                                if url:
+                                    records = [{"name": image_filenames[0], "upload_urls": [url]}]
+
+                            if records:
+                                for i, rec in enumerate(records):
+                                    fname = rec.get("name", "")
+                                    urls = rec.get("upload_urls", [])
+                                    if not urls:
+                                        continue
+                                    fpath = os.path.join(Config.UPLOAD_FOLDER, fname)
+                                    if not os.path.exists(fpath):
+                                        continue
+                                    yield _sse_event("progress", f"正在上傳文件 {i+1}/{total}...")
+                                    with open(fpath, "rb") as f:
+                                        put_resp = req.put(urls[0], data=f, timeout=120)
+                                    if put_resp.status_code not in (200, 201):
+                                        yield _sse_event("error", f"文件 {fname} 上傳失敗 ({put_resp.status_code})")
+                                        return
+
+                                yield _sse_event("progress", "文件上傳完成，等待解析（最多 5 分鐘）...")
+                                for attempt in range(150):
+                                    time.sleep(2)
+                                    poll_resp = req.get(f"{v4_base.rstrip('/task')}/extract-results/batch/{batch_task_id}", headers=auth_headers, timeout=30)
+                                    if poll_resp.status_code != 200:
+                                        continue
+                                    pd = poll_resp.json().get("data", poll_resp.json())
+                                    state = pd.get("state", "")
+                                    if state == "done":
+                                        for r in (pd.get("records", []) or []):
+                                            rd = r.get("result", r)
+                                            if isinstance(rd, dict):
+                                                md = rd.get("md", rd.get("markdown", rd.get("md_content", "")))
+                                                if md: all_markdown.append(md)
+                                        yield _sse_event("progress", "解析完成")
+                                        break
+                                    elif state == "failed":
+                                        yield _sse_event("error", "MinerU 解析失敗")
+                                        return
+                                    elif attempt % 10 == 0:
+                                        yield _sse_event("progress", f"解析中... ({(attempt+1)*2}s)")
+                                else:
+                                    yield _sse_event("progress", "Precise API 超時，切換到 Agent API...")
+                                    precise_failed = True
+                            else:
+                                yield _sse_event("progress", "Precise API 未返回上傳記錄，切換到 Agent API...")
+                                precise_failed = True
+                        else:
+                            yield _sse_event("progress", f"Precise API 不可用（{batch_resp.status_code}），切換到 Agent API...")
+                            precise_failed = True
+                    else:
+                        precise_failed = True
+
+                # ── Attempt 2: fall through to Agent or Local ──
+                if all_markdown:
+                    pass  # Precise succeeded, skip to LLM extraction
+                elif is_online:
+                    # ── Agent API (no token needed, IP-based) ──────────
+                    agent_base = "https://mineru.net/api/v1/agent"
+                    total = len(image_filenames)
+
+                    for idx, fname in enumerate(image_filenames):
+                        fpath = os.path.join(Config.UPLOAD_FOLDER, fname)
+                        if not os.path.exists(fpath):
+                            continue
+
+                        label = f"文件 {idx+1}/{total}" if total > 1 else "文件"
+                        yield _sse_event("progress", f"[{label}] 正在上傳...")
+
+                        # Step 1: Get signed upload URL
+                        step1_resp = req.post(
+                            f"{agent_base}/parse/file",
+                            headers={"Content-Type": "application/json"},
+                            json={"file_name": fname, "language": "ch"},
+                            timeout=30,
+                        )
+                        if step1_resp.status_code != 200:
+                            try:
+                                err = step1_resp.json().get("msg", step1_resp.text[:200])
+                            except Exception:
+                                err = step1_resp.text[:200]
+                            yield _sse_event("error", f"上傳準備失敗 ({step1_resp.status_code}): {err}")
+                            return
+
+                        step1_data = step1_resp.json().get("data", {})
+                        task_id = step1_data.get("task_id")
+                        upload_url = step1_data.get("file_url")
+                        if not task_id or not upload_url:
+                            yield _sse_event("error", "MinerU 未返回上傳地址")
+                            return
+
+                        # Step 2: PUT file
+                        yield _sse_event("progress", f"[{label}] 正在上傳文件到 MinerU...")
+                        with open(fpath, "rb") as f:
+                            put_resp = req.put(upload_url, data=f, timeout=120)
+                        if put_resp.status_code not in (200, 201):
+                            yield _sse_event("error", f"文件上傳失敗 ({put_resp.status_code})")
+                            return
+
+                        # Step 3: Poll for result
+                        yield _sse_event("progress", f"[{label}] 正在解析中（最多 3 分鐘）...")
+                        for attempt in range(90):
+                            time.sleep(2)
+                            poll_resp = req.get(f"{agent_base}/parse/{task_id}", timeout=30)
+                            if poll_resp.status_code != 200:
+                                continue
+                            poll_data = poll_resp.json().get("data", {})
+                            state = poll_data.get("state", "")
+                            if state == "done":
+                                md = poll_data.get("md_content", "")
+                                if not md:
+                                    md = poll_data.get("markdown", poll_data.get("content", ""))
+                                if not md:
+                                    # Agent API returns markdown_url (CDN link)
+                                    md_url = poll_data.get("markdown_url", "")
+                                    if md_url:
+                                        md_resp = req.get(md_url, timeout=30)
+                                        if md_resp.status_code == 200:
+                                            md = md_resp.text
+                                if not md:
+                                    for url_key in ("full_zip_url", "result_url", "cdn_url", "md_url"):
+                                        url_val = poll_data.get(url_key, "")
+                                        if not url_val:
+                                            continue
+                                        md_resp = req.get(url_val, timeout=30)
+                                        if md_resp.status_code == 200:
+                                            md = md_resp.text
+                                            break
+                                if md:
+                                    all_markdown.append(md)
+                                yield _sse_event("progress", f"[{label}] 解析完成")
+                                break
+                            elif state == "failed":
+                                err_msg = poll_data.get("err_msg", "未知錯誤")
+                                yield _sse_event("error", f"MinerU 解析失敗: {err_msg}")
+                                return
+                            else:
+                                elapsed = (attempt + 1) * 2
+                                yield _sse_event("progress", f"[{label}] 解析中... ({elapsed}s)")
+                        else:
+                            yield _sse_event("error", "MinerU 解析超時（超過 3 分鐘）")
+                            return
+                else:
+                    # Local API
+                    yield _sse_event("progress", "正在使用本地 MinerU 解析...")
+                    mineru_headers = {}
+                    if mineru_config.api_key:
+                        mineru_headers["Authorization"] = f"Bearer {mineru_config.api_key}"
+                    parse_url = base_url if base_url.endswith("/file_parse") else base_url + "/file_parse"
+                    for fname in image_filenames:
+                        fpath = os.path.join(Config.UPLOAD_FOLDER, fname)
+                        if not os.path.exists(fpath):
+                            continue
+                        with open(fpath, "rb") as f:
+                            resp = req.post(parse_url, headers=mineru_headers, files={"files": (fname, f)}, data={"return_md": "true"}, timeout=120)
+                        if resp.status_code != 200:
+                            try:
+                                err = resp.json().get("error", resp.text[:200])
+                            except Exception:
+                                err = resp.text[:200]
+                            yield _sse_event("error", f"MinerU 解析失敗 ({resp.status_code}): {err}")
+                            return
+                        result = resp.json()
+                        md = ""
+                        if isinstance(result, dict):
+                            md = result.get("md", result.get("markdown", result.get("text", "")))
+                            if not md and "results" in result:
+                                for r in (result["results"] if isinstance(result["results"], list) else [result["results"]]):
+                                    if isinstance(r, dict):
+                                        md += r.get("md", r.get("markdown", ""))
+                        elif isinstance(result, str):
+                            md = result
+                        if md:
+                            all_markdown.append(md)
+
+                if not all_markdown:
+                    yield _sse_event("error", "MinerU 未返回有效內容")
+                    return
+
+                markdown_content = "\n\n---\n\n".join(all_markdown)
+
+                # Send raw MinerU markdown to frontend
+                yield _sse_event("raw_output", json.dumps({
+                    "type": "mineru_md", "content": markdown_content,
+                }, ensure_ascii=False))
+
+                # If convert_only, stop here and return markdown
+                if convert_only:
+                    yield _sse_event("done", json.dumps({
+                        "markdown": markdown_content,
+                        "cached": False,
+                    }, ensure_ascii=False))
+                    return
+
+                # Step 2: LLM extraction (use text generation model)
+                yield _sse_event("progress", "正在用 AI 提取題目結構...")
+                gen_config = LLMSettings.query.first()
+                if not gen_config or not gen_config.api_key:
+                    yield _sse_event("error", "請先在設置中配置出題模型的 API Key")
+                    return
+
+                llm = LLMService(gen_config.api_url, gen_config.api_key, gen_config.model_name)
+                parse_gen = llm.parse_question_from_markdown(markdown_content, lang=lang, custom_system_prompt=_get_effective_prompt("markdown_system", lang))
+                result, error_msg, llm_raw = None, "", ""
+                for chunk_result in parse_gen:
+                    if isinstance(chunk_result, str):
+                        # Progress message — forward as SSE event
+                        yield _sse_event("progress", chunk_result)
+                    else:
+                        # Final result tuple
+                        result, error_msg, llm_raw = chunk_result
+
+                if not result:
+                    yield _sse_event("error", error_msg or "LLM 提取題目失敗")
+                    return
+
+                # Send raw LLM response to frontend
+                if llm_raw:
+                    yield _sse_event("raw_output", json.dumps({
+                        "type": "llm_response", "content": llm_raw,
+                    }, ensure_ascii=False))
+
+                # result is {"questions": [q1, q2, ...]}
+                questions = result.get("questions", [])
+                yield _sse_event("progress", f"已提取 {len(questions)} 道題目")
+
+                # Save each question (no auto figure extraction — user can add images manually)
+                saved_questions = []
+                for q_data in questions:
+                    uq = UserQuestion(
+                        student_id=student_id,
+                        raw_ai_json=json.dumps(q_data, ensure_ascii=False),
+                        knowledge_code=q_data.get("knowledge_code", "A-01"),
+                        exam_year=q_data.get("exam_year", ""),
+                        question_number=q_data.get("question_number", ""),
+                        image_filenames="[]",
+                        is_parsed=True,
+                        is_approved=False,
+                    )
+                    db.session.add(uq)
+                    db.session.flush()
+                    saved_questions.append({
+                        "id": str(uq.id),
+                        "parsed_data": q_data,
+                        "image_filenames": [],
+                    })
+
+                db.session.commit()
+
+                # Save to cache
+                cache_items = []
+                for sq in saved_questions:
+                    cache_items.append({
+                        "parsed_data": sq["parsed_data"],
+                        "image_filenames": sq["image_filenames"],
+                    })
+                _save_cache(file_hash, "mineru", markdown_content, llm_raw or "", cache_items)
+
+                final_data = json.dumps({
+                    "questions": saved_questions,
+                    "mineru_markdown": markdown_content[:2000],
+                    "cached": False,
+                }, ensure_ascii=False)
+                yield _sse_event("done", final_data)
+
+            except Exception as e:
+                db.session.rollback()
+                yield _sse_event("error", f"伺服器錯誤: {type(e).__name__}: {str(e)[:200]}")
+            finally:
+                ctx.pop()
+
+        return Response(generate(), mimetype="text/event-stream", headers={
+            "Cache-Control": "no-cache",
+            "X-Accel-Buffering": "no",
+            "Connection": "keep-alive",
+        })
+    except Exception as e:
+        return jsonify({"error": f"伺服器錯誤: {type(e).__name__}: {str(e)[:200]}"}), 500
+
+
+def _check_missing_images(qdata, image_filenames_json):
+    """Check if question text references images but none are attached."""
+    import re
+    q_text = qdata.get("question", "")
+    solution = qdata.get("solution", "")
+    combined = q_text + " " + solution
+
+    # Patterns that indicate image references (Chinese + English)
+    img_patterns = [
+        r'如圖', r'見圖', r'看圖', r'看以下', r'圖中', r'圖示',
+        r'參看附圖', r'附圖', r'圖形顯示', r'下列圖',
+        r'as\s+shown\s+in', r'refer\s+to\s+(?:the\s+)?(?:figure|diagram|graph)',
+        r'in\s+the\s+(?:figure|diagram|graph|table)',
+        r'see\s+(?:the\s+)?(?:figure|diagram|graph)',
+        r'<!--\s*image\s*-->',
+        r'!\[',
+    ]
+
+    has_ref = any(re.search(p, combined, re.IGNORECASE) for p in img_patterns)
+    if not has_ref:
+        return None
+
+    # Check if images are actually attached
+    try:
+        imgs = json.loads(image_filenames_json) if image_filenames_json else []
+    except (json.JSONDecodeError, TypeError):
+        imgs = []
+
+    if imgs:
+        return None  # Images are attached, no issue
+
+    return "題目文字中引用了圖片（如「如圖」），但未附加任何圖片。請上傳相關圖片或移除圖片引用。"
+
+
+def _sse_event(event_type, data):
+    """Format a Server-Sent Event."""
+    return f"event: {event_type}\ndata: {data}\n\n"
+
+
+def _compute_file_hash(filenames: list[str]) -> str:
+    """Compute SHA256 hash of all file contents combined, mixed with cache version."""
+    h = hashlib.sha256()
+    h.update(f"v{PARSE_CACHE_VERSION}".encode())
+    for fname in sorted(filenames):
+        fpath = os.path.join(Config.UPLOAD_FOLDER, fname)
+        if os.path.exists(fpath):
+            with open(fpath, "rb") as f:
+                for chunk in iter(lambda: f.read(8192), b""):
+                    h.update(chunk)
+    return h.hexdigest()
+
+
+def _check_cache(file_hash: str, method: str):
+    """Check parse cache. Returns dict with cached data or None."""
+    cached = ParseCache.query.filter_by(file_hash=file_hash, parse_method=method).first()
+    if not cached:
+        return None
+    return {
+        "questions": json.loads(cached.parsed_questions),
+        "mineru_markdown": cached.mineru_markdown or "",
+        "llm_raw_response": cached.llm_raw_response or "",
+    }
+
+
+def _save_cache(file_hash: str, method: str, mineru_md: str, llm_raw: str, questions: list):
+    """Save parse result to cache."""
+    entry = ParseCache(
+        file_hash=file_hash,
+        parse_method=method,
+        mineru_markdown=mineru_md,
+        llm_raw_response=llm_raw,
+        parsed_questions=json.dumps(questions, ensure_ascii=False),
+    )
+    db.session.add(entry)
+    db.session.commit()
+
+
+@app.route("/api/questions/extract-from-text", methods=["POST"])
+@require_teacher
+def extract_from_text():
+    """SSE streaming: extract questions from raw text using LLM."""
+    try:
+        data = request.json
+        if not data or not data.get("text", "").strip():
+            return jsonify({"error": "沒有文本內容"}), 400
+
+        text = data["text"]
+        student_id = g.user.id
+        lang = data.get("lang", "zh-HK")
+
+        def generate():
+            ctx = app.app_context()
+            ctx.push()
+            try:
+                gen_config = LLMSettings.query.first()
+                if not gen_config or not gen_config.api_key:
+                    yield _sse_event("error", "請先在設置中配置出題模型的 API Key")
+                    return
+
+                yield _sse_event("progress", "正在用 AI 提取題目結構...")
+                llm = LLMService(gen_config.api_url, gen_config.api_key, gen_config.model_name)
+                parse_gen = llm.parse_question_from_markdown(text, lang=lang, custom_system_prompt=_get_effective_prompt("markdown_system", lang))
+                result, error_msg, llm_raw = None, "", ""
+                for chunk_result in parse_gen:
+                    if isinstance(chunk_result, str):
+                        yield _sse_event("progress", chunk_result)
+                    else:
+                        result, error_msg, llm_raw = chunk_result
+
+                if not result:
+                    yield _sse_event("error", error_msg or "LLM 提取題目失敗")
+                    return
+
+                if llm_raw:
+                    yield _sse_event("raw_output", json.dumps({
+                        "type": "llm_response", "content": llm_raw,
+                    }, ensure_ascii=False))
+
+                questions = result.get("questions", [])
+                yield _sse_event("progress", f"已提取 {len(questions)} 道題目")
+
+                saved_questions = []
+                for q_data in questions:
+                    uq = UserQuestion(
+                        student_id=student_id,
+                        raw_ai_json=json.dumps(q_data, ensure_ascii=False),
+                        knowledge_code=q_data.get("knowledge_code", "A-01"),
+                        exam_year=q_data.get("exam_year", ""),
+                        question_number=q_data.get("question_number", ""),
+                        image_filenames="[]",
+                        is_parsed=True,
+                        is_approved=False,
+                    )
+                    db.session.add(uq)
+                    db.session.flush()
+                    saved_questions.append({
+                        "id": str(uq.id),
+                        "parsed_data": q_data,
+                        "image_filenames": [],
+                    })
+
+                db.session.commit()
+
+                final_data = json.dumps({
+                    "questions": saved_questions,
+                    "cached": False,
+                }, ensure_ascii=False)
+                yield _sse_event("done", final_data)
+
+            except Exception as e:
+                db.session.rollback()
+                yield _sse_event("error", f"伺服器錯誤: {type(e).__name__}: {str(e)[:200]}")
+            finally:
+                ctx.pop()
+
+        return Response(generate(), mimetype="text/event-stream", headers={
+            "Cache-Control": "no-cache",
+            "X-Accel-Buffering": "no",
+            "Connection": "keep-alive",
+        })
+    except Exception as e:
+        return jsonify({"error": f"伺服器錯誤: {type(e).__name__}: {str(e)[:200]}"}), 500
+
+
+@app.route("/api/parse-cache", methods=["GET"])
+@require_teacher
+def list_parse_cache():
+    """List all parse cache entries."""
+    entries = ParseCache.query.order_by(ParseCache.created_at.desc()).all()
+    return jsonify([{
+        "id": e.id,
+        "file_hash": e.file_hash[:16] + "...",
+        "parse_method": e.parse_method,
+        "has_mineru_md": bool(e.mineru_markdown),
+        "has_llm_raw": bool(e.llm_raw_response),
+        "questions_count": len(json.loads(e.parsed_questions)) if e.parsed_questions else 0,
+        "created_at": e.created_at.isoformat() if e.created_at else None,
+    } for e in entries])
+
+
+@app.route("/api/parse-cache/<int:cache_id>", methods=["DELETE"])
+@require_teacher
+def delete_parse_cache(cache_id):
+    """Delete a single parse cache entry."""
+    entry = ParseCache.query.get(cache_id)
+    if not entry:
+        return jsonify({"error": "緩存記錄不存在"}), 404
+    db.session.delete(entry)
+    db.session.commit()
+    return jsonify({"ok": True})
+
+
+@app.route("/api/parse-cache", methods=["DELETE"])
+@require_teacher
+def clear_parse_cache():
+    """Delete all parse cache entries."""
+    count = ParseCache.query.delete()
+    db.session.commit()
+    return jsonify({"ok": True, "deleted": count})
+
+
+@app.route("/api/questions/upload-md", methods=["POST"])
+@require_teacher
+def upload_question_md():
+    """Parse a Markdown file directly with the text generation LLM.
+
+    Expects JSON: { image_filenames: [...], student_id, lang }
+    The first .md file content is sent to the LLM for structured extraction.
+    """
+    try:
+        data = request.json
+        if not data:
+            return jsonify({"error": "請求格式錯誤"}), 400
+
+        image_filenames = data.get("image_filenames", [])
+        student_id = g.user.id
+        lang = data.get("lang", "zh-HK")
+
+        if not image_filenames:
+            return jsonify({"error": "沒有文件"}), 400
+
+        # Check parse cache
+        file_hash = _compute_file_hash(image_filenames)
+        cached = _check_cache(file_hash, "md")
+
+        if cached:
+            print(f"[upload_question_md] Cache hit for hash={file_hash[:12]}...")
+            saved_questions = []
+            for item in cached["questions"]:
+                q_data = item.get("parsed_data", item)
+                final_filenames = item.get("image_filenames", [])
+                uq = UserQuestion(
+                    student_id=student_id,
+                    raw_ai_json=json.dumps(q_data, ensure_ascii=False),
+                    knowledge_code=q_data.get("knowledge_code", "A-01"),
+                    exam_year=q_data.get("exam_year", ""),
+                    question_number=q_data.get("question_number", ""),
+                    image_filenames="[]",
+                    is_parsed=True,
+                    is_approved=False,
+                )
+                db.session.add(uq)
+                db.session.flush()
+                saved_questions.append({
+                    "id": str(uq.id),
+                    "parsed_data": q_data,
+                    "image_filenames": [],
+                })
+            db.session.commit()
+            return jsonify({
+                "questions": saved_questions,
+                "cached": True,
+                "llm_raw_response": cached["llm_raw_response"],
+            })
+
+        # Read the first MD file content
+        md_content = ""
+        for fname in image_filenames:
+            if not fname.endswith(".md"):
+                continue
+            fpath = os.path.join(Config.UPLOAD_FOLDER, fname)
+            if not os.path.exists(fpath):
+                continue
+            with open(fpath, "r", encoding="utf-8") as f:
+                md_content += f.read() + "\n\n"
+
+        if not md_content:
+            return jsonify({"error": "沒有找到 MD 文件"}), 400
+
+        # Use text generation LLM
+        gen_config = LLMSettings.query.first()
+        if not gen_config or not gen_config.api_key:
+            return jsonify({"error": "請先在設置中配置出題模型的 API Key"}), 400
+
+        llm = LLMService(gen_config.api_url, gen_config.api_key, gen_config.model_name)
+        result, error_msg, llm_raw = None, "", ""
+        for item in llm.parse_question_from_markdown(md_content, lang=lang, custom_system_prompt=_get_effective_prompt("markdown_system", lang)):
+            if isinstance(item, tuple):
+                result, error_msg, llm_raw = item
+
+        if not result:
+            return jsonify({"error": error_msg or "AI 提取題目失敗"}), 500
+
+        # result is {"questions": [q1, q2, ...]}
+        questions = result.get("questions", [])
+        saved_questions = []
+
+        for q_data in questions:
+            uq = UserQuestion(
+                student_id=student_id,
+                raw_ai_json=json.dumps(q_data, ensure_ascii=False),
+                knowledge_code=q_data.get("knowledge_code", "A-01"),
+                exam_year=q_data.get("exam_year", ""),
+                question_number=q_data.get("question_number", ""),
+                image_filenames="[]",
+                is_parsed=True,
+                is_approved=False,
+            )
+            db.session.add(uq)
+            db.session.flush()
+            saved_questions.append({
+                "id": str(uq.id),
+                "parsed_data": q_data,
+                "image_filenames": [],
+            })
+
+        db.session.commit()
+
+        # Save to cache
+        cache_items = []
+        for sq in saved_questions:
+            cache_items.append({
+                "parsed_data": sq["parsed_data"],
+                "image_filenames": sq["image_filenames"],
+            })
+        _save_cache(file_hash, "md", "", llm_raw or "", cache_items)
+
+        return jsonify({
+            "questions": saved_questions,
+            "cached": False,
+            "llm_raw_response": llm_raw or "",
+        })
+    except Exception as e:
+        db.session.rollback()
+        return jsonify({"error": f"伺服器錯誤: {type(e).__name__}: {str(e)[:200]}"}), 500
+
+
+@app.route("/api/questions/upload-md-stream", methods=["POST"])
+@require_teacher
+def upload_question_md_stream():
+    """SSE streaming version of MD parse — sends progress events."""
+    try:
+        data = request.json
+        if not data:
+            return jsonify({"error": "請求格式錯誤"}), 400
+
+        image_filenames = data.get("image_filenames", [])
+        student_id = g.user.id
+        lang = data.get("lang", "zh-HK")
+
+        if not image_filenames:
+            return jsonify({"error": "沒有文件"}), 400
+
+        # Check parse cache
+        file_hash = _compute_file_hash(image_filenames)
+        cached = _check_cache(file_hash, "md")
+
+        if cached:
+            def generate_cached():
+                ctx = app.app_context()
+                ctx.push()
+                try:
+                    yield _sse_event("progress", "已找到緩存，跳過解析")
+                    if cached["llm_raw_response"]:
+                        yield _sse_event("raw_output", json.dumps({
+                            "type": "llm_response", "content": cached["llm_raw_response"],
+                        }, ensure_ascii=False))
+
+                    saved_questions = []
+                    for item in cached["questions"]:
+                        q_data = item.get("parsed_data", item)
+                        final_filenames = item.get("image_filenames", [])
+                        uq = UserQuestion(
+                            student_id=student_id,
+                            raw_ai_json=json.dumps(q_data, ensure_ascii=False),
+                            knowledge_code=q_data.get("knowledge_code", "A-01"),
+                            exam_year=q_data.get("exam_year", ""),
+                            question_number=q_data.get("question_number", ""),
+                            image_filenames="[]",
+                            is_parsed=True,
+                            is_approved=False,
+                        )
+                        db.session.add(uq)
+                        db.session.flush()
+                        saved_questions.append({
+                            "id": str(uq.id),
+                            "parsed_data": q_data,
+                            "image_filenames": [],
+                        })
+                    db.session.commit()
+
+                    final_data = json.dumps({
+                        "questions": saved_questions,
+                        "cached": True,
+                    }, ensure_ascii=False)
+                    yield _sse_event("done", final_data)
+                except Exception as e:
+                    db.session.rollback()
+                    yield _sse_event("error", f"伺服器錯誤: {type(e).__name__}: {str(e)[:200]}")
+                finally:
+                    ctx.pop()
+
+            return Response(generate_cached(), mimetype="text/event-stream", headers={
+                "Cache-Control": "no-cache",
+                "X-Accel-Buffering": "no",
+                "Connection": "keep-alive",
+            })
+
+        # Read MD file content
+        md_content = ""
+        for fname in image_filenames:
+            if not fname.endswith(".md"):
+                continue
+            fpath = os.path.join(Config.UPLOAD_FOLDER, fname)
+            if not os.path.exists(fpath):
+                continue
+            with open(fpath, "r", encoding="utf-8") as f:
+                md_content += f.read() + "\n\n"
+
+        if not md_content:
+            return jsonify({"error": "沒有找到 MD 文件"}), 400
+
+        def generate():
+            ctx = app.app_context()
+            ctx.push()
+            try:
+                yield _sse_event("progress", "正在用 AI 解析 MD 文件...")
+
+                gen_config = LLMSettings.query.first()
+                if not gen_config or not gen_config.api_key:
+                    yield _sse_event("error", "請先在設置中配置出題模型的 API Key")
+                    return
+
+                llm = LLMService(gen_config.api_url, gen_config.api_key, gen_config.model_name)
+                parse_gen = llm.parse_question_from_markdown(md_content, lang=lang, custom_system_prompt=_get_effective_prompt("markdown_system", lang))
+                result, error_msg, llm_raw = None, "", ""
+                for chunk_result in parse_gen:
+                    if isinstance(chunk_result, str):
+                        yield _sse_event("progress", chunk_result)
+                    else:
+                        result, error_msg, llm_raw = chunk_result
+
+                if not result:
+                    yield _sse_event("error", error_msg or "AI 提取題目失敗")
+                    return
+
+                if llm_raw:
+                    yield _sse_event("raw_output", json.dumps({
+                        "type": "llm_response", "content": llm_raw,
+                    }, ensure_ascii=False))
+
+                questions = result.get("questions", [])
+                yield _sse_event("progress", f"已提取 {len(questions)} 道題目")
+
+                saved_questions = []
+                for q_data in questions:
+                    uq = UserQuestion(
+                        student_id=student_id,
+                        raw_ai_json=json.dumps(q_data, ensure_ascii=False),
+                        knowledge_code=q_data.get("knowledge_code", "A-01"),
+                        exam_year=q_data.get("exam_year", ""),
+                        question_number=q_data.get("question_number", ""),
+                        image_filenames="[]",
+                        is_parsed=True,
+                        is_approved=False,
+                    )
+                    db.session.add(uq)
+                    db.session.flush()
+                    saved_questions.append({
+                        "id": str(uq.id),
+                        "parsed_data": q_data,
+                        "image_filenames": [],
+                    })
+                db.session.commit()
+
+                # Save to cache
+                cache_items = []
+                for sq in saved_questions:
+                    cache_items.append({
+                        "parsed_data": sq["parsed_data"],
+                        "image_filenames": sq["image_filenames"],
+                    })
+                _save_cache(file_hash, "md", "", llm_raw or "", cache_items)
+
+                final_data = json.dumps({
+                    "questions": saved_questions,
+                    "cached": False,
+                }, ensure_ascii=False)
+                yield _sse_event("done", final_data)
+
+            except Exception as e:
+                db.session.rollback()
+                yield _sse_event("error", f"伺服器錯誤: {type(e).__name__}: {str(e)[:200]}")
+            finally:
+                ctx.pop()
+
+        return Response(generate(), mimetype="text/event-stream", headers={
+            "Cache-Control": "no-cache",
+            "X-Accel-Buffering": "no",
+            "Connection": "keep-alive",
+        })
+
+    except Exception as e:
+        return jsonify({"error": f"伺服器錯誤: {type(e).__name__}: {str(e)[:200]}"}), 500
+
+
+@app.route("/api/user-questions", methods=["GET"])
+@require_teacher
+def list_user_questions():
+    """List user-uploaded questions with search, filter and pagination."""
+    student_id = g.user.id
+    knowledge_code = request.args.get("knowledge_code", "")
+    keyword = request.args.get("keyword", "")
+    exam_year = request.args.get("exam_year", "")
+    is_approved = request.args.get("is_approved", "")
+    question_type = request.args.get("question_type", "")
+    page = request.args.get("page", 1, type=int)
+    per_page = request.args.get("per_page", 20, type=int)
+
+    query = UserQuestion.query.filter_by(student_id=student_id)
+    if knowledge_code:
+        query = query.filter_by(knowledge_code=knowledge_code)
+    if exam_year:
+        query = query.filter_by(exam_year=exam_year)
+    if is_approved == "true":
+        query = query.filter_by(is_approved=True)
+    elif is_approved == "false":
+        query = query.filter_by(is_approved=False)
+    if question_type:
+        query = query.filter_by(question_type=question_type)
+    if keyword:
+        query = query.filter(UserQuestion.raw_ai_json.like(f"%{keyword}%"))
+
+    total = query.count()
+    questions = (
+        query.order_by(UserQuestion.created_at.desc())
+        .offset((page - 1) * per_page)
+        .limit(per_page)
+        .all()
+    )
+    result = []
+    for q in questions:
+        qdata = json.loads(q.raw_ai_json)
+        # four-level difficulty fallback
+        diff_lvl = getattr(q, 'difficulty_level', None) or qdata.get('difficulty_level') or qdata.get('difficulty') or 'moderate'
+        diff_lvl = _normalize_difficulty(diff_lvl)
+        diff_b = getattr(q, 'difficulty_b', None)
+        if diff_b is None or diff_b == 0:
+            diff_b = DIFFICULTY_TO_B.get(diff_lvl, 0.0)
+        result.append({
+            "id": str(q.id),
+            "question": qdata.get("question", ""),
+            "options": qdata.get("options", {}),
+            "correct_answer": qdata.get("correct_answer", ""),
+            "hkdse_trap": qdata.get("hkdse_trap", ""),
+            "solution": qdata.get("solution", ""),
+            "knowledge_code": q.knowledge_code,
+            "exam_year": q.exam_year or "",
+            "question_number": q.question_number or "",
+            "source_label": q.source_label or "",
+            "question_type": q.question_type or "AI題",
+            "difficulty_level": diff_lvl,
+            "difficulty_b": diff_b,
+            "image_filenames": json.loads(q.image_filenames) if q.image_filenames else [],
+            "is_parsed": q.is_parsed,
+            "is_approved": q.is_approved,
+            "times_wrong": q.times_wrong or 0,
+            "created_at": q.created_at.isoformat() if q.created_at else "",
+        })
+    return jsonify({"items": result, "total": total, "page": page, "per_page": per_page})
+
+
+@app.route("/api/user-questions", methods=["POST"])
+@require_teacher
+def create_user_question():
+    """Create a new question manually."""
+    try:
+        data = request.json
+        if not data:
+            return jsonify({"error": "請求格式錯誤"}), 400
+
+        qdata = {
+            "question": data.get("question", ""),
+            "options": data.get("options", {"A": "", "B": "", "C": "", "D": ""}),
+            "correct_answer": data.get("correct_answer", "A"),
+            "hkdse_trap": data.get("hkdse_trap", ""),
+            "solution": data.get("solution", ""),
+        }
+        # 四档难度处理
+        lvl_raw = data.get("difficulty_level") or data.get("difficulty") or qdata.get("difficulty") or "moderate"
+        lvl = _normalize_difficulty(lvl_raw)
+        b_val = DIFFICULTY_TO_B.get(lvl, 0.0)
+        # 允许直接传 b 值覆盖
+        if "difficulty_b" in data:
+            try:
+                b_val = float(data["difficulty_b"])
+            except Exception:
+                pass
+        # 同步回 qdata 供前端一致
+        qdata["difficulty_level"] = lvl
+        qdata["difficulty"] = lvl
+        uq = UserQuestion(
+            student_id=g.user.id,
+            raw_ai_json=json.dumps(qdata, ensure_ascii=False),
+            knowledge_code=data.get("knowledge_code", "A-01"),
+            exam_year=data.get("exam_year", ""),
+            question_number=data.get("question_number", ""),
+            source_label=data.get("source_label", ""),
+            question_type=data.get("question_type", "AI題"),
+            difficulty_level=lvl,
+            difficulty_b=b_val,
+            image_filenames=json.dumps(data.get("image_filenames", []), ensure_ascii=False),
+            is_parsed=True,
+            is_approved=False,
+        )
+        db.session.add(uq)
+        db.session.commit()
+        return jsonify({"id": str(uq.id), "message": "題目已創建"})
+    except Exception as e:
+        db.session.rollback()
+        return jsonify({"error": f"創建失敗: {type(e).__name__}: {str(e)[:200]}"}), 500
+
+
+@app.route("/api/user-questions/batch", methods=["POST"])
+@require_teacher
+def batch_user_questions():
+    """Batch operations: delete, approve, unapprove."""
+    try:
+        data = request.json
+        if not data or "action" not in data or "ids" not in data:
+            return jsonify({"error": "請求格式錯誤"}), 400
+
+        action = data["action"]
+        ids = data["ids"]
+        if not ids:
+            return jsonify({"error": "未選擇題目"}), 400
+
+        if action == "delete":
+            count = 0
+            for qid in ids:
+                uq = UserQuestion.query.filter_by(id=_parse_uuid(qid)).first()
+                if not uq:
+                    continue
+                if uq.image_filenames:
+                    for fname in json.loads(uq.image_filenames):
+                        fpath = os.path.join(Config.UPLOAD_FOLDER, fname)
+                        if os.path.exists(fpath):
+                            os.remove(fpath)
+                db.session.delete(uq)
+                count += 1
+            db.session.commit()
+            return jsonify({"message": f"已刪除 {count} 個題目", "count": count})
+
+        elif action in ("approve", "unapprove"):
+            val = action == "approve"
+            count = 0
+            for qid in ids:
+                uq = UserQuestion.query.filter_by(id=_parse_uuid(qid)).first()
+                if uq:
+                    uq.is_approved = val
+                    count += 1
+            db.session.commit()
+            label = "已審核" if val else "已取消審核"
+            return jsonify({"message": f"{label} {count} 個題目", "count": count})
+
+        elif action == "change_type":
+            new_type = data.get("question_type", "AI題")
+            if new_type not in ("真題", "模擬題", "AI題"):
+                return jsonify({"error": "無效的標籤類型"}), 400
+            count = 0
+            for qid in ids:
+                uq = UserQuestion.query.filter_by(id=_parse_uuid(qid)).first()
+                if uq:
+                    uq.question_type = new_type
+                    count += 1
+            db.session.commit()
+            return jsonify({"message": f"已修改 {count} 個題目標籤為 {new_type}", "count": count})
+
+        else:
+            return jsonify({"error": "無效的操作"}), 400
+
+    except Exception as e:
+        db.session.rollback()
+        return jsonify({"error": f"批量操作失敗: {type(e).__name__}: {str(e)[:200]}"}), 500
+
+
+@app.route("/api/questions/review", methods=["POST"])
+@require_teacher
+def review_question():
+    """Review a single question using LLM."""
+    try:
+        data = request.json
+        if not data or "question_id" not in data:
+            return jsonify({"error": "請求格式錯誤"}), 400
+
+        uq = UserQuestion.query.filter_by(id=_parse_uuid(data["question_id"])).first_or_404()
+        qdata = json.loads(uq.raw_ai_json)
+        qdata["knowledge_code"] = uq.knowledge_code
+
+        gen_config = LLMSettings.query.first()
+        if not gen_config or not gen_config.api_key:
+            return jsonify({"error": "請先在設置中配置出題模型的 API Key"}), 400
+
+        llm = LLMService(gen_config.api_url, gen_config.api_key, gen_config.model_name)
+        lang = request.args.get("lang", "zh-HK")
+        custom_review_prompt = _get_effective_prompt("review_system", lang)
+        result = llm.review_question(qdata, lang=lang, custom_system_prompt=custom_review_prompt)
+
+        if result is None:
+            return jsonify({"error": "AI 審查失敗，請稍後重試"}), 500
+
+        # Auto-save difficulty tagging (four-level 2:3:3:2) if returned
+        try:
+            raw_diff = result.get("difficulty", "")
+            norm = _normalize_difficulty(raw_diff)
+            b_val = DIFFICULTY_TO_B.get(norm, 0.0)
+            # update in-memory result to normalized value for frontend consistency
+            result["difficulty"] = norm
+            result["difficulty_b"] = b_val
+            # persist to DB for future recommendation
+            if norm and hasattr(uq, "difficulty_level"):
+                uq.difficulty_level = norm
+                uq.difficulty_b = b_val
+                db.session.commit()
+        except Exception:
+            pass
+
+        # Check for missing images
+        img_issue = _check_missing_images(qdata, uq.image_filenames)
+        if img_issue:
+            result.setdefault("issues", []).append(img_issue)
+
+        return jsonify(result)
+
+    except Exception as e:
+        return jsonify({"error": f"審查失敗: {type(e).__name__}: {str(e)[:200]}"}), 500
+
+
+@app.route("/api/user-questions/batch-review", methods=["POST"])
+@require_teacher
+def batch_review_questions():
+    """Batch review questions using LLM with SSE streaming."""
+    data = request.json
+    if not data or "ids" not in data:
+        return jsonify({"error": "請求格式錯誤"}), 400
+
+    ids = data["ids"]
+    if not ids:
+        return jsonify({"error": "未選擇題目"}), 400
+
+    def generate():
+        ctx = app.app_context()
+        ctx.push()
+        try:
+            gen_config = LLMSettings.query.first()
+            if not gen_config or not gen_config.api_key:
+                yield _sse_event("error", "請先在設置中配置出題模型的 API Key")
+                return
+
+            llm = LLMService(gen_config.api_url, gen_config.api_key, gen_config.model_name)
+            total = len(ids)
+
+            for i, qid in enumerate(ids):
+                yield _sse_event("progress", f"正在審查第 {i + 1}/{total} 題...")
+
+                uq = UserQuestion.query.filter_by(id=_parse_uuid(qid)).first()
+                if not uq:
+                    yield _sse_event("result", json.dumps({
+                        "id": qid, "error": "題目不存在"
+                    }, ensure_ascii=False))
+                    continue
+
+                qdata = json.loads(uq.raw_ai_json)
+                qdata["knowledge_code"] = uq.knowledge_code
+
+                # Use four-level review prompt
+                custom_review_prompt = _get_effective_prompt("review_system", "zh-HK")
+                result = llm.review_question(qdata, lang="zh-HK", custom_system_prompt=custom_review_prompt)
+
+                # Check for missing images
+                img_issue = _check_missing_images(qdata, uq.image_filenames)
+                if img_issue:
+                    if result is None:
+                        result = {"is_correct": True, "katex_errors": [], "difficulty": "moderate",
+                                  "quality_score": 5, "issues": [img_issue], "suggestions": [], "corrected": None}
+                    else:
+                        result.setdefault("issues", []).append(img_issue)
+                # Normalize and persist four-level difficulty
+                if result is not None:
+                    try:
+                        raw_diff = result.get("difficulty", "")
+                        norm = _normalize_difficulty(raw_diff)
+                        b_val = DIFFICULTY_TO_B.get(norm, 0.0)
+                        result["difficulty"] = norm
+                        result["difficulty_b"] = b_val
+                        # also handle legacy medium/hard mapping for缝合
+                        if hasattr(uq, "difficulty_level"):
+                            uq.difficulty_level = norm
+                            uq.difficulty_b = b_val
+                            db.session.commit()
+                    except Exception:
+                        pass
+                if result is None:
+                    yield _sse_event("result", json.dumps({
+                        "id": qid, "error": "AI 審查失敗"
+                    }, ensure_ascii=False))
+                else:
+                    result["id"] = qid
+                    result["question"] = qdata.get("question", "")
+                    yield _sse_event("result", json.dumps(result, ensure_ascii=False))
+
+            yield _sse_event("done", json.dumps({"message": f"已完成 {total} 題審查"}))
+
+        except Exception as e:
+            yield _sse_event("error", f"批量審查失敗: {type(e).__name__}: {str(e)[:200]}")
+
+    return Response(generate(), mimetype="text/event-stream",
+                    headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no",
+                             "Connection": "keep-alive"})
+
+
+@app.route("/api/user-questions/detect-duplicates", methods=["POST"])
+@require_teacher
+def detect_duplicates():
+    """SSE streaming: detect duplicate questions using LLM."""
+    try:
+        data = request.json or {}
+        knowledge_codes = data.get("knowledge_codes", [])
+
+        def generate():
+            ctx = app.app_context()
+            ctx.push()
+            try:
+                gen_config = LLMSettings.query.first()
+                if not gen_config or not gen_config.api_key:
+                    yield _sse_event("error", "請先在設置中配置出題模型的 API Key")
+                    return
+
+                # Query all user questions
+                query = UserQuestion.query.filter_by(student_id=g.user.id)
+                if knowledge_codes:
+                    query = query.filter(UserQuestion.knowledge_code.in_(knowledge_codes))
+                all_questions = query.all()
+
+                if len(all_questions) < 2:
+                    yield _sse_event("done", json.dumps(
+                        {"total_groups": 0, "total_duplicates": 0}, ensure_ascii=False))
+                    return
+
+                # Group by knowledge_code
+                groups = {}
+                for q in all_questions:
+                    kc = q.knowledge_code or "unknown"
+                    groups.setdefault(kc, []).append(q)
+
+                llm = LLMService(gen_config.api_url, gen_config.api_key, gen_config.model_name)
+                total_groups = 0
+                total_duplicates = 0
+                processed = 0
+                total_kc = len(groups)
+
+                for kc, questions in groups.items():
+                    processed += 1
+                    if len(questions) < 2:
+                        continue
+
+                    yield _sse_event("progress",
+                        f"正在分析知識點 {kc} ({processed}/{total_kc})...")
+
+                    # Build question dicts (only fields needed for comparison)
+                    BATCH_SIZE = 15
+                    q_dicts = []
+                    for q in questions:
+                        qdata = json.loads(q.raw_ai_json)
+                        q_dicts.append({
+                            "id": str(q.id),
+                            "question": qdata.get("question", ""),
+                            "options": qdata.get("options", {}),
+                            "correct_answer": qdata.get("correct_answer", ""),
+                        })
+
+                    # Process in batches with sliding window
+                    all_batch_groups = []
+                    if len(q_dicts) <= BATCH_SIZE:
+                        result = llm.detect_duplicates(q_dicts)
+                        if result:
+                            all_batch_groups.extend(result)
+                    else:
+                        step = 10
+                        for start in range(0, len(q_dicts), step):
+                            batch = q_dicts[start:start + BATCH_SIZE]
+                            if len(batch) < 2:
+                                continue
+                            result = llm.detect_duplicates(batch)
+                            if result:
+                                all_batch_groups.extend(result)
+
+                    # Merge groups that share question IDs
+                    merged = _merge_duplicate_groups(all_batch_groups)
+
+                    # Build question lookup for previews
+                    q_lookup = {str(q.id): q for q in questions}
+
+                    for group in merged:
+                        qids = group.get("question_ids", [])
+                        if len(qids) < 2:
+                            continue
+                        # Build preview for each question in the group
+                        preview_questions = []
+                        for qid in qids:
+                            q_obj = q_lookup.get(qid)
+                            if not q_obj:
+                                continue
+                            qdata = json.loads(q_obj.raw_ai_json)
+                            preview_questions.append({
+                                "id": qid,
+                                "question": qdata.get("question", "")[:200],
+                                "knowledge_code": q_obj.knowledge_code,
+                                "exam_year": q_obj.exam_year or "",
+                                "question_number": q_obj.question_number or "",
+                                "question_type": q_obj.question_type or "",
+                            })
+                        if len(preview_questions) >= 2:
+                            total_groups += 1
+                            total_duplicates += len(preview_questions) - 1
+                            yield _sse_event("group", json.dumps({
+                                "question_ids": [pq["id"] for pq in preview_questions],
+                                "reason": group.get("reason", ""),
+                                "questions": preview_questions,
+                            }, ensure_ascii=False))
+
+                yield _sse_event("done", json.dumps({
+                    "total_groups": total_groups,
+                    "total_duplicates": total_duplicates,
+                }, ensure_ascii=False))
+
+            except Exception as e:
+                yield _sse_event("error", f"重複檢測失敗: {type(e).__name__}: {str(e)[:200]}")
+            finally:
+                ctx.pop()
+
+        return Response(generate(), mimetype="text/event-stream",
+                        headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no",
+                                 "Connection": "keep-alive"})
+    except Exception as e:
+        return jsonify({"error": f"伺服器錯誤: {type(e).__name__}: {str(e)[:200]}"}), 500
+
+
+@app.route("/api/user-questions/check-topic-match", methods=["POST"])
+@require_teacher
+def check_topic_match():
+    """SSE streaming: check if questions match their tagged knowledge_code.
+
+    Accepts:
+        ids: list of specific question IDs (takes priority over filters)
+        knowledge_code, exam_year, is_approved, question_type, keyword: filters
+    """
+    data = request.json or {}
+    ids = data.get("ids", [])
+
+    def generate():
+        ctx = app.app_context()
+        ctx.push()
+        try:
+            gen_config = LLMSettings.query.first()
+            if not gen_config or not gen_config.api_key:
+                yield _sse_event("error", "請先在設置中配置出題模型的 API Key")
+                return
+
+            llm = LLMService(gen_config.api_url, gen_config.api_key, gen_config.model_name)
+            from knowledge_graph import KNOWLEDGE_GRAPH
+
+            # Load questions — by IDs or by filters
+            if ids:
+                questions = UserQuestion.query.filter(
+                    UserQuestion.id.in_([_parse_uuid(i) for i in ids])
+                ).all()
+            else:
+                query = UserQuestion.query.filter_by(student_id=g.user.id)
+                kc = data.get("knowledge_code", "")
+                if kc:
+                    query = query.filter_by(knowledge_code=kc)
+                ey = data.get("exam_year", "")
+                if ey:
+                    query = query.filter_by(exam_year=ey)
+                ia = data.get("is_approved", "")
+                if ia == "true":
+                    query = query.filter_by(is_approved=True)
+                elif ia == "false":
+                    query = query.filter_by(is_approved=False)
+                qt = data.get("question_type", "")
+                if qt:
+                    query = query.filter_by(question_type=qt)
+                kw = data.get("keyword", "")
+                if kw:
+                    query = query.filter(UserQuestion.raw_ai_json.like(f"%{kw}%"))
+                questions = query.all()
+
+            if not questions:
+                yield _sse_event("error", "未找到題目")
+                return
+
+            total = len(questions)
+            batch_size = 10
+            mismatch_count = 0
+
+            for batch_start in range(0, total, batch_size):
+                batch = questions[batch_start:batch_start + batch_size]
+                yield _sse_event("progress", f"正在檢測 {batch_start + 1}-{min(batch_start + batch_size, total)}/{total}...")
+
+                q_data = []
+                for uq in batch:
+                    qd = json.loads(uq.raw_ai_json)
+                    q_data.append({
+                        "id": str(uq.id),
+                        "question": qd.get("question", ""),
+                        "options": qd.get("options"),
+                        "correct_answer": qd.get("correct_answer", ""),
+                        "knowledge_code": uq.knowledge_code,
+                    })
+
+                results = llm.check_topic_match(q_data, KNOWLEDGE_GRAPH)
+
+                if results is None:
+                    yield _sse_event("progress", f"第 {batch_start + 1}-{min(batch_start + batch_size, total)} 題檢測失敗，跳過")
+                    continue
+
+                for r in results:
+                    if not r.get("match", True):
+                        mismatch_count += 1
+                    # Attach question text for frontend display
+                    for uq in batch:
+                        if str(uq.id) == r.get("id"):
+                            qd = json.loads(uq.raw_ai_json)
+                            r["question"] = qd.get("question", "")
+                            break
+                    yield _sse_event("result", json.dumps(r, ensure_ascii=False))
+
+            yield _sse_event("done", json.dumps({
+                "message": f"已檢測 {total} 題，發現 {mismatch_count} 題標籤不匹配",
+                "total": total,
+                "mismatch_count": mismatch_count,
+            }, ensure_ascii=False))
+
+        except Exception as e:
+            yield _sse_event("error", f"標籤匹配檢測失敗: {type(e).__name__}: {str(e)[:200]}")
+        finally:
+            ctx.pop()
+
+    try:
+        return Response(generate(), mimetype="text/event-stream",
+                        headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no",
+                                 "Connection": "keep-alive"})
+    except Exception as e:
+        return jsonify({"error": f"伺服器錯誤: {type(e).__name__}: {str(e)[:200]}"}), 500
+
+
+def _merge_duplicate_groups(groups):
+    """Merge duplicate groups that share question IDs using union-find."""
+    if not groups:
+        return []
+
+    # Collect all IDs and build union-find
+    id_to_group = {}
+    group_data = []
+
+    for g in groups:
+        qids = g.get("question_ids", [])
+        reason = g.get("reason", "")
+        idx = len(group_data)
+        group_data.append({"ids": set(qids), "reason": reason})
+        for qid in qids:
+            if qid in id_to_group:
+                # Merge: union the two groups
+                old_idx = id_to_group[qid]
+                if old_idx != idx:
+                    group_data[idx]["ids"] |= group_data[old_idx]["ids"]
+                    group_data[idx]["reason"] = group_data[idx]["reason"] or group_data[old_idx]["reason"]
+                    # Update all IDs pointing to old_idx
+                    for old_id in group_data[old_idx]["ids"]:
+                        id_to_group[old_id] = idx
+                    group_data[old_idx]["ids"] = set()
+            id_to_group[qid] = idx
+
+    # Collect non-empty merged groups
+    result = []
+    seen_roots = set()
+    for qid, root in id_to_group.items():
+        if root not in seen_roots and group_data[root]["ids"]:
+            seen_roots.add(root)
+            result.append({
+                "question_ids": list(group_data[root]["ids"]),
+                "reason": group_data[root]["reason"],
+            })
+    return result
+
+
+@app.route("/api/user-questions/<question_id>/apply-fix", methods=["POST"])
+@require_teacher
+def apply_question_fix(question_id):
+    """Apply LLM-suggested corrections to a question."""
+    try:
+        uq_id = _parse_uuid(question_id)
+        uq = UserQuestion.query.filter_by(id=uq_id).first_or_404()
+        data = request.json
+        if not data or "corrected" not in data:
+            return jsonify({"error": "請求格式錯誤"}), 400
+
+        corrected = data["corrected"]
+        qdata = json.loads(uq.raw_ai_json)
+
+        # Merge corrected fields into raw_ai_json
+        for key in ("question", "options", "correct_answer", "hkdse_trap", "solution"):
+            if key in corrected and corrected[key]:
+                qdata[key] = corrected[key]
+
+        uq.raw_ai_json = json.dumps(qdata, ensure_ascii=False)
+        uq.updated_at = datetime.now(timezone.utc)
+        db.session.commit()
+
+        return jsonify({"message": "已應用修正", "id": str(uq.id)})
+
+    except Exception as e:
+        db.session.rollback()
+        return jsonify({"error": f"應用修正失敗: {type(e).__name__}: {str(e)[:200]}"}), 500
+
+
+@app.route("/api/user-questions/<question_id>", methods=["PUT"])
+@require_teacher
+def update_user_question(question_id):
+    """Update a user-uploaded question (edit parsed content, metadata)."""
+    uq_id = _parse_uuid(question_id)
+    uq = UserQuestion.query.filter_by(id=uq_id).first_or_404()
+    data = request.json
+
+    # Rebuild raw_ai_json from editable fields
+    qdata = json.loads(uq.raw_ai_json)
+    if "question" in data:
+        qdata["question"] = data["question"]
+    if "options" in data:
+        qdata["options"] = data["options"]
+    if "correct_answer" in data:
+        qdata["correct_answer"] = data["correct_answer"]
+    if "hkdse_trap" in data:
+        qdata["hkdse_trap"] = data["hkdse_trap"]
+    if "solution" in data:
+        qdata["solution"] = data["solution"]
+    uq.raw_ai_json = json.dumps(qdata, ensure_ascii=False)
+
+    # Update metadata
+    if "knowledge_code" in data:
+        uq.knowledge_code = data["knowledge_code"]
+    if "exam_year" in data:
+        uq.exam_year = data["exam_year"]
+    if "question_number" in data:
+        uq.question_number = data["question_number"]
+    if "source_label" in data:
+        uq.source_label = data["source_label"]
+    if "question_type" in data:
+        uq.question_type = data["question_type"]
+    if "difficulty_level" in data or "difficulty" in data:
+        lvl = _normalize_difficulty(data.get("difficulty_level") or data.get("difficulty"))
+        uq.difficulty_level = lvl
+        uq.difficulty_b = DIFFICULTY_TO_B.get(lvl, 0.0)
+        qdata["difficulty_level"] = lvl
+        qdata["difficulty"] = lvl
+        qdata["difficulty_b"] = uq.difficulty_b
+        uq.raw_ai_json = json.dumps(qdata, ensure_ascii=False)
+    if "difficulty_b" in data:
+        try:
+            uq.difficulty_b = float(data["difficulty_b"])
+            qdata["difficulty_b"] = uq.difficulty_b
+            uq.raw_ai_json = json.dumps(qdata, ensure_ascii=False)
+        except Exception:
+            pass
+    if "is_approved" in data:
+        uq.is_approved = data["is_approved"]
+    if "image_filenames" in data:
+        uq.image_filenames = json.dumps(data["image_filenames"], ensure_ascii=False)
+
+    uq.updated_at = datetime.now(timezone.utc)
+    db.session.commit()
+    return jsonify({"message": "已更新", "id": str(uq.id)})
+
+
+@app.route("/api/user-questions/<question_id>", methods=["DELETE"])
+@require_teacher
+def delete_user_question(question_id):
+    """Delete a user-uploaded question and its associated image files."""
+    uq_id = _parse_uuid(question_id)
+    uq = UserQuestion.query.filter_by(id=uq_id).first_or_404()
+
+    # Delete associated image files
+    if uq.image_filenames:
+        for fname in json.loads(uq.image_filenames):
+            fpath = os.path.join(Config.UPLOAD_FOLDER, fname)
+            if os.path.exists(fpath):
+                os.remove(fpath)
+
+    db.session.delete(uq)
+    db.session.commit()
+    return jsonify({"message": "已刪除"})
+
+
+@app.route("/api/user-questions/<question_id>/images/<filename>", methods=["DELETE"])
+@require_teacher
+def delete_question_image(question_id, filename):
+    """Delete a single image from a question."""
+    try:
+        if ".." in filename or "/" in filename or "\\" in filename:
+            return jsonify({"error": "非法文件名"}), 400
+
+        uq_id = _parse_uuid(question_id)
+        uq = UserQuestion.query.filter_by(id=uq_id).first_or_404()
+
+        filenames = json.loads(uq.image_filenames) if uq.image_filenames else []
+        if filename not in filenames:
+            return jsonify({"error": "圖片不屬於該題目"}), 404
+
+        # Delete file from disk
+        fpath = os.path.join(Config.UPLOAD_FOLDER, filename)
+        if os.path.exists(fpath):
+            os.remove(fpath)
+
+        filenames.remove(filename)
+        uq.image_filenames = json.dumps(filenames, ensure_ascii=False)
+        uq.updated_at = datetime.now(timezone.utc)
+        db.session.commit()
+        return jsonify({"message": "圖片已刪除", "image_filenames": filenames})
+    except Exception as e:
+        db.session.rollback()
+        return jsonify({"error": f"刪除失敗: {type(e).__name__}: {str(e)[:200]}"}), 500
+
+
+@app.route("/api/images/<filename>/resize", methods=["POST"])
+@require_teacher
+def resize_image(filename):
+    """Resize an image file using Pillow."""
+    try:
+        if ".." in filename or "/" in filename or "\\" in filename:
+            return jsonify({"error": "非法文件名"}), 400
+
+        data = request.json
+        width = data.get("width") if data else None
+        height = data.get("height") if data else None
+        if not width and not height:
+            return jsonify({"error": "請指定寬度或高度"}), 400
+
+        from PIL import Image
+
+        fpath = os.path.join(Config.UPLOAD_FOLDER, filename)
+        if not os.path.exists(fpath):
+            return jsonify({"error": "文件不存在"}), 404
+
+        img = Image.open(fpath)
+        orig_w, orig_h = img.size
+
+        if width and height:
+            new_w, new_h = int(width), int(height)
+        elif width:
+            new_w = int(width)
+            new_h = int(orig_h * new_w / orig_w)
+        else:
+            new_h = int(height)
+            new_w = int(orig_w * new_h / orig_h)
+
+        img = img.resize((new_w, new_h), Image.LANCZOS)
+        img.save(fpath)
+        return jsonify({
+            "filename": filename,
+            "url": f"/api/images/{filename}",
+            "width": new_w,
+            "height": new_h,
+        })
+    except Exception as e:
+        return jsonify({"error": f"調整失敗: {type(e).__name__}: {str(e)[:200]}"}), 500
+
+
+# ════════════════════════════════════════════════════════════════════════
+# Dashboard Statistics
+# ════════════════════════════════════════════════════════════════════════
+@app.route("/api/dashboard")
+@require_auth
+def get_dashboard():
+    sid = request.args.get("student_id", None, type=int)
+    if sid is None or g.user.role != "teacher":
+        sid = g.user.id
+
+    sessions = (
+        PracticeSession.query
+        .filter_by(student_id=sid, status="COMPLETED")
+        .order_by(PracticeSession.created_at)
+        .all()
+    )
+
+    total_sessions = len(sessions)
+    total_questions = sum(s.total_questions for s in sessions)
+    total_correct = sum(s.correct_count for s in sessions)
+    accuracy = round(total_correct / total_questions * 100, 1) if total_questions > 0 else 0
+
+    # Compute total practice duration from session timestamps
+    total_seconds = 0
+    for s in sessions:
+        questions = (
+            SessionQuestion.query
+            .filter_by(session_id=s.session_id, is_correct=SessionQuestion.is_correct.isnot(None))
+            .order_by(SessionQuestion.answered_at)
+            .all()
+        )
+        if len(questions) >= 2:
+            first = questions[0].answered_at
+            last = questions[-1].answered_at
+            if first and last:
+                total_seconds += int((last - first).total_seconds())
+        elif questions and questions[0].answered_at:
+            total_seconds += 60  # single answered question ~1 min
+
+    # Average theta across all unlocked topics
+    states = StudentKnowledgeState.query.filter_by(
+        student_id=sid, is_unlocked=True
+    ).all()
+    avg_theta = round(sum(s.theta_ability for s in states) / len(states), 2) if states else 0.0
+
+    # Topic breakdown
+    topic_stats = []
+    for s in sessions:
+        topic = get_topic_by_code(s.knowledge_code)
+        existing = next((t for t in topic_stats if t["code"] == s.knowledge_code), None)
+        if existing:
+            existing["sessions"] += 1
+            existing["questions"] += s.total_questions
+            existing["correct"] += s.correct_count
+        else:
+            topic_stats.append({
+                "code": s.knowledge_code,
+                "name": topic["name"] if topic else s.knowledge_code,
+                "name_en": topic["name_en"] if topic else s.knowledge_code,
+                "sessions": 1,
+                "questions": s.total_questions,
+                "correct": s.correct_count,
+            })
+    for t in topic_stats:
+        t["accuracy"] = round(t["correct"] / t["questions"] * 100, 1) if t["questions"] > 0 else 0
+
+    return jsonify({
+        "total_sessions": total_sessions,
+        "total_questions": total_questions,
+        "total_correct": total_correct,
+        "accuracy": accuracy,
+        "total_seconds": total_seconds,
+        "avg_theta": avg_theta,
+        "topic_stats": sorted(topic_stats, key=lambda x: x["accuracy"], reverse=True),
+    })
+
+
+@app.route("/api/leaderboard")
+@require_auth
+def get_leaderboard():
+    period = request.args.get("period", "all")
+
+    # Calculate time cutoff
+    now = datetime.now(timezone.utc)
+    if period == "week":
+        from datetime import timedelta
+        cutoff = now - timedelta(days=7)
+    elif period == "month":
+        from datetime import timedelta
+        cutoff = now - timedelta(days=30)
+    else:
+        cutoff = None
+
+    # Query completed sessions
+    query = PracticeSession.query.filter_by(status="COMPLETED")
+    if cutoff:
+        query = query.filter(PracticeSession.created_at >= cutoff)
+    sessions = query.all()
+
+    # Aggregate per student
+    student_stats = {}
+    for s in sessions:
+        sid = s.student_id
+        if sid not in student_stats:
+            student_stats[sid] = {"total_questions": 0, "total_correct": 0}
+        student_stats[sid]["total_questions"] += s.total_questions
+        student_stats[sid]["total_correct"] += s.correct_count
+
+    # Build ranking list
+    rankings = []
+    for sid, stats in student_stats.items():
+        user = db.session.get(User, sid)
+        if not user or not user.is_active:
+            continue
+        tq = stats["total_questions"]
+        tc = stats["total_correct"]
+        acc = round(tc / tq * 100, 1) if tq > 0 else 0
+        rankings.append({
+            "user_id": sid,
+            "display_name": user.display_name or user.username,
+            "total_questions": tq,
+            "accuracy": acc,
+        })
+
+    # Sort: primary by total_questions desc, secondary by accuracy desc
+    rankings.sort(key=lambda x: (-x["total_questions"], -x["accuracy"]))
+
+    # Add rank numbers and find current user
+    my_rank = None
+    for i, r in enumerate(rankings[:50]):
+        r["rank"] = i + 1
+        if r["user_id"] == g.user.id:
+            my_rank = i + 1
+
+    # If current user not in top 50, find their rank
+    if my_rank is None:
+        for i, r in enumerate(rankings):
+            if r["user_id"] == g.user.id:
+                my_rank = i + 1
+                break
+
+    my_stats = next((r for r in rankings if r["user_id"] == g.user.id), None)
+
+    return jsonify({
+        "my_rank": my_rank,
+        "my_stats": my_stats,
+        "rankings": rankings[:50],
+    })
+
+
+# ── Entry point ─────────────────────────────────────────────────────────
+if __name__ == "__main__":
+    with app.app_context():
+        db.create_all()
+        # Migrate: add question_type column if missing
+        try:
+            cols = [r[1] for r in db.session.execute(text("PRAGMA table_info(user_questions)")).fetchall()]
+            if "question_type" not in cols:
+                db.session.execute(text("ALTER TABLE user_questions ADD COLUMN question_type VARCHAR(20) DEFAULT 'AI題'"))
+                db.session.commit()
+        except Exception:
+            pass
+        # Migrate: add times_wrong column if missing
+        try:
+            cols = [r[1] for r in db.session.execute(text("PRAGMA table_info(user_questions)")).fetchall()]
+            if "times_wrong" not in cols:
+                db.session.execute(text("ALTER TABLE user_questions ADD COLUMN times_wrong INTEGER DEFAULT 0"))
+                db.session.commit()
+        except Exception:
+            pass
+        # Migrate: add initial_theta to practice_sessions if missing
+        try:
+            cols = [r[1] for r in db.session.execute(text("PRAGMA table_info(practice_sessions)")).fetchall()]
+            if "initial_theta" not in cols:
+                db.session.execute(text("ALTER TABLE practice_sessions ADD COLUMN initial_theta FLOAT DEFAULT 0.0"))
+                db.session.commit()
+        except Exception:
+            pass
+    app.run(debug=True, port=5001)
