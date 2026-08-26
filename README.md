@@ -376,46 +376,76 @@ $$b' = \mathrm{clip}\big(b + K_b\,(P-X),\ -3,\ 3\big)$$
                      └─ static_folder=../frontend 直接托管 Vue SPA
 ```
 
-### B2. 目录结构
+### B2. 目录结构（逐项标注：📦数据 / 🗑️缓存可删 / ⚙️代码 / 📄文档）
 
 ```
-├── backend/
-│   ├── app.py               # 全部路由 + 业务逻辑 + 启动迁移
-│   ├── models.py            # SQLAlchemy 模型 + 难度映射 DIFFICULTY_TO_B + 插入事件钩子
-│   ├── adaptive_engine.py   # IRT 引擎：ICC/信息量/SGD更新/MAP/最优难度/会话判定
-│   ├── llm_service.py       # LLM 封装：出题/审题/查重/标签校验/Vision解析/MD解析(生成器+SSE)
-│   ├── prompt_defaults.py   # 默认提示词（vision/markdown/review × zh/en），可被 prompt_settings 覆盖
-│   ├── knowledge_graph.py   # 14节点 DAG：拓扑排序/can_unlock/get_children
-│   ├── question_bank.py     # 内置静态题库兜底
-│   ├── seed_db.py           # 初始化种子脚本
-│   ├── test_system.py       # 10个端到端用例（内存SQLite）
-│   ├── config.py / .env     # 环境配置
-│   └── dse_math.db          # 本地数据库（备份对象）
-├── frontend/
+DSE刷题系统/
+├── backend/                        ⚙️ 后端代码
+│   ├── app.py                      # 全部路由 + 业务逻辑 + 启动迁移（约3800行）
+│   ├── models.py                   # SQLAlchemy 11表模型 + 四档难度映射 + 插入事件钩子
+│   ├── adaptive_engine.py          # IRT 引擎：ICC/信息量/SGD更新/MAP/最优难度/会话判定
+│   ├── llm_service.py              # LLM 封装：出题/AI审题/查重/标签校验/Vision解析/MD解析(SSE)
+│   ├── prompt_defaults.py          # 默认提示词 vision/markdown/review × zh/en
+│   ├── knowledge_graph.py          # 14节点 DAG：拓扑排序/can_unlock/get_children
+│   ├── question_bank.py            # 内置静态兜底题库
+│   ├── seed_db.py                  # 首次初始化种子脚本
+│   ├── test_system.py              # 10个端到端用例（内存SQLite）
+│   ├── requirements.txt            # Python 依赖清单
+│   ├── Dockerfile / .dockerignore  # 容器化部署（可选）
+│   │
+│   ├── dse_math.db                 📦 数据库（唯一数据文件，备份对象，不入Git）
+│   │      ├─ user_questions        →   题目数据库（教师上传的题库+四档难度）
+│   │      ├─ users / student_knowledge_states / practice_sessions / session_questions
+│   │      │                        →   用户数据库（账号、能力θ、练习记录、答题流水）
+│   │      └─ parse_cache           →   缓存表（AI解析结果，按文件SHA256去重）
+│   │
+│   ├── uploads/                    🗑️ 题目图片缓存（457个PNG/JPG，与DB中image_filenames对应；
+│   │                                   删除后旧题图片失效；PDF转的页图可由原PDF重新生成。不入Git）
+│   └── .env                        🔑 本地密钥（SECRET_KEY；不入Git）
+│
+├── frontend/                       ⚙️ 前端（免构建 Vue3 SPA）
 │   ├── index.html / css/style.css
 │   └── js/
-│       ├── app.js           # 根组件、视图切换、会话状态机
-│       ├── utils/ api.js i18n.js katex-render.js
-│       ├── components/ KnowledgeMap QuizView ResultPanel DashboardPanel
-│       │                 UploadPanel QuestionBank SettingsPanel LoginView ImageViewer
-│       └── lib/ vue.global.prod.js katex.min.js auto-render.min.js
-├── start.bat / package.ps1  # 一键建 venv + pip install + 启动
-└── README.md
+│       ├── app.js                  # 根组件、视图切换、会话状态机
+│       ├── utils/                  # api.js(全部接口) i18n.js(双语) katex-render.js(公式)
+│       ├── components/             # KnowledgeMap QuizView ResultPanel DashboardPanel
+│       │                           # UploadPanel QuestionBank SettingsPanel LoginView ImageViewer
+│       └── lib/                    # vue/katex/auto-render 第三方库（本地化，离线可用）
+│
+├── venv/                           🗑️ Python 虚拟环境（约115MB；start.bat 可自动重建；不入Git）
+├── docs/superpowers/specs/         📄 设计文档（系统设计spec）
+├── HKDSE...設計方案.html           📄 初版设计方案存档（DDL/Prompt规范）
+├── start.bat                       ⚙️ Windows 一键启动（建venv→装依赖→迁移→起服务）
+├── package.bat / package.ps1       ⚙️ 打包分发脚本
+├── .gitignore                      # 排除规则（含中文注释说明每条为何排除）
+├── LICENSE                         # MIT + HKEAA版权附加条款
+└── README.md                       # 本文档
 ```
+
+#### 数据三类速查
+
+| 类别 | 位置 | 内容 | 能否删除 |
+|---|---|---|---|
+| **题目数据库** | `backend/dse_math.db` 表 `user_questions` | 教师上传的全部题目（题干/选项/答案/陷阱/步骤/知识点/难度b） | ❌ 备份对象 |
+| **用户数据库** | 同库 表 `users` `student_knowledge_states` `practice_sessions` `session_questions` | 账号密码哈希、每生每章能力θ与解锁状态、练习会话与逐题作答流水 | ❌ 备份对象 |
+| **缓存** | `backend/uploads/`（图片）、同库表 `parse_cache`（解析结果） | 上传图/PDF渲染页、按SHA256去重的AI解析输出 | ✅ 可删（代价：旧题图片丢失、首次重复解析变慢） |
+| **环境** | `venv/` | Python依赖安装产物 | ✅ 可删，`start.bat` 自动重建 |
+
+> 换机迁移 = 拷贝整个文件夹；最小迁移 = `dse_math.db` + `uploads/` + 代码目录。
 
 ### B3. 数据模型（11 张表）
 
 | 表 | 关键列 | 职责 |
 |---|---|---|
-| `users` | role(student/teacher), wx_openid | 账号 |
-| `student_knowledge_states` | PK(student_id,knowledge_code), **theta_ability**, is_unlocked | 每生每章能力状态 |
-| `practice_sessions` | UUID pk, target_difficulty, **initial_theta**(快照), correct_count | 一次练习 |
-| `session_questions` | order_index, **question_difficulty**(逐题b), raw_ai_json(JSON), student_answer/is_correct | 会话内逐题流水 |
-| `user_questions` | raw_ai_json, knowledge_code FK, exam_year/question_number/source_label, is_approved, question_type(真題/模擬題/AI題), **difficulty_level/difficulty_b**(四档2:3:3:2), times_wrong | 教师题库 |
-| `dse_knowledge_graph` | code PK(A-01..M-01), parent_code | DAG 静态参考 |
-| `llm_settings` / `image_parse_llm_settings` / `mineru_settings` | api_url/api_key/model_name | 三组独立凭据 |
-| `prompt_settings` | vision/markdown/review × zh/en 六个 TEXT 列 | 可编辑提示词 |
-| `parse_cache` | file_hash(SHA256)+parse_method 唯一命中 | 解析结果缓存，`PARSE_CACHE_VERSION=3` 控制失效 |
+| `users` | role(student/teacher), wx_openid | 【用户】账号 |
+| `student_knowledge_states` | PK(student_id,knowledge_code), **theta_ability**, is_unlocked | 【用户】每生每章能力状态 |
+| `practice_sessions` | UUID pk, target_difficulty, **initial_theta**(快照), correct_count | 【用户】一次练习 |
+| `session_questions` | order_index, **question_difficulty**(逐题b), raw_ai_json(JSON), student_answer/is_correct | 【用户】会话内逐题流水 |
+| `user_questions` | raw_ai_json, knowledge_code FK, exam_year/question_number/source_label, is_approved, question_type(真題/模擬題/AI題), **difficulty_level/difficulty_b**(四档2:3:3:2), times_wrong | 【题库】教师题库 |
+| `dse_knowledge_graph` | code PK(A-01..M-01), parent_code | 【静态】DAG 参考表 |
+| `llm_settings` / `image_parse_llm_settings` / `mineru_settings` | api_url/api_key/model_name | 【配置】三组独立凭据 |
+| `prompt_settings` | vision/markdown/review × zh/en 六个 TEXT 列 | 【配置】可编辑提示词 |
+| `parse_cache` | file_hash(SHA256)+parse_method 唯一命中 | 【缓存】解析结果，`PARSE_CACHE_VERSION=3` 控制失效 |
 
 **难度自动归一钩子**：`models.py` 对 `UserQuestion.before_insert` 挂事件监听——从 `raw_ai_json.difficulty(_level/_b)` 归一化为四档并回写 JSON，保证任何入库路径难度一致。
 
