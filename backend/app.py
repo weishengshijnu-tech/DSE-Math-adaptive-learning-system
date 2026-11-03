@@ -734,6 +734,77 @@ def calibrate_difficulty_command():
           f"({summary['insufficient']} with fewer than {summary['min_n']} answers)")
 
 
+def _add_session_question(session, order_index, q):
+    """Store one question dict in a session slot, with its b clamped to [-3, 3]."""
+    try:
+        b_val = q.get('difficulty_b', None)
+        if b_val is None:
+            b_val = session.target_difficulty
+        b_val = float(b_val)
+    except Exception:
+        b_val = session.target_difficulty
+    b_val = max(-3.0, min(3.0, b_val))
+    db.session.add(SessionQuestion(
+        session_id=session.session_id,
+        order_index=order_index,
+        question_difficulty=b_val,
+        raw_ai_json=json.dumps(q, ensure_ascii=False),
+    ))
+
+
+def _served_questions(rows):
+    """Questions the student can see: everything answered plus the current (first unanswered) one."""
+    served = []
+    for q in sorted(rows, key=lambda r: r.order_index):
+        served.append(q)
+        if q.student_answer is None:
+            break
+    return served
+
+
+def _serve_next_bank_question(session, theta):
+    """
+    Adaptive step: fill the next empty slot with the unused approved question nearest to b*(θ).
+    Bank slots are created one at a time; static-bank / AI fillers are stored up front after them.
+    No-op while a question is waiting for an answer or the next slot is already a filler.
+    """
+    while True:
+        rows = SessionQuestion.query.filter_by(session_id=session.session_id).all()
+        next_slot = sum(1 for r in rows if r.student_answer is not None) + 1
+        if next_slot > session.total_questions or any(r.order_index == next_slot for r in rows):
+            return
+        used_ids = {json.loads(r.raw_ai_json).get("user_question_id") for r in rows}
+        candidates = [
+            uq for uq in UserQuestion.query.filter_by(knowledge_code=session.knowledge_code, is_approved=True).all()
+            if str(uq.id) not in used_ids
+        ]
+        if candidates:
+            # For continue mode, put questions the student has already seen last
+            seen_ids = set()
+            if session.session_type == "continue":
+                past = (
+                    SessionQuestion.query.join(PracticeSession, SessionQuestion.session_id == PracticeSession.session_id)
+                    .filter(PracticeSession.student_id == session.student_id,
+                            PracticeSession.knowledge_code == session.knowledge_code)
+                    .all()
+                )
+                for pq in past:
+                    uid = json.loads(pq.raw_ai_json).get("user_question_id")
+                    if uid:
+                        seen_ids.add(uid)
+            target_b = engine.get_next_difficulty(theta, 1.0, 0.25)
+            uq = _rank_bank_questions(candidates, target_b, seen_ids)[0]
+            _add_session_question(session, next_slot, _bank_question_dict(uq))
+            db.session.flush()
+            return
+        # Bank ran dry mid-session (questions unapproved/deleted): close the gap so total stays exact
+        for r in rows:
+            if r.order_index > next_slot:
+                r.order_index -= 1
+        session.total_questions -= 1
+        db.session.flush()
+
+
 def _pending_review_owner_id():
     """Teacher who owns auto-saved AI questions, so they appear in a teacher's 待審 list."""
     teacher = User.query.filter_by(role="teacher", is_active=True).order_by(User.id).first()
@@ -783,6 +854,7 @@ def create_session():
     # Create session — information-optimal difficulty (3PL correction for 4-option MCQ)
     # DSE Paper2 is 4-option → guessing c=0.25 gives slightly easier optimum for max information
     target_b = engine.get_next_difficulty(state.theta_ability, discrimination_a=1.0, guessing_c=0.25)
+    mode = data.get("mode", "start")  # "start" | "continue"
     session = PracticeSession(
         student_id=student_id,
         knowledge_code=knowledge_code,
@@ -790,43 +862,21 @@ def create_session():
         initial_theta=state.theta_ability,
         total_questions=count,
         status="GENERATING",
-        session_type="normal",
+        # "continue" is scored like "normal"; it only ranks already-seen bank questions last
+        session_type="continue" if mode == "continue" else "normal",
     )
     db.session.add(session)
     db.session.flush()
 
-    # ── Question selection: reviewed bank (closest to b*) → static bank → AI (unreviewed) ──
-    mode = data.get("mode", "start")  # "start" | "continue"
-    questions = []       # final list of question dicts
-
-    # For continue mode, put questions the student has already seen last
-    seen_ids = set()
-    if mode == "continue":
-        past_session_ids = [
-            ps.session_id
-            for ps in PracticeSession.query.filter_by(student_id=student_id, knowledge_code=knowledge_code).all()
-        ]
-        if past_session_ids:
-            past_qs = (
-                SessionQuestion.query
-                .filter(SessionQuestion.session_id.in_(past_session_ids))
-                .all()
-            )
-            for pq in past_qs:
-                try:
-                    uid = json.loads(pq.raw_ai_json).get("user_question_id")
-                    if uid:
-                        seen_ids.add(uid)
-                except Exception:
-                    pass
-
-    # Step 1: teacher-approved questions (真題/模擬題/reviewed AI), nearest to b* first
-    approved = UserQuestion.query.filter_by(knowledge_code=knowledge_code, is_approved=True).all()
-    for uq in _rank_bank_questions(approved, target_b, seen_ids)[:count]:
-        questions.append(_bank_question_dict(uq))
+    # ── Question selection: reviewed bank (adaptive, one at a time) → static bank → AI (unreviewed) ──
+    # Step 1: teacher-approved questions (真題/模擬題/reviewed AI) take the first slots; each one is
+    # picked after the previous answer, nearest to b* of the updated θ (_serve_next_bank_question)
+    approved_count = UserQuestion.query.filter_by(knowledge_code=knowledge_code, is_approved=True).count()
+    bank_slots = min(count, approved_count)
+    questions = []       # fillers after the bank slots, stored up front
 
     # Step 2: curated static bank (real DSE questions without a level tag → moderate anchor)
-    remaining = count - len(questions)
+    remaining = count - bank_slots
     if remaining > 0:
         for q in get_bank_questions(knowledge_code, remaining, lang=lang) or []:
             q.setdefault('question_type', '真題')
@@ -835,7 +885,7 @@ def create_session():
             questions.append(q)
 
     # Step 3: fill the rest with AI generation — practice only until a teacher approves it
-    remaining = count - len(questions)
+    remaining = count - bank_slots - len(questions)
     if remaining > 0 and llm_config and llm_config.api_key:
         try:
             llm = LLMService(
@@ -885,29 +935,17 @@ def create_session():
         except Exception as e:
             print(f"[create_session] AI generation failed: {e}")
 
-    if not questions:
+    if not bank_slots and not questions:
+        db.session.rollback()
         return jsonify({"error": "無法生成題目，請稍後重試"}), 500
 
-    # Store questions — 逐题 b 值（四档 2:3:3:2 对齐）
+    # Store fillers — 逐题 b 值（四档 2:3:3:2 对齐）
     for i, q in enumerate(questions):
-        try:
-            b_val = q.get('difficulty_b', None)
-            if b_val is None:
-                b_val = session.target_difficulty
-            b_val = float(b_val)
-        except Exception:
-            b_val = session.target_difficulty
-        b_val = max(-3.0, min(3.0, b_val))
-        sq = SessionQuestion(
-            session_id=session.session_id,
-            order_index=i + 1,
-            question_difficulty=b_val,
-            raw_ai_json=json.dumps(q, ensure_ascii=False),
-        )
-        db.session.add(sq)
+        _add_session_question(session, bank_slots + i + 1, q)
 
     # Accuracy is computed over the questions actually served, not the requested count
-    session.total_questions = len(questions)
+    session.total_questions = bank_slots + len(questions)
+    _serve_next_bank_question(session, state.theta_ability)
     session.status = "ACTIVE"
     db.session.commit()
 
@@ -915,7 +953,7 @@ def create_session():
         {
             "session_id": str(session.session_id),
             "knowledge_code": knowledge_code,
-            "total_questions": len(questions),
+            "total_questions": session.total_questions,
             "target_difficulty": session.target_difficulty,
             "status": "ACTIVE",
         }
@@ -929,11 +967,8 @@ def get_session_questions(session_id):
     session = PracticeSession.query.filter_by(session_id=sid).first_or_404()
     if session.student_id != g.user.id:
         return jsonify({"error": "無權訪問此會話"}), 403
-    questions = (
-        SessionQuestion.query.filter_by(session_id=sid)
-        .order_by(SessionQuestion.order_index)
-        .all()
-    )
+    # Questions are served one at a time: the next one is only chosen/revealed after an answer
+    questions = _served_questions(SessionQuestion.query.filter_by(session_id=sid).all())
 
     result = []
     for q in questions:
@@ -964,6 +999,7 @@ def get_session_questions(session_id):
             "knowledge_code": session.knowledge_code,
             "session_type": session.session_type,
             "status": session.status,
+            "total_questions": session.total_questions,
             "questions": result,
         }
     )
@@ -989,6 +1025,13 @@ def submit_answer(question_id):
         return jsonify({"error": "無權操作此題目"}), 403
     if session.status == "COMPLETED":
         return jsonify({"error": "此練習已結束，不能再作答"}), 409
+    earlier_open = SessionQuestion.query.filter(
+        SessionQuestion.session_id == session.session_id,
+        SessionQuestion.order_index < question.order_index,
+        SessionQuestion.student_answer.is_(None),
+    ).count()
+    if earlier_open:
+        return jsonify({"error": "請按順序作答"}), 409
     qdata = json.loads(question.raw_ai_json)
     scored = _is_scored(session, qdata)
     state = StudentKnowledgeState.query.filter_by(
@@ -1058,6 +1101,9 @@ def submit_answer(question_id):
                     uq.times_wrong = (uq.times_wrong or 0) + 1
     se_after = engine.get_standard_error_from_items(state.theta_ability, items)
     mastery_after = engine.get_mastery(state.theta_ability)
+    # Pick the next bank question from the updated θ (retry sessions replay a fixed list)
+    if session.session_type != "retry":
+        _serve_next_bank_question(session, state.theta_ability)
 
     db.session.commit()
 
@@ -1091,11 +1137,13 @@ def complete_session(session_id):
         return jsonify({"error": "無權操作此會話"}), 403
     session.status = "COMPLETED"
 
-    all_qs = (
-        SessionQuestion.query.filter_by(session_id=sid)
-        .order_by(SessionQuestion.order_index)
-        .all()
-    )
+    # Fillers that were never shown (session ended early) are dropped, so total = questions served
+    rows = SessionQuestion.query.filter_by(session_id=sid).all()
+    all_qs = _served_questions(rows)
+    for q in rows:
+        if q not in all_qs:
+            db.session.delete(q)
+    session.total_questions = len(all_qs)
     # Only scored questions count toward accuracy and passing; unanswered scored ones count as wrong
     scored_qs = [q for q in all_qs if _is_scored(session, json.loads(q.raw_ai_json))]
     scored_total = len(scored_qs)

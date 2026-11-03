@@ -32,6 +32,8 @@ const I18N = {
         solutionTitle: '詳細步驟解析',
         prevQuestion: '上一題',
         nextQuestion: '下一題',
+        loadingNext: '正在按你的表現選下一題...',
+        loadNextFail: '載入下一題失敗：',
         viewResult: '查看成績',
 
         // Result Panel
@@ -346,6 +348,8 @@ const I18N = {
         solutionTitle: 'Step-by-Step Solution',
         prevQuestion: 'Previous',
         nextQuestion: 'Next',
+        loadingNext: 'Picking the next question...',
+        loadNextFail: 'Failed to load the next question: ',
         viewResult: 'View Result',
 
         excellentTitle: 'Excellent!',

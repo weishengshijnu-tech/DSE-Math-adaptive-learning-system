@@ -3,7 +3,7 @@
  */
 const QuizView = {
     name: 'QuizView',
-    props: ['session', 'questions', 'currentIndex', 'answered', 'lang'],
+    props: ['session', 'questions', 'currentIndex', 'answered', 'loadingNext', 'lang'],
     emits: ['answer', 'next', 'prev', 'goTo', 'finish'],
     data() {
         return {
@@ -15,7 +15,7 @@ const QuizView = {
     },
     template: `
         <div class="quiz-view">
-            <!-- Progress dots -->
+            <!-- Progress dots: only questions served so far (the next one is chosen after each answer) -->
             <div class="quiz-progress">
                 <div class="progress-dots">
                     <div
@@ -31,7 +31,7 @@ const QuizView = {
                     ></div>
                 </div>
                 <div class="progress-label">
-                    {{ t('questionNum', { cur: currentIndex + 1, total: questions.length }) }}
+                    {{ t('questionNum', { cur: currentIndex + 1, total: totalQuestions }) }}
                 </div>
             </div>
 
@@ -96,8 +96,8 @@ const QuizView = {
                         {{ submitting ? t('submitting') : t('confirmAnswer') }}
                     </button>
                     <template v-else>
-                        <button v-if="currentIndex < questions.length - 1" class="btn btn-primary btn-lg" @click="nextQuestion">
-                            {{ t('nextQuestion') }} &rarr;
+                        <button v-if="currentIndex < totalQuestions - 1" class="btn btn-primary btn-lg" :disabled="loadingNext" @click="nextQuestion">
+                            {{ loadingNext ? t('loadingNext') : t('nextQuestion') }} &rarr;
                         </button>
                         <button v-else class="btn btn-success btn-lg" @click="finishQuiz">
                             {{ t('viewResult') }}
@@ -110,6 +110,9 @@ const QuizView = {
     computed: {
         currentQuestion() {
             return this.questions[this.currentIndex] || null;
+        },
+        totalQuestions() {
+            return (this.session && this.session.total_questions) || this.questions.length;
         },
     },
     watch: {

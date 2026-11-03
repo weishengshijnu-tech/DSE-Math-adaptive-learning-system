@@ -113,7 +113,7 @@ class PracticeSession(Base):
     target_difficulty = Column(Float, default=0.0)
     initial_theta = Column(Float, default=0.0)  # snapshot at creation for gain calculation
     status = Column(String(20), default="GENERATING")  # GENERATING / ACTIVE / COMPLETED
-    session_type = Column(String(20), default="normal")  # normal | retry（重练错题：只练习，不计分不过关）
+    session_type = Column(String(20), default="normal")  # normal | continue（同 normal，题库已做过的题排后）| retry（重练错题：只练习，不计分不过关）
     total_questions = Column(Integer, default=5)
     correct_count = Column(Integer, default=0)
     created_at = Column(DateTime, default=lambda: datetime.now(timezone.utc))

@@ -90,6 +90,7 @@ const App = {
                 :questions="sessionQuestions"
                 :current-index="currentQuestionIndex"
                 :answered="answeredQuestions"
+                :loading-next="loadingNext"
                 :lang="lang"
                 @answer="submitAnswer"
                 @next="nextQuestion"
@@ -147,6 +148,7 @@ const App = {
         const sessionQuestions = ref([]);
         const currentQuestionIndex = ref(0);
         const answeredQuestions = reactive({});
+        const loadingNext = ref(false);
         const sessionResult = ref(null);
         const lastQuizTopic = ref(null);
         const lastQuizCount = ref(5);
@@ -223,8 +225,7 @@ const App = {
             try {
                 const sessionData = await API.createSession(knowledgeCode, count, mode);
                 currentSession.value = sessionData;
-                const qData = await API.getSessionQuestions(sessionData.session_id);
-                sessionQuestions.value = qData.questions;
+                await loadServedQuestions();
                 setView('quiz');
             } catch (e) {
                 console.error('Failed to create session:', e);
@@ -242,8 +243,7 @@ const App = {
             try {
                 const sessionData = await API.retryWrongSession(currentSession.value.session_id);
                 currentSession.value = sessionData;
-                const qData = await API.getSessionQuestions(sessionData.session_id);
-                sessionQuestions.value = qData.questions;
+                await loadServedQuestions();
                 Object.keys(answeredQuestions).forEach(k => delete answeredQuestions[k]);
                 currentQuestionIndex.value = 0;
                 setView('quiz');
@@ -265,9 +265,31 @@ const App = {
             answeredQuestions[index] = { answer, is_correct };
         }
 
-        function nextQuestion() {
-            if (currentQuestionIndex.value < sessionQuestions.value.length - 1) {
+        // Questions are served one at a time: the backend picks the next one from the updated θ
+        async function loadServedQuestions() {
+            const qData = await API.getSessionQuestions(currentSession.value.session_id);
+            sessionQuestions.value = qData.questions;
+            currentSession.value = { ...currentSession.value, total_questions: qData.total_questions };
+        }
+
+        async function nextQuestion() {
+            const idx = currentQuestionIndex.value;
+            if (idx < sessionQuestions.value.length - 1) {
                 currentQuestionIndex.value++;
+                return;
+            }
+            if (!answeredQuestions[idx] || loadingNext.value) return;
+            loadingNext.value = true;
+            try {
+                await loadServedQuestions();
+                if (idx < sessionQuestions.value.length - 1) {
+                    currentQuestionIndex.value++;
+                }
+            } catch (e) {
+                console.error('Failed to load next question:', e);
+                alert(t('loadNextFail') + e.message);
+            } finally {
+                loadingNext.value = false;
             }
         }
 
@@ -346,7 +368,7 @@ const App = {
         return {
             currentView, previousView, loading, loadingText, errorMsg, showSettings,
             topics, currentSession, sessionQuestions, currentQuestionIndex,
-            answeredQuestions, sessionResult, lang, currentUser,
+            answeredQuestions, loadingNext, sessionResult, lang, currentUser,
             startQuiz, submitAnswer, nextQuestion, prevQuestion, goToQuestion, finishSession, goHome, retryQuiz, retryWrong, continuePractice, loadTopics,
             toggleLang, goDashboard, goUpload, goStudents, goQuestionBank, goBack, t,
             onLogin, doLogout,
