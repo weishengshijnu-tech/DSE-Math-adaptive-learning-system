@@ -60,6 +60,9 @@ const KnowledgeMap = {
                     >
                         <div class="card-top">
                             <span class="topic-code">{{ topic.code }}</span>
+                            <span v-if="topic.is_passed" class="topic-badge badge-passed">{{ t('badgePassed') }}</span>
+                            <span v-else-if="topic.is_unlocked" class="topic-badge badge-open">{{ t('badgeOpen') }}</span>
+                            <span v-else class="topic-badge badge-prereq">{{ t('badgePrereq', { codes: (topic.missing_prereqs || []).join(', ') }) }}</span>
                         </div>
                         <div class="topic-name">{{ topicName(topic) }}</div>
                         <div class="topic-name-en">{{ topic.name_en }}</div>

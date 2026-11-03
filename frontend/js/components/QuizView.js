@@ -42,6 +42,7 @@ const QuizView = {
                     <span v-if="currentQuestion.source" class="qz-meta-item qz-source">{{ currentQuestion.source }}</span>
                     <span v-if="currentQuestion.question_type" :class="['qz-meta-item', 'qz-type', typeClass(currentQuestion.question_type)]">{{ currentQuestion.question_type }}</span>
                     <span class="qz-meta-item qz-diff">{{ t('difficultyLabel') }} {{ (currentQuestion.question_difficulty != null ? currentQuestion.question_difficulty : session.target_difficulty) || '-' }}</span>
+                    <span v-if="currentQuestion.scored === false" class="qz-meta-item qz-practice" :title="t('practiceOnlyHint')">{{ t('practiceOnly') }}</span>
                     <span v-if="currentQuestion.times_wrong" class="qz-meta-item qz-wrong">{{ t('timesWrong', { n: currentQuestion.times_wrong }) }}</span>
                 </div>
                 <div class="question-number">
@@ -57,8 +58,8 @@ const QuizView = {
                         class="option-btn"
                         :class="{
                             selected: selectedAnswer === letter && !feedback,
-                            'correct-answer': feedback && currentQuestion.correct_answer === letter,
-                            'wrong-answer': feedback && selectedAnswer === letter && currentQuestion.correct_answer !== letter,
+                            'correct-answer': feedback && feedback.correct_answer === letter,
+                            'wrong-answer': feedback && selectedAnswer === letter && feedback.correct_answer !== letter,
                         }"
                         :disabled="!!feedback"
                         @click="selectAnswer(letter)"

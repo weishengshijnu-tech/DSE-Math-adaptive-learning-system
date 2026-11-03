@@ -26,12 +26,17 @@ class DSEAdaptiveEngine:
         prior_sd: float = 1.0,
         default_guessing: float = 0.0,  # 0.0 keeps 1PL compat; use 0.25 for DSE MCQ
         decay_rate: float = 0.08,
+        k_min: float = 0.15,
     ):
         self.K_FACTOR = k_factor
         self.PRIOR_MEAN = prior_mean
+        self.PRIOR_SD = prior_sd
         self.PRIOR_VAR = prior_sd ** 2
         self.DEFAULT_GUESSING = default_guessing
         self.DECAY_RATE = decay_rate
+        # Floor on the step size: ability is expected to grow with practice,
+        # so the estimate must keep tracking instead of freezing after many answers.
+        self.K_MIN = k_min
 
     # ── core IRT maths ────────────────────────────────────────────────
     def get_expected_score(
@@ -98,6 +103,21 @@ class DSEAdaptiveEngine:
         post_info = info + 1.0 / prior_var
         return 1.0 / math.sqrt(max(post_info, 1e-9))
 
+    def get_standard_error_from_items(
+        self,
+        theta: float,
+        items: list[tuple[float, float, float]],
+        prior_var: float = None,
+    ) -> float:
+        """
+        Posterior SE over every answered item: SE = 1 / sqrt(sum_i I_i(theta) + 1/prior_var).
+        items: [(b, a, c), ...]. With no items this is the prior SD.
+        """
+        if prior_var is None:
+            prior_var = self.PRIOR_VAR
+        total_info = sum(self.get_information(theta, b, a, c) for b, a, c in items)
+        return 1.0 / math.sqrt(max(total_info + 1.0 / prior_var, 1e-9))
+
     # ── theta update ────────────────────────────────────────────────
     def update_theta(
         self,
@@ -107,64 +127,39 @@ class DSEAdaptiveEngine:
         discrimination_a: float = 1.0,
         guessing_c: float = None,
         attempts: int = 0,
-        use_bayesian_shrinkage: bool = True,
     ) -> float:
         """
-        Optimized online update.
+        Online update: one stochastic-gradient step on the 3PL log-likelihood.
 
-        Improvements over fixed-K SGD:
-        1. Adaptive K: K_eff = K / (1 + decay*attempts) * info_weight
-           → early answers move more, later answers stabilise; low-info items move less
-        2. Guessing correction: residual scaled by (1-c) to avoid inflating ability from lucky guesses
-        3. Bayesian shrinkage toward prior N(0,1) to prevent wild swings cold-start
-        4. Numerical clamping to [-3, 3] with smooth tanh alternative for extremes
+        theta += K_eff * d logL/d theta, where the 3PL score is
+            a * (X - P) * (P - c) / ((1 - c) * P)
+        - Its expectation is zero at the true theta, so the estimate is unbiased
+          (an ad-hoc asymmetric residual scaling would drift theta downwards).
+        - Guessing is handled by the likelihood itself: a correct answer on an item
+          far above theta (P close to c) moves theta very little.
+        - For c=0 it reduces to the familiar a * (X - P).
+        Step size: K_eff = max(K_MIN, K / (1 + decay*attempts)) — large early,
+        then floored so ability can keep growing with practice.
 
-        Fully backward-compatible: discrimination_a=1, guessing_c=0, attempts=0 reproduces original
-        behaviour up to shrinkage (which is small, ~2% pull, tests still pass).
-        Set use_bayesian_shrinkage=False for exact 1PL reproduction.
+        The raw value is returned (clamped to [-3, 3], not rounded): with a small
+        step, per-update rounding would erase the change. Round only for display.
         """
         if guessing_c is None:
             guessing_c = self.DEFAULT_GUESSING
 
         actual = 1.0 if is_correct else 0.0
         expected = self.get_expected_score(current_theta, question_difficulty, discrimination_a, guessing_c)
+        expected = min(max(expected, 1e-6), 1 - 1e-6)
 
-        # --- adaptive step ---
-        # decay with number of prior answers on this topic (stability)
-        k_decay = self.K_FACTOR / (1.0 + self.DECAY_RATE * max(0, attempts))
-        # information weighting: down-weight low-information (very easy/hard for current theta)
-        # info in [0, 0.25*a^2]; normalised narrowly to [0.9, 1.1] to keep backward compat
-        info = self.get_information(current_theta, question_difficulty, discrimination_a, guessing_c)
-        max_info = (discrimination_a ** 2) * 0.25  # peak of 1PL
-        info_weight = 0.9 + 0.2 * min(1.0, info / max(max_info, 1e-9))  # [0.9, 1.1]
-        k_eff = k_decay * info_weight
+        k_eff = max(self.K_MIN, self.K_FACTOR / (1.0 + self.DECAY_RATE * max(0, attempts)))
 
-        # Correct for guessing: lucky success on hard item shouldn't boost as much
-        # effective residual = (X - P) / (1 - c) when c>0 is debated; we use (1-c) scaling
-        # so that at c=0.25, residual shrinks by 0.75
-        residual_scale = (1.0 - guessing_c) if guessing_c else 1.0
-        # For incorrect answers, no scaling (penalty stays full) — asymmetry mirrors 3PL likelihood
-        if is_correct:
-            residual = (actual - expected) * residual_scale
+        if guessing_c:
+            score = discrimination_a * (actual - expected) * (expected - guessing_c) / ((1.0 - guessing_c) * expected)
         else:
-            residual = actual - expected
+            score = discrimination_a * (actual - expected)
 
-        new_theta = current_theta + k_eff * residual * discrimination_a
-
-        # --- Bayesian shrinkage toward prior mean (empirical Bayes) ---
-        # Very light shrinkage: ~0.8% at most, prevents cold-start wild swings but keeps ceiling stable
-        if use_bayesian_shrinkage:
-            prior_prec = 1.0 / self.PRIOR_VAR
-            post_prec = prior_prec + info
-            # alpha small (0.01) and decays quickly with attempts; larger info → less shrinkage
-            alpha = 0.012 / (1.0 + 0.12 * max(0, attempts))
-            shrink_w = alpha * (prior_prec / max(post_prec, 1e-9))
-            # also scale down when |theta| is large and in correct direction (don't pull ceiling down)
-            if abs(current_theta) > 1.5 and math.copysign(1, new_theta) == math.copysign(1, current_theta):
-                shrink_w *= 0.3
-            new_theta = (1 - shrink_w) * new_theta + shrink_w * self.PRIOR_MEAN
-
-        return max(-3.0, min(3.0, round(new_theta, 2)))
+        new_theta = current_theta + k_eff * score
+        return max(-3.0, min(3.0, new_theta))
 
     def estimate_theta_map(
         self,
@@ -286,7 +281,13 @@ class DSEAdaptiveEngine:
         return round(max(-3.0, min(3.0, b_opt)), 2)
 
     def get_mastery(self, theta: float) -> float:
-        """Convert theta to 0-100 mastery (using 1PL anchor b=0 for interpretability)."""
+        """
+        Convert theta to 0-100 mastery.
+
+        Mastery is the "knows it" part of the same 3PL model used for updates,
+        (P - c) / (1 - c) = logistic(a*(theta - b)), evaluated at a reference item
+        a=1, b=0 — i.e. the guess-free chance of solving a mid-difficulty question.
+        """
         p = self.get_expected_score(theta, 0.0, 1.0, 0.0)
         return round(p * 100, 1)
 

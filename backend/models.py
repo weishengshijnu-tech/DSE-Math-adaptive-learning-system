@@ -92,7 +92,8 @@ class StudentKnowledgeState(Base):
         primary_key=True,
     )
     theta_ability = Column(Float, default=0.0)
-    is_unlocked = Column(Boolean, default=False)
+    is_unlocked = Column(Boolean, default=False)  # 冗余快照；以前置是否全部 is_passed 为准
+    is_passed = Column(Boolean, default=False)    # 正式会话（非重练）达标才置 True
     updated_at = Column(DateTime, default=lambda: datetime.now(timezone.utc))
 
 
@@ -112,6 +113,7 @@ class PracticeSession(Base):
     target_difficulty = Column(Float, default=0.0)
     initial_theta = Column(Float, default=0.0)  # snapshot at creation for gain calculation
     status = Column(String(20), default="GENERATING")  # GENERATING / ACTIVE / COMPLETED
+    session_type = Column(String(20), default="normal")  # normal | retry（重练错题：只练习，不计分不过关）
     total_questions = Column(Integer, default=5)
     correct_count = Column(Integer, default=0)
     created_at = Column(DateTime, default=lambda: datetime.now(timezone.utc))
