@@ -124,7 +124,7 @@ DSE官方把卷子难度按 **2:3:3:2** 分四档，系统完全照搬：
 
 **谁来打标签？两道保险：**
 1. **AI初标**：上传时AI按上面的定义先打一遍（已写进提示词，例图也给了）。
-2. **实战校准**：题被越多人做错，它的 `b` 就自动悄悄上调；越多人做对，就下调。`10个人`做过后，标签就非常准了，不用老师再手工改。
+2. **实战校准**：学生做得越多，系统越清楚这道题真实有多难——比预期做错得多，`b` 就上调；做对得多，就下调。一道题攒够 `10` 名学生的计分作答后，老师在「题库管理」点一下「實戰校準 b」（也可以让服务器每晚定时跑），校准后的 `b` 就用于选题和计分。原来的难度标签保留不动，题库里两个值并排显示，方便对照。
 
 > 所以新题一开始可能不准，但越用越准。
 
@@ -213,7 +213,7 @@ DSE官方把卷子难度按 **2:3:3:2** 分四档，系统完全照搬：
 
 ## 9. 家长最关心的4个问题
 
-**Q1：AI打的难度准吗？** 初标仅作“种子”，`10人` 做过后靠实测数据自动校准，`SE` 变小就准。老师审核+实测双保险。
+**Q1：AI打的难度准吗？** 初标仅作“种子”。一道题有 `10` 名学生做过后，就能用实测数据校准 `b`（老师一键或定时运行），做的人越多越准；校准值附带 `SE`，`SE` 越小越可信。老师审核+实测双保险。
 
 **Q2：会不会越做越难，孩子受挫？** 不会。杆子永远比你高一点点（`b*≈θ-0.3`），`答错就降`，保证在“最近发展区”。
 
@@ -327,11 +327,21 @@ $$\text{score}_i = I(\theta, b_i),\qquad \text{选 } \arg\max_{i:\,|b_i-b^*|\le\
 
 ### A4. 题参自校准（让 $b$ 越用越准）
 
-每次作答后题目难度同步微调（$K_b=0.05$，远小于学生步长 $K=0.4$，保证题参稳定）：
+实现：`app.py calibrate_question_difficulty()` + `adaptive_engine.py estimate_b_map()`。对每道已审核题，把每名作答者的能力固定为其**答这题之前**的 $\theta_i$（作答时存入 `session_questions.theta_before`；该列出现之前的旧作答回退到会话的 `initial_theta`），在 3PL（题目自身的 $a,c$，默认 $a=1,\ c=0.25$）下求 $b$ 的 MAP 估计：
 
-$$b' = \mathrm{clip}\big(b + K_b\,(P-X),\ -3,\ 3\big)$$
+$$\hat b=\arg\max_b\ \sum_i\big[X_i\ln P_i+(1-X_i)\ln(1-P_i)\big]-\frac{(b-b_0)^2}{2\cdot 0.5^2},\qquad P_i=c+\frac{1-c}{1+e^{-a(\theta_i-b)}}$$
 
-**背景**：这是 Elo/Glicko 式在线参数估计的思想移植到 IRT——学生与题目互为对手互相调分。严格做法是 Marginal MLE（Bock & Aitkin 1981），需要离线批处理；在线近似在题库冷启动阶段性价比最高，约 $10$ 人次后 $b$ 收敛至实测难度 $\pm0.2$，教师无需人工重标。
+先验均值 $b_0$ 是题目的锚点 `difficulty_b`（四档锚点，或老师手设的值），SD $=0.5$：相邻两档相差约 $1$，标签要错一档，需要足够多的作答才能推翻。
+
+- **计入哪些作答**：只计**计分**作答——排除重练会话（`session_type='retry'`）、未审核 AI 题（`unreviewed`）和教师账号；同一学生同一题只取**首次**作答（之后已看过答案和解析）。$n$ 即作答学生数。
+- **阈值**：$n\ge10$ 才写回 `difficulty_b_calibrated`（同时记录 `calibration_se`、`calibration_n`）；不足时为空，继续用锚点。
+- **不改标签**：`difficulty_level` 和锚点 `difficulty_b` 保持不变；选题（`_rank_bank_questions`）和建卷时写入 `question_difficulty`（作答更新 $\theta$ 所用的 $b$）都优先取校准值。
+- **每次全量重算**：每次都以锚点为先验、用全部作答从头估计，重复运行结果相同，不会累积漂移。
+- **触发**：教师在「题库管理」点「實戰校準 b」（筛选了知识点时只校准该章），或定时运行 `cd backend && flask --app app calibrate-difficulty`（如 cron 每晚一次）。
+
+**精度量级**：$c=0.25$ 时单次作答的信息量最多约 $0.15$，而先验精度为 $1/0.5^2=4$，所以刚满 $10$ 人时估计仍明显向锚点收缩；按 `test_system.py` 测试 18 的模拟，$100$ 次作答后平均误差约 $0.35$，$300$ 次约 $0.15$。题库管理同时显示校准值的 `SE`，可据此判断可信度。
+
+**背景**：这是固定能力下的单题贝叶斯标定（item calibration with fixed abilities）。严格做法是人、题参数联合估计的 Marginal MLE（Bock & Aitkin 1981），需要更大的样本和离线批处理；固定 $\theta$ + 锚点先验在题库冷启动阶段更稳健。
 
 ### A5. 教师复盘用例（小明 `A-02` 5题，$\theta_0=0$，$b^*=-0.31$）
 
@@ -440,8 +450,8 @@ DSE刷题系统/
 | `users` | role(student/teacher), wx_openid | 【用户】账号 |
 | `student_knowledge_states` | PK(student_id,knowledge_code), **theta_ability**, is_unlocked | 【用户】每生每章能力状态 |
 | `practice_sessions` | UUID pk, target_difficulty, **initial_theta**(快照), correct_count | 【用户】一次练习 |
-| `session_questions` | order_index, **question_difficulty**(逐题b), raw_ai_json(JSON), student_answer/is_correct | 【用户】会话内逐题流水 |
-| `user_questions` | raw_ai_json, knowledge_code FK, exam_year/question_number/source_label, is_approved, question_type(真題/模擬題/AI題), **difficulty_level/difficulty_b**(四档2:3:3:2), times_wrong | 【题库】教师题库 |
+| `session_questions` | order_index, **question_difficulty**(逐题b，建卷时取校准b或锚点), raw_ai_json(JSON), student_answer/is_correct, theta_before(答题前θ，校准用) | 【用户】会话内逐题流水 |
+| `user_questions` | raw_ai_json, knowledge_code FK, exam_year/question_number/source_label, is_approved, question_type(真題/模擬題/AI題), **difficulty_level/difficulty_b**(四档2:3:3:2 标签与锚点), **difficulty_b_calibrated**/calibration_n/calibration_se(实战校准), times_wrong | 【题库】教师题库 |
 | `dse_knowledge_graph` | code PK(A-01..M-01), parent_code | 【静态】DAG 参考表 |
 | `llm_settings` / `image_parse_llm_settings` / `mineru_settings` | api_url/api_key/model_name | 【配置】三组独立凭据 |
 | `prompt_settings` | vision/markdown/review × zh/en 六个 TEXT 列 | 【配置】可编辑提示词 |
@@ -466,6 +476,7 @@ DSE刷题系统/
 | `GET/POST /api/settings/prompts[+/defaults/reset]` | 读auth/写teacher | 提示词查看编辑（上传页可视化）|
 | `GET/POST /api/user-questions` + `/batch` + `/review` + `/batch-review(SSE)` | teacher | 题库CRUD/批量审核删除改标/AI审查（四档难度回填）|
 | `POST /api/user-questions/detect-duplicates` / `check-topic-match` (SSE) | teacher | LLM 查重（滑动窗口15题）/标签匹配校验 |
+| `POST /api/user-questions/calibrate` `{knowledge_code?}` | teacher | 按计分作答 MAP 校准已审核题的 `b`（≥10 名学生才写回）；定时任务用 `flask --app app calibrate-difficulty` |
 | `GET /api/dashboard` · `/leaderboard` | auth | 个人报告 / 排行榜 |
 
 鉴权中间件：`@app.before_request` 解析 `Authorization: Bearer` 注入 `g.user`；装饰器 `@require_auth` / `@require_teacher`。

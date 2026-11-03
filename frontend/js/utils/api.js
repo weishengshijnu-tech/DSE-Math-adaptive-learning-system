@@ -319,6 +319,13 @@ const API = {
         });
     },
 
+    calibrateUserQuestions(knowledgeCode) {
+        return this._fetch('/user-questions/calibrate', {
+            method: 'POST',
+            body: JSON.stringify(knowledgeCode ? { knowledge_code: knowledgeCode } : {}),
+        });
+    },
+
     deleteQuestionImage(questionId, filename) {
         return this._fetch(`/user-questions/${questionId}/images/${encodeURIComponent(filename)}`, {
             method: 'DELETE',

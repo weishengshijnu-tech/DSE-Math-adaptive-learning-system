@@ -243,6 +243,26 @@ def _migrate_users():
         except Exception:
             pass
 
+        # Migrate: field-calibrated b (kept apart from the label's anchor b) + θ at answer time
+        try:
+            cols = [r[1] for r in db.session.execute(text("PRAGMA table_info(user_questions)")).fetchall()]
+            for col, ddl in (
+                ("difficulty_b_calibrated", "FLOAT"),
+                ("calibration_n", "INTEGER DEFAULT 0"),
+                ("calibration_se", "FLOAT"),
+            ):
+                if col not in cols:
+                    db.session.execute(text(f"ALTER TABLE user_questions ADD COLUMN {col} {ddl}"))
+                    db.session.commit()
+                    print(f"Migrated user_questions.{col}")
+            cols = [r[1] for r in db.session.execute(text("PRAGMA table_info(session_questions)")).fetchall()]
+            if "theta_before" not in cols:
+                db.session.execute(text("ALTER TABLE session_questions ADD COLUMN theta_before FLOAT"))
+                db.session.commit()
+                print("Migrated session_questions.theta_before")
+        except Exception:
+            pass
+
         # Migrate: add review prompts to prompt_settings if missing
         try:
             cols = [r[1] for r in db.session.execute(text("PRAGMA table_info(prompt_settings)")).fetchall()]
@@ -578,8 +598,22 @@ def _topic_answered_items(student_id, knowledge_code):
     return items
 
 
+def _anchor_b(uq):
+    """b set by the label (AI tag / teacher review or edit); 0/None means unset → level anchor."""
+    b = getattr(uq, 'difficulty_b', None)
+    if b is None or b == 0:
+        b = DIFFICULTY_TO_B.get(_normalize_difficulty(getattr(uq, 'difficulty_level', None) or 'moderate'), 0.0)
+    return b
+
+
+def _effective_b(uq):
+    """b used for selection and scoring: field-calibrated value when there is one, else the anchor."""
+    b = getattr(uq, 'difficulty_b_calibrated', None)
+    return b if b is not None else _anchor_b(uq)
+
+
 def _bank_question_dict(uq):
-    """Session payload for an approved UserQuestion, with its four-level b anchor."""
+    """Session payload for an approved UserQuestion, with its effective (calibrated or anchor) b."""
     q = json.loads(uq.raw_ai_json)
     q['source'] = f"{uq.exam_year or ''} {q.get('question_number', '')}".strip()
     q['question_type'] = uq.question_type
@@ -587,11 +621,8 @@ def _bank_question_dict(uq):
     q['user_question_id'] = str(uq.id)
     try:
         lvl = getattr(uq, 'difficulty_level', None) or q.get('difficulty') or q.get('difficulty_level') or 'moderate'
-        norm = _normalize_difficulty(lvl)
-        q['difficulty_level'] = norm
-        q['difficulty_b'] = getattr(uq, 'difficulty_b', None)
-        if q['difficulty_b'] is None or q['difficulty_b'] == 0:
-            q['difficulty_b'] = DIFFICULTY_TO_B.get(norm, 0.0)
+        q['difficulty_level'] = _normalize_difficulty(lvl)
+        q['difficulty_b'] = _effective_b(uq)
     except Exception:
         q['difficulty_level'] = 'moderate'
         q['difficulty_b'] = DIFFICULTY_TO_B['moderate']
@@ -604,21 +635,103 @@ def _rank_bank_questions(candidates, target_b, seen_ids):
     Ties: unseen first (continue mode), then 真題, then most-missed. Shuffled first so
     equal-ranked questions vary between sessions instead of always being the same ones.
     """
-    def b_of(uq):
-        b = getattr(uq, 'difficulty_b', None)
-        if b is None or b == 0:
-            b = DIFFICULTY_TO_B.get(_normalize_difficulty(getattr(uq, 'difficulty_level', None) or 'moderate'), 0.0)
-        return b
-
     pool = list(candidates)
     random.shuffle(pool)
     pool.sort(key=lambda uq: (
         str(uq.id) in seen_ids,
-        round(abs(b_of(uq) - target_b), 2),
+        round(abs(_effective_b(uq) - target_b), 2),
         uq.question_type != '真題',
         -(uq.times_wrong or 0),
     ))
     return pool
+
+
+# ── Field calibration of question difficulty b ─────────────────────────
+CALIBRATION_MIN_N = 10      # 至少 10 名学生的计分作答才写回校准 b
+CALIBRATION_PRIOR_SD = 0.5  # 先验 N(锚点, 0.5²)：相邻两档锚点约差 1，要推翻标签需要足够的作答
+
+
+def calibrate_question_difficulty(knowledge_code=None, min_n=CALIBRATION_MIN_N):
+    """
+    Re-estimate b of approved bank questions from field data (3PL, a/c of the question).
+
+    Data: scored answers only (no retry sessions, no unreviewed AI questions), teachers
+    excluded, and only each student's first answer to a question — later attempts come
+    after the solution was shown. θ is the student's ability right before answering
+    (SessionQuestion.theta_before; older rows fall back to the session's initial θ).
+    Every run recomputes from all data with the anchor b as prior, so repeated runs give
+    the same result. difficulty_b_calibrated is written only when n >= min_n; the
+    difficulty_level label and the anchor difficulty_b are never changed.
+    """
+    query = UserQuestion.query.filter_by(is_approved=True)
+    if knowledge_code:
+        query = query.filter_by(knowledge_code=knowledge_code)
+    bank = {str(uq.id): uq for uq in query.all()}
+
+    teacher_ids = {u.id for u in User.query.filter_by(role="teacher").all()}
+    first_answers = {uq_id: {} for uq_id in bank}  # uq id -> {student_id: (is_correct, θ)}
+    rows = (
+        db.session.query(SessionQuestion, PracticeSession)
+        .join(PracticeSession, SessionQuestion.session_id == PracticeSession.session_id)
+        .filter(SessionQuestion.is_correct.isnot(None))
+        .order_by(SessionQuestion.answered_at)
+    )
+    for sq, session in rows.all():
+        if session.student_id in teacher_ids:
+            continue
+        qd = json.loads(sq.raw_ai_json)
+        uq_id = qd.get("user_question_id")
+        if uq_id not in bank or not _is_scored(session, qd):
+            continue
+        theta = sq.theta_before
+        if theta is None:
+            theta = session.initial_theta if session.initial_theta is not None else 0.0
+        first_answers[uq_id].setdefault(session.student_id, (bool(sq.is_correct), theta))
+
+    calibrated = []
+    for uq_id, uq in bank.items():
+        answers = list(first_answers[uq_id].values())
+        uq.calibration_n = len(answers)
+        if len(answers) < min_n:
+            uq.difficulty_b_calibrated = None
+            uq.calibration_se = None
+            continue
+        a, c = _question_params(json.loads(uq.raw_ai_json))
+        est = engine.estimate_b_map(
+            [x for x, _ in answers],
+            [t for _, t in answers],
+            prior_mean=_anchor_b(uq),
+            prior_sd=CALIBRATION_PRIOR_SD,
+            discrimination_a=a,
+            guessing_c=c,
+        )
+        uq.difficulty_b_calibrated = est["b"]
+        uq.calibration_se = est["se"]
+        calibrated.append({
+            "id": uq_id,
+            "knowledge_code": uq.knowledge_code,
+            "difficulty_level": _normalize_difficulty(uq.difficulty_level),
+            "difficulty_b": _anchor_b(uq),
+            "difficulty_b_calibrated": est["b"],
+            "calibration_se": est["se"],
+            "calibration_n": len(answers),
+        })
+    db.session.commit()
+    return {
+        "total": len(bank),
+        "calibrated": len(calibrated),
+        "insufficient": len(bank) - len(calibrated),
+        "min_n": min_n,
+        "items": calibrated,
+    }
+
+
+@app.cli.command("calibrate-difficulty")
+def calibrate_difficulty_command():
+    """Recalibrate bank question b from field data (for cron: flask --app app calibrate-difficulty)."""
+    summary = calibrate_question_difficulty()
+    print(f"Calibrated {summary['calibrated']}/{summary['total']} approved questions "
+          f"({summary['insufficient']} with fewer than {summary['min_n']} answers)")
 
 
 def _pending_review_owner_id():
@@ -888,7 +1001,8 @@ def submit_answer(question_id):
         SessionQuestion.query
         .filter(SessionQuestion.id == qid, SessionQuestion.student_answer.is_(None))
         .update(
-            {"student_answer": answer, "is_correct": is_correct, "answered_at": datetime.now(timezone.utc)},
+            {"student_answer": answer, "is_correct": is_correct, "answered_at": datetime.now(timezone.utc),
+             "theta_before": state.theta_ability if state else None},
             synchronize_session=False,
         )
     )
@@ -3003,13 +3117,17 @@ def list_user_questions():
             "question_type": q.question_type or "AI題",
             "difficulty_level": diff_lvl,
             "difficulty_b": diff_b,
+            "difficulty_b_calibrated": q.difficulty_b_calibrated,
+            "calibration_n": q.calibration_n or 0,
+            "calibration_se": q.calibration_se,
             "image_filenames": json.loads(q.image_filenames) if q.image_filenames else [],
             "is_parsed": q.is_parsed,
             "is_approved": q.is_approved,
             "times_wrong": q.times_wrong or 0,
             "created_at": q.created_at.isoformat() if q.created_at else "",
         })
-    return jsonify({"items": result, "total": total, "page": page, "per_page": per_page})
+    return jsonify({"items": result, "total": total, "page": page, "per_page": per_page,
+                    "calibration_min_n": CALIBRATION_MIN_N})
 
 
 @app.route("/api/user-questions", methods=["POST"])
@@ -3259,6 +3377,14 @@ def batch_review_questions():
     return Response(generate(), mimetype="text/event-stream",
                     headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no",
                              "Connection": "keep-alive"})
+
+
+@app.route("/api/user-questions/calibrate", methods=["POST"])
+@require_teacher
+def calibrate_user_questions():
+    """Recalibrate approved questions' b from scored answers (optionally one topic)."""
+    data = request.get_json(silent=True) or {}
+    return jsonify(calibrate_question_difficulty(knowledge_code=data.get("knowledge_code") or None))
 
 
 @app.route("/api/user-questions/detect-duplicates", methods=["POST"])

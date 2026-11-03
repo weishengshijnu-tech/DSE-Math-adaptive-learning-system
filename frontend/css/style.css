@@ -2755,6 +2755,16 @@ body {
     color: #ef4444;
     font-weight: 600;
 }
+.qb-diff-b {
+    font-size: .78rem;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+.qb-calib-n {
+    margin-left: 4px;
+    font-size: .7rem;
+    color: var(--text-secondary, #6b7280);
+}
 
 /* ── Quiz Metadata Bar ──────────────────────────────────── */
 .qz-meta {
