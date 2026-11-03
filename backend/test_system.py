@@ -1,5 +1,5 @@
 """
-HKDSE 數學自適應刷題系統 — 10 個測試用例
+HKDSE 數學自適應刷題系統 — 17 個測試用例
 
 執行方式:
     cd backend
@@ -12,12 +12,21 @@ import json
 import uuid
 import sys
 import os
+import tempfile
 
 # Ensure backend is on path
 sys.path.insert(0, os.path.dirname(__file__))
 
+# 必須在 import app 之前指定測試庫：app 在 import 時就會連上 DATABASE_URL 並執行遷移，
+# 之後再改 SQLALCHEMY_DATABASE_URI 不會生效，drop_all() 會落到真實的 dse_math.db 上。
+_TEST_DB_PATH = os.path.join(tempfile.mkdtemp(prefix="dse_test_"), "test.db")
+os.environ["DATABASE_URL"] = f"sqlite:///{_TEST_DB_PATH}"
+
 from app import app, db, _auth_tokens, _generate_token
-from models import KnowledgeGraph, StudentKnowledgeState, PracticeSession, SessionQuestion, LLMSettings, User
+from config import Config
+
+assert Config.SQLALCHEMY_DATABASE_URI.endswith(_TEST_DB_PATH), "測試未使用臨時數據庫，拒絕執行"
+from models import KnowledgeGraph, StudentKnowledgeState, PracticeSession, SessionQuestion, LLMSettings, User, UserQuestion
 from adaptive_engine import DSEAdaptiveEngine
 from knowledge_graph import KNOWLEDGE_GRAPH, get_topic_by_code, get_unlock_order, can_unlock
 from question_bank import get_questions
@@ -31,8 +40,7 @@ from werkzeug.security import generate_password_hash
 _TEST_TOKENS = {}  # role -> token
 
 def get_test_client():
-    """Create a Flask test client with an in-memory SQLite database."""
-    app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///:memory:"
+    """Create a Flask test client backed by the temporary SQLite database."""
     app.config["TESTING"] = True
     # clear token store
     _auth_tokens.clear()
@@ -101,12 +109,42 @@ def _auth_headers(role="student"):
     return {"Authorization": f"Bearer {token}"}
 
 
+def _correct_answer(question_id):
+    """正確答案不再隨題目下發，測試直接從數據庫讀取。"""
+    with app.app_context():
+        sq = db.session.get(SessionQuestion, uuid.UUID(question_id))
+        return json.loads(sq.raw_ai_json)["correct_answer"]
+
+
+def _wrong_answer(question_id):
+    return next(iter(sorted({"A", "B", "C", "D"} - {_correct_answer(question_id)})))
+
+
+def _start(client, code="A-01", count=5, **extra):
+    resp = client.post("/api/sessions", json={"knowledge_code": code, "count": count, **extra},
+                       headers=_auth_headers("student"))
+    assert resp.status_code == 200, resp.get_json()
+    sid = resp.get_json()["session_id"]
+    qs = client.get(f"/api/sessions/{sid}/questions", headers=_auth_headers("student")).get_json()["questions"]
+    return sid, qs
+
+
+def _answer(client, qid, answer):
+    return client.post(f"/api/questions/{qid}/answer", json={"answer": answer},
+                       headers=_auth_headers("student")).get_json()
+
+
+def _theta(code, student_id=1):
+    with app.app_context():
+        return StudentKnowledgeState.query.filter_by(student_id=student_id, knowledge_code=code).first().theta_ability
+
+
 # ════════════════════════════════════════════════════════════════════════
 # 测试用例 1: 知识图谱 API 返回正确结构
 # ════════════════════════════════════════════════════════════════════════
 
 def test_01_knowledge_graph_returns_correct_structure():
-    """验证 /api/knowledge-graph 返回完整知识图谱，所有知识点已解锁。"""
+    """验证 /api/knowledge-graph 返回完整知识图谱；新学生只有无前置的知识点处于已解锁。"""
     client = get_test_client()
     resp = client.get("/api/knowledge-graph?student_id=1", headers=_auth_headers("student"))
     assert resp.status_code == 200
@@ -117,21 +155,24 @@ def test_01_knowledge_graph_returns_correct_structure():
 
     # 每个知识点应有必需字段
     required_fields = {"code", "name", "name_en", "module", "parent_codes",
-                       "core_points", "dse_weight", "is_unlocked", "theta"}
+                       "core_points", "dse_weight", "is_unlocked", "is_passed", "missing_prereqs", "theta"}
     for topic in data:
         missing = required_fields - set(topic.keys())
         assert not missing, f"知识点 {topic.get('code')} 缺少字段: {missing}"
 
-    # 所有知识点应已解锁
+    # 解锁 = 前置全部通过；新学生尚未通过任何知识点
     for topic in data:
-        assert topic["is_unlocked"] is True, f"{topic['code']} 应已解锁"
+        assert topic["is_passed"] is False
+        assert topic["is_unlocked"] is (not topic["parent_codes"]), f"{topic['code']} 解锁状态错误"
+        assert topic["missing_prereqs"] == topic["parent_codes"]
         assert topic["theta"] == 0.0, f"{topic['code']} 初始 θ 应为 0.0"
+        assert topic["confidence"] == "low"
 
-    print("[PASS] 测试1 通过: 知识图谱 API 返回正确结构，所有知识点已解锁")
+    print("[PASS] 测试1 通过: 知识图谱 API 返回正确结构，解锁状态由前置通过情况决定")
 
 
 # ════════════════════════════════════════════════════════════════════════
-# 测试用例 2: 未解锁知识点无法创建练习
+# 测试用例 2: 任意知识点均可自由练习（解锁只作推荐，不硬拦）
 # ════════════════════════════════════════════════════════════════════════
 
 def test_02_any_topic_can_create_session():
@@ -179,15 +220,21 @@ def test_03_create_session_and_get_questions():
     questions = qdata["questions"]
     assert len(questions) >= 1
 
-    # 每道题应有完整结构
+    # 每道题应有完整结构，作答前不下发答案、陷阱与解析
     for q in questions:
         assert "question" in q and len(q["question"]) > 0
         assert set(q["options"].keys()) == {"A", "B", "C", "D"}
-        assert q["correct_answer"] in {"A", "B", "C", "D"}
-        assert len(q["hkdse_trap"]) > 0
-        assert len(q["solution"]) > 0
+        assert "correct_answer" not in q
+        assert "hkdse_trap" not in q
+        assert "solution" not in q
         assert q["student_answer"] is None
         assert q["is_correct"] is None
+
+    # 作答后才返回答案与解析
+    _answer(client, questions[0]["id"], _correct_answer(questions[0]["id"]))
+    q0 = client.get(f"/api/sessions/{sid}/questions", headers=_auth_headers("student")).get_json()["questions"][0]
+    assert q0["correct_answer"] in {"A", "B", "C", "D"}
+    assert len(q0["hkdse_trap"]) > 0 and len(q0["solution"]) > 0
 
     print(f"[PASS] 测试3 通过: 创建会话成功，获得 {len(questions)} 道题")
 
@@ -213,7 +260,7 @@ def test_04_correct_answer_increases_theta():
 
     # 用正确答案作答
     resp = client.post(f"/api/questions/{q['id']}/answer", json={
-        "answer": q["correct_answer"],
+        "answer": _correct_answer(q["id"]),
     }, headers=_auth_headers("student"))
     assert resp.status_code == 200
     result = resp.get_json()
@@ -241,14 +288,13 @@ def test_05_wrong_answer_decreases_theta():
 
     # 答对第一题
     q0 = questions[0]
-    wrong_options = {"A", "B", "C", "D"} - {q0["correct_answer"]}
     client.post(f"/api/questions/{q0['id']}/answer", json={
-        "answer": q0["correct_answer"],
+        "answer": _correct_answer(q0["id"]),
     }, headers=_auth_headers("student"))
 
     # 答错第二题
     q1 = questions[1]
-    wrong_answer = next(iter({"A", "B", "C", "D"} - {q1["correct_answer"]}))
+    wrong_answer = _wrong_answer(q1["id"])
     resp = client.post(f"/api/questions/{q1['id']}/answer", json={
         "answer": wrong_answer,
     }, headers=_auth_headers("student"))
@@ -308,7 +354,7 @@ def test_07_perfect_score_returns_excellent():
     # 全部答对
     for q in questions:
         client.post(f"/api/questions/{q['id']}/answer", json={
-            "answer": q["correct_answer"],
+            "answer": _correct_answer(q["id"]),
         }, headers=_auth_headers("student"))
 
     # 完成会话
@@ -318,6 +364,9 @@ def test_07_perfect_score_returns_excellent():
     assert result["action"] == "EXCELLENT"
     assert result["accuracy"] == 100.0
     assert result["correct_count"] == len(questions)
+    # 正式会话达标 → 本章通过，并解锁前置已满足的子节点（A-02、A-04 只依赖 A-01）
+    assert result["passed"] is True
+    assert set(result["unlocked_next"]) == {"A-02", "A-04"}
 
     print(f"[PASS] 测试7 通过: {result['accuracy']}% 正确率，評級 EXCELLENT")
 
@@ -344,10 +393,10 @@ def test_08_below_threshold_needs_practice():
     for i, q in enumerate(questions):
         if i < 2:
             client.post(f"/api/questions/{q['id']}/answer", json={
-                "answer": q["correct_answer"],
+                "answer": _correct_answer(q["id"]),
             }, headers=_auth_headers("student"))
         else:
-            wrong = next(iter({"A", "B", "C", "D"} - {q["correct_answer"]}))
+            wrong = _wrong_answer(q["id"])
             client.post(f"/api/questions/{q['id']}/answer", json={
                 "answer": wrong,
             }, headers=_auth_headers("student"))
@@ -357,6 +406,7 @@ def test_08_below_threshold_needs_practice():
     result = resp.get_json()
     assert result["action"] == "NEEDS_PRACTICE"
     assert result["accuracy"] == 40.0
+    assert result["passed"] is False
 
     print(f"[PASS] 测试8 通过: {result['accuracy']}% 正确率，評級 NEEDS_PRACTICE")
 
@@ -426,6 +476,228 @@ def test_10_knowledge_graph_dag_integrity():
 
 
 # ════════════════════════════════════════════════════════════════════════
+# 测试用例 11: 错题重练只作练习 —— 不更新 θ、不判定过关
+# ════════════════════════════════════════════════════════════════════════
+
+def test_11_retry_session_is_practice_only():
+    client = get_test_client()
+    sid, qs = _start(client, "A-01", 5)
+    for q in qs:
+        _answer(client, q["id"], _wrong_answer(q["id"]))
+    client.post(f"/api/sessions/{sid}/complete", headers=_auth_headers("student"))
+    theta_before = _theta("A-01")
+
+    resp = client.post(f"/api/sessions/{sid}/retry-wrong", headers=_auth_headers("student"))
+    retry = resp.get_json()
+    assert retry["session_type"] == "retry"
+    rqs = client.get(f"/api/sessions/{retry['session_id']}/questions", headers=_auth_headers("student")).get_json()["questions"]
+    for q in rqs:
+        assert q["scored"] is False
+        r = _answer(client, q["id"], _correct_answer(q["id"]))
+        assert r["scored"] is False and r["theta_gain"] == 0.0
+    result = client.post(f"/api/sessions/{retry['session_id']}/complete", headers=_auth_headers("student")).get_json()
+
+    assert result["accuracy"] == 100.0
+    assert result["passed"] is False and result["pass_blocked_reason"] == "retry"
+    assert "unlocked_next" not in result
+    assert _theta("A-01") == theta_before
+    with app.app_context():
+        assert StudentKnowledgeState.query.filter_by(student_id=1, knowledge_code="A-01").first().is_passed is False
+    print("[PASS] 测试11 通过: 错题重练不更新 θ、不解锁")
+
+
+# ════════════════════════════════════════════════════════════════════════
+# 测试用例 12: 重复提交不重复计 θ；已结束会话拒绝作答
+# ════════════════════════════════════════════════════════════════════════
+
+def test_12_duplicate_submit_and_completed_session():
+    client = get_test_client()
+    sid, qs = _start(client, "A-01", 5)
+    q = qs[0]
+    first = _answer(client, q["id"], _correct_answer(q["id"]))
+    theta_after_first = _theta("A-01")
+    again = _answer(client, q["id"], _correct_answer(q["id"]))
+    switched = _answer(client, q["id"], _wrong_answer(q["id"]))
+    assert again["already_answered"] is True and switched["already_answered"] is True
+    assert switched["is_correct"] is True, "首次作答结果不应被覆盖"
+    assert _theta("A-01") == theta_after_first
+    assert first["new_theta"] == round(theta_after_first, 2)
+
+    client.post(f"/api/sessions/{sid}/complete", headers=_auth_headers("student"))
+    resp = client.post(f"/api/questions/{qs[1]['id']}/answer", json={"answer": "A"}, headers=_auth_headers("student"))
+    assert resp.status_code == 409
+    print("[PASS] 测试12 通过: 重复提交与已结束会话均被拦截")
+
+
+# ════════════════════════════════════════════════════════════════════════
+# 测试用例 13: total_questions = 实际下发题数；计分题不足不判定过关
+# ════════════════════════════════════════════════════════════════════════
+
+def test_13_total_questions_matches_served():
+    client = get_test_client()
+    sid, qs = _start(client, "A-03", 5)   # 预置题库 A-03 只有 3 题
+    assert len(qs) == 3
+    for q in qs:
+        _answer(client, q["id"], _correct_answer(q["id"]))
+    result = client.post(f"/api/sessions/{sid}/complete", headers=_auth_headers("student")).get_json()
+    assert result["total_questions"] == 3
+    assert result["accuracy"] == 100.0 and result["passed"] is True
+
+    sid, qs = _start(client, "A-03", 2)
+    for q in qs:
+        _answer(client, q["id"], _correct_answer(q["id"]))
+    result = client.post(f"/api/sessions/{sid}/complete", headers=_auth_headers("student")).get_json()
+    assert result["passed"] is False and result["pass_blocked_reason"] == "too_few_scored"
+    print("[PASS] 测试13 通过: 正确率按实际题数计算")
+
+
+def _seed_bank(code, levels, question_type="真題"):
+    """Seed approved bank questions; returns {question text: level}."""
+    seeded = {}
+    with app.app_context():
+        for i, lvl in enumerate(levels):
+            text_ = f"{code} {lvl} #{i}"
+            db.session.add(UserQuestion(
+                student_id=2, knowledge_code=code, is_approved=True, question_type=question_type,
+                raw_ai_json=json.dumps({
+                    "question": text_, "options": {"A": "1", "B": "2", "C": "3", "D": "4"},
+                    "correct_answer": "A", "hkdse_trap": "t", "solution": "s", "difficulty": lvl,
+                }, ensure_ascii=False),
+            ))
+            seeded[text_] = lvl
+        db.session.commit()
+    return seeded
+
+
+# ════════════════════════════════════════════════════════════════════════
+# 测试用例 14: 题库按 b* 选题（θ=0 → b*≈-0.31 → 优先 moderate）
+# ════════════════════════════════════════════════════════════════════════
+
+def test_14_bank_selection_follows_target_difficulty():
+    client = get_test_client()
+    seeded = _seed_bank("G-01", ["very_demanding"] * 4 + ["easy"] * 4 + ["moderate"] * 3 + ["demanding"] * 3)
+    with app.app_context():   # 难题被做错最多次 —— 旧逻辑会优先选它们
+        for uq in UserQuestion.query.filter_by(knowledge_code="G-01").all():
+            if "very_demanding" in uq.raw_ai_json:
+                uq.times_wrong = 50
+        db.session.commit()
+
+    _, qs = _start(client, "G-01", 3)
+    assert [seeded[q["question"]] for q in qs] == ["moderate"] * 3
+    _, qs = _start(client, "G-01", 6)
+    levels = [seeded[q["question"]] for q in qs]
+    assert levels[:3] == ["moderate"] * 3 and set(levels[3:]) == {"demanding"}, levels
+    print("[PASS] 测试14 通过: 按难度接近 b* 选题")
+
+
+# ════════════════════════════════════════════════════════════════════════
+# 测试用例 15: AI 题进入待审队列、只作练习不计分
+# ════════════════════════════════════════════════════════════════════════
+
+def test_15_ai_questions_are_unscored_and_queued():
+    import app as app_module
+    client = get_test_client()
+    with app.app_context():
+        LLMSettings.query.first().api_key = "test-key"
+        db.session.commit()
+
+    def fake_generate(self, code, name, points, difficulty, count, lang="zh-HK", examples=None):
+        return [{"question": f"AI {i}", "options": {"A": "1", "B": "2", "C": "3", "D": "4"},
+                 "correct_answer": "B", "hkdse_trap": "t", "solution": "s"} for i in range(count)]
+
+    original = app_module.LLMService.generate_questions
+    app_module.LLMService.generate_questions = fake_generate
+    try:
+        sid, qs = _start(client, "V-01", 6)   # 预置题库 4 题 + AI 2 题
+    finally:
+        app_module.LLMService.generate_questions = original
+
+    ai = [q for q in qs if q["question"].startswith("AI ")]
+    assert len(qs) == 6 and len(ai) == 2
+    assert all(q["scored"] is False for q in ai)
+    assert all(q["scored"] is True for q in qs if q not in ai)
+
+    theta0 = _theta("V-01")
+    r = _answer(client, ai[0]["id"], "B")
+    assert r["is_correct"] is True and r["scored"] is False
+    assert _theta("V-01") == theta0
+
+    with app.app_context():
+        pending = UserQuestion.query.filter_by(knowledge_code="V-01", is_approved=False).all()
+        assert len(pending) == 2
+        assert all(p.student_id == 2 for p in pending), "待审题应归属教师，才会出现在题库管理"
+        assert all("unreviewed" not in p.raw_ai_json for p in pending)
+
+    teacher_list = client.get("/api/user-questions?is_approved=false", headers=_auth_headers("teacher")).get_json()
+    assert teacher_list["total"] == 2
+    assert {i["knowledge_code"] for i in teacher_list["items"]} == {"V-01"}
+    print("[PASS] 测试15 通过: AI 题不计分且进入待审队列")
+
+
+# ════════════════════════════════════════════════════════════════════════
+# 测试用例 16: θ 估计无偏，且小步长不会因四舍五入冻结
+# ════════════════════════════════════════════════════════════════════════
+
+def test_16_theta_update_is_unbiased():
+    import random
+    engine = DSEAdaptiveEngine()
+    for true in (1.0, -1.0):
+        finals = []
+        for seed in range(40):
+            rng = random.Random(seed)
+            t = 0.0
+            for i in range(300):
+                b = engine.get_next_difficulty(t, 1.0, 0.25)
+                p = engine.get_expected_score(true, b, 1.0, 0.25)
+                t = engine.update_theta(t, b, rng.random() < p, 1.0, 0.25, attempts=i)
+            finals.append(t)
+        mean = sum(finals) / len(finals)
+        assert abs(mean - true) < 0.15, f"真实 θ={true} 时估计均值 {mean:.3f} 偏差过大"
+
+    # 大量作答后步长有下限，仍能移动
+    t = engine.update_theta(0.0, 0.0, True, 1.0, 0.25, attempts=1000)
+    assert t > 0.0
+    print("[PASS] 测试16 通过: θ 更新无偏")
+
+
+# ════════════════════════════════════════════════════════════════════════
+# 测试用例 17: 解锁要求所有前置都「已通过」
+# ════════════════════════════════════════════════════════════════════════
+
+def _pass_topic(client, code):
+    sid, qs = _start(client, code, 5)
+    for q in qs:
+        _answer(client, q["id"], _correct_answer(q["id"]))
+    result = client.post(f"/api/sessions/{sid}/complete", headers=_auth_headers("student")).get_json()
+    assert result["passed"] is True, result
+    return result
+
+
+def test_17_unlock_requires_all_parents_passed():
+    client = get_test_client()
+    kg = lambda: {t["code"]: t for t in client.get("/api/knowledge-graph", headers=_auth_headers("student")).get_json()}
+
+    result = _pass_topic(client, "G-01")
+    assert "G-02" not in result["unlocked_next"], "G-02 还需要 A-02 通过"
+    assert kg()["G-02"]["is_unlocked"] is False
+    assert kg()["G-02"]["missing_prereqs"] == ["A-02"]
+
+    _pass_topic(client, "A-01")
+    result = _pass_topic(client, "A-02")
+    assert "G-02" in result["unlocked_next"]
+    topics = kg()
+    assert topics["G-02"]["is_unlocked"] is True and topics["A-02"]["is_passed"] is True
+    assert topics["A-02"]["answered_count"] == 4 and topics["A-02"]["se"] < 1.0
+    assert topics["A-04"]["mastery"] == 0.0, "刚解锁、未作答的章节不应显示掌握度"
+    dash = client.get("/api/dashboard", headers=_auth_headers("student")).get_json()
+    with app.app_context():
+        expected = [s.theta_ability for s in StudentKnowledgeState.query.filter_by(student_id=1).all()
+                    if s.knowledge_code in ("G-01", "A-01", "A-02")]
+    assert dash["avg_theta"] == round(sum(expected) / 3, 2), "平均 θ 只应计入有作答的章节"
+    print("[PASS] 测试17 通过: 前置全部通过才解锁")
+
+
+# ════════════════════════════════════════════════════════════════════════
 # 主入口
 # ════════════════════════════════════════════════════════════════════════
 
@@ -441,10 +713,17 @@ if __name__ == "__main__":
         test_08_below_threshold_needs_practice,
         test_09_llm_settings_crud,
         test_10_knowledge_graph_dag_integrity,
+        test_11_retry_session_is_practice_only,
+        test_12_duplicate_submit_and_completed_session,
+        test_13_total_questions_matches_served,
+        test_14_bank_selection_follows_target_difficulty,
+        test_15_ai_questions_are_unscored_and_queued,
+        test_16_theta_update_is_unbiased,
+        test_17_unlock_requires_all_parents_passed,
     ]
 
     print("=" * 60)
-    print("  HKDSE 數學自適應刷題系統 — 測試套件 (10 個用例)")
+    print("  HKDSE 數學自適應刷題系統 — 測試套件 (17 個用例)")
     print("=" * 60)
     print()
 

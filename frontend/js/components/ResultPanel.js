@@ -18,6 +18,14 @@ const ResultPanel = {
                     <template v-else>{{ t('practiceTitle') }}</template>
                 </div>
                 <div class="result-message">{{ result.message }}</div>
+                <div v-if="result.passed" class="result-pass-status pass-ok">
+                    {{ t('passOk') }}<template v-if="result.unlocked_next && result.unlocked_next.length"> · {{ t('passUnlocked', { codes: result.unlocked_next.join(', ') }) }}</template>
+                </div>
+                <div v-else-if="result.pass_blocked_reason === 'retry'" class="result-pass-status pass-info">{{ t('passBlockedRetry') }}</div>
+                <div v-else-if="result.pass_blocked_reason === 'too_few_scored'" class="result-pass-status pass-info">{{ t('passBlockedFewScored') }}</div>
+                <div v-if="result.scored_total != null && result.scored_total < result.total_questions && result.session_type !== 'retry'" class="result-pass-status pass-info">
+                    {{ t('unscoredNote', { n: result.total_questions - result.scored_total }) }}
+                </div>
 
                 <div class="result-stats">
                     <div class="stat-item">

@@ -631,6 +631,25 @@ body {
     color: var(--gray-500);
     margin-bottom: 20px;
 }
+.result-pass-status {
+    display: inline-block;
+    margin: -8px auto 16px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: .9rem;
+}
+.result-pass-status.pass-ok { background: #dcfce7; color: #166534; }
+.result-pass-status.pass-info { background: var(--gray-100, #f3f4f6); color: var(--gray-600, #4b5563); }
+.topic-badge {
+    font-size: .75rem;
+    padding: 2px 8px;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+.badge-passed { background: #dcfce7; color: #166534; }
+.badge-open { background: #dbeafe; color: #1e40af; }
+.badge-prereq { background: var(--gray-100, #f3f4f6); color: var(--gray-500, #6b7280); }
+.qz-practice { background: #fef3c7; color: #92400e; }
 .result-stats {
     display: flex;
     justify-content: center;
