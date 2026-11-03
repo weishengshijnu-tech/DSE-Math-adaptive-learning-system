@@ -126,8 +126,9 @@ DSE官方把卷子难度按 **2:3:3:2** 分四档，系统完全照搬：
 **谁来打标签？**
 1. **AI初标**：上传时AI按上面的定义先打一遍（已写进提示词，例图也给了）。
 2. **老师复核**：在「题库管理」可以逐题或批量改档位，也可以让 AI 审查后再改。
+3. **实战校准**：学生做得越多，系统越清楚这道题真实有多难——比预期做错得多，`b` 就上调；做对得多，就下调。一道题攒够 `10` 名学生的计分作答后，老师在「题库管理」点一下「實戰校準 b」（也可以让服务器每晚定时跑），校准后的 `b` 就用于选题和计分。原来的难度标签保留不动，题库里两个值并排显示，方便对照。
 
-> 目前每道题的 `b` 就是它所在档位的固定值，**还不会根据学生作答自动校准**（计划中的功能）。所以档位标得准不准，直接影响选题和能力估计，老师审核时值得多看一眼。
+> 新题在攒够作答之前，`b` 就是它所在档位的固定值，所以档位标得准不准，直接影响选题和能力估计，老师审核时值得多看一眼；之后实测数据会逐步修正它，做的人越多越准。
 
 ---
 
@@ -231,7 +232,7 @@ DSE官方把卷子难度按 **2:3:3:2** 分四档，系统完全照搬：
 
 ## 9. 家长最关心的4个问题
 
-**Q1：AI打的难度准吗？** 不一定，所以要老师审核时把关。目前题目难度固定在所标档位，还不会根据作答数据自动校准（计划中）。AI 现场出的题在老师审核前不计分，不会影响孩子的能力值和通过判定。
+**Q1：AI打的难度准吗？** 不一定，所以要老师审核时把关。一道题有 `10` 名学生做过后，就能用实测数据校准 `b`（老师一键或定时运行），做的人越多越准；校准值附带 `SE`，`SE` 越小越可信。AI 现场出的题在老师审核前不计分，不会影响孩子的能力值和通过判定。
 
 **Q2：会不会越做越难，孩子受挫？** 不会。杆子永远比你低一点点（`b*≈θ-0.3`），这组答错多了 θ 下降，下一组就自动变易，保证在“最近发展区”。
 
@@ -261,7 +262,7 @@ DSE官方把卷子难度按 **2:3:3:2** 分四档，系统完全照搬：
 
 **能力 `θ`（theta）**：学生对某知识点（如 `A-02 一元二次方程`）的潜在特质，`θ∈[-3,3]`，`θ=0` 为年级均值，`±1` 约差/优于 `73%` 同龄人。`backend/models.py:94 StudentKnowledgeState.theta_ability` 按 `student_id × knowledge_code` 独立存储（存原始浮点值，只在接口输出时保留两位小数）。
 
-**难度 `b`**：题目使 `50%（1PL）` 或 `62.5%（3PL四选一）` 学生答对所需的 `θ`。`UserQuestion.difficulty_b` `models.py:162` 四档锚（目前固定，不随作答校准）：
+**难度 `b`**：题目使 `50%（1PL）` 或 `62.5%（3PL四选一）` 学生答对所需的 `θ`。`UserQuestion.difficulty_b` `models.py:162` 四档锚（实战校准值另存 `difficulty_b_calibrated`，见 A4）：
 
 | DSE官方 | 系统标签 | 占比 `2:3:3:2` | `b` | 典型特征 |
 |---|---|---|---|---|
@@ -345,13 +346,27 @@ $$\big(\ \text{已见过}_i\ (\text{仅继续练习模式}),\ \ |b_i-b^*|,\ \ \t
 
 不足 $N$ 道时依次用内置静态题库（按 `moderate` 计）和 AI 现场生成补足；AI 题标记 `unreviewed`，不计分。
 
-**背景**：$|b-b^*|$ 最小即 3PL 下信息量最大，这是 CAT 文献中的 *maximum information item selection*（Lord 1980）；"错次数多"作末级排序，让易错题多出现。**局限**：一组题在建卷时一次选定，组内作答只更新 $\theta$，不改变本组剩余题目（逐题自适应开发中）；四档锚点使 $b$ 只有 4 个取值，组内题目往往同档。
+**背景**：$|b-b^*|$ 最小即 3PL 下信息量最大，这是 CAT 文献中的 *maximum information item selection*（Lord 1980）；"错次数多"作末级排序，让易错题多出现。**局限**：一组题在建卷时一次选定，组内作答只更新 $\theta$，不改变本组剩余题目（逐题自适应开发中）；未校准的题 $b$ 只有 4 个锚点取值，组内题目往往同档。
 
-### A4. 题参自校准（尚未实现）
+### A4. 题参实战校准（让 $b$ 越用越准）
 
-**现状**：题目 $b$ 固定为四档锚点，只在 AI 打标、AI 审查或教师编辑时改变；`times_wrong` 只是全局累计错误次数（不是错误率），仅用于选题的末级排序。
+实现：`app.py calibrate_question_difficulty()` + `adaptive_engine.py estimate_b_map()`。对每道已审核题，把每名作答者的能力固定为其**答这题之前**的 $\theta_i$（作答时存入 `session_questions.theta_before`；该列出现之前的旧作答回退到会话的 `initial_theta`），在 3PL（题目自身的 $a,c$，默认 $a=1,\ c=0.25$）下求 $b$ 的 MAP 估计：
 
-**计划**：以作答者当时的 $\theta$ 为已知量，在 3PL 下对每道题做 MAP 估计 $b$（先验以档位锚点为均值），样本数达阈值后才采用校准值。严格做法是 Marginal MLE（Bock & Aitkin 1981）。在此之前，档位标注的准确性直接决定选题与能力估计的质量，请认真审核。
+$$\hat b=\arg\max_b\ \sum_i\big[X_i\ln P_i+(1-X_i)\ln(1-P_i)\big]-\frac{(b-b_0)^2}{2\cdot 0.5^2},\qquad P_i=c+\frac{1-c}{1+e^{-a(\theta_i-b)}}$$
+
+先验均值 $b_0$ 是题目的锚点 `difficulty_b`（四档锚点，或老师手设的值），SD $=0.5$：相邻两档相差约 $1$，标签要错一档，需要足够多的作答才能推翻。
+
+- **计入哪些作答**：只计**计分**作答——排除重练会话（`session_type='retry'`）、未审核 AI 题（`unreviewed`）和教师账号；同一学生同一题只取**首次**作答（之后已看过答案和解析）。$n$ 即作答学生数。
+- **阈值**：$n\ge10$ 才写回 `difficulty_b_calibrated`（同时记录 `calibration_se`、`calibration_n`）；不足时为空，继续用锚点。
+- **不改标签**：`difficulty_level` 和锚点 `difficulty_b` 保持不变；选题（`_rank_bank_questions`）和建卷时写入 `question_difficulty`（作答更新 $\theta$ 所用的 $b$）都优先取校准值。
+- **每次全量重算**：每次都以锚点为先验、用全部作答从头估计，重复运行结果相同，不会累积漂移。
+- **触发**：教师在「题库管理」点「實戰校準 b」（筛选了知识点时只校准该章），或定时运行 `cd backend && flask --app app calibrate-difficulty`（如 cron 每晚一次）。
+
+**精度量级**：$c=0.25$ 时单次作答的信息量最多约 $0.15$，而先验精度为 $1/0.5^2=4$，所以刚满 $10$ 人时估计仍明显向锚点收缩；按 `test_system.py` 测试 18 的模拟，$100$ 次作答后平均误差约 $0.35$，$300$ 次约 $0.15$。题库管理同时显示校准值的 `SE`，可据此判断可信度。
+
+**背景**：这是固定能力下的单题贝叶斯标定（item calibration with fixed abilities）。严格做法是人、题参数联合估计的 Marginal MLE（Bock & Aitkin 1981），需要更大的样本和离线批处理；固定 $\theta$ + 锚点先验在题库冷启动阶段更稳健。
+
+**`times_wrong`** 只是全局累计错误次数（不是错误率），仍仅用于选题的末级排序；校准用的是上面的 MAP 估计。
 
 ### A5. 教师复盘用例（小明 `A-02` 5题，$\theta_0=0$，$b^*=-0.31$，$c=0.25$）
 
@@ -462,8 +477,8 @@ DSE刷题系统/
 | `users` | role(student/teacher), wx_openid | 【用户】账号 |
 | `student_knowledge_states` | PK(student_id,knowledge_code), **theta_ability**, **is_passed**, is_unlocked(冗余快照) | 【用户】每生每章能力与通过状态；解锁由前置 is_passed 实时计算 |
 | `practice_sessions` | UUID pk, target_difficulty, **initial_theta**(快照), **session_type**(normal/retry), total_questions(实际出题数), correct_count | 【用户】一次练习 |
-| `session_questions` | order_index, **question_difficulty**(逐题b), raw_ai_json(JSON，未审核 AI 题带 `unreviewed`), student_answer/is_correct（只记首次作答） | 【用户】会话内逐题流水 |
-| `user_questions` | raw_ai_json, knowledge_code FK, exam_year/question_number/source_label, is_approved, question_type(真題/模擬題/AI題), **difficulty_level/difficulty_b**(四档2:3:3:2), times_wrong | 【题库】教师题库 |
+| `session_questions` | order_index, **question_difficulty**(逐题b), raw_ai_json(JSON，未审核 AI 题带 `unreviewed`), student_answer/is_correct（只记首次作答）, theta_before(答题前θ，校准用) | 【用户】会话内逐题流水 |
+| `user_questions` | raw_ai_json, knowledge_code FK, exam_year/question_number/source_label, is_approved, question_type(真題/模擬題/AI題), **difficulty_level/difficulty_b**(四档2:3:3:2 标签与锚点), **difficulty_b_calibrated**/calibration_n/calibration_se(实战校准), times_wrong | 【题库】教师题库 |
 | `dse_knowledge_graph` | code PK(A-01..M-01), parent_code | 【静态】DAG 参考表 |
 | `llm_settings` / `image_parse_llm_settings` / `mineru_settings` | api_url/api_key/model_name | 【配置】三组独立凭据 |
 | `prompt_settings` | vision/markdown/review × zh/en 六个 TEXT 列 | 【配置】可编辑提示词 |
@@ -488,6 +503,7 @@ DSE刷题系统/
 | `GET/POST /api/settings/prompts[+/defaults/reset]` | 读auth/写teacher | 提示词查看编辑（上传页可视化）|
 | `GET/POST /api/user-questions` + `/batch` + `/review` + `/batch-review(SSE)` | teacher | 题库CRUD/批量审核删除改标/AI审查（四档难度回填）|
 | `POST /api/user-questions/detect-duplicates` / `check-topic-match` (SSE) | teacher | LLM 查重（滑动窗口15题）/标签匹配校验 |
+| `POST /api/user-questions/calibrate` `{knowledge_code?}` | teacher | 按计分作答 MAP 校准已审核题的 `b`（≥10 名学生才写回）；定时任务用 `flask --app app calibrate-difficulty` |
 | `GET /api/dashboard` · `/leaderboard` | auth | 个人报告 / 排行榜 |
 
 鉴权中间件：`@app.before_request` 解析 `Authorization: Bearer` 注入 `g.user`；装饰器 `@require_auth` / `@require_teacher`。
@@ -546,7 +562,7 @@ python seed_db.py                               # 生产库初始化种子
 - **备份**：`dse_math.db` 单文件冷拷贝即可；`uploads/` 存题目图。
 - **缓存失效**：改解析逻辑后递增 `PARSE_CACHE_VERSION`。
 - **加列**：在 `_migrate_users()` 加一段 `PRAGMA table_info` + `ALTER TABLE`。
-- **已知限制**：token 内存态重启即失效；Flask dev server 单进程（生产建议 gunicorn/waitress + 反代）；AI 生成题目质量依赖所配模型，审查闭环（review→apply-fix→人工approve）不可跳过；组内不做逐题自适应、题目 b 不随作答校准；练习会话生成的 AI 待审题暂无数量上限。
+- **已知限制**：token 内存态重启即失效；Flask dev server 单进程（生产建议 gunicorn/waitress + 反代）；AI 生成题目质量依赖所配模型，审查闭环（review→apply-fix→人工approve）不可跳过；组内不做逐题自适应；题目 b 的校准需教师触发或定时运行（不随每次作答实时更新），且少于约 100 次作答时仍明显偏向档位锚点；练习会话生成的 AI 待审题暂无数量上限。
 
 ### B9. 安全要点
 

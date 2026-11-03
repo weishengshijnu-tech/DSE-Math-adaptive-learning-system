@@ -1,5 +1,5 @@
 """
-HKDSE 數學自適應刷題系統 — 17 個測試用例
+HKDSE 數學自適應刷題系統 — 20 個測試用例
 
 執行方式:
     cd backend
@@ -13,6 +13,7 @@ import uuid
 import sys
 import os
 import tempfile
+from datetime import datetime, timezone
 
 # Ensure backend is on path
 sys.path.insert(0, os.path.dirname(__file__))
@@ -698,6 +699,129 @@ def test_17_unlock_requires_all_parents_passed():
 
 
 # ════════════════════════════════════════════════════════════════════════
+# 测试用例 18: 题目 b 的 MAP 校准随作答数增加从锚点收敛到真实值
+# ════════════════════════════════════════════════════════════════════════
+
+def test_18_item_calibration_converges_to_true_b():
+    import random
+    engine = DSEAdaptiveEngine()
+    for anchor, true_b in ((-0.3, 1.0), (0.6, -1.0)):   # 标签低估 / 高估各一例
+        errors = []
+        for n in (30, 100, 300):
+            errs = []
+            for seed in range(30):
+                rng = random.Random(seed)
+                thetas = [rng.uniform(true_b - 1, true_b + 1) for _ in range(n)]
+                xs = [rng.random() < engine.get_expected_score(t, true_b, 1.0, 0.25) for t in thetas]
+                est = engine.estimate_b_map(xs, thetas, prior_mean=anchor, prior_sd=0.5)
+                errs.append(abs(est["b"] - true_b))
+            errors.append(sum(errs) / len(errs))
+        assert errors[0] < abs(anchor - true_b), f"锚点 {anchor} → 真值 {true_b}：校准没有离开锚点 {errors}"
+        assert errors[0] > errors[1] > errors[2], f"误差应随作答数递减 {errors}"
+        assert errors[2] < 0.25, f"300 次作答后误差 {errors[2]:.3f} 过大"
+    # 没有作答时就是锚点
+    assert engine.estimate_b_map([], [], prior_mean=0.6)["b"] == 0.6
+    print("[PASS] 测试18 通过: b 校准从锚点向真实值收敛")
+
+
+# ════════════════════════════════════════════════════════════════════════
+# 测试用例 19: 题库校准 —— 计分作答够阈值才写回，标签不变，选题/作答用校准 b
+# ════════════════════════════════════════════════════════════════════════
+
+def _seed_answers(uq_text, code, student_ids, correct, theta=0.5, session_type="normal", unreviewed=False):
+    """Record one answered session per student on the bank question whose stem is uq_text."""
+    with app.app_context():
+        uq = next(u for u in UserQuestion.query.filter_by(knowledge_code=code).all()
+                  if json.loads(u.raw_ai_json)["question"] == uq_text)
+        qd = dict(json.loads(uq.raw_ai_json), user_question_id=str(uq.id))
+        if unreviewed:
+            qd["unreviewed"] = True
+        for i, sid in enumerate(student_ids):
+            ps = PracticeSession(student_id=sid, knowledge_code=code, initial_theta=theta,
+                                 status="COMPLETED", session_type=session_type, total_questions=1)
+            db.session.add(ps)
+            db.session.flush()
+            db.session.add(SessionQuestion(
+                session_id=ps.session_id, order_index=1, question_difficulty=uq.difficulty_b,
+                raw_ai_json=json.dumps(qd, ensure_ascii=False), student_answer="A",
+                is_correct=correct(i), theta_before=theta, answered_at=datetime.now(timezone.utc),
+            ))
+        db.session.commit()
+        return str(uq.id)
+
+
+def test_19_bank_calibration_writes_back_and_is_used():
+    import app as app_module
+    client = get_test_client()
+    code = "G-01"
+    _seed_bank(code, ["moderate", "moderate"])
+    _seed_bank("A-01", ["moderate"])
+    with app.app_context():   # 未审核的题不参与校准
+        UserQuestion.query.filter_by(knowledge_code="A-01").first().is_approved = False
+        db.session.commit()
+
+    students = list(range(100, 130))
+    guessing = lambda i: i % 4 == 0          # θ=0.5 的学生只有 ~25% 答对 → 这题远比 moderate 难
+    hard_id = _seed_answers(f"{code} moderate #0", code, students, guessing)
+    _seed_answers(f"{code} moderate #0", code, students[:5], lambda i: True)          # 同一学生再做：不计
+    _seed_answers(f"{code} moderate #0", code, range(200, 240), lambda i: True, session_type="retry")
+    _seed_answers(f"{code} moderate #0", code, range(300, 340), lambda i: True, unreviewed=True)
+    _seed_answers(f"{code} moderate #0", code, [2] * 1, lambda i: True)              # 教师作答：不计
+    few_id = _seed_answers(f"{code} moderate #1", code, range(400, 409), lambda i: False)  # 9 人 < 阈值
+    _seed_answers("A-01 moderate #0", "A-01", range(500, 530), lambda i: False)
+
+    assert client.post("/api/user-questions/calibrate", headers=_auth_headers("student")).status_code == 403
+    resp = client.post("/api/user-questions/calibrate", json={}, headers=_auth_headers("teacher"))
+    assert resp.status_code == 200
+    summary = resp.get_json()
+    assert summary["total"] == 2 and summary["calibrated"] == 1 and summary["insufficient"] == 1
+
+    with app.app_context():
+        hard = db.session.get(UserQuestion, uuid.UUID(hard_id))
+        few = db.session.get(UserQuestion, uuid.UUID(few_id))
+        unapproved = UserQuestion.query.filter_by(knowledge_code="A-01").first()
+        assert hard.calibration_n == 30, "重练、未审核、教师、重复作答都不应计入"
+        assert hard.difficulty_b_calibrated > -0.3 + 0.8, hard.difficulty_b_calibrated
+        assert hard.difficulty_level == "moderate" and hard.difficulty_b == -0.3, "标签与锚点 b 不变"
+        assert few.calibration_n == 9 and few.difficulty_b_calibrated is None, "样本不足不写回"
+        assert unapproved.difficulty_b_calibrated is None and not unapproved.calibration_n
+        hard_b = hard.difficulty_b_calibrated
+
+    # 重复校准结果不变（每次都从锚点先验重算，不累积漂移）
+    with app.app_context():
+        app_module.calibrate_question_difficulty()
+        assert db.session.get(UserQuestion, uuid.UUID(hard_id)).difficulty_b_calibrated == hard_b
+
+    items = {i["id"]: i for i in client.get(f"/api/user-questions?knowledge_code={code}",
+                                            headers=_auth_headers("teacher")).get_json()["items"]}
+    assert items[hard_id]["difficulty_b_calibrated"] == hard_b and items[hard_id]["calibration_n"] == 30
+    assert items[few_id]["difficulty_b_calibrated"] is None and items[few_id]["calibration_n"] == 9
+
+    # θ=0 → b*≈-0.31：两题标签相同，但校准后难题排到后面，且作答时用校准 b
+    _, qs = _start(client, code, 2)
+    assert [q["question"] for q in qs] == [f"{code} moderate #1", f"{code} moderate #0"]
+    assert qs[0]["question_difficulty"] == -0.3 and qs[1]["question_difficulty"] == hard_b
+    print("[PASS] 测试19 通过: 校准写回、阈值与排除规则、选题使用校准 b")
+
+
+# ════════════════════════════════════════════════════════════════════════
+# 测试用例 20: 作答时记录答题前的 θ（供校准使用）
+# ════════════════════════════════════════════════════════════════════════
+
+def test_20_answer_records_theta_before():
+    client = get_test_client()
+    _, qs = _start(client, "A-01", 2)
+    r1 = _answer(client, qs[0]["id"], _correct_answer(qs[0]["id"]))
+    _answer(client, qs[1]["id"], _wrong_answer(qs[1]["id"]))
+    with app.app_context():
+        t1 = db.session.get(SessionQuestion, uuid.UUID(qs[0]["id"])).theta_before
+        t2 = db.session.get(SessionQuestion, uuid.UUID(qs[1]["id"])).theta_before
+    assert t1 == 0.0
+    assert t2 > 0.0 and round(t2, 2) == r1["new_theta"], "第二题应记录第一题更新后的 θ"
+    print("[PASS] 测试20 通过: 作答记录答题前 θ")
+
+
+# ════════════════════════════════════════════════════════════════════════
 # 主入口
 # ════════════════════════════════════════════════════════════════════════
 
@@ -720,10 +844,13 @@ if __name__ == "__main__":
         test_15_ai_questions_are_unscored_and_queued,
         test_16_theta_update_is_unbiased,
         test_17_unlock_requires_all_parents_passed,
+        test_18_item_calibration_converges_to_true_b,
+        test_19_bank_calibration_writes_back_and_is_used,
+        test_20_answer_records_theta_before,
     ]
 
     print("=" * 60)
-    print("  HKDSE 數學自適應刷題系統 — 測試套件 (17 個用例)")
+    print("  HKDSE 數學自適應刷題系統 — 測試套件 (20 個用例)")
     print("=" * 60)
     print()
 

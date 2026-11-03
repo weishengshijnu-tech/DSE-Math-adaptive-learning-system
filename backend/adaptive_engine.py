@@ -254,6 +254,39 @@ class DSEAdaptiveEngine:
     # backward alias
     estimate_theta_mle = estimate_theta_map
 
+    def estimate_b_map(
+        self,
+        responses: list[bool],
+        thetas: list[float],
+        prior_mean: float,
+        prior_sd: float = 0.5,
+        discrimination_a: float = 1.0,
+        guessing_c: float = 0.25,
+    ) -> dict:
+        """
+        Item calibration: MAP estimate of one item's difficulty b, holding each
+        respondent's ability fixed at the theta they had when answering.
+
+        P depends only on (theta - b), so with x = -b and "difficulties" -theta_i
+        this is exactly the theta MAP problem: reuse estimate_theta_map and negate.
+        Prior N(prior_mean, prior_sd^2) — the four-level anchor keeps b near the
+        teacher/AI label until enough answers pull it away.
+
+        Returns {b, se, n}
+        """
+        n = len(responses)
+        if n == 0:
+            return {"b": round(prior_mean, 2), "se": prior_sd, "n": 0}
+        est = self.estimate_theta_map(
+            responses,
+            [-t for t in thetas],
+            discriminations=[discrimination_a] * n,
+            guessings=[guessing_c] * n,
+            prior_mean=-prior_mean,
+            prior_sd=prior_sd,
+        )
+        return {"b": -est["theta"], "se": est["se"], "n": n}
+
     def get_next_difficulty(
         self,
         theta: float,

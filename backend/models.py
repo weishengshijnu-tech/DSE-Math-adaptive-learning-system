@@ -135,6 +135,7 @@ class SessionQuestion(Base):
     student_answer = Column(String(1))
     is_correct = Column(Boolean)
     answered_at = Column(DateTime)
+    theta_before = Column(Float)  # 作答者答这题之前的 θ（题目 b 值校准用；旧数据为空，回退到会话 initial_theta）
 
 
 # ── User-Uploaded Question ───────────────────────────────────────────────
@@ -160,6 +161,9 @@ class UserQuestion(Base):
     question_type = Column(String(20), default="AI題")  # 真題 | 模擬題 | AI題
     difficulty_level = Column(String(20), default="moderate")  # easy | moderate | demanding | very_demanding (DSE 1/2a/2b/3, 2:3:3:2)
     difficulty_b = Column(Float, default=0.0)  # IRT b 锚：easy -1.3 / moderate -0.3 / demanding 0.6 / very_demanding 1.6
+    difficulty_b_calibrated = Column(Float)     # 实战校准后的 b（MAP，先验=锚点）；作答数不足阈值时为空
+    calibration_n = Column(Integer, default=0)  # 参与校准的计分作答数（每名学生只计首次）
+    calibration_se = Column(Float)              # 校准 b 的后验 SE
     times_wrong = Column(Integer, default=0)
     created_at = Column(DateTime, default=lambda: datetime.now(timezone.utc))
     updated_at = Column(

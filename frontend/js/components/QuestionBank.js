@@ -31,6 +31,10 @@ const QuestionBank = {
                             :title="selectedIds.size > 0 ? t('checkTopicMatchSelected', { n: selectedIds.size }) : (hasActiveFilters ? t('checkTopicMatchFiltered') : t('checkTopicMatchAll'))">
                             {{ topicMatching ? t('checkingTopicMatch') : t('checkTopicMatch') }}
                         </button>
+                        <button class="btn btn-outline" @click="calibrateDifficulty" :disabled="calibrating"
+                            :title="filters.knowledge_code ? t('calibrateTopicHint', { code: filters.knowledge_code }) : t('calibrateAllHint', { min: calibrationMinN })">
+                            {{ calibrating ? t('calibrating') : t('calibrateDifficulty') }}
+                        </button>
                     </div>
                 </div>
 
@@ -87,6 +91,7 @@ const QuestionBank = {
                                 <th>{{ t('knowledgeCode') }}</th>
                                 <th>{{ t('examYear') }}</th>
                                 <th>{{ t('questionType') }}</th>
+                                <th>{{ t('difficultyB') }}</th>
                                 <th>{{ t('status') }}</th>
                                 <th>{{ t('images') }}</th>
                                 <th>{{ t('createdAt') }}</th>
@@ -100,6 +105,10 @@ const QuestionBank = {
                                 <td><span class="qb-code">{{ q.knowledge_code }}</span></td>
                                 <td>{{ q.exam_year || '-' }}</td>
                                 <td><span :class="['qb-type-tag', typeClass(q.question_type)]">{{ q.question_type || 'AI題' }}</span></td>
+                                <td class="qb-diff-b" :title="calibTitle(q)">
+                                    {{ fmtB(q.difficulty_b) }}<template v-if="q.difficulty_b_calibrated != null"> → <strong>{{ fmtB(q.difficulty_b_calibrated) }}</strong></template>
+                                    <span class="qb-calib-n">n={{ q.calibration_n || 0 }}</span>
+                                </td>
                                 <td>
                                     <span :class="['qb-badge', q.is_approved ? 'qb-badge-ok' : 'qb-badge-no']">
                                         {{ q.is_approved ? t('approved') : t('unapproved') }}
@@ -140,6 +149,10 @@ const QuestionBank = {
                         </div>
                         <div class="qb-read-footer">
                             <span class="qb-read-answer">✓ {{ q.correct_answer }}</span>
+                            <span class="qb-diff-b" :title="calibTitle(q)">
+                                b {{ fmtB(q.difficulty_b) }}<template v-if="q.difficulty_b_calibrated != null"> → <strong>{{ fmtB(q.difficulty_b_calibrated) }}</strong></template>
+                                <span class="qb-calib-n">n={{ q.calibration_n || 0 }}</span>
+                            </span>
                             <span v-if="q.times_wrong" class="qb-read-wrong">{{ t('timesWrong', { n: q.times_wrong }) }}</span>
                         </div>
                     </div>
@@ -493,6 +506,8 @@ const QuestionBank = {
             reviewResults: [],
             editReview: null,
             reviewing: false,
+            calibrating: false,
+            calibrationMinN: 10,
             duplicateDetecting: false,
             duplicateGroups: [],
             duplicateProgress: '',
@@ -588,6 +603,7 @@ const QuestionBank = {
                 });
                 this.questions = data.items || [];
                 this.total = data.total || 0;
+                if (data.calibration_min_n) this.calibrationMinN = data.calibration_min_n;
                 this.selectedIds.clear();
             } catch (e) {
                 alert(t('batchFail') + e.message);
@@ -819,6 +835,30 @@ const QuestionBank = {
             } finally {
                 this.batchProcessing = false;
             }
+        },
+
+        async calibrateDifficulty() {
+            this.calibrating = true;
+            try {
+                const r = await API.calibrateUserQuestions(this.filters.knowledge_code);
+                alert(t('calibrateDone', { calibrated: r.calibrated, total: r.total, insufficient: r.insufficient, min: r.min_n }));
+                this.loadQuestions();
+            } catch (e) {
+                alert(t('batchFail') + e.message);
+            } finally {
+                this.calibrating = false;
+            }
+        },
+
+        fmtB(b) {
+            return b == null ? '-' : (b > 0 ? '+' : '') + Number(b).toFixed(2);
+        },
+
+        calibTitle(q) {
+            if (q.difficulty_b_calibrated != null) {
+                return t('calibratedTitle', { b: this.fmtB(q.difficulty_b_calibrated), se: Number(q.calibration_se || 0).toFixed(2), n: q.calibration_n });
+            }
+            return t('notCalibratedTitle', { n: q.calibration_n || 0, min: this.calibrationMinN });
         },
 
         async detectDuplicates() {
