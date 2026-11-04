@@ -763,15 +763,7 @@ class LLMService:
         if custom_system_prompt and custom_system_prompt.strip():
             system_prompt = custom_system_prompt
         else:
-            knowledge_codes_desc = (
-                "A-01 (多項式與因式定理), A-02 (一元二次方程), "
-                "A-03 (等差與等比數列), A-04 (指數與對數), "
-                "G-01 (直線方程), G-02 (圓的方程與性質), "
-                "G-03 (三角比與三角恆等式), G-04 (坐標幾何中的距離與中點), "
-                "S-01 (統計圖表與數據整理), S-02 (集中趨勢量數), "
-                "S-03 (離差量數與標準差), P-01 (概率基礎), "
-                "V-01 (向量), M-01 (立體圖形的體積與表面面積)"
-            )
+            from prompt_defaults import KNOWLEDGE_CODES_DESC as knowledge_codes_desc
 
             if lang == "en":
                 system_prompt = (
@@ -1213,15 +1205,7 @@ class LLMService:
         if custom_system_prompt and custom_system_prompt.strip():
             system_prompt = custom_system_prompt
         else:
-            knowledge_codes_desc = (
-                "A-01 (多項式與因式定理), A-02 (一元二次方程), "
-                "A-03 (等差與等比數列), A-04 (指數與對數), "
-                "G-01 (直線方程), G-02 (圓的方程與性質), "
-                "G-03 (三角比與三角恆等式), G-04 (坐標幾何中的距離與中點), "
-                "S-01 (統計圖表與數據整理), S-02 (集中趨勢量數), "
-                "S-03 (離差量數與標準差), P-01 (概率基礎), "
-                "V-01 (向量), M-01 (立體圖形的體積與表面面積)"
-            )
+            from prompt_defaults import KNOWLEDGE_CODES_DESC as knowledge_codes_desc
 
             if lang == "en":
                 system_prompt = (

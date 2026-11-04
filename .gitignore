@@ -1,5 +1,6 @@
 # ── Python ──────────────────────────────
 venv/
+.venv/
 __pycache__/
 *.py[cod]
 *.egg-info/
@@ -27,6 +28,7 @@ frontend/DSE真题/
 # ── IDE / 系统 ───────────────────────────
 .idea/
 .vscode/
+.workbuddy/
 .DS_Store
 Thumbs.db
 *.swp

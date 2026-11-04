@@ -285,6 +285,7 @@ const API = {
         if (filters.exam_year) params.set('exam_year', filters.exam_year);
         if (filters.is_approved !== undefined && filters.is_approved !== '') params.set('is_approved', filters.is_approved);
         if (filters.question_type) params.set('question_type', filters.question_type);
+        if (filters.language) params.set('language', filters.language);
         if (filters.page) params.set('page', filters.page);
         if (filters.per_page) params.set('per_page', filters.per_page);
         return this._fetch(`/user-questions?${params.toString()}`);

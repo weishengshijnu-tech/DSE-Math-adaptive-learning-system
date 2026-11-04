@@ -22,11 +22,13 @@ sys.path.insert(0, os.path.dirname(__file__))
 # 之後再改 SQLALCHEMY_DATABASE_URI 不會生效，drop_all() 會落到真實的 dse_math.db 上。
 _TEST_DB_PATH = os.path.join(tempfile.mkdtemp(prefix="dse_test_"), "test.db")
 os.environ["DATABASE_URL"] = f"sqlite:///{_TEST_DB_PATH}"
+os.environ["UPLOAD_FOLDER"] = os.path.join(os.path.dirname(_TEST_DB_PATH), "uploads")
 
 from app import app, db, _auth_tokens, _generate_token
 from config import Config
 
 assert Config.SQLALCHEMY_DATABASE_URI.endswith(_TEST_DB_PATH), "測試未使用臨時數據庫，拒絕執行"
+assert Config.UPLOAD_FOLDER == os.environ["UPLOAD_FOLDER"], "測試未使用臨時上傳目錄，拒絕執行"
 from models import KnowledgeGraph, StudentKnowledgeState, PracticeSession, SessionQuestion, LLMSettings, User, UserQuestion
 from adaptive_engine import DSEAdaptiveEngine
 from knowledge_graph import KNOWLEDGE_GRAPH, get_topic_by_code, get_unlock_order, can_unlock
@@ -166,8 +168,8 @@ def test_01_knowledge_graph_returns_correct_structure():
     assert resp.status_code == 200
     data = resp.get_json()
 
-    # 应有 14 个知识点
-    assert len(data) == 14, f"期望 14 个知识点，实际 {len(data)}"
+    # 应有 23 个知识点（2026-11 扩展覆盖 DSE 必修全部课题）
+    assert len(data) == 23, f"期望 23 个知识点，实际 {len(data)}"
 
     # 每个知识点应有必需字段
     required_fields = {"code", "name", "name_en", "module", "parent_codes",
@@ -451,9 +453,12 @@ def test_09_llm_settings_crud():
 
 def test_10_knowledge_graph_dag_integrity():
     """验证知识图谱 DAG 完整性：拓扑排序、依赖检查。"""
-    # 拓扑排序应返回 14 个节点
+    # 拓扑排序应返回 23 个节点
     order = get_unlock_order()
-    assert len(order) == 14, f"拓扑排序应含 14 个节点，实际 {len(order)}"
+    assert len(order) == 23, f"拓扑排序应含 23 个节点，实际 {len(order)}"
+    # 新节点的前置：线性规划依赖一次不等式与直线，圆的基本性质依赖三角形
+    assert order.index("A-06") < order.index("A-07") and order.index("G-01") < order.index("A-07")
+    assert order.index("G-05") < order.index("G-06") and order.index("A-02") < order.index("A-09")
 
     # A-01 (无前置) 应排在 A-02 (前置 A-01) 之前
     assert order.index("A-01") < order.index("A-02"), "A-01 应在 A-02 之前"
@@ -889,6 +894,145 @@ def test_21_next_question_follows_updated_theta():
 # 主入口
 # ════════════════════════════════════════════════════════════════════════
 
+# ════════════════════════════════════════════════════════════════════════
+# 测试用例 22–25: 导入 DSE 统一题库（LaTeX 源，中英两版）
+# ════════════════════════════════════════════════════════════════════════
+
+_UNIFIED_ITEMS = r"""
+\begin{enumerate}[label=\Alph*.]
+  \item $1$ .
+  \item $2$ .
+  \item $3$ .
+  \item $4$ .
+\end{enumerate}"""
+
+
+def _unified_fixture():
+    """最小化的外部题库目录：一题中英两版（含 I/II/III 列表、题号前缀、配图、TikZ），外加一条 CE 题。"""
+    root = tempfile.mkdtemp(prefix="dseu_src_")
+    os.makedirs(os.path.join(root, "attachments", "DSE-2015-P2-Q07"))
+    with open(os.path.join(root, "attachments", "DSE-2015-P2-Q07", "q7_fig_en.png"), "wb") as f:
+        f.write(b"\x89PNG fake")
+    base = {
+        "paperType": "卷二", "difficultyBasis": "答对率分档(≥75/55–74/35–54/<35)", "correctAnswer": "C",
+        "difficulty": "2b", "knowledgePoints": ["因式分解", "多项式运算与展开"], "solutionText": "答案：\\textbf{C}",
+        "tags": ["2015", "答对率:41%"],
+    }
+    roman = "\\begin{enumerate}[label=\\Roman*., itemsep=2pt]\n  \\item $x>0$\n  \\item $y>0$\n\\end{enumerate}\n"
+    records = [
+        dict(base, id="DSE-2015-P2-Q07", language="eng",
+             questionText="7. \\quad Which of the following are true?\n\n" + roman
+             + "\\includegraphics[width=0.8\\linewidth]{DSE-2015-P2-Q07/q7_fig_en.png}\n\n"
+             + "\\begin{tikzpicture}\\draw (0,0)--(1,1);\\end{tikzpicture}\n" + _UNIFIED_ITEMS),
+        dict(base, id="DSE-2015-P2-Q07-TC", language="chi",
+             questionText="下列哪些正確？\n\n" + roman + _UNIFIED_ITEMS),
+        dict(base, id="CE-1990-P2-Q01", language="eng", difficultyBasis="CE 无全港答对率数据，暂未定级",
+             questionText="CE" + _UNIFIED_ITEMS),
+    ]
+    with open(os.path.join(root, "questions.json"), "w", encoding="utf-8") as f:
+        json.dump(records, f, ensure_ascii=False)
+    return root
+
+
+def _fake_tikz(source, svg_path):
+    with open(svg_path, "w") as f:
+        f.write("<svg xmlns='http://www.w3.org/2000/svg' width='200pt' height='100pt'></svg>")
+    return None
+
+
+def test_22_import_unified_bank():
+    import import_unified_bank as imp
+    client = get_test_client()
+    src = _unified_fixture()
+
+    report = imp.run(src, dry_run=True, compile_fn=_fake_tikz)
+    assert "可導入：2" in report
+    with app.app_context():
+        assert UserQuestion.query.count() == 0, "预演不应写库"
+
+    report = imp.run(src, compile_fn=_fake_tikz)
+    assert "新增：2；更新：0" in report
+    with app.app_context():
+        rows = {uq.language: uq for uq in UserQuestion.query.filter_by(source_label=imp.SOURCE_LABEL).all()}
+        assert set(rows) == {"zh-HK", "en"}
+        en, zh = rows["en"], rows["zh-HK"]
+        assert en.pair_key == zh.pair_key == "DSE-2015-P2-Q07"
+        assert en.knowledge_code == "A-01" and en.question_type == "真題" and en.is_approved
+        assert en.exam_year == "2015" and en.question_number == "Q7" and en.student_id == 2
+        assert en.difficulty_level == "demanding" and en.difficulty_b == 0.6
+        d = json.loads(en.raw_ai_json)
+        assert d["format"] == "latex" and d["correct_answer"] == "C" and d["hk_correct_rate"] == 41
+        assert d["options"] == {"A": "$1$ .", "B": "$2$ .", "C": "$3$ .", "D": "$4$ ."}
+        assert d["question"].startswith("Which of the following"), "题号前缀应去掉"
+        assert "\\Roman*." in d["question"], "I/II/III 列表留在题干"
+        assert "tikzpicture" not in d["question"]
+        files = json.loads(en.image_filenames)
+        assert len(files) == 2 and any(f.endswith(".svg") for f in files)
+        for name in files:
+            assert "{" + name + "}" in d["question"]
+            assert os.path.exists(os.path.join(Config.UPLOAD_FOLDER, name))
+        assert d["source_knowledge_points"] == ["因式分解", "多项式运算与展开"]
+
+    report = imp.run(src, compile_fn=_fake_tikz)
+    assert "新增：0；更新：2" in report, "重复导入只更新不新增"
+    with app.app_context():
+        assert UserQuestion.query.filter_by(source_label=imp.SOURCE_LABEL).count() == 2
+
+    # 题目接口带上 format，供前端选 MathJax 渲染
+    sid, qs = _start(client, "A-01", 1, lang="en")
+    assert qs[0]["format"] == "latex"
+    print("[PASS] 测试22 通过: 统一题库导入（拆选项、配图、TikZ、幂等）")
+
+
+def test_23_session_language_filter():
+    import import_unified_bank as imp
+    client = get_test_client()
+    imp.run(_unified_fixture(), compile_fn=_fake_tikz)
+    _seed_bank("A-01", ["moderate"])   # 旧题不分语言，两种界面都可以出
+
+    for lang, expected in (("en", "Which of the following are true?"), ("zh-HK", "下列哪些正確？")):
+        sid, _ = _start(client, "A-01", 2, lang=lang)   # 题库 2 题（导入题 + 旧题）
+        stems = [q["question"] for q in _play(client, sid)]
+        assert len(stems) == 2, stems
+        assert any(s_.startswith(expected) for s_ in stems)
+        assert "A-01 moderate #0" in stems
+        assert not any(s_.startswith("Which" if lang == "zh-HK" else "下列") for s_ in stems), "不出另一种语言版本"
+    print("[PASS] 测试23 通过: 按界面语言出题")
+
+
+def test_24_pair_counts_as_seen_across_languages():
+    import import_unified_bank as imp
+    import app as app_module
+    get_test_client()
+    imp.run(_unified_fixture(), compile_fn=_fake_tikz)
+    with app.app_context():
+        rows = {uq.language: uq for uq in UserQuestion.query.filter_by(source_label=imp.SOURCE_LABEL).all()}
+        seen = app_module._question_keys(app_module._bank_question_dict(rows["zh-HK"]))
+        assert app_module._is_seen(rows["en"], seen), "做过中文版，英文版也算做过"
+        assert not app_module._is_seen(rows["en"], {"some-other-id"})
+    print("[PASS] 测试24 通过: 中英两版互认已做")
+
+
+def test_25_calibration_pools_language_versions():
+    import import_unified_bank as imp
+    import app as app_module
+    get_test_client()
+    imp.run(_unified_fixture(), compile_fn=_fake_tikz)
+    with app.app_context():
+        rows = {uq.language: uq for uq in UserQuestion.query.filter_by(source_label=imp.SOURCE_LABEL).all()}
+        stems = {lang: json.loads(uq.raw_ai_json)["question"] for lang, uq in rows.items()}
+    _seed_answers(stems["en"], "A-01", range(100, 106), lambda i: False)
+    _seed_answers(stems["zh-HK"], "A-01", range(200, 206), lambda i: False)
+    with app.app_context():
+        summary = app_module.calibrate_question_difficulty(min_n=10)
+        assert summary["calibrated"] == 2, "两版各 6 人，合并后 12 人达到阈值"
+        en = UserQuestion.query.filter_by(language="en").first()
+        zh = UserQuestion.query.filter_by(language="zh-HK").first()
+        assert en.calibration_n == zh.calibration_n == 12
+        assert en.difficulty_b_calibrated == zh.difficulty_b_calibrated > 0.6
+    print("[PASS] 测试25 通过: 中英两版合并校准")
+
+
 if __name__ == "__main__":
     tests = [
         test_01_knowledge_graph_returns_correct_structure,
@@ -912,10 +1056,14 @@ if __name__ == "__main__":
         test_19_bank_calibration_writes_back_and_is_used,
         test_20_answer_records_theta_before,
         test_21_next_question_follows_updated_theta,
+        test_22_import_unified_bank,
+        test_23_session_language_filter,
+        test_24_pair_counts_as_seen_across_languages,
+        test_25_calibration_pools_language_versions,
     ]
 
     print("=" * 60)
-    print("  HKDSE 數學自適應刷題系統 — 測試套件 (21 個用例)")
+    print("  HKDSE 數學自適應刷題系統 — 測試套件 (25 個用例)")
     print("=" * 60)
     print()
 

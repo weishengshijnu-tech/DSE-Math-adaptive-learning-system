@@ -49,7 +49,7 @@ const QuizView = {
                     {{ t('questionLabel') }} {{ currentIndex + 1 }}
                 </div>
 
-                <div class="question-text" ref="questionText" v-html="sanitize(currentQuestion.question)"></div>
+                <div class="question-text" ref="questionText" v-html="sanitize(currentQuestion.question, currentQuestion.format)"></div>
 
                 <div class="options-list">
                     <button
@@ -65,7 +65,7 @@ const QuizView = {
                         @click="selectAnswer(letter)"
                     >
                         <span class="option-letter">{{ letter }}</span>
-                        <span class="option-text" v-html="sanitize(currentQuestion.options[letter])"></span>
+                        <span class="option-text" v-html="sanitize(currentQuestion.options[letter], currentQuestion.format)"></span>
                     </button>
                 </div>
 
@@ -76,13 +76,13 @@ const QuizView = {
                         <template v-else>&#10008; {{ t('wrongAnswer', { answer: feedback.correct_answer }) }}</template>
                     </div>
                     <div class="feedback-body">
-                        <div class="trap-section">
+                        <div class="trap-section" v-if="feedback.hkdse_trap">
                             <h4>{{ t('trapTitle') }}</h4>
-                            <div class="trap-text" ref="trapText" v-html="sanitize(feedback.hkdse_trap)"></div>
+                            <div class="trap-text" ref="trapText" v-html="sanitize(feedback.hkdse_trap, currentQuestion.format)"></div>
                         </div>
                         <div class="solution-section">
                             <h4>{{ t('solutionTitle') }}</h4>
-                            <div class="solution-text" ref="solutionText" v-html="formatSolution(feedback.solution)"></div>
+                            <div class="solution-text" ref="solutionText" v-html="formatSolution(feedback.solution, currentQuestion.format)"></div>
                         </div>
                     </div>
                 </div>
@@ -136,42 +136,23 @@ const QuizView = {
         this.$nextTick(() => this.renderMath());
     },
     methods: {
-        sanitize(text) {
-            let t = KatexRender.sanitize(text || '');
-            t = KatexRender.escapeHtml(t);
-            // Convert custom image syntax: ![alt](filename){width=300} -> <img>
-            t = t.replace(/!\[([^\]]*)\]\(([^)]+)\)(?:\{([^}]*)\})?/g, (match, alt, fname, styles) => {
-                let style = '';
-                if (styles) {
-                    const w = styles.match(/width=(\d+)/);
-                    const h = styles.match(/height=(\d+)/);
-                    if (w) style += 'width:' + w[1] + 'px;';
-                    if (h) style += 'height:' + h[1] + 'px;';
-                }
-                const src = '/api/images/' + encodeURIComponent(fname);
-                return '<img src="' + src + '" alt="' + (alt || '') + '" style="' + style + 'max-width:100%;border-radius:4px;" />';
-            });
-            return t;
+        sanitize(text, format) {
+            return KatexRender.htmlWithImages(text || '', format);
         },
         typeClass(type) {
             if (type === '真題') return 'qz-type-real';
             if (type === '模擬題') return 'qz-type-mock';
             return 'qz-type-ai';
         },
-        formatSolution(text) {
-            if (!text) return '';
-            let t = KatexRender.sanitize(text);
-            t = KatexRender.escapeHtml(t);
-            const steps = t.split('\n').filter(s => s.trim());
-            return steps.map((step, i) => {
-                return '<div class="step-line">' + step.trim() + '</div>';
-            }).join('');
+        formatSolution(text, format) {
+            return KatexRender.htmlSolution(text, format);
         },
         renderMath() {
-            KatexRender.render(this.$refs.questionText);
-            KatexRender.render(this.$refs.solutionText);
-            KatexRender.render(this.$refs.trapText);
-            this.$el.querySelectorAll('.option-text').forEach(el => KatexRender.render(el));
+            const format = this.currentQuestion && this.currentQuestion.format;
+            KatexRender.typeset(this.$refs.questionText, format);
+            KatexRender.typeset(this.$refs.solutionText, format);
+            KatexRender.typeset(this.$refs.trapText, format);
+            this.$el.querySelectorAll('.option-text').forEach(el => KatexRender.typeset(el, format));
         },
         selectAnswer(letter) {
             if (this.feedback) return;

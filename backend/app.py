@@ -15,7 +15,7 @@ from datetime import datetime, timezone
 
 from flask import Flask, Response, g, jsonify, request, send_from_directory
 from flask_cors import CORS
-from sqlalchemy import text, func
+from sqlalchemy import text, func, or_
 from werkzeug.security import generate_password_hash, check_password_hash
 
 from config import Config
@@ -263,6 +263,22 @@ def _migrate_users():
         except Exception:
             pass
 
+        # Migrate: language / pair_key (imported bilingual questions) + session language
+        try:
+            cols = [r[1] for r in db.session.execute(text("PRAGMA table_info(user_questions)")).fetchall()]
+            for col, ddl in (("language", "VARCHAR(10)"), ("pair_key", "VARCHAR(64)")):
+                if col not in cols:
+                    db.session.execute(text(f"ALTER TABLE user_questions ADD COLUMN {col} {ddl}"))
+                    db.session.commit()
+                    print(f"Migrated user_questions.{col}")
+            cols = [r[1] for r in db.session.execute(text("PRAGMA table_info(practice_sessions)")).fetchall()]
+            if "lang" not in cols:
+                db.session.execute(text("ALTER TABLE practice_sessions ADD COLUMN lang VARCHAR(10)"))
+                db.session.commit()
+                print("Migrated practice_sessions.lang")
+        except Exception:
+            pass
+
         # Migrate: add review prompts to prompt_settings if missing
         try:
             cols = [r[1] for r in db.session.execute(text("PRAGMA table_info(prompt_settings)")).fetchall()]
@@ -312,6 +328,32 @@ def _migrate_users():
                     print("Seeded prompt_settings with defaults")
         except Exception as e:
             print(f"prompt_settings seed skipped: {e}")
+
+        # Sync the knowledge-graph reference table with KNOWLEDGE_GRAPH (new topics need FK rows),
+        # and swap the old 14-topic list inside saved prompts for the current one.
+        try:
+            for topic in KNOWLEDGE_GRAPH:
+                row = db.session.get(KnowledgeGraph, topic["code"])
+                if row is None:
+                    db.session.add(KnowledgeGraph(
+                        code=topic["code"], name=topic["name"], module=topic["module"],
+                        parent_code=",".join(topic["parent_codes"]),
+                    ))
+                else:
+                    row.name, row.module = topic["name"], topic["module"]
+                    row.parent_code = ",".join(topic["parent_codes"])
+            from prompt_defaults import KNOWLEDGE_CODES_DESC, LEGACY_KNOWLEDGE_CODES_DESC
+            cfg = PromptSettings.query.first()
+            if cfg:
+                for k in ("vision_system_zh", "vision_system_en", "markdown_system_zh",
+                          "markdown_system_en", "review_system_zh", "review_system_en"):
+                    val = getattr(cfg, k, "") or ""
+                    if LEGACY_KNOWLEDGE_CODES_DESC in val:
+                        setattr(cfg, k, val.replace(LEGACY_KNOWLEDGE_CODES_DESC, KNOWLEDGE_CODES_DESC))
+            db.session.commit()
+        except Exception as e:
+            db.session.rollback()
+            print(f"knowledge graph sync skipped: {e}")
 
 
 _migrate_users()
@@ -619,6 +661,8 @@ def _bank_question_dict(uq):
     q['question_type'] = uq.question_type
     q['times_wrong'] = uq.times_wrong
     q['user_question_id'] = str(uq.id)
+    if uq.pair_key:
+        q['pair_key'] = uq.pair_key
     try:
         lvl = getattr(uq, 'difficulty_level', None) or q.get('difficulty') or q.get('difficulty_level') or 'moderate'
         q['difficulty_level'] = _normalize_difficulty(lvl)
@@ -629,16 +673,45 @@ def _bank_question_dict(uq):
     return q
 
 
+def _session_lang(lang):
+    """Normalise a UI language to the bank's language tags."""
+    return "en" if str(lang or "").lower().startswith("en") else "zh-HK"
+
+
+def _lang_bank_query(knowledge_code, lang):
+    """Approved questions of a topic usable in this language: tagged with it, or language-neutral (NULL)."""
+    return UserQuestion.query.filter(
+        UserQuestion.knowledge_code == knowledge_code,
+        UserQuestion.is_approved.is_(True),
+        or_(UserQuestion.language.is_(None), UserQuestion.language == _session_lang(lang)),
+    )
+
+
+def _question_keys(qdata):
+    """Identity keys of a served question: its bank id plus its pair key (the other-language twin)."""
+    keys = set()
+    if qdata.get("user_question_id"):
+        keys.add(qdata["user_question_id"])
+    if qdata.get("pair_key"):
+        keys.add("pair:" + qdata["pair_key"])
+    return keys
+
+
+def _is_seen(uq, keys):
+    return str(uq.id) in keys or (bool(uq.pair_key) and "pair:" + uq.pair_key in keys)
+
+
 def _rank_bank_questions(candidates, target_b, seen_ids):
     """
     Order approved questions by closeness to the information-optimal difficulty b*.
-    Ties: unseen first (continue mode), then 真題, then most-missed. Shuffled first so
-    equal-ranked questions vary between sessions instead of always being the same ones.
+    Ties: unseen first (continue mode; a question counts as seen in either language), then
+    真題, then most-missed. Shuffled first so equal-ranked questions vary between sessions
+    instead of always being the same ones.
     """
     pool = list(candidates)
     random.shuffle(pool)
     pool.sort(key=lambda uq: (
-        str(uq.id) in seen_ids,
+        _is_seen(uq, seen_ids),
         round(abs(_effective_b(uq) - target_b), 2),
         uq.question_type != '真題',
         -(uq.times_wrong or 0),
@@ -669,7 +742,13 @@ def calibrate_question_difficulty(knowledge_code=None, min_n=CALIBRATION_MIN_N):
     bank = {str(uq.id): uq for uq in query.all()}
 
     teacher_ids = {u.id for u in User.query.filter_by(role="teacher").all()}
-    first_answers = {uq_id: {} for uq_id in bank}  # uq id -> {student_id: (is_correct, θ)}
+
+    # The zh-HK / en versions of one question (same pair_key) are one item: pool their answers
+    def group_of(uq_id):
+        pk = bank[uq_id].pair_key
+        return "pair:" + pk if pk else uq_id
+
+    first_answers = {group_of(uq_id): {} for uq_id in bank}  # group -> {student_id: (is_correct, θ)}
     rows = (
         db.session.query(SessionQuestion, PracticeSession)
         .join(PracticeSession, SessionQuestion.session_id == PracticeSession.session_id)
@@ -686,11 +765,11 @@ def calibrate_question_difficulty(knowledge_code=None, min_n=CALIBRATION_MIN_N):
         theta = sq.theta_before
         if theta is None:
             theta = session.initial_theta if session.initial_theta is not None else 0.0
-        first_answers[uq_id].setdefault(session.student_id, (bool(sq.is_correct), theta))
+        first_answers[group_of(uq_id)].setdefault(session.student_id, (bool(sq.is_correct), theta))
 
     calibrated = []
     for uq_id, uq in bank.items():
-        answers = list(first_answers[uq_id].values())
+        answers = list(first_answers[group_of(uq_id)].values())
         uq.calibration_n = len(answers)
         if len(answers) < min_n:
             uq.difficulty_b_calibrated = None
@@ -773,10 +852,12 @@ def _serve_next_bank_question(session, theta):
         next_slot = sum(1 for r in rows if r.student_answer is not None) + 1
         if next_slot > session.total_questions or any(r.order_index == next_slot for r in rows):
             return
-        used_ids = {json.loads(r.raw_ai_json).get("user_question_id") for r in rows}
+        used_keys = set()
+        for r in rows:
+            used_keys |= _question_keys(json.loads(r.raw_ai_json))
         candidates = [
-            uq for uq in UserQuestion.query.filter_by(knowledge_code=session.knowledge_code, is_approved=True).all()
-            if str(uq.id) not in used_ids
+            uq for uq in _lang_bank_query(session.knowledge_code, session.lang).all()
+            if not _is_seen(uq, used_keys)
         ]
         if candidates:
             # For continue mode, put questions the student has already seen last
@@ -789,9 +870,7 @@ def _serve_next_bank_question(session, theta):
                     .all()
                 )
                 for pq in past:
-                    uid = json.loads(pq.raw_ai_json).get("user_question_id")
-                    if uid:
-                        seen_ids.add(uid)
+                    seen_ids |= _question_keys(json.loads(pq.raw_ai_json))
             target_b = engine.get_next_difficulty(theta, 1.0, 0.25)
             uq = _rank_bank_questions(candidates, target_b, seen_ids)[0]
             _add_session_question(session, next_slot, _bank_question_dict(uq))
@@ -826,7 +905,7 @@ def create_session():
         count = max(1, min(100, int(data.get("count", 5))))
     except (TypeError, ValueError):
         count = 5
-    lang = data.get("lang", "zh-HK")
+    lang = _session_lang(data.get("lang", "zh-HK"))
 
     # Get student state (create if not exists). Practice is open on every topic;
     # "unlocked" only means all prerequisites have been passed.
@@ -864,6 +943,7 @@ def create_session():
         status="GENERATING",
         # "continue" is scored like "normal"; it only ranks already-seen bank questions last
         session_type="continue" if mode == "continue" else "normal",
+        lang=lang,
     )
     db.session.add(session)
     db.session.flush()
@@ -871,7 +951,7 @@ def create_session():
     # ── Question selection: reviewed bank (adaptive, one at a time) → static bank → AI (unreviewed) ──
     # Step 1: teacher-approved questions (真題/模擬題/reviewed AI) take the first slots; each one is
     # picked after the previous answer, nearest to b* of the updated θ (_serve_next_bank_question)
-    approved_count = UserQuestion.query.filter_by(knowledge_code=knowledge_code, is_approved=True).count()
+    approved_count = _lang_bank_query(knowledge_code, lang).count()
     bank_slots = min(count, approved_count)
     questions = []       # fillers after the bank slots, stored up front
 
@@ -891,17 +971,20 @@ def create_session():
             llm = LLMService(
                 llm_config.api_url, llm_config.api_key, llm_config.model_name
             )
-            # Fetch real DSE questions as style references for AI
+            # Fetch real DSE questions as style references for AI. LaTeX-source questions are
+            # left out: the model would copy \begin{enumerate}/\includegraphics into KaTeX questions.
             ref_examples = []
             ref_qs = (
                 UserQuestion.query
                 .filter_by(knowledge_code=knowledge_code, is_approved=True, question_type='真題')
                 .order_by(func.random())
-                .limit(3)
+                .limit(20)
                 .all()
             )
             for rq in ref_qs:
-                ref_examples.append(json.loads(rq.raw_ai_json))
+                rd = json.loads(rq.raw_ai_json)
+                if rd.get("format") != "latex" and len(ref_examples) < 3:
+                    ref_examples.append(rd)
 
             ai_qs = llm.generate_questions(
                 knowledge_code,
@@ -983,6 +1066,7 @@ def get_session_questions(session_id):
             "times_wrong": qdata.get("times_wrong", 0),
             "question_difficulty": q.question_difficulty,
             "scored": _is_scored(session, qdata),
+            "format": qdata.get("format", ""),
             "student_answer": q.student_answer,
             "is_correct": q.is_correct,
         }
@@ -1242,6 +1326,9 @@ def complete_session(session_id):
                 "correct_answer": qdata["correct_answer"],
                 "is_correct": q.is_correct,
                 "scored": _is_scored(session, qdata),
+                "format": qdata.get("format", ""),
+                "solution": qdata.get("solution", ""),
+                "hkdse_trap": qdata.get("hkdse_trap", ""),
                 "trap_analysis": qdata.get("trap_analysis"),
                 "solution_steps": qdata.get("solution_steps"),
             }
@@ -3132,6 +3219,9 @@ def list_user_questions():
         query = query.filter_by(is_approved=False)
     if question_type:
         query = query.filter_by(question_type=question_type)
+    language = request.args.get("language", "")
+    if language in ("zh-HK", "en"):
+        query = query.filter_by(language=language)
     if keyword:
         query = query.filter(UserQuestion.raw_ai_json.like(f"%{keyword}%"))
 
@@ -3172,6 +3262,9 @@ def list_user_questions():
             "is_parsed": q.is_parsed,
             "is_approved": q.is_approved,
             "times_wrong": q.times_wrong or 0,
+            "format": qdata.get("format", ""),
+            "language": q.language,
+            "pair_key": q.pair_key,
             "created_at": q.created_at.isoformat() if q.created_at else "",
         })
     return jsonify({"items": result, "total": total, "page": page, "per_page": per_page,
@@ -3317,6 +3410,14 @@ def review_question():
         if result is None:
             return jsonify({"error": "AI 審查失敗，請稍後重試"}), 500
 
+        # LaTeX-source questions (imported DSE papers): the review prompt is written for KaTeX and
+        # their level comes from the official HK correct rate, so keep the label and warn instead
+        if qdata.get("format") == "latex":
+            result.setdefault("issues", []).insert(
+                0, "此題為 LaTeX 源碼（DSE 統一題庫導入），AI 審查按 KaTeX 格式撰寫，修正建議可能破壞排版；難度按全港答對率標定，未自動改動。"
+            )
+            return jsonify(result)
+
         # Auto-save difficulty tagging (four-level 2:3:3:2) if returned
         try:
             raw_diff = result.get("difficulty", "")
@@ -3380,6 +3481,11 @@ def batch_review_questions():
 
                 qdata = json.loads(uq.raw_ai_json)
                 qdata["knowledge_code"] = uq.knowledge_code
+                if qdata.get("format") == "latex":
+                    yield _sse_event("result", json.dumps({
+                        "id": qid, "error": "LaTeX 源碼題（DSE 統一題庫導入）不參與批量 AI 審查，請單題檢查"
+                    }, ensure_ascii=False))
+                    continue
 
                 # Use four-level review prompt
                 custom_review_prompt = _get_effective_prompt("review_system", "zh-HK")

@@ -15,7 +15,8 @@
 - **🤖 AI 真题解析**：上传 PDF / 图片 / Markdown / 文本，Vision 模型或 MinerU OCR 自动提取题目、选项、答案、陷阱分析，并标注 DSE 官方四档难度（1浅/2a普通/2b偏难/3深）
 - **📊 IRT 自适应引擎**：三参数 Logistic（3PL）模型逐题估计学生能力 θ（无偏的随机梯度更新），按信息量最优难度 b*≈θ−0.31 从题库选题；θ 越高，下一组题越难
 - **🎯 即时反馈**：每题提交后立刻显示正确答案、DSE 经典陷阱剖析、港式分步解析（KaTeX 公式渲染）；答案在作答前不会下发到浏览器
-- **🗺️ DAG 知识图谱闯关**：14 个知识点拓扑排序；所有章节都可自由练习，正式练习正确率 ≥90% 才算「通过」，前置全部通过后继章节标记为「可挑战」
+- **🗺️ DAG 知识图谱闯关**：23 个知识点（覆盖 DSE 必修全部课题）拓扑排序；所有章节都可自由练习，正式练习正确率 ≥90% 才算「通过」，前置全部通过后继章节标记为「可挑战」
+- **📚 内置 DSE 卷二真题**：可从「DSE 统一题库」App 一键导入 2012–2024 年卷二选择题 585 题（中英两版，按界面语言出题），保留 LaTeX 源码、用 MathJax 渲染，难度按全港答对率分档
 - **🧪 AI 出题有把关**：题库不够时 AI 现场补题，但未经教师审核的 AI 题只作练习、不计分，并自动进入教师待审队列
 - **✏️ 提示词可视化编辑**：所有 AI 提示词在上传页点击展开即可查看修改，即时生效
 - **👥 师生双角色**：教师建号/传题/审核/AI 审查查重；学生练习/错题重练/学习报告/排行榜
@@ -190,7 +191,7 @@ DSE官方把卷子难度按 **2:3:3:2** 分四档，系统完全照搬：
 
 ## 7. 第六步：学习路线与“通过”（闯关地图）
 
-所有14章按 **有向无环图 DAG** 排好依赖，例如：
+所有23章按 **有向无环图 DAG** 排好依赖，例如：
 
 * `A-01 多项式` 无前置 → `A-02 一元二次方程` 需 `A-01` → `A-03 数列` 需 `A-02`
 * `G-01 直线` **和** `A-02` 都通过，才解锁 `G-02 圆`
@@ -423,7 +424,8 @@ DSE刷题系统/
 │   ├── adaptive_engine.py          # IRT 引擎：ICC/信息量/SGD更新/MAP/最优难度/会话判定
 │   ├── llm_service.py              # LLM 封装：出题/AI审题/查重/标签校验/Vision解析/MD解析(SSE)
 │   ├── prompt_defaults.py          # 默认提示词 vision/markdown/review × zh/en
-│   ├── knowledge_graph.py          # 14节点 DAG：拓扑排序/can_unlock/get_children
+│   ├── knowledge_graph.py          # 23节点 DAG：拓扑排序/can_unlock/get_children
+│   ├── import_unified_bank.py      # 从「DSE 统一题库」App 导入卷二真题（LaTeX 源 + 配图 + TikZ→SVG）
 │   ├── question_bank.py            # 内置静态兜底题库
 │   ├── seed_db.py                  # 首次初始化种子脚本
 │   ├── test_system.py              # 17个端到端用例（import 前强制指向临时 SQLite，不碰 dse_math.db）
@@ -492,7 +494,7 @@ DSE刷题系统/
 |---|---|---|
 | `POST /api/auth/login` · `/wx-login` · `GET /profile` | 公开/微信 | 登录换 token |
 | `GET/POST/DELETE /api/auth/students[...]` | teacher | 学生 CRUD、重置密码、导出CSV（密码全重置）|
-| `GET /api/knowledge-graph?student_id=` | auth | 14章 + theta/mastery/se/confidence/answered_count + is_passed/is_unlocked/missing_prereqs（SE 按本章全部计分作答求和）|
+| `GET /api/knowledge-graph?student_id=` | auth | 23章 + theta/mastery/se/confidence/answered_count + is_passed/is_unlocked/missing_prereqs（SE 按本章全部计分作答求和）|
 | `POST /api/sessions` `{knowledge_code,count,mode}` | auth | 建卷：`target_b=get_next_difficulty(θ,1,0.25)`；选题：已审核题库按 \|b−b*\| 排序 → 静态题库 → AI 生成（不计分，同时存入教师待审队列）；任意章节可练 |
 | `GET /api/sessions/<id>/questions` | 属主 | 取题；**未作答的题不含** correct_answer/hkdse_trap/solution；每题带 `scored` |
 | `POST /api/questions/<id>/answer` `{answer}` | 属主 | 只记首次作答（重复提交返回 `already_answered`，θ 不变；已结束会话 409）→ 计分题才 `update_theta` 与 times_wrong++ → 返回 new_theta/gain/se/mastery/scored |
@@ -554,15 +556,21 @@ event: error\ndata: 具体错误\n\n
 ### B8. 测试与运维
 
 ```bash
-cd backend && python -m pytest test_system.py   # 17用例端到端（临时库；含θ无偏模拟/门控/防泄露/选题）
+cd backend && python -m pytest test_system.py   # 端到端用例（临时库 + 临时上传目录）
 python seed_db.py                               # 生产库初始化种子
+python import_unified_bank.py --dry-run --report report.md   # 预演导入 DSE 统一题库（不写库）
+python import_unified_bank.py --report report.md             # 正式导入（可重复运行，只更新不新增）
 ```
 
-- **测试隔离**：`test_system.py` 在 `import app` **之前**把 `DATABASE_URL` 设为临时库并断言生效。`app` 在导入时就会连库并执行迁移，之后再改 `SQLALCHEMY_DATABASE_URI` 无效——新写测试文件务必沿用这个顺序，否则 `drop_all()` 会清空真实的 `dse_math.db`。
+- **导入 DSE 统一题库**：读取 `~/Library/Application Support/DSEUnifiedBank/custom-bank/`（只读，`--source` 可改）中卷二选择题，中英两版各存一行（`language` = zh-HK/en，`pair_key` 相同）。选项从最后一个 `\begin{enumerate}[label=\Alph*.]` 拆出；配图复制为 `uploads/dseu_*`；TikZ 用本机 `xelatex -no-pdf` + `dvisvgm` 编成 SVG（需 MacTeX）。知识点按外部题库的主考点映射（`SOURCE_KP_TO_CODE`），难度 1/2a/2b/3 来自全港答对率。导入题直接上架；**解析是外部 App 的 AI 生成内容**（原文标「僅供參考」）。报告会列出库中可能重复的旧真题与下架 SQL，不自动删除。`--dry-run` 不导入 app、只读访问数据库。
+- **按语言出题**：建会话时记下界面语言（`practice_sessions.lang`），题库只出该语言或不分语言（`language IS NULL`）的题；做过一种语言版本，另一版也算做过；校准时两版作答合并。
+- **LaTeX 源码题**（`raw_ai_json.format = "latex"`）不参与批量 AI 审查，单题审查只给提示、不改难度；AI 补题的 few-shot 示例也排除这类题。
+
+- **测试隔离**：`test_system.py` 在 `import app` **之前**把 `DATABASE_URL` 和 `UPLOAD_FOLDER` 设为临时库/临时目录并断言生效（`UPLOAD_FOLDER` 可用环境变量覆盖）。`app` 在导入时就会连库并执行迁移，之后再改 `SQLALCHEMY_DATABASE_URI` 无效——新写测试文件务必沿用这个顺序，否则 `drop_all()` 会清空真实的 `dse_math.db`。
 - **备份**：`dse_math.db` 单文件冷拷贝即可；`uploads/` 存题目图。
 - **缓存失效**：改解析逻辑后递增 `PARSE_CACHE_VERSION`。
 - **加列**：在 `_migrate_users()` 加一段 `PRAGMA table_info` + `ALTER TABLE`。
-- **已知限制**：token 内存态重启即失效；Flask dev server 单进程（生产建议 gunicorn/waitress + 反代）；AI 生成题目质量依赖所配模型，审查闭环（review→apply-fix→人工approve）不可跳过；组内不做逐题自适应；题目 b 的校准需教师触发或定时运行（不随每次作答实时更新），且少于约 100 次作答时仍明显偏向档位锚点；练习会话生成的 AI 待审题暂无数量上限。
+- **已知限制**：token 内存态重启即失效；Flask dev server 单进程（生产建议 gunicorn/waitress + 反代）；AI 生成题目质量依赖所配模型，审查闭环（review→apply-fix→人工approve）不可跳过；题目 b 的校准需教师触发或定时运行（不随每次作答实时更新），且少于约 100 次作答时仍明显偏向档位锚点；练习会话生成的 AI 待审题暂无数量上限。
 
 ### B9. 安全要点
 

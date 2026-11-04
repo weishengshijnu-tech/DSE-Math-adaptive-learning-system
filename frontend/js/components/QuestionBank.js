@@ -59,6 +59,11 @@ const QuestionBank = {
                         <option value="模擬題">{{ t('typeMock') }}</option>
                         <option value="AI題">{{ t('typeAI') }}</option>
                     </select>
+                    <select class="form-input" v-model="filters.language" @change="loadQuestions" style="max-width:110px;">
+                        <option value="">{{ t('filterLanguage') }}</option>
+                        <option value="zh-HK">{{ t('langZh') }}</option>
+                        <option value="en">{{ t('langEn') }}</option>
+                    </select>
                     <button class="btn btn-primary" @click="loadQuestions">{{ t('search') }}</button>
                     <button class="btn btn-ghost" @click="resetFilters">{{ t('resetFilters') }}</button>
                 </div>
@@ -101,7 +106,7 @@ const QuestionBank = {
                         <tbody>
                             <tr v-for="q in questions" :key="q.id" :class="{ 'qb-row-selected': selectedIds.has(q.id) }">
                                 <td><input type="checkbox" :checked="selectedIds.has(q.id)" @change="toggleSelect(q.id)" /></td>
-                                <td class="qb-preview" @click="editQuestion(q)">{{ truncate(q.question, 60) }}</td>
+                                <td class="qb-preview" @click="editQuestion(q)">{{ truncate(q.question, 60) }}<span v-if="langBadge(q)" class="qb-lang-badge">{{ langBadge(q) }}</span></td>
                                 <td><span class="qb-code">{{ q.knowledge_code }}</span></td>
                                 <td>{{ q.exam_year || '-' }}</td>
                                 <td><span :class="['qb-type-tag', typeClass(q.question_type)]">{{ q.question_type || 'AI題' }}</span></td>
@@ -139,12 +144,13 @@ const QuestionBank = {
                             <span :class="['qb-type-tag', typeClass(q.question_type)]">{{ q.question_type || 'AI題' }}</span>
                             <span class="qb-read-meta" v-if="q.exam_year || q.question_number">{{ q.exam_year }} {{ q.question_number }}</span>
                             <span class="qb-read-code">{{ q.knowledge_code }}</span>
+                            <span v-if="langBadge(q)" class="qb-lang-badge">{{ langBadge(q) }}</span>
                         </div>
-                        <div class="qb-read-stem" v-html="sanitize(q.question)"></div>
+                        <div class="qb-read-stem" :data-format="q.format || ''" v-html="sanitize(q.question, q.format)"></div>
                         <div class="qb-read-opts">
                             <div v-for="opt in (q.options ? ['A','B','C','D'] : [])" :key="opt" class="qb-read-opt" :class="{ 'qb-read-opt-correct': opt === q.correct_answer }">
                                 <span class="qb-read-letter">{{ opt }}.</span>
-                                <span class="qb-read-opt-text" v-html="sanitize(q.options[opt])"></span>
+                                <span class="qb-read-opt-text" :data-format="q.format || ''" v-html="sanitize(q.options[opt], q.format)"></span>
                             </div>
                         </div>
                         <div class="qb-read-footer">
@@ -427,11 +433,11 @@ const QuestionBank = {
                     <div class="qb-preview-panel" @click="showPreviewModal = true">
                         <div class="qb-preview-label">{{ t('preview') }} <span class="qb-preview-hint">{{ t('clickToZoom') }}</span></div>
                         <div class="qb-preview-card">
-                            <div class="qb-preview-question" ref="previewQuestion" v-html="sanitize(editForm.question)"></div>
+                            <div class="qb-preview-question" ref="previewQuestion" v-html="sanitize(editForm.question, editForm.format)"></div>
                             <div class="qb-preview-options">
                                 <div v-for="letter in ['A','B','C','D']" :key="letter" class="qb-preview-option">
                                     <span class="qb-preview-letter">{{ letter }}.</span>
-                                    <span ref="previewOptions" v-html="sanitize(editForm.options[letter])"></span>
+                                    <span ref="previewOptions" v-html="sanitize(editForm.options[letter], editForm.format)"></span>
                                 </div>
                             </div>
                             <div v-if="editForm.correct_answer" class="qb-preview-answer">
@@ -450,20 +456,20 @@ const QuestionBank = {
                                 <div v-if="imageUrls.length > 0" class="qb-full-images">
                                     <img v-for="(url, idx) in imageUrls" :key="idx" :src="url" class="qb-full-image" />
                                 </div>
-                                <div class="qb-full-question" ref="fullQuestion" v-html="sanitize(editForm.question)"></div>
+                                <div class="qb-full-question" ref="fullQuestion" v-html="sanitize(editForm.question, editForm.format)"></div>
                                 <div class="qb-full-options">
                                     <div v-for="letter in ['A','B','C','D']" :key="letter" class="qb-full-option" :class="{ 'qb-full-option-correct': editForm.correct_answer === letter }">
                                         <span class="qb-full-letter">{{ letter }}.</span>
-                                        <span ref="fullOptions" v-html="sanitize(editForm.options[letter])"></span>
+                                        <span ref="fullOptions" v-html="sanitize(editForm.options[letter], editForm.format)"></span>
                                     </div>
                                 </div>
                                 <div v-if="editForm.hkdse_trap" class="qb-full-section">
                                     <h4>{{ t('trapAnalysis') }}</h4>
-                                    <div ref="fullTrap" v-html="sanitize(editForm.hkdse_trap)"></div>
+                                    <div ref="fullTrap" v-html="sanitize(editForm.hkdse_trap, editForm.format)"></div>
                                 </div>
                                 <div v-if="editForm.solution" class="qb-full-section">
                                     <h4>{{ t('solutionSteps') }}</h4>
-                                    <div ref="fullSolution" v-html="formatSolution(editForm.solution)"></div>
+                                    <div ref="fullSolution" v-html="formatSolution(editForm.solution, editForm.format)"></div>
                                 </div>
                             </div>
                         </div>
@@ -480,7 +486,7 @@ const QuestionBank = {
             total: 0,
             page: 1,
             perPage: 20,
-            filters: { keyword: '', knowledge_code: '', exam_year: '', is_approved: '', question_type: '' },
+            filters: { keyword: '', knowledge_code: '', exam_year: '', is_approved: '', question_type: '', language: '' },
             selectedIds: new Set(),
             editingQuestionId: null,
             editForm: {
@@ -549,48 +555,39 @@ const QuestionBank = {
         this.$nextTick(() => this.renderMath());
     },
     methods: {
-        sanitize(text) {
-            let t = KatexRender.sanitize(text || '');
-            t = KatexRender.escapeHtml(t);
-            // Convert custom image syntax: ![alt](filename){width=300} -> <img>
-            t = t.replace(/!\[([^\]]*)\]\(([^)]+)\)(?:\{([^}]*)\})?/g, (match, alt, fname, styles) => {
-                let style = '';
-                if (styles) {
-                    const w = styles.match(/width=(\d+)/);
-                    const h = styles.match(/height=(\d+)/);
-                    if (w) style += `width:${w[1]}px;`;
-                    if (h) style += `height:${h[1]}px;`;
-                }
-                const src = '/api/images/' + encodeURIComponent(fname);
-                return `<img src="${src}" alt="${alt || ''}" style="${style}max-width:100%;border-radius:4px;" />`;
-            });
-            return t;
+        sanitize(text, format) {
+            return KatexRender.htmlWithImages(text || '', format);
         },
-        formatSolution(text) {
-            if (!text) return '';
-            let t = KatexRender.sanitize(text);
-            t = KatexRender.escapeHtml(t);
-            const steps = t.split('\n').filter(s => s.trim());
-            return steps.map(step => '<div class="step-line">' + step.trim() + '</div>').join('');
+        formatSolution(text, format) {
+            return KatexRender.htmlSolution(text, format);
+        },
+        langBadge(q) {
+            // Fixed literal glyphs regardless of UI language, per spec.
+            if (q.language === 'zh-HK') return '中';
+            if (q.language === 'en') return '英';
+            return '';
         },
         renderMath() {
-            if (this.$refs.previewQuestion) KatexRender.render(this.$refs.previewQuestion);
+            const format = this.editForm && this.editForm.format;
+            if (this.$refs.previewQuestion) KatexRender.typeset(this.$refs.previewQuestion, format);
             if (this.$refs.previewOptions) {
                 const opts = this.$refs.previewOptions;
-                if (Array.isArray(opts)) opts.forEach(el => KatexRender.render(el));
-                else KatexRender.render(opts);
+                if (Array.isArray(opts)) opts.forEach(el => KatexRender.typeset(el, format));
+                else KatexRender.typeset(opts, format);
             }
-            if (this.$refs.fullQuestion) KatexRender.render(this.$refs.fullQuestion);
+            if (this.$refs.fullQuestion) KatexRender.typeset(this.$refs.fullQuestion, format);
             if (this.$refs.fullOptions) {
                 const opts = this.$refs.fullOptions;
-                if (Array.isArray(opts)) opts.forEach(el => KatexRender.render(el));
-                else KatexRender.render(opts);
+                if (Array.isArray(opts)) opts.forEach(el => KatexRender.typeset(el, format));
+                else KatexRender.typeset(opts, format);
             }
-            if (this.$refs.fullTrap) KatexRender.render(this.$refs.fullTrap);
-            if (this.$refs.fullSolution) KatexRender.render(this.$refs.fullSolution);
+            if (this.$refs.fullTrap) KatexRender.typeset(this.$refs.fullTrap, format);
+            if (this.$refs.fullSolution) KatexRender.typeset(this.$refs.fullSolution, format);
             // Read mode cards (guard against $el being undefined in edge cases)
             if (this.$el && this.$el.querySelectorAll) {
-                this.$el.querySelectorAll('.qb-read-stem, .qb-read-opt-text').forEach(el => KatexRender.render(el));
+                this.$el.querySelectorAll('.qb-read-stem, .qb-read-opt-text').forEach(el => {
+                    KatexRender.typeset(el, el.dataset.format || undefined);
+                });
             }
         },
         async loadQuestions() {
@@ -613,7 +610,7 @@ const QuestionBank = {
         },
 
         resetFilters() {
-            this.filters = { keyword: '', knowledge_code: '', exam_year: '', is_approved: '', question_type: '' };
+            this.filters = { keyword: '', knowledge_code: '', exam_year: '', is_approved: '', question_type: '', language: '' };
             this.page = 1;
             this.loadQuestions();
         },
@@ -665,6 +662,7 @@ const QuestionBank = {
                 question_number: q.question_number || '',
                 source_label: q.source_label || '',
                 question_type: q.question_type || 'AI題',
+                format: q.format || '',
             };
             this.imageFilenames = [...(q.image_filenames || [])];
             this.imageUrls = this.imageFilenames.map(f => `/api/images/${f}`);

@@ -114,6 +114,7 @@ class PracticeSession(Base):
     initial_theta = Column(Float, default=0.0)  # snapshot at creation for gain calculation
     status = Column(String(20), default="GENERATING")  # GENERATING / ACTIVE / COMPLETED
     session_type = Column(String(20), default="normal")  # normal | continue（同 normal，题库已做过的题排后）| retry（重练错题：只练习，不计分不过关）
+    lang = Column(String(10))  # 建会话时的界面语言（zh-HK / en），逐题选题按它过滤题库
     total_questions = Column(Integer, default=5)
     correct_count = Column(Integer, default=0)
     created_at = Column(DateTime, default=lambda: datetime.now(timezone.utc))
@@ -164,6 +165,8 @@ class UserQuestion(Base):
     difficulty_b_calibrated = Column(Float)     # 实战校准后的 b（MAP，先验=锚点）；作答数不足阈值时为空
     calibration_n = Column(Integer, default=0)  # 参与校准的计分作答数（每名学生只计首次）
     calibration_se = Column(Float)              # 校准 b 的后验 SE
+    language = Column(String(10))   # zh-HK | en | NULL（不分语言，旧题）
+    pair_key = Column(String(64))   # 同一道题的中英两版共享，如 DSE-2012-P2-Q04
     times_wrong = Column(Integer, default=0)
     created_at = Column(DateTime, default=lambda: datetime.now(timezone.utc))
     updated_at = Column(

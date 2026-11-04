@@ -58,9 +58,9 @@ const ResultPanel = {
             <!-- Answers Review -->
             <div class="answers-review" v-if="result.answers && result.answers.length">
                 <h3>{{ t('reviewTitle') }}</h3>
-                <div v-for="(a, i) in result.answers" :key="i" class="review-item review-item-clickable" @click="openDetail(i)">
+                <div v-for="(a, i) in result.answers" :key="i" class="review-item review-item-clickable" :data-format="a.format || ''" @click="openDetail(i)">
                     <div class="review-dot" :class="a.is_correct ? 'correct' : 'wrong'"></div>
-                    <div class="review-text" v-html="sanitize(a.question)"></div>
+                    <div class="review-text" v-html="sanitize(a.question, a.format)"></div>
                     <div class="review-answer">
                         {{ t('yourAnswer') }}：<strong :class="a.is_correct ? 'text-success' : 'text-danger'">{{ a.student_answer || '-' }}</strong>
                         <template v-if="!a.is_correct">
@@ -82,12 +82,12 @@ const ResultPanel = {
                             <span v-if="detail.is_correct">&#10003; {{ t('correctAnswer') }}</span>
                             <span v-else>&#10007; {{ t('wrongAnswer', { answer: detail.correct_answer }) }}</span>
                         </div>
-                        <div class="detail-question" v-html="sanitize(detail.question)"></div>
+                        <div class="detail-question" v-html="sanitize(detail.question, detail.format)"></div>
                         <div v-if="detail.options && detail.options.length" class="detail-options">
                             <div v-for="(opt, oi) in detail.options" :key="oi" class="detail-option"
                                  :class="optionClass(opt, detail)">
                                 <span class="option-letter">{{ String.fromCharCode(65 + oi) }}.</span>
-                                <span v-html="sanitize(opt)"></span>
+                                <span v-html="sanitize(opt, detail.format)"></span>
                             </div>
                         </div>
                         <div class="detail-answers">
@@ -102,11 +102,11 @@ const ResultPanel = {
                         </div>
                         <div v-if="detail.trap_analysis" class="detail-section">
                             <h4>{{ t('trapTitle') }}</h4>
-                            <div v-html="sanitize(detail.trap_analysis)"></div>
+                            <div v-html="sanitize(detail.trap_analysis, detail.format)"></div>
                         </div>
-                        <div v-if="detail.solution_steps" class="detail-section">
+                        <div v-if="detail.solution_steps || detail.solution" class="detail-section">
                             <h4>{{ t('solutionTitle') }}</h4>
-                            <div v-html="sanitize(detail.solution_steps)"></div>
+                            <div v-html="sanitize(detail.solution_steps || detail.solution, detail.format)"></div>
                         </div>
                     </div>
                 </div>
@@ -164,12 +164,17 @@ const ResultPanel = {
         this.$nextTick(() => this.renderAllMath());
     },
     methods: {
-        sanitize(text) {
-            return KatexRender.escapeHtml(KatexRender.sanitize(text));
+        sanitize(text, format) {
+            return KatexRender.html(text, format);
         },
         renderAllMath() {
-            this.$el.querySelectorAll('.review-text, .detail-question, .detail-option, .detail-section').forEach(el => {
-                KatexRender.render(el);
+            const format = this.detail && this.detail.format;
+            this.$el.querySelectorAll('.review-item').forEach(item => {
+                const el = item.querySelector('.review-text');
+                if (el) KatexRender.typeset(el, item.dataset.format || undefined);
+            });
+            this.$el.querySelectorAll('.detail-question, .detail-option, .detail-section').forEach(el => {
+                KatexRender.typeset(el, format);
             });
         },
         openDetail(i) {

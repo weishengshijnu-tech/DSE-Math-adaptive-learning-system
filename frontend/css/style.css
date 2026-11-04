@@ -522,6 +522,55 @@ body {
     font-size: 1.05rem;
     line-height: 1.6;
     padding-top: 2px;
+    max-width: 100%;
+}
+.option-text img { max-width: 100%; height: auto; display: block; margin: 4px 0; }
+
+/* ── LaTeX draft rendering (format: "latex" questions; ported from the
+   macOS app's LatexDraftHTML.css()) ─────────────────────────────────── */
+.draft {
+    font-family: "Times New Roman", "PingFang SC", "Songti SC", "STSong", serif;
+    font-size: 1rem;
+    line-height: 1.65;
+    color: inherit;
+    word-break: break-word;
+}
+.draft .p { margin: 0 0 0.5em; }
+.draft .p:last-child { margin-bottom: 0; }
+.draft .draft-display { margin: 0.45em 0; overflow-x: auto; }
+.draft .draft-fig {
+    display: inline-block;
+    border: 1px dashed #bbb;
+    color: #888;
+    font-size: 0.8em;
+    padding: 10px 14px;
+    margin: 4px 0;
+    border-radius: 4px;
+}
+.draft img.draft-img { display: block; margin: 6px auto; max-width: 100%; height: auto; }
+.draft .center { text-align: center; }
+.draft .r { float: right; padding-left: 1em; }
+.draft .item { display: flex; gap: 0.5em; margin: 0.25em 0; }
+.draft .item > .lbl { flex: none; min-width: 1.8em; }
+.draft .item > .body { flex: 1; min-width: 0; }
+.draft .list { margin: 0.25em 0 0.25em 0.9em; }
+.draft table { border-collapse: collapse; margin: 6px auto; }
+.draft table.ruled td { border: 1px solid #999; }
+.draft td { padding: 2px 10px; }
+.draft .unknown { color: #a66; }
+/* overly-long display formulas scroll instead of being clipped */
+.draft mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+
+/* ── Language badge (question bank list) ─────────────────────────────── */
+.qb-lang-badge {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 1px 6px;
+    border-radius: 4px;
+    background: var(--gray-200);
+    color: var(--gray-600);
+    margin-left: 4px;
 }
 
 /* ── Feedback Panel ─────────────────────────────────────────── */

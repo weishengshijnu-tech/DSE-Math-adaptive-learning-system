@@ -3,7 +3,13 @@ Default AI prompts for DSE question parsing.
 Extracted from llm_service.py to allow editable overrides via PromptSettings.
 """
 
-KNOWLEDGE_CODES_DESC = (
+from knowledge_graph import KNOWLEDGE_GRAPH
+
+KNOWLEDGE_CODES_DESC = ", ".join(f"{t['code']} ({t['name']})" for t in KNOWLEDGE_GRAPH)
+
+# The 14-topic list that earlier defaults embedded verbatim; the startup migration swaps it
+# for KNOWLEDGE_CODES_DESC inside teacher-saved prompts without touching their other edits.
+LEGACY_KNOWLEDGE_CODES_DESC = (
     "A-01 (多項式與因式定理), A-02 (一元二次方程), "
     "A-03 (等差與等比數列), A-04 (指數與對數), "
     "G-01 (直線方程), G-02 (圓的方程與性質), "

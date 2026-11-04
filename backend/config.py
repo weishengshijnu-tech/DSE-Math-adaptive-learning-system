@@ -45,7 +45,8 @@ class Config:
     SECRET_KEY = os.getenv("SECRET_KEY", "dev-secret-key")
 
     # File upload settings
-    UPLOAD_FOLDER = os.path.join(os.path.dirname(__file__), "uploads")
+    # Overridable so tests / previews never write into the real uploads directory
+    UPLOAD_FOLDER = os.getenv("UPLOAD_FOLDER") or os.path.join(os.path.dirname(__file__), "uploads")
     MAX_CONTENT_LENGTH = 16 * 1024 * 1024  # 16 MB
     ALLOWED_IMAGE_EXTENSIONS = {"png", "jpg", "jpeg", "gif", "webp"}
     ALLOWED_PDF_EXTENSIONS = {"pdf"}
