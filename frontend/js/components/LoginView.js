@@ -81,7 +81,7 @@ const LoginView = {
                             </div>
                             <div class="form-group">
                                 <label>{{ t('studentPassword') }}</label>
-                                <input class="form-input" type="text" v-model="newPassword" placeholder="" />
+                                <input class="form-input" type="text" v-model="newPassword" :placeholder="t('passwordRule')" autocomplete="new-password" />
                             </div>
                             <div class="form-group">
                                 <label>{{ t('displayName') }}</label>
@@ -181,21 +181,26 @@ const LoginView = {
         },
 
         async doResetPassword(s) {
-            const pw = prompt(t('newPassword') + ' (' + s.username + '):');
-            if (!pw) return;
+            const ok = await Dialog.confirm(t('resetPasswordConfirm', { name: s.display_name || s.username }));
+            if (!ok) return;
             try {
-                await API.resetStudentPassword(s.id, pw);
-                alert(t('batchSuccess'));
+                // The server generates the new password and returns it once
+                const r = await API.resetStudentPassword(s.id);
+                await Dialog.show(t('resetPasswordDone'), t('newPasswordIs', { name: s.username, pw: r.password }));
             } catch (e) {
-                alert(t('batchFail') + e.message);
+                Dialog.alert(t('batchFail') + e.message);
             }
         },
 
         async doExport() {
+            const ok = await Dialog.confirm(t('exportConfirm', { count: this.students.filter(s => s.is_active).length }),
+                { danger: true, okText: t('exportConfirmOk') });
+            if (!ok) return;
             try {
                 const resp = await fetch(API.BASE + '/auth/students/export', {
                     method: 'POST',
                     headers: API._authHeaders(),
+                    body: JSON.stringify({ confirm: true }),
                 });
                 if (!resp.ok) {
                     const data = await resp.json().catch(() => ({}));
@@ -208,19 +213,19 @@ const LoginView = {
                 a.download = 'students.csv';
                 a.click();
                 URL.revokeObjectURL(url);
-                alert(t('exportSuccess'));
+                Dialog.alert(t('exportSuccess'));
             } catch (e) {
-                alert(t('batchFail') + e.message);
+                Dialog.alert(t('batchFail') + e.message);
             }
         },
 
         async doDeleteStudent(s) {
-            if (!confirm(t('confirmDeleteStudent'))) return;
+            if (!(await Dialog.confirm(t('confirmDeleteStudent'), { danger: true }))) return;
             try {
                 await API.deleteStudent(s.id);
                 this.loadStudents();
             } catch (e) {
-                alert(t('batchFail') + e.message);
+                Dialog.alert(t('batchFail') + e.message);
             }
         },
     },

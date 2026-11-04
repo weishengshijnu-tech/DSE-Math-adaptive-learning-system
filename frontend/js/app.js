@@ -13,6 +13,7 @@ const App = {
         UploadPanel,
         QuestionBank,
         LoginView,
+        AccountDialog,
     },
     template: String.raw`
         <header class="app-header" v-if="currentUser">
@@ -21,7 +22,11 @@ const App = {
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
                 </button>
                 <h1 class="logo" @click="goHome">{{ t('title') }}</h1>
-                <nav class="nav-actions">
+                <button class="btn btn-ghost nav-toggle" @click="menuOpen = !menuOpen"
+                        :aria-expanded="menuOpen" :aria-label="t('menu')">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                </button>
+                <nav class="nav-actions" :class="{ open: menuOpen }" @click="menuOpen = false">
                     <button class="btn btn-ghost" @click="toggleLang" title="語言">
                         {{ lang === 'zh-HK' ? 'EN' : '中文' }}
                     </button>
@@ -51,7 +56,7 @@ const App = {
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
                         {{ t('titleDashboard') || t('dashboard') }}
                     </button>
-                    <span class="user-chip">{{ currentUser.display_name || currentUser.username }} ({{ t(currentUser.role === 'teacher' ? 'roleTeacher' : 'roleStudent') }})</span>
+                    <button class="user-chip" @click="showAccount = true" :title="t('changePassword')">{{ currentUser.display_name || currentUser.username }} ({{ t(currentUser.role === 'teacher' ? 'roleTeacher' : 'roleStudent') }})</button>
                     <button class="btn btn-sm btn-ghost" @click="doLogout">{{ t('logout') }}</button>
                 </nav>
             </div>
@@ -61,7 +66,7 @@ const App = {
                 <div class="spinner"></div>
                 <p>{{ loadingText }}</p>
             </div>
-            <div v-else-if="errorMsg" class="loading-state">
+            <div v-else-if="errorMsg && currentUser" class="loading-state">
                 <div style="font-size:3rem;margin-bottom:16px;">&#9888;</div>
                 <p style="color:#e53e3e;font-size:1.1rem;font-weight:600;">{{ errorMsg }}</p>
                 <p style="color:#718096;margin-top:8px;">{{ t('errorHint') }}</p>
@@ -129,6 +134,14 @@ const App = {
             v-if="showSettings"
             @close="showSettings = false"
         />
+        <AccountDialog
+            v-if="currentUser && (showAccount || currentUser.must_change_password)"
+            :user="currentUser"
+            :forced="currentUser.must_change_password"
+            @close="showAccount = false"
+            @changed="onPasswordChanged"
+            @logout="doLogout"
+        />
     `,
     setup() {
         const currentView = ref('map');
@@ -136,6 +149,8 @@ const App = {
         const loading = ref(true);
         const errorMsg = ref('');
         const showSettings = ref(false);
+        const showAccount = ref(false);
+        const menuOpen = ref(false);
         const lang = ref(localStorage.getItem('dse-lang') || 'zh-HK');
         const currentUser = ref(null);
 
@@ -187,8 +202,18 @@ const App = {
             currentUser.value = null;
         }
 
+        function onPasswordChanged(user) {
+            currentUser.value = user;
+            showAccount.value = false;
+            loadTopics();
+        }
+
         function doLogout() {
+            if (API.getToken()) API.logout().catch(() => {});  // revoke the token on the server
             API.setToken(null);
+            showAccount.value = false;
+            errorMsg.value = '';
+            loading.value = false;
             currentUser.value = null;
             currentView.value = 'map';
             topics.value = [];
@@ -287,7 +312,7 @@ const App = {
                 }
             } catch (e) {
                 console.error('Failed to load next question:', e);
-                alert(t('loadNextFail') + e.message);
+                Dialog.alert(t('loadNextFail') + e.message);
             } finally {
                 loadingNext.value = false;
             }
@@ -363,7 +388,18 @@ const App = {
             if (lastQuizTopic.value) startQuiz(lastQuizTopic.value, 'start', lastQuizCount.value);
         }
 
-        onMounted(initAuth);
+        onMounted(() => {
+            initAuth();
+            // Any request answered 401 (session expired / revoked): show the login page with a note
+            window.addEventListener('auth-expired', () => {
+                if (!currentUser.value) return;
+                doLogout();
+                Dialog.alert(t('sessionExpired'));
+            });
+            window.addEventListener('must-change-password', () => {
+                if (currentUser.value) currentUser.value = { ...currentUser.value, must_change_password: true };
+            });
+        });
 
         return {
             currentView, previousView, loading, loadingText, errorMsg, showSettings,
@@ -371,7 +407,7 @@ const App = {
             answeredQuestions, loadingNext, sessionResult, lang, currentUser,
             startQuiz, submitAnswer, nextQuestion, prevQuestion, goToQuestion, finishSession, goHome, retryQuiz, retryWrong, continuePractice, loadTopics,
             toggleLang, goDashboard, goUpload, goStudents, goQuestionBank, goBack, t,
-            onLogin, doLogout,
+            onLogin, doLogout, showAccount, menuOpen, onPasswordChanged,
         };
     },
 };

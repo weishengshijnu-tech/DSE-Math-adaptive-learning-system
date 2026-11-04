@@ -3,6 +3,22 @@
  */
 const I18N = {
     'zh-HK': {
+        // Account
+        menu: '選單',
+        changePassword: '修改密碼',
+        mustChangePasswordTitle: '請先修改初始密碼',
+        mustChangePasswordHint: '此帳號仍在使用初始或預設密碼。為保障帳號安全，請設定新密碼後再繼續使用。',
+        oldPassword: '目前密碼',
+        confirmNewPassword: '確認新密碼',
+        passwordRule: '至少 8 個字元，需同時包含英文字母和數字',
+        passwordMismatch: '兩次輸入的新密碼不一致',
+        passwordChanged: '密碼已修改，其他裝置已登出',
+        sessionExpired: '登入已過期，請重新登入',
+        resetPasswordConfirm: '為「{name}」重置密碼？系統會產生新密碼，該學生在其他裝置上會被登出。',
+        resetPasswordDone: '密碼已重置',
+        newPasswordIs: '{name} 的新密碼：{pw}\n\n請記下並交給學生，關閉後將無法再次查看。',
+        exportConfirm: '匯出會為全部 {count} 名啟用中的學生重新產生密碼，舊密碼會立即失效、學生會被登出。確定繼續？',
+        exportConfirmOk: '重置並匯出',
         // Header
         title: 'HKDSE 數學刷題系統',
         settings: '設置',
@@ -93,7 +109,7 @@ const I18N = {
         generating: '正在生成題目...',
         settling: '正在結算成績...',
         errorConnect: '無法連接後端服務：',
-        errorHint: '請確認 Flask 後端已啟動，並通過 http://localhost:5001 訪問',
+        errorHint: '請檢查網絡連線，或稍後再試；如持續出現請聯絡老師',
         retryConnect: '重新連接',
         createFail: '創建練習失敗：',
         submitFail: '提交失敗：',
@@ -325,6 +341,22 @@ const I18N = {
     },
 
     'en': {
+        // Account
+        menu: 'Menu',
+        changePassword: 'Change password',
+        mustChangePasswordTitle: 'Please change your initial password',
+        mustChangePasswordHint: 'This account still uses an initial or default password. Set a new password to continue.',
+        oldPassword: 'Current password',
+        confirmNewPassword: 'Confirm new password',
+        passwordRule: 'At least 8 characters, with both letters and digits',
+        passwordMismatch: 'The new passwords do not match',
+        passwordChanged: 'Password changed; other devices have been signed out',
+        sessionExpired: 'Your session has expired. Please sign in again.',
+        resetPasswordConfirm: 'Reset the password of "{name}"? A new password will be generated and the student will be signed out on other devices.',
+        resetPasswordDone: 'Password reset',
+        newPasswordIs: 'New password for {name}: {pw}\n\nWrite it down and give it to the student; it cannot be shown again.',
+        exportConfirm: 'Exporting generates new passwords for all {count} active students. Their old passwords stop working immediately and they will be signed out. Continue?',
+        exportConfirmOk: 'Reset and export',
         title: 'HKDSE Math Practice System',
         settings: 'Settings',
         back: 'Back',
@@ -407,7 +439,7 @@ const I18N = {
         generating: 'Generating questions...',
         settling: 'Calculating results...',
         errorConnect: 'Cannot connect to backend: ',
-        errorHint: 'Make sure the Flask server is running at http://localhost:5001',
+        errorHint: 'Check your connection and try again; contact your teacher if it keeps happening',
         retryConnect: 'Retry',
         createFail: 'Failed to create session: ',
         submitFail: 'Submit failed: ',

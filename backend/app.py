@@ -11,7 +11,7 @@ import random
 import secrets
 import time
 import uuid as uuid_mod
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 from flask import Flask, Response, g, jsonify, request, send_from_directory
 from flask_cors import CORS
@@ -32,6 +32,7 @@ from models import (
     User,
     UserQuestion,
     PromptSettings,
+    AuthToken,
 )
 from adaptive_engine import DSEAdaptiveEngine
 
@@ -127,14 +128,74 @@ engine = DSEAdaptiveEngine()
 # Ensure uploads directory exists
 os.makedirs(Config.UPLOAD_FOLDER, exist_ok=True)
 
-# ── Auth token store (in-memory, resets on restart) ─────────────────────
-_auth_tokens: dict[str, int] = {}  # token -> user_id
+# ── Auth tokens (stored hashed in the database, expiring) ───────────────
+# Survive restarts and work across worker processes; logout / password changes revoke them.
+def _utcnow():
+    """Naive UTC: SQLite returns DateTime values without tzinfo."""
+    return datetime.now(timezone.utc).replace(tzinfo=None)
+
+
+def _hash_token(token: str) -> str:
+    return hashlib.sha256(token.encode("utf-8")).hexdigest()
 
 
 def _generate_token(user_id: int) -> str:
-    token = secrets.token_hex(32)
-    _auth_tokens[token] = user_id
+    token = secrets.token_urlsafe(32)
+    now = _utcnow()
+    db.session.add(AuthToken(
+        token_hash=_hash_token(token), user_id=user_id, created_at=now,
+        expires_at=now + timedelta(hours=Config.AUTH_TOKEN_TTL_HOURS),
+    ))
+    db.session.commit()
     return token
+
+
+def _revoke_tokens(user_id: int, keep_hash: str = None):
+    """End a user's login sessions (all, or all but the current one)."""
+    q = AuthToken.query.filter(AuthToken.user_id == user_id)
+    if keep_hash:
+        q = q.filter(AuthToken.token_hash != keep_hash)
+    q.delete(synchronize_session=False)
+
+
+def _password_problem(pw):
+    """Policy for passwords set by people: ≥8 characters with both letters and digits."""
+    if not isinstance(pw, str) or len(pw) < Config.PASSWORD_MIN_LENGTH:
+        return f"密碼至少需要 {Config.PASSWORD_MIN_LENGTH} 個字元"
+    if not any(c.isalpha() for c in pw) or not any(c.isdigit() for c in pw):
+        return "密碼需同時包含英文字母和數字"
+    return None
+
+
+PASSWORD_ALPHABET = "abcdefghjkmnpqrstuvwxyz23456789"  # no 0/o, 1/l/i: easy to read off a printout
+
+
+def _random_password(length: int = 8) -> str:
+    """Random password that satisfies the policy."""
+    while True:
+        pw = "".join(secrets.choice(PASSWORD_ALPHABET) for _ in range(length))
+        if _password_problem(pw) is None:
+            return pw
+
+
+def _user_payload(user):
+    return {
+        "id": user.id,
+        "username": user.username,
+        "role": user.role,
+        "display_name": user.display_name or user.username,
+        "must_change_password": bool(user.must_change_password),
+    }
+
+
+# Endpoints still reachable while a forced password change is pending
+_PASSWORD_CHANGE_ALLOWED = {"auth_profile", "auth_change_password", "auth_logout"}
+
+
+def _password_change_pending():
+    if g.user.must_change_password and request.endpoint not in _PASSWORD_CHANGE_ALLOWED:
+        return jsonify({"error": "請先修改初始密碼", "code": "MUST_CHANGE_PASSWORD"}), 403
+    return None
 
 
 # ── Auth decorators ─────────────────────────────────────────────────────
@@ -142,8 +203,8 @@ def require_auth(f):
     @functools.wraps(f)
     def decorated(*a, **kw):
         if g.get("user") is None:
-            return jsonify({"error": "請先登入"}), 401
-        return f(*a, **kw)
+            return jsonify({"error": "請先登入", "code": "AUTH_REQUIRED"}), 401
+        return _password_change_pending() or f(*a, **kw)
     return decorated
 
 
@@ -151,10 +212,10 @@ def require_teacher(f):
     @functools.wraps(f)
     def decorated(*a, **kw):
         if g.get("user") is None:
-            return jsonify({"error": "請先登入"}), 401
+            return jsonify({"error": "請先登入", "code": "AUTH_REQUIRED"}), 401
         if g.user.role != "teacher":
             return jsonify({"error": "權限不足，僅教師可操作"}), 403
-        return f(*a, **kw)
+        return _password_change_pending() or f(*a, **kw)
     return decorated
 
 
@@ -162,12 +223,29 @@ def require_teacher(f):
 @app.before_request
 def _load_current_user():
     g.user = None
+    g.token_hash = None
     auth_header = request.headers.get("Authorization", "")
-    if auth_header.startswith("Bearer "):
-        token = auth_header[7:]
-        user_id = _auth_tokens.get(token)
-        if user_id:
-            g.user = db.session.get(User, user_id)
+    if not auth_header.startswith("Bearer "):
+        return
+    token_hash = _hash_token(auth_header[7:])
+    row = db.session.get(AuthToken, token_hash)
+    if row is None:
+        return
+    now = _utcnow()
+    if row.expires_at <= now:
+        db.session.delete(row)
+        db.session.commit()
+        return
+    user = db.session.get(User, row.user_id)
+    if user is None or not user.is_active:
+        return
+    # Sliding expiry: an active user stays signed in; refreshed at most once per half lifetime
+    ttl = timedelta(hours=Config.AUTH_TOKEN_TTL_HOURS)
+    if row.expires_at - now < ttl / 2:
+        row.expires_at = now + ttl
+        db.session.commit()
+    g.user = user
+    g.token_hash = token_hash
 
 
 # ── Migration: create users table + default admin ───────────────────────
@@ -184,6 +262,33 @@ def _migrate_users():
         except Exception:
             pass
 
+        # Migrate: account security columns; flag known default / test passwords
+        try:
+            cols = [r[1] for r in db.session.execute(text("PRAGMA table_info(users)")).fetchall()]
+            for col, ddl in (
+                ("must_change_password", "BOOLEAN DEFAULT 0"),
+                ("failed_logins", "INTEGER DEFAULT 0"),
+                ("locked_until", "DATETIME"),
+            ):
+                if col not in cols:
+                    db.session.execute(text(f"ALTER TABLE users ADD COLUMN {col} {ddl}"))
+                    db.session.commit()
+                    print(f"Migrated users.{col}")
+            admin = User.query.filter_by(username="admin").first()
+            if admin and not admin.must_change_password and check_password_hash(admin.password_hash, "admin123"):
+                admin.must_change_password = True
+                print("admin still uses the default password: a change is required at next login")
+            # Accounts the test suite once wrote into a real database (password 123456): disable them
+            for name in ("test_student", "test_teacher"):
+                u = User.query.filter_by(username=name, is_active=True).first()
+                if u and check_password_hash(u.password_hash, "123456"):
+                    u.is_active = False
+                    print(f"Disabled leftover test account {name}")
+            db.session.commit()
+        except Exception as e:
+            db.session.rollback()
+            print(f"user security migration skipped: {e}")
+
         admin = User.query.filter_by(username="admin").first()
         if not admin:
             admin = User(
@@ -191,6 +296,7 @@ def _migrate_users():
                 password_hash=generate_password_hash("admin123"),
                 role="teacher",
                 display_name="管理員",
+                must_change_password=True,
             )
             db.session.add(admin)
             db.session.commit()
@@ -375,19 +481,50 @@ def auth_login():
         return jsonify({"error": "請提供用戶名和密碼"}), 400
 
     user = User.query.filter_by(username=data["username"], is_active=True).first()
+    now = _utcnow()
+    if user and user.locked_until and user.locked_until > now:
+        minutes = max(1, int((user.locked_until - now).total_seconds() // 60) + 1)
+        return jsonify({"error": f"登入失敗次數過多，請 {minutes} 分鐘後再試"}), 429
     if not user or not check_password_hash(user.password_hash, data["password"]):
+        if user:
+            user.failed_logins = (user.failed_logins or 0) + 1
+            if user.failed_logins >= Config.LOGIN_MAX_FAILURES:
+                user.locked_until = now + timedelta(minutes=Config.LOGIN_LOCK_MINUTES)
+                user.failed_logins = 0
+            db.session.commit()
         return jsonify({"error": "用戶名或密碼錯誤"}), 401
 
+    user.failed_logins = 0
+    user.locked_until = None
     token = _generate_token(user.id)
-    return jsonify({
-        "token": token,
-        "user": {
-            "id": user.id,
-            "username": user.username,
-            "role": user.role,
-            "display_name": user.display_name or user.username,
-        },
-    })
+    return jsonify({"token": token, "user": _user_payload(user)})
+
+
+@app.route("/api/auth/logout", methods=["POST"])
+def auth_logout():
+    if g.get("token_hash"):
+        AuthToken.query.filter_by(token_hash=g.token_hash).delete(synchronize_session=False)
+        db.session.commit()
+    return jsonify({"message": "已登出"})
+
+
+@app.route("/api/auth/password", methods=["POST"])
+@require_auth
+def auth_change_password():
+    data = request.json or {}
+    if not check_password_hash(g.user.password_hash, data.get("old_password") or ""):
+        return jsonify({"error": "原密碼不正確"}), 400
+    new_pw = data.get("new_password")
+    problem = _password_problem(new_pw)
+    if problem:
+        return jsonify({"error": problem}), 400
+    if check_password_hash(g.user.password_hash, new_pw):
+        return jsonify({"error": "新密碼不能與原密碼相同"}), 400
+    g.user.password_hash = generate_password_hash(new_pw)
+    g.user.must_change_password = False
+    _revoke_tokens(g.user.id, keep_hash=g.token_hash)  # sign out other devices
+    db.session.commit()
+    return jsonify({"message": "密碼已修改", "user": _user_payload(g.user)})
 
 
 @app.route("/api/auth/wx-login", methods=["POST"])
@@ -424,13 +561,13 @@ def auth_wx_login():
     if not openid:
         return jsonify({"error": "微信登入失敗", "detail": wx_data.get("errmsg", "")}), 401
 
-    # Find or create user by openid
     user = User.query.filter_by(wx_openid=openid).first()
     if not user:
-        # Generate a unique username from openid
-        username = f"wx_{openid[:8]}"
+        # Open sign-up is off unless WX_AUTO_REGISTER is set
+        if not app.config.get("WX_AUTO_REGISTER"):
+            return jsonify({"error": "此微信帳號尚未開通，請聯絡老師"}), 403
         user = User(
-            username=username,
+            username=f"wx_{openid[:8]}",
             password_hash=generate_password_hash(secrets.token_hex(16)),
             wx_openid=openid,
             role="student",
@@ -438,42 +575,18 @@ def auth_wx_login():
         )
         db.session.add(user)
         db.session.commit()
-        # Initialize knowledge states for new user
-        from knowledge_graph import KNOWLEDGE_GRAPH
-        for topic in KNOWLEDGE_GRAPH:
-            state = StudentKnowledgeState(
-                student_id=user.id,
-                knowledge_code=topic["code"],
-                is_unlocked=True,
-                theta_ability=0.0,
-            )
-            db.session.add(state)
-        db.session.commit()
 
     if not user.is_active:
         return jsonify({"error": "帳號已被停用"}), 403
 
     token = _generate_token(user.id)
-    return jsonify({
-        "token": token,
-        "user": {
-            "id": user.id,
-            "username": user.username,
-            "role": user.role,
-            "display_name": user.display_name or user.username,
-        },
-    })
+    return jsonify({"token": token, "user": _user_payload(user)})
 
 
 @app.route("/api/auth/profile", methods=["GET"])
 @require_auth
 def auth_profile():
-    return jsonify({
-        "id": g.user.id,
-        "username": g.user.username,
-        "role": g.user.role,
-        "display_name": g.user.display_name or g.user.username,
-    })
+    return jsonify(_user_payload(g.user))
 
 
 @app.route("/api/auth/students", methods=["GET"])
@@ -495,10 +608,11 @@ def create_student():
     data = request.json
     if not data or "username" not in data or "password" not in data:
         return jsonify({"error": "請提供用戶名和密碼"}), 400
-
     if User.query.filter_by(username=data["username"]).first():
         return jsonify({"error": "用戶名已存在"}), 409
-
+    problem = _password_problem(data["password"])
+    if problem:
+        return jsonify({"error": problem}), 400
     student = User(
         username=data["username"],
         password_hash=generate_password_hash(data["password"]),
@@ -516,6 +630,14 @@ def delete_student(student_id):
     student = User.query.filter_by(id=student_id, role="student").first()
     if not student:
         return jsonify({"error": "學生不存在"}), 404
+    # Remove the student's progress too: otherwise a later account that reuses the id
+    # (users tables created before AUTOINCREMENT) would inherit it
+    session_ids = [ps.session_id for ps in PracticeSession.query.filter_by(student_id=student_id).all()]
+    if session_ids:
+        SessionQuestion.query.filter(SessionQuestion.session_id.in_(session_ids)).delete(synchronize_session=False)
+    PracticeSession.query.filter_by(student_id=student_id).delete(synchronize_session=False)
+    StudentKnowledgeState.query.filter_by(student_id=student_id).delete(synchronize_session=False)
+    _revoke_tokens(student_id)
     db.session.delete(student)
     db.session.commit()
     return jsonify({"message": "已刪除"})
@@ -527,19 +649,28 @@ def reset_student_password(student_id):
     student = User.query.filter_by(id=student_id, role="student").first()
     if not student:
         return jsonify({"error": "學生不存在"}), 404
-    data = request.json
-    if not data or "password" not in data:
-        return jsonify({"error": "請提供新密碼"}), 400
-    student.password_hash = generate_password_hash(data["password"])
+    data = request.json or {}
+    # No password given → generate one and return it so the teacher can hand it over
+    generated = not data.get("password")
+    new_pw = _random_password() if generated else data["password"]
+    problem = _password_problem(new_pw)
+    if problem:
+        return jsonify({"error": problem}), 400
+    student.password_hash = generate_password_hash(new_pw)
+    student.failed_logins = 0
+    student.locked_until = None
+    _revoke_tokens(student.id)
     db.session.commit()
-    return jsonify({"message": "密碼已重置"})
+    return jsonify({"message": "密碼已重置", "password": new_pw if generated else None})
 
 
 @app.route("/api/auth/students/export", methods=["POST"])
 @require_teacher
 def export_students():
-    """Generate new passwords for all students and export as CSV."""
+    """Generate new passwords for all students and export as CSV (requires explicit confirmation)."""
     import csv, io
+    if not (request.get_json(silent=True) or {}).get("confirm"):
+        return jsonify({"error": "此操作會重置全部學生的密碼，請確認後再執行"}), 400
     students = User.query.filter_by(role="student", is_active=True).order_by(User.id).all()
     if not students:
         return jsonify({"error": "暫無學生"}), 404
@@ -548,8 +679,9 @@ def export_students():
     writer = csv.writer(output)
     writer.writerow(["username", "password", "display_name"])
     for s in students:
-        new_pw = secrets.token_hex(4)  # 8-char random password
+        new_pw = _random_password()
         s.password_hash = generate_password_hash(new_pw)
+        _revoke_tokens(s.id)
         writer.writerow([s.username, new_pw, s.display_name or ""])
     db.session.commit()
 
@@ -4177,4 +4309,17 @@ if __name__ == "__main__":
                 db.session.commit()
         except Exception:
             pass
-    app.run(debug=True, port=5001)
+    # Production by default (waitress, multi-threaded); FLASK_DEBUG=1 for the Flask dev server
+    host = os.getenv("HOST", "127.0.0.1")
+    port = int(os.getenv("PORT", "5001"))
+    if os.getenv("FLASK_DEBUG", "").lower() in ("1", "true", "yes"):
+        app.run(debug=True, host=host, port=port)
+    else:
+        try:
+            from waitress import serve
+        except ImportError:
+            print("waitress not installed; falling back to the Flask server (pip install waitress)")
+            app.run(debug=False, host=host, port=port)
+        else:
+            print(f"Serving on http://{host}:{port}")
+            serve(app, host=host, port=port, threads=8)

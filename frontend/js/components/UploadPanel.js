@@ -649,7 +649,7 @@ const UploadPanel = {
             }
         },
         async resetPrompts() {
-            if (!confirm(t('confirmAction') || '確定重置為默認提示詞？')) return;
+            if (!(await Dialog.confirm(t('confirmAction') || '確定重置為默認提示詞？', { danger: true }))) return;
             this.promptsSaving = true;
             try {
                 await API.resetPrompts();
@@ -831,7 +831,7 @@ const UploadPanel = {
                     this.step = 'preview';
                 }
             } catch (e) {
-                alert(t('parseFail') + e.message);
+                Dialog.alert(t('parseFail') + e.message);
             } finally {
                 this.parsing = false;
                 this.progressMessage = '';
@@ -890,7 +890,7 @@ const UploadPanel = {
                 this.step = 'review';
                 this.editingIdx = this.parsedQuestions.length - 1;
             } catch (e) {
-                alert(t('parseFail') + e.message);
+                Dialog.alert(t('parseFail') + e.message);
             } finally {
                 this.parsing = false;
                 this.progressMessage = '';
@@ -1009,7 +1009,7 @@ const UploadPanel = {
                 for (const fname of result.filenames) {
                     this.insertImageAtCursor(fname, 300, idx);
                 }
-            } catch (err) { alert(t('uploadFail') + err.message); }
+            } catch (err) { Dialog.alert(t('uploadFail') + err.message); }
             e.target.value = '';
         },
         async onPasteImage(e, idx) {
@@ -1025,7 +1025,7 @@ const UploadPanel = {
                         for (const fname of result.filenames) {
                             this.insertImageAtCursor(fname, 300, idx);
                         }
-                    } catch (err) { alert(t('uploadFail') + err.message); }
+                    } catch (err) { Dialog.alert(t('uploadFail') + err.message); }
                     return;
                 }
             }

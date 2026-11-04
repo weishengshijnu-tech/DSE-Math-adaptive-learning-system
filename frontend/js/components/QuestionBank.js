@@ -603,7 +603,7 @@ const QuestionBank = {
                 if (data.calibration_min_n) this.calibrationMinN = data.calibration_min_n;
                 this.selectedIds.clear();
             } catch (e) {
-                alert(t('batchFail') + e.message);
+                Dialog.alert(t('batchFail') + e.message);
             } finally {
                 this.loading = false;
             }
@@ -721,61 +721,61 @@ const QuestionBank = {
                 };
                 if (this.view === 'create') {
                     await API.createUserQuestion(payload);
-                    alert(t('createSuccess'));
+                    Dialog.alert(t('createSuccess'));
                 } else {
                     await API.updateUserQuestion(this.editingQuestionId, payload);
-                    alert(t('saveSuccess'));
+                    Dialog.alert(t('saveSuccess'));
                 }
                 this.backToList();
             } catch (e) {
-                alert((this.view === 'create' ? t('createFail') : t('saveFail')) + e.message);
+                Dialog.alert((this.view === 'create' ? t('createFail') : t('saveFail')) + e.message);
             } finally {
                 this.saving = false;
             }
         },
 
         async deleteQuestion(id) {
-            if (!confirm(t('deleteConfirm'))) return;
+            if (!(await Dialog.confirm(t('deleteConfirm'), { danger: true }))) return;
             try {
                 await API.deleteUserQuestion(id);
-                alert(t('deleteSuccess'));
+                Dialog.alert(t('deleteSuccess'));
                 this.loadQuestions();
             } catch (e) {
-                alert(t('deleteFail') + e.message);
+                Dialog.alert(t('deleteFail') + e.message);
             }
         },
 
         async batchDelete() {
-            if (!confirm(t('batchDeleteConfirm', { count: this.selectedIds.size }))) return;
+            if (!(await Dialog.confirm(t('batchDeleteConfirm', { count: this.selectedIds.size }), { danger: true }))) return;
             try {
                 await API.batchUserQuestions('delete', [...this.selectedIds]);
-                alert(t('batchSuccess'));
+                Dialog.alert(t('batchSuccess'));
                 this.selectedIds.clear();
                 this.loadQuestions();
             } catch (e) {
-                alert(t('batchFail') + e.message);
+                Dialog.alert(t('batchFail') + e.message);
             }
         },
 
         async batchApprove() {
             try {
                 await API.batchUserQuestions('approve', [...this.selectedIds]);
-                alert(t('batchSuccess'));
+                Dialog.alert(t('batchSuccess'));
                 this.selectedIds.clear();
                 this.loadQuestions();
             } catch (e) {
-                alert(t('batchFail') + e.message);
+                Dialog.alert(t('batchFail') + e.message);
             }
         },
 
         async batchUnapprove() {
             try {
                 await API.batchUserQuestions('unapprove', [...this.selectedIds]);
-                alert(t('batchSuccess'));
+                Dialog.alert(t('batchSuccess'));
                 this.selectedIds.clear();
                 this.loadQuestions();
             } catch (e) {
-                alert(t('batchFail') + e.message);
+                Dialog.alert(t('batchFail') + e.message);
             }
         },
 
@@ -783,11 +783,11 @@ const QuestionBank = {
             if (!type) return;
             try {
                 await API.batchUserQuestions('change_type', [...this.selectedIds], type);
-                alert(t('batchSuccess'));
+                Dialog.alert(t('batchSuccess'));
                 this.selectedIds.clear();
                 this.loadQuestions();
             } catch (e) {
-                alert(t('batchFail') + e.message);
+                Dialog.alert(t('batchFail') + e.message);
             }
         },
 
@@ -823,13 +823,13 @@ const QuestionBank = {
                             if (currentEvent === 'result') {
                                 this.reviewResults.push(data);
                             } else if (currentEvent === 'error') {
-                                alert(data.error || data);
+                                Dialog.alert(data.error || data);
                             }
                         }
                     }
                 }
             } catch (e) {
-                alert(t('batchFail') + e.message);
+                Dialog.alert(t('batchFail') + e.message);
             } finally {
                 this.batchProcessing = false;
             }
@@ -839,10 +839,10 @@ const QuestionBank = {
             this.calibrating = true;
             try {
                 const r = await API.calibrateUserQuestions(this.filters.knowledge_code);
-                alert(t('calibrateDone', { calibrated: r.calibrated, total: r.total, insufficient: r.insufficient, min: r.min_n }));
+                Dialog.alert(t('calibrateDone', { calibrated: r.calibrated, total: r.total, insufficient: r.insufficient, min: r.min_n }));
                 this.loadQuestions();
             } catch (e) {
-                alert(t('batchFail') + e.message);
+                Dialog.alert(t('batchFail') + e.message);
             } finally {
                 this.calibrating = false;
             }
@@ -898,7 +898,7 @@ const QuestionBank = {
                                 group.keepId = group.question_ids[0] || '';
                                 this.duplicateGroups.push(group);
                             } else if (currentEvent === 'error') {
-                                alert(data);
+                                Dialog.alert(data);
                             } else if (currentEvent === 'done') {
                                 const summary = JSON.parse(data);
                                 if (summary.total_groups === 0) {
@@ -930,7 +930,7 @@ const QuestionBank = {
                     }
                 }
             } catch (e) {
-                alert(t('parseFail') + e.message);
+                Dialog.alert(t('parseFail') + e.message);
             } finally {
                 this.duplicateDetecting = false;
             }
@@ -940,16 +940,16 @@ const QuestionBank = {
             if (!keepId) return;
             const idsToDelete = group.question_ids.filter(id => id !== keepId);
             if (idsToDelete.length === 0) return;
-            if (!confirm(t('deleteDuplicatesConfirm'))) return;
+            if (!(await Dialog.confirm(t('deleteDuplicatesConfirm'), { danger: true }))) return;
             try {
                 await API.batchUserQuestions('delete', idsToDelete);
                 // Remove this group from the list
                 const idx = this.duplicateGroups.indexOf(group);
                 if (idx !== -1) this.duplicateGroups.splice(idx, 1);
-                alert(t('duplicateDeleted'));
+                Dialog.alert(t('duplicateDeleted'));
                 this.loadQuestions();
             } catch (e) {
-                alert(t('batchFail') + e.message);
+                Dialog.alert(t('batchFail') + e.message);
             }
         },
 
@@ -1005,7 +1005,7 @@ const QuestionBank = {
                                     this.topicSelected.add(r.id);
                                 }
                             } else if (currentEvent === 'error') {
-                                alert(data);
+                                Dialog.alert(data);
                             } else if (currentEvent === 'done') {
                                 const summary = JSON.parse(data);
                                 this.topicMatchProgress = summary.message;
@@ -1035,7 +1035,7 @@ const QuestionBank = {
                     }
                 }
             } catch (e) {
-                alert(t('batchFail') + e.message);
+                Dialog.alert(t('batchFail') + e.message);
             } finally {
                 this.topicMatching = false;
             }
@@ -1067,14 +1067,14 @@ const QuestionBank = {
                 this.topicSelected.delete(r.id);
                 this.loadQuestions();
             } catch (e) {
-                alert(t('batchFail') + e.message);
+                Dialog.alert(t('batchFail') + e.message);
             }
         },
 
         async applyAllTopicFix() {
             const targets = this.topicMismatches.filter(r => this.topicSelected.size === 0 || this.topicSelected.has(r.id));
             if (targets.length === 0) return;
-            if (!confirm(t('batchFixConfirm', { count: targets.length }))) return;
+            if (!(await Dialog.confirm(t('batchFixConfirm', { count: targets.length }), { danger: true }))) return;
             this.topicFixing = true;
             let ok = 0, fail = 0;
             for (const r of targets) {
@@ -1093,7 +1093,7 @@ const QuestionBank = {
             this.topicFixing = false;
             this.topicMatchResults = this.topicMatchResults.filter(r => !r.match);
             this.loadQuestions();
-            alert(t('batchFixResult', { ok, fail }));
+            Dialog.alert(t('batchFixResult', { ok, fail }));
         },
 
         async reviewCurrentQuestion() {
@@ -1103,7 +1103,7 @@ const QuestionBank = {
             try {
                 this.editReview = await API.reviewQuestion(this.editingQuestionId);
             } catch (e) {
-                alert(t('batchFail') + e.message);
+                Dialog.alert(t('batchFail') + e.message);
             } finally {
                 this.reviewing = false;
             }
@@ -1113,10 +1113,10 @@ const QuestionBank = {
             if (!result.corrected) return;
             try {
                 await API.applyQuestionFix(result.id, result.corrected);
-                alert(t('applyFix'));
+                Dialog.alert(t('applyFix'));
                 this.reviewResults = this.reviewResults.filter(r => r.id !== result.id);
             } catch (e) {
-                alert(t('batchFail') + e.message);
+                Dialog.alert(t('batchFail') + e.message);
             }
         },
 
@@ -1130,7 +1130,7 @@ const QuestionBank = {
         },
 
         async deleteImage(idx) {
-            if (!confirm(t('deleteImageConfirm'))) return;
+            if (!(await Dialog.confirm(t('deleteImageConfirm'), { danger: true }))) return;
             try {
                 const fname = this.imageFilenames[idx];
                 await API.deleteQuestionImage(this.editingQuestionId, fname);
@@ -1138,7 +1138,7 @@ const QuestionBank = {
                 this.imageUrls.splice(idx, 1);
                 this.imageSizes.splice(idx, 1);
             } catch (e) {
-                alert(t('deleteFail') + e.message);
+                Dialog.alert(t('deleteFail') + e.message);
             }
         },
 
@@ -1154,7 +1154,7 @@ const QuestionBank = {
                         this.imageSizes.push({ width: 0, height: 0 });
                     }
                 } catch (err) {
-                    alert(t('uploadFail') + err.message);
+                    Dialog.alert(t('uploadFail') + err.message);
                 }
             }
             e.target.value = '';
@@ -1169,7 +1169,7 @@ const QuestionBank = {
                     this.insertImageAtCursor(fname, 300);
                 }
             } catch (err) {
-                alert(t('uploadFail') + err.message);
+                Dialog.alert(t('uploadFail') + err.message);
             }
             e.target.value = '';
         },
@@ -1188,7 +1188,7 @@ const QuestionBank = {
                             this.insertImageAtCursor(fname, 300);
                         }
                     } catch (err) {
-                        alert(t('uploadFail') + err.message);
+                        Dialog.alert(t('uploadFail') + err.message);
                     }
                     return;
                 }
@@ -1215,7 +1215,7 @@ const QuestionBank = {
         async resizeImage(idx) {
             const size = this.imageSizes[idx];
             if (!size.width && !size.height) {
-                alert(t('resizeFail') + 'Please specify width or height');
+                Dialog.alert(t('resizeFail') + 'Please specify width or height');
                 return;
             }
             this.resizing = true;
@@ -1226,9 +1226,9 @@ const QuestionBank = {
                 size.height = result.height;
                 // Force image refresh
                 this.imageUrls[idx] = `/api/images/${fname}?t=${Date.now()}`;
-                alert(t('resizeSuccess'));
+                Dialog.alert(t('resizeSuccess'));
             } catch (e) {
-                alert(t('resizeFail') + e.message);
+                Dialog.alert(t('resizeFail') + e.message);
             } finally {
                 this.resizing = false;
             }

@@ -306,6 +306,9 @@ class User(Base):
     """Teacher and student accounts."""
 
     __tablename__ = "users"
+    # AUTOINCREMENT: a deleted student's id is never handed to a new account
+    # (only takes effect for newly created tables; delete_student also purges the old data)
+    __table_args__ = {"sqlite_autoincrement": True}
 
     id = Column(Integer, primary_key=True, autoincrement=True)
     username = Column(String(50), unique=True, nullable=False)
@@ -314,4 +317,19 @@ class User(Base):
     display_name = Column(String(100))
     is_active = Column(Boolean, default=True)
     wx_openid = Column(String(64), unique=True, nullable=True)
+    must_change_password = Column(Boolean, default=False)  # 默认/重置后的密码，登录后须先改
+    failed_logins = Column(Integer, default=0)             # 连续登录失败次数
+    locked_until = Column(DateTime)                        # 失败过多时锁定到此时间（UTC）
     created_at = Column(DateTime, default=lambda: datetime.now(timezone.utc))
+
+
+# ── Auth tokens ─────────────────────────────────────────────────────────
+class AuthToken(Base):
+    """Login sessions. Only a SHA-256 of the bearer token is stored; rows expire."""
+
+    __tablename__ = "auth_tokens"
+
+    token_hash = Column(String(64), primary_key=True)
+    user_id = Column(Integer, nullable=False, index=True)
+    created_at = Column(DateTime, default=lambda: datetime.now(timezone.utc))
+    expires_at = Column(DateTime, nullable=False)

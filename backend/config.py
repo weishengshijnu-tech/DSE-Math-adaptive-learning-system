@@ -1,4 +1,5 @@
 import os
+import secrets
 
 try:
     from dotenv import load_dotenv
@@ -42,7 +43,14 @@ class Config:
     LLM_API_KEY = os.getenv("LLM_API_KEY", "")
     LLM_MODEL = os.getenv("LLM_MODEL", "deepseek-chat")
 
-    SECRET_KEY = os.getenv("SECRET_KEY", "dev-secret-key")
+    # Flask signing key. Login tokens do not depend on it; when unset a random per-process key is used.
+    SECRET_KEY = os.getenv("SECRET_KEY") or secrets.token_hex(32)
+
+    # Accounts / login security
+    AUTH_TOKEN_TTL_HOURS = int(os.getenv("AUTH_TOKEN_TTL_HOURS", "168"))  # login session lifetime (7 days)
+    LOGIN_MAX_FAILURES = int(os.getenv("LOGIN_MAX_FAILURES", "5"))       # consecutive failures before lock
+    LOGIN_LOCK_MINUTES = int(os.getenv("LOGIN_LOCK_MINUTES", "15"))
+    PASSWORD_MIN_LENGTH = 8
 
     # File upload settings
     # Overridable so tests / previews never write into the real uploads directory
@@ -61,3 +69,5 @@ class Config:
     # WeChat Mini Program
     WX_APPID = os.getenv("WX_APPID", "")
     WX_SECRET = os.getenv("WX_SECRET", "")
+    # Off by default: unknown WeChat users are refused instead of getting an auto-created student account
+    WX_AUTO_REGISTER = os.getenv("WX_AUTO_REGISTER", "").lower() in ("1", "true", "yes")

@@ -194,7 +194,7 @@ const SettingsPanel = {
                 setTimeout(() => { this.saved = false; }, 5000);
             } catch (e) {
                 console.error('[Settings] Save failed:', e);
-                try { alert(t('submitFail') + e.message); } catch (_) { alert('Save failed: ' + e.message); }
+                try { Dialog.alert(t('submitFail') + e.message); } catch (_) { Dialog.alert('Save failed: ' + e.message); }
             } finally {
                 this.saving = false;
             }
@@ -225,7 +225,7 @@ const SettingsPanel = {
                 setTimeout(() => { this.parseSaved = false; }, 5000);
             } catch (e) {
                 console.error('[Settings] Parse save failed:', e);
-                try { alert(t('submitFail') + e.message); } catch (_) { alert('Save failed: ' + e.message); }
+                try { Dialog.alert(t('submitFail') + e.message); } catch (_) { Dialog.alert('Save failed: ' + e.message); }
             } finally {
                 this.parseSaving = false;
             }
@@ -256,7 +256,7 @@ const SettingsPanel = {
                 setTimeout(() => { this.mineruSaved = false; }, 5000);
             } catch (e) {
                 console.error('[Settings] MinerU save failed:', e);
-                try { alert(t('submitFail') + e.message); } catch (_) { alert('Save failed: ' + e.message); }
+                try { Dialog.alert(t('submitFail') + e.message); } catch (_) { Dialog.alert('Save failed: ' + e.message); }
             } finally {
                 this.mineruSaving = false;
             }

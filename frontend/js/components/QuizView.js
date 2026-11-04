@@ -172,7 +172,7 @@ const QuizView = {
                     is_correct: result.is_correct,
                 });
             } catch (e) {
-                alert(t('submitFail') + e.message);
+                Dialog.alert(t('submitFail') + e.message);
             } finally {
                 this.submitting = false;
             }

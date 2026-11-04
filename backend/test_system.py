@@ -13,7 +13,7 @@ import uuid
 import sys
 import os
 import tempfile
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 # Ensure backend is on path
 sys.path.insert(0, os.path.dirname(__file__))
@@ -24,7 +24,7 @@ _TEST_DB_PATH = os.path.join(tempfile.mkdtemp(prefix="dse_test_"), "test.db")
 os.environ["DATABASE_URL"] = f"sqlite:///{_TEST_DB_PATH}"
 os.environ["UPLOAD_FOLDER"] = os.path.join(os.path.dirname(_TEST_DB_PATH), "uploads")
 
-from app import app, db, _auth_tokens, _generate_token
+from app import app, db, _generate_token
 from config import Config
 
 assert Config.SQLALCHEMY_DATABASE_URI.endswith(_TEST_DB_PATH), "測試未使用臨時數據庫，拒絕執行"
@@ -46,7 +46,6 @@ def get_test_client():
     """Create a Flask test client backed by the temporary SQLite database."""
     app.config["TESTING"] = True
     # clear token store
-    _auth_tokens.clear()
     _TEST_TOKENS.clear()
     with app.app_context():
         db.drop_all()
@@ -1033,6 +1032,144 @@ def test_25_calibration_pools_language_versions():
     print("[PASS] 测试25 通过: 中英两版合并校准")
 
 
+# ════════════════════════════════════════════════════════════════════════
+# 测试用例 26–31: 账号安全（令牌入库、锁定、改密码、删除学生、导出确认）
+# ════════════════════════════════════════════════════════════════════════
+
+def _login(client, username, password):
+    return client.post("/api/auth/login", json={"username": username, "password": password})
+
+
+def test_26_tokens_persist_expire_and_logout():
+    from models import AuthToken
+    client = get_test_client()
+    r = _login(client, "test_student", "123456")
+    assert r.status_code == 200
+    tok = r.get_json()["token"]
+    h = {"Authorization": f"Bearer {tok}"}
+    with app.app_context():
+        assert AuthToken.query.count() == 3, "令牌存数据库（重启不丢、多进程共享）"
+        assert all(len(t.token_hash) == 64 and t.token_hash != tok for t in AuthToken.query.all()), "只存哈希"
+    assert client.get("/api/auth/profile", headers=h).status_code == 200
+
+    assert client.post("/api/auth/logout", headers=h).status_code == 200
+    assert client.get("/api/auth/profile", headers=h).status_code == 401, "注销后令牌失效"
+
+    tok = _login(client, "test_student", "123456").get_json()["token"]
+    with app.app_context():
+        import app as app_module
+        row = db.session.get(AuthToken, app_module._hash_token(tok))
+        row.expires_at = app_module._utcnow() - timedelta(minutes=1)
+        db.session.commit()
+    r = client.get("/api/auth/profile", headers={"Authorization": f"Bearer {tok}"})
+    assert r.status_code == 401 and r.get_json()["code"] == "AUTH_REQUIRED", "过期令牌失效"
+    print("[PASS] 测试26 通过: 令牌入库、过期与注销")
+
+
+def test_27_login_lockout():
+    client = get_test_client()
+    for _ in range(5):
+        assert _login(client, "test_student", "wrong-pass1").status_code == 401
+    r = _login(client, "test_student", "123456")
+    assert r.status_code == 429, "连续失败 5 次后锁定，正确密码也不行"
+    assert _login(client, "nobody", "x").status_code == 401, "不存在的用户名同样只回 401"
+    with app.app_context():
+        u = User.query.filter_by(username="test_student").first()
+        u.locked_until = datetime.now(timezone.utc).replace(tzinfo=None) - timedelta(seconds=1)
+        db.session.commit()
+    assert _login(client, "test_student", "123456").status_code == 200, "锁定到期后可登录"
+    print("[PASS] 测试27 通过: 登录失败锁定")
+
+
+def test_28_change_password_and_forced_change():
+    client = get_test_client()
+    with app.app_context():
+        User.query.filter_by(username="test_teacher").first().must_change_password = True
+        db.session.commit()
+    tok_a = _login(client, "test_teacher", "123456").get_json()
+    assert tok_a["user"]["must_change_password"] is True
+    ha = {"Authorization": f"Bearer {tok_a['token']}"}
+    tok_b = _login(client, "test_teacher", "123456").get_json()["token"]
+    hb = {"Authorization": f"Bearer {tok_b}"}
+
+    r = client.get("/api/auth/students", headers=ha)
+    assert r.status_code == 403 and r.get_json()["code"] == "MUST_CHANGE_PASSWORD"
+    assert client.get("/api/auth/profile", headers=ha).status_code == 200
+
+    bad = [("wrong", "abcd1234"), ("123456", "short1"), ("123456", "allletters"), ("123456", "12345678")]
+    for old, new in bad:
+        assert client.post("/api/auth/password", json={"old_password": old, "new_password": new},
+                           headers=ha).status_code == 400, (old, new)
+    r = client.post("/api/auth/password", json={"old_password": "123456", "new_password": "newpass88"}, headers=ha)
+    assert r.status_code == 200 and r.get_json()["user"]["must_change_password"] is False
+    assert client.get("/api/auth/students", headers=ha).status_code == 200
+    assert client.get("/api/auth/profile", headers=hb).status_code == 401, "改密码后其他设备下线"
+    assert _login(client, "test_teacher", "newpass88").status_code == 200
+    print("[PASS] 测试28 通过: 修改密码、强制改初始密码")
+
+
+def test_29_delete_student_purges_progress():
+    client = get_test_client()
+    tok = _login(client, "test_student", "123456").get_json()["token"]
+    sid, qs = _start(client, "A-01", 3)
+    _play(client, sid)
+    assert client.delete("/api/auth/students/1", headers=_auth_headers("teacher")).status_code == 200
+    with app.app_context():
+        assert PracticeSession.query.filter_by(student_id=1).count() == 0
+        assert StudentKnowledgeState.query.filter_by(student_id=1).count() == 0
+        assert SessionQuestion.query.count() == 0
+    assert client.get("/api/auth/profile", headers={"Authorization": f"Bearer {tok}"}).status_code == 401
+    print("[PASS] 测试29 通过: 删除学生同时清理进度与令牌")
+
+
+def test_30_student_passwords_policy_reset_export():
+    client = get_test_client()
+    h = _auth_headers("teacher")
+    assert client.post("/api/auth/students", json={"username": "s2", "password": "123"}, headers=h).status_code == 400
+    assert client.post("/api/auth/students", json={"username": "s2", "password": "pass1234"}, headers=h).status_code == 201
+
+    stok = _login(client, "test_student", "123456").get_json()["token"]
+    r = client.put("/api/auth/students/1/password", json={}, headers=h)
+    pw = r.get_json()["password"]
+    assert r.status_code == 200 and len(pw) == 8
+    assert client.get("/api/auth/profile", headers={"Authorization": f"Bearer {stok}"}).status_code == 401
+    assert _login(client, "test_student", pw).status_code == 200
+
+    assert client.post("/api/auth/students/export", json={}, headers=h).status_code == 400, "未确认不重置"
+    assert _login(client, "test_student", pw).status_code == 200
+    r = client.post("/api/auth/students/export", json={"confirm": True}, headers=h)
+    assert r.status_code == 200 and r.mimetype == "text/csv"
+    assert _login(client, "test_student", pw).status_code == 401, "确认导出后旧密码失效"
+    print("[PASS] 测试30 通过: 密码强度、重置生成密码、导出需确认")
+
+
+def test_31_wechat_signup_is_closed_by_default():
+    import app as app_module
+    client = get_test_client()
+    app.config["WX_APPID"], app.config["WX_SECRET"] = "wx-test", "secret"
+
+    class FakeResp:
+        def json(self):
+            return {"openid": "o-new-user-123"}
+
+    import requests
+    original = requests.get
+    requests.get = lambda *a, **kw: FakeResp()
+    try:
+        app.config["WX_AUTO_REGISTER"] = False
+        r = client.post("/api/auth/wx-login", json={"code": "c"})
+        assert r.status_code == 403
+        with app.app_context():
+            assert User.query.filter_by(wx_openid="o-new-user-123").count() == 0
+        app.config["WX_AUTO_REGISTER"] = True
+        assert client.post("/api/auth/wx-login", json={"code": "c"}).status_code == 200
+    finally:
+        requests.get = original
+        app.config["WX_AUTO_REGISTER"] = False
+        app.config["WX_APPID"] = app.config["WX_SECRET"] = ""
+    print("[PASS] 测试31 通过: 微信登录默认不开放注册")
+
+
 if __name__ == "__main__":
     tests = [
         test_01_knowledge_graph_returns_correct_structure,
@@ -1060,10 +1197,16 @@ if __name__ == "__main__":
         test_23_session_language_filter,
         test_24_pair_counts_as_seen_across_languages,
         test_25_calibration_pools_language_versions,
+        test_26_tokens_persist_expire_and_logout,
+        test_27_login_lockout,
+        test_28_change_password_and_forced_change,
+        test_29_delete_student_purges_progress,
+        test_30_student_passwords_policy_reset_export,
+        test_31_wechat_signup_is_closed_by_default,
     ]
 
     print("=" * 60)
-    print("  HKDSE 數學自適應刷題系統 — 測試套件 (25 個用例)")
+    print("  HKDSE 數學自適應刷題系統 — 測試套件 (31 個用例)")
     print("=" * 60)
     print()
 

@@ -51,7 +51,20 @@ const API = {
             const text = await resp.text().catch(() => '');
             throw new Error(`伺服器錯誤 (${resp.status}): ${text.slice(0, 200)}`);
         }
-        if (!resp.ok) throw new Error(data.error || `HTTP ${resp.status}`);
+        if (!resp.ok) {
+            // Session gone (expired, logged out elsewhere, password changed): back to the login page
+            if (resp.status === 401 && this.getToken() && path !== '/auth/login') {
+                this.setToken(null);
+                window.dispatchEvent(new CustomEvent('auth-expired'));
+            }
+            if (resp.status === 403 && data.code === 'MUST_CHANGE_PASSWORD') {
+                window.dispatchEvent(new CustomEvent('must-change-password'));
+            }
+            const err = new Error(data.error || `HTTP ${resp.status}`);
+            err.status = resp.status;
+            err.code = data.code;
+            throw err;
+        }
         return data;
     },
 
@@ -66,6 +79,17 @@ const API = {
 
     getProfile() {
         return this._fetch('/auth/profile');
+    },
+
+    logout() {
+        return this._fetch('/auth/logout', { method: 'POST' });
+    },
+
+    changePassword(oldPassword, newPassword) {
+        return this._fetch('/auth/password', {
+            method: 'POST',
+            body: JSON.stringify({ old_password: oldPassword, new_password: newPassword }),
+        });
     },
 
     getStudents() {
@@ -83,10 +107,11 @@ const API = {
         return this._fetch(`/auth/students/${id}`, { method: 'DELETE' });
     },
 
+    // Without a password the server generates one and returns it
     resetStudentPassword(id, password) {
         return this._fetch(`/auth/students/${id}/password`, {
             method: 'PUT',
-            body: JSON.stringify({ password }),
+            body: JSON.stringify(password ? { password } : {}),
         });
     },
 

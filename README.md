@@ -30,8 +30,8 @@
 #    浏览器自动打开 http://localhost:5001
 
 # 2. 登录
-#    教师：admin / admin123
-#    学生：由教师在「学生管理」中创建
+#    教师：admin / admin123（首次登录必须改密码）
+#    学生：由教师在「学生管理」中创建（密码至少 8 位，含字母和数字）
 
 # 3. （可选）教师登录后进入「设置」配置 LLM：
 #    - 出题模型（文字）：DeepSeek / GPT-4o 等 OpenAI 兼容 API
@@ -39,8 +39,16 @@
 
 # Linux / macOS 手动启动
 cd backend && python -m venv venv && venv/bin/pip install -r requirements.txt
-venv/bin/python app.py   # 或 flask run，端口 5001
+venv/bin/python app.py   # 默认用 waitress 提供服务，端口 5001；开发调试用 FLASK_DEBUG=1
 ```
+
+### 上线前检查清单
+
+1. 复制 `backend/.env.example` 为 `backend/.env`，填好 `SECRET_KEY`，并把正式网址加进 `CORS_ORIGINS`。
+2. 对外开放时设 `HOST=0.0.0.0`，前面放 Nginx / Caddy 等反向代理并启用 HTTPS（Docker 部署用 `backend/Dockerfile`，已是 gunicorn 多进程）。
+3. 用 `admin` 登录，按提示修改默认密码；在「学生管理」建学生账号或批量导出密码。
+4. 微信登录默认不开放自动注册，要开放请设 `WX_AUTO_REGISTER=1`。
+5. 定期备份 `backend/dse_math.db` 和 `backend/uploads/`。
 
 ## 📖 使用说明（30 秒上手）
 
@@ -404,7 +412,7 @@ $$\hat b=\arg\max_b\ \sum_i\big[X_i\ln P_i+(1-X_i)\ln(1-P_i)\big]-\frac{(b-b_0)^
 | AI | OpenAI 兼容 Chat API（DeepSeek/GPT-4o/Gemini 等）；Vision 模型解析图片，文字模型解析 Markdown | 双通道设置分离：`ImageParseLLMSettings`(Vision) vs `LLMSettings`(文字) |
 | OCR | MinerU 在线/本地 API（可选） | PDF→Markdown→LLM 结构化两段式 |
 | PDF 处理 | PyMuPDF(fitz) 按 200dpi 渲染每页 PNG | `POST /api/upload/image` 自动转换 |
-| 鉴权 | 内存 token（`secrets.token_hex(32)` → `_auth_tokens` dict），Bearer Header | **重启失效**；生产应换 JWT/Redis |
+| 鉴权 | Bearer token；数据库表 `auth_tokens` 只存 SHA-256，默认 7 天滑动过期 | 重启不失效、多进程共享；注销 / 改密码 / 重置密码 / 删除账号即吊销 |
 | 密码 | werkzeug `generate_password_hash`（scrypt/pbkdf2） | 默认教师 `admin/admin123` |
 
 ```
@@ -570,13 +578,17 @@ python import_unified_bank.py --report report.md             # 正式导入（�
 - **备份**：`dse_math.db` 单文件冷拷贝即可；`uploads/` 存题目图。
 - **缓存失效**：改解析逻辑后递增 `PARSE_CACHE_VERSION`。
 - **加列**：在 `_migrate_users()` 加一段 `PRAGMA table_info` + `ALTER TABLE`。
-- **已知限制**：token 内存态重启即失效；Flask dev server 单进程（生产建议 gunicorn/waitress + 反代）；AI 生成题目质量依赖所配模型，审查闭环（review→apply-fix→人工approve）不可跳过；题目 b 的校准需教师触发或定时运行（不随每次作答实时更新），且少于约 100 次作答时仍明显偏向档位锚点；练习会话生成的 AI 待审题暂无数量上限。
+- **已知限制**：AI 生成题目质量依赖所配模型，审查闭环（review→apply-fix→人工approve）不可跳过；题目 b 的校准需教师触发或定时运行（不随每次作答实时更新），且少于约 100 次作答时仍明显偏向档位锚点；练习会话生成的 AI 待审题暂无数量上限。
 
 ### B9. 安全要点
 
 - 正确答案、陷阱与解析只在作答后下发；每题只认首次作答，已结束会话拒绝作答。
 - 图片服务 `serve_image` 校验文件名防路径穿越；上传白名单扩展名+16MB上限。
 - API Key 仅存本地 DB，GET 接口脱敏为前8位+****。
-- 密码哈希存储；学生导出CSV会**重置全部学生密码**（一次性口令交付）。
-- CORS 白名单 `localhost:3000/5000/5001/5173`。
+- 密码哈希存储；密码至少 8 位且含字母和数字；连续 5 次登录失败锁定 15 分钟（`LOGIN_MAX_FAILURES` / `LOGIN_LOCK_MINUTES`）。
+- `admin` 仍是默认密码时，登录后除改密码外的接口一律返回 `MUST_CHANGE_PASSWORD`；启动时会停用测试账号 `test_student` / `test_teacher`（密码仍为 123456 的）。
+- 学生导出 CSV 会**重置全部学生密码**，需在确认框中确认（接口要求 `confirm: true`）；重置单个学生密码由服务器生成并只显示一次。
+- 删除学生会一并清除其练习记录、能力值和登录令牌。
+- 微信登录默认不自动注册新用户（`WX_AUTO_REGISTER`）。
+- CORS 白名单由 `CORS_ORIGINS` 配置，上线需加入正式域名。
 
