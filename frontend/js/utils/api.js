@@ -164,6 +164,25 @@ const API = {
         });
     },
 
+    // ── Mock paper ────────────────────────────────────────────────
+    getMockPapers() {
+        return this._fetch(`/mock-papers?lang=${this._lang()}`);
+    },
+
+    createMockSession(year) {
+        return this._fetch('/mock-sessions', {
+            method: 'POST',
+            body: JSON.stringify({ year: year || 'mixed', lang: this._lang() }),
+        });
+    },
+
+    submitMock(sessionId, answers) {
+        return this._fetch(`/sessions/${sessionId}/submit-mock`, {
+            method: 'POST',
+            body: JSON.stringify({ answers }),
+        });
+    },
+
     // ── Settings ──────────────────────────────────────────────────
     getLLMSettings() {
         return this._fetch('/settings/llm');

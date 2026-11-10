@@ -1398,6 +1398,12 @@ if __name__ == "__main__":
         test_36_open_questions_have_no_guessing,
         test_37_new_topic_starts_from_other_topics,
         test_38_rescale_b_from_correct_rate,
+        test_39_pass_progress_and_mastery_range,
+        test_40_spaced_review_of_wrong_answers,
+        test_41_warmup_pace_picks_easier_questions,
+        test_42_exhausted_bank_is_flagged,
+        test_43_mock_paper,
+        test_44_position_and_weak_points,
     ]
 
     print("=" * 60)
@@ -1436,3 +1442,192 @@ def test_32_knowledge_graph_bank_counts():
     a01 = kg("en")["A-01"]
     assert (a01["bank_total"], a01["bank_practiced"]) == (2, 2), a01   # 做过中文版，英文界面也算已练
     print("[PASS] 测试32 通过: 知识图谱返回题目总数与已练数")
+
+
+# ════════════════════════════════════════════════════════════════════════
+# 测试用例 39–44: 学生端改进（过关进度、错题复习、热身、题库做完、模拟卷、全港位置）
+# ════════════════════════════════════════════════════════════════════════
+
+from app import MIN_SCORED_FOR_PASS, PASS_CONFIDENCE, engine as app_engine  # noqa: E402
+
+
+def _kg(client, lang="zh-HK"):
+    return {t["code"]: t for t in client.get(
+        f"/api/knowledge-graph?lang={lang}", headers=_auth_headers("student")).get_json()}
+
+
+def test_39_pass_progress_and_mastery_range():
+    client = get_test_client()
+    _seed_bank("A-01", _PASSABLE_BANK)
+    a01 = _kg(client)["A-01"]
+    assert a01["scored_count"] == 0 and a01["answers_to_pass"] == MIN_SCORED_FOR_PASS, a01
+    sid, qs = _start(client, "A-01", 4)
+    _play(client, sid)
+    a01 = _kg(client)["A-01"]
+    assert a01["scored_count"] == 4 and 0 < a01["pass_probability"] < PASS_CONFIDENCE, a01
+    assert 0 < a01["answers_to_pass"] <= MIN_SCORED_FOR_PASS, a01
+    assert a01["mastery_low"] < a01["mastery"] < a01["mastery_high"], a01
+    # 作答接口同步返回进度；按提示的题数全部答对就能过关
+    need = a01["answers_to_pass"]
+    sid, qs = _start(client, "A-01", need)
+    q = _current(client, sid)
+    res = _answer(client, q["id"], _correct_answer(q["id"]))
+    assert res["answers_to_pass"] == need - 1 and res["scored_count"] == 5, res
+    _play(client, sid)
+    done = client.post(f"/api/sessions/{sid}/complete", headers=_auth_headers("student")).get_json()
+    assert done["passed"], done
+    assert _kg(client)["A-01"]["answers_to_pass"] is None
+    print("[PASS] 测试39 通过: 过关进度与掌握度区间")
+
+
+def test_40_spaced_review_of_wrong_answers():
+    from datetime import timedelta
+    client = get_test_client()
+    _seed_bank("A-01", ["moderate"] * 6)
+    sid, _ = _start(client, "A-01", 3)
+    _play(client, sid, lambda i, qid: _wrong_answer(qid) if i == 0 else _correct_answer(qid))
+    client.post(f"/api/sessions/{sid}/complete", headers=_auth_headers("student"))
+    assert _kg(client)["A-01"]["review_due"] == 0          # 当天不到期
+    resp = client.post("/api/sessions", json={"knowledge_code": "A-01", "mode": "review"},
+                       headers=_auth_headers("student"))
+    assert resp.status_code == 400 and resp.get_json()["code"] == "no_review_due"
+
+    def age(days):
+        with app.app_context():
+            for sq in SessionQuestion.query.all():
+                if sq.answered_at:
+                    sq.answered_at = sq.answered_at - timedelta(days=days)
+            db.session.commit()
+
+    age(2)
+    assert _kg(client)["A-01"]["review_due"] == 1
+    theta_before = _theta("A-01")
+    sid, qs = _start(client, "A-01", 5, mode="review")
+    assert len(qs) == 1 and qs[0]["scored"]
+    _play(client, sid)
+    assert _theta("A-01") > theta_before                   # 计分：答对改写了旧的错误记录
+    assert _kg(client)["A-01"]["review_due"] == 0          # 下一次间隔 3 天
+    age(2)
+    assert _kg(client)["A-01"]["review_due"] == 0
+    age(2)
+    assert _kg(client)["A-01"]["review_due"] == 1
+    sid, _ = _start(client, "A-01", 5, mode="review")
+    _play(client, sid)
+    age(8)
+    sid, _ = _start(client, "A-01", 5, mode="review")
+    _play(client, sid)
+    age(30)
+    assert _kg(client)["A-01"]["review_due"] == 0          # 连续答对 3 次后毕业
+    dash = client.get("/api/dashboard", headers=_auth_headers("student")).get_json()
+    assert dash["review_due"] == 0
+    print("[PASS] 测试40 通过: 错题按 1/3/7 天间隔复习并计分")
+
+
+def test_41_warmup_pace_picks_easier_questions():
+    client = get_test_client()
+    seeded = _seed_bank("G-01", ["easy"] * 3 + ["moderate"] * 3 + ["demanding"] * 3)
+    sid, qs = _start(client, "G-01", 1)
+    assert seeded[qs[0]["question"]] == "moderate"
+    sid, qs = _start(client, "G-01", 1, mode="easy")
+    assert seeded[qs[0]["question"]] == "easy"
+    meta = client.get(f"/api/sessions/{sid}/questions", headers=_auth_headers("student")).get_json()
+    assert meta["target_success"] == 0.8
+    assert app_engine.difficulty_for_success(0.0, 0.8, 1.0, 0.25) == -1.01
+    q = qs[0]
+    assert _answer(client, q["id"], _correct_answer(q["id"]))["scored"]   # 热身题照常计分
+    print("[PASS] 测试41 通过: 热身档按 80% 预期答对率选题")
+
+
+def test_42_exhausted_bank_is_flagged():
+    client = get_test_client()
+    _seed_bank("G-01", ["moderate"] * 2)
+    sid, qs = _start(client, "G-01", 2)
+    assert not any(q["repeat"] for q in _play(client, sid))
+    kg = _kg(client)["G-01"]
+    assert kg["bank_practiced"] == kg["bank_total"] == 2
+    sid, qs = _start(client, "G-01", 1)
+    assert qs[0]["repeat"]
+    print("[PASS] 测试42 通过: 题库做完后标记为复习旧题")
+
+
+def _seed_paper(year="2018", codes=("A-01", "G-01", "A-02"), n=45):
+    with app.app_context():
+        for i in range(n):
+            lvl = ["easy", "moderate", "demanding", "very_demanding"][i * 4 // n]
+            db.session.add(UserQuestion(
+                student_id=2, knowledge_code=codes[i % len(codes)], is_approved=True, question_type="真題",
+                exam_year=year, source_label="DSE統一題庫", language="zh-HK", difficulty_level=lvl,
+                raw_ai_json=json.dumps({
+                    "question": f"{year} Q{i + 1}", "options": {"A": "1", "B": "2", "C": "3", "D": "4"},
+                    "correct_answer": "A", "hkdse_trap": "", "solution": "s", "difficulty": lvl,
+                    "question_number": f"Q{i + 1}", "knowledge_code": codes[i % len(codes)],
+                    "source_knowledge_points": ["指數定律" if i % 2 else "直線方程"],
+                }, ensure_ascii=False),
+            ))
+        db.session.commit()
+
+
+def test_43_mock_paper():
+    client = get_test_client()
+    _seed_paper()
+    papers = client.get("/api/mock-papers?lang=zh-HK", headers=_auth_headers("student")).get_json()
+    assert papers["years"] == [{"year": "2018", "done": False}] and papers["minutes"] == 75
+    resp = client.post("/api/mock-sessions", json={"year": "2018", "lang": "zh-HK"}, headers=_auth_headers("student"))
+    assert resp.status_code == 200, resp.get_json()
+    sid = resp.get_json()["session_id"]
+    paper = client.get(f"/api/sessions/{sid}/questions", headers=_auth_headers("student")).get_json()
+    qs = paper["questions"]
+    assert len(qs) == 45 and [q["question"] for q in qs[:3]] == ["2018 Q1", "2018 Q2", "2018 Q3"]
+    assert 4400 < paper["seconds_left"] <= 4500 and "correct_answer" not in qs[0]
+    assert _answer(client, qs[0]["id"], "A").get("error")              # 不能逐题作答
+    # 前 30 题作答：A-01 的题全对，其余全错；后 15 题留空
+    answers = {q["id"]: ("A" if q["knowledge_code"] == "A-01" else "B") for q in qs[:30]}
+    res = client.post(f"/api/sessions/{sid}/submit-mock", json={"answers": answers},
+                      headers=_auth_headers("student")).get_json()
+    assert res["correct_count"] == 10 and res["answered"] == 30 and res["total_questions"] == 45, res
+    assert {t["code"]: t["correct"] for t in res["topics"]} == {"A-01": 10, "G-01": 0, "A-02": 0}
+    assert len(res["answers"]) == 45 and res["answers"][0]["correct_answer"] == "A"
+    assert client.post(f"/api/sessions/{sid}/submit-mock", json={"answers": {}},
+                       headers=_auth_headers("student")).status_code == 409
+    assert client.post(f"/api/sessions/{sid}/retry-wrong", headers=_auth_headers("student")).status_code == 400
+    # 作答按题目所属知识点计分；留空不计入 θ
+    kg = _kg(client)
+    assert kg["A-01"]["scored_count"] == 10 and kg["G-01"]["scored_count"] == 10 and kg["A-02"]["scored_count"] == 10
+    assert _theta("A-01") > 0 > _theta("G-01")
+    # 模拟卷做过的题，按知识点练习时排在后面
+    _seed_bank("A-01", ["moderate"])
+    sid2, qs2 = _start(client, "A-01", 1)
+    assert not qs2[0]["question"].startswith("2018")
+    dash = client.get("/api/dashboard", headers=_auth_headers("student")).get_json()
+    assert [m["correct"] for m in dash["mocks"]] == [10]
+    assert all(t["code"] != "MOCK" for t in dash["topic_stats"])
+    assert dash["total_questions"] == 30 and dash["total_correct"] == 10   # 留空的 15 题不算刷题量
+    assert dash["position"] is not None and dash["position"]["approximate"]
+    assert client.get("/api/mock-papers?lang=zh-HK", headers=_auth_headers("student")).get_json()["years"][0]["done"]
+    # 混合卷：2:3:3:2，从易到难
+    resp = client.post("/api/mock-sessions", json={"lang": "zh-HK"}, headers=_auth_headers("student")).get_json()
+    mixed = client.get(f"/api/sessions/{resp['session_id']}/questions", headers=_auth_headers("student")).get_json()
+    bs = [q["question_difficulty"] for q in mixed["questions"]]
+    assert bs == sorted(bs) and len(bs) == 45
+    print("[PASS] 测试43 通过: 限时模拟卷（真题年份 / 混合卷）")
+
+
+def test_44_position_and_weak_points():
+    assert app_engine.dse_level_for_percentile(0.5) == "3"
+    assert app_engine.dse_level_for_percentile(0.99) == "5**"
+    assert app_engine.dse_level_for_percentile(0.05) == "U"
+    client = get_test_client()
+    dash = client.get("/api/dashboard", headers=_auth_headers("student")).get_json()
+    assert dash["position"] is None and dash["weak_points"] == []
+    _seed_paper()
+    sid = client.post("/api/mock-sessions", json={"year": "2018", "lang": "zh-HK"},
+                      headers=_auth_headers("student")).get_json()["session_id"]
+    qs = client.get(f"/api/sessions/{sid}/questions", headers=_auth_headers("student")).get_json()["questions"]
+    # 「直线方程」（单数题号）全错，「指数定律」全对
+    answers = {q["id"]: ("A" if i % 2 else "B") for i, q in enumerate(qs)}
+    client.post(f"/api/sessions/{sid}/submit-mock", json={"answers": answers}, headers=_auth_headers("student"))
+    dash = client.get("/api/dashboard", headers=_auth_headers("student")).get_json()
+    assert [w["tag"] for w in dash["weak_points"]] == ["直線方程"], dash["weak_points"]
+    pos = dash["position"]
+    assert pos["percentile_low"] <= pos["percentile"] <= pos["percentile_high"]
+    print("[PASS] 测试44 通过: 全港位置估计与弱点汇总")

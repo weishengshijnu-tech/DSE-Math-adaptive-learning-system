@@ -116,8 +116,11 @@ class PracticeSession(Base):
     target_difficulty = Column(Float, default=0.0)
     initial_theta = Column(Float, default=0.0)  # snapshot at creation for gain calculation
     status = Column(String(20), default="GENERATING")  # GENERATING / ACTIVE / COMPLETED
-    session_type = Column(String(20), default="normal")  # normal | continue（同 normal，题库已做过的题排后）| retry（重练错题：只练习，不计分不过关）
+    session_type = Column(String(20), default="normal")  # normal | continue（同 normal）| retry（重练错题：只练习，不计分不过关）| review（错题间隔复习：计分）| mock（限时模拟卷，knowledge_code=MOCK，逐题按题目所属知识点计分）
     lang = Column(String(10))  # 建会话时的界面语言（zh-HK / en），逐题选题按它过滤题库
+    target_success = Column(Float)  # 热身档：选题让预期答对率约为该值（如 0.8）；None = 信息量最大
+    time_limit = Column(Integer)    # 模拟卷限时（秒）；None = 不限时
+    label = Column(String(20))      # 模拟卷标签：试卷年份（如 "2018"）或 "mixed"
     total_questions = Column(Integer, default=5)
     correct_count = Column(Integer, default=0)
     created_at = Column(DateTime, default=lambda: datetime.now(timezone.utc))

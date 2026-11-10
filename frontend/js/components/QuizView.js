@@ -3,8 +3,8 @@
  */
 const QuizView = {
     name: 'QuizView',
-    props: ['session', 'questions', 'currentIndex', 'answered', 'loadingNext', 'lang'],
-    emits: ['answer', 'next', 'prev', 'goTo', 'finish'],
+    props: ['session', 'questions', 'currentIndex', 'answered', 'loadingNext', 'lang', 'topics'],
+    emits: ['answer', 'next', 'prev', 'goTo', 'finish', 'start-topic'],
     data() {
         return {
             selectedAnswer: null,
@@ -32,8 +32,32 @@ const QuizView = {
                     ></div>
                 </div>
                 <div class="progress-label">
+                    <span v-if="sessionBadge" class="session-badge">{{ sessionBadge }}</span>
                     {{ t('questionNum', { cur: currentIndex + 1, total: totalQuestions }) }}
                 </div>
+            </div>
+
+            <!-- Pass progress on this topic (updated after every scored answer) -->
+            <div v-if="progress && session.session_type !== 'retry'" class="quiz-pass-strip">
+                <template v-if="progress.is_passed">{{ t('quizPassed') }}</template>
+                <template v-else>
+                    <div class="pass-progress-bar"><div class="pass-progress-fill" :style="{ width: passPct + '%' }"></div></div>
+                    <span>{{ passText }}</span>
+                </template>
+                <span v-if="progress.mastery_low != null && progress.confidence !== 'high' && progress.scored_count" class="quiz-pass-mastery">
+                    · {{ t('masteryRange', { low: Math.round(progress.mastery_low), high: Math.round(progress.mastery_high) }) }}
+                </span>
+            </div>
+
+            <!-- This topic has no unseen questions left: say so and suggest another topic -->
+            <div v-if="currentQuestion && currentQuestion.repeat" class="map-notice repeat-notice">
+                {{ t('repeatNotice') }}
+                <template v-if="suggestedTopic">
+                    {{ t('repeatSuggest') }}
+                    <button class="btn btn-sm btn-outline" @click="$emit('start-topic', suggestedTopic.code)">
+                        {{ suggestedTopic.code }} {{ lang === 'en' ? suggestedTopic.name_en : suggestedTopic.name }}
+                    </button>
+                </template>
             </div>
 
             <!-- Question Card -->
@@ -135,6 +159,43 @@ const QuizView = {
         },
         totalQuestions() {
             return (this.session && this.session.total_questions) || this.questions.length;
+        },
+        topic() {
+            return (this.topics || []).find(x => x.code === (this.session && this.session.knowledge_code)) || null;
+        },
+        // Latest pass progress: from the most recent answer, else from the knowledge map
+        progress() {
+            let latest = null;
+            for (const [i, fb] of Object.entries(this.feedbackCache)) {
+                if (fb && fb.pass_probability != null && (latest === null || +i > latest.i)) latest = { i: +i, fb };
+            }
+            return latest ? latest.fb : this.topic;
+        },
+        passPct() {
+            const p = this.progress;
+            const byProb = Math.min(1, (p.pass_probability || 0) / (p.pass_required || 0.8));
+            const byCount = Math.min(1, (p.scored_count || 0) / (p.min_scored_for_pass || 8));
+            return Math.round(Math.min(byProb, byCount) * 100);
+        },
+        passText() {
+            const p = this.progress, pct = Math.floor((p.pass_probability || 0) * 100);
+            if (p.answers_to_pass == null) return t('passFar', { p: pct });
+            if (!p.scored_count) return t('passFresh', { n: p.answers_to_pass });
+            return t('passNeed', { p: pct, n: p.answers_to_pass });
+        },
+        sessionBadge() {
+            const s = this.session || {};
+            if (s.session_type === 'review') return t('badgeReview');
+            if (s.session_type === 'retry') return t('badgeRetry');
+            if (s.target_success) return t('badgeWarmup');
+            return '';
+        },
+        // Another topic with unseen questions: unlocked and not passed, same module first
+        suggestedTopic() {
+            const here = this.topic;
+            const open = (this.topics || []).filter(x => x.code !== (here && here.code) && x.is_unlocked
+                && !x.is_passed && x.bank_total > x.bank_practiced);
+            return open.find(x => here && x.module === here.module) || open[0] || null;
         },
     },
     watch: {

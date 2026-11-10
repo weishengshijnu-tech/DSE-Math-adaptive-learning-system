@@ -5,10 +5,48 @@ const ResultPanel = {
     name: 'ResultPanel',
     props: ['result', 'lang'],
     emits: ['back-to-map', 'retry', 'retry-wrong', 'continue-practice'],
+    components: { LevelEstimate },
     template: `
         <div class="result-panel">
+            <!-- Mock paper -->
+            <div v-if="isMock" class="result-header">
+                <div class="result-icon">&#128221;</div>
+                <div class="result-title result-unlocked">{{ t('mockResultTitle') }}</div>
+                <div class="result-message">{{ result.label && result.label !== 'mixed' ? t('mockPaperYear', { year: result.label }) : t('mockPaperMixed') }}</div>
+                <div v-if="result.late" class="result-pass-status pass-info">{{ t('mockLate') }}</div>
+                <div class="result-stats">
+                    <div class="stat-item">
+                        <div class="stat-value">{{ result.correct_count }}/{{ result.total_questions }}</div>
+                        <div class="stat-label">{{ t('correctCount') }}</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">{{ result.accuracy }}%</div>
+                        <div class="stat-label">{{ t('accuracy') }}</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">{{ result.answered }}</div>
+                        <div class="stat-label">{{ t('mockAnsweredLabel') }}</div>
+                    </div>
+                </div>
+                <LevelEstimate :position="result.position" scope="overall" />
+                <div class="mock-topics">
+                    <h3>{{ t('mockByTopic') }}</h3>
+                    <div class="topic-row" v-for="tp in result.topics" :key="tp.code">
+                        <div class="topic-row-info">
+                            <span class="topic-row-code">{{ tp.code }}</span>
+                            <span class="topic-row-name">{{ lang === 'en' ? tp.name_en : tp.name }}</span>
+                        </div>
+                        <div class="topic-row-bar">
+                            <div class="topic-row-fill" :style="{ width: (tp.correct / tp.total * 100) + '%', background: barColor(tp.correct / tp.total * 100) }"></div>
+                        </div>
+                        <span class="topic-row-pct">{{ tp.correct }}/{{ tp.total }}</span>
+                    </div>
+                    <p class="mock-hint">{{ t('mockAfterNote') }}</p>
+                </div>
+            </div>
+
             <!-- Header -->
-            <div class="result-header">
+            <div v-else class="result-header">
                 <div class="result-icon">
                     <template v-if="result.action === 'EXCELLENT'">&#127881;</template>
                     <template v-else>&#128218;</template>
@@ -25,6 +63,8 @@ const ResultPanel = {
                 <div v-else-if="result.pass_blocked_reason === 'too_few_scored'" class="result-pass-status pass-info">{{ t('passBlockedFewScored', passInfo) }}</div>
                 <div v-else-if="result.pass_blocked_reason === 'below_threshold'" class="result-pass-status pass-info">{{ t('passBlockedBelow', passInfo) }}</div>
                 <div v-if="result.passed && result.pass_probability != null" class="result-pass-status pass-info">{{ t('passProgress', passInfo) }}</div>
+                <div v-if="!result.passed && result.pass_blocked_reason !== 'retry' && result.answers_to_pass" class="result-pass-status pass-info">{{ t('passNextHint', { n: result.answers_to_pass }) }}</div>
+                <div v-if="result.session_type === 'review'" class="result-pass-status pass-info">{{ t('reviewDoneNote') }}</div>
                 <div v-if="result.scored_total != null && result.scored_total < result.total_questions && result.session_type !== 'retry'" class="result-pass-status pass-info">
                     {{ t('unscoredNote', { n: result.total_questions - result.scored_total }) }}
                 </div>
@@ -38,30 +78,17 @@ const ResultPanel = {
                         <div class="stat-value">{{ result.accuracy }}%</div>
                         <div class="stat-label">{{ t('accuracy') }}</div>
                     </div>
-                    <div class="stat-item">
-                        <div class="stat-value" :style="{ color: dseLevel.color }">{{ dseLevel.level }}</div>
-                        <div class="stat-label">{{ t('dseLevel') }}</div>
-                    </div>
                 </div>
 
-                <!-- DSE Level Progress Bar -->
-                <div class="dse-level-bar">
-                    <div class="dse-level-track">
-                        <div v-for="lv in levels" :key="lv.level" class="dse-level-segment"
-                             :class="{ active: isLevelActive(lv) }"
-                             :style="{ background: lv.color }">
-                            {{ lv.label }}
-                        </div>
-                    </div>
-                    <div class="dse-level-pointer" :style="{ left: levelPointerPos + '%' }"></div>
-                </div>
+                <!-- Position of this topic's ability among DSE candidates (rough) -->
+                <LevelEstimate v-if="result.session_type !== 'retry'" :position="result.position" scope="topic" />
             </div>
 
             <!-- Answers Review -->
             <div class="answers-review" v-if="result.answers && result.answers.length">
                 <h3>{{ t('reviewTitle') }}</h3>
                 <div v-for="(a, i) in result.answers" :key="i" class="review-item review-item-clickable" :data-format="a.format || ''" @click="openDetail(i)">
-                    <div class="review-dot" :class="a.is_correct ? 'correct' : 'wrong'"></div>
+                    <div class="review-dot" :class="a.is_correct ? 'correct' : (a.student_answer ? 'wrong' : 'blank')"></div>
                     <div class="review-text" v-html="sanitize(a.question, a.format)"></div>
                     <div class="review-answer">
                         {{ t('yourAnswer') }}：<strong :class="a.is_correct ? 'text-success' : 'text-danger'">{{ a.student_answer || '-' }}</strong>
@@ -119,28 +146,20 @@ const ResultPanel = {
                 <button class="btn btn-outline btn-lg" @click="$emit('back-to-map')">
                     {{ t('backToMap') }}
                 </button>
+                <template v-if="!isMock">
                 <button class="btn btn-lg" style="background:var(--warning,#dd6b20);color:white;" @click="$emit('retry-wrong')">
                     {{ t('retryWrong') }}
                 </button>
                 <button class="btn btn-primary btn-lg" @click="$emit('continue-practice')">
                     {{ t('continuePractice') }}
                 </button>
+                </template>
             </div>
         </div>
     `,
     data() {
         return {
             detailIndex: null,
-            levels: [
-                { level: 'U', label: 'U', min: 0, max: 19, color: '#e53e3e' },
-                { level: '1', label: '1', min: 20, max: 34, color: '#dd6b20' },
-                { level: '2', label: '2', min: 35, max: 49, color: '#d69e2e' },
-                { level: '3', label: '3', min: 50, max: 64, color: '#38a169' },
-                { level: '4', label: '4', min: 65, max: 79, color: '#2b6cb0' },
-                { level: '5', label: '5', min: 80, max: 89, color: '#2c5282' },
-                { level: '5*', label: '5*', min: 90, max: 94, color: '#553c9a' },
-                { level: '5**', label: '5**', min: 95, max: 100, color: '#702459' },
-            ],
         };
     },
     computed: {
@@ -154,15 +173,8 @@ const ResultPanel = {
                 min: r.min_scored_for_pass || 0,
             };
         },
-        dseLevel() {
-            const acc = this.result.accuracy || 0;
-            for (let i = this.levels.length - 1; i >= 0; i--) {
-                if (acc >= this.levels[i].min) return this.levels[i];
-            }
-            return this.levels[0];
-        },
-        levelPointerPos() {
-            return Math.min(100, Math.max(0, this.result.accuracy || 0));
+        isMock() {
+            return this.result.session_type === 'mock';
         },
         detail() {
             if (this.detailIndex === null || !this.result.answers) return {};
@@ -205,9 +217,11 @@ const ResultPanel = {
             if (isStudent && !detail.is_correct) return 'option-wrong';
             return '';
         },
-        isLevelActive(lv) {
-            const acc = this.result.accuracy || 0;
-            return acc >= lv.min && acc <= lv.max;
+        barColor(acc) {
+            if (acc >= 90) return '#38a169';
+            if (acc >= 65) return '#2b6cb0';
+            if (acc >= 50) return '#d69e2e';
+            return '#e53e3e';
         },
     },
 };

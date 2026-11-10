@@ -400,6 +400,11 @@ def _migrate_users():
                 db.session.execute(text("ALTER TABLE practice_sessions ADD COLUMN lang VARCHAR(10)"))
                 db.session.commit()
                 print("Migrated practice_sessions.lang")
+            for col, ddl in (("target_success", "FLOAT"), ("time_limit", "INTEGER"), ("label", "VARCHAR(20)")):
+                if col not in cols:
+                    db.session.execute(text(f"ALTER TABLE practice_sessions ADD COLUMN {col} {ddl}"))
+                    db.session.commit()
+                    print(f"Migrated practice_sessions.{col}")
         except Exception:
             pass
 
@@ -762,6 +767,7 @@ def get_knowledge_graph():
     passed = {code for code, s in states.items() if s.is_passed}
     bank_total, bank_done = _topic_bank_counts(sid, request.args.get("lang"))
     history = _scored_history(sid)
+    review_due = _review_due_counts(sid)
     topics = []
     for topic in KNOWLEDGE_GRAPH:
         state = states.get(topic["code"])
@@ -786,11 +792,16 @@ def get_knowledge_graph():
                 "missing_prereqs": missing,
                 "theta": round(theta, 2),
                 "mastery": mastery,
+                # mastery at θ ± 1 posterior SD: shown as a range while the estimate is still rough
+                "mastery_low": engine.get_mastery(theta - se) if items else 0.0,
+                "mastery_high": engine.get_mastery(theta + se) if items else 0.0,
                 "se": round(se, 3),
                 "answered_count": len(items),
                 "bank_total": bank_total.get(topic["code"], 0),
                 "bank_practiced": bank_done.get(topic["code"], 0),
                 "confidence": engine.confidence_band(se),
+                "review_due": review_due.get(topic["code"], 0),
+                **_pass_progress(items, topic["code"] in passed),
             }
         )
     return jsonify(topics)
@@ -828,6 +839,23 @@ def _is_open_question(qdata: dict) -> bool:
     return qdata.get("question_kind") == "open"
 
 
+MOCK_CODE = "MOCK"  # knowledge_code of mock-paper sessions (a reference row exists for the FK)
+
+
+def _question_topic(session, qdata):
+    """Topic an answer counts toward: the session's, except in a mock paper, where each question has its own."""
+    if session.session_type == "mock":
+        return qdata.get("knowledge_code") or session.knowledge_code
+    return session.knowledge_code
+
+
+def _question_identity(qdata):
+    """One question across languages and re-serves: its pair key, else bank id, else its text."""
+    if qdata.get("pair_key"):
+        return "pair:" + qdata["pair_key"]
+    return qdata.get("user_question_id") or "text:" + str(qdata.get("question"))
+
+
 def _scored_history(student_id, knowledge_code=None):
     """
     A student's scored answers per topic, oldest first: {code: [(is_correct, b, a, c), ...]}.
@@ -842,17 +870,18 @@ def _scored_history(student_id, knowledge_code=None):
         .filter(PracticeSession.student_id == student_id, SessionQuestion.is_correct.isnot(None))
     )
     if knowledge_code:
-        query = query.filter(PracticeSession.knowledge_code == knowledge_code)
+        # a mock paper mixes topics: its answers are filtered per question below
+        query = query.filter(or_(PracticeSession.knowledge_code == knowledge_code,
+                                 PracticeSession.session_type == "mock"))
     latest = {}  # (code, question identity) -> answer; insertion order = answer order
     for q, session in query.order_by(SessionQuestion.answered_at, SessionQuestion.order_index).all():
         qd = json.loads(q.raw_ai_json)
         if not _is_scored(session, qd):
             continue
-        if qd.get("pair_key"):
-            ident = "pair:" + qd["pair_key"]
-        else:
-            ident = qd.get("user_question_id") or "text:" + str(qd.get("question"))
-        key = (session.knowledge_code, ident)
+        code = _question_topic(session, qd)
+        if knowledge_code and code != knowledge_code:
+            continue
+        key = (code, _question_identity(qd))
         latest.pop(key, None)
         latest[key] = (bool(q.is_correct), q.question_difficulty, *_question_params(qd))
     history = {}
@@ -864,6 +893,132 @@ def _scored_history(student_id, knowledge_code=None):
 def _own_posterior(items):
     """Posterior of θ from one topic's own answers alone (prior N(0,1)); passing is decided on it."""
     return engine.estimate_theta_eap(*(zip(*items) if items else ([], [])), recency=THETA_RECENCY)
+
+
+MAX_ANSWERS_TO_PASS_SHOWN = 30
+
+
+def _pass_progress(items, is_passed=False):
+    """
+    Where a topic stands against the pass rule, from its own scored answers:
+    pass_probability = P(θ ≥ PASS_THETA); answers_to_pass = fewest further answers, all
+    correct, that would pass it (None once passed or if more than MAX_ANSWERS_TO_PASS_SHOWN).
+    """
+    own = _own_posterior(items)
+    prob = engine.probability_at_least(own, PASS_THETA)
+    to_pass = None
+    if not is_passed:
+        to_pass = engine.answers_to_reach(
+            *(zip(*items) if items else ([], [], [], [])),
+            threshold=PASS_THETA, confidence=PASS_CONFIDENCE, min_count=MIN_SCORED_FOR_PASS,
+            recency=THETA_RECENCY, cap=MAX_ANSWERS_TO_PASS_SHOWN,
+        )
+    return {
+        "pass_probability": round(prob, 3),
+        "answers_to_pass": to_pass,
+        "scored_count": len(items),
+        "min_scored_for_pass": MIN_SCORED_FOR_PASS,
+        "pass_required": PASS_CONFIDENCE,
+    }
+
+
+# ── Position among HKDSE candidates (rough) ────────────────────────────
+# θ is on the scale of the territory-wide correct rates (θ ~ N(0,1) over DSE candidates), so
+# Φ(θ) is the share of candidates below. Level bands use approximate cohort shares
+# (engine.DSE_LEVEL_TOP_SHARE): a rough guide, not a prediction of a grade.
+MIN_ANSWERS_FOR_POSITION = 5
+
+
+def _position(z_mean, z_sd, scale=1.0):
+    pct = engine.normal_cdf(z_mean / scale)
+    low, high = engine.normal_cdf((z_mean - z_sd) / scale), engine.normal_cdf((z_mean + z_sd) / scale)
+    return {
+        "percentile": round(pct, 3),
+        "percentile_low": round(low, 3),
+        "percentile_high": round(high, 3),
+        "level": engine.dse_level_for_percentile(pct),
+        "level_low": engine.dse_level_for_percentile(low),
+        "level_high": engine.dse_level_for_percentile(high),
+        "approximate": True,
+    }
+
+
+def _topic_position(theta, se, answered):
+    """Where a topic's θ sits among DSE candidates; None until MIN_ANSWERS_FOR_POSITION answers."""
+    return _position(theta, se) if answered >= MIN_ANSWERS_FOR_POSITION else None
+
+
+def _overall_position(student_id, history=None):
+    """
+    The student's general ability g (θ_topic = g + e, g ~ N(0, ρ)) placed among DSE candidates.
+    None until the student has MIN_ANSWERS_FOR_POSITION * 2 scored answers in all.
+    """
+    if history is None:
+        history = _scored_history(student_id)
+    answered = sum(len(v) for v in history.values())
+    if answered < MIN_ANSWERS_FOR_POSITION * 2:
+        return None
+    estimates = [_own_posterior(items) for items in history.values() if items]
+    g = engine.general_ability([(e["theta"], e["se"]) for e in estimates], CROSS_TOPIC_RHO)
+    if g is None:
+        return None
+    pos = _position(g[0], g[1], math.sqrt(CROSS_TOPIC_RHO))
+    pos["answered"] = answered
+    pos["topics"] = len(estimates)
+    return pos
+
+
+def _weak_points(student_id, limit=3):
+    """
+    Sub-skills (source_knowledge_points tags of DSE questions) where the student scores below
+    what their ability at the time predicted: Σ (expected P − result) over scored answers,
+    latest answer per question. Needs ≥ 2 answers on a tag and a shortfall of ≥ 0.5.
+    """
+    rows = (
+        db.session.query(SessionQuestion, PracticeSession)
+        .join(PracticeSession, SessionQuestion.session_id == PracticeSession.session_id)
+        .filter(PracticeSession.student_id == student_id, SessionQuestion.is_correct.isnot(None))
+        .order_by(SessionQuestion.answered_at, SessionQuestion.order_index)
+        .all()
+    )
+    latest = {}
+    for sq, session in rows:
+        qd = json.loads(sq.raw_ai_json)
+        tags = qd.get("source_knowledge_points") or []
+        if not tags or not _is_scored(session, qd):
+            continue
+        a, c = _question_params(qd)
+        theta = sq.theta_before if sq.theta_before is not None else (session.initial_theta or 0.0)
+        expected = engine.get_expected_score(theta, sq.question_difficulty, a, c)
+        ident = _question_identity(qd)
+        latest.pop(ident, None)
+        latest[ident] = (tags, _question_topic(session, qd), expected, bool(sq.is_correct))
+    agg = {}
+    for tags, code, expected, correct in latest.values():
+        for tag in tags:
+            t = agg.setdefault(tag, {"tag": tag, "answered": 0, "correct": 0, "expected": 0.0, "codes": {}})
+            t["answered"] += 1
+            t["correct"] += int(correct)
+            t["expected"] += expected
+            t["codes"][code] = t["codes"].get(code, 0) + 1
+    weak = []
+    for t in agg.values():
+        shortfall = t["expected"] - t["correct"]
+        if t["answered"] >= 2 and shortfall >= 0.5:
+            code = max(t["codes"], key=t["codes"].get)
+            topic = get_topic_by_code(code)
+            weak.append({
+                "tag": t["tag"],
+                "answered": t["answered"],
+                "correct": t["correct"],
+                "expected": round(t["expected"], 1),
+                "shortfall": round(shortfall, 2),
+                "knowledge_code": code,
+                "topic_name": topic["name"] if topic else code,
+                "topic_name_en": topic["name_en"] if topic else code,
+            })
+    weak.sort(key=lambda w: -w["shortfall"])
+    return weak[:limit]
 
 
 def _refresh_theta(state, items=None):
@@ -916,6 +1071,7 @@ def _bank_question_dict(uq):
     q['question_type'] = uq.question_type
     q['times_wrong'] = uq.times_wrong
     q['user_question_id'] = str(uq.id)
+    q['knowledge_code'] = uq.knowledge_code
     if uq.pair_key:
         q['pair_key'] = uq.pair_key
     try:
@@ -956,17 +1112,25 @@ def _is_seen(uq, keys):
     return str(uq.id) in keys or (bool(uq.pair_key) and "pair:" + uq.pair_key in keys)
 
 
-def _rank_bank_questions(candidates, theta, seen_ids):
+def _target_b(theta, a, c, success=None):
+    """Target b for one question: information-optimal, or (warm-up pace) the b with P(correct) = success."""
+    if success:
+        return engine.difficulty_for_success(theta, success, a, c)
+    return engine.get_next_difficulty(theta, a, c)
+
+
+def _rank_bank_questions(candidates, theta, seen_ids, success=None):
     """
     Order approved questions for a student at ability θ: questions not seen before first
     (a question counts as seen in either language), then by closeness of b to the
     information-optimal difficulty for that question's own (a, c) — b* = θ − 0.31 for
-    4-option MCQ, b* = θ for self-graded written questions. Ties: 真題, then most-missed.
-    Shuffled first so equal-ranked questions vary between sessions.
+    4-option MCQ, b* = θ for self-graded written questions; with `success` (warm-up pace)
+    the b at which the student answers correctly with that probability instead.
+    Ties: 真題, then most-missed. Shuffled first so equal-ranked questions vary between sessions.
     """
     def gap(uq):
         a, c = _question_params(json.loads(uq.raw_ai_json))
-        return round(abs(_effective_b(uq) - engine.get_next_difficulty(theta, a, c)), 2)
+        return round(abs(_effective_b(uq) - _target_b(theta, a, c, success)), 2)
 
     pool = list(candidates)
     random.shuffle(pool)
@@ -1174,13 +1338,17 @@ def _serve_next_bank_question(session, theta):
             past = (
                 SessionQuestion.query.join(PracticeSession, SessionQuestion.session_id == PracticeSession.session_id)
                 .filter(PracticeSession.student_id == session.student_id,
-                        PracticeSession.knowledge_code == session.knowledge_code)
+                        or_(PracticeSession.knowledge_code == session.knowledge_code,
+                            PracticeSession.session_type == "mock"))
                 .all()
             )
             for pq in past:
                 seen_ids |= _question_keys(json.loads(pq.raw_ai_json))
-            uq = _rank_bank_questions(candidates, theta, seen_ids)[0]
-            _add_session_question(session, next_slot, _bank_question_dict(uq))
+            uq = _rank_bank_questions(candidates, theta, seen_ids, session.target_success)[0]
+            q = _bank_question_dict(uq)
+            if _is_seen(uq, seen_ids):
+                q['repeat'] = True  # every question of this topic has been seen: re-serving old ones
+            _add_session_question(session, next_slot, q)
             db.session.flush()
             return
         # Bank ran dry mid-session (questions unapproved/deleted): close the gap so total stays exact
@@ -1191,10 +1359,125 @@ def _serve_next_bank_question(session, theta):
         db.session.flush()
 
 
+# ── Spaced review of wrong answers ─────────────────────────────────────
+REVIEW_INTERVALS_DAYS = [1, 3, 7]  # after a miss: due 1 day later; each correct review moves to the next gap
+
+
+def _naive_utc(dt):
+    return dt.astimezone(timezone.utc).replace(tzinfo=None) if dt is not None and dt.tzinfo else dt
+
+
+def _review_schedule(student_id, now=None):
+    """
+    Bank questions the student has got wrong, with their spaced-review state.
+
+    Per question (zh/en versions are one question), over scored answers in time order: a wrong
+    answer resets the streak; a later correct answer moves it on. A question is due when
+    REVIEW_INTERVALS_DAYS[streak] days have passed since its last answer, and drops out after
+    len(REVIEW_INTERVALS_DAYS) correct answers in a row. Retry sessions (answers just shown)
+    and unreviewed AI questions do not count.
+    Returns {identity: {code, uq_id, streak, last, due_at, due}}.
+    """
+    now = _naive_utc(now or datetime.now(timezone.utc))
+    rows = (
+        db.session.query(SessionQuestion, PracticeSession)
+        .join(PracticeSession, SessionQuestion.session_id == PracticeSession.session_id)
+        .filter(PracticeSession.student_id == student_id, SessionQuestion.is_correct.isnot(None))
+        .order_by(SessionQuestion.answered_at, SessionQuestion.order_index)
+        .all()
+    )
+    items = {}
+    for sq, session in rows:
+        qd = json.loads(sq.raw_ai_json)
+        if not qd.get("user_question_id") or not _is_scored(session, qd):
+            continue
+        ident = _question_identity(qd)
+        it = items.get(ident)
+        if not sq.is_correct:
+            items[ident] = it = {"code": _question_topic(session, qd), "streak": 0}
+        elif it is None:
+            continue  # never missed: nothing to review
+        else:
+            it["streak"] += 1
+        it["uq_id"] = qd["user_question_id"]
+        it["last"] = _naive_utc(sq.answered_at) or now
+    for ident in list(items):
+        it = items[ident]
+        if it["streak"] >= len(REVIEW_INTERVALS_DAYS):
+            del items[ident]
+            continue
+        it["due_at"] = it["last"] + timedelta(days=REVIEW_INTERVALS_DAYS[it["streak"]])
+        it["due"] = now >= it["due_at"]
+    return items
+
+
+def _review_due_counts(student_id, now=None):
+    counts = {}
+    for it in _review_schedule(student_id, now).values():
+        if it["due"]:
+            counts[it["code"]] = counts.get(it["code"], 0) + 1
+    return counts
+
+
+def _review_questions(student_id, knowledge_code, lang, limit, now=None):
+    """Due review questions of a topic, most overdue first, in the session language where a twin exists."""
+    due = sorted(
+        (it for it in _review_schedule(student_id, now).values() if it["due"] and it["code"] == knowledge_code),
+        key=lambda it: it["due_at"],
+    )
+    out = []
+    for it in due:
+        uq = UserQuestion.query.filter_by(id=_parse_uuid(it["uq_id"])).first()
+        if uq is None or not uq.is_approved:
+            continue
+        if uq.pair_key and uq.language and uq.language != _session_lang(lang):
+            twin = UserQuestion.query.filter_by(pair_key=uq.pair_key, language=_session_lang(lang),
+                                                is_approved=True).first()
+            uq = twin or uq
+        out.append(uq)
+        if len(out) >= limit:
+            break
+    return out
+
+
 def _pending_review_owner_id():
     """Teacher who owns auto-saved AI questions, so they appear in a teacher's 待審 list."""
     teacher = User.query.filter_by(role="teacher", is_active=True).order_by(User.id).first()
     return teacher.id if teacher else None
+
+
+WARMUP_SUCCESS = 0.8  # 热身档的目标答对率
+
+
+def _create_review_session(state, lang, count):
+    """A scored session of the topic's wrong questions that are due for spaced review (fixed list)."""
+    due = _review_questions(state.student_id, state.knowledge_code, lang, count)
+    if not due:
+        db.session.rollback()
+        return jsonify({"error": "這個知識點暫時沒有到期要複習的錯題", "code": "no_review_due"}), 400
+    session = PracticeSession(
+        student_id=state.student_id,
+        knowledge_code=state.knowledge_code,
+        target_difficulty=engine.get_next_difficulty(state.theta_ability, 1.0, 0.25),
+        initial_theta=state.theta_ability,
+        total_questions=len(due),
+        status="ACTIVE",
+        session_type="review",
+        lang=_session_lang(lang),
+    )
+    db.session.add(session)
+    db.session.flush()
+    for i, uq in enumerate(due):
+        _add_session_question(session, i + 1, _bank_question_dict(uq))
+    db.session.commit()
+    return jsonify({
+        "session_id": str(session.session_id),
+        "knowledge_code": session.knowledge_code,
+        "total_questions": session.total_questions,
+        "target_difficulty": session.target_difficulty,
+        "session_type": "review",
+        "status": "ACTIVE",
+    })
 
 
 @app.route("/api/sessions", methods=["POST"])
@@ -1241,8 +1524,12 @@ def create_session():
 
     # Create session — information-optimal difficulty (3PL correction for 4-option MCQ)
     # DSE Paper2 is 4-option → guessing c=0.25 gives slightly easier optimum for max information
-    target_b = engine.get_next_difficulty(state.theta_ability, discrimination_a=1.0, guessing_c=0.25)
-    mode = data.get("mode", "start")  # "start" | "continue"
+    mode = data.get("mode", "start")  # "start" | "continue" | "easy" | "review"
+    # Warm-up pace: questions where the student is expected to be right about 80% of the time
+    success = WARMUP_SUCCESS if mode == "easy" else None
+    target_b = _target_b(state.theta_ability, 1.0, 0.25, success)
+    if mode == "review":
+        return _create_review_session(state, lang, count)
     session = PracticeSession(
         student_id=student_id,
         knowledge_code=knowledge_code,
@@ -1253,6 +1540,7 @@ def create_session():
         # "continue" is scored and selected exactly like "normal" (both put seen questions last)
         session_type="continue" if mode == "continue" else "normal",
         lang=lang,
+        target_success=success,
     )
     db.session.add(session)
     db.session.flush()
@@ -1359,8 +1647,13 @@ def get_session_questions(session_id):
     session = PracticeSession.query.filter_by(session_id=sid).first_or_404()
     if session.student_id != g.user.id:
         return jsonify({"error": "無權訪問此會話"}), 403
-    # Questions are served one at a time: the next one is only chosen/revealed after an answer
-    questions = _served_questions(SessionQuestion.query.filter_by(session_id=sid).all())
+    # Questions are served one at a time: the next one is only chosen/revealed after an answer.
+    # A mock paper shows the whole paper at once.
+    rows = SessionQuestion.query.filter_by(session_id=sid).all()
+    if session.session_type == "mock":
+        questions = sorted(rows, key=lambda r: r.order_index)
+    else:
+        questions = _served_questions(rows)
 
     result = []
     for q in questions:
@@ -1379,9 +1672,12 @@ def get_session_questions(session_id):
             "format": qdata.get("format", ""),
             "student_answer": q.student_answer,
             "is_correct": q.is_correct,
+            "repeat": bool(qdata.get("repeat")),
+            "knowledge_code": qdata.get("knowledge_code") or session.knowledge_code,
         }
         # Answer, trap and solution are only revealed once the question has been answered
-        if q.student_answer is not None:
+        # (a mock paper: once it has been handed in)
+        if q.student_answer is not None and (session.session_type != "mock" or session.status == "COMPLETED"):
             item["correct_answer"] = qdata["correct_answer"]
             item["hkdse_trap"] = qdata.get("hkdse_trap", "")
             item["solution"] = qdata.get("solution", "")
@@ -1401,6 +1697,10 @@ def get_session_questions(session_id):
             "session_type": session.session_type,
             "status": session.status,
             "total_questions": session.total_questions,
+            "target_success": session.target_success,
+            "time_limit": session.time_limit,
+            "label": session.label,
+            "seconds_left": _mock_seconds_left(session),
             "questions": result,
         }
     )
@@ -1431,6 +1731,8 @@ def submit_answer(question_id):
         return jsonify({"error": "無權操作此題目"}), 403
     if session.status == "COMPLETED":
         return jsonify({"error": "此練習已結束，不能再作答"}), 409
+    if session.session_type == "mock":
+        return jsonify({"error": "模擬卷請整份交卷"}), 409
     earlier_open = SessionQuestion.query.filter(
         SessionQuestion.session_id == session.session_id,
         SessionQuestion.order_index < question.order_index,
@@ -1498,9 +1800,10 @@ def submit_answer(question_id):
                     uq.times_wrong = (uq.times_wrong or 0) + 1
     se_after = state.theta_se if state.theta_se is not None else 1.0
     mastery_after = engine.get_mastery(state.theta_ability)
-    # Pick the next bank question from the updated θ (retry sessions replay a fixed list)
-    if session.session_type != "retry":
+    # Pick the next bank question from the updated θ (retry / review sessions replay a fixed list)
+    if session.session_type not in ("retry", "review"):
         _serve_next_bank_question(session, state.theta_ability)
+    progress = _pass_progress(items, state.is_passed)
 
     db.session.commit()
 
@@ -1517,7 +1820,12 @@ def submit_answer(question_id):
             "expected_p": round(expected_before, 3),
             "se": round(se_after, 3),
             "mastery": mastery_after,
+            "mastery_low": engine.get_mastery(state.theta_ability - se_after),
+            "mastery_high": engine.get_mastery(state.theta_ability + se_after),
+            "confidence": engine.confidence_band(se_after),
             "attempts": len(items),
+            "is_passed": bool(state.is_passed),
+            **progress,
         }
     )
 
@@ -1532,6 +1840,8 @@ def complete_session(session_id):
     session = PracticeSession.query.filter_by(session_id=sid).first_or_404()
     if session.student_id != g.user.id:
         return jsonify({"error": "無權操作此會話"}), 403
+    if session.session_type == "mock":
+        return jsonify({"error": "模擬卷請用交卷接口"}), 400
     session.status = "COMPLETED"
 
     # Fillers that were never shown (session ended early) are dropped, so total = questions served
@@ -1593,6 +1903,8 @@ def complete_session(session_id):
     result["pass_theta"] = PASS_THETA
     result["topic_scored_count"] = len(items)
     result["min_scored_for_pass"] = MIN_SCORED_FOR_PASS
+    result["answers_to_pass"] = None if pass_blocked is None else _pass_progress(items)["answers_to_pass"]
+    result["position"] = _topic_position(theta_after, se_topic, len(items))
     if pass_blocked is None and state_now:
         from knowledge_graph import get_children, can_unlock
         state_now.is_passed = True
@@ -1620,8 +1932,20 @@ def complete_session(session_id):
                 unlocked_next.append(child["code"])
         result["unlocked_next"] = unlocked_next
 
+    result["correct_count"] = session.correct_count
+    result["total_questions"] = session.total_questions
+    result["session_type"] = session.session_type
+    result["answers"] = _answers_summary(all_qs)
+
+    db.session.commit()
+    return jsonify(result)
+
+
+def _answers_summary(questions):
+    """Per-question review list shown after a session: answer, correct answer, solution."""
     answers_summary = []
-    for q in all_qs:
+    for q in questions:
+        session = q.session
         qdata = json.loads(q.raw_ai_json)
         answers_summary.append(
             {
@@ -1639,16 +1963,10 @@ def complete_session(session_id):
                 "hkdse_trap": qdata.get("hkdse_trap", ""),
                 "trap_analysis": qdata.get("trap_analysis"),
                 "solution_steps": qdata.get("solution_steps"),
+                "knowledge_code": qdata.get("knowledge_code") or session.knowledge_code,
             }
         )
-
-    result["correct_count"] = session.correct_count
-    result["total_questions"] = session.total_questions
-    result["session_type"] = session.session_type
-    result["answers"] = answers_summary
-
-    db.session.commit()
-    return jsonify(result)
+    return answers_summary
 
 
 @app.route("/api/sessions/<session_id>/retry-wrong", methods=["POST"])
@@ -1659,6 +1977,8 @@ def retry_wrong_session(session_id):
     old_session = PracticeSession.query.filter_by(session_id=sid).first_or_404()
     if old_session.student_id != g.user.id:
         return jsonify({"error": "無權操作此會話"}), 403
+    if old_session.session_type == "mock":
+        return jsonify({"error": "模擬卷的錯題會按知識點進入錯題複習"}), 400
 
     wrong_qs = (
         SessionQuestion.query
@@ -1702,6 +2022,244 @@ def retry_wrong_session(session_id):
         "session_type": "retry",
         "status": "ACTIVE",
     })
+
+
+# ════════════════════════════════════════════════════════════════════════
+# Mock paper (DSE Paper 2 format: 45 MCQ in 75 minutes)
+# ════════════════════════════════════════════════════════════════════════
+MOCK_QUESTIONS = 45
+MOCK_MINUTES = 75
+MOCK_LEVEL_MIX = [("easy", 9), ("moderate", 14), ("demanding", 13), ("very_demanding", 9)]  # 2:3:3:2
+MOCK_GRACE_SECONDS = 120  # hand-ins later than this after the deadline are flagged late
+
+
+def _mock_seconds_left(session):
+    if session.session_type != "mock" or not session.time_limit or session.status == "COMPLETED":
+        return None
+    started = _naive_utc(session.created_at)
+    elapsed = (_naive_utc(datetime.now(timezone.utc)) - started).total_seconds()
+    return max(0, int(session.time_limit - elapsed))
+
+
+def _ensure_mock_topic_row():
+    if db.session.get(KnowledgeGraph, MOCK_CODE) is None:
+        db.session.add(KnowledgeGraph(code=MOCK_CODE, name="模擬卷", module="Mock", parent_code=""))
+        db.session.flush()
+
+
+def _mock_candidates(lang):
+    """Approved 4-option MCQ bank questions in the language (written questions are not in Paper 2)."""
+    return [
+        uq for uq in UserQuestion.query.filter(
+            UserQuestion.is_approved.is_(True),
+            UserQuestion.knowledge_code.isnot(None),
+            or_(UserQuestion.language.is_(None), UserQuestion.language == _session_lang(lang)),
+        ).all()
+        if not _is_open_question(json.loads(uq.raw_ai_json))
+    ]
+
+
+def _question_number(uq):
+    try:
+        return int(str(json.loads(uq.raw_ai_json).get("question_number", "")).lstrip("Qq"))
+    except ValueError:
+        return 999
+
+
+@app.route("/api/mock-papers")
+@require_auth
+def list_mock_papers():
+    """Past papers available as a full mock (a year with 45 MCQs in this language) plus the mixed paper."""
+    years = {}
+    for uq in _mock_candidates(request.args.get("lang")):
+        if uq.exam_year and uq.source_label == "DSE統一題庫":
+            years[uq.exam_year] = years.get(uq.exam_year, 0) + 1
+    done = {
+        s.label for s in PracticeSession.query.filter_by(
+            student_id=g.user.id, session_type="mock", status="COMPLETED").all()
+    }
+    return jsonify({
+        "questions": MOCK_QUESTIONS,
+        "minutes": MOCK_MINUTES,
+        "years": [{"year": y, "done": y in done} for y, n in sorted(years.items(), reverse=True)
+                  if n >= MOCK_QUESTIONS],
+    })
+
+
+@app.route("/api/mock-sessions", methods=["POST"])
+@require_auth
+def create_mock_session():
+    """
+    A timed mock paper. `year`: that year's real Paper 2 in its own order; omitted / "mixed":
+    45 questions across all topics at the 2:3:3:2 level mix, unseen first, easy to hard.
+    """
+    data = request.json or {}
+    lang = _session_lang(data.get("lang"))
+    year = str(data.get("year") or "mixed")
+    try:
+        minutes = max(5, min(180, int(data.get("minutes") or MOCK_MINUTES)))
+    except (TypeError, ValueError):
+        minutes = MOCK_MINUTES
+    pool = _mock_candidates(lang)
+    if year != "mixed":
+        picked = sorted((uq for uq in pool if uq.exam_year == year and uq.source_label == "DSE統一題庫"),
+                        key=_question_number)
+        if not picked:
+            return jsonify({"error": "沒有這一年的試卷"}), 400
+    else:
+        seen = set()
+        for sq in (SessionQuestion.query.join(PracticeSession, SessionQuestion.session_id == PracticeSession.session_id)
+                   .filter(PracticeSession.student_id == g.user.id).all()):
+            seen |= _question_keys(json.loads(sq.raw_ai_json))
+        random.shuffle(pool)
+        pool.sort(key=lambda uq: _is_seen(uq, seen))  # stable: unseen first, otherwise shuffled
+        picked, used = [], set()
+
+        def take(uq):
+            ident = "pair:" + uq.pair_key if uq.pair_key else str(uq.id)
+            if ident in used:
+                return False
+            used.add(ident)
+            picked.append(uq)
+            return True
+
+        for level, n in MOCK_LEVEL_MIX:
+            for uq in pool:
+                if n == 0:
+                    break
+                if _normalize_difficulty(uq.difficulty_level or "moderate") == level and take(uq):
+                    n -= 1
+        for uq in pool:  # a level short of questions: top up from the others
+            if len(picked) >= MOCK_QUESTIONS:
+                break
+            take(uq)
+        if len(picked) < 10:
+            return jsonify({"error": "題庫題目不足，暫時無法組卷"}), 400
+        picked.sort(key=_effective_b)
+    _ensure_mock_topic_row()
+    session = PracticeSession(
+        student_id=g.user.id,
+        knowledge_code=MOCK_CODE,
+        target_difficulty=0.0,
+        initial_theta=None,
+        total_questions=len(picked),
+        status="ACTIVE",
+        session_type="mock",
+        lang=lang,
+        time_limit=minutes * 60,
+        label=year,
+    )
+    db.session.add(session)
+    db.session.flush()
+    for i, uq in enumerate(picked):
+        _add_session_question(session, i + 1, _bank_question_dict(uq))
+    db.session.commit()
+    return jsonify({
+        "session_id": str(session.session_id),
+        "knowledge_code": MOCK_CODE,
+        "total_questions": session.total_questions,
+        "session_type": "mock",
+        "time_limit": session.time_limit,
+        "label": year,
+        "status": "ACTIVE",
+    })
+
+
+@app.route("/api/sessions/<session_id>/submit-mock", methods=["POST"])
+@require_auth
+def submit_mock(session_id):
+    """
+    Hand in a mock paper: {answers: {question_id: "A".."D"}}. Answers count as scored evidence
+    for each question's own topic; blanks score 0 on the paper but are not used for θ (running
+    out of time says little about the question). No topic is passed here.
+    """
+    sid = _parse_uuid(session_id)
+    session = PracticeSession.query.filter_by(session_id=sid).first_or_404()
+    if session.student_id != g.user.id:
+        return jsonify({"error": "無權操作此會話"}), 403
+    if session.session_type != "mock":
+        return jsonify({"error": "不是模擬卷"}), 400
+    if session.status == "COMPLETED":
+        return jsonify({"error": "此模擬卷已交卷"}), 409
+    answers = (request.json or {}).get("answers") or {}
+    # Handed in well after the deadline (e.g. the tab was left open): still marked, but flagged
+    late = bool(session.time_limit) and (
+        (_naive_utc(datetime.now(timezone.utc)) - _naive_utc(session.created_at)).total_seconds()
+        > session.time_limit + MOCK_GRACE_SECONDS
+    )
+
+    rows = sorted(SessionQuestion.query.filter_by(session_id=sid).all(), key=lambda r: r.order_index)
+    states, touched = {}, []
+
+    def state_for(code):
+        if code not in states:
+            st = StudentKnowledgeState.query.filter_by(student_id=g.user.id, knowledge_code=code).first()
+            if st is None:
+                topic = get_topic_by_code(code)
+                passed = {s.knowledge_code for s in StudentKnowledgeState.query.filter_by(
+                    student_id=g.user.id, is_passed=True).all()}
+                st = StudentKnowledgeState(
+                    student_id=g.user.id, knowledge_code=code, is_passed=False, theta_ability=0.0,
+                    is_unlocked=all(p in passed for p in (topic["parent_codes"] if topic else [])),
+                )
+                db.session.add(st)
+                db.session.flush()
+                _refresh_theta(st)
+            states[code] = st
+        return states[code]
+
+    base = datetime.now(timezone.utc)
+    per_topic = {}
+    for r in rows:
+        qd = json.loads(r.raw_ai_json)
+        code = qd.get("knowledge_code") or MOCK_CODE
+        ans = answers.get(str(r.id))
+        t = per_topic.setdefault(code, {"correct": 0, "total": 0, "answered": 0})
+        t["total"] += 1
+        if ans not in ("A", "B", "C", "D"):
+            continue
+        st = state_for(code) if get_topic_by_code(code) else None
+        r.student_answer = ans
+        r.is_correct = ans == qd["correct_answer"]
+        r.answered_at = base + timedelta(microseconds=r.order_index)  # keeps the paper order in history
+        r.theta_before = st.theta_ability if st else None
+        t["answered"] += 1
+        t["correct"] += int(r.is_correct)
+        if not r.is_correct and qd.get("user_question_id"):
+            uq = UserQuestion.query.filter_by(id=_parse_uuid(qd["user_question_id"])).first()
+            if uq:
+                uq.times_wrong = (uq.times_wrong or 0) + 1
+        if st is not None and st not in touched:
+            touched.append(st)
+    db.session.flush()
+    for st in touched:
+        _refresh_theta(st)
+        st.updated_at = datetime.now(timezone.utc)
+    session.correct_count = sum(t["correct"] for t in per_topic.values())
+    session.status = "COMPLETED"
+    db.session.flush()
+
+    topics = []
+    for code, t in per_topic.items():
+        topic = get_topic_by_code(code)
+        topics.append({"code": code, "name": topic["name"] if topic else code,
+                       "name_en": topic["name_en"] if topic else code, **t})
+    topics.sort(key=lambda t: (t["correct"] / t["total"], t["code"]))
+    result = {
+        "session_id": str(session.session_id),
+        "session_type": "mock",
+        "label": session.label,
+        "late": late,
+        "correct_count": session.correct_count,
+        "total_questions": session.total_questions,
+        "answered": sum(t["answered"] for t in per_topic.values()),
+        "accuracy": round(session.correct_count / session.total_questions * 100, 1) if session.total_questions else 0,
+        "topics": topics,
+        "position": _overall_position(g.user.id),
+        "answers": _answers_summary(rows),
+    }
+    db.session.commit()
+    return jsonify(result)
 
 
 # ════════════════════════════════════════════════════════════════════════
@@ -4327,7 +4885,15 @@ def get_dashboard():
     )
 
     total_sessions = len(sessions)
-    total_questions = sum(s.total_questions for s in sessions)
+
+    def questions_done(s):
+        # A mock paper counts only the questions actually answered: blanks are not practice
+        if s.session_type != "mock":
+            return s.total_questions
+        return SessionQuestion.query.filter(
+            SessionQuestion.session_id == s.session_id, SessionQuestion.is_correct.isnot(None)).count()
+
+    total_questions = sum(questions_done(s) for s in sessions)
     total_correct = sum(s.correct_count for s in sessions)
     accuracy = round(total_correct / total_questions * 100, 1) if total_questions > 0 else 0
 
@@ -4356,9 +4922,19 @@ def get_dashboard():
     ]
     avg_theta = round(sum(s.theta_ability for s in states) / len(states), 2) if states else 0.0
 
-    # Topic breakdown
+    # Topic breakdown (mock papers are listed on their own)
     topic_stats = []
+    mocks = []
     for s in sessions:
+        if s.session_type == "mock":
+            mocks.append({
+                "session_id": str(s.session_id),
+                "label": s.label,
+                "correct": s.correct_count,
+                "total": s.total_questions,
+                "created_at": s.created_at.isoformat() if s.created_at else None,
+            })
+            continue
         topic = get_topic_by_code(s.knowledge_code)
         existing = next((t for t in topic_stats if t["code"] == s.knowledge_code), None)
         if existing:
@@ -4385,6 +4961,10 @@ def get_dashboard():
         "total_seconds": total_seconds,
         "avg_theta": avg_theta,
         "topic_stats": sorted(topic_stats, key=lambda x: x["accuracy"], reverse=True),
+        "position": _overall_position(sid, measured),
+        "weak_points": _weak_points(sid),
+        "review_due": sum(_review_due_counts(sid).values()),
+        "mocks": mocks[::-1],
     })
 
 

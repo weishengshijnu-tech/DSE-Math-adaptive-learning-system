@@ -157,15 +157,14 @@ class DSEAdaptiveEngine:
             for t, d in zip(self.GRID, estimate["density"])
         )
 
-    def cross_topic_prior(self, estimates: list[tuple[float, float]], rho: float = 0.6) -> tuple[float, float]:
+    def general_ability(self, estimates: list[tuple[float, float]], rho: float = 0.6):
         """
-        Prior (mean, sd) for one topic from the same student's other topics.
+        Posterior (mean, sd) of the student-level ability g in theta_topic = g + e.
 
-        Model: theta_topic = g + e, with a student-level g ~ N(0, rho) and a
-        topic-specific e ~ N(0, 1 - rho); rho is the correlation between topics.
-        estimates: [(theta, se)] of the other topics, each estimated on its own
-        data under the N(0, 1) prior. Each one is un-shrunk back to a data-only
-        estimate and combined by precision. With no usable estimate this is N(0, 1).
+        g ~ N(0, rho) across students; e ~ N(0, 1 - rho) is the topic-specific part.
+        estimates: [(theta, se)] per topic, each estimated on its own data under the
+        N(0, 1) prior. Each one is un-shrunk back to a data-only estimate and combined
+        by precision. Returns None when no topic carries information.
         """
         precision, weighted, used = 1.0 / rho, 0.0, 0
         for theta, se in estimates:
@@ -180,9 +179,97 @@ class DSEAdaptiveEngine:
             weighted += w * data_theta
             used += 1
         if not used:
+            return None
+        return weighted / precision, math.sqrt(1.0 / precision)
+
+    def cross_topic_prior(self, estimates: list[tuple[float, float]], rho: float = 0.6) -> tuple[float, float]:
+        """
+        Prior (mean, sd) for one topic from the same student's other topics:
+        the posterior of g (general_ability) plus the topic-specific variance 1 - rho.
+        With no usable estimate this is N(0, 1).
+        """
+        g = self.general_ability(estimates, rho)
+        if g is None:
             return 0.0, 1.0
-        g_mean, g_var = weighted / precision, 1.0 / precision
-        return g_mean, math.sqrt(g_var + (1.0 - rho))
+        g_mean, g_sd = g
+        return g_mean, math.sqrt(g_sd * g_sd + (1.0 - rho))
+
+    # ── student-facing summaries ──────────────────────────────────────
+    @staticmethod
+    def normal_cdf(x: float) -> float:
+        return 0.5 * (1.0 + math.erf(x / math.sqrt(2.0)))
+
+    def answers_to_reach(
+        self,
+        responses: list[bool],
+        difficulties: list[float],
+        discriminations: list[float] = None,
+        guessings: list[float] = None,
+        threshold: float = 0.3,
+        confidence: float = 0.8,
+        min_count: int = 0,
+        recency: float = 1.0,
+        guessing_c: float = 0.25,
+        cap: int = 30,
+    ):
+        """
+        Fewest further answers, all correct, that would take P(theta >= threshold) to
+        `confidence` with at least `min_count` answers in total. Each added question sits
+        at the information-optimal b for the current estimate (as adaptive selection
+        does), with a=1 and c=guessing_c. Prior N(0, 1), the same posterior as
+        estimate_theta_eap(recency=...). 0 when already there; None if more than `cap`.
+        """
+        n = len(responses)
+        if discriminations is None:
+            discriminations = [1.0] * n
+        if guessings is None:
+            guessings = [self.DEFAULT_GUESSING] * n
+        grid = self.GRID
+        prior = [-(t * t) / 2.0 for t in grid]
+        like = [0.0] * len(grid)
+        for x, b, a, c in zip(responses, difficulties, discriminations, guessings):
+            for k, t in enumerate(grid):
+                p = min(max(self.get_expected_score(t, b, a, c), 1e-9), 1 - 1e-9)
+                like[k] = recency * like[k] + math.log(p if x else 1.0 - p)
+
+        def posterior():
+            logp = [a + b for a, b in zip(prior, like)]
+            top = max(logp)
+            d = [math.exp(v - top) for v in logp]
+            z = sum(d)
+            d = [v / z for v in d]
+            return {"theta": sum(t * v for t, v in zip(grid, d)), "density": d}
+
+        for extra in range(cap + 1):
+            est = posterior()
+            if n + extra >= min_count and self.probability_at_least(est, threshold) >= confidence:
+                return extra
+            b = self.get_next_difficulty(est["theta"], 1.0, guessing_c)
+            for k, t in enumerate(grid):
+                p = min(max(self.get_expected_score(t, b, 1.0, guessing_c), 1e-9), 1 - 1e-9)
+                like[k] = recency * like[k] + math.log(p)
+        return None
+
+    def difficulty_for_success(self, theta: float, success: float, discrimination_a: float = 1.0,
+                               guessing_c: float = 0.25) -> float:
+        """The b at which a student at theta answers correctly with probability `success`."""
+        c = min(max(guessing_c, 0.0), 0.5)
+        q = min(max((success - c) / (1.0 - c), 0.05), 0.95)  # success above the guessing floor
+        b = theta - math.log(q / (1.0 - q)) / max(discrimination_a, 0.1)
+        return round(max(-3.0, min(3.0, b)), 2)
+
+    # Approximate share of HKDSE Mathematics (Compulsory Part) candidates at or above each
+    # level. From memory of published HKEAA results, not an official table: a rough guide.
+    DSE_LEVEL_TOP_SHARE = [("5**", 0.025), ("5*", 0.08), ("5", 0.16), ("4", 0.35),
+                           ("3", 0.57), ("2", 0.78), ("1", 0.92)]
+
+    def dse_level_for_percentile(self, percentile: float) -> str:
+        """Level band of a candidate at `percentile` (0-1, share of the cohort below them)."""
+        top = 1.0 - percentile
+        for level, share in self.DSE_LEVEL_TOP_SHARE:
+            if top <= share:
+                return level
+        return "U"
 
     # ── item difficulty from a population correct rate ────────────────
     def _population_correct_rate(self, difficulty_b: float, guessing_c: float) -> float:

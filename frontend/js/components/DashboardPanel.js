@@ -4,21 +4,12 @@
 const DashboardPanel = {
     name: 'DashboardPanel',
     props: ['lang'],
-    emits: ['back-to-map'],
+    emits: ['back-to-map', 'start-quiz'],
+    components: { LevelEstimate },
     data() {
         return {
             stats: null,
             loading: true,
-            levels: [
-                { level: 'U', min: 0, max: 19, color: '#e53e3e' },
-                { level: '1', min: 20, max: 34, color: '#dd6b20' },
-                { level: '2', min: 35, max: 49, color: '#d69e2e' },
-                { level: '3', min: 50, max: 64, color: '#38a169' },
-                { level: '4', min: 65, max: 79, color: '#2b6cb0' },
-                { level: '5', min: 80, max: 89, color: '#2c5282' },
-                { level: '5*', min: 90, max: 94, color: '#553c9a' },
-                { level: '5**', min: 95, max: 100, color: '#702459' },
-            ],
         };
     },
     template: `
@@ -42,13 +33,13 @@ const DashboardPanel = {
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
                     </div>
                     <div class="stat-card-value">{{ stats.total_questions }}</div>
-                    <div class="stat-card-label">{{ t('totalQuestions') }}</div>
+                    <div class="stat-card-label">{{ t('questionsDone') }}</div>
                 </div>
                 <div class="stat-card">
                     <div class="stat-card-icon accuracy-icon">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
                     </div>
-                    <div class="stat-card-value" :style="{ color: dseLevel.color }">{{ stats.accuracy }}%</div>
+                    <div class="stat-card-value">{{ stats.accuracy }}%</div>
                     <div class="stat-card-label">{{ t('overallAccuracy') }}</div>
                 </div>
                 <div class="stat-card">
@@ -62,7 +53,7 @@ const DashboardPanel = {
                     <div class="stat-card-icon level-icon">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
                     </div>
-                    <div class="stat-card-value" :style="{ color: dseLevel.color }">{{ dseLevel.level }}</div>
+                    <div class="stat-card-value">{{ stats.position ? stats.position.level : '—' }}</div>
                     <div class="stat-card-label">{{ t('estimatedLevel') }}</div>
                 </div>
                 <div class="stat-card">
@@ -74,16 +65,47 @@ const DashboardPanel = {
                 </div>
             </div>
 
-            <!-- DSE Level Bar -->
-            <div class="dashboard-level-bar">
-                <div class="dse-level-track">
-                    <div v-for="lv in levels" :key="lv.level" class="dse-level-segment"
-                         :class="{ active: isLevelActive(lv) }"
-                         :style="{ background: lv.color }">
-                        {{ lv.level }}
+            <!-- Position among DSE candidates, from θ across topics (rough) -->
+            <div class="dashboard-section">
+                <h3>{{ t('positionTitle') }}</h3>
+                <LevelEstimate :position="stats.position" scope="overall" />
+            </div>
+
+            <div v-if="stats.review_due" class="review-banner">
+                <div class="review-banner-title">{{ t('reviewDueTitle', { n: stats.review_due }) }}</div>
+                <div class="review-banner-sub">{{ t('reviewDueGoMap') }}</div>
+            </div>
+
+            <!-- Sub-skills scoring below what the student's ability predicts -->
+            <div class="dashboard-section">
+                <h3>{{ t('weakTitle') }}</h3>
+                <p class="dashboard-section-sub">{{ t('weakSub') }}</p>
+                <div v-if="stats.weak_points && stats.weak_points.length" class="weak-list">
+                    <div v-for="w in stats.weak_points" :key="w.tag" class="weak-item">
+                        <div class="weak-info">
+                            <div class="weak-tag">{{ w.tag }}</div>
+                            <div class="weak-meta">{{ w.knowledge_code }} {{ lang === 'en' ? w.topic_name_en : w.topic_name }}
+                                · {{ t('weakStats', { c: w.correct, n: w.answered, e: w.expected }) }}</div>
+                        </div>
+                        <button class="btn btn-sm btn-outline" @click="$emit('start-quiz', w.knowledge_code)">{{ t('weakPractice') }}</button>
                     </div>
                 </div>
-                <div class="dse-level-pointer" :style="{ left: levelPointerPos + '%' }"></div>
+                <div v-else class="dashboard-section-sub">{{ t('weakNone') }}</div>
+            </div>
+
+            <!-- Mock papers -->
+            <div v-if="stats.mocks && stats.mocks.length" class="dashboard-section">
+                <h3>{{ t('mockHistory') }}</h3>
+                <div class="topic-row" v-for="m in stats.mocks" :key="m.session_id">
+                    <div class="topic-row-info">
+                        <span class="topic-row-name">{{ m.label && m.label !== 'mixed' ? t('mockPaperYear', { year: m.label }) : t('mockPaperMixed') }}</span>
+                        <span class="topic-row-meta">{{ formatDate(m.created_at) }}</span>
+                    </div>
+                    <div class="topic-row-bar">
+                        <div class="topic-row-fill" :style="{ width: (m.total ? m.correct / m.total * 100 : 0) + '%', background: barColor(m.total ? m.correct / m.total * 100 : 0) }"></div>
+                    </div>
+                    <span class="topic-row-pct">{{ m.correct }}/{{ m.total }}</span>
+                </div>
             </div>
 
             <!-- Topic Breakdown -->
@@ -116,20 +138,6 @@ const DashboardPanel = {
             <div class="spinner"></div>
         </div>
     `,
-    computed: {
-        dseLevel() {
-            if (!this.stats) return this.levels[0];
-            const acc = this.stats.accuracy || 0;
-            for (let i = this.levels.length - 1; i >= 0; i--) {
-                if (acc >= this.levels[i].min) return this.levels[i];
-            }
-            return this.levels[0];
-        },
-        levelPointerPos() {
-            if (!this.stats) return 0;
-            return Math.min(100, Math.max(0, this.stats.accuracy || 0));
-        },
-    },
     async mounted() {
         try {
             this.stats = await API.getDashboard();
@@ -155,10 +163,10 @@ const DashboardPanel = {
             if (m > 0) return m + ' ' + t('minutes');
             return s + ' ' + t('seconds');
         },
-        isLevelActive(lv) {
-            if (!this.stats) return false;
-            const acc = this.stats.accuracy || 0;
-            return acc >= lv.min && acc <= lv.max;
+        formatDate(iso) {
+            if (!iso) return '';
+            const d = new Date(iso.endsWith('Z') || iso.includes('+') ? iso : iso + 'Z');
+            return d.toLocaleDateString(this.lang === 'en' ? 'en-GB' : 'zh-HK');
         },
         barColor(acc) {
             if (acc >= 90) return '#38a169';

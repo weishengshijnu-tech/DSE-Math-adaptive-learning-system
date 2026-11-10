@@ -4,12 +4,17 @@
 const KnowledgeMap = {
     name: 'KnowledgeMap',
     props: ['topics', 'lang'],
-    emits: ['start-quiz'],
+    emits: ['start-quiz', 'start-mock'],
     data() {
+        let pace = 'start';
+        try { pace = localStorage.getItem('dse-pace') === 'easy' ? 'easy' : 'start'; } catch (e) { /* ignore */ }
         return {
             questionCount: 5,
             customCount: '',
             showCustom: false,
+            pace,             // 'start' = 標準（資訊量最大）| 'easy' = 熱身（約 80% 答對）
+            mockPapers: null, // { questions, minutes, years: [{ year, done }] }
+            mockYear: 'mixed',
         };
     },
     template: `
@@ -38,6 +43,41 @@ const KnowledgeMap = {
                         :min="1" :max="100" :placeholder="t('enterCount') || '輸入數量 (1-100)'"
                         @keyup.enter="applyCustomCount" />
                     <button class="btn btn-sm btn-outline" @click="applyCustomCount">{{ t('confirm') || '確認' }}</button>
+                </div>
+                <span class="count-label pace-label">{{ t('paceLabel') }}:</span>
+                <div class="count-buttons">
+                    <button class="count-btn" :class="{ active: pace === 'start' }" @click="setPace('start')" :title="t('paceStandardHint')">{{ t('paceStandard') }}</button>
+                    <button class="count-btn" :class="{ active: pace === 'easy' }" @click="setPace('easy')" :title="t('paceEasyHint')">{{ t('paceEasy') }}</button>
+                </div>
+            </div>
+            <div v-if="pace === 'easy'" class="map-notice">{{ t('paceEasyHint') }}</div>
+
+            <!-- Wrong answers due for spaced review -->
+            <div v-if="reviewTopics.length" class="review-banner">
+                <div class="review-banner-title">{{ t('reviewDueTitle', { n: reviewTotal }) }}</div>
+                <div class="review-banner-sub">{{ t('reviewDueSub') }}</div>
+                <div class="review-banner-list">
+                    <button v-for="tp in reviewTopics" :key="tp.code" class="btn btn-sm btn-outline"
+                            @click="$emit('start-quiz', tp.code, tp.review_due, 'review')">
+                        {{ tp.code }} {{ topicName(tp) }} · {{ tp.review_due }}
+                    </button>
+                </div>
+            </div>
+
+            <!-- Timed mock paper -->
+            <div v-if="mockPapers" class="mock-entry">
+                <div>
+                    <div class="mock-entry-title">{{ t('mockTitle') }}</div>
+                    <div class="mock-entry-sub">{{ t('mockSub', { n: mockPapers.questions, m: mockPapers.minutes }) }}</div>
+                </div>
+                <div class="mock-entry-actions">
+                    <select class="form-input mock-select" v-model="mockYear">
+                        <option value="mixed">{{ t('mockPaperMixed') }}</option>
+                        <option v-for="p in mockPapers.years" :key="p.year" :value="p.year">
+                            {{ t('mockPaperYear', { year: p.year }) }}{{ p.done ? ' ✓' : '' }}
+                        </option>
+                    </select>
+                    <button class="btn btn-primary" @click="$emit('start-mock', mockYear)">{{ t('mockStart') }}</button>
                 </div>
             </div>
 
@@ -82,13 +122,28 @@ const KnowledgeMap = {
                             <div class="bank-bar"><div class="bank-fill"
                                 :style="{ width: bankPct(topic.bank_practiced, topic.bank_total) + '%' }"></div></div>
                         </div>
+                        <div v-if="bankDone(topic)" class="topic-bank-done">{{ t('bankDoneNote') }}</div>
                         <div class="mastery-bar">
+                            <div v-if="isRough(topic)" class="mastery-range"
+                                :style="{ left: topic.mastery_low + '%', width: (topic.mastery_high - topic.mastery_low) + '%' }"></div>
                             <div class="mastery-fill" :class="masteryClass(topic.mastery || 0)"
                                 :style="{ width: (topic.mastery || 0) + '%' }"></div>
                         </div>
-                        <div class="mastery-label">{{ t('mastery') }} {{ (topic.mastery || 0).toFixed(0) }}%</div>
-                        <button class="btn btn-primary btn-lg" style="width:100%" @click="$emit('start-quiz', topic.code, effectiveCount)">
-                            {{ t('startQuiz') }} ({{ effectiveCount }})
+                        <div class="mastery-label">
+                            <template v-if="!topic.answered_count">{{ t('mastery') }} {{ t('notMeasured') }}</template>
+                            <template v-else-if="isRough(topic)">{{ t('masteryRange', { low: topic.mastery_low.toFixed(0), high: topic.mastery_high.toFixed(0) }) }}</template>
+                            <template v-else>{{ t('mastery') }} {{ (topic.mastery || 0).toFixed(0) }}%</template>
+                        </div>
+                        <div v-if="!topic.is_passed" class="pass-progress">
+                            <div class="pass-progress-bar"><div class="pass-progress-fill"
+                                :style="{ width: passPct(topic) + '%' }"></div></div>
+                            <div class="pass-progress-label">{{ passText(topic) }}</div>
+                        </div>
+                        <button class="btn btn-primary btn-lg" style="width:100%" @click="$emit('start-quiz', topic.code, effectiveCount, pace)">
+                            {{ t(pace === 'easy' ? 'startWarmup' : 'startQuiz') }} ({{ effectiveCount }})
+                        </button>
+                        <button v-if="topic.review_due" class="btn btn-outline topic-review-btn" @click="$emit('start-quiz', topic.code, topic.review_due, 'review')">
+                            {{ t('reviewWrongBtn', { n: topic.review_due }) }}
                         </button>
                     </div>
                 </div>
@@ -112,6 +167,12 @@ const KnowledgeMap = {
                 }))
                 .filter(s => s.modules.length);
         },
+        reviewTopics() {
+            return this.topics.filter(x => x.review_due > 0);
+        },
+        reviewTotal() {
+            return this.reviewTopics.reduce((s, x) => s + x.review_due, 0);
+        },
         effectiveCount() {
             if (this.showCustom && this.customCount > 0) {
                 return Math.min(Math.max(Math.floor(this.customCount), 1), 100);
@@ -119,7 +180,38 @@ const KnowledgeMap = {
             return this.questionCount;
         },
     },
+    async mounted() {
+        try {
+            this.mockPapers = await API.getMockPapers();
+        } catch (e) {
+            console.error('Failed to load mock papers', e);
+        }
+    },
     methods: {
+        setPace(p) {
+            this.pace = p;
+            try { localStorage.setItem('dse-pace', p); } catch (e) { /* ignore */ }
+        },
+        // 摸底中：估計還不穩（後驗 SD ≥ 0.5）時顯示區間而不是單一數字
+        isRough(topic) {
+            return topic.answered_count > 0 && topic.confidence !== 'high' && topic.mastery_high != null;
+        },
+        bankDone(topic) {
+            return topic.bank_total > 0 && topic.bank_practiced >= topic.bank_total;
+        },
+        // 過關把握相對於所需把握的進度（達到所需把握且題數夠 = 100%）
+        passPct(topic) {
+            const need = topic.pass_required || 0.8;
+            const byProb = Math.min(1, (topic.pass_probability || 0) / need);
+            const byCount = Math.min(1, (topic.scored_count || 0) / (topic.min_scored_for_pass || 8));
+            return Math.round(Math.min(byProb, byCount) * 100);
+        },
+        passText(topic) {
+            const p = Math.floor((topic.pass_probability || 0) * 100);
+            if (topic.answers_to_pass == null) return t('passFar', { p });
+            if (!topic.scored_count) return t('passFresh', { n: topic.answers_to_pass });
+            return t('passNeed', { p, n: topic.answers_to_pass });
+        },
         stageTitle(key) {
             return t(key === 'junior' ? 'stageJunior' : 'stageSenior');
         },

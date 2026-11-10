@@ -7,6 +7,7 @@ const App = {
     components: {
         KnowledgeMap,
         QuizView,
+        MockExamView,
         ResultPanel,
         DashboardPanel,
         SettingsPanel,
@@ -87,7 +88,8 @@ const App = {
                 v-else-if="currentView === 'map'"
                 :topics="topics"
                 :lang="lang"
-                @start-quiz="(code, count) => startQuiz(code, 'start', count || 5)"
+                @start-quiz="(code, count, mode) => startQuiz(code, mode || 'start', count || 5)"
+                @start-mock="startMock"
             />
             <QuizView
                 v-else-if="currentView === 'quiz'"
@@ -97,11 +99,21 @@ const App = {
                 :answered="answeredQuestions"
                 :loading-next="loadingNext"
                 :lang="lang"
+                :topics="topics"
                 @answer="submitAnswer"
+                @start-topic="code => startQuiz(code, 'start', lastQuizCount)"
                 @next="nextQuestion"
                 @prev="prevQuestion"
                 @go-to="goToQuestion"
                 @finish="finishSession"
+            />
+            <MockExamView
+                v-else-if="currentView === 'mock'"
+                :key="currentSession.session_id"
+                :session="currentSession"
+                :questions="sessionQuestions"
+                :lang="lang"
+                @submit="submitMock"
             />
             <ResultPanel
                 v-else-if="currentView === 'result'"
@@ -116,6 +128,7 @@ const App = {
                 v-else-if="currentView === 'dashboard'"
                 :lang="lang"
                 @back-to-map="goHome"
+                @start-quiz="code => startQuiz(code, 'start', lastQuizCount)"
             />
             <UploadPanel
                 v-else-if="currentView === 'upload'"
@@ -167,6 +180,7 @@ const App = {
         const sessionResult = ref(null);
         const lastQuizTopic = ref(null);
         const lastQuizCount = ref(5);
+        const lastQuizMode = ref('start');
 
         function toggleLang() {
             lang.value = lang.value === 'zh-HK' ? 'en' : 'zh-HK';
@@ -245,6 +259,7 @@ const App = {
             loadingText.value = t('generating');
             lastQuizTopic.value = knowledgeCode;
             lastQuizCount.value = count;
+            lastQuizMode.value = mode;
             Object.keys(answeredQuestions).forEach(k => delete answeredQuestions[k]);
             currentQuestionIndex.value = 0;
             try {
@@ -283,7 +298,40 @@ const App = {
 
         async function continuePractice() {
             if (!lastQuizTopic.value) return;
-            await startQuiz(lastQuizTopic.value, 'continue', lastQuizCount.value);
+            // a warm-up session continues at the warm-up pace; anything else continues normally
+            await startQuiz(lastQuizTopic.value, lastQuizMode.value === 'easy' ? 'easy' : 'continue', lastQuizCount.value);
+        }
+
+        async function startMock(year) {
+            if (!currentUser.value) return;
+            if (!(await Dialog.confirm(t('mockStartConfirm')))) return;
+            loading.value = true;
+            errorMsg.value = '';
+            loadingText.value = t('generating');
+            try {
+                currentSession.value = await API.createMockSession(year);
+                await loadServedQuestions();
+                setView('mock');
+            } catch (e) {
+                console.error('Failed to create mock paper:', e);
+                Dialog.alert(t('createFail') + e.message);
+            } finally {
+                loading.value = false;
+            }
+        }
+
+        // The paper view stays mounted (it shows its own "submitting" state) so a failed
+        // hand-in keeps the answers and the clock
+        async function submitMock({ answers, done, failed }) {
+            try {
+                sessionResult.value = await API.submitMock(currentSession.value.session_id, answers);
+                done();
+                setView('result');
+            } catch (e) {
+                console.error('Failed to hand in mock paper:', e);
+                Dialog.alert(t('settleFail') + e.message);
+                failed();
+            }
         }
 
         function submitAnswer({ index, answer, is_correct }) {
@@ -294,7 +342,14 @@ const App = {
         async function loadServedQuestions() {
             const qData = await API.getSessionQuestions(currentSession.value.session_id);
             sessionQuestions.value = qData.questions;
-            currentSession.value = { ...currentSession.value, total_questions: qData.total_questions };
+            currentSession.value = {
+                ...currentSession.value,
+                total_questions: qData.total_questions,
+                session_type: qData.session_type,
+                target_success: qData.target_success,
+                seconds_left: qData.seconds_left,
+                label: qData.label,
+            };
         }
 
         async function nextQuestion() {
@@ -405,7 +460,7 @@ const App = {
             currentView, previousView, loading, loadingText, errorMsg, showSettings,
             topics, currentSession, sessionQuestions, currentQuestionIndex,
             answeredQuestions, loadingNext, sessionResult, lang, currentUser,
-            startQuiz, submitAnswer, nextQuestion, prevQuestion, goToQuestion, finishSession, goHome, retryQuiz, retryWrong, continuePractice, loadTopics,
+            startQuiz, startMock, submitMock, submitAnswer, nextQuestion, prevQuestion, goToQuestion, finishSession, goHome, retryQuiz, retryWrong, continuePractice, loadTopics,
             toggleLang, goDashboard, goUpload, goStudents, goQuestionBank, goBack, t,
             onLogin, doLogout, showAccount, menuOpen, onPasswordChanged,
         };
