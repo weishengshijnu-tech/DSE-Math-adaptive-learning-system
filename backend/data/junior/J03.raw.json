@@ -1,0 +1,1718 @@
+{
+ "topic": "J-03",
+ "title": "課題 3\t多項式、恆等式及因式分解",
+ "source_files": [
+  "Junior_DSE_03c-2025.docx",
+  "Junior_DSE_Sol_03c-2025.docx"
+ ],
+ "key_points": [
+  "多項式",
+  "1.\t進行多項式的加法和減法時，我們可透過合併同類項來進行化簡。 2.\t我們可利用乘法分配律來進行多項式的乘法： (a)\t\\(a(x+y)=ax+ay\\)\t\t\t(b)\t\\((x+y)a=xa+ya\\)\n恆等式",
+  "1.\t若未知數取任意數值，都能滿足一個方程，則該方程稱為恆等式。我們用恆等符號「≡」代替等號 「=」來表示恆等式。 2.\t一些重要的代數恆等式 (a)\t平方差： a2 - b2 ≡ (a + b)(a - b) (b)\t完全平方： (a + b)2 ≡ a2 + 2ab + b2 (a - b)2 ≡ a2 - 2ab + b2\n(a)\t平方差： a2 - b2 ≡ (a + b)(a - b) (b)\t完全平方： (a + b)2 ≡ a2 + 2ab + b2 (a - b)2 ≡ a2 - 2ab + b2 |\n因式分解",
+  "1.\t把代數式分解成若干個因式相乘的過程，稱為因式分解。因式分解是展開的逆運算。 2.\t因式分解的方法 (a)\t提取公因式 (b)\t併項法 x\t\t +1 x\t\t -2 + x \t\t  -2x = -x x\t\t +1 x\t\t -2 + x \t\t  -2x = -x (c)\t利用恆等式 (參看以上的「恆等式」) (d)\t利用十字相乘 例如：\tx2 - x - 2 ≡ (x + 1)(x - 2)"
+ ],
+ "questions": [
+  {
+   "num": 1,
+   "section": "open",
+   "lines": [
+    "1.\t展開",
+    "\t(a)\t\\((2x-1)(x+6)\\)，",
+    "\t(b)\t\\((y^{2}+4y-2)(y-3)\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷二 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2012 卷二 第3題"
+   ],
+   "source": "香港中學文憑 2015 卷二 第1題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "二"
+  },
+  {
+   "num": 2,
+   "section": "open",
+   "lines": [
+    "2.\t若 a 和 b 都是常數，使 \\(x^{2}+ax\\equiv (x-b)(x+3)+6\\)，求 a 和 b 的值。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2012 卷二 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2012 卷二 第3題"
+   ],
+   "source": "香港中學文憑 2012 卷二 第3題",
+   "is_new": false,
+   "exam_year": 2012,
+   "paper": "二"
+  },
+  {
+   "num": 3,
+   "section": "open",
+   "lines": [
+    "3.\t若 m 和 n 都是常數，使 \\(3x^{2}+x+8-m\\equiv (3x+n)(x-1)\\)，求 m 和 n 的值。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2012 卷二 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2017 卷二 第8題"
+   ],
+   "source": "香港中學文憑 2012 卷二 第3題",
+   "is_new": false,
+   "exam_year": 2012,
+   "paper": "二"
+  },
+  {
+   "num": 4,
+   "section": "open",
+   "lines": [
+    "4.\t若 h 和 k 都是常數，使 \\(hx(x-2)+2x(x+7)-1\\equiv 5x^{2}+k(x+1)-3h\\)，求 h 和 k 的值。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2017 卷二 第8題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2012 卷一 第3題"
+   ],
+   "source": "香港中學文憑 2017 卷二 第8題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "二"
+  },
+  {
+   "num": 5,
+   "section": "open",
+   "lines": [
+    "5.\t因式分解",
+    "\t(a)\t\\(4p-8q\\)，",
+    "\t(b)\t\\(p^{2}-4pq+4q^{2}\\)，",
+    "\t(c)\t\\(p^{2}-4pq+4q^{2}-4p+8q\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2012 卷一 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013 卷一 第3題"
+   ],
+   "source": "香港中學文憑 2012 卷一 第3題",
+   "is_new": false,
+   "exam_year": 2012,
+   "paper": "一"
+  },
+  {
+   "num": 6,
+   "section": "open",
+   "lines": [
+    "6.\t因式分解",
+    "\t(a)\t\\(25x^{2}-9y^{2}\\)，",
+    "\t(b)\t\\(25x^{2}-9y^{2}+10x+6y\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2013 卷一 第3題"
+   ],
+   "notes_trailing": [
+    "新題目",
+    "~香港中學文憑 2025 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2013 卷一 第3題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "一"
+  },
+  {
+   "num": 7,
+   "section": "open",
+   "lines": [
+    "7.\t因式分解",
+    "\t(a)\t\\(6ac-3bc\\)，",
+    "\t(b)\t\\(4a^{2}-b^{2}\\)，",
+    "\t(c)\t\\(4a^{2}-b^{2}-6ac+3bc\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "新題目",
+    "~香港中學文憑 2025 卷一 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2025 卷一 第5題",
+    "新題目"
+   ],
+   "source": "香港中學文憑 2025 卷一 第5題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "一"
+  },
+  {
+   "num": 8,
+   "section": "open",
+   "lines": [
+    "8.\t因式分解",
+    "\t(a)\t\\(24uw+28vw\\)，",
+    "\t(b)\t\\(36u^{2}-49v^{2}\\)，",
+    "\t(c)\t\\(24uw+28vw-36u^{2}+49v^{2}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "新題目"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷一 第4題"
+   ],
+   "source": null,
+   "is_new": true,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 9,
+   "section": "open",
+   "lines": [
+    "9.\t因式分解",
+    "\t(a)\t\\(4a^{2}+4a+1\\)，",
+    "\t(b)\t\\((5a+b)^{2}-4a^{2}-4a-1\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷一 第4題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷一 第4題"
+   ],
+   "source": "香港中學文憑 2022 卷一 第4題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "一"
+  },
+  {
+   "num": 10,
+   "section": "open",
+   "lines": [
+    "10.\t因式分解",
+    "\t(a)\t\\(25x^{2}-20x+4\\)，",
+    "\t(b)\t\\((3x-7y)^{2}-25x^{2}+20x-4\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷一 第4題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷一 第2題"
+   ],
+   "source": "香港中學文憑 2022 卷一 第4題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "一"
+  },
+  {
+   "num": 11,
+   "section": "open",
+   "lines": [
+    "11.\t因式分解",
+    "\t(a)\t\\(a^{2}-2a-8\\)，",
+    "\t(b)\t\\(2a^{3}-4a^{2}-16a\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷一 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷一 第2題"
+   ],
+   "source": "香港中學文憑 2020 卷一 第2題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "一"
+  },
+  {
+   "num": 12,
+   "section": "open",
+   "lines": [
+    "12.\t因式分解",
+    "\t(a)\t\\(2b^{2}+5b-3\\)，",
+    "\t(b)\t\\(9c^{2}-15bc^{2}-6b^{2}c^{2}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷一 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷一 第2題"
+   ],
+   "source": "香港中學文憑 2020 卷一 第2題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "一"
+  },
+  {
+   "num": 13,
+   "section": "open",
+   "lines": [
+    "13.\t因式分解",
+    "\t(a)\t\\(s^{2}+5s-14\\)，",
+    "\t(b)\t\\(st^{2}-2t^{2}+s^{2}+5s-14\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷一 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2016 卷一 第4題"
+   ],
+   "source": "香港中學文憑 2014 卷一 第2題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "一"
+  },
+  {
+   "num": 14,
+   "section": "open",
+   "lines": [
+    "14.\t因式分解",
+    "\t(a)\t\\(2u+6v\\)，",
+    "\t(b)\t\\(u^{2}+10uv+21v^{2}\\)，",
+    "\t(c)\t\\(u^{2}+10uv+21v^{2}+2u+6v\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2016 卷一 第4題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2017 卷一 第3題"
+   ],
+   "source": "香港中學文憑 2016 卷一 第4題",
+   "is_new": false,
+   "exam_year": 2016,
+   "paper": "一"
+  },
+  {
+   "num": 15,
+   "section": "open",
+   "lines": [
+    "15.\t因式分解",
+    "\t(a)\t\\(u^{2}-11uv+30v^{2}\\)，",
+    "\t(b)\t\\(u^{2}-11uv+30v^{2}-3u+18v\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2017 卷一 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷一 第3題"
+   ],
+   "source": "香港中學文憑 2017 卷一 第3題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "一"
+  },
+  {
+   "num": 16,
+   "section": "open",
+   "lines": [
+    "16.\t因式分解",
+    "\t(a)\t\\(8u^{2}-2uv-3v^{2}\\)，",
+    "\t(b)\t\\(12u-9v+8u^{2}-2uv-3v^{2}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷一 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷一 第3題"
+   ],
+   "source": "香港中學文憑 2024 卷一 第3題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "一"
+  },
+  {
+   "num": 17,
+   "section": "open",
+   "lines": [
+    "17.\t因式分解",
+    "\t(a)\t\\(18h^{2}+19hk-12k^{2}\\)，",
+    "\t(b)\t\\(10h+15k+18h^{2}+19hk-12k^{2}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷一 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷一 第3題"
+   ],
+   "source": "香港中學文憑 2024 卷一 第3題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "一"
+  },
+  {
+   "num": 18,
+   "section": "open",
+   "lines": [
+    "18.\t因式分解",
+    "\t(a)\t\\(2x^{2}-5xy-3y^{2}\\)，",
+    "\t(b)\t\\(2x-6y-2x^{2}+5xy+3y^{2}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷一 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷一 第3題"
+   ],
+   "source": "香港中學文憑 2021 卷一 第3題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "一"
+  },
+  {
+   "num": 19,
+   "section": "open",
+   "lines": [
+    "19.\t因式分解",
+    "\t(a)\t\\(12a^{2}+7ab-10b^{2}\\)，",
+    "\t(b)\t\\(9a-6b-12a^{2}-7ab+10b^{2}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷一 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 樣本試卷 卷一 第3題"
+   ],
+   "source": "香港中學文憑 2021 卷一 第3題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "一"
+  },
+  {
+   "num": 20,
+   "section": "open",
+   "lines": [
+    "20.\t因式分解",
+    "\t(a)\t\\(3p^{2}-5pq-2q^{2}\\)，",
+    "\t(b)\t\\(3p^{2}-5pq-2q^{2}+r(p-2q)^{2}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 樣本試卷 卷一 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷一 第4題"
+   ],
+   "source": "香港中學文憑 樣本試卷 卷一 第3題",
+   "is_new": false,
+   "exam_year": null,
+   "paper": "一"
+  },
+  {
+   "num": 21,
+   "section": "open",
+   "lines": [
+    "21.\t因式分解",
+    "\t(a)\t\\(16x^{2}-81\\)，",
+    "\t(b)\t\\(4x^{2}y-5xy-9y\\)，",
+    "\t(c)\t\\(16x^{2}-81-4x^{2}y+5xy+9y\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷一 第4題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2015 卷一 第4題"
+   ],
+   "source": "香港中學文憑 2019 卷一 第4題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "一"
+  },
+  {
+   "num": 22,
+   "section": "open",
+   "lines": [
+    "22.\t因式分解",
+    "\t(a)\t\\(n^{3}-4mn^{2}+3n^{2}\\)，",
+    "\t(b)\t\\(n^{3}-4mn^{2}+3n^{2}-4n+16m-12\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷一 第4題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2015 卷一 第4題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "一"
+  },
+  {
+   "num": 23,
+   "section": "open",
+   "lines": [
+    "23.\t因式分解",
+    "\t(a)\t\\(4a^{3}-12a^{2}b\\)，",
+    "\t(b)\t\\(4a^{3}-12a^{2}b-ab^{2}+3b^{3}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷一 第5題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2018 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "一"
+  },
+  {
+   "num": 24,
+   "section": "mcq",
+   "lines": [
+    "24.\t\\((x-3)(x^{2}+3x+9)=\\)",
+    "\tA.\t\\((x-3)^{3}\\)。\t\t\t\t\t\tB.\t\\(x^{3}-27\\)。",
+    "\tC.\t\\(x^{3}-18x-27\\)。\t\t\t\t\tD.\t\\(x^{3}+6x^{2}-18x-27\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷二 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷二 第1題"
+   ],
+   "source": "香港中學文憑 2015 卷二 第1題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "二"
+  },
+  {
+   "num": 25,
+   "section": "mcq",
+   "lines": [
+    "25.\t\\((m+n)(m^{2}+mn-n^{2})=\\)",
+    "\tA.\t\\(m^{3}-n^{3}\\)。\t\t\t\t\t\tB.\t\\((m+n)^{3}\\)。",
+    "\tC.\t\\(m^{3}+2m^{2}n-n^{3}\\)。\t\t\t\t\tD.\t\\(m^{3}+2m^{2}n-2mn^{2}-n^{3}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2024 卷二 第1題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷二 第1題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2019 卷二 第1題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "二"
+  },
+  {
+   "num": 26,
+   "section": "mcq",
+   "lines": [
+    "26.\t\\((2u+v)^{2}-(2u-v)^{2}=\\)",
+    "\tA.\t\\(8u^{2}\\)。\t\t\t\t\t\t\tB.\t4uv。",
+    "\tC.\t8uv。\t\t\t\t\t\t\tD.\t\\(8u^{2}+2v^{2}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷二 第1題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 27,
+   "section": "mcq",
+   "lines": [
+    "27.\t\\((a+5b)^{2}-(a-5b)^{2}=\\)",
+    "\tA.\t10ab。\t\t\t\t\t\t\tB.\t20ab。",
+    "\tC.\t\\(50b^{2}\\)。\t\t\t\t\t\t\tD.\t\\(2a^{2}+50b^{2}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷二 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2012 卷二 第2題"
+   ],
+   "source": "香港中學文憑 2024 卷二 第1題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "二"
+  },
+  {
+   "num": 28,
+   "section": "mcq",
+   "lines": [
+    "28.\t\\((2x+7y)^{2}-(2x-7y)^{2}=\\)",
+    "\tA.\t0。\t\t\t\t\t\t\t\tB.\t\\(14y^{2}\\)。",
+    "\tC.\t28xy。\t\t\t\t\t\t\tD.\t56xy。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2021 卷二 第3題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2012 卷二 第2題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2012 卷二 第2題",
+   "is_new": false,
+   "exam_year": 2012,
+   "paper": "二"
+  },
+  {
+   "num": 29,
+   "section": "mcq",
+   "lines": [
+    "29.\t\\((a+b)(a-b)(a+2)=\\)",
+    "\tA.\t\\(a^{3}+2a^{2}+ab^{2}-2b^{2}\\)。\t\t\t\tB.\t\\(a^{3}+2a^{2}-ab^{2}-2b^{2}\\)。",
+    "\tC.\t\\(a^{3}-2a^{2}+ab^{2}-2b^{2}\\)。\t\t\t\tD.\t\\(a^{3}-2a^{2}-ab^{2}-2b^{2}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2021 卷二 第3題"
+   ],
+   "notes_leading": [],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2021 卷二 第3題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二"
+  },
+  {
+   "num": 30,
+   "section": "mcq",
+   "lines": [
+    "30.\t\\((x-y)(x+y)(3-x)=\\)",
+    "\tA.\t\\(-x^{3}+3x^{2}+xy^{2}-3y^{2}\\)。\t\t\t\tB.\t\\(-x^{3}+3x^{2}-xy^{2}-3y^{2}\\)。",
+    "\tC.\t\\(-x^{3}-3x^{2}+xy^{2}-3y^{2}\\)。\t\t\t\tD.\t\\(-x^{3}-3x^{2}-xy^{2}-3y^{2}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2012 卷二 第3題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 31,
+   "section": "mcq",
+   "lines": [
+    "31.\t若 a 和 b 都是常數，使 \\(x^{2}+a\\equiv (x+b)(x-3)-2\\)，則 a =",
+    "\tA.\t-11。\t\t\t\t\t\t\tB.\t-2。",
+    "\tC.\t3。\t\t\t\t\t\t\t\tD.\t11。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2012 卷二 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2017 卷二 第8題"
+   ],
+   "source": "香港中學文憑 2012 卷二 第3題",
+   "is_new": false,
+   "exam_year": 2012,
+   "paper": "二"
+  },
+  {
+   "num": 32,
+   "section": "mcq",
+   "lines": [
+    "32.\t若 p 和 q 都是常數，使 \\(3x^{2}+p(x-1)+48\\equiv px(x-2)+q(x+5)\\)，則 q =",
+    "\tA.\t-9。\t\t\t\t\t\t\tB.\t-3。",
+    "\tC.\t3。\t\t\t\t\t\t\t\tD.\t9。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2017 卷二 第8題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷二 第7題"
+   ],
+   "source": "香港中學文憑 2017 卷二 第8題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "二"
+  },
+  {
+   "num": 33,
+   "section": "mcq",
+   "lines": [
+    "33.\t若 s 和 t 都是常數，使 \\((x-5)^{2}+t\\equiv (x+3)(x-s)\\)，則 t =",
+    "\tA.\t-64。\t\t\t\t\t\t\tB.\t-25。",
+    "\tC.\t13。\t\t\t\t\t\t\tD.\t14。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷二 第7題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷二 第3題"
+   ],
+   "source": "香港中學文憑 2020 卷二 第7題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "二"
+  },
+  {
+   "num": 34,
+   "section": "mcq",
+   "lines": [
+    "34.\t若 a 和 b 都是常數，使 \\((x+4)^{2}+ax\\equiv (x-1)(x+2b)+3b\\)，則 a =",
+    "\tA.\t-12。\t\t\t\t\t\t\tB.\t16。",
+    "\tC.\t23。\t\t\t\t\t\t\tD.\t25。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷二 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷二 第3題"
+   ],
+   "source": "香港中學文憑 2022 卷二 第3題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二"
+  },
+  {
+   "num": 35,
+   "section": "mcq",
+   "lines": [
+    "35.\t若 c 和 d 都是常數，使 \\((x-2)^{2}+cx\\equiv (x+3)(x-d)+4d\\)，則 c =",
+    "\tA.\t-3。\t\t\t\t\t\t\tB.\t3。",
+    "\tC.\t2。\t\t\t\t\t\t\t\tD.\t4。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2023 卷二 第5題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷二 第3題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2022 卷二 第3題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二"
+  },
+  {
+   "num": 36,
+   "section": "mcq",
+   "lines": [
+    "36.\t若 a 和 b 都是常數，使 \\((x+3)(x+a)+13\\equiv x(x+b)+2a(x+8)\\)，則 b =",
+    "\tA.\t-1。\t\t\t\t\t\t\tB.\t1。",
+    "\tC.\t2。\t\t\t\t\t\t\t\tD.\t4。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2023 卷二 第5題"
+   ],
+   "notes_leading": [],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2023 卷二 第5題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "二"
+  },
+  {
+   "num": 37,
+   "section": "mcq",
+   "lines": [
+    "37.\t若 u 和 v 都是常數，使 \\((x+u)(x+4)-12\\equiv x(x-v)+5u(x+2)\\)，則 v =",
+    "\tA.\t-12。\t\t\t\t\t\t\tB.\t-2。",
+    "\tC.\t2。\t\t\t\t\t\t\t\tD.\t4。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2025 卷二 第3題",
+    "新題目"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 38,
+   "section": "mcq",
+   "lines": [
+    "38.\t若 m 和 n 都是常數，使 \\((x+3)(x+m)-n\\equiv x^{2}+4m(x+7)\\)，則 n =",
+    "\tA.\t-25。\t\t\t\t\t\t\tB.\t-1。",
+    "\tC.\t1。\t\t\t\t\t\t\t\tD.\t25。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2025 卷二 第3題",
+    "新題目"
+   ],
+   "notes_trailing": [
+    "新題目",
+    "~香港中學文憑 2025 卷二 第3題"
+   ],
+   "source": "香港中學文憑 2025 卷二 第3題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "二"
+  },
+  {
+   "num": 39,
+   "section": "mcq",
+   "lines": [
+    "39.\t若 p 和 q 都是常數，使 \\((x+20)(x+p)-q\\equiv x^{2}+6p(x+2)\\)，則 q =",
+    "\tA.\t-32。\t\t\t\t\t\t\tB.\t-4。",
+    "\tC.\t4。\t\t\t\t\t\t\t\tD.\t32。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "新題目",
+    "~香港中學文憑 2025 卷二 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2016 卷二 第3題"
+   ],
+   "source": "香港中學文憑 2025 卷二 第3題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "二"
+  },
+  {
+   "num": 40,
+   "section": "mcq",
+   "lines": [
+    "40.\t\\(64-(x-3y)^{2}=\\)",
+    "\tA.\t\\((8-x+3y)(8+x+3y)\\)。\t\t\t\tB.\t\\((8-x+3y)(8+x-3y)\\)。",
+    "\tC.\t\\((8-x-3y)(8+x+3y)\\)。\t\t\t\tD.\t\\((8-x-3y)(8+x-3y)\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2016 卷二 第3題"
+   ],
+   "notes_trailing": [
+    "新題目",
+    "~香港中學文憑 2025 卷二 第2題"
+   ],
+   "source": "香港中學文憑 2016 卷二 第3題",
+   "is_new": false,
+   "exam_year": 2016,
+   "paper": "二"
+  },
+  {
+   "num": 41,
+   "section": "mcq",
+   "lines": [
+    "41.\t\\(49-(5x+8y)^{2}=\\)",
+    "\tA.\t\\((7+5x+8y)(7-5x+8y)\\)。\t\t\tB.\t\\((7+5x+8y)(7-5x-8y)\\)。",
+    "\tC.\t\\((7+5x-8y)(7-5x+8y)\\)。\t\t\tD.\t\\((7+5x-8y)(7-5x-8y)\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "新題目",
+    "~香港中學文憑 2025 卷二 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013 卷二 第3題"
+   ],
+   "source": "香港中學文憑 2025 卷二 第2題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "二"
+  },
+  {
+   "num": 42,
+   "section": "mcq",
+   "lines": [
+    "42.\t\\(ap-bp-aq+bq+ar-br=\\)",
+    "\tA.\t\\((a+b)(p-q-r)\\)。\t\t\t\tB.\t\\((a+b)(p+q-r)\\)。",
+    "\tC.\t\\((a-b)(p-q+r)\\)。\t\t\t\tD.\t\\((a-b)(p-q-r)\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2013 卷二 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷二 第1題"
+   ],
+   "source": "香港中學文憑 2013 卷二 第3題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "二"
+  },
+  {
+   "num": 43,
+   "section": "mcq",
+   "lines": [
+    "43.\t\\(\\alpha +\\alpha ^{2}-\\beta -\\beta ^{2}=\\)",
+    "\tA.\t\\((\\alpha +\\beta )(1-\\alpha +\\beta )\\)。\t\t\t\tB.\t\\((\\alpha +\\beta )(1-\\alpha -\\beta )\\)。",
+    "\tC.\t\\((\\alpha -\\beta )(1-\\alpha +\\beta )\\)。\t\t\t\tD.\t\\((\\alpha -\\beta )(1+\\alpha +\\beta )\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷二 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷二 第1題"
+   ],
+   "source": "香港中學文憑 2022 卷二 第1題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二"
+  },
+  {
+   "num": 44,
+   "section": "mcq",
+   "lines": [
+    "44.\t\\(\\alpha ^{2}-2\\beta -\\beta ^{2}-2\\alpha =\\)",
+    "\tA.\t\\((\\alpha +\\beta )(\\alpha -\\beta -2)\\)。\t\t\t\tB.\t\\((\\alpha +\\beta )(\\alpha -\\beta +2)\\)。",
+    "\tC.\t\\((\\alpha -\\beta )(\\alpha +\\beta +2)\\)。\t\t\t\tD.\t\\((\\alpha -\\beta )(\\alpha +\\beta -2)\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷二 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷二 第2題"
+   ],
+   "source": "香港中學文憑 2022 卷二 第1題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二"
+  },
+  {
+   "num": 45,
+   "section": "mcq",
+   "lines": [
+    "45.\t\\(9m+9n-m^{2}+n^{2}=\\)",
+    "\tA.\t\\((m+n)(9+m-n)\\)。\t\t\t\tB.\t\\((m+n)(9-m+n)\\)。",
+    "\tC.\t\\((m-n)(9+m-n)\\)。\t\t\t\tD.\t\\((m-n)(9-m+n)\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2014 卷二 第2題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷二 第2題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2014 卷二 第2題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "二"
+  },
+  {
+   "num": 46,
+   "section": "mcq",
+   "lines": [
+    "46.\t\\(s^{2}-16t^{2}-24t-9=\\)",
+    "\tA.\t\\((s-4t-3)(s+4t+3)\\)。\t\t\t\tB.\t\\((s-4t+3)(s+4t+3)\\)。",
+    "\tC.\t\\((s+4t-3)(s+4t+3)\\)。\t\t\t\tD.\t\\((s-4t+3)(s-4t-3)\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷二 第3題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 47,
+   "section": "mcq",
+   "lines": [
+    "47.\t\\(h^{2}-4h-9k^{2}-12k=\\)",
+    "\tA.\t\\((h+3k)(h+3k-4)\\)。\t\t\t\tB.\t\\((h+3k)(h-3k-4)\\)。",
+    "\tC.\t\\((h-3k)(h-3k+4)\\)。\t\t\t\tD.\t\\((h-3k)(h+3k+4)\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷二 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2017 卷二 第1題"
+   ],
+   "source": "香港中學文憑 2018 卷二 第3題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "二"
+  },
+  {
+   "num": 48,
+   "section": "mcq",
+   "lines": [
+    "48.\t\\(5m^{2}+9mn-2n^{2}-m-2n=\\)",
+    "\tA.\t\\((m+2n)(5m+n-1)\\)。\t\t\t\tB.\t\\((m+2n)(5m-n-1)\\)。",
+    "\tC.\t\\((m-2n)(5m+n+1)\\)。\t\t\t\tD.\t\\((m-2n)(5m-n+1)\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2017 卷二 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷二 第4題"
+   ],
+   "source": "香港中學文憑 2017 卷二 第1題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "二"
+  },
+  {
+   "num": 49,
+   "section": "mcq",
+   "lines": [
+    "49.\t\\(4x^{2}-9xy+2y^{2}+3x-6y=\\)",
+    "\tA.\t\\((x+2y)(4x+y-3)\\)。\t\t\t\tB.\t\\((x+2y)(4x-y+3)\\)。",
+    "\tC.\t\\((x-2y)(4x+y-3)\\)。\t\t\t\tD.\t\\((x-2y)(4x-y+3)\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷二 第4題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷二 第4題"
+   ],
+   "source": "香港中學文憑 2023 卷二 第4題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "二"
+  },
+  {
+   "num": 50,
+   "section": "mcq",
+   "lines": [
+    "50.\t\\(6u^{2}+7uv-5v^{2}-12u+6v=\\)",
+    "\tA.\t\\((2u+v)(3u+5v-6)\\)。\t\t\t\tB.\t\\((2u+v)(3u-5v+6)\\)。",
+    "\tC.\t\\((2u-v)(3u+5v-6)\\)。\t\t\t\tD.\t\\((2u-v)(3u-5v+6)\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷二 第4題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷二 第4題"
+   ],
+   "source": "香港中學文憑 2023 卷二 第4題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "二"
+  },
+  {
+   "num": 51,
+   "section": "mcq",
+   "lines": [
+    "51.\t\\((3c+d)(7c-6d)-d(9c+3d)=\\)",
+    "\tA.\t\\((3c+d)(7c-9d)\\)。\t\t\t\tB.\t\\((3c+d)(7c-3d)\\)。",
+    "\tC.\t\\((3c-d)(7c+9d)\\)。\t\t\t\tD.\t\\((3c-d)(7c+3d)\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷二 第4題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷二 第4題"
+   ],
+   "source": "香港中學文憑 2020 卷二 第4題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "二"
+  },
+  {
+   "num": 52,
+   "section": "mcq",
+   "lines": [
+    "52.\t\\((5x-7y)(4x-y)-3y(2y-8x)=\\)",
+    "\tA.\t\\((4x-y)(5x-13y)\\)。\t\t\t\tB.\t\\((4x-y)(5x-y)\\)。",
+    "\tC.\t\\((4x+y)(5x+13y)\\)。\t\t\t\tD.\t\\((4x+y)(5x+y)\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷二 第4題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2020 卷二 第4題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "二"
+  }
+ ],
+ "solutions": [
+  {
+   "num": 1,
+   "section": "open",
+   "lines": [
+    "1.\t(a)\t\\(\\begin{array}{l}(2x-1)(x+6)=2x(x+6)-(x+6)\\\\ =2x^{2}+12x-x-6\\\\ =\\underline{2x^{2}+11x-6}\\end{array}\\)",
+    "\t(b)\t\\(\\begin{array}{l}(y^{2}+4y-2)(y-3)=y^{2}(y-3)+4y(y-3)-2(y-3)\\\\ =y^{3}-3y^{2}+4y^{2}-12y-2y+6\\\\ =\\underline{y^{3}+y^{2}-14y+6}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 2,
+   "section": "open",
+   "lines": [
+    "2.\t\\(\\begin{array}{l}x^{2}+ax\\equiv (x-b)(x+3)+6\\\\ \\equiv x^{2}+3x-bx-3b+6\\\\ \\equiv x^{2}+(3-b)x-3b+6\\end{array}\\)",
+    "\t比較左右兩方的常數項，",
+    "\t\t\\(\\begin{array}{l}0=-3b+6\\\\ b=\\underline{2}\\end{array}\\)",
+    "\t比較左右兩方 x 的係數，",
+    "\t\t\\(\\begin{array}{l}a=3-b\\\\ =3-2\\\\ =\\underline{1}\\end{array}\\)",
+    "\t另解",
+    "\t\\(x^{2}+ax\\equiv (x-b)(x+3)+6\\)",
+    "把 x = −3 代入恆等式，可得：",
+    "\t\\(\\begin{array}{l}(-3)^{2}+a(-3)=(-3-b)(-3+3)+6\\\\ 9-3a=6\\\\ -3a=-3\\\\ a=\\underline{1}\\end{array}\\)",
+    "把 x = 0 代入恆等式，可得：",
+    "\t\\(\\begin{array}{l}0^{2}+1(0)=(0-b)(0+3)+6\\\\ 0=-3b+6\\\\ b=\\underline{2}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 3,
+   "section": "open",
+   "lines": [
+    "3.\t\\(\\begin{array}{l}3x^{2}+x+8-m\\equiv (3x+n)(x-1)\\\\ \\equiv 3x^{2}-3x+nx-n\\\\ \\equiv 3x^{2}+(n-3)x-n\\end{array}\\)",
+    "\t比較左右兩方 x 的係數，",
+    "\t\t\\(\\begin{array}{l}1=n-3\\\\ n=\\underline{4}\\end{array}\\)",
+    "\t比較左右兩方的常數項，",
+    "\t\t\\(\\begin{array}{l}8-m=-n\\\\ 8-m=-4\\\\ -m=-12\\\\ m=\\underline{12}\\end{array}\\)",
+    "另解",
+    "\\(3x^{2}+x+8-m\\equiv (3x+n)(x-1)\\)",
+    "把 x = 1 代入恆等式，可得：",
+    "\t\\(\\begin{array}{l}3(1)^{2}+1+8-m=[3(1)+n](1-1)\\\\ 12-m=0\\\\ m=\\underline{12}\\end{array}\\)",
+    "把 x = 0 代入恆等式，可得：",
+    "\t\\(\\begin{array}{l}3(0)^{2}+0+8-12=[3(0)+n](0-1)\\\\ -4=-n\\\\ n=\\underline{4}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 4,
+   "section": "open",
+   "lines": [
+    "4.\t\\(\\begin{array}{l}hx(x-2)+2x(x+7)-1\\equiv 5x^{2}+k(x+1)-3h\\\\ hx^{2}-2hx+2x^{2}+14x-1\\equiv 5x^{2}+kx+k-3h\\\\ (h+2)x^{2}+(14-2h)x-1\\equiv 5x^{2}+kx+k-3h\\end{array}\\)",
+    "\t比較左右兩方 \\(x^{2}\\) 的係數，",
+    "\t\t\\(\\begin{array}{l}h+2=5\\\\ h=\\underline{3}\\end{array}\\)",
+    "\t比較左右兩方的常數項，",
+    "\t\t\\(\\begin{array}{l}-1=k-3h\\\\ -1=k-3(3)\\\\ k=-1+9\\\\ =\\underline{8}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 5,
+   "section": "open",
+   "lines": [
+    "5.\t(a)\t\\(4p-8q=\\underline{4(p-2q)}\\)",
+    "\t(b)\t\\(\\begin{array}{l}p^{2}-4pq+4q^{2}=p^{2}-2(p)(2q)+(2q)^{2}\\\\ =\\underline{(p-2q)^{2}}\\end{array}\\)",
+    "\t(c)\t\\(\\begin{array}{l}p^{2}-4pq+4q^{2}-4p+8q=(p-2q)^{2}-4(p-2q)\\\\ =\\underline{(p-2q)(p-2q-4)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 6,
+   "section": "open",
+   "lines": [
+    "6.\t(a)\t\\(\\begin{array}{l}25x^{2}-9y^{2}=(5x)^{2}-(3y)^{2}\\\\ =\\underline{(5x+3y)(5x-3y)}\\end{array}\\)",
+    "\t(b)\t\\(\\begin{array}{l}25x^{2}-9y^{2}+10x+6y=(5x+3y)(5x-3y)+2(5x+3y)\\\\ =\\underline{(5x+3y)(5x-3y+2)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 7,
+   "section": "open",
+   "lines": [
+    "7.\t(a)\t\\(6ac-3bc=\\underline{3c(2a-b)}\\)",
+    "\t(b)\t\\(\\begin{array}{l}4a^{2}-b^{2}=(2a)^{2}-b^{2}\\\\ =\\underline{(2a+b)(2a-b)}\\end{array}\\)",
+    "\t(c)\t\\(\\begin{array}{l}4a^{2}-b^{2}-6ac+3bc=(2a+b)(2a-b)-3c(2a-b)\\\\ =\\underline{(2a-b)(2a+b-3c)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 8,
+   "section": "open",
+   "lines": [
+    "8.\t(a)\t\\(24uw+28vw=\\underline{4w(6u+7v)}\\)",
+    "\t(b)\t\\(\\begin{array}{l}36u^{2}-49v^{2}=(6u)^{2}-(7v)^{2}\\\\ =\\underline{(6u+7v)(6u-7v)}\\end{array}\\)",
+    "\t(c)\t\\(\\begin{array}{l}24uw+28vw-36u^{2}+49v^{2}=4w(6u+7v)-(6u+7v)(6u-7v)\\\\ =(6u+7v)[4w-(6u-7v)]\\\\ =\\underline{(6u+7v)(4w-6u+7v)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 9,
+   "section": "open",
+   "lines": [
+    "9.\t(a)\t\\(\\begin{array}{l}4a^{2}+4a+1=(2a)^{2}+2(2a)(1)+1^{2}\\\\ =\\underline{(2a+1)^{2}}\\end{array}\\)",
+    "\t(b)\t\\(\\begin{array}{l}(5a+b)^{2}-4a^{2}-4a-1=(5a+b)^{2}-(4a^{2}+4a+1)\\\\ =(5a+b)^{2}-(2a+1)^{2}\\\\ =[(5a+b)+(2a+1)][(5a+b)-(2a+1)]\\\\ =(5a+b+2a+1)(5a+b-2a-1)\\\\ =\\underline{(7a+b+1)(3a+b-1)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 10,
+   "section": "open",
+   "lines": [
+    "10.\t(a)\t\\(\\begin{array}{l}25x^{2}-20x+4=(5x)^{2}-2(5x)(2)+2^{2}\\\\ =\\underline{(5x-2)^{2}}\\end{array}\\)",
+    "\t(b)\t\\(\\begin{array}{l}(3x-7y)^{2}-25x^{2}+20x-4=(3x-7y)^{2}-(25x^{2}-20x+4)\\\\ =(3x-7y)^{2}-(5x-2)^{2}\\\\ =[(3x-7y)+(5x-2)][(3x-7y)-(5x-2)]\\\\ =(3x-7y+5x-2)(3x-7y-5x+2)\\\\ =\\underline{(8x-7y-2)(2-2x-7y)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 11,
+   "section": "open",
+   "lines": [
+    "11.\t(a)\t\\(a^{2}-2a-8=\\underline{(a+2)(a-4)}\\)",
+    "\t(b)\t\\(\\begin{array}{l}2a^{3}-4a^{2}-16a=2a(a^{2}-2a-8)\\\\ =\\underline{2a(a+2)(a-4)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 12,
+   "section": "open",
+   "lines": [
+    "12.\t(a)\t\\(2b^{2}+5b-3=\\underline{(b+3)(2b-1)}\\)",
+    "\t(b)\t\\(\\begin{array}{l}9c^{2}-15bc^{2}-6b^{2}c^{2}=3c^{2}(3-5b-2b^{2})\\\\ =-3c^{2}(2b^{2}+5b-3)\\\\ =\\underline{-3c^{2}(b+3)(2b-1)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 13,
+   "section": "open",
+   "lines": [
+    "13.\t(a)\t\\(s^{2}+5s-14=\\underline{(s-2)(s+7)}\\)",
+    "\t(b)\t\\(\\begin{array}{l}st^{2}-2t^{2}+s^{2}+5s-14=t^{2}(s-2)+(s-2)(s+7)\\\\ =\\underline{(s-2)(t^{2}+s+7)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 14,
+   "section": "open",
+   "lines": [
+    "14.\t(a)\t\\(2u+6v=\\underline{2(u+3v)}\\)",
+    "\t(b)\t\\(u^{2}+10uv+21v^{2}=\\underline{(u+3v)(u+7v)}\\)",
+    "\t(c)\t\\(\\begin{array}{l}u^{2}+10uv+21v^{2}+2u+6v=(u+3v)(u+7v)+2(u+3v)\\\\ =\\underline{(u+3v)(u+7v+2)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 15,
+   "section": "open",
+   "lines": [
+    "15.\t(a)\t\\(u^{2}-11uv+30v^{2}=\\underline{(u-5v)(u-6v)}\\)",
+    "\t(b)\t\\(\\begin{array}{l}u^{2}-11uv+30v^{2}-3u+18v=(u-5v)(u-6v)-3(u-6v)\\\\ =\\underline{(u-6v)(u-5v-3)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 16,
+   "section": "open",
+   "lines": [
+    "16.\t(a)\t\\(8u^{2}-2uv-3v^{2}=\\underline{(2u+v)(4u-3v)}\\)",
+    "\t(b)\t\\(\\begin{array}{l}12u-9v+8u^{2}-2uv-3v^{2}=3(4u-3v)+(2u+v)(4u-3v)\\\\ =\\underline{(4u-3v)(3+2u+v)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 17,
+   "section": "open",
+   "lines": [
+    "17.\t(a)\t\\(18h^{2}+19hk-12k^{2}=\\underline{(2h+3k)(9h-4k)}\\)",
+    "\t(b)\t\\(\\begin{array}{l}10h+15k+18h^{2}+19hk-12k^{2}=5(2h+3k)+(2h+3k)(9h-4k)\\\\ =\\underline{(2h+3k)(5+9h-4k)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 18,
+   "section": "open",
+   "lines": [
+    "18.\t(a)\t\\(2x^{2}-5xy-3y^{2}=\\underline{(2x+y)(x-3y)}\\)",
+    "\t(b)\t\\(\\begin{array}{l}2x-6y-2x^{2}+5xy+3y^{2}=2(x-3y)-(2x^{2}-5xy-3y^{2})\\\\ =2(x-3y)-(2x+y)(x-3y)\\\\ =(x-3y)[2-(2x+y)]\\\\ =\\underline{(x-3y)(2-2x-y)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 19,
+   "section": "open",
+   "lines": [
+    "19.\t(a)\t\\(12a^{2}+7ab-10b^{2}=\\underline{(4a+5b)(3a-2b)}\\)",
+    "\t(b)\t\\(\\begin{array}{l}9a-6b-12a^{2}-7ab+10b^{2}=3(3a-2b)-(12a^{2}+7ab-10b^{2})\\\\ =3(3a-2b)-(4a+5b)(3a-2b)\\\\ =(3a-2b)[3-(4a+5b)]\\\\ =\\underline{(3a-2b)(3-4a-5b)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 20,
+   "section": "open",
+   "lines": [
+    "20.\t(a)\t\\(3p^{2}-5pq-2q^{2}=\\underline{(3p+q)(p-2q)}\\)",
+    "\t(b)\t\\(\\begin{array}{l}3p^{2}-5pq-2q^{2}+r(p-2q)^{2}=(3p+q)(p-2q)+r(p-2q)^{2}\\\\ =(p-2q)[3p+q+r(p-2q)]\\\\ =\\underline{(p-2q)(3p+q+pr-2qr)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 21,
+   "section": "open",
+   "lines": [
+    "21.\t(a)\t\\(\\begin{array}{l}16x^{2}-81=(4x)^{2}-9^{2}\\\\ =\\underline{(4x+9)(4x-9)}\\end{array}\\)",
+    "\t(b)\t\\(\\begin{array}{l}4x^{2}y-5xy-9y=y(4x^{2}-5x-9)\\\\ =\\underline{y(4x-9)(x+1)}\\end{array}\\)",
+    "\t(c)\t\\(\\begin{array}{l}16x^{2}-81-4x^{2}y+5xy+9y=(4x+9)(4x-9)-y(4x-9)(x+1)\\\\ =(4x-9)[(4x+9)-y(x+1)]\\\\ =\\underline{(4x-9)(4x+9-xy-y)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 22,
+   "section": "open",
+   "lines": [
+    "22.\t(a)\t\\(n^{3}-4mn^{2}+3n^{2}=\\underline{n^{2}(n-4m+3)}\\)",
+    "\t(b)\t\\(\\begin{array}{l}n^{3}-4mn^{2}+3n^{2}-4n+16m-12=n^{2}(n-4m+3)-4(n-4m+3)\\\\ =(n^{2}-4)(n-4m+3)\\\\ =\\underline{(n+2)(n-2)(n-4m+3)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 23,
+   "section": "open",
+   "lines": [
+    "23.\t(a)\t\\(4a^{3}-12a^{2}b=\\underline{4a^{2}(a-3b)}\\)",
+    "\t(b)\t\\(\\begin{array}{l}4a^{3}-12a^{2}b-ab^{2}+3b^{3}=4a^{2}(a-3b)-b^{2}(a-3b)\\\\ =(4a^{2}-b^{2})(a-3b)\\\\ =\\underline{(2a+b)(2a-b)(a-3b)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 24,
+   "section": "mcq",
+   "lines": [
+    "24.\t B",
+    "\t\\(\\begin{array}{l}(x-3)(x^{2}+3x+9)=x(x^{2}+3x+9)-3(x^{2}+3x+9)\\\\ =x^{3}+3x^{2}+9x-3x^{2}-9x-27\\\\ =\\underline{x^{3}-27}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 25,
+   "section": "mcq",
+   "lines": [
+    "25.\t C",
+    "\t\\(\\begin{array}{l}(m+n)(m^{2}+mn-n^{2})=m(m^{2}+mn-n^{2})+n(m^{2}+mn-n^{2})\\\\ =m^{3}+m^{2}n-mn^{2}+m^{2}n+mn^{2}-n^{3}\\\\ =\\underline{m^{3}+2m^{2}n-n^{3}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 26,
+   "section": "mcq",
+   "lines": [
+    "26.\t C",
+    "\t\\(\\begin{array}{l}(2u+v)^{2}-(2u-v)^{2}=[(2u+v)+(2u-v)][(2u+v)-(2u-v)]\\\\ =(4u)(2v)\\\\ =\\underline{8uv}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 27,
+   "section": "mcq",
+   "lines": [
+    "27.\t B",
+    "\t\\(\\begin{array}{l}(a+5b)^{2}-(a-5b)^{2}=[(a+5b)+(a-5b)][(a+5b)-(a-5b)]\\\\ =(2a)(10b)\\\\ =\\underline{20ab}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 28,
+   "section": "mcq",
+   "lines": [
+    "28.\t D",
+    "\t\\(\\begin{array}{l}(2x+7y)^{2}-(2x-7y)^{2}=[(2x+7y)+(2x-7y)][(2x+7y)-(2x-7y)]\\\\ =(2x+7y+2x-7y)(2x+7y-2x+7y)\\\\ =(4x)(14y)\\\\ =\\underline{56xy}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 29,
+   "section": "mcq",
+   "lines": [
+    "29.\t B",
+    "\t\\(\\begin{array}{l}(a+b)(a-b)(a+2)=(a^{2}-b^{2})(a+2)\\\\ =a^{2}(a+2)-b^{2}(a+2)\\\\ =\\underline{a^{3}+2a^{2}-ab^{2}-2b^{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 30,
+   "section": "mcq",
+   "lines": [
+    "30.\t A",
+    "\t\\(\\begin{array}{l}(x-y)(x+y)(3-x)=(x^{2}-y^{2})(3-x)\\\\ =x^{2}(3-x)-y^{2}(3-x)\\\\ =3x^{2}-x^{3}-3y^{2}+xy^{2}\\\\ =\\underline{-x^{3}+3x^{2}+xy^{2}-3y^{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 31,
+   "section": "mcq",
+   "lines": [
+    "31.\t A",
+    "\t\\(\\begin{array}{l}x^{2}+a\\equiv (x+b)(x-3)-2\\\\ \\equiv x^{2}-3x+bx-3b-2\\\\ \\equiv x^{2}+(b-3)x-3b-2\\end{array}\\)",
+    "\t比較左右兩方 x 的係數，",
+    "\t\t\\(\\begin{array}{l}0=b-3\\\\ b=3\\end{array}\\)",
+    "\t比較左右兩方的常數項，",
+    "\t\t\\(\\begin{array}{l}a=-3b-2\\\\ =-3(3)-2\\\\ =\\underline{-11}\\end{array}\\)",
+    "另解",
+    "\\(x^{2}+a\\equiv (x+b)(x-3)-2\\)",
+    "把 x = 3 代入恆等式，可得：",
+    "\t\\(\\begin{array}{l}3^{2}+a=(3+b)(3-3)-2\\\\ 9+a=-2\\\\ a=\\underline{-11}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 32,
+   "section": "mcq",
+   "lines": [
+    "32.\t D",
+    "\t\\(\\begin{array}{l}3x^{2}+p(x-1)+48\\equiv px(x-2)+q(x+5)\\\\ 3x^{2}+px-p+48\\equiv px^{2}-2px+qx+5q\\\\ \\equiv px^{2}+(q-2p)x+5q\\end{array}\\)",
+    "\t比較左右兩方 x2 的係數，",
+    "\t\t\\(p=3\\)",
+    "\t比較左右兩方的常數項，",
+    "\t\t\\(\\begin{array}{l}-p+48=5q\\\\ -3+48=5q\\\\ 5q=45\\\\ q=\\underline{9}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 33,
+   "section": "mcq",
+   "lines": [
+    "33.\t A",
+    "\t\\(\\begin{array}{l}(x-5)^{2}+t\\equiv (x+3)(x-s)\\\\ x^{2}-10x+25+t\\equiv x^{2}-sx+3x-3s\\\\ x^{2}-10x+25+t\\equiv x^{2}+(3-s)x-3s\\end{array}\\)",
+    "\t比較左右兩方 x 的係數，",
+    "\t\t\\(\\begin{array}{l}-10=3-s\\\\ s=13\\end{array}\\)",
+    "\t比較左右兩方的常數項，",
+    "\t\t\\(\\begin{array}{l}25+t=-3s\\\\ 25+t=-3(13)\\\\ 25+t=-39\\\\ t=\\underline{-64}\\end{array}\\)",
+    "另解",
+    "\\((x-5)^{2}+t\\equiv (x+3)(x-s)\\)",
+    "把 x = −3 代入恆等式，可得：",
+    "\t\\(\\begin{array}{l}(-3-5)^{2}+t=(-3+3)(-3-s)\\\\ (-8)^{2}+t=0\\\\ t=\\underline{-64}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 34,
+   "section": "mcq",
+   "lines": [
+    "34.\t C",
+    "\t\\(\\begin{array}{l}(x+4)^{2}+ax\\equiv (x-1)(x+2b)+3b\\\\ x^{2}+8x+16+ax\\equiv x^{2}+2bx-x-2b+3b\\\\ x^{2}+(a+8)x+16\\equiv x^{2}+(2b-1)x+b\\end{array}\\)",
+    "\t比較左右兩方的常數項，",
+    "\t\t\\(b=16\\)",
+    "\t比較左右兩方 x 的係數，",
+    "\t\t\\(\\begin{array}{l}a+8=2b-1\\\\ a+8=2(16)-1\\\\ a=\\underline{23}\\end{array}\\)",
+    "另解",
+    "\\((x+4)^{2}+ax\\equiv (x-1)(x+2b)+3b\\)",
+    "把 x = 0 代入恆等式，可得：",
+    "\t\\(\\begin{array}{l}(0+4)^{2}+a(0)=(0-1)(0+2b)+3b\\\\ 16=-2b+3b\\\\ b=16\\end{array}\\)",
+    "把 x = 1 代入恆等式，可得：",
+    "\t\\(\\begin{array}{l}(1+4)^{2}+a(1)=(1-1)[1+2(16)]+3(16)\\\\ 25+a=48\\\\ a=\\underline{23}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 35,
+   "section": "mcq",
+   "lines": [
+    "35.\t B",
+    "\t\\(\\begin{array}{l}(x-2)^{2}+cx\\equiv (x+3)(x-d)+4d\\\\ x^{2}-4x+4+cx\\equiv x^{2}-dx+3x-3d+4d\\\\ x^{2}+(c-4)x+4\\equiv x^{2}+(3-d)x+d\\end{array}\\)",
+    "\t比較左右兩方的常數項，",
+    "\t\t\\(d=4\\)",
+    "\t比較左右兩方 x 的係數，",
+    "\t\t\\(\\begin{array}{l}c-4=3-d\\\\ c-4=3-4\\\\ c=\\underline{3}\\end{array}\\)",
+    "另解",
+    "\\((x-2)^{2}+cx\\equiv (x+3)(x-d)+4d\\)",
+    "把 x = 0 代入恆等式，可得：",
+    "\t\\(\\begin{array}{l}(0-2)^{2}+c(0)=(0+3)(0-d)+4d\\\\ 4=-3d+4d\\\\ d=4\\end{array}\\)",
+    "把 x = −3 代入恆等式，可得：",
+    "\t\\(\\begin{array}{l}(-3-2)^{2}+c(-3)=(-3+3)(-3-4)+4(4)\\\\ 25-3c=16\\\\ -3c=-9\\\\ c=\\underline{3}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 36,
+   "section": "mcq",
+   "lines": [
+    "36.\t C",
+    "\t\\(\\begin{array}{l}(x+3)(x+a)+13\\equiv x(x+b)+2a(x+8)\\\\ x^{2}+ax+3x+3a+13\\equiv x^{2}+bx+2ax+16a\\\\ x^{2}+(a+3)x+3a+13\\equiv x^{2}+(2a+b)x+16a\\end{array}\\)",
+    "\t比較左右兩方的常數項，",
+    "\t\t\\(\\begin{array}{l}3a+13=16a\\\\ 13=13a\\\\ a=1\\end{array}\\)",
+    "\t比較左右兩方 x 的係數，",
+    "\t\t\\(\\begin{array}{l}a+3=2a+b\\\\ 1+3=2(1)+b\\\\ b=\\underline{2}\\end{array}\\)",
+    "另解",
+    "\\((x+3)(x+a)+13\\equiv x(x+b)+2a(x+8)\\)",
+    "把 x = 0 代入恆等式，可得：",
+    "\t\\(\\begin{array}{l}(0+3)(0+a)+13=0(0+b)+2a(0+8)\\\\ 3a+13=16a\\\\ 13=13a\\\\ a=1\\end{array}\\)",
+    "把 x = −3 代入恆等式，可得：",
+    "\t\\(\\begin{array}{l}(-3+3)(-3+1)+13=-3(-3+b)+2(1)(-3+8)\\\\ 13=9-3b+10\\\\ 3b=6\\\\ b=\\underline{2}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 37,
+   "section": "mcq",
+   "lines": [
+    "37.\t A",
+    "\t\\(\\begin{array}{l}(x+u)(x+4)-12\\equiv x(x-v)+5u(x+2)\\\\ x^{2}+4x+ux+4u-12\\equiv x^{2}-vx+5ux+10u\\\\ x^{2}+(u+4)x+4u-12\\equiv x^{2}+(5u-v)x+10u\\end{array}\\)",
+    "\t比較左右兩方的常數項，",
+    "\t\t\\(\\begin{array}{l}4u-12=10u\\\\ -12=6u\\\\ u=-2\\end{array}\\)",
+    "\t比較左右兩方 x 的係數，",
+    "\t\t\\(\\begin{array}{l}u+4=5u-v\\\\ -2+4=5(-2)-v\\\\ v=\\underline{-12}\\end{array}\\)",
+    "另解",
+    "\\((x+u)(x+4)-12\\equiv x(x-v)+5u(x+2)\\)",
+    "把 x = 0 代入恆等式，可得：",
+    "\t\\(\\begin{array}{l}(0+u)(0+4)-12=0(0-v)+5u(0+2)\\\\ 4u-12=10u\\\\ -12=6u\\\\ u=-2\\end{array}\\)",
+    "把 x = −4 代入恆等式，可得：",
+    "\t\\(\\begin{array}{l}(-4-2)(-4+4)-12=-4(-4-v)+5(-2)(-4+2)\\\\ -12=16+4v+20\\\\ -48=4v\\\\ v=\\underline{-12}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 38,
+   "section": "mcq",
+   "lines": [
+    "38.\t A",
+    "\t\\(\\begin{array}{l}(x+3)(x+m)-n\\equiv x^{2}+4m(x+7)\\\\ x^{2}+mx+3x+3m-n\\equiv x^{2}+4mx+28m\\\\ x^{2}+(m+3)x+3m-n\\equiv x^{2}+4mx+28m\\end{array}\\)",
+    "\t比較左右兩方 x 的係數，",
+    "\t\t\\(\\begin{array}{l}m+3=4m\\\\ 3=3m\\\\ m=1\\end{array}\\)",
+    "\t比較左右兩方的常數項，",
+    "\t\t\\(\\begin{array}{l}3m-n=28m\\\\ 3(1)-n=28(1)\\\\ n=\\underline{-25}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 39,
+   "section": "mcq",
+   "lines": [
+    "39.\t D",
+    "\t\\(\\begin{array}{l}(x+20)(x+p)-q\\equiv x^{2}+6p(x+2)\\\\ x^{2}+px+20x+20p-q\\equiv x^{2}+6px+12p\\\\ x^{2}+(p+20)x+20p-q\\equiv x^{2}+6px+12p\\end{array}\\)",
+    "\t比較左右兩方 x 的係數，",
+    "\t\t\\(\\begin{array}{l}p+20=6p\\\\ 20=5p\\\\ p=4\\end{array}\\)",
+    "\t比較左右兩方的常數項，",
+    "\t\t\\(\\begin{array}{l}20p-q=12p\\\\ 20(4)-q=12(4)\\\\ q=\\underline{32}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 40,
+   "section": "mcq",
+   "lines": [
+    "40.\t B",
+    "\t\\(\\begin{array}{l}64-(x-3y)^{2}=8^{2}-(x-3y)^{2}\\\\ =[8-(x-3y)][8+(x-3y)]\\\\ =\\underline{(8-x+3y)(8+x-3y)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 41,
+   "section": "mcq",
+   "lines": [
+    "41.\t B",
+    "\t\\(\\begin{array}{l}49-(5x+8y)^{2}=7^{2}-(5x+8y)^{2}\\\\ =[7+(5x+8y)][7-(5x+8y)]\\\\ =\\underline{(7+5x+8y)(7-5x-8y)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 42,
+   "section": "mcq",
+   "lines": [
+    "42.\t C",
+    "\t\\(\\begin{array}{l}ap-bp-aq+bq+ar-br=p(a-b)-q(a-b)+r(a-b)\\\\ =\\underline{(a-b)(p-q+r)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 43,
+   "section": "mcq",
+   "lines": [
+    "43.\t D",
+    "\t\\(\\begin{array}{l}\\alpha +\\alpha ^{2}-\\beta -\\beta ^{2}=\\alpha -\\beta +\\alpha ^{2}-\\beta ^{2}\\\\ =\\alpha -\\beta +(\\alpha +\\beta )(\\alpha -\\beta )\\\\ =\\underline{(\\alpha -\\beta )(1+\\alpha +\\beta )}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 44,
+   "section": "mcq",
+   "lines": [
+    "44.\t A",
+    "\t\\(\\begin{array}{l}\\alpha ^{2}-2\\beta -\\beta ^{2}-2\\alpha =\\alpha ^{2}-\\beta ^{2}-2\\alpha -2\\beta \\\\ =(\\alpha +\\beta )(\\alpha -\\beta )-2(\\alpha +\\beta )\\\\ =\\underline{(\\alpha +\\beta )(\\alpha -\\beta -2)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 45,
+   "section": "mcq",
+   "lines": [
+    "45.\t B",
+    "\t\\(\\begin{array}{l}9m+9n-m^{2}+n^{2}=9(m+n)-(m^{2}-n^{2})\\\\ =9(m+n)-(m+n)(m-n)\\\\ =\\underline{(m+n)(9-m+n)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 46,
+   "section": "mcq",
+   "lines": [
+    "46.\t A",
+    "\t\\(\\begin{array}{l}s^{2}-16t^{2}-24t-9=s^{2}-(16t^{2}+24t+9)\\\\ =s^{2}-[(4t)^{2}+2(4t)(3)+3^{2}]\\\\ =s^{2}-(4t+3)^{2}\\\\ =\\underline{(s-4t-3)(s+4t+3)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 47,
+   "section": "mcq",
+   "lines": [
+    "47.\t B",
+    "\t\\(\\begin{array}{l}h^{2}-4h-9k^{2}-12k=h^{2}-9k^{2}-4h-12k\\\\ =(h+3k)(h-3k)-4(h+3k)\\\\ =\\underline{(h+3k)(h-3k-4)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 48,
+   "section": "mcq",
+   "lines": [
+    "48.\t B",
+    "\t\\(\\begin{array}{l}5m^{2}+9mn-2n^{2}-m-2n=(5m-n)(m+2n)-(m+2n)\\\\ =\\underline{(m+2n)(5m-n-1)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 49,
+   "section": "mcq",
+   "lines": [
+    "49.\t D",
+    "\t\\(\\begin{array}{l}4x^{2}-9xy+2y^{2}+3x-6y=(x-2y)(4x-y)+3(x-2y)\\\\ =\\underline{(x-2y)(4x-y+3)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 50,
+   "section": "mcq",
+   "lines": [
+    "50.\t C",
+    "\t\\(\\begin{array}{l}6u^{2}+7uv-5v^{2}-12u+6v=(2u-v)(3u+5v)-6(2u-v)\\\\ =\\underline{(2u-v)(3u+5v-6)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 51,
+   "section": "mcq",
+   "lines": [
+    "51.\t A",
+    "\t\\(\\begin{array}{l}(3c+d)(7c-6d)-d(9c+3d)=(3c+d)(7c-6d)-3d(3c+d)\\\\ =(3c+d)(7c-6d-3d)\\\\ =\\underline{(3c+d)(7c-9d)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 52,
+   "section": "mcq",
+   "lines": [
+    "52.\t B",
+    "\t\\(\\begin{array}{l}(5x-7y)(4x-y)-3y(2y-8x)=(5x-7y)(4x-y)+\\text{6}y(4x-y)\\\\ =(4x-y)(5x-7y+6y)\\\\ =\\underline{(4x-y)(5x-y)}\\end{array}\\)"
+   ],
+   "images": []
+  }
+ ],
+ "warnings": [],
+ "formula_count": 276
+}

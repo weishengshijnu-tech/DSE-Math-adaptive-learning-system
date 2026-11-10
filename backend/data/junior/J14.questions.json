@@ -1,0 +1,881 @@
+{
+ "topic": "J-14",
+ "questions": [
+  {
+   "num": 1,
+   "source_exam": "香港中學會考 2006 卷一 第7題",
+   "exam_year": 2006,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j14_q01.png",
+   "kind": "open",
+   "stem": "在圖中，點 A 和點 B 的坐標分別為 (2, 7) 和 (7, 3)。B 向下方平移 5 單位至 B’。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "寫出 B’ 的坐標。"
+    },
+    {
+     "label": "(b)",
+     "text": "OA 和 OB’ 的長度是否相等？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) (7, -2) (b) 相等（OA = OB’ = \\(\\sqrt{53}\\)）",
+   "solution": "(a) B’ 的坐標\\(\\begin{array}{l}=(7, 3-5)\\\\ =\\underline{(7, -2)}\\end{array}\\)\n(b) \\(\\begin{array}{l}OA=\\sqrt{(2-0)^{2}+(7-0)^{2}}\\\\ =\\sqrt{53}\\end{array}\\)\n\\(\\begin{array}{l}OB'=\\sqrt{(7-0)^{2}+(-2-0)^{2}}\\\\ =\\sqrt{53}\\end{array}\\)\n∴ OA 和 OB’ 的長度相等。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 2,
+   "source_exam": "香港中學會考 2006 卷一 第7題",
+   "exam_year": 2006,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j14_q02.png",
+   "kind": "open",
+   "stem": "在圖中，點 P 和點 Q 的坐標分別為 (2, 8) 和 (6, 6)。P 繞原點 O 按逆時針方向旋轉 90° 至 P’。Q’ 為 Q 沿 y 軸反射所得的影像。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "寫出 P’ 和 Q’ 的坐標。"
+    },
+    {
+     "label": "(b)",
+     "text": "PQ 和 P’Q’ 的長度是否相等？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) P’(-8, 2)，Q’(-6, 6) (b) 相等（PQ = P’Q’ = \\(\\sqrt{20}\\)）",
+   "solution": "(a) P’ 的坐標\\(=\\underline{(-8, 2)}\\)\nQ’ 的坐標\\(=\\underline{(-6, 6)}\\)\n(b) \\(\\begin{array}{l}PQ=\\sqrt{(6-2)^{2}+(6-8)^{2}}\\\\ =\\sqrt{20}\\end{array}\\)\n\\(\\begin{array}{l}P'Q'=\\sqrt{[-6-(-8)]^{2}+(6-2)^{2}}\\\\ =\\sqrt{20}\\end{array}\\)\n∴ PQ 和 P’Q’ 的長度相等。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 3,
+   "source_exam": "香港中學會考 2009 卷一 第9題",
+   "exam_year": 2009,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j14_q03.png",
+   "kind": "open",
+   "stem": "在圖中，點 C 和點 D 的坐標分別為 (-5, 2) 和 (3, 4)。C 繞原點 O 按逆時針方向旋轉 180° 至 C’。D’ 為 D 沿 x 軸反射所得的影像。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "寫出 C’ 和 D’ 的坐標。"
+    },
+    {
+     "label": "(b)",
+     "text": "CD 是否平行於 C’D’？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) C’(5, -2)，D’(3, -4) (b) 不平行（CD 的斜率為 \\(\\frac{1}{4}\\)，C’D’ 的斜率為 1）",
+   "solution": "(a) C’ 的坐標\\(=\\underline{(5, -2)}\\)\nD’ 的坐標\\(=\\underline{(3, -4)}\\)\n(b) CD 的斜率\\(\\begin{array}{l}=\\frac{4-2}{3-(-5)}\\\\ =\\frac{1}{4}\\end{array}\\)\nC’D’ 的斜率\\(\\begin{array}{l}=\\frac{-2-(-4)}{5-3}\\\\ =1\\end{array}\\)\n∵ CD 的斜率 ≠ C’D’ 的斜率\n∴ CD 並不平行於 C’D’。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 4,
+   "source_exam": "香港中學文憑 樣本試卷 卷一 第8題",
+   "exam_year": null,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j14_q04.png",
+   "kind": "open",
+   "stem": "在圖中，點 P 的坐標為 (6, -4)。P 繞原點 O 按順時針方向旋轉 270° 至 P’。P’ 向左方平移 7 單位至 P’’。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "寫出 P’ 和 P’’ 的坐標。"
+    },
+    {
+     "label": "(b)",
+     "text": "OP’ 是否垂直於 PP’’？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) P’(4, 6)，P’’(-3, 6) (b) 不垂直（斜率之積為 \\(-\\frac{5}{3}\\ne -1\\)）",
+   "solution": "(a) P’ 的坐標\\(=\\underline{(4, 6)}\\)\nP’’ 的坐標\\(\\begin{array}{l}=(4-7, 6)\\\\ =\\underline{(-3, 6)}\\end{array}\\)\n(b) OP’ 的斜率\\(\\begin{array}{l}=\\frac{6-0}{4-0}\\\\ =\\frac{3}{2}\\end{array}\\)\nPP’’ 的斜率\\(\\begin{array}{l}=\\frac{6-(-4)}{-3-6}\\\\ =-\\frac{10}{9}\\end{array}\\)\n∵ OP’ 的斜率 × PP’’ 的斜率\\(\\begin{array}{l}=\\frac{3}{2}\\times -\\frac{10}{9}\\\\ =-\\frac{5}{3}\\\\ \\ne -1\\end{array}\\)\n∴ OP’ 並不垂直於 PP’’。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 5,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": false,
+   "figure": "j14_q05.png",
+   "kind": "open",
+   "stem": "在圖中，點 A 的坐標為 (-3, 5)。A 繞原點 O 按逆時針方向旋轉 90° 至 B。C 為 A 沿 y 軸反射所得的影像。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "寫出 B 和 C 的坐標。"
+    },
+    {
+     "label": "(b)",
+     "text": "O、B 和 C 是否共線？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) B(-5, -3)，C(3, 5) (b) 不共線（OB 的斜率為 \\(\\frac{3}{5}\\)，OC 的斜率為 \\(\\frac{5}{3}\\)）",
+   "solution": "(a) B 的坐標\\(=\\underline{(-5, -3)}\\)\nC 的坐標\\(=\\underline{(3, 5)}\\)\n(b) OB 的斜率\\(\\begin{array}{l}=\\frac{0-(-3)}{0-(-5)}\\\\ =\\frac{3}{5}\\end{array}\\)\nOC 的斜率\\(\\begin{array}{l}=\\frac{5-0}{3-0}\\\\ =\\frac{5}{3}\\end{array}\\)\n∵ OB 的斜率 ≠ OC 的斜率\n∴ O、B 和 C 並不共線。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 6,
+   "source_exam": "香港中學會考 2008 卷一 第12題",
+   "exam_year": 2008,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j14_q06.png",
+   "kind": "open",
+   "stem": "在圖中，點 X 的坐標為 (8, -6)。X 繞原點 O 按順時針方向旋轉 90° 至 Y。Z 為 X 沿 x 軸反射所得的影像。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "寫出 Y 和 Z 的坐標。"
+    },
+    {
+     "label": "(b)",
+     "text": "O、Y 和 Z 是否共線？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) Y(-6, -8)，Z(8, 6) (b) 不共線（OY 的斜率為 \\(\\frac{4}{3}\\)，OZ 的斜率為 \\(\\frac{3}{4}\\)）",
+   "solution": "(a) Y 的坐標\\(=\\underline{(-6, -8)}\\)\nZ 的坐標\\(=\\underline{(8, 6)}\\)\n(b) OY 的斜率\\(\\begin{array}{l}=\\frac{0-(-8)}{0-(-6)}\\\\ =\\frac{4}{3}\\end{array}\\)\nOZ 的斜率\\(\\begin{array}{l}=\\frac{6-0}{8-0}\\\\ =\\frac{3}{4}\\end{array}\\)\n∵ OY 的斜率 ≠ OZ 的斜率\n∴ O、Y 和 Z 並不共線。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 7,
+   "source_exam": "香港中學文憑 2022 卷一 第7題",
+   "exam_year": 2022,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "點 A 和 B 的坐標分別為 (7, −8) 和 (−5, −2)。A 繞原點 O 按順時針方向旋轉 90° 至 A’。B’ 為 B 沿 x 軸反射所得的影像。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "寫出 A’ 和 B’ 的坐標。"
+    },
+    {
+     "label": "(b)",
+     "text": "求 A’B’ 的斜率。"
+    }
+   ],
+   "reference_answer": "(a) A’(-8, -7)，B’(-5, 2) (b) 3",
+   "solution": "(a) A’ 的坐標\\(=\\underline{(-8, -7)}\\)\nB’ 的坐標\\(=\\underline{(-5,2)}\\)\n(b) A’B’ 的斜率\\(\\begin{array}{l}=\\frac{2-(-7)}{-5-(-8)}\\\\ =\\frac{9}{3}\\\\ =\\underline{3}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 8,
+   "source_exam": "香港中學文憑 2022 卷一 第7題",
+   "exam_year": 2022,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "點 P 和 Q 的坐標分別為 (−3, −2) 和 (6, −4)。P 繞原點 O 按順時針方向旋轉 270° 至 P’。Q’ 為 Q 沿 y 軸反射所得的影像。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "寫出 P’ 和 Q’ 的坐標。"
+    },
+    {
+     "label": "(b)",
+     "text": "求 P’Q’ 的斜率。"
+    }
+   ],
+   "reference_answer": "(a) P’(2, -3)，Q’(-6, -4) (b) \\(\\frac{1}{8}\\)",
+   "solution": "(a) P’ 的坐標\\(=\\underline{(2, -3)}\\)\nQ’ 的坐標\\(=\\underline{(-6, -4)}\\)\n(b) P’Q’ 的斜率\\(\\begin{array}{l}=\\frac{-3-(-4)}{2-(-6)}\\\\ =\\underline{\\frac{1}{8}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 9,
+   "source_exam": "香港中學文憑 2022 卷一 第7題",
+   "exam_year": 2022,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "點 R 和 S 的坐標分別為 (9, −6) 和 (−8, 1)。R 繞原點 O 按逆時針方向旋轉 270° 至 R’。S’ 為 S 沿 x 軸反射所得的影像。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "寫出 R’ 和 S’ 的坐標。"
+    },
+    {
+     "label": "(b)",
+     "text": "求 R’S’ 的斜率。"
+    }
+   ],
+   "reference_answer": "(a) R’(-6, -9)，S’(-8, -1) (b) -4",
+   "solution": "(a) R’ 的坐標\\(=\\underline{(-6, -9)}\\)\nS’ 的坐標\\(=\\underline{(-8, -1)}\\)\n(b) R’S’ 的斜率\\(\\begin{array}{l}=\\frac{-1-(-9)}{-8-(-6)}\\\\ =\\frac{8}{-2}\\\\ =\\underline{-4}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 10,
+   "source_exam": "香港中學文憑 2014 卷一 第8題",
+   "exam_year": 2014,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "點 C 和點 D 的坐標分別為 (-6, -3) 和 (9, -7)。C 繞原點 O 按逆時針方向旋轉 180° 至 C’。D 向左方平移 14 單位至 D’。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "寫出 C’ 和 D’ 的坐標。"
+    },
+    {
+     "label": "(b)",
+     "text": "證明 CD 不垂直於 C’D’。"
+    }
+   ],
+   "reference_answer": "(a) C’(6, 3)，D’(-5, -7) (b) 證明見解法（斜率之積為 \\(-\\frac{8}{33}\\ne -1\\)）",
+   "solution": "(a) C’ 的坐標\\(=\\underline{(6, 3)}\\)\nD’ 的坐標\\(\\begin{array}{l}=(9-14, -7)\\\\ =\\underline{(-5, -7)}\\end{array}\\)\n(b) CD 的斜率\\(\\begin{array}{l}=\\frac{-7-(-3)}{9-(-6)}\\\\ =-\\frac{4}{15}\\end{array}\\)\nC’D’ 的斜率\\(\\begin{array}{l}=\\frac{3-(-7)}{6-(-5)}\\\\ =\\frac{10}{11}\\end{array}\\)\n∵ CD 的斜率 × C’D’ 的斜率\\(\\begin{array}{l}=-\\frac{4}{15}\\times \\frac{10}{11}\\\\ =-\\frac{8}{33}\\\\ \\ne -1\\end{array}\\)\n∴ CD 並不垂直於 C’D’。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 11,
+   "source_exam": "香港中學文憑 2017 卷一 第6題",
+   "exam_year": 2017,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "點 E 和點 F 的坐標分別為 (5, -3) 和 (-7, 7)。E 繞原點按順時針方向旋轉 90° 至 E’。F 沿 y 軸反射至 F’。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "寫出 E’ 和 F’ 的坐標。"
+    },
+    {
+     "label": "(b)",
+     "text": "證明 EF 垂直於 E’F’。"
+    }
+   ],
+   "reference_answer": "(a) E’(-3, -5)，F’(7, 7) (b) 證明見解法（斜率之積為 -1）",
+   "solution": "(a) E’ 的坐標\\(=\\underline{(-3, -5)}\\)\nF’ 的坐標\\(=\\underline{(7, 7)}\\)\n(b) EF 的斜率\\(\\begin{array}{l}=\\frac{7-(-3)}{-7-5}\\\\ =-\\frac{5}{6}\\end{array}\\)\nE’F’ 的斜率\\(\\begin{array}{l}=\\frac{7-(-5)}{7-(-3)}\\\\ =\\frac{6}{5}\\end{array}\\)\n∵ EF 的斜率 × E’F’ 的斜率\\(\\begin{array}{l}=-\\frac{5}{6}\\times \\frac{6}{5}\\\\ =-1\\end{array}\\)\n∴ EF 垂直於 E’F’。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 12,
+   "source_exam": "香港中學文憑 2025 卷一 第4題",
+   "exam_year": 2025,
+   "paper": "一",
+   "is_new": true,
+   "figure": null,
+   "kind": "open",
+   "stem": "點 D 的坐標為 (9, −15)。D 繞原點 O 按順時針方向旋轉 90° 至 E。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "寫出 E 的坐標。"
+    },
+    {
+     "label": "(b)",
+     "text": "假設 E 向上方平移 k 單位至點 F。若 ∠DOF = 180°，求 k。"
+    }
+   ],
+   "reference_answer": "(a) (-15, -9) (b) 34",
+   "solution": "(a) E 的坐標\\(=\\underline{(-15,-9)}\\)\n(b) F 的坐標 = (−15, −9 + k)\n∵ ∠DOF = 180°\n∴ D、O 與 F 共線。\n即 OF 的斜率 = OD 的斜率\n\\(\\begin{array}{l}\\frac{-9+k-0}{-15-0}=\\frac{-15-0}{9-0}\\\\ -9+k=25\\\\ k=\\underline{34}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 13,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": true,
+   "figure": null,
+   "kind": "open",
+   "stem": "點 P 的坐標為 (64, −16)。P 繞原點 O 按逆時針方向旋轉 90° 至 Q。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "寫出 Q 的坐標。"
+    },
+    {
+     "label": "(b)",
+     "text": "假設 Q 向下方平移 m 單位至點 R。若 P、O 與 R 共線，求 m。"
+    }
+   ],
+   "reference_answer": "(a) (16, 64) (b) 68",
+   "solution": "(a) Q 的坐標\\(\\begin{array}{l}=(-(-16),64)\\\\ =\\underline{(16,64)}\\end{array}\\)\n(b) R 的坐標 = (16, 64 − m)\n∵ P、O 與 R 共線。\n∴ OR 的斜率 = OP 的斜率\n\\(\\begin{array}{l}\\frac{64-m-0}{16-0}=\\frac{-16-0}{64-0}\\\\ 64-m=-4\\\\ m=\\underline{68}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 14,
+   "source_exam": "香港中學會考 2011 卷一 第8題",
+   "exam_year": 2011,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "點 P 的坐標為 (-9, 3)。P 繞原點 O 按逆時針方向旋轉 90° 至 Q。R 為 P 向右方平移 24 單位所得的影像。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 Q 和 R 的坐標。"
+    },
+    {
+     "label": "(b)",
+     "text": "設 M 為 QR 的中點。O、M 和 P 是否共線？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) Q(-3, -9)，R(15, 3) (b) 不共線（OM 的斜率為 \\(-\\frac{1}{2}\\)，OP 的斜率為 \\(-\\frac{1}{3}\\)）",
+   "solution": "(a) Q 的坐標\\(=\\underline{(-3, -9)}\\)\nR 的坐標\\(\\begin{array}{l}=(-9+24, 3)\\\\ =\\underline{(15, 3)}\\end{array}\\)\n(b) M 的坐標\\(\\begin{array}{l}=\\left( \\frac{-3+15}{2}, \\frac{-9+3}{2} \\right)\\\\ =(6, -3)\\end{array}\\)\nOM 的斜率\\(\\begin{array}{l}=\\frac{0-(-3)}{0-6}\\\\ =-\\frac{1}{2}\\end{array}\\)\nOP 的斜率\\(\\begin{array}{l}=\\frac{3-0}{-9-0}\\\\ =-\\frac{1}{3}\\end{array}\\)\n∵ OM 的斜率 ≠ OP 的斜率\n∴ O、M 和 P 並不共線。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 15,
+   "source_exam": "香港中學會考 2007 卷一 第13題",
+   "exam_year": 2007,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j14_q15.png",
+   "kind": "open",
+   "stem": "圖中所示為一個三角形，其頂點為 P(1, a)、Q(b, -2) 和 R(2, -2)。已知 PQ = QR 及 PR 的斜率為 -5。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 a 和 b 的值。"
+    },
+    {
+     "label": "(b)(i)",
+     "text": "求 △PQR 的面積。"
+    },
+    {
+     "label": "(b)(ii)",
+     "text": "S 是 PR 上的一點，使 QS ⊥ PR。證明 QS 的長度為 \\(\\frac{65\\sqrt{26}}{26}\\) 單位。"
+    }
+   ],
+   "reference_answer": "(a) a = 3，b = -11 (b)(i) \\(\\frac{65}{2}\\) 平方單位 (b)(ii) 證明見解法",
+   "solution": "(a) ∵ PR 的斜率 = –5\n∴    \\(\\begin{array}{l}\\frac{a-(-2)}{1-2}=-5\\\\ a+2=5\\\\ a=\\underline{3}\\end{array}\\)\n∵    PQ = QR\n∴ \\(\\begin{array}{l}\\sqrt{(1-b)^{2}+[3-(-2)]^{2}}=2-b\\\\ (1-b)^{2}+25=(2-b)^{2}\\\\ 1-2b+b^{2}+25=4-4b+b^{2}\\\\ 2b=-22\\\\ b=\\underline{-11}\\end{array}\\)\n(b) (i) △PQR 的面積\\(\\begin{array}{l}=\\frac{1}{2}\\times [2-(-11)]\\times [3-(-2)]\\text{ 平方單位}\\\\ =\\frac{1}{2}\\times 13\\times 5\\text{ 平方單位}\\\\ =\\underline{\\frac{65}{2}\\text{ 平方單位}}\\end{array}\\)\n(ii) △PQR 的面積\\(=\\frac{1}{2}\\times PR\\times QS\\)\n∵     △PQR的面積\\(=\\frac{65}{2}\\text{ 平方單位}\\)\n∴ \\(\\begin{array}{l}\\frac{1}{2}\\times \\sqrt{(2-1)^{2}+(-2-3)^{2}}\\text{ 單位}\\times QS=\\frac{65}{2}\\text{ 平方單位}\\\\ \\frac{1}{2}\\times \\sqrt{26}\\text{ 單位}\\times QS=\\frac{65}{2}\\text{ 平方單位}\\\\ QS=\\frac{65}{\\sqrt{26}}\\text{ 單位}\\\\ =\\frac{65\\sqrt{26}}{26}\\text{ 單位}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 16,
+   "source_exam": "香港中學會考 2010 卷一 第12題",
+   "exam_year": 2010,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j14_q16.png",
+   "kind": "open",
+   "stem": "在圖中，通過 P 和 Q 的直線垂直於通過 P 和 R 的直線，其中 R 是 x 軸上的一點。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 R 的坐標。"
+    },
+    {
+     "label": "(b)",
+     "text": "求 △PQR 的面積。"
+    },
+    {
+     "label": "(c)",
+     "text": "一條通過 P 的直線與線段 QR 相交於 S，使 △PQS 的面積為 169 平方單位。設 QS : SR = a : 1。求 a 的值。"
+    }
+   ],
+   "reference_answer": "(a) (-10, 0) (b) 507 平方單位 (c) \\(\\frac{1}{2}\\)",
+   "solution": "(a) 設 R 的坐標為 (r, 0)。\n∵ PQ ⊥ PR\n∴ PQ 的斜率 × PR 的斜率 = –1\n\\(\\begin{array}{l}\\frac{26-36}{29-5}\\times \\frac{36-0}{5-r}=-1\\\\ -\\frac{5}{12}\\times \\frac{36}{5-r}=-1\\\\ 15=5-r\\\\ r=-10\\end{array}\\)\n∴ R 的坐標為 (–10, 0)。\n(b) \\(\\begin{array}{l}PQ=\\sqrt{(29-5)^{2}+(26-36)^{2}}\\text{ 單位}\\\\ =26\\text{ 單位}\\end{array}\\)\n\\(\\begin{array}{l}PR=\\sqrt{[5-(-10)]^{2}+(36-0)^{2}}\\text{ 單位}\\\\ =39\\text{ 單位}\\end{array}\\)\n△PQR 的面積\\(\\begin{array}{l}=\\frac{1}{2}\\times PQ\\times PR\\\\ =\\frac{1}{2}\\times 26\\times 39\\text{ 平方單位}\\\\ =\\underline{507\\text{ 平方單位}}\\end{array}\\)\n(c) △PQS 的面積與 △PRS 的面積之比為 a : 1。\n\\(\\begin{array}{l}\\frac{169}{507-169}=\\frac{a}{1}\\\\ 169=338a\\\\ a=\\underline{\\frac{1}{2}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 17,
+   "source_exam": "香港中學文憑 2024 卷一 第12題",
+   "exam_year": 2024,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "把原點記為 O。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "W 和 X 均為正 x 軸上的點，使 W 的 x 坐標大於 X 的 x 坐標。Y 是一點，其坐標為 (a, am)，使 XY 為一條鉛垂線及 WX = XY，其中 a 和 m 均為正常數。設 Z 為一點，使 WXYZ 為一個正方形。試以 m 表示 OZ 的斜率。"
+    },
+    {
+     "label": "(b)",
+     "text": "點 E 和點 F 的坐標分別為 (8, 12) 和 (36, 0)。設 G 和 H 分別為 OE 和 EF 上的點，而 J 和 K 均為 x 軸上的點。若四邊形 GHJK 為一個正方形，求 G 的 x 坐標。"
+    }
+   ],
+   "reference_answer": "(a) \\(\\frac{m}{1+m}\\) (b) 6",
+   "solution": "(a) ∵ XY 是一條鉛垂線。\n∴ X 的坐標 = (a, 0)\n∵ WX = XY\n∴ W 的坐標 = (a + am, 0)\n∵ WXYZ 是一個正方形。\n∴ Z 的坐標 = (a + am, am)\nOZ 的斜率\\(\\begin{array}{l}=\\frac{am-0}{(a+am)-0}\\\\ =\\frac{am}{a(1+m)}\\\\ =\\underline{\\frac{m}{1+m}}\\end{array}\\)\n(b) 設 G 的坐標為 (a, am)。\nOG 的斜率 = OE 的斜率\n\\(\\begin{array}{l}\\frac{am-0}{a-0}=\\frac{12-0}{8-0}\\\\ m=\\frac{3}{2}\\end{array}\\)\n設 H 的坐標為 (h, k)。\n由 (a)，\nOH 的斜率\\(=\\frac{\\frac{3}{2}}{1+\\frac{3}{2}}\\)\n\\(\\begin{array}{l}\\frac{k-0}{h-0}=\\frac{3}{5}\\\\ k=\\frac{3}{5}h\\end{array}\\)\nFH 的斜率 = EF 的斜率\n\\(\\begin{array}{l}\\frac{\\frac{3}{5}h-0}{h-36}=\\frac{12-0}{8-36}\\\\ \\frac{3}{5}h=-\\frac{3}{7}(h-36)\\\\ 7h=-5(h-36)\\\\ 7h=-5h+180\\\\ 12h=180\\\\ h=15\\end{array}\\)\n∴ H 的坐標\\(=\\left( 15,\\frac{3}{5}(15) \\right)=(15,9)\\)\n∴ 正方形 GHJK 的邊長 = 9 單位\nG 的 x 坐標\\(=15-9=\\underline{6}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "very_demanding",
+   "needs_review": []
+  },
+  {
+   "num": 18,
+   "source_exam": "香港中學文憑 2024 卷一 第12題",
+   "exam_year": 2024,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "把原點記為 O。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "P 和 Q 均為正 x 軸上的點，使 P 的 x 坐標大於 Q 的 x 坐標。R 是一點，其坐標為 (r, −kr)，使 QR 為一條鉛垂線及 PQ = QR，其中 k 和 r 均為正常數。設 S 為一點，使 PQRS 為一個正方形。試以 k 表示 OS 的斜率。"
+    },
+    {
+     "label": "(b)",
+     "text": "點 U 和點 V 的坐標分別為 (10, −18) 和 (18, 0)。設 A 和 B 分別為 OU 和 UV 上的點，而 C 和 D 均為 x 軸上的點。若四邊形 ABCD 為一個正方形，求 A 的 x 坐標。"
+    }
+   ],
+   "reference_answer": "(a) \\(-\\frac{k}{1+k}\\) (b) 5",
+   "solution": "(a) ∵ QR 是一條鉛垂線。\n∴ Q 的坐標 = (r, 0)\n∵ PQ = QR\n∴ P 的坐標 = (r + kr, 0)\n∵ PQRS 是一個正方形。\n∴ S 的坐標 = (r + kr, −kr)\nOS 的斜率\\(\\begin{array}{l}=\\frac{-kr-0}{(r+kr)-0}\\\\ =\\frac{-kr}{r(1+k)}\\\\ =\\underline{-\\frac{k}{1+k}}\\end{array}\\)\n(b) 設 A 的坐標為 (r, −kr)。\nOA 的斜率 = OU 的斜率\n\\(\\begin{array}{l}\\frac{-kr-0}{r-0}=\\frac{-18-0}{10-0}\\\\ -k=-\\frac{9}{5}\\\\ k=\\frac{9}{5}\\end{array}\\)\n設 B 的坐標為 (a, b)。\n由 (a)，\nOB 的斜率\\(=-\\frac{\\frac{9}{5}}{1+\\frac{9}{5}}\\)\n\\(\\begin{array}{l}\\frac{b-0}{a-0}=-\\frac{9}{14}\\\\ b=-\\frac{9}{14}a\\end{array}\\)\nBV 的斜率 = UV 的斜率\n\\(\\begin{array}{l}\\frac{-\\frac{9}{14}a-0}{a-18}=\\frac{0-(-18)}{18-10}\\\\ -\\frac{9}{14}a=\\frac{9}{4}(a-18)\\\\ -4a=14(a-18)\\\\ -4a=14a-252\\\\ 252=18a\\\\ a=14\\end{array}\\)\n∴ B 的坐標\\(=\\left( 14,-\\frac{9}{14}(14) \\right)=(14,-9)\\)\n∴ 正方形 ABCD 的邊長 = 9 單位\nA 的 x 坐標\\(=14-9=\\underline{5}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "very_demanding",
+   "needs_review": []
+  },
+  {
+   "num": 19,
+   "source_exam": "香港中學文憑 2019 卷二 第25題",
+   "exam_year": 2019,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "點 P 的坐標為 (8, -7)。P 向上方平移 9 單位至點 Q。Q 繞原點按逆時針方向旋轉 90° 至點 R。求 R 的 x 坐標。",
+   "options": {
+    "A": "-8",
+    "B": "-2",
+    "C": "2",
+    "D": "8"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 20,
+   "source_exam": "香港中學文憑 2019 卷二 第25題",
+   "exam_year": 2019,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "點 X 的坐標為 (3, -9)。X 向左方平移 7 單位至點 Y。Y 繞原點按順時針方向旋轉 90° 至點 Z。求 Z 的 y 坐標。",
+   "options": {
+    "A": "-9",
+    "B": "-4",
+    "C": "4",
+    "D": "9"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 21,
+   "source_exam": "香港中學文憑 2021 卷二 第23題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "點 A 的坐標為 (−2, 8)。A 沿 x 軸反射至點 B。B 繞原點按順時針方向旋轉 90° 至點 C。求 C 的 x 坐標。",
+   "options": {
+    "A": "-8",
+    "B": "-2",
+    "C": "2",
+    "D": "8"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 22,
+   "source_exam": "香港中學文憑 2021 卷二 第23題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "點 D 的坐標為 (−1, −6)。D 沿 y 軸反射至點 E。E 繞原點按逆時針方向旋轉 90° 至點 F。求 F 的 y 坐標。",
+   "options": {
+    "A": "-6",
+    "B": "-1",
+    "C": "1",
+    "D": "6"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 23,
+   "source_exam": "香港中學文憑 樣本試卷 卷二 第26題",
+   "exam_year": null,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "已知 L 為一條通過點 (2, -3) 的鉛垂線。求點 (-5, 1) 沿 L 反射所得的影像的坐標。",
+   "options": {
+    "A": "(-5, -4)",
+    "B": "(-5, 5)",
+    "C": "(1, 1)",
+    "D": "(9, 1)"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 24,
+   "source_exam": "香港中學文憑 2024 卷二 第24題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "點 A 的坐標為 (−2, 7)，而 L 為一條通過點 (1, 8) 的鉛垂線。A 繞原點按順時針方向旋轉 90° 至點 B，然後 B 沿 L 反射至點 C。求 C 的 x 坐標。",
+   "options": {
+    "A": "−5",
+    "B": "0",
+    "C": "4",
+    "D": "9"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 25,
+   "source_exam": "香港中學文憑 2024 卷二 第24題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "點 P 的坐標為 (4, 5)，而 L 為一條通過點 (6, −3) 的水平線。P 繞原點按逆時針方向旋轉 180° 至點 Q，然後 Q 沿 L 反射至點 R。求 R 的 y 坐標。",
+   "options": {
+    "A": "−11",
+    "B": "−10",
+    "C": "−2",
+    "D": "−1"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 26,
+   "source_exam": "香港中學會考 2008 卷二 第32題",
+   "exam_year": 2008,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j14_q26.png",
+   "kind": "mcq",
+   "stem": "在圖中，L1、L2、L3 和 L4 都是直線。若 m1、m2、m3 和 m4 分別為 L1、L2、L3 和 L4 的斜率，下列何者必為正確？",
+   "options": {
+    "A": "\\(m_{1}>m_{2}>m_{3}>m_{4}\\)",
+    "B": "\\(m_{1}>m_{2}>m_{4}>m_{3}\\)",
+    "C": "\\(m_{2}>m_{1}>m_{3}>m_{4}\\)",
+    "D": "\\(m_{2}>m_{1}>m_{4}>m_{3}\\)"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 27,
+   "source_exam": "香港中學會考 2005 卷二 第31題",
+   "exam_year": 2005,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "P(9, -6) 和 Q(-2, -5) 是直角坐標平面上的兩點。若 R 是 x 軸上的一點，使 PR = QR，則 R 的 x 坐標為",
+   "options": {
+    "A": "-4",
+    "B": "0",
+    "C": "1",
+    "D": "4"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 28,
+   "source_exam": "香港中學會考 2008 卷二 第29題",
+   "exam_year": 2008,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "點 A 和點 B 的坐標分別為 (c, -6) 和 (9, d)。若 AB 的中點的坐標為 (1, -4)，則 c =",
+   "options": {
+    "A": "-5",
+    "B": "5",
+    "C": "-7",
+    "D": "7"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 29,
+   "source_exam": "香港中學會考 2005 卷二 第32題",
+   "exam_year": 2005,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j14_q29.png",
+   "kind": "mcq",
+   "stem": "在圖中，PQRS 是一個平行四邊形。R 的坐標為",
+   "options": {
+    "A": "(5, 2)",
+    "B": "(5, 3)",
+    "C": "(6, 2)",
+    "D": "(6, 3)"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 30,
+   "source_exam": "香港中學文憑 2015 卷二 第42題",
+   "exam_year": 2015,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "設原點為 O。點 P 和點 Q 的坐標分別為 (-12, 36) 和 (-45, 0)。△OPQ 的垂心的 y 坐標為",
+   "options": {
+    "A": "11",
+    "B": "12",
+    "C": "15",
+    "D": "18"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 31,
+   "source_exam": "香港中學文憑 2015 卷二 第42題",
+   "exam_year": 2015,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "設 O 為原點。點 A 和點 B 的坐標分別為 (0, -18) 和 (24, -6)。△OAB 的垂心的 x 坐標為",
+   "options": {
+    "A": "2",
+    "B": "3",
+    "C": "12",
+    "D": "18"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 32,
+   "source_exam": "香港中學文憑 2013 卷二 第43題",
+   "exam_year": 2013,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "設 O 為原點。若點 R 和點 S 的坐標分別為 (-24, 0) 和 (-24, -40)，則 △ORS 的外心的 x 坐標為",
+   "options": {
+    "A": "-24",
+    "B": "-20",
+    "C": "-12",
+    "D": "-6"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 33,
+   "source_exam": "香港中學文憑 2013 卷二 第43題",
+   "exam_year": 2013,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "設 O 為原點。若點 A 和點 B 的坐標分別為 (32, 40) 和 (52, 24)，則 △OAB 的外心的 y 坐標為",
+   "options": {
+    "A": "12",
+    "B": "26",
+    "C": "32",
+    "D": "40"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 34,
+   "source_exam": "香港中學會考 2009 卷二 第52題",
+   "exam_year": 2009,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某三角形的兩個頂點的坐標為 (-12, 8) 和 (8, -2)。若該三角形的外心的坐標為 (-4, a)，則 a =",
+   "options": {
+    "A": "-7",
+    "B": "-1",
+    "C": "0",
+    "D": "3"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 35,
+   "source_exam": "香港中學文憑 2021 卷二 第41題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "設 O 為原點。A 的坐標為 (12, −12)。若 △OAB 的垂心的坐標為 (10, −2)，則 B 的 x 坐標是",
+   "options": {
+    "A": "-15",
+    "B": "-3",
+    "C": "3",
+    "D": "15"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 36,
+   "source_exam": "香港中學文憑 2021 卷二 第41題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "設 O 為原點。C 的坐標為 (−4, −4)。若 △OCD 的垂心的坐標為 (20, −10)，則 D 的 y 坐標是",
+   "options": {
+    "A": "-8",
+    "B": "-2",
+    "C": "2",
+    "D": "8"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 37,
+   "source_exam": "香港中學文憑 2022 卷二 第41題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "設 O 為原點。點 P 和點 Q 的坐標分別為 (0, p) 和 (q, 0)，其中 p 和 q 均為正數。若 △OPQ 的外心位於方程 6x + 20y = 23p 的圖像上，則 p : q =",
+   "options": {
+    "A": "1 : 4",
+    "B": "4 : 1",
+    "C": "3 : 13",
+    "D": "13 : 3"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 38,
+   "source_exam": "香港中學文憑 2022 卷二 第41題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "設 O 為原點。點 R 和點 S 的坐標分別為 (r, 0) 和 (0, s)，其中 r 和 s 均為正數。若 △ORS 的外心位於方程 8x + 14y = 31s 的圖像上，則 r : s =",
+   "options": {
+    "A": "1 : 6",
+    "B": "6 : 1",
+    "C": "7 : 27",
+    "D": "27 : 7"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  }
+ ]
+}

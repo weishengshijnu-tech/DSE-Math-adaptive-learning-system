@@ -62,11 +62,11 @@ KNOWLEDGE_GRAPH = [
     },
     {
         "code": "G-03",
-        "name": "三角比與三角恆等式",
-        "name_en": "Trigonometric Ratios & Identities",
+        "name": "三角恆等式、三角函數與三維三角",
+        "name_en": "Trigonometric Identities, Functions & 3D Trigonometry",
         "module": "Shape & Space",
         "parent_codes": ["G-01"],
-        "core_points": ["sin/cos/tan", "畢氏定理應用", "仰角與俯角"],
+        "core_points": ["三角恆等式", "三角函數圖像與方程", "立體圖形中的三維三角", "正弦與餘弦公式的高階應用"],
         "dse_weight": "8%-10%",
     },
     {
@@ -125,30 +125,30 @@ KNOWLEDGE_GRAPH = [
     },
     {
         "code": "M-01",
-        "name": "立體圖形的體積與表面面積",
-        "name_en": "Mensuration",
+        "name": "進階求積法（四面體與複合圖形）",
+        "name_en": "Advanced Mensuration",
         "module": "Shape & Space",
         "parent_codes": ["G-03"],
-        "core_points": ["柱體與錐體", "球體", "組合立體", "弧長與扇形面積"],
+        "core_points": ["正四面體與稜錐", "組合立體", "與圓、坐標結合的求積", "弧長與扇形面積"],
         "dse_weight": "6%-8%",
     },
     # ── 2026-11 擴展：覆蓋 DSE 必修部分其餘課題（dse_weight = 2012–2024 卷二出題佔比）──
     {
         "code": "A-05",
-        "name": "數與近似",
-        "name_en": "Numbers & Approximation",
+        "name": "二進制與十六進制",
+        "name_en": "Number Bases",
         "module": "Number & Algebra",
         "parent_codes": [],
-        "core_points": ["有效數字與近似值", "誤差估算", "進制與位值"],
+        "core_points": ["二進制與十進制互換", "十六進制", "進制運算與位值"],
         "dse_weight": "約5%",
     },
     {
         "code": "A-06",
-        "name": "一次方程與不等式",
-        "name_en": "Linear Equations & Inequalities",
+        "name": "一元一次不等式與複合不等式",
+        "name_en": "Linear & Compound Inequalities",
         "module": "Number & Algebra",
         "parent_codes": [],
-        "core_points": ["一元一次方程", "一元一次不等式", "聯立二元一次方程", "主項變換"],
+        "core_points": ["一元一次不等式", "複合不等式（「或」「及」）", "整數解與不等式性質"],
         "dse_weight": "約5%",
     },
     {
@@ -162,11 +162,11 @@ KNOWLEDGE_GRAPH = [
     },
     {
         "code": "A-08",
-        "name": "百分法、率與比及變分",
-        "name_en": "Percentages, Rates, Ratios & Variations",
+        "name": "變分",
+        "name_en": "Variations",
         "module": "Number & Algebra",
         "parent_codes": [],
-        "core_points": ["百分法", "率與比", "正變與反變", "利息與折舊"],
+        "core_points": ["正變與反變", "聯合變分與部分變分", "變量百分變化"],
         "dse_weight": "約6%",
     },
     {
@@ -180,11 +180,11 @@ KNOWLEDGE_GRAPH = [
     },
     {
         "code": "G-05",
-        "name": "三角形與多邊形",
-        "name_en": "Triangles & Polygons",
+        "name": "三角形的心與坐標應用",
+        "name_en": "Triangle Centres & Coordinate Applications",
         "module": "Shape & Space",
         "parent_codes": [],
-        "core_points": ["全等與相似三角形", "多邊形內角和與外角和", "內心、外心、垂心與形心"],
+        "core_points": ["內心、外心、垂心與形心", "三角形與坐標結合", "高階幾何綜合"],
         "dse_weight": "約9%",
     },
     {
@@ -215,6 +215,43 @@ KNOWLEDGE_GRAPH = [
         "dse_weight": "約2%",
     },
 ]
+
+# 既有 23 個主題均屬高中（中四至中六）
+for _t in KNOWLEDGE_GRAPH:
+    _t["stage"] = "senior"
+
+# ── 初中（中一至中三）16 個 HKDSE 類型題目課題（J-01…J-16） ─────────────────────
+# note = 課題級標記（來自題冊：2023 新增 / 已參照 HKDSE 20xx 試卷更新題目）
+_JUNIOR_TOPICS = [
+    ("J-01", "近似值與數值估算", "Approximation & Estimation", "Number & Algebra", "已參照 HKDSE 2025 試卷更新題目"),
+    ("J-02", "量度的誤差", "Errors in Measurement", "Number & Algebra", "已參照 HKDSE 2023 試卷更新題目"),
+    ("J-03", "多項式、恆等式及因式分解", "Polynomials, Identities & Factorization", "Number & Algebra", "已參照 HKDSE 2025 試卷更新題目"),
+    ("J-04", "代數分式與公式", "Algebraic Fractions & Formulae", "Number & Algebra", "已參照 HKDSE 2025 試卷更新題目"),
+    ("J-05", "率及比", "Rates & Ratios", "Number & Algebra", "已參照 HKDSE 2025 試卷更新題目"),
+    ("J-06", "二元一次方程", "Linear Equations in Two Unknowns", "Number & Algebra", "已參照 HKDSE 2025 試卷更新題目"),
+    ("J-07", "整數指數律", "Laws of Integral Indices", "Number & Algebra", "已參照 HKDSE 2025 試卷更新題目"),
+    ("J-08", "百分法", "Percentages", "Number & Algebra", "此課題於 2023 年新增；已參照 HKDSE 2025 試卷更新題目"),
+    ("J-09", "平面幾何（中一級）", "Plane Geometry (S1)", "Shape & Space", "已參照 HKDSE 2024 試卷更新題目"),
+    ("J-10", "平面幾何（中二級）", "Plane Geometry (S2)", "Shape & Space", "已參照 HKDSE 2025 試卷更新題目"),
+    ("J-11", "平面幾何（中三級）", "Plane Geometry (S3)", "Shape & Space", "已參照 HKDSE 2025 試卷更新題目"),
+    ("J-12", "求積法（平面圖形）", "Mensuration (Plane Figures)", "Shape & Space", "已參照 HKDSE 2025 試卷更新題目"),
+    ("J-13", "求積法（立體圖形）", "Mensuration (Solids)", "Shape & Space", "已參照 HKDSE 2025 試卷更新題目"),
+    ("J-14", "坐標幾何", "Coordinate Geometry", "Shape & Space", "已參照 HKDSE 2025 試卷更新題目"),
+    ("J-15", "三角學", "Trigonometry", "Shape & Space", "此課題於 2023 年新增；已參照 HKDSE 2025 試卷更新題目"),
+    ("J-16", "統計學與簡易概率", "Statistics & Simple Probability", "Data Handling", "已參照 HKDSE 2025 試卷更新題目"),
+]
+for _code, _name, _en, _module, _note in _JUNIOR_TOPICS:
+    KNOWLEDGE_GRAPH.append({
+        "code": _code,
+        "name": _name,
+        "name_en": _en,
+        "module": _module,
+        "parent_codes": [],
+        "core_points": [],  # 導入題冊「重點」後可補
+        "dse_weight": "",
+        "stage": "junior",
+        "note": _note,
+    })
 
 # ── lookup index ────────────────────────────────────────────────────────
 _CODE_INDEX = {t["code"]: t for t in KNOWLEDGE_GRAPH}

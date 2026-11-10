@@ -1,0 +1,1907 @@
+{
+ "topic": "J-07",
+ "title": "課題 7\t整數指數律",
+ "source_files": [
+  "Junior_DSE_07c-2025.docx",
+  "Junior_DSE_Sol_07c-2025.docx"
+ ],
+ "key_points": [
+  "整數指數律",
+  "1.\t零指數和負整數指數 若 a ≠ 0，則 (a)\t[[FORMULA?]] (b)\t[[FORMULA?]] (其中 n 為正整數) 2.\t整數指數律 若 a，b ≠ 0，且 m 和 n 都是整數，則 (a)\t\\(a^{m}\\times a^{n}=a^{m+n}\\) (b)\t\\(a^{m}\\div a^{n}=\\frac{a^{m}}{a^{n}}=a^{m-n}\\) (c)\t\\((a^{m})^{n}=a^{m\\times n}\\) (d)\t[[FORMULA?]] (e)\t[[FORMULA?]]\n不同進制的記數法",
+  "1.\t十進制記數法 數碼：0, 1, 2, 3, 4, 5, 6, 7, 8, 9 例：\t312710 數字 3 1 2 7 位值 103 102 101 100 | 2.\t二進制記數法 數碼：0, 1 例：\t10012 數字 1 0 0 1 位值 23 22 21 20\n數字 | 3 | 1 | 2 | 7\n位值 | 103 | 102 | 101 | 100\n數字 | 1 | 0 | 0 | 1\n位值 | 23 | 22 | 21 | 20\n3.\t二進數與十進數之間的互換 (a)\t把一個二進數轉換成十進數 步驟 1\t把二進數寫成展開式。 步驟 2\t計算展開式的值，所得的結果便是所求的十進數。 (b)\t把一個十進數轉換成二進數 步驟 1\t把十進數連續地除以 2，直至商數小於 2。 步驟 2\t把最後的商數和所得的餘數由下至上列寫出來，得出的便是所求的二進數。"
+ ],
+ "questions": [
+  {
+   "num": 1,
+   "section": "open",
+   "lines": [
+    "1.\t化簡 \\(\\frac{a^{9}}{a^{5}b^{-2}}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2012 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2012 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2012 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2012,
+   "paper": "一"
+  },
+  {
+   "num": 2,
+   "section": "open",
+   "lines": [
+    "2.\t化簡 \\(\\frac{c^{6}d^{-5}}{c^{-2}}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2012 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2012 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2012 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2012,
+   "paper": "一"
+  },
+  {
+   "num": 3,
+   "section": "open",
+   "lines": [
+    "3.\t化簡 \\(\\frac{x^{-4}y^{-3}}{y^{2}}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2012 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2012 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2012 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2012,
+   "paper": "一"
+  },
+  {
+   "num": 4,
+   "section": "open",
+   "lines": [
+    "4.\t化簡 \\(\\frac{p^{-11}q^{15}}{q^{7}}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2012 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2012 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2012 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2012,
+   "paper": "一"
+  },
+  {
+   "num": 5,
+   "section": "open",
+   "lines": [
+    "5.\t化簡 \\(\\frac{r^{-2}s^{8}}{r^{5}s^{7}}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2012 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2012 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2012 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2012,
+   "paper": "一"
+  },
+  {
+   "num": 6,
+   "section": "open",
+   "lines": [
+    "6.\t化簡 \\(\\frac{u^{-4}v^{6}}{u^{3}v^{-7}}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2012 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2012 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2012,
+   "paper": "一"
+  },
+  {
+   "num": 7,
+   "section": "open",
+   "lines": [
+    "7.\t化簡 \\((a^{4}b)(a^{-3}b^{5})^{2}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2021 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "一"
+  },
+  {
+   "num": 8,
+   "section": "open",
+   "lines": [
+    "8.\t化簡 \\((cd^{-7})(c^{5}d^{-2})^{-6}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2021 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "一"
+  },
+  {
+   "num": 9,
+   "section": "open",
+   "lines": [
+    "9.\t化簡 \\(\\frac{(x^{3}y^{5})^{2}}{x^{9}}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2014 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "一"
+  },
+  {
+   "num": 10,
+   "section": "open",
+   "lines": [
+    "10.\t化簡 \\(\\frac{(a^{4}b^{-7})^{3}}{b^{8}}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2015 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2014 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "一"
+  },
+  {
+   "num": 11,
+   "section": "open",
+   "lines": [
+    "11.\t化簡 \\(\\frac{u^{13}}{(u^{5}v^{-4})^{7}}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2015 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "一"
+  },
+  {
+   "num": 12,
+   "section": "open",
+   "lines": [
+    "12.\t化簡 \\(\\frac{(c^{8}d^{-4})^{6}}{d^{-9}}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2020 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "一"
+  },
+  {
+   "num": 13,
+   "section": "open",
+   "lines": [
+    "13.\t化簡 \\(\\frac{p^{17}q^{16}}{(p^{3}q^{2})^{5}}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2013 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2016 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2013 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "一"
+  },
+  {
+   "num": 14,
+   "section": "open",
+   "lines": [
+    "14.\t化簡 \\(\\frac{(mn)^{4}}{m^{-8}n^{9}}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2016 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷一 第2題"
+   ],
+   "source": "香港中學文憑 2016 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2016,
+   "paper": "一"
+  },
+  {
+   "num": 15,
+   "section": "open",
+   "lines": [
+    "15.\t化簡 \\(\\frac{a^{13}b}{(a^{2}b^{-3})^{5}}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷一 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2025 卷一 第1題",
+    "新題目"
+   ],
+   "source": "香港中學文憑 2018 卷一 第2題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "一"
+  },
+  {
+   "num": 16,
+   "section": "open",
+   "lines": [
+    "16.\t化簡 \\(\\frac{(c^{3}d^{-6})^{4}}{c^{2}d}\\) ，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2025 卷一 第1題",
+    "新題目"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2025 卷一 第1題",
+    "新題目"
+   ],
+   "source": "香港中學文憑 2025 卷一 第1題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "一"
+  },
+  {
+   "num": 17,
+   "section": "open",
+   "lines": [
+    "17.\t化簡 \\(\\frac{(m^{7}n^{-2})^{2}}{m^{3}n^{4}}\\) ，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "新題目"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷一 第1題"
+   ],
+   "source": null,
+   "is_new": true,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 18,
+   "section": "open",
+   "lines": [
+    "18.\t化簡 \\(\\frac{(c^{2}d^{-4})^{5}}{c^{-3}d^{7}}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2022 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "一"
+  },
+  {
+   "num": 19,
+   "section": "open",
+   "lines": [
+    "19.\t化簡 \\(\\frac{(u^{-3}v^{5})^{6}}{u^{8}v^{-9}}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷一 第2題"
+   ],
+   "source": "香港中學文憑 2022 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "一"
+  },
+  {
+   "num": 20,
+   "section": "open",
+   "lines": [
+    "20.\t化簡 \\(\\frac{x^{2}y^{-4}}{(x^{2}y^{9})^{-2}}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷一 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷一 第2題"
+   ],
+   "source": "香港中學文憑 2023 卷一 第2題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "一"
+  },
+  {
+   "num": 21,
+   "section": "open",
+   "lines": [
+    "21.\t化簡 \\(\\frac{r^{-3}s}{(r^{9}s^{3})^{-8}}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷一 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2010 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2023 卷一 第2題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "一"
+  },
+  {
+   "num": 22,
+   "section": "open",
+   "lines": [
+    "22.\t化簡 \\(p^{5}\\left( \\frac{p^{4}}{q} \\right)^{7}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學會考 2010 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2010 卷一 第1題"
+   ],
+   "source": "香港中學會考 2010 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2010,
+   "paper": "一"
+  },
+  {
+   "num": 23,
+   "section": "open",
+   "lines": [
+    "23.\t化簡 \\(r^{9}\\left( \\frac{r^{6}}{s^{-8}} \\right)^{3}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學會考 2010 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2017 卷一 第2題"
+   ],
+   "source": "香港中學會考 2010 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2010,
+   "paper": "一"
+  },
+  {
+   "num": 24,
+   "section": "open",
+   "lines": [
+    "24.\t化簡 \\(\\frac{(c^{7}d^{2})^{9}}{(d^{5})^{8}}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2017 卷一 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2017 卷一 第2題"
+   ],
+   "source": "香港中學文憑 2017 卷一 第2題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "一"
+  },
+  {
+   "num": 25,
+   "section": "open",
+   "lines": [
+    "25.\t化簡 \\(\\frac{(m^{3}n^{-5})^{4}}{(m^{-6})^{2}}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2017 卷一 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2017 卷一 第2題"
+   ],
+   "source": "香港中學文憑 2017 卷一 第2題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "一"
+  },
+  {
+   "num": 26,
+   "section": "open",
+   "lines": [
+    "26.\t化簡 \\(\\frac{(x^{4}y)^{-2}}{(-xy^{-5})^{-3}}\\)，並以正指數表示答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2017 卷一 第2題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2017 卷一 第2題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "一"
+  },
+  {
+   "num": 27,
+   "section": "mcq",
+   "lines": [
+    "27.\t\\((3x)^{4}\\cdot x^{2}=\\)",
+    "\tA.\t\\(3x^{6}\\)。\t\t\t\t\t\t\tB.\t\\(12x^{2}\\)。",
+    "\tC.\t\\(9x^{8}\\)。\t\t\t\t\t\t\tD.\t\\(81x^{6}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 樣本試卷 卷二 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 練習卷 卷二 第1題"
+   ],
+   "source": "香港中學文憑 樣本試卷 卷二 第1題",
+   "is_new": false,
+   "exam_year": null,
+   "paper": "二"
+  },
+  {
+   "num": 28,
+   "section": "mcq",
+   "lines": [
+    "28.\t\\((5m^{2}+6m^{2})m^{7}=\\)",
+    "\tA.\t\\(11m^{9}\\)。\t\t\t\t\t\t\tB.\t\\(11m^{11}\\)。",
+    "\tC.\t\\(30m^{9}\\)。\t\t\t\t\t\t\tD.\t\\(30m^{28}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 練習卷 卷二 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2015 卷二 第2題"
+   ],
+   "source": "香港中學文憑 練習卷 卷二 第1題",
+   "is_new": false,
+   "exam_year": null,
+   "paper": "二"
+  },
+  {
+   "num": 29,
+   "section": "mcq",
+   "lines": [
+    "29.\t\\(\\frac{(9n^{7})^{3}}{3n^{4}}=\\)",
+    "\tA.\t\\(9n^{6}\\)。\t\t\t\t\t\t\tB.\t\\(243n^{6}\\)。",
+    "\tC.\t\\(9n^{17}\\)。\t\t\t\t\t\t\tD.\t\\(243n^{17}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷二 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2015 卷二 第2題"
+   ],
+   "source": "香港中學文憑 2015 卷二 第2題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "二"
+  },
+  {
+   "num": 30,
+   "section": "mcq",
+   "lines": [
+    "30.\t\\(\\frac{(2p^{4})^{5}}{2p^{5}}=\\)",
+    "\tA.\t\\(16p^{4}\\)。\t\t\t\t\t\t\tB.\t\\(16p^{15}\\)。",
+    "\tC.\t\\(32p^{20}\\)。\t\t\t\t\t\t\tD.\t\\(32p^{25}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷二 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷二 第1題"
+   ],
+   "source": "香港中學文憑 2015 卷二 第2題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "二"
+  },
+  {
+   "num": 31,
+   "section": "mcq",
+   "lines": [
+    "31.\t\\((6a^{7})^{-2}=\\)",
+    "\tA.\t\\(\\frac{1}{36a^{5}}\\)。\t\t\t\t\t\t\tB.\t\\(\\frac{1}{36a^{14}}\\)。",
+    "\tC.\t\\(\\frac{1}{12x^{49}}\\)。\t\t\t\t\t\t\tD.\t\\(\\frac{1}{12x^{128}}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2014 卷二 第1題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷二 第1題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2014 卷二 第1題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "二"
+  },
+  {
+   "num": 32,
+   "section": "mcq",
+   "lines": [
+    "32.\t\\((5x^{3})^{-3}=\\)",
+    "\tA.\t\\(\\frac{1}{15}\\)。\t\t\t\t\t\t\tB.\t\\(\\frac{1}{15x^{6}}\\)。",
+    "\tC.\t\\(\\frac{1}{125x^{9}}\\)。\t\t\t\t\t\t\tD.\t\\(\\frac{1}{125x^{27}}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷二 第1題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 33,
+   "section": "mcq",
+   "lines": [
+    "33.\t\\(\\frac{(8q^{9})^{-2}}{8q^{7}}=\\)",
+    "\tA.\t\\(8q^{11}\\)。\t\t\t\t\t\t\tB.\t\\(8q^{126}\\)。",
+    "\tC.\t\\(\\frac{1}{512q^{11}}\\)。\t\t\t\t\t\tD.\t\\(\\frac{1}{512q^{25}}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2020卷二 第1題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷二 第1題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2020 卷二 第1題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "二"
+  },
+  {
+   "num": 34,
+   "section": "mcq",
+   "lines": [
+    "34.\t\\(\\frac{5y^{7}}{(2y^{-4})^{-3}}=\\)",
+    "\tA.\t\\(40y^{19}\\)。\t\t\t\t\t\t\tB.\t\\(\\frac{5y^{19}}{8}\\)。",
+    "\tC.\t\\(\\frac{40}{y^{5}}\\)。\t\t\t\t\t\t\tD.\t\\(\\frac{5}{8y^{5}}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷二 第2題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 35,
+   "section": "mcq",
+   "lines": [
+    "35.\t\\(\\frac{(3\\alpha )^{2}}{(2\\alpha ^{-1})^{-3}}=\\)",
+    "\tA.\t\\(\\frac{9\\alpha ^{5}}{8}\\)。\t\t\t\t\t\t\tB.\t\\(\\frac{9}{8\\alpha }\\)。",
+    "\tC.\t\\(72\\alpha ^{5}\\)。\t\t\t\t\t\t\tD.\t\\(\\frac{72}{\\alpha }\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2024 卷二 第2題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷二 第2題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2024 卷二 第2題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "二"
+  },
+  {
+   "num": 36,
+   "section": "mcq",
+   "lines": [
+    "36.\t\\(\\frac{(8\\beta ^{-2})^{-1}}{(2\\beta )^{4}}=\\)",
+    "\tA.\t\\(\\frac{\\beta ^{6}}{2}\\)。\t\t\t\t\t\t\tB.\t\\(\\frac{\\beta ^{6}}{144}\\)。",
+    "\tC.\t\\(\\frac{1}{2\\beta ^{2}}\\)。\t\t\t\t\t\t\tD.\t\\(\\frac{1}{144\\beta ^{2}}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2025 卷二 第1題"
+   ],
+   "notes_leading": [],
+   "notes_trailing": [
+    "新題目"
+   ],
+   "source": "香港中學文憑 2025 卷二 第1題",
+   "is_new": false,
+   "exam_year": 2025,
+   "paper": "二"
+  },
+  {
+   "num": 37,
+   "section": "mcq",
+   "lines": [
+    "37.\t\\(\\frac{(7y)^{9}}{(49y^{5})^{-3}}=\\)",
+    "\tA.\t\\(7^{3}y^{6}\\)。\t\t\t\t\t\t\tB.\t\\(7^{8}y^{6}\\)。",
+    "\tC.\t\\(7^{15}y^{24}\\)。\t\t\t\t\t\t\tD.\t\\(7^{54}y^{24}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "新題目"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2025 卷二 第1題",
+    "新題目"
+   ],
+   "source": null,
+   "is_new": true,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 38,
+   "section": "mcq",
+   "lines": [
+    "38.\t\\(\\frac{(125x^{2})^{2}}{(5x^{-4})^{3}}=\\)",
+    "\tA.\t\\(5^{2}x^{8}\\)。\t\t\t\t\t\t\tB.\t\\(5^{3}x^{8}\\)。",
+    "\tC.\t\\(5^{3}x^{16}\\)。\t\t\t\t\t\t\tD.\t\\(5^{9}x^{16}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2025 卷二 第1題",
+    "新題目"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013卷二 第1題"
+   ],
+   "source": "香港中學文憑 2025 卷二 第1題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "二"
+  },
+  {
+   "num": 39,
+   "section": "mcq",
+   "lines": [
+    "39.\t\\((81\\text{?}9^{n-1})^{4}=\\)",
+    "\tA.\t\\(3^{8n+8}\\)。\t\t\t\t\t\t\tB.\t\\(3^{8n+12}\\)。",
+    "\tC.\t\\(3^{16n+16}\\)。\t\t\t\t\t\t\tD.\t\\(3^{16n+24}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2013卷二 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013卷二 第1題"
+   ],
+   "source": "香港中學文憑 2013卷二 第1題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "二"
+  },
+  {
+   "num": 40,
+   "section": "mcq",
+   "lines": [
+    "40.\t\\((8\\text{?}4^{n+3})^{5}=\\)",
+    "\tA.\t\\(2^{10n+42}\\)。\t\t\t\t\t\t\tB.\t\\(2^{10n+45}\\)。",
+    "\tC.\t\\(2^{13n+42}\\)。\t\t\t\t\t\t\tD.\t\\(2^{13n+48}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2013卷二 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018卷二 第1題"
+   ],
+   "source": "香港中學文憑 2013卷二 第1題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "二"
+  },
+  {
+   "num": 41,
+   "section": "mcq",
+   "lines": [
+    "41.\t\\(\\frac{9^{3n-1}}{27^{2n+1}}=\\)",
+    "\tA.\t\\(3\\)。\t\t\t\t\t\t\t\tB.\t\\(\\frac{1}{3^{n-2}}\\)。",
+    "\tC.\t\\(\\frac{1}{243}\\)。\t\t\t\t\t\t\tD.\t\\(3^{n-2}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2018卷二 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018卷二 第1題"
+   ],
+   "source": "香港中學文憑 2018卷二 第1題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "二"
+  },
+  {
+   "num": 42,
+   "section": "mcq",
+   "lines": [
+    "42.\t\\(\\frac{125^{n+1}}{5^{3n+2}}=\\)",
+    "\tA.\t1。\t\t\t\t\t\t\t\tB.\t5。",
+    "\tC.\t\\(5^{2n+1}\\)。\t\t\t\t\t\t\tD.\t\\(5^{-2n-1}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2018卷二 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018卷二 第1題"
+   ],
+   "source": "香港中學文憑 2018卷二 第1題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "二"
+  },
+  {
+   "num": 43,
+   "section": "mcq",
+   "lines": [
+    "43.\t\\(\\frac{128^{4n+3}}{16^{7n+5}}=\\)",
+    "\tA.\t1。\t\t\t\t\t\t\t\tB.\t2。",
+    "\tC.\t\\(2^{3n+2}\\)。\t\t\t\t\t\t\tD.\t\\(2^{-3n-2}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2018卷二 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022卷二 第2題"
+   ],
+   "source": "香港中學文憑 2018卷二 第1題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "二"
+  },
+  {
+   "num": 44,
+   "section": "mcq",
+   "lines": [
+    "44.\t\\(\\frac{16^{4n+6}}{(8^{n+2})^{3}}=\\)",
+    "\tA.\t\\(2^{n}\\)。\t\t\t\t\t\t\tB.\t\\(2^{7n+6}\\)。",
+    "\tC.\t\\(2^{9n+8}\\)。\t\t\t\t\t\t\tD.\t\\(2^{12n+15}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022卷二 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022卷二 第2題"
+   ],
+   "source": "香港中學文憑 2022卷二 第2題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二"
+  },
+  {
+   "num": 45,
+   "section": "mcq",
+   "lines": [
+    "45.\t\\(\\frac{625^{4n+5}}{(125^{n+1})^{4}}=\\)",
+    "\tA.\t5。\t\t\t\t\t\t\t\tB.\t\\(5^{4n+8}\\)。",
+    "\tC.\t\\(5^{6n+10}\\)。\t\t\t\t\t\t\tD.\t\\(5^{15n+18}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022卷二 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021卷二 第1題"
+   ],
+   "source": "香港中學文憑 2022卷二 第2題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二"
+  },
+  {
+   "num": 46,
+   "section": "mcq",
+   "lines": [
+    "46.\t\\(\\frac{(3^{n})(9^{4n})}{27^{n}}=\\)",
+    "\tA.\t\\(3^{3n}\\)。\t\t\t\t\t\t\tB.\t\\(9^{3n}\\)。",
+    "\tC.\t\\(9^{-2n}\\)。\t\t\t\t\t\t\tD.\t\\(9^{-4n}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021卷二 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021卷二 第1題"
+   ],
+   "source": "香港中學文憑 2021卷二 第1題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二"
+  },
+  {
+   "num": 47,
+   "section": "mcq",
+   "lines": [
+    "47.\t\\(\\frac{(5^{4n})(125^{2n})}{25^{9n}}=\\)",
+    "\tA.\t\\(25^{3n}\\)。\t\t\t\t\t\t\tB.\t\\(25^{6n}\\)。",
+    "\tC.\t\\(25^{-4n}\\)。\t\t\t\t\t\t\tD.\t\\(25^{-8n}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021卷二 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷二 第3題"
+   ],
+   "source": "香港中學文憑 2021卷二 第1題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二"
+  },
+  {
+   "num": 48,
+   "section": "mcq",
+   "lines": [
+    "48.\t\\(9^{n+3}2^{2n+6}=\\)",
+    "\tA.\t\\(6^{2n+6}\\)。\t\t\t\t\t\t\tB.\t\\(6^{4n+12}\\)。",
+    "\tC.\t\\(12^{2n+6}\\)。\t\t\t\t\t\t\tD.\t\\(12^{3n+9}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷二 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷二 第3題"
+   ],
+   "source": "香港中學文憑 2023 卷二 第3題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "二"
+  },
+  {
+   "num": 49,
+   "section": "mcq",
+   "lines": [
+    "49.\t\\(5^{2n-8}49^{n-4}=\\)",
+    "\tA.\t\\(35^{2n-8}\\)。\t\t\t\t\t\t\tB.\t\\(35^{4n-16}\\)。",
+    "\tC.\t\\(245^{2n-8}\\)。\t\t\t\t\t\tD.\t\\(245^{3n-12}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷二 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2016卷二 第1題"
+   ],
+   "source": "香港中學文憑 2023 卷二 第3題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "二"
+  },
+  {
+   "num": 50,
+   "section": "mcq",
+   "lines": [
+    "50.\t\\(9^{100}\\text{?}7^{200}=\\)",
+    "\tA.\t\\(21^{200}\\)。\t\t\t\t\t\t\tB.\t\\(21^{300}\\)。",
+    "\tC.\t\\(63^{200}\\)。\t\t\t\t\t\t\tD.\t\\(63^{300}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2016卷二 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2016卷二 第1題"
+   ],
+   "source": "香港中學文憑 2016卷二 第1題",
+   "is_new": false,
+   "exam_year": 2016,
+   "paper": "二"
+  },
+  {
+   "num": 51,
+   "section": "mcq",
+   "lines": [
+    "51.\t\\(16^{111}\\text{?}13^{444}=\\)",
+    "\tA.\t\\(26^{444}\\)。\t\t\t\t\t\t\tB.\t\\(26^{555}\\)。",
+    "\tC.\t\\(208^{444}\\)。\t\t\t\t\t\t\tD.\t\\(208^{555}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2016卷二 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2017卷二 第2題"
+   ],
+   "source": "香港中學文憑 2016卷二 第1題",
+   "is_new": false,
+   "exam_year": 2016,
+   "paper": "二"
+  },
+  {
+   "num": 52,
+   "section": "mcq",
+   "lines": [
+    "52.\t\\(\\left( \\frac{1}{25^{333}} \\right)5^{222}=\\)",
+    "\tA.\t1。\t\t\t\t\t\t\t\tB.\t\\(\\frac{1}{5^{111}}\\)。",
+    "\tC.\t\\(\\frac{1}{5^{222}}\\)。\t\t\t\t\t\t\tD.\t\\(\\frac{1}{5^{444}}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2017卷二 第2題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2017卷二 第2題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2017卷二 第2題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "二"
+  },
+  {
+   "num": 53,
+   "section": "mcq",
+   "lines": [
+    "53.\t\\(\\left( \\frac{1}{343^{500}} \\right)49^{300}=\\)",
+    "\tA.\t1。\t\t\t\t\t\t\t\tB.\t\\(\\frac{1}{7^{200}}\\)。",
+    "\tC.\t\\(\\frac{1}{7^{400}}\\)。\t\t\t\t\t\t\tD.\t\\(\\frac{1}{7^{900}}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 樣本試卷 卷二 第33題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 54,
+   "section": "mcq",
+   "lines": [
+    "54. \t\\(11000010000110_{2}=\\)",
+    "\tA.\t\\(2^{13}+2^{12}+134\\)。\t\t\t\t\tB.\t\\(2^{13}+2^{12}+268\\)。",
+    "\tC.\t\\(2^{14}+2^{13}+134\\)。\t\t\t\t\tD.\t\\(2^{14}+2^{13}+268\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 樣本試卷 卷二 第33題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 樣本試卷 卷二 第33題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 樣本試卷 卷二 第33題",
+   "is_new": false,
+   "exam_year": null,
+   "paper": "二"
+  },
+  {
+   "num": 55,
+   "section": "mcq",
+   "lines": [
+    "55.\t\\(10010000101001010_{2}=\\)",
+    "\tA.\t\\(2^{16}+2^{13}+330\\)。\t\t\t\t\tB.\t\\(2^{17}+2^{14}+330\\)。",
+    "\tC.\t\\(2^{16}+2^{13}+660\\)。\t\t\t\t\tD.\t\\(2^{17}+2^{14}+660\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2019卷二 第33題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 56,
+   "section": "mcq",
+   "lines": [
+    "56.\t\\(110100000011100_{2}=\\)",
+    "\tA.\t\\(13\\times 2^{11}+28\\)。\t\t\t\t\t\tB.\t\\(13\\times 2^{11}+56\\)。",
+    "\tC.\t\\(13\\times 2^{12}+28\\)。\t\t\t\t\tD.\t\\(13\\times 2^{12}+56\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2019卷二 第33題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019卷二 第33題"
+   ],
+   "source": "香港中學文憑 2019卷二 第33題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "二"
+  },
+  {
+   "num": 57,
+   "section": "mcq",
+   "lines": [
+    "57.\t\\(1010100000010011_{2}=\\)",
+    "\tA.\t\\(21\\times 2^{11}+19\\)。\t\t\t\t\t\tB.\t\\(21\\times 2^{12}+19\\)。",
+    "\tC.\t\\(21\\times 2^{11}+38\\)。\t\t\t\t\tD.\t\\(21\\times 2^{12}+38\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2019卷二 第33題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023卷二 第31題"
+   ],
+   "source": "香港中學文憑 2019卷二 第33題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "二"
+  },
+  {
+   "num": 58,
+   "section": "mcq",
+   "lines": [
+    "58.\t\\(11010110101101_{2}=\\)",
+    "\tA.\t\\(13\\times 2^{9}+13\\times 2^{4}+13\\)。\t\t\t\tB.\t\\(13\\times 2^{10}+13\\times 2^{5}+13\\)。",
+    "\tC.\t\\(13\\times 2^{12}+13\\times 2^{6}+13\\)。\t\t\t\tD.\t\\(13\\times 2^{13}+13\\times 2^{7}+13\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023卷二 第31題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023卷二 第31題"
+   ],
+   "source": "香港中學文憑 2023卷二 第31題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "二"
+  },
+  {
+   "num": 59,
+   "section": "mcq",
+   "lines": [
+    "59.\t\\(1011010001010101_{2}=\\)",
+    "\tA.\t\\(5\\times 2^{12}+5\\times 2^{9}+5\\times 2^{4}+5\\)。\t\t\tB.\t\\(5\\times 2^{13}+5\\times 2^{10}+5\\times 2^{4}+5\\)。",
+    "\tC.\t\\(5\\times 2^{13}+5\\times 2^{10}+5\\times 2^{5}+5\\)。\t\t\tD.\t\\(5\\times 2^{14}+5\\times 2^{11}+5\\times 2^{5}+5\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023卷二 第31題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2015卷二 第33題"
+   ],
+   "source": "香港中學文憑 2023卷二 第31題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "二"
+  },
+  {
+   "num": 60,
+   "section": "mcq",
+   "lines": [
+    "60. \t\\(10+2^{7}+2^{8}+2^{12}=\\)",
+    "\tA.\t1000110000102。\t\t\t\t\tB.\t10001100010102。",
+    "\tC.\t10000110000102。\t\t\t\t\tD.\t100001100010102。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015卷二 第33題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2015卷二 第33題"
+   ],
+   "source": "香港中學文憑 2015卷二 第33題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "二"
+  },
+  {
+   "num": 61,
+   "section": "mcq",
+   "lines": [
+    "61.\t\\(22+2^{8}+2^{13}+2^{14}=\\)",
+    "\tA.\t110000100010112。\t\t\t\tB.\t1100001000010112。",
+    "\tC.\t1100001000101102。\t\t\t\tD.\t11000010000101102。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015卷二 第33題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014卷二 第34題"
+   ],
+   "source": "香港中學文憑 2015卷二 第33題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "二"
+  },
+  {
+   "num": 62,
+   "section": "mcq",
+   "lines": [
+    "62.\t\\(9\\times 2^{11}+2^{9}+9\\times 2^{4}-2^{4}=\\)",
+    "\tA.\t100101010000002。\t\t\t\tB.\t1001001010000002。",
+    "\tC.\t1001010100000002。\t\t\t\tD.\t10010010100000002。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2014卷二 第34題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014卷二 第34題"
+   ],
+   "source": "香港中學文憑 2014卷二 第34題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "二"
+  },
+  {
+   "num": 63,
+   "section": "mcq",
+   "lines": [
+    "63.\t\\(6\\times 2^{12}+2^{7}+17\\times 2^{2}-2^{2}=\\)",
+    "\tA.\t110000011000002。\t\t\t\tB.\t1100000011000002。",
+    "\tC.\t1100000110000002。\t\t\t\tD.\t11000000110000002。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2014卷二 第34題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2014卷二 第34題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "二"
+  }
+ ],
+ "solutions": [
+  {
+   "num": 1,
+   "section": "open",
+   "lines": [
+    "1.\t\\(\\begin{array}{l}\\frac{a^{9}}{a^{5}b^{-2}}=a^{9-5}b^{2}\\\\ =\\underline{a^{4}b^{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 2,
+   "section": "open",
+   "lines": [
+    "2.\t\\(\\begin{array}{l}\\frac{c^{6}d^{-5}}{c^{-2}}=\\frac{c^{6-(-2)}}{d^{5}}\\\\ =\\underline{\\frac{c^{8}}{d^{5}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 3,
+   "section": "open",
+   "lines": [
+    "3.\t\\(\\begin{array}{l}\\frac{x^{-4}y^{-3}}{y^{2}}=\\frac{1}{x^{4}y^{2+3}}\\\\ =\\underline{\\frac{1}{x^{4}y^{5}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 4,
+   "section": "open",
+   "lines": [
+    "4.\t\\(\\begin{array}{l}\\frac{p^{-11}q^{15}}{q^{7}}=\\frac{q^{15-7}}{p^{11}}\\\\ =\\underline{\\frac{q^{8}}{p^{11}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 5,
+   "section": "open",
+   "lines": [
+    "5.\t\\(\\begin{array}{l}\\frac{r^{-2}s^{8}}{r^{5}s^{7}}=\\frac{s^{8-7}}{r^{5-(-2)}}\\\\ =\\underline{\\frac{s}{r^{7}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 6,
+   "section": "open",
+   "lines": [
+    "6.\t\\(\\begin{array}{l}\\frac{u^{-4}v^{6}}{u^{3}v^{-7}}=\\frac{v^{6-(-7)}}{u^{3-(-4)}}\\\\ =\\underline{\\frac{v^{13}}{u^{7}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 7,
+   "section": "open",
+   "lines": [
+    "7.\t\\(\\begin{array}{l}(a^{4}b)(a^{-3}b^{5})^{2}=(a^{4}b)(a^{-3})^{2}(b^{5})^{2}\\\\ =(a^{4}b)(a^{(-3)\\times 2})(b^{5\\times 2})\\\\ =(a^{4}b)(a^{-6})(b^{10})\\\\ =a^{4-6}b^{1+10}\\\\ =a^{-2}b^{11}\\\\ =\\underline{\\frac{b^{11}}{a^{2}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 8,
+   "section": "open",
+   "lines": [
+    "8.\t\\(\\begin{array}{l}(cd^{-7})(c^{5}d^{-2})^{-6}=(cd^{-7})(c^{5})^{-6}(d^{-2})^{-6}\\\\ =(cd^{-7})(c^{5\\times (-6)})(d^{(-2)\\times (-6)})\\\\ =(cd^{-7})(c^{-30})(d^{12})\\\\ =c^{1-30}d^{-7+12}\\\\ =c^{-29}d^{5}\\\\ =\\underline{\\frac{d^{5}}{c^{29}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 9,
+   "section": "open",
+   "lines": [
+    "9.\t\\(\\begin{array}{l}\\frac{(x^{3}y^{5})^{2}}{x^{9}}=\\frac{(x^{3})^{2}(y^{5})^{2}}{x^{9}}\\\\ =\\frac{x^{3\\times 2}y^{5\\times 2}}{x^{9}}\\\\ =\\frac{x^{6}y^{10}}{x^{9}}\\\\ =\\frac{y^{10}}{x^{9-6}}\\\\ =\\underline{\\frac{y^{10}}{x^{3}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 10,
+   "section": "open",
+   "lines": [
+    "10.\t\\(\\begin{array}{l}\\frac{(a^{4}b^{-7})^{3}}{b^{8}}=\\frac{(a^{\\text{4}})^{\\text{3}}(b^{-7})^{3}}{b^{8}}\\\\ =\\frac{a^{4\\times 3}b^{(-7)\\times 3}}{b^{8}}\\\\ =\\frac{a^{12}b^{-21}}{b^{8}}\\\\ =\\frac{a^{12}}{b^{8-(-21)}}\\\\ =\\underline{\\frac{a^{12}}{b^{29}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 11,
+   "section": "open",
+   "lines": [
+    "11.\t\\(\\begin{array}{l}\\frac{u^{13}}{(u^{5}v^{-4})^{7}}=\\frac{u^{13}}{(u^{5})^{7}(v^{-4})^{7}}\\\\ =\\frac{u^{13}}{u^{5\\times 7}v^{(-4)\\times 7}}\\\\ =\\frac{u^{13}}{u^{35}v^{-28}}\\\\ =\\frac{v^{28}}{u^{35-13}}\\\\ =\\underline{\\frac{v^{28}}{u^{\\text{22}}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 12,
+   "section": "open",
+   "lines": [
+    "12.\t\\(\\begin{array}{l}\\frac{(c^{8}d^{-4})^{\\text{6}}}{d^{-9}}=\\frac{(c^{8})^{6}(d^{-4})^{\\text{6}}}{d^{-9}}\\\\ =\\frac{c^{8\\times 6}d^{(-4)\\times 6}}{d^{-9}}\\\\ =\\frac{c^{48}d^{-24}}{d^{-9}}\\\\ =\\frac{c^{48}}{d^{-9-(-24)}}\\\\ =\\underline{\\frac{c^{48}}{d^{15}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 13,
+   "section": "open",
+   "lines": [
+    "13.\t\\(\\begin{array}{l}\\frac{p^{17}q^{16}}{(p^{3}q^{2})^{5}}=\\frac{p^{17}q^{16}}{(p^{3})^{\\text{5}}(q^{2})^{5}}\\\\ =\\frac{p^{17}q^{16}}{p^{3\\times 5}q^{2\\times 5}}\\\\ =\\frac{p^{17}q^{16}}{p^{15}q^{10}}\\\\ =p^{17-15}q^{16-10}\\\\ =\\underline{p^{2}q^{6}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 14,
+   "section": "open",
+   "lines": [
+    "14.\t\\(\\begin{array}{l}\\frac{(mn)^{4}}{m^{-8}n^{9}}=\\frac{m^{4}n^{4}}{m^{-8}n^{9}}\\\\ =\\frac{m^{4-(-8)}}{n^{9-4}}\\\\ =\\underline{\\frac{m^{12}}{n^{5}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 15,
+   "section": "open",
+   "lines": [
+    "15.\t\\(\\begin{array}{l}\\frac{a^{13}b}{(a^{2}b^{-3})^{5}}=\\frac{a^{13}b}{(a^{2})^{5}(b^{-3})^{\\text{5}}}\\\\ =\\frac{a^{13}b}{a^{2\\times 5}b^{(-3)\\times 5}}\\\\ =\\frac{a^{13}b}{a^{10}b^{-15}}\\\\ =a^{13-10}b^{1-(-15)}\\\\ =\\underline{a^{3}b^{16}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 16,
+   "section": "open",
+   "lines": [
+    "16.\t\\(\\begin{array}{l}\\frac{(c^{3}d^{-6})^{4}}{c^{2}d}=\\frac{(c^{3})^{4}(d^{-6})^{4}}{c^{2}d}\\\\ =\\frac{c^{3\\times 4}d^{(-6)\\times 4}}{c^{2}d}\\\\ =\\frac{c^{12}d^{-24}}{c^{2}d}\\\\ =\\frac{c^{12-2}}{d^{1-(-24)}}\\\\ =\\underline{\\frac{c^{10}}{d^{25}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 17,
+   "section": "open",
+   "lines": [
+    "17.\t\\(\\begin{array}{l}\\frac{(m^{7}n^{-2})^{2}}{m^{3}n^{4}}=\\frac{(m^{7})^{2}(n^{-2})^{2}}{m^{3}n^{4}}\\\\ =\\frac{m^{7\\times 2}n^{(-2)\\times 2}}{m^{3}n^{4}}\\\\ =\\frac{m^{14}n^{-4}}{m^{3}n^{4}}\\\\ =\\frac{m^{14-3}}{n^{4-(-4)}}\\\\ =\\underline{\\frac{m^{11}}{n^{8}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 18,
+   "section": "open",
+   "lines": [
+    "18.\t\\(\\begin{array}{l}\\frac{(c^{2}d^{-4})^{5}}{c^{-3}d^{7}}=\\frac{(c^{2})^{5}(d^{-4})^{5}}{c^{-3}d^{7}}\\\\ =\\frac{c^{2\\times 5}d^{(-4)\\times 5}}{c^{-3}d^{7}}\\\\ =\\frac{c^{10}d^{-20}}{c^{-3}d^{7}}\\\\ =\\frac{c^{10-(-3)}}{d^{7-(-20)}}\\\\ =\\underline{\\frac{c^{13}}{d^{27}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 19,
+   "section": "open",
+   "lines": [
+    "19.\t\\(\\begin{array}{l}\\frac{(u^{-3}v^{5})^{6}}{u^{8}v^{-9}}=\\frac{(u^{-3})^{6}(v^{5})^{6}}{u^{8}v^{-9}}\\\\ =\\frac{u^{(-3)\\times 6}v^{5\\times 6}}{u^{8}v^{-9}}\\\\ =\\frac{u^{-18}v^{30}}{u^{8}v^{-9}}\\\\ =\\frac{v^{30-(-9)}}{u^{8-(-18)}}\\\\ =\\underline{\\frac{v^{39}}{u^{26}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 20,
+   "section": "open",
+   "lines": [
+    "20.\t\\(\\begin{array}{l}\\frac{x^{2}y^{-4}}{(x^{2}y^{9})^{-2}}=\\frac{x^{2}y^{-4}}{(x^{2})^{-2}(y^{9})^{-2}}\\\\ =\\frac{x^{2}y^{-4}}{x^{2\\times (-2)}y^{9\\times (-2)}}\\\\ =\\frac{x^{2}y^{-4}}{x^{-4}y^{-18}}\\\\ =x^{2-(-4)}y^{-4-(-18)}\\\\ =\\underline{x^{6}y^{14}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 21,
+   "section": "open",
+   "lines": [
+    "21.\t\\(\\begin{array}{l}\\frac{r^{-3}s}{(r^{9}s^{3})^{-8}}=\\frac{r^{-3}s}{(r^{9})^{-8}(s^{3})^{-8}}\\\\ =\\frac{r^{-3}s}{r^{9\\times (-8)}s^{3\\times (-8)}}\\\\ =\\frac{r^{-3}s}{r^{-72}s^{-24}}\\\\ =r^{-3-(-72)}s^{1-(-24)}\\\\ =\\underline{r^{69}s^{25}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 22,
+   "section": "open",
+   "lines": [
+    "22.\t\\(\\begin{array}{l}p^{5}\\left( \\frac{p^{4}}{q} \\right)^{7}=p^{5}\\times \\frac{(p^{\\text{4}})^{7}}{q^{7}}\\\\ =p^{5}\\times \\frac{p^{4\\times 7}}{q^{7}}\\\\ =p^{5}\\times \\frac{p^{28}}{q^{7}}\\\\ =\\frac{p^{5+28}}{q^{7}}\\\\ =\\underline{\\frac{p^{33}}{q^{7}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 23,
+   "section": "open",
+   "lines": [
+    "23.\t\\(\\begin{array}{l}r^{9}\\left( \\frac{r^{6}}{s^{-8}} \\right)^{3}=r^{9}\\times \\frac{(r^{6})^{3}}{(s^{-8})^{3}}\\\\ =r^{9}\\times \\frac{r^{6\\times 3}}{s^{(-8)\\times 3}}\\\\ =r^{9}\\times \\frac{r^{18}}{s^{-24}}\\\\ =r^{9+18}s^{24}\\\\ =\\underline{r^{27}s^{24}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 24,
+   "section": "open",
+   "lines": [
+    "24.\t\\(\\begin{array}{l}\\frac{(c^{7}d^{2})^{9}}{(d^{5})^{8}}=\\frac{(c^{7})^{9}(d^{2})^{9}}{d^{5\\times 8}}\\\\ =\\frac{c^{7\\times 9}d^{2\\times 9}}{d^{40}}\\\\ =\\frac{c^{63}d^{18}}{d^{40}}\\\\ =\\frac{c^{63}}{d^{40-18}}\\\\ =\\underline{\\frac{c^{63}}{d^{22}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 25,
+   "section": "open",
+   "lines": [
+    "25.\t\\(\\begin{array}{l}\\frac{(m^{3}n^{-5})^{4}}{(m^{-6})^{\\text{2}}}=\\frac{(m^{3})^{4}(n^{-5})^{4}}{m^{(-6)\\times 2}}\\\\ =\\frac{m^{3\\times 4}n^{(-5)\\times 4}}{m^{-12}}\\\\ =\\frac{m^{12}n^{-20}}{m^{-12}}\\\\ =\\frac{m^{12-(-12)}}{n^{20}}\\\\ =\\underline{\\frac{m^{24}}{n^{20}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 26,
+   "section": "open",
+   "lines": [
+    "26.\t\\(\\begin{array}{l}\\frac{(x^{4}y)^{-2}}{(-xy^{-5})^{-3}}=\\frac{(x^{4})^{-2}y^{-2}}{-x^{-3}(y^{-5})^{-3}}\\\\ =\\frac{x^{4\\times (-2)}y^{-2}}{-x^{-3}y^{(-5)\\times (-3)}}\\\\ =\\frac{x^{-8}y^{-2}}{-x^{-3}y^{15}}\\\\ =-\\frac{1}{x^{-3-(-8)}y^{15-(-2)}}\\\\ =\\underline{-\\frac{1}{x^{5}y^{17}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 27,
+   "section": "mcq",
+   "lines": [
+    "27.\t D",
+    "\t\\(\\begin{array}{l}(3x)^{4}\\text{?}x^{2}=3^{4}x^{4}\\text{?}x^{2}\\\\ =81x^{4+2}\\\\ =\\underline{81x^{6}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 28,
+   "section": "mcq",
+   "lines": [
+    "28.\t A",
+    "\t\\(\\begin{array}{l}(5m^{2}+6m^{2})m^{7}=(11m^{2})m^{7}\\\\ =11m^{2+7}\\\\ =\\underline{11m^{9}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 29,
+   "section": "mcq",
+   "lines": [
+    "29.\t D",
+    "\t\\(\\begin{array}{l}\\frac{(9n^{7})^{3}}{3n^{4}}=\\frac{9^{3}(n^{7})^{3}}{3n^{4}}\\\\ =\\frac{729n^{7\\times 3}}{3n^{4}}\\\\ =\\frac{243n^{21}}{n^{4}}\\\\ =243n^{21-4}\\\\ =\\underline{243n^{17}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 30,
+   "section": "mcq",
+   "lines": [
+    "30.\t B",
+    "\t\\(\\begin{array}{l}\\frac{(2p^{\\text{4}})^{\\text{5}}}{\\text{2}p^{5}}=\\frac{2^{5}(p^{4})^{5}}{2p^{5}}\\\\ =\\frac{32p^{4\\times 5}}{2p^{5}}\\\\ =\\frac{16p^{20}}{p^{5}}\\\\ =16p^{20-5}\\\\ =\\underline{16p^{15}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 31,
+   "section": "mcq",
+   "lines": [
+    "31.\t B",
+    "\t\\(\\begin{array}{l}(6a^{7})^{-2}=\\frac{\\text{1}}{\\text{(6}a^{7})^{2}}\\\\ =\\frac{1}{6^{2}a^{7\\times 2}}\\\\ =\\underline{\\frac{1}{36a^{14}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 32,
+   "section": "mcq",
+   "lines": [
+    "32.\t C",
+    "\t\\(\\begin{array}{l}(5x^{3})^{-3}=\\frac{1}{(5x^{3})^{3}}\\\\ =\\frac{1}{5^{3}x^{3\\times 3}}\\\\ =\\underline{\\frac{1}{125x^{9}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 33,
+   "section": "mcq",
+   "lines": [
+    "33.\t D",
+    "\t\\(\\begin{array}{l}\\frac{(8q^{9})^{-2}}{8q^{7}}=\\frac{1}{8q^{7}(8q^{9})^{2}}\\\\ =\\frac{1}{8q^{7}\\times 8^{2}q^{9\\times 2}}\\\\ =\\frac{1}{8^{1+2}q^{7+18}}\\\\ =\\underline{\\frac{1}{512q^{25}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 34,
+   "section": "mcq",
+   "lines": [
+    "34.\t C",
+    "\t\\(\\begin{array}{l}\\frac{5y^{7}}{(2y^{-4})^{-3}}=5y^{7}(2y^{-4})^{3}\\\\ =5y^{7}\\times 2^{3}y^{-4\\times 3}\\\\ =5\\times 2^{3}y^{7-12}\\\\ =40y^{-5}\\\\ =\\underline{\\frac{40}{y^{5}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 35,
+   "section": "mcq",
+   "lines": [
+    "35.\t D",
+    "\t\\(\\begin{array}{l}\\frac{(3\\alpha )^{2}}{(2\\alpha ^{-1})^{-3}}=(3\\alpha )^{2}(2\\alpha ^{-1})^{3}\\\\ =3^{2}\\alpha ^{2}\\times 2^{3}\\alpha ^{-1\\times 3}\\\\ =3^{2}\\times 2^{3}\\alpha ^{2-3}\\\\ =72\\alpha ^{-1}\\\\ =\\underline{\\frac{72}{\\alpha }}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 36,
+   "section": "mcq",
+   "lines": [
+    "36.\t D",
+    "\t\\(\\begin{array}{l}\\frac{(8\\beta ^{-2})^{-1}}{(2\\beta )^{4}}=\\frac{1}{(8\\beta ^{-2})(2\\beta )^{4}}\\\\ =\\frac{1}{8\\beta ^{-2}\\times 2^{4}\\beta ^{4}}\\\\ =\\frac{1}{8\\times 2^{4}\\beta ^{-2+4}}\\\\ =\\underline{\\frac{1}{144\\beta ^{2}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 37,
+   "section": "mcq",
+   "lines": [
+    "37.\t C",
+    "\t\\(\\begin{array}{l}\\frac{(7y)^{9}}{(49y^{5})^{-3}}=(7y)^{9}(49y^{5})^{3}\\\\ =7^{9}y^{9}\\times 49^{3}(y^{5})^{3}\\\\ =7^{9}\\times (7^{2})^{3}y^{9}\\times y^{15}\\\\ =7^{9+6}y^{9+15}\\\\ =\\underline{7^{15}y^{24}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 38,
+   "section": "mcq",
+   "lines": [
+    "38.\t C",
+    "\t\\(\\begin{array}{l}\\frac{(125x^{2})^{2}}{(5x^{-4})^{3}}=\\frac{125^{2}(x^{2})^{2}}{5^{3}(x^{-4})^{3}}\\\\ =\\frac{(5^{3})^{2}x^{2\\times 2}}{5^{3}x^{(-4)\\times 3}}\\\\ =\\frac{5^{6}x^{4}}{5^{3}x^{-12}}\\\\ =5^{6-3}x^{4-(-12)}\\\\ =\\underline{5^{3}x^{16}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 39,
+   "section": "mcq",
+   "lines": [
+    "39.\t A",
+    "\t\\(\\begin{array}{l}(81\\text{?}9^{n-1})^{4}=(3^{4}\\text{?}3^{2(n-1)})^{4}\\\\ =(3^{4+2(n-1)})^{4}\\\\ =(3^{2n+2})^{4}\\\\ =3^{4(2n+2)}\\\\ =\\underline{3^{8n+8}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 40,
+   "section": "mcq",
+   "lines": [
+    "40.\t B",
+    "\t\\(\\begin{array}{l}(8\\text{?}4^{n+3})^{5}=(2^{3}\\text{?}2^{2(n+3)})^{5}\\\\ =(2^{3+2(n+3)})^{5}\\\\ =(2^{2n+9})^{5}\\\\ =2^{5(2n+9)}\\\\ =\\underline{2^{10n+45}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 41,
+   "section": "mcq",
+   "lines": [
+    "41.\t C",
+    "\t\\(\\begin{array}{l}\\frac{9^{\\text{3}n-1}}{27^{2n+1}}=\\frac{3^{2(3n-1)}}{3^{3(2n+1)}}\\\\ =\\frac{3^{6n-2}}{3^{6n+3}}\\\\ =\\frac{\\text{1}}{\\text{3}^{\\text{6}n+3-(6n-2)}}\\\\ =\\frac{\\text{1}}{\\text{3}^{\\text{5}}}\\\\ =\\underline{\\frac{\\text{1}}{\\text{243}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 42,
+   "section": "mcq",
+   "lines": [
+    "42.\t B",
+    "\t\\(\\begin{array}{l}\\frac{\\text{125}^{n+1}}{5^{3n+2}}=\\frac{5^{3(n+1)}}{5^{3n+2}}\\\\ =5^{3n+3-(3n+2)}\\\\ =\\underline{5}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 43,
+   "section": "mcq",
+   "lines": [
+    "43.\t B",
+    "\t\\(\\begin{array}{l}\\frac{128^{4n+3}}{16^{7n+5}}=\\frac{2^{7(4n+3)}}{2^{4(7n+5)}}\\\\ =\\frac{2^{28n+21}}{2^{28n+20}}\\\\ =2^{(28n+21)-(28n+20)}\\\\ =\\underline{\\text{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 44,
+   "section": "mcq",
+   "lines": [
+    "44.\t B",
+    "\t\\(\\begin{array}{l}\\frac{16^{4n+6}}{(8^{n+2})^{3}}=\\frac{2^{4(4n+6)}}{8^{3(n+2)}}\\\\ =\\frac{2^{4(4n+6)}}{2^{3\\times 3(n+2)}}\\\\ =\\frac{2^{16n+24}}{2^{9n+18}}\\\\ =2^{(16n+24)-(9n+18)}\\\\ =\\underline{\\text{2}^{7n+6}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 45,
+   "section": "mcq",
+   "lines": [
+    "45.\t B",
+    "\t\\(\\begin{array}{l}\\frac{625^{4n+5}}{(125^{n+1})^{4}}=\\frac{5^{4(4n+5)}}{125^{4(n+1)}}\\\\ =\\frac{5^{4(4n+5)}}{5^{3\\times 4(n+1)}}\\\\ =\\frac{5^{16n+20}}{5^{12n+12}}\\\\ =5^{(16n+20)-(12n+12)}\\\\ =\\underline{5^{4n+8}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 46,
+   "section": "mcq",
+   "lines": [
+    "46.\t B",
+    "\t\\(\\begin{array}{l}\\frac{(3^{n})(9^{4n})}{27^{n}}=\\frac{(3^{n})[(3^{2})^{4n}]}{(3^{3})^{n}}\\\\ =\\frac{(3^{n})(3^{2\\times 4n})}{3^{3\\times n}}\\\\ =\\frac{(3^{n})(3^{8n})}{3^{3n}}\\\\ =3^{n+8n-3n}\\\\ =3^{6n}\\\\ =3^{2\\times 3n}\\\\ =(3^{2})^{3n}\\\\ =\\underline{9^{3n}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 47,
+   "section": "mcq",
+   "lines": [
+    "47.\t C",
+    "\t\\(\\begin{array}{l}\\frac{(5^{4n})(125^{2n})}{25^{9n}}=\\frac{(5^{4n})[(5^{3})^{2n}]}{(5^{2})^{9n}}\\\\ =\\frac{(5^{4n})(5^{3\\times 2n})}{5^{2\\times 9n}}\\\\ =\\frac{(5^{4n})(5^{6n})}{5^{18n}}\\\\ =5^{4n+6n-18n}\\\\ =5^{-8n}\\\\ =5^{2\\times (-4n)}\\\\ =(5^{2})^{-4n}\\\\ =\\underline{25^{-4n}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 48,
+   "section": "mcq",
+   "lines": [
+    "48.\t A",
+    "\t\\(\\begin{array}{l}9^{n+3}2^{2n+6}=(3^{2})^{n+3}2^{2n+6}\\\\ =3^{2(n+3)}2^{2n+6}\\\\ =3^{2n+6}2^{2n+6}\\\\ =(3\\times 2)^{2n+6}\\\\ =\\underline{6^{2n+6}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 49,
+   "section": "mcq",
+   "lines": [
+    "49.\t A",
+    "\t\\(\\begin{array}{l}5^{2n-8}49^{n-4}=5^{2n-8}(7^{2})^{n-4}\\\\ =5^{2n-8}7^{2(n-4)}\\\\ =5^{2n-8}7^{2n-8}\\\\ =(5\\times 7)^{2n-8}\\\\ =\\underline{35^{2n-8}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 50,
+   "section": "mcq",
+   "lines": [
+    "50.\t A",
+    "\t\\(\\begin{array}{l}\\text{9}^{\\text{100}}\\text{?}\\text{7}^{\\text{200}}=\\text{3}^{\\text{2(100)}}\\text{?}\\text{7}^{\\text{200}}\\\\ =3^{200}\\text{?}7^{200}\\\\ =\\underline{21^{200}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 51,
+   "section": "mcq",
+   "lines": [
+    "51.\t A",
+    "\t\\(\\begin{array}{l}16^{111}\\text{?}13^{444}=2^{4(111)}\\text{?}13^{444}\\\\ =2^{444}\\text{?}13^{444}\\\\ =\\underline{26^{444}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 52,
+   "section": "mcq",
+   "lines": [
+    "52.\t D",
+    "\t\\(\\begin{array}{l}\\left( \\frac{\\text{1}}{\\text{25}^{\\text{333}}} \\right)\\text{5}^{\\text{222}}=\\frac{\\text{5}^{\\text{222}}}{\\text{5}^{\\text{2(333)}}}\\\\ =\\frac{\\text{5}^{\\text{222}}}{\\text{5}^{\\text{666}}}\\\\ =\\frac{\\text{1}}{\\text{5}^{666-222}}\\\\ =\\underline{\\frac{1}{5^{444}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 53,
+   "section": "mcq",
+   "lines": [
+    "53.\t D",
+    "\t\\(\\begin{array}{l}\\left( \\frac{1}{343^{500}} \\right)49^{300}=\\frac{7^{2(300)}}{7^{3(500)}}\\\\ =\\frac{7^{600}}{7^{1500}}\\\\ =\\frac{\\text{1}}{\\text{7}^{1500-600}}\\\\ =\\underline{\\frac{1}{7^{900}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 54,
+   "section": "mcq",
+   "lines": [
+    "54.\t A",
+    "\t\\(\\begin{array}{l}11000010000110_{2}\\\\ =1\\times 2^{13}+1\\times 2^{12}+0\\times 2^{11}+0\\times 2^{10}+0\\times 2^{9}+0\\times 2^{8}+1\\times 2^{7}+0\\times 2^{6}+0\\times 2^{5}+0\\times 2^{4}+0\\times 2^{3}+1\\times 2^{2}\\\\ +1\\times 2^{1}+0\\times 2^{0}\\\\ =2^{13}+2^{12}+128+4+2\\\\ =\\underline{2^{13}+2^{12}+134}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 55,
+   "section": "mcq",
+   "lines": [
+    "55.\t A",
+    "\t\\(\\begin{array}{l}10010000101001010_{2}\\\\ =1\\times 2^{16}+0\\times 2^{15}+0\\times 2^{14}+1\\times 2^{13}+0\\times 2^{12}+0\\times 2^{11}+0\\times 2^{10}+0\\times 2^{9}+1\\times 2^{8}+0\\times 2^{7}+1\\times 2^{6}+0\\times 2^{5}\\\\ +0\\times 2^{4}+1\\times 2^{3}+0\\times 2^{2}+1\\times 2^{1}+0\\times 2^{0}\\\\ =2^{16}+2^{13}+256+64+8+2\\\\ =\\underline{2^{16}+2^{13}+330}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 56,
+   "section": "mcq",
+   "lines": [
+    "56.\t A",
+    "\t\\(\\begin{array}{l}110100000011100_{2}\\\\ =1\\times 2^{14}+1\\times 2^{13}+0\\times 2^{12}+1\\times 2^{11}+0\\times 2^{10}+0\\times 2^{9}+0\\times 2^{8}+0\\times 2^{7}+0\\times 2^{6}+0\\times 2^{5}+1\\times 2^{4}+1\\times 2^{3}\\\\ +1\\times 2^{2}+0\\times 2^{1}+0\\times 2^{0}\\\\ =2^{14}+2^{13}+2^{11}+16+8+4\\\\ =(2^{3}+2^{2}+1)\\times 2^{11}+28\\\\ =(8+4+1)\\times 2^{11}+28\\\\ =\\underline{13\\times 2^{11}+28}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 57,
+   "section": "mcq",
+   "lines": [
+    "57.\t A",
+    "\t\\(\\begin{array}{l}1010100000010011_{2}\\\\ =1\\times 2^{15}+0\\times 2^{14}+1\\times 2^{13}+0\\times 2^{12}+1\\times 2^{11}+0\\times 2^{10}+0\\times 2^{9}+0\\times 2^{8}+0\\times 2^{7}+0\\times 2^{6}+0\\times 2^{5}+1\\times 2^{4}\\\\ +0\\times 2^{3}+0\\times 2^{2}+1\\times 2^{1}+1\\times 2^{0}\\\\ =2^{15}+2^{13}+2^{11}+16+2+1\\\\ =(2^{4}+2^{2}+1)\\times 2^{11}+19\\\\ =(16+4+1)\\times 2^{11}+19\\\\ =\\underline{21\\times 2^{11}+19}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 58,
+   "section": "mcq",
+   "lines": [
+    "58.\t B",
+    "\t\\(\\begin{array}{l}11010110101101_{2}\\\\ =1\\times 2^{13}+1\\times 2^{12}+0\\times 2^{11}+1\\times 2^{10}+0\\times 2^{9}+1\\times 2^{8}+1\\times 2^{7}+0\\times 2^{6}+1\\times 2^{5}+0\\times 2^{4}+1\\times 2^{3}+1\\times 2^{2}\\\\ +0\\times 2^{1}+1\\times 2^{0}\\\\ =2^{13}+2^{12}+2^{10}+2^{8}+2^{7}+2^{5}+2^{3}+2^{2}+1\\\\ =(2^{3}+2^{2}+1)\\times 2^{10}+(2^{3}+2^{2}+1)\\times 2^{5}+13\\\\ =\\underline{13\\times 2^{10}+13\\times 2^{5}+13}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 59,
+   "section": "mcq",
+   "lines": [
+    "59.\t B",
+    "\t\\(\\begin{array}{l}1011010001010101_{2}\\\\ =1\\times 2^{15}+0\\times 2^{14}+1\\times 2^{13}+1\\times 2^{12}+0\\times 2^{11}+1\\times 2^{10}+0\\times 2^{9}+0\\times 2^{8}+0\\times 2^{7}+1\\times 2^{6}+0\\times 2^{5}+1\\times 2^{4}\\\\ +0\\times 2^{3}+1\\times 2^{2}+0\\times 2^{1}+1\\times 2^{0}\\\\ =2^{15}+2^{13}+2^{12}+2^{10}+2^{6}+2^{4}+2^{2}+1\\\\ =(2^{2}+1)\\times 2^{13}+(2^{2}+1)\\times 2^{10}+(2^{2}+1)\\times 2^{4}+5\\\\ =\\underline{5\\times 2^{13}+5\\times 2^{10}+5\\times 2^{4}+5}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 60,
+   "section": "mcq",
+   "lines": [
+    "60.\t B",
+    "\t\\(\\begin{array}{l}10+2^{7}+2^{8}+2^{12}\\\\ =(2^{3}+2)+2^{7}+2^{8}+2^{12}\\\\ =1\\times 2^{12}+0\\times 2^{11}+0\\times 2^{10}+0\\times 2^{9}+1\\times 2^{8}+1\\times 2^{7}+0\\times 2^{6}+0\\times 2^{5}+0\\times 2^{4}+1\\times 2^{3}+0\\times 2^{2}+1\\times 2^{1}\\\\ +0\\times 2^{0}\\\\ =\\underline{1000110001010_{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 61,
+   "section": "mcq",
+   "lines": [
+    "61.\t C",
+    "\t\\(\\begin{array}{l}22+2^{8}+2^{13}+2^{14}\\\\ =(2^{4}+2^{2}+2)+2^{8}+2^{13}+2^{14}\\\\ =1\\times 2^{14}+1\\times 2^{13}+0\\times 2^{12}+0\\times 2^{11}+0\\times 2^{10}+0\\times 2^{9}+1\\times 2^{8}+0\\times 2^{7}+0\\times 2^{6}+0\\times 2^{5}+1\\times 2^{4}+0\\times 2^{3}\\\\ +1\\times 2^{2}+1\\times 2^{1}+0\\times 2^{0}\\\\ =\\underline{110000100010110_{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 62,
+   "section": "mcq",
+   "lines": [
+    "62.\t C",
+    "\t\\(\\begin{array}{l}9\\times 2^{11}+2^{9}+9\\times 2^{4}-2^{4}\\\\ =(2^{3}+1)\\times 2^{11}+2^{9}+8\\times 2^{4}\\\\ =2^{14}+2^{11}+2^{9}+2^{3}\\times 2^{4}\\\\ =2^{14}+2^{11}+2^{9}+2^{7}\\\\ =1\\times 2^{14}+0\\times 2^{13}+0\\times 2^{12}+1\\times 2^{11}+0\\times 2^{10}+1\\times 2^{9}+0\\times 2^{8}+1\\times 2^{7}+0\\times 2^{6}+0\\times 2^{5}+0\\times 2^{4}+0\\times 2^{3}\\\\ +0\\times 2^{2}+0\\times 2^{1}+0\\times 2^{0}\\\\ =\\underline{100101010000000_{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 63,
+   "section": "mcq",
+   "lines": [
+    "63.\t C",
+    "\t\\(\\begin{array}{l}6\\times 2^{12}+2^{7}+17\\times 2^{2}-2^{2}\\\\ =(2^{2}+2)\\times 2^{12}+2^{7}+16\\times 2^{2}\\\\ =2^{14}+2^{13}+2^{7}+2^{4}\\times 2^{2}\\\\ =2^{14}+2^{13}+2^{7}+2^{6}\\\\ =1\\times 2^{14}+1\\times 2^{13}+0\\times 2^{12}+0\\times 2^{11}+0\\times 2^{10}+0\\times 2^{9}+0\\times 2^{8}+1\\times 2^{7}+1\\times 2^{6}+0\\times 2^{5}+0\\times 2^{4}+0\\times 2^{3}\\\\ +0\\times 2^{2}+0\\times 2^{1}+0\\times 2^{0}\\\\ =\\underline{110000011000000_{2}}\\end{array}\\)"
+   ],
+   "images": []
+  }
+ ],
+ "warnings": [
+  "embeddings/oleObject1.bin: parse error: unknown record tag 131 at 36",
+  "embeddings/oleObject2.bin: parse error: unknown record tag 131 at 36",
+  "embeddings/oleObject6.bin: parse error: unknown record tag 130 at 36",
+  "embeddings/oleObject94.bin: unmapped private char U+E98F typeface 11",
+  "embeddings/oleObject99.bin: unmapped private char U+E98F typeface 11",
+  "embeddings/oleObject144.bin: unmapped private char U+E98F typeface 11",
+  "embeddings/oleObject149.bin: unmapped private char U+E98F typeface 11",
+  "embeddings/oleObject27.bin: unmapped private char U+E98F typeface 11",
+  "embeddings/oleObject27.bin: unmapped private char U+E98F typeface 11",
+  "embeddings/oleObject39.bin: unmapped private char U+E98F typeface 11",
+  "embeddings/oleObject39.bin: unmapped private char U+E98F typeface 11",
+  "embeddings/oleObject40.bin: unmapped private char U+E98F typeface 11",
+  "embeddings/oleObject40.bin: unmapped private char U+E98F typeface 11",
+  "embeddings/oleObject50.bin: unmapped private char U+E98F typeface 11",
+  "embeddings/oleObject50.bin: unmapped private char U+E98F typeface 11",
+  "embeddings/oleObject50.bin: unmapped private char U+E98F typeface 11",
+  "embeddings/oleObject51.bin: unmapped private char U+E98F typeface 11",
+  "embeddings/oleObject51.bin: unmapped private char U+E98F typeface 11",
+  "embeddings/oleObject51.bin: unmapped private char U+E98F typeface 11"
+ ],
+ "formula_count": 258
+}

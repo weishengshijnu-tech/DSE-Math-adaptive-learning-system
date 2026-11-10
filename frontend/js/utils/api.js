@@ -29,7 +29,13 @@ const API = {
     _authHeaders() {
         const h = { 'Content-Type': 'application/json' };
         const t = this.getToken();
-        if (t) h['Authorization'] = 'Bearer ' + t;
+        if (t) {
+            // X-Auth-Token is what the deployed environment actually honours: the hosting
+            // reverse proxy replaces Authorization with its own JWT. Authorization is kept
+            // so direct/local runs and any non-proxied setup keep working.
+            h['X-Auth-Token'] = t;
+            h['Authorization'] = 'Bearer ' + t;
+        }
         return h;
     },
 

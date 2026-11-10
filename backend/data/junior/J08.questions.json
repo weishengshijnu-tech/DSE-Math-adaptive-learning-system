@@ -1,0 +1,1111 @@
+{
+ "topic": "J-08",
+ "questions": [
+  {
+   "num": 1,
+   "source_exam": "香港中學文憑 2020 卷一 第5題",
+   "exam_year": 2020,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "在某健身中心中，女會員的人數較男會員的人數少 20%。男會員的人數與女會員的人數之差為 150。求該健身中心中男會員的人數。",
+   "parts": [],
+   "reference_answer": "750",
+   "solution": "設男會員的人數為 n，\n則女會員的人數為 n × (1 − 20%)，即 0.8n。\n∴ \\(\\begin{array}{l}n-0.8n=150\\\\ 0.2n=150\\\\ n=150\\div 0.2\\\\ =750\\end{array}\\)\n∴ 男會員的人數是 750。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 2,
+   "source_exam": "香港中學文憑 2020 卷一 第5題",
+   "exam_year": 2020,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "在某幼稚園中，男孩的人數較女孩的人數多 40%。男孩的人數與女孩的人數之差為 30。求該幼稚園中男孩的人數。",
+   "parts": [],
+   "reference_answer": "105",
+   "solution": "設女孩的人數為 n，\n則男孩的人數為 n × (1 + 40%)，即 1.4n。\n∴ \\(\\begin{array}{l}1.4n-n=30\\\\ 0.4n=30\\\\ n=30\\div 0.4\\\\ =75\\end{array}\\)\n男孩的人數\n\\(\\begin{array}{l}=1.4(75)\\\\ =\\underline{105}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 3,
+   "source_exam": "香港中學文憑 2016 卷一 第5題",
+   "exam_year": 2016,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某派對有 240 名賓客且男賓客人數較女賓客人數多 50%。求男賓客人數與女賓客人數之差。",
+   "parts": [],
+   "reference_answer": "48",
+   "solution": "設女賓客人數為 n，\n則男賓客人數為 n × (1 + 50%)，即 1.5n。\n∴ \\(\\begin{array}{l}1.5n+n=240\\\\ 2.5n=240\\\\ n=240\\div 2.5\\\\ =96\\end{array}\\)\n男賓客人數與女賓客人數之差\n\\(\\begin{array}{l}=1.5(96)-96\\\\ =144-96\\\\ =\\underline{48}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 4,
+   "source_exam": "香港中學文憑 2016 卷一 第5題",
+   "exam_year": 2016,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某學校有 560 名學生且男生人數較女生人數少 25%。求男生人數與女生人數之差。",
+   "parts": [],
+   "reference_answer": "80",
+   "solution": "設女生人數為 n，\n則男生人數為 n × (1 − 25%)，即 0.75n。\n∴ \\(\\begin{array}{l}0.75n+n=560\\\\ 1.75n=560\\\\ n=560\\div 1.75\\\\ =320\\end{array}\\)\n男生人數與女生人數之差\n\\(\\begin{array}{l}=320-0.75(320)\\\\ =320-240\\\\ =\\underline{80}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 5,
+   "source_exam": "香港中學文憑 2012 卷一 第4題",
+   "exam_year": 2012,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "一個蘋果的售價較一個橙高 40%，而一個橙的售價較一個啤梨低 40%。已知一個橙的售價為 \\$4.5。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求一個蘋果的售價。"
+    },
+    {
+     "label": "(b)",
+     "text": "哪種水果最貴？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) \\$6.3 (b) 啤梨最貴",
+   "solution": "(a) 一個蘋果的售價\\(\\begin{array}{l}=\\$4.5\\times (1+40\\%)\\\\ =\\$4.5\\times 1.4\\\\ =\\underline{\\$6.3}\\end{array}\\)\n(b) 設一個啤梨的售價為 \\$x。\n\\(\\begin{array}{l}x\\times (1-40\\%)=4.5\\\\ x=4.5\\div (1-40\\%)\\\\ =4.5\\div 0.6\\\\ =7.5\\end{array}\\)\n∴ 一個啤梨的售價是 \\$7.5。\n∴ 啤梨最貴。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 6,
+   "source_exam": "香港中學文憑 2012 卷一 第4題",
+   "exam_year": 2012,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "志文的月薪較嘉希低 15%，而嘉希的月薪較心美高 15%。已知嘉希的月薪為 \\$39 100。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求志文的月薪。"
+    },
+    {
+     "label": "(b)",
+     "text": "誰的月薪最低？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) \\$33235 (b) 志文的月薪最低",
+   "solution": "(a) 志文的月薪\\(\\begin{array}{l}=\\$39100\\times (1-15\\%)\\\\ =\\$39100\\times 0.85\\\\ =\\underline{\\$33235}\\end{array}\\)\n(b) 設心美的月薪為 \\$x。\n\\(\\begin{array}{l}x\\times (1+15\\%)=39100\\\\ x=39100\\div (1+15\\%)\\\\ =39100\\div 1.15\\\\ =34000\\end{array}\\)\n∴ 心美的月薪是 \\$34 000。\n∴ 志文的月薪最低。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 7,
+   "source_exam": "香港中學文憑 2019 卷一 第5題",
+   "exam_year": 2019,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某手錶以其標價七折售出。該手錶的售價為 \\$3290。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該手錶的標價。"
+    },
+    {
+     "label": "(b)",
+     "text": "售出該手錶後，盈利百分率為 25%。求該手錶的成本。"
+    }
+   ],
+   "reference_answer": "(a) \\$4700 (b) \\$2632",
+   "solution": "(a) 設該手錶的標價為 \\$x。\n\\(\\begin{array}{l}x\\times 70\\%=3290\\\\ x=3290\\div 0.7\\\\ =4700\\end{array}\\)\n∴ 該手錶的標價是 \\$4700。\n(b) 設該手錶的成本為 \\$c。\n\\(\\begin{array}{l}c\\times (1+25\\%)=3290\\\\ c=3290\\div (1+25\\%)\\\\ =3290\\div 1.25\\\\ =2632\\end{array}\\)\n∴ 該手錶的成本是 \\$2632。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 8,
+   "source_exam": "香港中學文憑 2019 卷一 第5題",
+   "exam_year": 2019,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某背包以其標價八折售出。該背包的售價為 \\$1800。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該背包的標價。"
+    },
+    {
+     "label": "(b)",
+     "text": "售出該背包後，虧蝕百分率為 10%。求該背包的成本。"
+    }
+   ],
+   "reference_answer": "(a) \\$2250 (b) \\$2000",
+   "solution": "(a) 設該背包的標價為 \\$x。\n\\(\\begin{array}{l}x\\times 80\\%=1800\\\\ x=1800\\div 0.8\\\\ =2250\\end{array}\\)\n∴ 該背包的標價是 \\$2250。\n(b) 設該背包的成本為 \\$c。\n\\(\\begin{array}{l}c\\times (1-10\\%)=1800\\\\ c=1800\\div (1-10\\%)\\\\ =1800\\div 0.9\\\\ =2000\\end{array}\\)\n∴ 該背包的成本是 \\$2000。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 9,
+   "source_exam": "香港中學文憑 2014 卷一 第6題",
+   "exam_year": 2014,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某耳機的標價為 \\$650。該耳機現以其標價八折售出。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該耳機的售價。"
+    },
+    {
+     "label": "(b)",
+     "text": "若盈利百分率為 30%，求該耳機的成本。"
+    }
+   ],
+   "reference_answer": "(a) \\$520 (b) \\$400",
+   "solution": "(a) 售價\\(\\begin{array}{l}=\\$650\\times 80\\%\\\\ =\\$650\\times 0.8\\\\ =\\underline{\\$520}\\end{array}\\)\n(b) 設該耳機的成本為 \\$c。\n\\(\\begin{array}{l}c\\times (1+30\\%)=520\\\\ c=520\\div (1+30\\%)\\\\ =520\\div 1.3\\\\ =400\\end{array}\\)\n∴ 該耳機的成本是 \\$400。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 10,
+   "source_exam": "香港中學文憑 2014 卷一 第6題",
+   "exam_year": 2014,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某計算機的標價為 \\$220。該計算機現以其標價九折售出。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該計算機的售價。"
+    },
+    {
+     "label": "(b)",
+     "text": "若虧蝕百分率為 40%，求該計算機的成本。"
+    }
+   ],
+   "reference_answer": "(a) \\$198 (b) \\$330",
+   "solution": "(a) 售價\\(\\begin{array}{l}=\\$220\\times 90\\%\\\\ =\\$220\\times 0.9\\\\ =\\underline{\\$198}\\end{array}\\)\n(b) 設該計算機的成本為 \\$c。\n\\(\\begin{array}{l}c\\times (1-40\\%)=198\\\\ c=198\\div (1-40\\%)\\\\ =198\\div 0.6\\\\ =330\\end{array}\\)\n∴ 該計算機的成本是 \\$330。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 11,
+   "source_exam": "香港中學文憑 2015 卷一 第6題",
+   "exam_year": 2015,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某筆盒的成本為 \\$46。現售出該筆盒且盈利百分率為 50%。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該筆盒的售價。"
+    },
+    {
+     "label": "(b)",
+     "text": "若該筆盒以其標價六折售出，求該筆盒的標價。"
+    }
+   ],
+   "reference_answer": "(a) \\$69 (b) \\$115",
+   "solution": "(a) 售價\\(\\begin{array}{l}=\\$46\\times (1+50\\%)\\\\ =\\$46\\times 1.5\\\\ =\\underline{\\$69}\\end{array}\\)\n(b) 設該筆盒的標價為 \\$c。\n\\(\\begin{array}{l}c\\times 60\\%=69\\\\ c=69\\div 0.6\\\\ =115\\end{array}\\)\n∴ 該筆盒的標價是 \\$115。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 12,
+   "source_exam": "香港中學文憑 2015 卷一 第6題",
+   "exam_year": 2015,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某項鍊的成本為 \\$320。現售出該項鍊且虧蝕百分率為 15%。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該項鍊的售價。"
+    },
+    {
+     "label": "(b)",
+     "text": "若該項鍊以其標價八折售出，求該項鍊的標價。"
+    }
+   ],
+   "reference_answer": "(a) \\$272 (b) \\$340",
+   "solution": "(a) 售價\\(\\begin{array}{l}=\\$320\\times (1-15\\%)\\\\ =\\$320\\times 0.85\\\\ =\\underline{\\$272}\\end{array}\\)\n(b) 設該項鍊的標價為 \\$c。\n\\(\\begin{array}{l}c\\times 80\\%=272\\\\ c=272\\div 0.8\\\\ =340\\end{array}\\)\n∴ 該項鍊的標價是 \\$340。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 13,
+   "source_exam": "香港中學文憑 2015 卷一 第6題",
+   "exam_year": 2015,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某風筒的成本為 \\$325。若以其標價七五折售出該風筒，則盈利百分率為 20%。求該風筒的標價。",
+   "parts": [],
+   "reference_answer": "\\$520",
+   "solution": "售價\\(\\begin{array}{l}=\\$325\\times (1+20\\%)\\\\ =\\$325\\times 1.2\\\\ =\\$390\\end{array}\\)\n設該風筒的標價為 \\$c。\n\\(\\begin{array}{l}c\\times 75\\%=390\\\\ c=390\\div 0.75\\\\ =520\\end{array}\\)\n∴ 該風筒的標價是 \\$520。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 14,
+   "source_exam": "香港中學文憑 2015 卷一 第6題",
+   "exam_year": 2015,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某小提琴的成本為 \\$880。若以其標價八八折售出該小提琴，則盈利百分率為 15%。求該小提琴的標價。",
+   "parts": [],
+   "reference_answer": "\\$1150",
+   "solution": "售價\\(\\begin{array}{l}=\\$880\\times (1+15\\%)\\\\ =\\$880\\times 1.15\\\\ =\\$1012\\end{array}\\)\n設該小提琴的標價為 \\$c。\n\\(\\begin{array}{l}c\\times 88\\%=1012\\\\ c=1012\\div 0.88\\\\ =1150\\end{array}\\)\n∴ 該小提琴的標價是 \\$1150。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 15,
+   "source_exam": "香港中學文憑 2018 卷一 第7題",
+   "exam_year": 2018,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某玩具的標價較其成本高 40%。該玩具以其標價八折售出並獲利 \\$15。求該玩具的標價。",
+   "parts": [],
+   "reference_answer": "\\$175",
+   "solution": "設該玩具的成本為 \\$c。\n標價\\(\\begin{array}{l}=\\$c\\times (1+40\\%)\\\\ =\\$c\\times 1.4\\\\ =\\$1.4c\\end{array}\\)\n售價 = \\$(c + 15)\n\\(\\begin{array}{l}1.4c\\times 80\\%=c+15\\\\ 1.4c\\times 0.8=c+15\\\\ 1.12c=c+15\\\\ 0.12c=15\\\\ c=125\\end{array}\\)\n∴ 該玩具的標價\\(\\begin{array}{l}=\\$1.4\\times 125\\\\ =\\underline{\\$175}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 16,
+   "source_exam": "香港中學文憑 2018 卷一 第7題",
+   "exam_year": 2018,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某衣櫃的標價較其成本高 36%。該衣櫃以其標價四五折售出並虧蝕 \\$776。求該衣櫃的標價。",
+   "parts": [],
+   "reference_answer": "\\$2720",
+   "solution": "設該衣櫃的成本為 \\$c。\n標價\\(\\begin{array}{l}=\\$c\\times (1+36\\%)\\\\ =\\$c\\times 1.36\\\\ =\\$1.36c\\end{array}\\)\n售價 = \\$(c − 776)\n\\(\\begin{array}{l}1.36c\\times 45\\%=c-776\\\\ 1.36c\\times 0.45=c-776\\\\ 0.612c=c-776\\\\ 776=0.388c\\\\ c=2000\\end{array}\\)\n∴ 該衣櫃的標價\\(\\begin{array}{l}=\\$1.36\\times 2000\\\\ =\\underline{\\$2720}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 17,
+   "source_exam": "香港中學文憑 2024 卷一 第6題",
+   "exam_year": 2024,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某文具套裝的標價較其成本高 20%。該文具套裝以其標價九折售出並獲利 \\$12。求該文具套裝的標價。",
+   "parts": [],
+   "reference_answer": "\\$180",
+   "solution": "設該文具套裝的成本為 \\$c。\n標價\\(\\begin{array}{l}=\\$c\\times (1+20\\%)\\\\ =\\$c\\times 1.2\\\\ =\\$1.2c\\end{array}\\)\n售價 = \\$(c + 12)\n\\(\\begin{array}{l}1.2c\\times 90\\%=c+12\\\\ 1.2c\\times 0.9=c+12\\\\ 1.08c=c+12\\\\ 0.08c=12\\\\ c=150\\end{array}\\)\n∴ 該文具套裝的標價\\(\\begin{array}{l}=\\$1.2\\times 150\\\\ =\\underline{\\$180}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 18,
+   "source_exam": "香港中學文憑 2024 卷一 第6題",
+   "exam_year": 2024,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某背包的標價較其成本高 60%。該背包以其標價五五折售出並虧蝕 \\$33。求該背包的標價。",
+   "parts": [],
+   "reference_answer": "\\$440",
+   "solution": "設該背包的成本為 \\$c。\n標價\\(\\begin{array}{l}=\\$c\\times (1+60\\%)\\\\ =\\$c\\times 1.6\\\\ =\\$1.6c\\end{array}\\)\n售價 = \\$(c − 33)\n\\(\\begin{array}{l}1.6c\\times 55\\%=c-33\\\\ 1.6c\\times 0.55=c-33\\\\ 0.88c=c-33\\\\ 33=0.12c\\\\ c=275\\end{array}\\)\n∴ 該背包的標價\\(\\begin{array}{l}=\\$1.6\\times 275\\\\ =\\underline{\\$440}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 19,
+   "source_exam": "香港中學文憑 2021 卷一 第6題",
+   "exam_year": 2021,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某椅子的標價較其成本高 \\$90。該椅子以其標價八折售出。售出該椅子後，盈利百分率為 25%。求該椅子的標價。",
+   "parts": [],
+   "reference_answer": "\\$250",
+   "solution": "設該椅子的標價為 \\$x。\n成本 = \\$(x − 90)\n售價\\(\\begin{array}{l}=\\$x\\times 80\\%\\\\ =\\$x\\times 0.8\\\\ =\\$0.8x\\end{array}\\)\n\\(\\begin{array}{l}0.8x=(x-90)\\times (1+25\\%)\\\\ 0.8x=(x-90)\\times 1.25\\\\ 0.8x=1.25x-112.5\\\\ 112.5=0.45x\\\\ x=250\\end{array}\\)\n∴ 該椅子的標價是 \\$250。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 20,
+   "source_exam": "香港中學文憑 2021 卷一 第6題",
+   "exam_year": 2021,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某打印機的標價較其成本高 \\$170。該打印機以其標價七五折售出。售出該打印機後，虧蝕百分率為 15%。求該打印機的標價。",
+   "parts": [],
+   "reference_answer": "\\$1445",
+   "solution": "設該打印機的標價為 \\$x。\n成本 = \\$(x − 170)\n售價\\(\\begin{array}{l}=\\$x\\times 75\\%\\\\ =\\$x\\times 0.75\\\\ =\\$0.75x\\end{array}\\)\n\\(\\begin{array}{l}0.75x=(x-170)\\times (1-15\\%)\\\\ 0.75x=(x-170)\\times 0.85\\\\ 0.75x=0.85x-144.5\\\\ 144.5=0.1x\\\\ x=1445\\end{array}\\)\n∴ 該打印機的標價是 \\$1445。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 21,
+   "source_exam": "香港中學文憑 2022 卷一 第5題",
+   "exam_year": 2022,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某電腦以其標價八折售出。售出該電腦後，盈利為 \\$400 且盈利百分率為 25%。求該電腦的標價。",
+   "parts": [],
+   "reference_answer": "\\$2500",
+   "solution": "設該電腦的成本為 \\$c。\n\\(\\begin{array}{l}c\\times 25\\%=400\\\\ 0.25c=400\\\\ c=1600\\end{array}\\)\n∴ 該電腦的成本是 \\$1600。\n售價\\(\\begin{array}{l}=\\$(1600+400)\\\\ =\\$2000\\end{array}\\)\n設該電腦的標價為 \\$x。\n\\(\\begin{array}{l}x\\times 80\\%=2000\\\\ x=2000\\div 0.8\\\\ =2500\\end{array}\\)\n∴ 該電腦的標價是 \\$2500。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 22,
+   "source_exam": "香港中學文憑 2022 卷一 第5題",
+   "exam_year": 2022,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某書以其標價七五折售出。售出該書後，虧蝕為 \\$5.4 且虧蝕百分率為 18%。求該書的標價。",
+   "parts": [],
+   "reference_answer": "\\$32.8",
+   "solution": "設該書的成本為 \\$c。\n\\(\\begin{array}{l}c\\times 18\\%=5.4\\\\ 0.18c=5.4\\\\ c=30\\end{array}\\)\n∴ 該書的成本是 \\$30。\n售價\\(\\begin{array}{l}=\\$(30-5.4)\\\\ =\\$24.6\\end{array}\\)\n設該書的標價為 \\$x。\n\\(\\begin{array}{l}x\\times 75\\%=24.6\\\\ x=24.6\\div 0.75\\\\ =32.8\\end{array}\\)\n∴ 該書的標價是 \\$32.8。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 23,
+   "source_exam": "香港中學文憑 2025 卷一 第7題",
+   "exam_year": 2025,
+   "paper": "一",
+   "is_new": true,
+   "figure": null,
+   "kind": "open",
+   "stem": "某原子筆的售價為 \\$18。該原子筆以其標價九折售出。該原子筆的標價較其成本高 25%。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該原子筆的標價。"
+    },
+    {
+     "label": "(b)",
+     "text": "求該原子筆的成本。"
+    },
+    {
+     "label": "(c)",
+     "text": "判斷售出該原子筆後會錄得盈利還是虧蝕。試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) \\$20 (b) \\$16 (c) 盈利",
+   "solution": "(a) 設該原子筆的標價為 \\$m。\n\\(\\begin{array}{l}m\\times 90\\%=18\\\\ 0.9m=18\\\\ m=20\\end{array}\\)\n∴ 該原子筆的標價是 \\$20。\n(b) 設該原子筆的成本為 \\$c。\n\\(\\begin{array}{l}c\\times (1+25\\%)=20\\\\ 1.25c=20\\\\ c=16\\end{array}\\)\n∴ 該原子筆的成本是 \\$16。\n(c) ∵ 該原子筆的售價 > 該原子筆的成本\n∴ 售出該原子筆後會錄得盈利。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 24,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": true,
+   "figure": null,
+   "kind": "open",
+   "stem": "某智能電話的售價為 \\$3240。該智能電話以其標價四五折售出。該智能電話的標價較其成本高 60%。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該智能電話的標價。"
+    },
+    {
+     "label": "(b)",
+     "text": "求該智能電話的成本。"
+    },
+    {
+     "label": "(c)",
+     "text": "判斷售出該智能電話後會錄得盈利還是虧蝕。試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) \\$7200 (b) \\$4500 (c) 虧蝕",
+   "solution": "(a) 設該智能電話的標價為 \\$m。\n\\(\\begin{array}{l}m\\times 45\\%=3240\\\\ 0.45m=3240\\\\ m=7200\\end{array}\\)\n∴ 該智能電話的標價是 \\$7200。\n(b) 設該智能電話的成本為 \\$c。\n\\(\\begin{array}{l}c\\times (1+60\\%)=7200\\\\ 1.6c=7200\\\\ c=4500\\end{array}\\)\n∴ 該智能電話的成本是 \\$4500。\n(c) ∵ 該智能電話的售價 < 該智能電話的成本\n∴ 售出該智能電話後會錄得虧蝕。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 25,
+   "source_exam": "香港中學文憑 2014 卷二 第9題",
+   "exam_year": 2014,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某棋藝學會有 798 名會員。若男會員的人數較女會員少 10%，則男會員的人數為",
+   "options": {
+    "A": "378",
+    "B": "380",
+    "C": "418",
+    "D": "420"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 26,
+   "source_exam": "香港中學文憑 2014 卷二 第9題",
+   "exam_year": 2014,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某公司有 1320 名員工。若已婚員工的人數較未婚員工多 20%，則未婚員工的人數為",
+   "options": {
+    "A": "220",
+    "B": "600",
+    "C": "720",
+    "D": "1100"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 27,
+   "source_exam": "香港中學文憑 2012 卷二 第8題",
+   "exam_year": 2012,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "在某圖書館中，15% 的書籍為小說類。若 40% 的小說類書籍及 80% 的非小說類書籍為英文書，則該圖書館的英文書所佔的百分數為",
+   "options": {
+    "A": "26%",
+    "B": "46%",
+    "C": "54%",
+    "D": "74%"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 28,
+   "source_exam": "香港中學文憑 2012 卷二 第8題",
+   "exam_year": 2012,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "在某大學中，35% 的學生為男性。若 70% 的女學生及 40% 的男學生住在宿舍，則該大學中住在宿舍的學生所佔的百分數為",
+   "options": {
+    "A": "40.5%",
+    "B": "49.5%",
+    "C": "50.5%",
+    "D": "59.5%"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 29,
+   "source_exam": "香港中學文憑 2021 卷二 第9題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "在某補習社中，有 45% 學生佩戴眼鏡。已知該補習社中 75% 學生為女生且有 30% 女生佩戴眼鏡。若該補習社中有 a% 男生佩戴眼鏡，則 a =",
+   "options": {
+    "A": "15",
+    "B": "35",
+    "C": "50",
+    "D": "90"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 30,
+   "source_exam": "香港中學文憑 2021 卷二 第9題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "在某城市中，19% 人口為老人。已知該城市中 55% 人口為男性且 28% 男性為老人。若該城市中 k% 女性為老人，則 k =",
+   "options": {
+    "A": "8",
+    "B": "12",
+    "C": "16",
+    "D": "20"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 31,
+   "source_exam": "香港中學文憑 2024 卷二 第11題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "在某花園中，25% 的花為玫瑰且 m% 的玫瑰為紅色。在非玫瑰的花中，有 20% 為紅色的。在該花園中，紅色花的數目與玫瑰的數目相等。求 m。",
+   "options": {
+    "A": "20",
+    "B": "40",
+    "C": "60",
+    "D": "80"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 32,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "在某公司中，36% 的員工為男性且 a% 的男員工佩戴眼鏡。已知 27% 的女員工佩戴眼鏡。在該公司中，佩戴眼鏡的員工人數與男員工人數相等。求 a。",
+   "options": {
+    "A": "30",
+    "B": "48",
+    "C": "52",
+    "D": "70"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 33,
+   "source_exam": "香港中學文憑 2016 卷二 第10題",
+   "exam_year": 2016,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "嘉文較寶怡高 10%，而寶怡較泳恩矮 10%。已知嘉文的身高為 148.5 cm。泳恩的身高為",
+   "options": {
+    "A": "147 cm",
+    "B": "148.5 cm",
+    "C": "150 cm",
+    "D": "180 cm"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 34,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "高速公路 A 較高速公路 B 短 30%，而高速公路 B 較高速公路 C 長 30%。已知高速公路 A的長度為 9.1 km。高速公路 C 的長度為",
+   "options": {
+    "A": "8.281 km",
+    "B": "9.1 km",
+    "C": "10 km",
+    "D": "16.9 km"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 35,
+   "source_exam": "香港中學文憑 2020 卷二 第9題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某汽車的成本較其售價低 a%。售出該汽車後，盈利百分率為 60%。求 a 的值。",
+   "options": {
+    "A": "37.5",
+    "B": "45",
+    "C": "65",
+    "D": "62.5"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 36,
+   "source_exam": "香港中學文憑 2020 卷二 第9題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某電腦顯示器的成本較其售價高 k%。售出該電腦顯示器後，虧蝕百分率為 20%。求 k 的值。",
+   "options": {
+    "A": "20",
+    "B": "25",
+    "C": "75",
+    "D": "80"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 37,
+   "source_exam": "香港中學文憑 2013 卷二 第10題",
+   "exam_year": 2013,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "志偉售出兩隻手錶，每隻手錶的售價均為 \\$4950，其中一隻獲利 10%，而另一隻則虧蝕 10%。完成該兩項交易後，志偉",
+   "options": {
+    "A": "虧蝕 \\$55",
+    "B": "虧蝕 \\$100",
+    "C": "獲利 \\$55",
+    "D": "既無獲利，又無虧蝕"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 38,
+   "source_exam": "香港中學文憑 2013 卷二 第10題",
+   "exam_year": 2013,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "雯心售出兩枚戒指，每枚戒指的售價均為 \\$8160，其中一枚獲利 20%，而另一枚則虧蝕 20%。完成該兩項交易後，雯心",
+   "options": {
+    "A": "虧蝕 \\$680",
+    "B": "虧蝕 \\$653",
+    "C": "獲利 \\$408",
+    "D": "既無獲利，又無虧蝕"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 39,
+   "source_exam": "香港中學文憑 2023 卷二 第11題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某平底鍋的標價較其成本高 25%。該平底鍋以其標價的八五折售出並獲利 \\$34。求該平底鍋的成本。",
+   "options": {
+    "A": "\\$510",
+    "B": "\\$544",
+    "C": "\\$646",
+    "D": "\\$680"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 40,
+   "source_exam": "香港中學文憑 2023 卷二 第11題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某背包的標價較其成本高 20%。該背包以其標價的六折售出並虧蝕 \\$203。求該背包的成本。",
+   "options": {
+    "A": "\\$725",
+    "B": "\\$870",
+    "C": "\\$928",
+    "D": "\\$1073"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 41,
+   "source_exam": "香港中學文憑 2020 卷二 第15題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某扇形的角減少 20%，而它的半徑卻增加 m%。若該扇形的弧長維持不變，求 m 的值。",
+   "options": {
+    "A": "20",
+    "B": "25",
+    "C": "80",
+    "D": "125"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 42,
+   "source_exam": "香港中學文憑 2020 卷二 第15題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某扇形的角增加 150%，而它的半徑卻減少 n%。若該扇形的弧長維持不變，求 n 的值。",
+   "options": {
+    "A": "20",
+    "B": "40",
+    "C": "60",
+    "D": "150"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 43,
+   "source_exam": "香港中學文憑 2014 卷二 第10題",
+   "exam_year": 2014,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若扇形的角及半徑分別減少 a% 及 50% 使其面積減少 80%，則 a =",
+   "options": {
+    "A": "20",
+    "B": "40",
+    "C": "60",
+    "D": "80"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 44,
+   "source_exam": "香港中學文憑 2014 卷二 第10題",
+   "exam_year": 2014,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若扇形的角及半徑分別增加 b% 及 20% 使其面積增加 80%，則 b =",
+   "options": {
+    "A": "20",
+    "B": "25",
+    "C": "75",
+    "D": "80"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 45,
+   "source_exam": "香港中學文憑 2015 卷二 第9題",
+   "exam_year": 2015,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若某城市的罪案數目減少 10% 且隨後增加 20%，求該城市的罪案數目的百分變化。",
+   "options": {
+    "A": "−98%",
+    "B": "−88%",
+    "C": "8%",
+    "D": "10%"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 46,
+   "source_exam": "香港中學文憑 2015 卷二 第9題",
+   "exam_year": 2015,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若某手錶的價值增加 80% 且隨後減少 70%，求該手錶的價值的百分變化。",
+   "options": {
+    "A": "−46%",
+    "B": "−44%",
+    "C": "10%",
+    "D": "26%"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 47,
+   "source_exam": "香港中學文憑 2019 卷二 第11題",
+   "exam_year": 2019,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "把 \\$2000 存入銀行，年利率為 12%，每季計算複利息一次。求 2 年後所得的本利和，準確至最接近的元。",
+   "options": {
+    "A": "\\$2480",
+    "B": "\\$2509",
+    "C": "\\$2534",
+    "D": "\\$2539"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 48,
+   "source_exam": "香港中學文憑 2019 卷二 第11題",
+   "exam_year": 2019,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "把 \\$30 000 存入銀行，年利率為 10%，每季計算複利息一次。求 4 年後所得的本利和，準確至最接近的元。",
+   "options": {
+    "A": "\\$42 000",
+    "B": "\\$43 923",
+    "C": "\\$44 324",
+    "D": "\\$44 535"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 49,
+   "source_exam": "香港中學文憑 2025 卷二 第10題",
+   "exam_year": 2025,
+   "paper": "二",
+   "is_new": true,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "把 \\$50 000 存入銀行，年利率為 6%，每半年計算複利息一次。求 3 年後所得的本利和，準確至最接近的元。",
+   "options": {
+    "A": "\\$59 000",
+    "B": "\\$59 703",
+    "C": "\\$59 781",
+    "D": "\\$59 834"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 50,
+   "source_exam": "香港中學文憑 2025 卷二 第10題",
+   "exam_year": 2025,
+   "paper": "二",
+   "is_new": true,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "把 \\$33 000 存入銀行，年利率為 7%，每月計算複利息一次。求 6 年後所得的本利和，準確至最接近的元。",
+   "options": {
+    "A": "\\$46 860",
+    "B": "\\$49 524",
+    "C": "\\$50 043",
+    "D": "\\$50 163"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 51,
+   "source_exam": "香港中學文憑 2017 卷二 第10題",
+   "exam_year": 2017,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "把 \\$13 000 存入銀行，年利率為 8%，每半年計算複利息一次。求 2 年後所得的利息，準確至最接近的元。",
+   "options": {
+    "A": "\\$2080",
+    "B": "\\$2163",
+    "C": "\\$2208",
+    "D": "\\$2232"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 52,
+   "source_exam": "香港中學文憑 2017 卷二 第10題",
+   "exam_year": 2017,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "把 \\$96 000 存入銀行，年利率為 5%，每半年計算複利息一次。求 3 年後所得的利息，準確至最接近的元。",
+   "options": {
+    "A": "\\$14 400",
+    "B": "\\$15 132",
+    "C": "\\$15 331",
+    "D": "\\$15 501"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 53,
+   "source_exam": "香港中學文憑 2022 卷二 第11題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "把 \\$2500 存入銀行，年利率為 12%，每月計算複利息一次。求 2 年後所得的利息，準確至最接近的元。",
+   "options": {
+    "A": "\\$600",
+    "B": "\\$636",
+    "C": "\\$667",
+    "D": "\\$674"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 54,
+   "source_exam": "香港中學文憑 2022 卷二 第11題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "把 \\$26 000 存入銀行，年利率為 10%，每月計算複利息一次。求 4.5 年後所得的利息，準確至最接近的元。",
+   "options": {
+    "A": "\\$13 925",
+    "B": "\\$14 335",
+    "C": "\\$14 551",
+    "D": "\\$14 700"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  }
+ ]
+}

@@ -1,0 +1,888 @@
+{
+ "topic": "J-01",
+ "title": "課題 1\t近似值與數值估算",
+ "source_files": [
+  "Junior_DSE_01c-2025.docx",
+  "Junior_DSE_Sol_01c-2025.docx"
+ ],
+ "key_points": [
+  "近似值",
+  "(a)\t四捨五入法 例如：\t\\(14.7=\\text{15}\\) (準確至最接近的整數) \\(62.1432=62\\text{.14}\\) (準確至二位小數)\n(b)\t上捨入法和下捨入法 例如：\t\\(9105.4=9200\\) (上捨入至最接近的百位) \\(0.784=0.7\\) (下捨入至最接近的十分位)\n(c)\t有效數字 例如：\t\\(3628=4000\\) (準確至一位有效數字) \\(0.081 49=0.082\\) (上捨入至二位有效數字) \\(29.693=29.6\\) (下捨入至三位有效數字)",
+  "數值估算",
+  "(a)\t估算的概念 求數量或數式的近似值的方法稱為估算，而所得的數值稱為估計值。\n(b)\t數值估算策略 (i)\t四捨五入法、上捨入法和下捨入法是三種常用來估算一個數式的值的估算策略。 (ii)\t視乎實際情況，我們可運用上捨入法或下捨入法來得出較大或較小的估計值。"
+ ],
+ "questions": [
+  {
+   "num": 1,
+   "section": "open",
+   "lines": [
+    "1.\t(a)\t把 745.3482 捨入至二位有效數字。",
+    "\t(b)\t把 745.3482 下捨入至一位小數。",
+    "\t(c)\t把 745.3482 上捨入至最接近的整數。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷一 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷一 第3題"
+   ],
+   "source": "香港中學文憑 2020 卷一 第3題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "一"
+  },
+  {
+   "num": 2,
+   "section": "open",
+   "lines": [
+    "2.\t(a)\t把 192.6829 上捨入至最接近的十位。",
+    "\t(b)\t把 192.6829 捨入至三位有效數字。",
+    "\t(c)\t把 192.6829 下捨入至二位小數。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷一 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷一 第3題"
+   ],
+   "source": "香港中學文憑 2020 卷一 第3題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "一"
+  },
+  {
+   "num": 3,
+   "section": "open",
+   "lines": [
+    "3.\t(a)\t把 5284.0936 下捨入至一位小數。",
+    "\t(b)\t把 5284.0936 上捨入至四位有效數字。",
+    "\t(c)\t把 5284.0936 捨入至最接近的百位。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷一 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷一 第3題"
+   ],
+   "source": "香港中學文憑 2020 卷一 第3題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "一"
+  },
+  {
+   "num": 4,
+   "section": "open",
+   "lines": [
+    "4.\t(a)\t把 0.034 817 捨入至最接近的百分位。",
+    "\t(b)\t把 0.034 817 上捨入至四位小數。",
+    "\t(c)\t把 0.034 817 下捨入至二位有效數字。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷一 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2010 卷一 第8題"
+   ],
+   "source": "香港中學文憑 2020 卷一 第3題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "一"
+  },
+  {
+   "num": 5,
+   "section": "open",
+   "lines": [
+    "5.\t某家庭的每個成員分別擁有 84、98、141、119 和 95 張相片。",
+    "(a)\t把每人所擁有的相片數目下捨入至最接近的十位，估算他們所擁有的相片總數。",
+    "(b)\t已知某相簿最多能存放 500 張相片，問該相簿是否能存放該家庭的所有相片？",
+    "試解釋你的答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學會考 2010 卷一 第8題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2010 卷一 第8題"
+   ],
+   "source": "香港中學會考 2010 卷一 第8題",
+   "is_new": false,
+   "exam_year": 2010,
+   "paper": "一"
+  },
+  {
+   "num": 6,
+   "section": "open",
+   "lines": [
+    "6.\t穎雋、樂琳、志瑜和偉樂分別有 $27.4、$35.1、$43.8 和 $16.5。",
+    "(a)\t把每人所擁有的金額下捨入至最接近的元，估算他們所擁有的總金額。",
+    "(b)\t若他們想購買一個售價為 $120 的籃球，問他們是否有足夠的金錢購買該籃球？\n試解釋你的答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學會考 2010 卷一 第8題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2008 卷一 第7題"
+   ],
+   "source": "香港中學會考 2010 卷一 第8題",
+   "is_new": false,
+   "exam_year": 2010,
+   "paper": "一"
+  },
+  {
+   "num": 7,
+   "section": "open",
+   "lines": [
+    "7.\t家樂想在某文具店購買以下物品：",
+    "文具 | 單價 | 數量\n膠水 | $10.6 | 2\n橡皮擦 | $5.1 | 3\n釘書機 | $22.4 | 1",
+    "(a)\t把每件物品的單價上捨入至最接近的元，估算家樂須付的總金額。",
+    "(b)\t若家樂只有 $65，問他是否有足夠的金錢購買所有物品？試解釋你的答案。"
+   ],
+   "tables": [
+    [
+     [
+      "文具",
+      "單價",
+      "數量"
+     ],
+     [
+      "膠水",
+      "$10.6",
+      "2"
+     ],
+     [
+      "橡皮擦",
+      "$5.1",
+      "3"
+     ],
+     [
+      "釘書機",
+      "$22.4",
+      "1"
+     ]
+    ]
+   ],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學會考 2008 卷一 第7題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2008 卷一 第7題"
+   ],
+   "source": "香港中學會考 2008 卷一 第7題",
+   "is_new": false,
+   "exam_year": 2008,
+   "paper": "一"
+  },
+  {
+   "num": 8,
+   "section": "open",
+   "lines": [
+    "8.\t心如擁有以下一些不同容量的空杯子：",
+    "杯子 | 容量 | 數量\nA | 64 mL | 4\nB | 178 mL | 5\nC | 259 mL | 3",
+    "(a)\t把每個杯子的容量上捨入至最接近的 10 mL，估算所有杯子的總容量 (以 L 為\n單位)。",
+    "(b)\t心如購買了一瓶 2 L 的果汁，問她是否能用她的杯子盛載所有果汁？試解釋你的\n答案。"
+   ],
+   "tables": [
+    [
+     [
+      "杯子",
+      "容量",
+      "數量"
+     ],
+     [
+      "A",
+      "64 mL",
+      "4"
+     ],
+     [
+      "B",
+      "178 mL",
+      "5"
+     ],
+     [
+      "C",
+      "259 mL",
+      "3"
+     ]
+    ]
+   ],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學會考 2008 卷一 第7題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學會考 2008 卷一 第7題",
+   "is_new": false,
+   "exam_year": 2008,
+   "paper": "一"
+  },
+  {
+   "num": 9,
+   "section": "mcq",
+   "lines": [
+    "9.\t849 455 =",
+    "\tA.\t900 000 (準確至一位有效數字)\t\tB.\t849 500 (準確至最接近的百位)",
+    "\tC.\t850 000 (準確至三位有效數字)\t\tD.\t849 450 (準確至最接近的十位)"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學會考 2008 卷二 第17題"
+   ],
+   "notes_leading": [
+    "~香港中學會考 2008 卷二 第17題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學會考 2008 卷二 第17題",
+   "is_new": false,
+   "exam_year": 2008,
+   "paper": "二"
+  },
+  {
+   "num": 10,
+   "section": "mcq",
+   "lines": [
+    "10.\t0.037 294 529 =",
+    "\tA.\t0.038 (準確至二位有效數字)\t\tB.\t0.0372 (準確至三位小數)",
+    "\tC.\t0.037 29 (準確至四位有效數字)\t\tD.\t0.037 295 (準確至五位小數)"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2015 卷二 第4題"
+   ],
+   "notes_leading": [],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2015 卷二 第4題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "二"
+  },
+  {
+   "num": 11,
+   "section": "mcq",
+   "lines": [
+    "11.\t0.005 678 901 2 =",
+    "\tA.\t0.005 67 (準確至六位小數)\t\t\tB.\t0.005 678 (準確至六位小數)",
+    "\tC.\t0.005 679 (準確至六位有效數字)\t\tD.\t0.005 678 90 (準確至六位有效數字)"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2017 卷二 第4題"
+   ],
+   "notes_leading": [],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2017 卷二 第4題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "二"
+  },
+  {
+   "num": 12,
+   "section": "mcq",
+   "lines": [
+    "12.\t把 [[FORMULA?]] 化為小數，答案須準確至五位有效數字。",
+    "\tA.\t2.6179\t\t\t\t\t\t\tB.\t2.618",
+    "\tC.\t2.6180\t\t\t\t\t\t\tD.\t2.618 00"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2017 卷二 第4題"
+   ],
+   "notes_leading": [],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2017 卷二 第4題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "二"
+  },
+  {
+   "num": 13,
+   "section": "mcq",
+   "lines": [
+    "13.\t[[FORMULA?]]",
+    "\tA.\t0.1 (準確至一位有效數字)\t\t\tB.\t0.19 (準確至二位有效數字)",
+    "\tC.\t0.193 (準確至三位小數)\t\t\tD.\t0.1940 (準確至四位小數)"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷二 第4題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 14,
+   "section": "mcq",
+   "lines": [
+    "14.\t\\(\\sqrt{132}=\\)",
+    "\tA.\t11.489 (準確至三位有效數字)\t\tB.\t11.49 (準確至二位小數)",
+    "\tC.\t11.5 (準確至三位小數)\t\t\t\tD.\t12 (準確至最接近的整數)"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷二 第4題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷二 第4題"
+   ],
+   "source": "香港中學文憑 2024 卷二 第4題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "二"
+  },
+  {
+   "num": 15,
+   "section": "mcq",
+   "lines": [
+    "15.\t\\(\\sqrt{216.5}=\\)",
+    "\tA.\t14 (準確至最接近的整數)\t\t\tB.\t14.7 (準確至三位有效數字)",
+    "\tC.\t14.71 (準確至二位有效數字)\t\tD.\t14.713 (準確至三位小數)"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷二 第4題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷二 第5題"
+   ],
+   "source": "香港中學文憑 2024 卷二 第4題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "二"
+  },
+  {
+   "num": 16,
+   "section": "mcq",
+   "lines": [
+    "16.\t若 x = 3.82 (準確至二位小數)，求 x 值的範圍。",
+    "\tA.\t3.81 < x ≤ 3.83\t \t\t\t\tB.\t3.81 ≤ x < 3.83",
+    "\tC.\t3.815 < x ≤ 3.825\t\t\t\t\tD.\t3.815 ≤ x < 3.825"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2025 卷二 第6題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷二 第5題"
+   ],
+   "notes_trailing": [
+    "新題目"
+   ],
+   "source": "香港中學文憑 2021 卷二 第5題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二"
+  },
+  {
+   "num": 17,
+   "section": "mcq",
+   "lines": [
+    "17.\t若 y = 2.68 (準確至二位小數)，求 y 值的範圍。",
+    "\tA.\t2.67 < y ≤ 2.69\t \t\t\t\tB.\t2.67 ≤ y < 2.69",
+    "\tC.\t2.675 < y ≤ 2.685\t\t\t\t\tD.\t2.675 ≤ y < 2.685"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2025 卷二 第6題",
+    "新題目"
+   ],
+   "notes_leading": [
+    "新題目"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2025 卷二 第6題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "二"
+  },
+  {
+   "num": 18,
+   "section": "mcq",
+   "lines": [
+    "18.\t若 b = 14.95 (準確至二位小數)，求 b 值的範圍。",
+    "\tA.\t14.94 ≤ b < 14.96\t\t\t\t\tB.\t14.94 < b ≤ 14.96",
+    "\tC.\t14.945 ≤ b < 14.955\t\t\t\tD.\t14.945 < b ≤ 14.955"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷二 第7題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 19,
+   "section": "mcq",
+   "lines": [
+    "19.\t若 a = 25.6 (準確至三位有效數字)，求 a 值的範圍。",
+    "\tA.\t25.5 ≤ a < 25.7\t \t\t\t\tB.\t25.5 < a ≤ 25.7",
+    "\tC.\t25.55 ≤ a < 25.65\t\t\t\t\tD.\t25.55 < a ≤ 25.65"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷二 第7題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷二 第7題"
+   ],
+   "source": "香港中學文憑 2023 卷二 第7題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "二"
+  },
+  {
+   "num": 20,
+   "section": "mcq",
+   "lines": [
+    "20.\t若 y = 1400 (準確至三位有效數字)，求 y 值的範圍。",
+    "\tA.\t1350 < y ≤ 1450\t \t\t\t\tB.\t1350 ≤ y < 1450",
+    "\tC.\t1395 < y ≤ 1405\t\t\t\t\tD.\t1395 ≤ y < 1405"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷二 第7題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷二 第7題"
+   ],
+   "source": "香港中學文憑 2023 卷二 第7題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "二"
+  },
+  {
+   "num": 21,
+   "section": "mcq",
+   "lines": [
+    "21.\t若 z = 0.0760 (準確至三位有效數字)，求 z 值的範圍。",
+    "\tA.\t0.0755 < z ≤ 0.0765\t \t\t\t\tB.\t0.0755 ≤ z < 0.0765",
+    "\tC.\t0.075 95 < z ≤ 0.076 05\t\t\t\tD.\t0.075 95 ≤ z < 0.076 05"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷二 第7題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷二 第6題"
+   ],
+   "source": "香港中學文憑 2023 卷二 第7題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "二"
+  },
+  {
+   "num": 22,
+   "section": "mcq",
+   "lines": [
+    "22.\t若把 a 上捨入至最接近的十位，則結果為 2830。求 a 值的範圍。",
+    "\tA.\t2825 < a ≤ 2830\t \t\t\t\tB.\t2825 ≤ a < 2835",
+    "\tC.\t2820 < a ≤ 2830\t\t\t\t\tD.\t2830 ≤ a < 2840"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2022 卷二 第6題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷二 第6題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2022 卷二 第6題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二"
+  },
+  {
+   "num": 23,
+   "section": "mcq",
+   "lines": [
+    "23.\t若把 b 上捨入至三位有效數字，則結果為 769。求 b 值的範圍。",
+    "\tA.\t768 < b ≤ 769\t\t \t\t\t\tB.\t769 ≤ b < 770",
+    "\tC.\t768.5 < b ≤ 769\t\t\t\t\tD.\t768.5 ≤ b < 769.5"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷二 第6題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 24,
+   "section": "mcq",
+   "lines": [
+    "24.\t若把 c 下捨入至最接近的整數，則結果為 57。求 c 值的範圍。",
+    "\tA.\t56 < c ≤ 57\t\t \t\t\t\tB.\t57 ≤ c < 58",
+    "\tC.\t57 < c ≤ 57.5\t\t\t\t\t\tD.\t56.5 ≤ c < 57.5"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷二 第6題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷二 第6題"
+   ],
+   "source": "香港中學文憑 2022 卷二 第6題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二"
+  },
+  {
+   "num": 25,
+   "section": "mcq",
+   "lines": [
+    "25.\t若把 d 下捨入至二位有效數字，則結果為 460。求 d 值的範圍。",
+    "\tA.\t460 < d ≤ 465\t\t \t\t\t\tB.\t455 ≤ d < 465",
+    "\tC.\t450 < d ≤ 460\t\t\t\t\t\tD.\t460 ≤ d < 470"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷二 第6題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷二 第6題"
+   ],
+   "source": "香港中學文憑 2022 卷二 第6題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二"
+  },
+  {
+   "num": 26,
+   "section": "mcq",
+   "lines": [
+    "26.\t若 0.034 58 < x < 0.034 62，則下列何者正確？",
+    "\tA.\tx = 0.034 (準確至二位小數)\t\t\tB.\tx = 0.034 (準確至二位有效數字)",
+    "\tC.\tx = 0.0346 (準確至三位小數)\t\tD.\tx = 0.0346 (準確至三位有效數字)"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2019 卷二 第6題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷二 第6題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2019 卷二 第6題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "二"
+  },
+  {
+   "num": 27,
+   "section": "mcq",
+   "lines": [
+    "27.\t若 0.002 039 < y < 0.002 047，則下列何者正確？",
+    "\tA.\ty = 0.0020 (準確至二位小數)\t\tB.\ty = 0.0020 (準確至二位有效數字)",
+    "\tC.\ty = 0.002 04 (準確至三位小數)\t\tD.\ty = 0.002 04 (準確至三位有效數字)"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  }
+ ],
+ "solutions": [
+  {
+   "num": 1,
+   "section": "open",
+   "lines": [
+    "1.\t(a)\t\\(745.3482=\\underline{750}\\) (準確至二位有效數字)",
+    "(b)\t\\(745.3482\\approx \\underline{745.3}\\)",
+    "(c)\t\\(745.3482\\approx \\underline{746}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 2,
+   "section": "open",
+   "lines": [
+    "2.\t(a)\t\\(192.6829\\approx \\underline{200}\\)",
+    "(b)\t\\(192.6829=\\underline{193}\\) (準確至三位有效數字)",
+    "(c)\t\\(192.6829\\approx \\underline{192.68}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 3,
+   "section": "open",
+   "lines": [
+    "3.\t(a)\t\\(5284.0936\\approx \\underline{5284.0}\\)",
+    "(b)\t\\(5284.0936\\approx \\underline{5285}\\)",
+    "(c)\t\\(5284.0936=\\underline{5300}\\) (準確至最接近的百位)"
+   ],
+   "images": []
+  },
+  {
+   "num": 4,
+   "section": "open",
+   "lines": [
+    "4.\t(a)\t\\(0.034 817=\\underline{0.03}\\) (準確至最接近的百分位)",
+    "(b)\t\\(0.034 817\\approx \\underline{0.0349}\\)",
+    "(c)\t\\(0.034 817\\approx \\underline{0.034}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 5,
+   "section": "open",
+   "lines": [
+    "5.\t(a)\t他們所擁有的相片總數\\(\\begin{array}{l}=84+98+141+119+95\\\\ \\approx 80+90+140+110+90\\\\ =\\underline{510}\\end{array}\\)",
+    "\t(b)\t根據 (a) 的結果，他們所擁有的相片總數最少為 510。",
+    "∵\t510 > 500",
+    "\t    ∴\t該相簿不能存放該家庭的所有相片。"
+   ],
+   "images": []
+  },
+  {
+   "num": 6,
+   "section": "open",
+   "lines": [
+    "6.\t(a)\t他們所擁有的總金額\\(\\begin{array}{l}=\\$(27.4+35.1+43.8+16.5)\\\\ \\approx \\$(27+35+43+16)\\\\ =\\underline{\\$121}\\end{array}\\)",
+    "\t(b)\t根據 (a) 的結果，他們所擁有的總金額最少為 $121。",
+    "∵\t$121 > $120",
+    "\t    ∴\t他們有足夠的金錢購買該籃球。"
+   ],
+   "images": []
+  },
+  {
+   "num": 7,
+   "section": "open",
+   "lines": [
+    "7.\t(a)\t家樂須付的總金額\\(\\begin{array}{l}=\\$10.6\\times 2+\\$5.1\\times 3+\\$22.4\\\\ \\approx \\$11\\times 2+\\$6\\times 3+\\$23\\\\ =\\underline{\\$63}\\end{array}\\)",
+    "\t(b)\t根據 (a) 的結果，家樂須付的總金額最多為 $63。",
+    "∵\t$63 < $65",
+    "\t    ∴\t他有足夠的金錢購買所有物品。"
+   ],
+   "images": []
+  },
+  {
+   "num": 8,
+   "section": "open",
+   "lines": [
+    "8.\t(a)\t所有杯子的總容量\\(\\begin{array}{l}=(64\\times 4+178\\times 5+259\\times 3)\\text{ mL}\\\\ \\approx (70\\times 4+180\\times 5+260\\times 3\\text{) mL}\\\\ =1960\\text{ mL}\\\\ =\\underline{\\text{1.96 L}}\\end{array}\\)",
+    "\t(b)\t根據 (a) 的結果，所有杯子的總容量最多為 1.96 L。",
+    "∵\t1.96 L < 2 L",
+    "\t    ∴\t心如不能用她的杯子盛載所有果汁。"
+   ],
+   "images": []
+  },
+  {
+   "num": 9,
+   "section": "mcq",
+   "lines": [
+    "9.\t B"
+   ],
+   "images": []
+  },
+  {
+   "num": 10,
+   "section": "mcq",
+   "lines": [
+    "10.\t C"
+   ],
+   "images": []
+  },
+  {
+   "num": 11,
+   "section": "mcq",
+   "lines": [
+    "11.\t D"
+   ],
+   "images": []
+  },
+  {
+   "num": 12,
+   "section": "mcq",
+   "lines": [
+    "12.\t C",
+    "\t\\(\\begin{array}{l}\\frac{5\\pi }{6}=2.617 993 87\\ldots \\\\ =\\underline{2.6180} (準確至五位有效數字)\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 13,
+   "section": "mcq",
+   "lines": [
+    "13.\t B",
+    "\t\\(\\begin{array}{l}\\frac{6}{\\pi ^{3}}=0.193 509 206\\ldots \\\\ =\\underline{0.19} (準確至二位有效數字)\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 14,
+   "section": "mcq",
+   "lines": [
+    "14.\t B",
+    "\t\\(\\begin{array}{l}\\sqrt{132}=11.489\\text{ 125 29...}\\\\ =\\underline{11.49} (\\text{準確至二位小數})\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 15,
+   "section": "mcq",
+   "lines": [
+    "15.\t B",
+    "\t\\(\\begin{array}{l}\\sqrt{216.5}=14.713\\text{ 938 97...}\\\\ =\\underline{14.7} (準確至三位有效數字)\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 16,
+   "section": "mcq",
+   "lines": [
+    "16.\t D"
+   ],
+   "images": []
+  },
+  {
+   "num": 17,
+   "section": "mcq",
+   "lines": [
+    "17.\t D"
+   ],
+   "images": []
+  },
+  {
+   "num": 18,
+   "section": "mcq",
+   "lines": [
+    "18.\t C"
+   ],
+   "images": []
+  },
+  {
+   "num": 17,
+   "section": "mcq",
+   "lines": [
+    "17.\t C"
+   ],
+   "images": []
+  },
+  {
+   "num": 18,
+   "section": "mcq",
+   "lines": [
+    "18.\t D"
+   ],
+   "images": []
+  },
+  {
+   "num": 19,
+   "section": "mcq",
+   "lines": [
+    "19.\t D"
+   ],
+   "images": []
+  },
+  {
+   "num": 20,
+   "section": "mcq",
+   "lines": [
+    "20.\t C"
+   ],
+   "images": []
+  },
+  {
+   "num": 21,
+   "section": "mcq",
+   "lines": [
+    "21.\t A"
+   ],
+   "images": []
+  },
+  {
+   "num": 22,
+   "section": "mcq",
+   "lines": [
+    "22.\t B"
+   ],
+   "images": []
+  },
+  {
+   "num": 23,
+   "section": "mcq",
+   "lines": [
+    "23.\t D"
+   ],
+   "images": []
+  },
+  {
+   "num": 24,
+   "section": "mcq",
+   "lines": [
+    "24.\t D"
+   ],
+   "images": []
+  },
+  {
+   "num": 25,
+   "section": "mcq",
+   "lines": [
+    "25.\t B"
+   ],
+   "images": []
+  }
+ ],
+ "warnings": [],
+ "formula_count": 31
+}

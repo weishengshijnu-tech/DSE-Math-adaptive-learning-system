@@ -1,0 +1,737 @@
+[
+ {
+  "pair_key": "DSE-2018-P2-Q25",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q26",
+  "target": "J-14",
+  "reason": "直線方程、垂直斜率、三角形面積"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q27",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q28",
+  "target": "J-16",
+  "reason": "簡單概率：抽兩張卡和為5"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q29",
+  "target": "J-16",
+  "reason": "平均數的運算"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q30",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q31",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q32",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q33",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q34",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q35",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q36",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q37",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q38",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q39",
+  "target": "J-11",
+  "reason": "切線與弦、圓內接四邊形的角"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q40",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q41",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q42",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q43",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q44",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q45",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q01",
+  "target": "J-03",
+  "reason": "多項式展開"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q02",
+  "target": "J-07",
+  "reason": "整數指數律化簡"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q03",
+  "target": "J-06",
+  "reason": "聯立一次方程"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q04",
+  "target": "J-03",
+  "reason": "恆等式 ≡ 展開比較係數"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q05",
+  "target": "J-04",
+  "reason": "轉換公式主項"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q06",
+  "target": "J-01",
+  "reason": "小數位與有效數字的近似"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q07",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q08",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q09",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q10",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q11",
+  "target": "J-08",
+  "reason": "複利息計算"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q12",
+  "target": "J-05",
+  "reason": "混合比：由成本求比"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q13",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q14",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q15",
+  "target": "J-13",
+  "reason": "棱錐總表面面積"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q16",
+  "target": "J-11",
+  "reason": "平行四邊形中相似三角形面積比"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q17",
+  "target": "J-10",
+  "reason": "等腰三角形求角"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q18",
+  "target": "J-11",
+  "reason": "相似三角形求線段長"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q19",
+  "target": "J-12",
+  "reason": "勾股定理後求梯形面積"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q20",
+  "target": "J-10",
+  "reason": "菱形及等腰三角形求角"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q21",
+  "target": "J-11",
+  "reason": "圓中弦等及圓周角、圓心角"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q22",
+  "target": "J-15",
+  "reason": "直角三角形三角比"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q23",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q24",
+  "target": "J-14",
+  "reason": "兩直線垂直的斜率條件"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q25",
+  "target": "J-14",
+  "reason": "坐標平移與旋轉"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q26",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q27",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q28",
+  "target": "J-16",
+  "reason": "簡單概率：抽兩球為連續整數"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q29",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q30",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q31",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q32",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q33",
+  "target": "J-07",
+  "reason": "二進制數轉換"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q34",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q35",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q36",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q37",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q38",
+  "target": "J-12",
+  "reason": "扇形與三角形複合圖形面積"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q39",
+  "target": "J-11",
+  "reason": "切線與弦、圓周角"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q40",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q41",
+  "target": "J-11",
+  "reason": "三角形的內心、形心、垂心位置"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q42",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q43",
+  "target": "J-16",
+  "reason": "獨立事件的簡單概率"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q44",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2019-P2-Q45",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q01",
+  "target": "J-07",
+  "reason": "整數指數律化簡"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q02",
+  "target": "J-04",
+  "reason": "轉換公式主項"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q03",
+  "target": "J-04",
+  "reason": "代數分式減法"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q04",
+  "target": "J-03",
+  "reason": "展開與因式分解"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q05",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q06",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q07",
+  "target": "J-03",
+  "reason": "恆等式 ≡ 展開比較係數"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q08",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q09",
+  "target": "J-08",
+  "reason": "利潤百分率"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q10",
+  "target": "J-13",
+  "reason": "地圖比例尺與面積比（對照樣例）"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q11",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q12",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q13",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q14",
+  "target": "J-02",
+  "reason": "量度值求面積範圍"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q15",
+  "target": "J-12",
+  "reason": "扇形弧長與百分變化"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q16",
+  "target": "J-13",
+  "reason": "圓柱與圓錐體積"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q17",
+  "target": "J-11",
+  "reason": "相似三角形面積比"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q18",
+  "target": "J-11",
+  "reason": "平行四邊形與相似三角形面積比"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q19",
+  "target": "J-09",
+  "reason": "圖中角的關係"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q20",
+  "target": "J-10",
+  "reason": "等邊及等腰三角形求角"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q21",
+  "target": "J-10",
+  "reason": "勾股定理逆用求長方形"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q22",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q23",
+  "target": "J-15",
+  "reason": "方位角最短距離"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q24",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q25",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q26",
+  "target": "J-14",
+  "reason": "直線垂直、斜率與截距"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q27",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q28",
+  "target": "J-16",
+  "reason": "簡單概率：抽兩卡之積"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q29",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q30",
+  "target": "J-16",
+  "reason": "平均數、中位數、眾數"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q31",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q32",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q33",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q34",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q35",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q36",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q37",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q38",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q39",
+  "target": "J-11",
+  "reason": "切線與弦、兩圓切線角"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q40",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q41",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q42",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q43",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q44",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2020-P2-Q45",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q01",
+  "target": "J-07",
+  "reason": "指數律化簡"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q02",
+  "target": "J-04",
+  "reason": "轉換公式主項"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q03",
+  "target": "J-03",
+  "reason": "多項式乘法展開"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q04",
+  "target": "J-04",
+  "reason": "代數分式減法"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q05",
+  "target": "J-01",
+  "reason": "準確至二位小數的範圍"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q06",
+  "target": "J-03",
+  "reason": "恆等式 ≡ 求比"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q07",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q08",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q09",
+  "target": "J-08",
+  "reason": "百分數應用"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q10",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q11",
+  "target": "J-05",
+  "reason": "由比例式求比"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q12",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q13",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q14",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q15",
+  "target": "J-13",
+  "reason": "正六棱柱體積與總表面面積"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q16",
+  "target": "J-13",
+  "reason": "半球體表面面積與體積"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q17",
+  "target": "J-12",
+  "reason": "扇形面積、周界"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q18",
+  "target": "J-10",
+  "reason": "等腰三角形及平行線求角"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q19",
+  "target": "J-11",
+  "reason": "相似及全等三角形判斷"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q20",
+  "target": "J-11",
+  "reason": "正方形中相似三角形面積"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q21",
+  "target": "J-10",
+  "reason": "正八邊形的性質"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q22",
+  "target": "J-11",
+  "reason": "圓周角及弧與角"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q23",
+  "target": "J-14",
+  "reason": "坐標反射與旋轉"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q24",
+  "target": "J-15",
+  "reason": "直角三角形三角比"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q25",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q26",
+  "target": "J-14",
+  "reason": "中點與直線方程"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q27",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q28",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q29",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q30",
+  "target": "J-16",
+  "reason": "平均數的運算"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q31",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q32",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q33",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q34",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q35",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ },
+ {
+  "pair_key": "DSE-2021-P2-Q36",
+  "target": "keep",
+  "reason": "涉及高中知識或不屬初中範圍，保持不動"
+ }
+]

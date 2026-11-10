@@ -225,9 +225,16 @@ def _load_current_user():
     g.user = None
     g.token_hash = None
     auth_header = request.headers.get("Authorization", "")
-    if not auth_header.startswith("Bearer "):
+    # X-Auth-Token is the primary channel: the hosting reverse proxy overwrites
+    # Authorization with its own JWT, so the client's bearer token never survives there.
+    token = request.headers.get("X-Auth-Token", "").strip()
+    if not token:
+        if not auth_header.startswith("Bearer "):
+            return
+        token = auth_header[7:].strip()
+    if not token:
         return
-    token_hash = _hash_token(auth_header[7:])
+    token_hash = _hash_token(token)
     row = db.session.get(AuthToken, token_hash)
     if row is None:
         return
@@ -332,6 +339,17 @@ def _migrate_users():
                 ))
                 db.session.commit()
                 print("Migrated student_knowledge_states.is_passed (backfilled)")
+        except Exception:
+            pass
+
+        # Migrate: posterior SE of θ, and the topic's own-data estimate (feeds the cross-topic prior)
+        try:
+            cols = [r[1] for r in db.session.execute(text("PRAGMA table_info(student_knowledge_states)")).fetchall()]
+            for col in ("theta_se", "own_theta", "own_se"):
+                if col not in cols:
+                    db.session.execute(text(f"ALTER TABLE student_knowledge_states ADD COLUMN {col} FLOAT"))
+                    db.session.commit()
+                    print(f"Migrated student_knowledge_states.{col}")
         except Exception:
             pass
 
@@ -697,6 +715,39 @@ def export_students():
 # ════════════════════════════════════════════════════════════════════════
 # Knowledge Graph
 # ════════════════════════════════════════════════════════════════════════
+def _topic_bank_counts(student_id, lang):
+    """
+    Per topic: how many approved bank questions are usable in this language, and how many of
+    them the student has answered. A zh/en pair (same pair_key) counts as one question, and
+    answering either language counts it as practised.
+    """
+    answered = set()
+    rows = (
+        db.session.query(SessionQuestion.raw_ai_json)
+        .join(PracticeSession, SessionQuestion.session_id == PracticeSession.session_id)
+        .filter(PracticeSession.student_id == student_id, SessionQuestion.is_correct.isnot(None))
+        .all()
+    )
+    for (raw,) in rows:
+        try:
+            answered |= _question_keys(json.loads(raw))
+        except (TypeError, ValueError):
+            continue
+    groups = {}  # knowledge_code -> {identity: practised?}
+    bank = UserQuestion.query.filter(
+        UserQuestion.is_approved.is_(True),
+        or_(UserQuestion.language.is_(None), UserQuestion.language == _session_lang(lang)),
+    ).with_entities(UserQuestion.id, UserQuestion.pair_key, UserQuestion.knowledge_code).all()
+    for qid, pair_key, code in bank:
+        ident = "pair:" + pair_key if pair_key else str(qid)
+        seen = str(qid) in answered or (bool(pair_key) and "pair:" + pair_key in answered)
+        topic = groups.setdefault(code, {})
+        topic[ident] = topic.get(ident, False) or seen
+    total = {code: len(g) for code, g in groups.items()}
+    done = {code: sum(g.values()) for code, g in groups.items()}
+    return total, done
+
+
 @app.route("/api/knowledge-graph")
 @require_auth
 def get_knowledge_graph():
@@ -709,15 +760,23 @@ def get_knowledge_graph():
         for s in StudentKnowledgeState.query.filter_by(student_id=sid).all()
     }
     passed = {code for code, s in states.items() if s.is_passed}
+    bank_total, bank_done = _topic_bank_counts(sid, request.args.get("lang"))
+    history = _scored_history(sid)
     topics = []
     for topic in KNOWLEDGE_GRAPH:
         state = states.get(topic["code"])
         theta = state.theta_ability if state else 0.0
-        items = _topic_answered_items(sid, topic["code"]) if state else []
+        items = history.get(topic["code"], []) if state else []
         # No scored answers yet (e.g. a state created on unlock) → nothing measured, show 0
         mastery = engine.get_mastery(theta) if items else 0.0
-        # Posterior SE over every scored answer on this topic (prior SD when none)
-        se = engine.get_standard_error_from_items(theta, items)
+        # Posterior SD of θ (prior SD when nothing is measured)
+        if not items:
+            se = 1.0
+        elif state.theta_se is not None:
+            se = state.theta_se
+        else:
+            # answered before the posterior was stored: computed here, saved at the next answer
+            se = engine.estimate_theta_eap(*zip(*items), recency=THETA_RECENCY)["se"]
         missing = [p for p in topic["parent_codes"] if p not in passed]
         topics.append(
             {
@@ -729,7 +788,9 @@ def get_knowledge_graph():
                 "mastery": mastery,
                 "se": round(se, 3),
                 "answered_count": len(items),
-                "confidence": "high" if se < 0.35 else "medium" if se < 0.6 else "low",
+                "bank_total": bank_total.get(topic["code"], 0),
+                "bank_practiced": bank_done.get(topic["code"], 0),
+                "confidence": engine.confidence_band(se),
             }
         )
     return jsonify(topics)
@@ -738,14 +799,19 @@ def get_knowledge_graph():
 # ════════════════════════════════════════════════════════════════════════
 # Practice Sessions
 # ════════════════════════════════════════════════════════════════════════
-PASS_ACCURACY = 0.90
-MIN_SCORED_FOR_PASS = 3  # 至少 3 道计分题才判定过关（全靠猜中 3 题的概率约 1.6%）
+# 过关：本章后验 P(θ ≥ PASS_THETA) ≥ PASS_CONFIDENCE，且计分题（同一题只算一次）≥ MIN_SCORED_FOR_PASS
+PASS_THETA = 0.3
+PASS_CONFIDENCE = 0.8
+MIN_SCORED_FOR_PASS = 8
+THETA_RECENCY = 0.98    # 第 k 新的作答权重 0.98^k（约记住最近 50 题），能力提高时估计跟得上
+CROSS_TOPIC_RHO = 0.6   # 同一学生不同知识点能力的相关系数，用于新知识点的先验
 
 
 def _question_params(qdata: dict):
-    """IRT (a, c) stored on a question; DSE 4-option MCQ defaults a=1, c=0.25."""
+    """IRT (a, c) of a question: a=1; c=0.25 for 4-option MCQ, 0 for self-graded written questions."""
     a = float(qdata.get("discrimination", 1.0))
-    c = max(0.0, min(0.35, float(qdata.get("guessing", 0.25))))
+    default_c = 0.0 if _is_open_question(qdata) else 0.25
+    c = max(0.0, min(0.35, float(qdata.get("guessing", default_c))))
     return a, c
 
 
@@ -754,21 +820,78 @@ def _is_scored(session, qdata: dict) -> bool:
     return session.session_type != "retry" and not qdata.get("unreviewed")
 
 
-def _topic_answered_items(student_id, knowledge_code):
-    """(b, a, c) for every scored, answered question of a student on one topic."""
-    rows = (
-        SessionQuestion.query.join(PracticeSession, SessionQuestion.session_id == PracticeSession.session_id)
-        .filter(PracticeSession.student_id == student_id, PracticeSession.knowledge_code == knowledge_code)
-        .filter(SessionQuestion.is_correct.isnot(None))
-        .all()
+OPEN_CORRECT, OPEN_WRONG = "✓", "✗"
+
+
+def _is_open_question(qdata: dict) -> bool:
+    """Non-multiple-choice (written) question: self-graded, correct_answer is always ✓."""
+    return qdata.get("question_kind") == "open"
+
+
+def _scored_history(student_id, knowledge_code=None):
+    """
+    A student's scored answers per topic, oldest first: {code: [(is_correct, b, a, c), ...]}.
+
+    A question answered more than once keeps only its latest answer (the zh/en versions of
+    one question are the same question): redoing a question adds no extra evidence, and a
+    student who has since learned it is not held back by the earlier miss.
+    """
+    query = (
+        db.session.query(SessionQuestion, PracticeSession)
+        .join(PracticeSession, SessionQuestion.session_id == PracticeSession.session_id)
+        .filter(PracticeSession.student_id == student_id, SessionQuestion.is_correct.isnot(None))
     )
-    items = []
-    for q in rows:
+    if knowledge_code:
+        query = query.filter(PracticeSession.knowledge_code == knowledge_code)
+    latest = {}  # (code, question identity) -> answer; insertion order = answer order
+    for q, session in query.order_by(SessionQuestion.answered_at, SessionQuestion.order_index).all():
         qd = json.loads(q.raw_ai_json)
-        if not _is_scored(q.session, qd):
+        if not _is_scored(session, qd):
             continue
-        a, c = _question_params(qd)
-        items.append((q.question_difficulty, a, c))
+        if qd.get("pair_key"):
+            ident = "pair:" + qd["pair_key"]
+        else:
+            ident = qd.get("user_question_id") or "text:" + str(qd.get("question"))
+        key = (session.knowledge_code, ident)
+        latest.pop(key, None)
+        latest[key] = (bool(q.is_correct), q.question_difficulty, *_question_params(qd))
+    history = {}
+    for (code, _), answer in latest.items():
+        history.setdefault(code, []).append(answer)
+    return history
+
+
+def _own_posterior(items):
+    """Posterior of θ from one topic's own answers alone (prior N(0,1)); passing is decided on it."""
+    return engine.estimate_theta_eap(*(zip(*items) if items else ([], [])), recency=THETA_RECENCY)
+
+
+def _refresh_theta(state, items=None):
+    """
+    Recompute a topic's θ from the student's scored history on it and store it on `state`.
+
+    The prior comes from the student's other topics (cross_topic_prior); those enter with
+    their own-data estimates (own_theta / own_se, prior N(0,1)) so no answer is counted twice.
+    Returns the history used.
+    """
+    if items is None:
+        items = _scored_history(state.student_id, state.knowledge_code).get(state.knowledge_code, [])
+    others = StudentKnowledgeState.query.filter(
+        StudentKnowledgeState.student_id == state.student_id,
+        StudentKnowledgeState.knowledge_code != state.knowledge_code,
+        StudentKnowledgeState.own_se.isnot(None),
+    ).all()
+    prior_mean, prior_sd = engine.cross_topic_prior([(s.own_theta, s.own_se) for s in others], CROSS_TOPIC_RHO)
+    est = engine.estimate_theta_eap(
+        *(zip(*items) if items else ([], [])),
+        prior_mean=prior_mean, prior_sd=prior_sd, recency=THETA_RECENCY,
+    )
+    state.theta_ability, state.theta_se = est["theta"], est["se"]
+    if items:
+        own = _own_posterior(items)
+        state.own_theta, state.own_se = own["theta"], own["se"]
+    else:
+        state.own_theta = state.own_se = None
     return items
 
 
@@ -833,18 +956,23 @@ def _is_seen(uq, keys):
     return str(uq.id) in keys or (bool(uq.pair_key) and "pair:" + uq.pair_key in keys)
 
 
-def _rank_bank_questions(candidates, target_b, seen_ids):
+def _rank_bank_questions(candidates, theta, seen_ids):
     """
-    Order approved questions by closeness to the information-optimal difficulty b*.
-    Ties: unseen first (continue mode; a question counts as seen in either language), then
-    真題, then most-missed. Shuffled first so equal-ranked questions vary between sessions
-    instead of always being the same ones.
+    Order approved questions for a student at ability θ: questions not seen before first
+    (a question counts as seen in either language), then by closeness of b to the
+    information-optimal difficulty for that question's own (a, c) — b* = θ − 0.31 for
+    4-option MCQ, b* = θ for self-graded written questions. Ties: 真題, then most-missed.
+    Shuffled first so equal-ranked questions vary between sessions.
     """
+    def gap(uq):
+        a, c = _question_params(json.loads(uq.raw_ai_json))
+        return round(abs(_effective_b(uq) - engine.get_next_difficulty(theta, a, c)), 2)
+
     pool = list(candidates)
     random.shuffle(pool)
     pool.sort(key=lambda uq: (
         _is_seen(uq, seen_ids),
-        round(abs(_effective_b(uq) - target_b), 2),
+        gap(uq),
         uq.question_type != '真題',
         -(uq.times_wrong or 0),
     ))
@@ -945,6 +1073,55 @@ def calibrate_difficulty_command():
           f"({summary['insufficient']} with fewer than {summary['min_n']} answers)")
 
 
+# ── Anchor b from the territory-wide correct rate ──────────────────────
+def _level_from_correct_rate(rate):
+    """The level a correct rate (in %) falls in — the binning the DSE 統一題庫 labels follow."""
+    return "easy" if rate >= 75 else "moderate" if rate >= 55 else "demanding" if rate >= 35 else "very_demanding"
+
+
+def rescale_b_from_correct_rate():
+    """
+    Give questions that carry the territory-wide correct rate (hk_correct_rate, in %) their own
+    anchor b: the b at which a θ ~ N(0,1) population answers correctly at that rate, instead
+    of the one anchor shared by the whole level.
+
+    The difficulty_level label is never changed. A question whose label no longer matches its
+    correct rate has been relabelled by a teacher and keeps the b of that label. Recomputed
+    from the rate every time, so repeated runs give the same result.
+    """
+    with_rate = updated = relabelled = 0
+    for uq in UserQuestion.query.filter(UserQuestion.raw_ai_json.like('%"hk_correct_rate"%')).all():
+        qd = json.loads(uq.raw_ai_json)
+        try:
+            rate = float(qd.get("hk_correct_rate"))
+        except (TypeError, ValueError):
+            continue
+        with_rate += 1
+        level = _level_from_correct_rate(rate)
+        json_level = _normalize_difficulty(qd.get("difficulty") or qd.get("difficulty_level") or level)
+        if uq.difficulty_level != level or json_level != level:
+            relabelled += 1
+            continue
+        _, c = _question_params(qd)
+        # 0 means "unset" to _anchor_b, so a b that rounds to 0 is nudged off it
+        b = round(engine.b_from_correct_rate(rate / 100.0, c), 2) or 0.01
+        if uq.difficulty_b != b or qd.get("difficulty_b") != b:
+            uq.difficulty_b = b
+            qd["difficulty_b"] = b
+            uq.raw_ai_json = json.dumps(qd, ensure_ascii=False)
+            updated += 1
+    db.session.commit()
+    return {"with_rate": with_rate, "updated": updated, "relabelled": relabelled}
+
+
+@app.cli.command("rescale-difficulty")
+def rescale_difficulty_command():
+    """Set anchor b from the territory-wide correct rate (flask --app app rescale-difficulty)."""
+    summary = rescale_b_from_correct_rate()
+    print(f"{summary['with_rate']} questions carry a correct rate: {summary['updated']} updated, "
+          f"{summary['relabelled']} skipped (level relabelled)")
+
+
 def _add_session_question(session, order_index, q):
     """Store one question dict in a session slot, with its b clamped to [-3, 3]."""
     try:
@@ -992,19 +1169,17 @@ def _serve_next_bank_question(session, theta):
             if not _is_seen(uq, used_keys)
         ]
         if candidates:
-            # For continue mode, put questions the student has already seen last
+            # Questions the student has already seen on this topic go last
             seen_ids = set()
-            if session.session_type == "continue":
-                past = (
-                    SessionQuestion.query.join(PracticeSession, SessionQuestion.session_id == PracticeSession.session_id)
-                    .filter(PracticeSession.student_id == session.student_id,
-                            PracticeSession.knowledge_code == session.knowledge_code)
-                    .all()
-                )
-                for pq in past:
-                    seen_ids |= _question_keys(json.loads(pq.raw_ai_json))
-            target_b = engine.get_next_difficulty(theta, 1.0, 0.25)
-            uq = _rank_bank_questions(candidates, target_b, seen_ids)[0]
+            past = (
+                SessionQuestion.query.join(PracticeSession, SessionQuestion.session_id == PracticeSession.session_id)
+                .filter(PracticeSession.student_id == session.student_id,
+                        PracticeSession.knowledge_code == session.knowledge_code)
+                .all()
+            )
+            for pq in past:
+                seen_ids |= _question_keys(json.loads(pq.raw_ai_json))
+            uq = _rank_bank_questions(candidates, theta, seen_ids)[0]
             _add_session_question(session, next_slot, _bank_question_dict(uq))
             db.session.flush()
             return
@@ -1058,6 +1233,8 @@ def create_session():
         )
         db.session.add(state)
         db.session.flush()
+    # θ from this topic's history; a topic with no answers starts from the student's other topics
+    _refresh_theta(state)
 
     # Get LLM settings (DB first, then config fallback)
     llm_config = LLMSettings.query.first()
@@ -1073,7 +1250,7 @@ def create_session():
         initial_theta=state.theta_ability,
         total_questions=count,
         status="GENERATING",
-        # "continue" is scored like "normal"; it only ranks already-seen bank questions last
+        # "continue" is scored and selected exactly like "normal" (both put seen questions last)
         session_type="continue" if mode == "continue" else "normal",
         lang=lang,
     )
@@ -1192,7 +1369,8 @@ def get_session_questions(session_id):
             "id": str(q.id),
             "order_index": q.order_index,
             "question": qdata["question"],
-            "options": qdata["options"],
+            "options": qdata.get("options") or {},
+            "question_kind": qdata.get("question_kind", "mcq"),
             "source": qdata.get("source", ""),
             "question_type": qdata.get("question_type", ""),
             "times_wrong": qdata.get("times_wrong", 0),
@@ -1207,6 +1385,13 @@ def get_session_questions(session_id):
             item["correct_answer"] = qdata["correct_answer"]
             item["hkdse_trap"] = qdata.get("hkdse_trap", "")
             item["solution"] = qdata.get("solution", "")
+        if _is_open_question(qdata):
+            # 自評題：作答前即可展開參考答案，供學生對照後自評
+            item["reference_answer"] = qdata.get("reference_answer", "")
+            item["solution"] = qdata.get("solution", "")
+            item["marks"] = qdata.get("marks")
+            item["source_exam"] = qdata.get("source_exam", "")
+            item["is_new_2025"] = bool(qdata.get("is_new_2025"))
         result.append(item)
 
     return jsonify(
@@ -1231,11 +1416,16 @@ def submit_answer(question_id):
     if not data or "answer" not in data:
         return jsonify({"error": "請提供答案"}), 400
     answer = data["answer"]
-    if answer not in ("A", "B", "C", "D"):
-        return jsonify({"error": "答案必須為 A、B、C 或 D"}), 400
 
     qid = _parse_uuid(question_id)
     question = SessionQuestion.query.filter_by(id=qid).first_or_404()
+    _qd0 = json.loads(question.raw_ai_json)
+    if _is_open_question(_qd0):
+        # 非選擇題：學生對照參考答案自評，✓ = 答對、✗ = 答錯
+        if answer not in (OPEN_CORRECT, OPEN_WRONG):
+            return jsonify({"error": "非選擇題請自評為 ✓ 或 ✗"}), 400
+    elif answer not in ("A", "B", "C", "D"):
+        return jsonify({"error": "答案必須為 A、B、C 或 D"}), 400
     session = PracticeSession.query.filter_by(session_id=question.session_id).first()
     if not session or session.student_id != g.user.id:
         return jsonify({"error": "無權操作此題目"}), 403
@@ -1292,21 +1482,12 @@ def submit_answer(question_id):
     ).count()
 
     q_disc, q_guess = _question_params(qdata)
-    # Scored answers on this topic before this one (decay of the step size)
-    items = _topic_answered_items(session.student_id, session.knowledge_code)
-    prior_attempts = max(0, len(items) - 1) if scored else len(items)
     theta_before = state.theta_ability
     expected_before = engine.get_expected_score(theta_before, question.question_difficulty, q_disc, q_guess)
+    items = _scored_history(session.student_id, session.knowledge_code).get(session.knowledge_code, [])
     if scored:
-        # 3PL score-function update (unbiased)
-        state.theta_ability = engine.update_theta(
-            theta_before,
-            question.question_difficulty,
-            is_correct,
-            discrimination_a=q_disc,
-            guessing_c=q_guess,
-            attempts=prior_attempts,
-        )
+        # θ = posterior mean over the topic's scored history, this answer included
+        _refresh_theta(state, items)
         state.updated_at = datetime.now(timezone.utc)
         # Track wrong answers on the bank question
         if not is_correct:
@@ -1315,7 +1496,7 @@ def submit_answer(question_id):
                 uq = UserQuestion.query.filter_by(id=_parse_uuid(uq_id)).first()
                 if uq:
                     uq.times_wrong = (uq.times_wrong or 0) + 1
-    se_after = engine.get_standard_error_from_items(state.theta_ability, items)
+    se_after = state.theta_se if state.theta_se is not None else 1.0
     mastery_after = engine.get_mastery(state.theta_ability)
     # Pick the next bank question from the updated θ (retry sessions replay a fixed list)
     if session.session_type != "retry":
@@ -1360,7 +1541,7 @@ def complete_session(session_id):
         if q not in all_qs:
             db.session.delete(q)
     session.total_questions = len(all_qs)
-    # Only scored questions count toward accuracy and passing; unanswered scored ones count as wrong
+    # Only scored questions count toward the session accuracy; unanswered scored ones count as wrong
     scored_qs = [q for q in all_qs if _is_scored(session, json.loads(q.raw_ai_json))]
     scored_total = len(scored_qs)
     scored_correct = sum(1 for q in scored_qs if q.is_correct)
@@ -1371,25 +1552,12 @@ def complete_session(session_id):
     theta_after = state_now.theta_ability if state_now else 0.0
     theta_before = session.initial_theta if session.initial_theta is not None else theta_after
 
-    # MAP re-estimate over the student's full scored history on this topic (prior N(0,1))
-    history = (
-        SessionQuestion.query.join(PracticeSession, SessionQuestion.session_id == PracticeSession.session_id)
-        .filter(PracticeSession.student_id == session.student_id, PracticeSession.knowledge_code == session.knowledge_code)
-        .filter(SessionQuestion.is_correct.isnot(None))
-        .all()
-    )
-    responses, diffs, discs, guesses = [], [], [], []
-    for q in history:
-        qd = json.loads(q.raw_ai_json)
-        if not _is_scored(q.session, qd):
-            continue
-        a, c = _question_params(qd)
-        responses.append(bool(q.is_correct))
-        diffs.append(q.question_difficulty)
-        discs.append(a)
-        guesses.append(c)
-    map_result = engine.estimate_theta_map(responses, diffs, discs, guesses)
-    se_topic = engine.get_standard_error_from_items(theta_after, list(zip(diffs, discs, guesses)))
+    # Evidence on this topic alone (prior N(0,1)): every scored answer so far, across sessions.
+    # The cross-topic prior helps selection and cold start but never counts toward passing.
+    items = _scored_history(session.student_id, session.knowledge_code).get(session.knowledge_code, [])
+    own = _own_posterior(items)
+    pass_probability = engine.probability_at_least(own, PASS_THETA)
+    se_topic = state_now.theta_se if state_now and state_now.theta_se is not None else own["se"]
 
     # Display accuracy: scored questions; a practice-only session (retry / all AI) shows its raw accuracy
     shown_correct, shown_total = (scored_correct, scored_total) if scored_total else (session.correct_count, session.total_questions)
@@ -1400,25 +1568,31 @@ def complete_session(session_id):
         theta_after=round(theta_after, 2),
         avg_se=se_topic,
     )
-    result["map_theta"] = map_result["theta"]
-    result["map_se"] = map_result["se"]
+    # kept for older clients: the estimate from this topic's own answers
+    result["map_theta"] = round(own["theta"], 2)
+    result["map_se"] = round(own["se"], 3)
     result["mastery"] = engine.get_mastery(theta_after)
     result["next_difficulty"] = engine.get_next_difficulty(theta_after, 1.0, 0.25)
     result["scored_total"] = scored_total
     result["scored_correct"] = scored_correct
 
-    # ── Pass this topic and unlock DAG children: normal session, enough scored questions, ≥90%
-    accuracy = scored_correct / scored_total if scored_total else 0.0
+    # ── Pass this topic and unlock DAG children: not a retry session, enough scored questions on
+    # the topic, and the posterior is confident enough that θ is above the pass line
     if session.session_type == "retry":
         pass_blocked = "retry"
-    elif scored_total < MIN_SCORED_FOR_PASS:
+    elif len(items) < MIN_SCORED_FOR_PASS:
         pass_blocked = "too_few_scored"
-    elif accuracy < PASS_ACCURACY:
+    elif pass_probability < PASS_CONFIDENCE:
         pass_blocked = "below_threshold"
     else:
         pass_blocked = None
     result["passed"] = pass_blocked is None
     result["pass_blocked_reason"] = pass_blocked
+    result["pass_probability"] = round(pass_probability, 3)
+    result["pass_required"] = PASS_CONFIDENCE
+    result["pass_theta"] = PASS_THETA
+    result["topic_scored_count"] = len(items)
+    result["min_scored_for_pass"] = MIN_SCORED_FOR_PASS
     if pass_blocked is None and state_now:
         from knowledge_graph import get_children, can_unlock
         state_now.is_passed = True
@@ -1454,6 +1628,8 @@ def complete_session(session_id):
                 "order_index": q.order_index,
                 "question": qdata["question"],
                 "options": qdata.get("options"),
+                "question_kind": qdata.get("question_kind", "mcq"),
+                "reference_answer": qdata.get("reference_answer", ""),
                 "student_answer": q.student_answer,
                 "correct_answer": qdata["correct_answer"],
                 "is_correct": q.is_correct,
@@ -4014,12 +4190,15 @@ def update_user_question(question_id):
         uq.question_type = data["question_type"]
     if "difficulty_level" in data or "difficulty" in data:
         lvl = _normalize_difficulty(data.get("difficulty_level") or data.get("difficulty"))
-        uq.difficulty_level = lvl
-        uq.difficulty_b = DIFFICULTY_TO_B.get(lvl, 0.0)
-        qdata["difficulty_level"] = lvl
-        qdata["difficulty"] = lvl
-        qdata["difficulty_b"] = uq.difficulty_b
-        uq.raw_ai_json = json.dumps(qdata, ensure_ascii=False)
+        # Only a changed level resets b to that level's anchor; saving other edits keeps the
+        # question's own b (e.g. the one derived from its territory-wide correct rate)
+        if lvl != uq.difficulty_level:
+            uq.difficulty_level = lvl
+            uq.difficulty_b = DIFFICULTY_TO_B.get(lvl, 0.0)
+            qdata["difficulty_level"] = lvl
+            qdata["difficulty"] = lvl
+            qdata["difficulty_b"] = uq.difficulty_b
+            uq.raw_ai_json = json.dumps(qdata, ensure_ascii=False)
     if "difficulty_b" in data:
         try:
             uq.difficulty_b = float(data["difficulty_b"])
@@ -4170,9 +4349,10 @@ def get_dashboard():
             total_seconds += 60  # single answered question ~1 min
 
     # Average theta across topics the student has actually been measured on (≥1 scored answer)
+    measured = _scored_history(sid)
     states = [
         s for s in StudentKnowledgeState.query.filter_by(student_id=sid).all()
-        if _topic_answered_items(sid, s.knowledge_code)
+        if measured.get(s.knowledge_code)
     ]
     avg_theta = round(sum(s.theta_ability for s in states) / len(states), 2) if states else 0.0
 
@@ -4310,7 +4490,7 @@ if __name__ == "__main__":
         except Exception:
             pass
     # Production by default (waitress, multi-threaded); FLASK_DEBUG=1 for the Flask dev server
-    host = os.getenv("HOST", "127.0.0.1")
+    host = os.getenv("HOST", "0.0.0.0")
     port = int(os.getenv("PORT", "5001"))
     if os.getenv("FLASK_DEBUG", "").lower() in ("1", "true", "yes"):
         app.run(debug=True, host=host, port=port)

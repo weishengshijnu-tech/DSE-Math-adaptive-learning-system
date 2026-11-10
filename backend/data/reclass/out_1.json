@@ -1,0 +1,737 @@
+[
+ {
+  "pair_key": "DSE-2012-P2-Q01",
+  "target": "J-07",
+  "reason": "整數指數的乘除冪"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q02",
+  "target": "J-03",
+  "reason": "平方差/展開化簡"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q03",
+  "target": "J-03",
+  "reason": "恆等式比較系數"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q04",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q05",
+  "target": "J-06",
+  "reason": "聯立一次方程"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q06",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q07",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q08",
+  "target": "J-08",
+  "reason": "百分數求已婚百分率"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q09",
+  "target": "J-05",
+  "reason": "由代數比求比 x:y"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q10",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q11",
+  "target": "J-05",
+  "reason": "兩段時間的平均速率（加權）"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q12",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q13",
+  "target": "J-01",
+  "reason": "有效數字與小數位近似"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q14",
+  "target": "J-02",
+  "reason": "量度誤差求最大段數"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q15",
+  "target": "J-12",
+  "reason": "四邊形面積"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q16",
+  "target": "J-12",
+  "reason": "由弧長求扇形半徑/圓心角，扇形環相關長度"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q17",
+  "target": "J-12",
+  "reason": "平行四邊形與三角形面積比較"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q18",
+  "target": "J-15",
+  "reason": "直角三角形三角比求邊"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q19",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q20",
+  "target": "J-11",
+  "reason": "圓內角與圓周角"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q21",
+  "target": "J-12",
+  "reason": "圓內陰影面積（扇形/三角形）"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q22",
+  "target": "J-09",
+  "reason": "正多邊形內角與外角"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q23",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q24",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q25",
+  "target": "J-14",
+  "reason": "直線方程圖像的斜率/截距符號"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q26",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q27",
+  "target": "J-16",
+  "reason": "簡單概率（整除5）"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q28",
+  "target": "J-16",
+  "reason": "幹葉圖簡單概率"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q29",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q30",
+  "target": "J-16",
+  "reason": "平均數與中位數"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q31",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q32",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q33",
+  "target": "J-07",
+  "reason": "十六進制轉換展開（數系，同初中樣例歸 J-07）"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q34",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q35",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q36",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q37",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q38",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q39",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q40",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q41",
+  "target": "J-11",
+  "reason": "圓切線與圓周角"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q42",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q43",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q44",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2012-P2-Q45",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q01",
+  "target": "J-07",
+  "reason": "整數指數律"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q02",
+  "target": "J-04",
+  "reason": "變換公式主項"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q03",
+  "target": "J-03",
+  "reason": "分組因式分解"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q04",
+  "target": "J-01",
+  "reason": "有效數字與小數位近似"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q05",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q06",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q07",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q08",
+  "target": "J-03",
+  "reason": "恆等式比較系數"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q09",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q10",
+  "target": "J-08",
+  "reason": "盈虧百分率"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q11",
+  "target": "J-08",
+  "reason": "複利息"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q12",
+  "target": "J-05",
+  "reason": "地圖比例尺"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q13",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q14",
+  "target": "J-14",
+  "reason": "直線圖像斜率/截距符號"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q15",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q16",
+  "target": "J-12",
+  "reason": "半圓內陰影面積"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q17",
+  "target": "J-13",
+  "reason": "圓錐+半球總表面面積"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q18",
+  "target": "J-12",
+  "reason": "梯形與三角形面積比"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q19",
+  "target": "J-11",
+  "reason": "圓內角與等弦"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q20",
+  "target": "J-15",
+  "reason": "方位角"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q21",
+  "target": "J-09",
+  "reason": "正多邊形內外角"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q22",
+  "target": "J-15",
+  "reason": "3:4:5 型直角三角形的餘弦比"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q23",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q24",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q25",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q26",
+  "target": "J-16",
+  "reason": "簡單概率（積為奇數）"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q27",
+  "target": "J-16",
+  "reason": "平均數、眾數、中位數"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q28",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q29",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q30",
+  "target": "J-16",
+  "reason": "圓形圖"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q31",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q32",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q33",
+  "target": "J-07",
+  "reason": "十六進制展開（同樣例歸 J-07）"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q34",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q35",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q36",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q37",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q38",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q39",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q40",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q41",
+  "target": "J-11",
+  "reason": "圓切線與圓周角"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q42",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q43",
+  "target": "J-14",
+  "reason": "坐標平面三角形外心"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q44",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2013-P2-Q45",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q01",
+  "target": "J-07",
+  "reason": "整數指數律"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q02",
+  "target": "J-03",
+  "reason": "因式分解"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q03",
+  "target": "J-03",
+  "reason": "恆等式"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q04",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q05",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q06",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q07",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q08",
+  "target": "J-06",
+  "reason": "聯立一次方程文字題"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q09",
+  "target": "J-08",
+  "reason": "百分數少20%求人數"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q10",
+  "target": "J-08",
+  "reason": "百分變化與扇形面積"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q11",
+  "target": "J-02",
+  "reason": "量度誤差求面積範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q12",
+  "target": "J-05",
+  "reason": "連比比較大小"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q13",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q14",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q15",
+  "target": "J-12",
+  "reason": "複合圖形面積"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q16",
+  "target": "J-10",
+  "reason": "正方形與全等三角形求角"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q17",
+  "target": "J-12",
+  "reason": "梯形與三角形面積"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q18",
+  "target": "J-15",
+  "reason": "直角三角形三角比求邊"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q19",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q20",
+  "target": "J-11",
+  "reason": "半圓上圓周角"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q21",
+  "target": "J-11",
+  "reason": "等弦對等角/圓心角"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q22",
+  "target": "J-09",
+  "reason": "正多邊形內外角"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q23",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q24",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q25",
+  "target": "J-14",
+  "reason": "兩直線圖像的斜率/截距符號"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q26",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q27",
+  "target": "J-16",
+  "reason": "簡單概率"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q28",
+  "target": "J-16",
+  "reason": "平均數"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q29",
+  "target": "J-16",
+  "reason": "圓形圖"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q30",
+  "target": "J-16",
+  "reason": "幹葉圖與全距"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q31",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q32",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q33",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q34",
+  "target": "J-07",
+  "reason": "二進制轉換（同樣例歸 J-07）"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q35",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q36",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q37",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q38",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q39",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q40",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q41",
+  "target": "J-11",
+  "reason": "圓切線、弦切角"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q42",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q43",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q44",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2014-P2-Q45",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q01",
+  "target": "J-03",
+  "reason": "多項式展開"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q02",
+  "target": "J-07",
+  "reason": "整數指數律"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q03",
+  "target": "J-06",
+  "reason": "聯立一次方程"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q04",
+  "target": "J-01",
+  "reason": "有效數字與小數位近似"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q05",
+  "target": "J-03",
+  "reason": "恆等式"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q06",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q07",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q08",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q09",
+  "target": "J-08",
+  "reason": "連續增減百分率"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q10",
+  "target": "J-08",
+  "reason": "複利息"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q11",
+  "target": "J-05",
+  "reason": "連比"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q12",
+  "target": "keep",
+  "reason": "屬高中內容或不在初中範圍"
+ }
+]

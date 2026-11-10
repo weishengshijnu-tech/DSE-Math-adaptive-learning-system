@@ -371,7 +371,7 @@ def run(source_dir=DEFAULT_SOURCE, dry_run=False, report_path=None, compile_fn=c
         shutil.rmtree(upload_dir, ignore_errors=True)
         return write_report(report_path, converted, skipped, problems, duplicates, dry_run=True)
 
-    from app import app, db, _pending_review_owner_id  # runs startup migrations on the target DB
+    from app import app, db, _pending_review_owner_id, rescale_b_from_correct_rate  # runs startup migrations on the target DB
     from models import UserQuestion
 
     created = updated = 0
@@ -395,6 +395,8 @@ def run(source_dir=DEFAULT_SOURCE, dry_run=False, report_path=None, compile_fn=c
                     setattr(uq, k, v)
                 updated += 1
         db.session.commit()
+        # each question's own anchor b from its territory-wide correct rate (level labels unchanged)
+        rescale_b_from_correct_rate()
         rows = [
             {"id": str(uq.id), "exam_year": uq.exam_year, "question_number": uq.question_number,
              "source_label": uq.source_label, "is_approved": uq.is_approved}

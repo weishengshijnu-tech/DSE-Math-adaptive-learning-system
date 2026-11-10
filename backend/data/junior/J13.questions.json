@@ -1,0 +1,1329 @@
+{
+ "topic": "J-13",
+ "questions": [
+  {
+   "num": 1,
+   "source_exam": "香港中學文憑 樣本試卷 卷一 第6題",
+   "exam_year": null,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "圖中所示的立體由上下兩部分連接而成：上部分為一個半徑 r cm 的半球體；下部分為一個高 20 cm 及底半徑 r cm 的直立圓錐體。已知圓錐體的體積為半球體的體積的 2 倍。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 r 的值。"
+    },
+    {
+     "label": "(b)",
+     "text": "以 π 表示該立體的體積。"
+    }
+   ],
+   "reference_answer": "(a) 5 (b) 250π cm³",
+   "solution": "(a) ∵ 圓錐體的體積 = 2 × 半球體的體積\n∴ \\(\\begin{array}{l}\\frac{1}{3}\\pi \\times r^{2}\\times 20=2\\times \\frac{2}{3}\\pi \\times r^{3}\\\\ \\frac{20}{3}=\\frac{4}{3}r\\\\ r=\\underline{5}\\end{array}\\)\n(b) 該立體的體積\\(\\begin{array}{l}=\\left( \\frac{1}{3}\\pi \\times 5^{2}\\times 20+\\frac{2}{3}\\pi \\times 5^{3} \\right)\\text{ cm}^{3}\\\\ =\\underline{250\\pi \\text{ cm}^{3}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 2,
+   "source_exam": "香港中學會考 2006 卷二 第18題",
+   "exam_year": 2006,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "圖中所示的立體由上下兩部分連接而成：上部分為一個半徑 r cm 的半球體；下部分為一個高 18 cm 及底半徑 r cm 的圓柱體。已知圓柱體的體積為半球體的體積的 3 倍。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 r 的值。"
+    },
+    {
+     "label": "(b)",
+     "text": "以 π 表示該立體的總表面面積。"
+    }
+   ],
+   "reference_answer": "(a) 9 (b) 567π cm²",
+   "solution": "(a) ∵ 圓柱體的體積 = 3 × 半球體的體積\n∴ \\(\\begin{array}{l}\\pi \\times r^{2}\\times 18=3\\times \\frac{2}{3}\\pi \\times r^{3}\\\\ 18=2r\\\\ r=\\underline{9}\\end{array}\\)\n(b) 該立體的總表面面積\\(\\begin{array}{l}=(2\\pi \\times 9^{2}+2\\pi \\times 9\\times 18+\\pi \\times 9^{2}\\text{) cm}^{2}\\\\ =\\underline{567\\pi \\text{ cm}^{2}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 3,
+   "source_exam": "香港中學文憑 2012 卷一 第9題",
+   "exam_year": 2012,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j13_q03.png",
+   "kind": "open",
+   "stem": "在圖中，實心直立角柱 PQRSTU 的體積為 1080 cm³。已知 ∠ PQR = 90°，QR = 12 cm及 QU = 20 cm。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 PQ 的長度。"
+    },
+    {
+     "label": "(b)",
+     "text": "求角柱 PQRSTU 的總表面面積。"
+    }
+   ],
+   "reference_answer": "(a) 9 cm (b) 828 cm²",
+   "solution": "(a) 設 PQ = x cm。\n角柱 PQRSTU 的體積\\(=1080\\text{ cm}^{3}\\)\n\\(\\begin{array}{l}\\frac{1}{2}\\times 12\\times x\\times 20=1080\\\\ 120x=1080\\\\ x=9\\end{array}\\)\n∴ PQ 的長度是 9 cm。\n(b) 在 △PQR 中，\n\\(\\begin{array}{l}PR^{2}=PQ^{2}+QR^{2}\\\\ PR=\\sqrt{9^{2}+12^{2}}\\text{ cm}\\\\ =15\\text{ cm}\\end{array}\\) (畢氏定理)\n角柱 PQRSTU 的總表面面積\n\\(\\begin{array}{l}=\\left[ (9+12+15)\\times 20+\\frac{1}{2}\\times 9\\times 12\\times 2 \\right]\\text{cm}^{2}\\\\ =\\underline{\\text{828 cm}^{2}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 4,
+   "source_exam": "香港中學文憑 2012 卷一 第9題",
+   "exam_year": 2012,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j13_q04.png",
+   "kind": "open",
+   "stem": "在圖中，實心直立角柱 JKMNZWXY 的體積為 6750 cm³。該角柱的底 WXYZ 為一個梯形，其中 WZ 平行於 XY。已知 ∠XWZ = 90°，WX = 30 cm，WZ = 23 cm 及 KX = 15 cm。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 XY 的長度。"
+    },
+    {
+     "label": "(b)",
+     "text": "求角柱 JKMNZWXY 的總表面面積。"
+    }
+   ],
+   "reference_answer": "(a) 7 cm (b) 2310 cm²",
+   "solution": "(a) 設XY = x cm。\n角柱 JKMNZWXY 的體積\\(=6750\\text{ cm}^{3}\\)\n\\(\\begin{array}{l}\\frac{1}{2}\\times (x+23)\\times 30\\times 15=6750\\\\ x+23=6750\\div 225\\\\ x=7\\end{array}\\)\n∴ XY 的長度是 7 cm。\n(b) 設 P 為 WZ 上的一點，使 YP⊥WZ。\n\\(\\begin{array}{l}PZ=WZ-WP\\\\ =(23-7)\\text{ cm}\\\\ =16\\text{ cm}\\end{array}\\)\n在 △PYZ 中，\n\\(\\begin{array}{l}YZ^{2}=PY^{2}+PZ^{2}\\\\ YZ=\\sqrt{30^{2}+16^{2}}\\text{ cm}\\\\ =34\\text{ cm}\\end{array}\\) (畢氏定理)\n角柱 JKMNZWXY 的總表面面積\n\\(\\begin{array}{l}=\\left[ (7+30+23+34)\\times 15+\\frac{1}{2}\\times (7+23)\\times 30\\times 2 \\right]\\text{ cm}^{2}\\\\ =\\underline{2310\\text{ cm}^{2}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 5,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "已知兩個相似圓柱體的體積的比為 27 : 64。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求較大圓柱體的底半徑與較小圓柱體的底半徑的比。"
+    },
+    {
+     "label": "(b)",
+     "text": "若較小圓柱體的總表面面積為 81 cm²，求較大圓柱體的總表面面積。"
+    }
+   ],
+   "reference_answer": "(a) 4 : 3 (b) 144 cm²",
+   "solution": "(a) \\(\\begin{array}{l}\\left( \\frac{\\text{較大圓柱體的底半徑}}{\\text{較小圓柱體的底半徑}} \\right)^{3}=\\frac{64}{27}\\\\ \\frac{\\text{較大圓柱體的底半徑}}{\\text{較小圓柱體的底半徑}}=\\frac{4}{3}\\end{array}\\)\n∴ 所求的比是 4 : 3。\n(b) \\(\\begin{array}{l}\\frac{\\text{較大圓柱體的總表面面積}}{\\text{較小圓柱體的總表面面積}}=\\left( \\frac{4}{3} \\right)^{2}\\\\ \\frac{\\text{較大圓柱體的總表面面積}}{81\\text{ cm}^{2}}=\\frac{16}{9}\\\\ \\text{較大圓柱體的總表面面積}=\\frac{16}{9}\\times 81\\text{ cm}^{2}\\\\ =\\underline{144\\text{ cm}^{2}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 6,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "已知兩個底為正方形的相似角柱的體積的比為 8 : 27。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求較小角柱與較大角柱的底的邊長之比。"
+    },
+    {
+     "label": "(b)",
+     "text": "已知替一個角柱髹上油漆的成本與其總表面面積成正比例。若替較大角柱髹上油漆的成本是 \\$432，求替兩個角柱髹上油漆的總成本。"
+    }
+   ],
+   "reference_answer": "(a) 2 : 3 (b) \\$624",
+   "solution": "(a) \\(\\begin{array}{l}\\left( \\frac{\\text{較小角柱的底的邊長}}{\\text{較大角柱的底的邊長}} \\right)^{3}=\\frac{8}{27}\\\\ \\frac{\\text{較小角柱的底的邊長}}{\\text{較大角柱的底的邊長}}=\\frac{2}{3}\\end{array}\\)\n∴ 所求的比是 2 : 3。\n(b) \\(\\begin{array}{l}\\frac{\\text{較小角柱的總表面面積}}{\\text{較大角柱的總表面面積}}=\\left( \\frac{2}{3} \\right)^{2}\\\\ =\\frac{4}{9}\\end{array}\\)\n替兩個角柱髹上油漆的總成本\\(\\begin{array}{l}=\\$\\left( 432\\times \\frac{4}{9}+432 \\right)\\\\ =\\underline{\\$624}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 7,
+   "source_exam": "香港中學文憑 2019 卷一 第9題",
+   "exam_year": 2019,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某兩半球體的體積之和為 4032π cm³。較大的半球體的半徑等於較小的半球體的半徑的 3 倍。以 π 表示",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "較小的半球體的體積；"
+    },
+    {
+     "label": "(b)",
+     "text": "該兩半球體的表面面積之和。"
+    }
+   ],
+   "reference_answer": "(a) 144π cm³ (b) 1080π cm²",
+   "solution": "(a) 設較小半球體的半徑為 r cm。\n\\(\\begin{array}{l}\\frac{2}{3}\\times \\pi \\times (3r)^{3}+\\frac{2}{3}\\times \\pi \\times r^{3}=4032\\pi \\\\ 27r^{3}+r^{3}=6048 \\\\ r^{3}=216\\\\ r=6\\end{array}\\)\n較小的半球體的體積\n\\(\\begin{array}{l}=\\frac{2}{3}\\pi (6)^{3}\\text{ cm}^{3}\\\\ =\\underline{144\\pi \\text{ cm}^{3}}\\end{array}\\)\n(b) 該兩半球體的表面面積之和\n\\(\\begin{array}{l}=[3\\pi (6\\times 3)^{2}+3\\pi (6)^{2}]\\text{ cm}^{2}\\\\ =\\underline{1080\\pi \\text{ cm}^{2}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 8,
+   "source_exam": "香港中學會考 2008 卷一 第13題",
+   "exam_year": 2008,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j13_q08.png",
+   "kind": "open",
+   "stem": "圖 (a) 所示為扇形薄紙片 OXYZ，其中 OX = 20 cm 及反角 XOZ = 216°。把 OX 與 OZ 連接，OXYZ 可屈成一個直立圓錐體，如圖 (b) 所示。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該圓錐體的曲面面積，答案以 π 表示。"
+    },
+    {
+     "label": "(b)",
+     "text": "求該圓錐體的體積，答案以 π 表示。"
+    }
+   ],
+   "reference_answer": "(a) 240π cm² (b) 768π cm³",
+   "solution": "(a) 該圓錐體的曲面面積 = 扇形 OXYZ 的面積\n\\(\\begin{array}{l}=\\frac{216^{\\circ}}{360^{\\circ}}\\times \\pi \\times 20^{2}\\text{ cm}^{2}\\\\ =\\underline{240\\pi \\text{ cm}^{2}}\\end{array}\\)\n(b) 設該圓錐體的底半徑為 r cm。\n∵ 該圓錐體的底圓周 = 弧 XYZ 的長度\n∴ \\(\\begin{array}{l}2\\pi r=\\frac{216^{\\circ}}{360^{\\circ}}\\times 2\\pi \\times 20\\\\ r=12\\end{array}\\)\n該圓錐體的高\\(\\begin{array}{l}=\\sqrt{20^{2}-12^{2}}\\text{ cm}\\\\ =16\\text{ cm}\\end{array}\\) (畢氏定理)\n該圓錐體的體積\\(\\begin{array}{l}=\\frac{1}{3}\\times \\pi \\times 12^{2}\\times 16\\text{ cm}^{3}\\\\ =\\underline{768\\pi \\text{ cm}^{3}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": [
+    "formula_reconstructed_from_solution"
+   ]
+  },
+  {
+   "num": 9,
+   "source_exam": "香港中學文憑 2018 卷一 第14題",
+   "exam_year": 2018,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "一底半徑為 20 cm 及高為 10 cm 的直立圓柱形的容器與一底半徑為 22 cm 及高為 33 cm 的倒置直立圓錐形的器皿均鉛垂放置。該容器載滿了水。現將該容器內的水倒入該器皿內。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該器皿內水的體積，答案以 π 表示。"
+    },
+    {
+     "label": "(b)",
+     "text": "求該器皿內水的深度。"
+    },
+    {
+     "label": "(c)",
+     "text": "若將一半徑為 9 cm 的實心金屬球體隨後放進該器皿內，且該球體完全浸入水中，水會否溢出？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 4000π cm³ (b) 30 cm (c) 水不會溢出（金屬球體的體積 972π cm³ < 器皿內尚餘空間的體積 1324π cm³）",
+   "solution": "(a) 該器皿內水的體積\n= 直立圓柱形容器的體積\n\\(\\begin{array}{l}=\\pi \\times 20^{2}\\times 10\\text{ cm}^{3}\\\\ =\\underline{4000\\pi \\text{ cm}^{3}}\\end{array}\\)\n(b) 設該器皿內水面的半徑和水的深度分別為 r cm 和 h cm。\n參看右圖。\n利用相似三角形，可得：\n\\(\\begin{array}{l}\\frac{r}{22}=\\frac{h}{33}\\\\ r=\\frac{2}{3}h\\end{array}\\)\n\\(\\begin{array}{l}\\frac{1}{3}\\pi r^{2}h=4000\\pi \\\\ \\frac{1}{3}\\pi \\left( \\frac{2}{3}h \\right)^{2}h=4000\\pi \\\\ \\frac{4}{27}h^{3}=4000\\\\ h^{3}=27\\,000\\\\ h=30\\end{array}\\)\n∴ 該器皿內水的深度是 30 cm。\n(c) 該器皿內尚餘的空間的體積\n\\(\\begin{array}{l}=\\left[ \\frac{1}{3}\\pi (22)^{2}(33)-4000\\pi \\right]\\text{ cm}^{3}\\\\ =1324\\pi \\text{ cm}^{3}\\end{array}\\)\n實心金屬球體的體積\n\\(\\begin{array}{l}=\\frac{4}{3}\\pi \\times 9^{3}\\text{ cm}^{3}\\\\ =972\\pi \\text{ cm}^{3}\\\\ <1324\\pi \\text{ cm}^{3}\\end{array}\\)\n∴ 水不會溢出。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 10,
+   "source_exam": "香港中學文憑 2013 卷一 第13題",
+   "exam_year": 2013,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某工場內，36 個完全相同且底半徑均為 r cm 的實心金屬直立圓柱體被熔化，並重鑄成 2 個完全相同、底半徑均為 R cm 及高均為 32 cm 的較大的實心金屬直立圓柱體。已知較大的圓柱體的底面積為較小的圓柱體的底面積的 9 倍。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求"
+    },
+    {
+     "label": "(a)(i)",
+     "text": "r : R；"
+    },
+    {
+     "label": "(a)(ii)",
+     "text": "較小的圓柱體的高。"
+    },
+    {
+     "label": "(b)",
+     "text": "某工匠聲稱較大的圓柱體與較小的圓柱體相似。你是否同意？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a)(i) 1 : 3 (a)(ii) 16 cm (b) 不同意（高的比 1 : 2 ≠ 底半徑的比 1 : 3，兩者並不相似）",
+   "solution": "(a) (i) ∵ 較大的圓柱體的底面積為較小的圓柱體的底面積的 9 倍。\n∴ \\(\\begin{array}{l}\\pi R^{2}=9\\pi r^{2}\\\\ \\left( \\frac{r}{R} \\right)^{2}=\\frac{1}{9}\\\\ \\frac{r}{R}=\\frac{1}{3}\\end{array}\\)\n∴ \\(r:R=\\underline{1:3}\\)\n(ii) 設較小的圓柱體的高為 h cm。\n\\(\\begin{array}{l}36\\times \\pi r^{2}h=2\\times \\pi R^{2}\\times 32\\\\ h=\\left( \\frac{R}{r} \\right)^{2}\\times \\frac{64}{36}\\\\ =9\\times \\frac{64}{36}\\\\ =16\\end{array}\\)\n∴ 較小的圓柱體的高是 16 cm。\n(b) \\(\\begin{array}{l}\\frac{\\text{較小的圓柱體的高}}{\\text{較大的圓柱體的高}}=\\frac{16}{32}\\\\ =\\frac{1}{2}\\\\ \\ne \\frac{1}{3}\\end{array}\\)\n∴ 較大的圓柱體與較小的圓柱體並不相似。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 11,
+   "source_exam": "香港中學文憑 2017 卷一 第12題",
+   "exam_year": 2017,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "把一底面積為 160 cm² 及高為 133 cm 的實心金屬直立圓柱體熔化，並重鑄成兩個相似的實心直立角錐體。該兩個角錐體的底均為正方形。較小的角錐體的底面積與較大的角錐體的底面積之比為 4 : 25。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求較小的角錐體的體積。"
+    },
+    {
+     "label": "(b)",
+     "text": "若較小的角錐體的底的邊長為 16 cm，求較小的角錐體的總表面面積。"
+    }
+   ],
+   "reference_answer": "(a) 1280 cm³ (b) 800 cm²",
+   "solution": "(a) \\(\\begin{array}{l}\\frac{\\text{較小的角錐體的體積}}{\\text{較大的角錐體的體積}}=\\left( \\sqrt{\\frac{4}{25}} \\right)^{3}\\\\ =\\frac{8}{125}\\end{array}\\)\n兩個角錐體的總體積\\(\\begin{array}{l}=160\\times 133\\text{ cm}^{3}\\\\ =21\\,280\\text{ cm}^{3}\\end{array}\\)\n較小的角錐體的體積\\(\\begin{array}{l}=21\\,280\\times \\frac{8}{8+125}\\text{ cm}^{3}\\\\ =\\underline{1280\\text{ cm}^{3}}\\end{array}\\)\n(b) 設較小的角錐體的高為 h cm。\n\\(\\begin{array}{l}\\frac{1}{3}\\times 16^{2}\\times h=1280\\\\ 256h=3840\\\\ h=15\\end{array}\\)\n參看右圖。\n\\(\\begin{array}{l}AB=\\frac{16}{2}\\text{ cm}\\\\ =\\text{8 cm}\\end{array}\\)\n\\(\\begin{array}{l}VB^{2}=VA^{2}+AB^{2}\\\\ VB=\\sqrt{VA^{2}+AB^{2}}\\\\ =\\sqrt{15^{2}+8^{2}}\\text{ cm}\\\\ =17\\text{ cm}\\end{array}\\) (畢氏定理)\n較小的角錐體的總表面面積\n\\(\\begin{array}{l}=\\left( 16^{2}+4\\times \\frac{1}{2}\\times 16\\times 17 \\right)\\text{ cm}^{2}\\\\ =\\underline{800\\text{ cm}^{2}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 12,
+   "source_exam": "香港中學文憑 2025 卷一 第14題",
+   "exam_year": 2025,
+   "paper": "一",
+   "is_new": true,
+   "figure": null,
+   "kind": "open",
+   "stem": "某實心金屬直立圓錐體的高和底半徑分別為 15 cm 和 36 cm。把該圓錐體以一平行於其底的平面分成一個圓錐體和一個平截頭體 A。已知 A 的高為 5 cm。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "以 π 表示 A 的體積。"
+    },
+    {
+     "label": "(b)",
+     "text": "以 π 表示 A 的總表面面積。"
+    },
+    {
+     "label": "(c)",
+     "text": "把 A 熔化，並重鑄成三個完全相同的實心正方體。該三個正方體的總表面面積是否超過 A 的總表面面積？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 4560π cm³ (b) 2652π cm² (c) 不超過",
+   "solution": "(a) 設較小圓錐體的高和底半徑分別為 h cm 和 r cm。\nh = 15 − 5 = 10\n利用相似三角形，可得：\n\\(\\begin{array}{l}\\frac{r}{36}=\\frac{10}{15}\\\\ r=24\\end{array}\\)\nA 的體積\\(\\begin{array}{l}=\\left( \\frac{1}{3}\\pi \\times 36^{2}\\times 15-\\frac{1}{3}\\pi \\times 24^{2}\\times 10 \\right)\\text{ cm}^{3}\\\\ =\\underline{4560\\pi \\text{ cm}^{3}}\\end{array}\\)\n(b) 參看右圖。\n在 △VXY 中，\n\\(\\begin{array}{l}VY^{2}=VX^{2}+XY^{2} (\\text{畢氏定理})\\\\ VY=\\sqrt{15^{2}+36^{2}}\\text{ cm}\\\\ =39\\text{ cm}\\end{array}\\)\n在 △VPQ 中，\n\\(\\begin{array}{l}VQ^{2}=VP^{2}+PQ^{2} (\\text{畢氏定理})\\\\ VQ=\\sqrt{10^{2}+24^{2}}\\text{ cm}\\\\ =26\\text{ cm}\\end{array}\\)\nA 的總表面面積\\(\\begin{array}{l}=(\\pi \\times 36\\times 39-\\pi \\times 24\\times 26+\\pi \\times 24^{2}+\\pi \\times 36^{2}\\text{) cm}^{2}\\\\ =\\underline{2652\\pi \\text{ cm}^{2}}\\end{array}\\)\n(c) 設每個正方體的邊長為 d cm。\n該三個正方體的總體積 = A 的體積\n\\(\\begin{array}{l}3\\times d^{3}=4560\\pi \\\\ d^{3}=1520\\pi \\\\ d=\\sqrt[3]{1520\\pi }\\end{array}\\)\n該三個正方體的總表面面積\\(\\begin{array}{l}=3\\times 6(\\sqrt[3]{1520\\pi })^{2}\\text{ cm}^{2}\\\\ \\approx 5104.2838\\text{ cm}^{2}\\\\ <2652\\pi \\text{ cm}^{2}\\end{array}\\)\n∴ 該三個正方體的總表面面積並不超過 A 的總表面面積。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 13,
+   "source_exam": "香港中學文憑 2025 卷一 第14題",
+   "exam_year": 2025,
+   "paper": "一",
+   "is_new": true,
+   "figure": null,
+   "kind": "open",
+   "stem": "某實心金屬直立圓錐體的高和底半徑分別為 72 cm 和 21 cm。把該圓錐體以一平行於其底的平面分成一個圓錐體和一個平截頭體 P。已知 P 的高為 48 cm。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "以 π 表示 P 的體積。"
+    },
+    {
+     "label": "(b)",
+     "text": "以 π 表示 P 的總表面面積。"
+    },
+    {
+     "label": "(c)",
+     "text": "把 P 熔化，並重鑄成一個實心球體。該球體的表面面積是否超過 P 的總表面面積？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 10192π cm³ (b) 1890π cm² (c) 不超過",
+   "solution": "(a) 設較小圓錐體的高和底半徑分別為 h cm 和 r cm。\nh = 72 − 48 = 24\n利用相似三角形，可得：\n\\(\\begin{array}{l}\\frac{r}{21}=\\frac{24}{72}\\\\ r=7\\end{array}\\)\nP 的體積\\(\\begin{array}{l}=\\left( \\frac{1}{3}\\pi \\times 21^{2}\\times 72-\\frac{1}{3}\\pi \\times 7^{2}\\times 24 \\right)\\text{ cm}^{3}\\\\ =\\underline{10\\,192\\pi \\text{ cm}^{3}}\\end{array}\\)\n(b) 參看右圖。\n在 △VAB 中，\n\\(\\begin{array}{l}VB^{2}=VA^{2}+AB^{2} (\\text{畢氏定理})\\\\ VB=\\sqrt{72^{2}+21^{2}}\\text{ cm}\\\\ =75\\text{ cm}\\end{array}\\)\n在 △VCD 中，\n\\(\\begin{array}{l}VD^{2}=VC^{2}+CD^{2} (\\text{畢氏定理})\\\\ VD=\\sqrt{24^{2}+7^{2}}\\text{ cm}\\\\ =25\\text{ cm}\\end{array}\\)\nP 的總表面面積\\(\\begin{array}{l}=(\\pi \\times 21\\times 75-\\pi \\times 7\\times 25+\\pi \\times 7^{2}+\\pi \\times 21^{2}\\text{) cm}^{2}\\\\ =\\underline{1890\\pi \\text{ cm}^{2}}\\end{array}\\)\n(c) 設該球體的半徑為 r cm。\n該球體的體積 = P 的體積\n\\(\\begin{array}{l}\\frac{4}{3}\\pi r^{3}=10\\,192\\pi \\\\ r^{3}=7644\\\\ r=\\sqrt[3]{7644}\\end{array}\\)\n該球體的表面面積\\(\\begin{array}{l}=4\\pi (\\sqrt[3]{7644})^{2}\\text{ cm}^{2}\\\\ \\approx 1552\\pi \\text{ cm}^{2}\\\\ <1890\\pi \\text{ cm}^{2}\\end{array}\\)\n∴ 該球體的表面面積並不超過 P 的總表面面積。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 14,
+   "source_exam": "香港中學文憑 2022 卷一 第13題",
+   "exam_year": 2022,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "現有兩個實心金屬球體。較小的球體的表面面積與較大的球體的表面面積之比為 25 : 49。較大的球體的半徑為 21 cm。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "以 π 表示較小的球體的體積。"
+    },
+    {
+     "label": "(b)",
+     "text": "把該兩個球體熔化，並重鑄成兩個實心直立圓錐體 P 和 Q。已知 P 的高和底半徑分別為 13 cm 和 12 cm。伊琳得知 Q 的底半徑為 36 cm。伊琳聲稱 P 與 Q 相似。你是否同意？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 4500π cm³ (b) 不同意（P 與 Q 並不相似）",
+   "solution": "(a) 較大的球體的體積\\(\\begin{array}{l}=\\frac{4}{3}\\pi \\times 21^{3}\\text{ cm}^{3}\\\\ =12\\,348\\pi \\text{ cm}^{3}\\end{array}\\)\n\\(\\begin{array}{l}\\frac{\\text{較小的球體的體積}}{\\text{較大的球體的體積}}=\\left( \\sqrt{\\frac{25}{49}} \\right)^{3}\\\\ \\frac{\\text{較小的球體的體積}}{12\\,348\\pi \\text{ cm}^{3}}=\\frac{125}{343}\\\\ \\text{較小的球體的體積}=\\underline{4500\\pi \\text{ cm}^{3}}\\end{array}\\)\n(b) P 的體積\\(\\begin{array}{l}=\\frac{1}{3}\\pi \\times 12^{2}\\times 13\\text{ cm}^{3}\\\\ =624\\pi \\text{ cm}^{3}\\end{array}\\)\nQ 的體積\\(\\begin{array}{l}=\\text{該兩個球體的總體積}- P \\text{的體積}\\\\ =[(4500\\pi +12\\,348\\pi )-624\\pi ]\\text{ cm}^{3}\\\\ =16\\,224\\pi \\text{ cm}^{3}\\end{array}\\)\n\\(\\begin{array}{l}\\frac{Q \\text{的體積}}{P \\text{的體積}}=\\frac{16\\,224\\pi }{624\\pi }\\\\ =26\\end{array}\\)\n\\(\\begin{array}{l}\\left( \\frac{Q \\text{的底半徑}}{P \\text{的底半徑}} \\right)^{3}=\\left( \\frac{36}{12} \\right)^{3}\\\\ =27\\end{array}\\)\n∵ \\(\\frac{Q \\text{的體積}}{P \\text{的體積}}\\ne \\left( \\frac{Q \\text{的底半徑}}{P \\text{的底半徑}} \\right)^{3}\\)\n∴ P 與 Q 並不相似。\n∴ 不同意伊琳的聲稱。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 15,
+   "source_exam": "香港中學文憑 2022 卷一 第13題",
+   "exam_year": 2022,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "現有兩個實心金屬球體。較小的球體的表面面積與較大的球體的表面面積之比為 1 : 4。較小的球體的半徑為 12 cm。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "以 π 表示較大的球體的體積。"
+    },
+    {
+     "label": "(b)",
+     "text": "把該兩個球體熔化，並重鑄成兩個實心直立圓錐體 R 和 S。已知 R 的高和底半徑分別為 80 cm 和 9 cm。文蔚得知 S 的底半徑為 18 cm。文蔚聲稱 R 與 S 相似。你是否同意？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 18432π cm³ (b) 不同意（R 與 S 並不相似）",
+   "solution": "(a) 較小的球體的體積\\(\\begin{array}{l}=\\frac{4}{3}\\pi \\times 12^{3}\\text{ cm}^{3}\\\\ =2304\\pi \\text{ cm}^{3}\\end{array}\\)\n\\(\\begin{array}{l}\\frac{\\text{較大的球體的體積}}{\\text{較小的球體的體積}}=\\left( \\sqrt{\\frac{4}{1}} \\right)^{3}\\\\ \\frac{\\text{較大的球體的體積}}{2304\\pi \\text{ cm}^{3}}=8\\\\ \\text{較大的球體的體積}=\\underline{18\\,432\\pi \\text{ cm}^{3}}\\end{array}\\)\n(b) R 的體積\\(\\begin{array}{l}=\\frac{1}{3}\\pi \\times 9^{2}\\times 80\\text{ cm}^{3}\\\\ =2160\\pi \\text{ cm}^{3}\\end{array}\\)\nS 的體積\\(\\begin{array}{l}=\\text{該兩個球體的總體積}- R \\text{的體積}\\\\ =[(2304\\pi +18\\,432\\pi )-2160\\pi ]\\text{ cm}^{3}\\\\ =18\\,576\\pi \\text{ cm}^{3}\\end{array}\\)\n\\(\\begin{array}{l}\\frac{S \\text{的體積}}{R \\text{的體積}}=\\frac{18\\,576\\pi }{2160\\pi }\\\\ =\\frac{43}{5}\\end{array}\\)\n\\(\\begin{array}{l}\\left( \\frac{S \\text{的底半徑}}{R \\text{的底半徑}} \\right)^{3}=\\left( \\frac{18}{9} \\right)^{3}\\\\ =8\\end{array}\\)\n∵ \\(\\frac{S \\text{的體積}}{R \\text{的體積}}\\ne \\left( \\frac{S \\text{的底半徑}}{R \\text{的底半徑}} \\right)^{3}\\)\n∴ R 與 S 並不相似。\n∴ 不同意文蔚的聲稱。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 16,
+   "source_exam": "香港中學文憑 2024 卷一 第13題",
+   "exam_year": 2024,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某實心直立角錐體的底是一個正方形，其邊長為 24 cm。該角錐體的高為 16 cm。把該角錐體以一平行於其底的平面分成一個平截頭體 A 和一個角錐體 B。已知 B 的高為 8 cm。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 A 的體積。"
+    },
+    {
+     "label": "(b)",
+     "text": "另一個實心直立角錐體的底是一個正方形。把這個角錐體以一平行於其底的平面分成一個平截頭體 C 和一個角錐體。C 的高和總表面面積分別為 18 cm 和 7200 cm²。A 與 C 是否相似？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 2688 cm³ (b) 不相似",
+   "solution": "(a) 設 B 的正方形底的邊長為 x cm。\n利用相似三角形，可得：\n\\(\\begin{array}{l}\\frac{x}{24}=\\frac{8}{16}\\\\ x=12\\end{array}\\)\nA 的體積\\(\\begin{array}{l}=\\left( \\frac{1}{3}\\times 24^{2}\\times 16-\\frac{1}{3}\\times 12^{2}\\times 8 \\right)\\text{ cm}^{3}\\\\ =\\underline{2688\\text{ cm}^{3}}\\end{array}\\)\n(b) 參考右圖。\n\\(\\begin{array}{l}XY=\\frac{24}{2}\\text{ cm}\\\\ =12\\text{ cm}\\end{array}\\)\n\\(\\begin{array}{l}VY^{2}=VX^{2}+XY^{2}\\\\ VY=\\sqrt{VX^{2}+XY^{2}}\\\\ =\\sqrt{12^{2}+16^{2}}\\text{ cm}\\\\ =20\\text{ cm}\\end{array}\\) (畢氏定理)\n利用相似三角形，可得：\n\\(\\begin{array}{l}\\frac{VZ}{20\\text{ cm}}=\\frac{8}{16}\\\\ VZ=10\\text{ cm}\\end{array}\\)\nA 的總表面面積\n\\(\\begin{array}{l}=\\left[ 12^{2}+24^{2}+4\\times \\left( \\frac{1}{2}\\times 24\\times 20-\\frac{1}{2}\\times 12\\times 10 \\right) \\right]\\text{ cm}^{2}\\\\ =1440\\text{ cm}^{2}\\end{array}\\)\n\\(\\left( \\frac{A \\text{的高}}{C \\text{的高}} \\right)^{2}=\\left( \\frac{16-8}{18} \\right)^{2}=\\frac{16}{81}\\)\n\\(\\frac{A \\text{的總表面面積}}{C \\text{的總表面面積}}=\\frac{1440}{7200}=\\frac{1}{5}\\)\n∵ \\(\\frac{A \\text{的總表面面積}}{C \\text{的總表面面積}}\\ne \\left( \\frac{A \\text{的高}}{C \\text{的高}} \\right)^{2}\\)\n∴ A 與 C 並不相似。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 17,
+   "source_exam": "香港中學文憑 2024 卷一 第13題",
+   "exam_year": 2024,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某實心直立角錐體的底是一個正方形，其邊長為 49 cm。該角錐體的高為 84 cm。把該角錐體以一平行於其底的平面分成一個平截頭體 P 和一個角錐體 Q。已知 Q 的高為 12 cm。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 P 的總表面面積。"
+    },
+    {
+     "label": "(b)",
+     "text": "另一個實心直立角錐體的底是一個正方形。把這個角錐體以一平行於其底的平面分成一個平截頭體 R 和一個角錐體。R 的高和體積分別為 27 cm 和 3528 cm³。P 與 R 是否相似？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 10850 cm² (b) 不相似",
+   "solution": "(a) 設 Q 的正方形底的邊長為 x cm。\n利用相似三角形，可得：\n\\(\\begin{array}{l}\\frac{x}{49}=\\frac{12}{84}\\\\ x=7\\end{array}\\)\n參考右圖。\n\\(\\begin{array}{l}XY=\\frac{49}{2}\\text{ cm}\\\\ =24.5\\text{ cm}\\end{array}\\)\n\\(\\begin{array}{l}VY^{2}=VX^{2}+XY^{2}\\\\ VY=\\sqrt{VX^{2}+XY^{2}}\\\\ =\\sqrt{84^{2}+24.5^{2}}\\text{ cm}\\\\ =87.5\\text{ cm}\\end{array}\\) (畢氏定理)\n利用相似三角形，可得：\n\\(\\begin{array}{l}\\frac{VZ}{87.5\\text{ cm}}=\\frac{12}{84}\\\\ VZ=12.5\\text{ cm}\\end{array}\\)\nP 的總表面面積\n\\(\\begin{array}{l}=\\left[ 7^{2}+49^{2}+4\\times \\left( \\frac{1}{2}\\times 49\\times 87.5-\\frac{1}{2}\\times 7\\times 12.5 \\right) \\right]\\text{ cm}^{2}\\\\ =\\underline{10\\,850\\text{ cm}^{2}}\\end{array}\\)\n(b) P 的體積\\(\\begin{array}{l}=\\left( \\frac{1}{3}\\times 49^{2}\\times 84-\\frac{1}{3}\\times 7^{2}\\times 12 \\right)\\text{ cm}^{3}\\\\ =67\\text{ 032 cm}^{3}\\end{array}\\)\n\\(\\left( \\frac{P \\text{的高}}{R \\text{的高}} \\right)^{3}=\\left( \\frac{84-12}{27} \\right)^{3}=\\frac{512}{27}\\)\n\\(\\frac{P \\text{的體積}}{R \\text{的體積}}=\\frac{67\\,032}{3528}=19\\)\n∵ \\(\\frac{P \\text{的體積}}{R \\text{的體積}}\\ne \\left( \\frac{P \\text{的高}}{R \\text{的高}} \\right)^{3}\\)\n∴ P 與 R 並不相似。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 18,
+   "source_exam": "香港中學文憑 2021 卷一 第14題",
+   "exam_year": 2021,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "實心直立圓柱體 P 的底半徑與實心直立圓錐體 Q 的底半徑相等。P 和 Q 的高分別為 56 cm 和 12 cm。實心直立圓錐體 R 的體積等於 P 的體積與 Q 的體積之和。R 的底半徑是 P 的底半徑的 3 倍。某工匠得知 Q 的體積為 100π cm³。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 Q 的底半徑。"
+    },
+    {
+     "label": "(b)",
+     "text": "問 Q 與 R 是否相似？試解釋你的答案。"
+    },
+    {
+     "label": "(c)",
+     "text": "求 R 的曲面面積，答案以 π 表示。"
+    }
+   ],
+   "reference_answer": "(a) 5 cm (b) 並不相似 (c) 375π cm²",
+   "solution": "(a) 設 Q 的底半徑為 r cm。\n∵ Q 的體積 = 100π cm³\n∴ \\(\\begin{array}{l}\\frac{1}{3}\\pi \\times r^{2}\\times 12=100\\pi \\\\ r^{2}=25\\\\ r=5\\end{array}\\)\n∴ Q 的底半徑是 5 cm。\n(b) 設 R 的高為 h cm。\n∵ R 的體積 = P 的體積 + Q 的體積\n∴ \\(\\begin{array}{l}\\frac{1}{3}\\times \\pi \\times (5\\times 3)^{2}\\times h=\\pi \\times 5^{2}\\times 56+100\\pi \\\\ \\frac{225}{3}h=1500\\\\ h=20\\end{array}\\)\n\\(\\frac{R \\text{的高}}{Q \\text{的高}}=\\frac{20\\text{ cm}}{12\\text{ cm}}=\\frac{5}{3}\\)\n\\(\\frac{R \\text{的底半徑}}{Q \\text{的底半徑}}=3\\)\n∵ \\(\\frac{R \\text{的高}}{Q \\text{的高}}\\ne \\frac{R \\text{的底半徑}}{Q \\text{的底半徑}}\\)\n∴ Q 與 R 並不相似。\n(c) R 的斜高\\(\\begin{array}{l}=\\sqrt{(5\\times 3)^{2}+20^{2}}\\text{ cm}\\\\ =25\\text{ cm}\\end{array}\\) (畢氏定理)\nR 的曲面面積\\(\\begin{array}{l}=\\pi \\times (5\\times 3)\\times 25\\text{ cm}^{2}\\\\ =\\underline{375\\pi \\text{ cm}^{2}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 19,
+   "source_exam": "香港中學文憑 2021 卷一 第14題",
+   "exam_year": 2021,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "實心直立圓柱體 A 的底半徑與實心直立圓錐體 B 的底半徑相等。A 和 B 的高分別為 11 cm 和 15 cm。實心直立圓錐體 C 的體積等於 A 的體積與 B 的體積之和。C 的底半徑等於 A 的底直徑。某工匠得知 B 的體積為 320π cm³。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 B 的底半徑。"
+    },
+    {
+     "label": "(b)",
+     "text": "問 B 與 C 是否相似？試解釋你的答案。"
+    },
+    {
+     "label": "(c)",
+     "text": "該工匠聲稱 A 的曲面面積與 B 的曲面面積之和小於 C 的曲面面積。你是否同意？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 8 cm (b) 並不相似 (c) 同意",
+   "solution": "(a) 設 B 的底半徑為 r cm。\n∵ B 的體積 = 320π cm³\n∴ \\(\\begin{array}{l}\\frac{1}{3}\\pi \\times r^{2}\\times 15=320\\pi \\\\ r^{2}=64\\\\ r=8\\end{array}\\)\n∴ B 的底半徑是 8 cm。\n(b) 設 C 的高為 h cm。\n∵ C 的體積 = A 的體積 + B 的體積\n∴ \\(\\begin{array}{l}\\frac{1}{3}\\times \\pi \\times (8\\times 2)^{2}\\times h=\\pi \\times 8^{2}\\times 11+320\\pi \\\\ \\frac{256}{3}h=1024\\\\ h=12\\end{array}\\)\n\\(\\frac{C \\text{的高}}{B \\text{的高}}=\\frac{\\text{12 cm}}{15\\text{ cm}}=\\frac{4}{5}\\)\n\\(\\frac{C \\text{的底半徑}}{B \\text{的底半徑}}=2\\)\n∵ \\(\\frac{C \\text{的高}}{B \\text{的高}}\\ne \\frac{C \\text{的底半徑}}{B \\text{的底半徑}}\\)\n∴ B 與 C 並不相似。\n(c) B 的斜高\\(\\begin{array}{l}=\\sqrt{8^{2}+15^{2}}\\text{ cm}\\\\ =17\\text{ cm}\\end{array}\\) (畢氏定理)\nA 的曲面面積與 B 的曲面面積之和\n\\(\\begin{array}{l}=(2\\pi \\times 8\\times 11+\\pi \\times 8\\times 17)\\text{ cm}^{2}\\\\ =312\\pi \\text{ cm}^{2}\\end{array}\\)\nC 的斜高\\(\\begin{array}{l}=\\sqrt{(8\\times 2)^{2}+12^{2}}\\text{ cm}\\\\ =20\\text{ cm}\\end{array}\\) (畢氏定理)\nC 的曲面面積\\(\\begin{array}{l}=\\pi \\times (8\\times 2)\\times 20\\text{ cm}^{2}\\\\ =320\\pi \\text{ cm}^{2}\\end{array}\\)\n∵ 312π cm² < 320π cm²\n∴ A 的曲面面積與 B 的曲面面積之和小於 C 的曲面面積。\n∴ 同意該工匠的聲稱。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 20,
+   "source_exam": "香港中學文憑 2023 卷一 第14題",
+   "exam_year": 2023,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某實心金屬圓錐體的底半徑和曲面面積分別為 21 cm 和 735π cm²。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該圓錐體的高。"
+    },
+    {
+     "label": "(b)",
+     "text": "把該圓錐體以一平行於其底的平面分成一直立圓錐體 P 和一平截頭體 Q。Q 的曲面面積是 P 的曲面面積的 3 倍。"
+    },
+    {
+     "label": "(b)(i)",
+     "text": "以 π 表示 Q 的體積。"
+    },
+    {
+     "label": "(b)(ii)",
+     "text": "若把 Q 熔化，並重鑄成 63 個完全相同的實心球體，求每個球體的直徑。"
+    }
+   ],
+   "reference_answer": "(a) 28 cm (b)(i) \\(\\frac{7203\\pi}{2}\\) cm³ (b)(ii) 7 cm",
+   "solution": "(a) 設該圓錐體的斜高為 \\(\\ell\\) cm。\n∵ 曲面面積 = 735π cm²\n∴ \\(\\begin{array}{l}\\pi (21)\\ell=735\\pi \\\\ \\ell=35\\end{array}\\)\n該圓錐體的高\\(\\begin{array}{l}=\\sqrt{35^{2}-21^{2}}\\text{ cm}\\\\ =\\underline{28\\text{ cm}}\\end{array}\\) (畢氏定理)\n(b) (i) 該圓錐體的體積\\(\\begin{array}{l}=\\frac{1}{3}\\pi \\times 21^{2}\\times 28\\text{ cm}^{3}\\\\ =4116\\pi \\text{ cm}^{3}\\end{array}\\)\n∵ \\(\\begin{array}{l}\\frac{P \\text{的體積}}{\\text{該圓錐體的體積}}=\\left( \\sqrt{\\frac{1}{3+1}} \\right)^{3}\\\\ =\\frac{1}{8}\\end{array}\\)\n∴ Q 的體積\\(\\begin{array}{l}=4116\\pi \\times \\frac{8-1}{8}\\text{ cm}^{3}\\\\ =\\underline{\\frac{7203\\pi }{2}\\text{ cm}^{3}}\\end{array}\\)\n(ii) 設每個球體的直徑為 d cm。\n\\(\\begin{array}{l}63\\times \\frac{4}{3}\\pi \\times \\left( \\frac{d}{2} \\right)^{3}=\\frac{7203\\pi }{2}\\\\ \\left( \\frac{d}{2} \\right)^{3}=\\frac{343}{8}\\\\ \\frac{d}{2}=\\frac{7}{2}\\\\ d=7\\end{array}\\)\n∴ 每個球體的直徑是 7 cm。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 21,
+   "source_exam": "香港中學文憑 2023 卷一 第14題",
+   "exam_year": 2023,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某實心金屬圓錐體的底直徑和曲面面積分別為 48 cm 和 1224π cm²。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該圓錐體的高。"
+    },
+    {
+     "label": "(b)",
+     "text": "把該圓錐體以一平行於其底的平面分成一直立圓錐體 A 和一平截頭體 B。B 的曲面面積是 A 的曲面面積的 \\(\\frac{5}{4}\\) 倍。"
+    },
+    {
+     "label": "(b)(i)",
+     "text": "以 π 表示 B 的體積。"
+    },
+    {
+     "label": "(b)(ii)",
+     "text": "若把 B 熔化，並重鑄成 570 個完全相同的實心球體，求每個球體的半徑。"
+    }
+   ],
+   "reference_answer": "(a) 45 cm (b)(i) 6080π cm³ (b)(ii) 2 cm",
+   "solution": "(a) 設該圓錐體的斜高為 \\(\\ell\\) cm。\n∵ 曲面面積 = 1224π cm²\n∴ \\(\\begin{array}{l}\\pi \\left( \\frac{48}{2} \\right)\\ell=1224\\pi \\\\ \\ell=51\\end{array}\\)\n該圓錐體的高\\(\\begin{array}{l}=\\sqrt{51^{2}-\\left( \\frac{48}{2} \\right)^{2}}\\text{ cm}\\\\ =\\underline{\\text{45 cm}}\\end{array}\\) (畢氏定理)\n(b) (i) 該圓錐體的體積\\(\\begin{array}{l}=\\frac{1}{3}\\pi \\times \\left( \\frac{48}{2} \\right)^{2}\\times 45\\text{ cm}^{3}\\\\ =8640\\pi \\text{ cm}^{3}\\end{array}\\)\n∵ \\(\\begin{array}{l}\\frac{A \\text{的體積}}{\\text{該圓錐體的體積}}=\\left( \\sqrt{\\frac{1}{\\frac{5}{4}+1}} \\right)^{3}\\\\ =\\frac{8}{27}\\end{array}\\)\n∴ B 的體積\\(\\begin{array}{l}=8640\\pi \\times \\frac{27-8}{27}\\text{ cm}^{3}\\\\ =\\underline{6080\\pi \\text{ cm}^{3}}\\end{array}\\)\n(ii) 設每個球體的半徑為 r cm。\n\\(\\begin{array}{l}570\\times \\frac{4}{3}\\pi r^{3}=6080\\pi \\\\ r^{3}=8\\\\ r=2\\end{array}\\)\n∴ 每個球體的半徑是 2 cm。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 22,
+   "source_exam": "香港中學會考 2010 卷一 第13題",
+   "exam_year": 2010,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j13_q22.png",
+   "kind": "open",
+   "stem": "在圖 (a) 中，ABCZXY 為一個直立三角柱體。已知 AB = 21 cm，AC = 35 cm，CZ = 60 cm 及 AB ⊥ BC。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 △ABC 的面積。"
+    },
+    {
+     "label": "(b)",
+     "text": "求三角柱體 ABCZXY 的體積。"
+    },
+    {
+     "label": "(c)",
+     "text": "與面 BCZY 平行的平面 PQRS 把三角柱體 ABCZXY 分割為兩個立體 APQRXS 和 PBCQRSYZ，如圖 (b) 所示。已知 P 為 AB 的中點。"
+    },
+    {
+     "label": "(c)(i)",
+     "text": "求三角柱體 APQRXS 的體積。"
+    },
+    {
+     "label": "(c)(ii)",
+     "text": "三角柱體 APQRXS 與三角柱體 ABCZXY 是否相似？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 294 cm² (b) 17640 cm³ (c)(i) 4410 cm³ (c)(ii) 並不相似",
+   "solution": "(a) 在 △ABC 中，\n\\(\\begin{array}{l}AB^{2}+BC^{2}=AC^{2}\\\\ BC=\\sqrt{AC^{2}-AB^{2}}\\\\ =\\sqrt{35^{2}-21^{2}}\\text{ cm}\\\\ =28\\text{ cm}\\end{array}\\) (畢氏定理)\n△ABC 的面積\\(\\begin{array}{l}=\\frac{1}{2}\\times 21\\times 28\\text{ cm}^{2}\\\\ =\\underline{\\text{294 cm}^{2}}\\end{array}\\)\n(b) 三角柱體 ABCZXY 的體積\n\\(\\begin{array}{l}=294\\times 60\\text{ cm}^{3}\\\\ =\\underline{17\\text{ 640 cm}^{3}}\\end{array}\\)\n(c) (i) ∵ PQ // BC\n∴ △APQ ~ △ABC (AAA)\n\\(\\begin{array}{l}\\frac{\\text{△APQ 的面積}}{\\text{△ABC 的面積}}=\\left( \\frac{AP}{AB} \\right)^{2}\\\\ =\\left( \\frac{1}{2} \\right)^{2}\\\\ =\\frac{1}{4}\\end{array}\\)\n△APQ 的面積\\(\\begin{array}{l}=294\\times \\frac{1}{4}\\text{ cm}^{2}\\\\ =73.5\\text{ cm}^{2}\\end{array}\\)\n三角柱體 APQRXS 的體積\n\\(\\begin{array}{l}=73.5\\times 60\\text{ cm}^{3}\\\\ =\\underline{4410\\text{ cm}^{3}}\\end{array}\\)\n(ii) \\(\\begin{array}{l}\\frac{\\text{三角柱體} APQRXS \\text{的體積}}{\\text{三角柱體} ABCZXY \\text{的體積}}=\\frac{4410}{17\\,640}\\\\ =\\frac{1}{4}\\\\ \\ne \\left( \\frac{1}{2} \\right)^{3}\\end{array}\\)\n∴ 它們並不相似。\n另解\n\\(AP:AB=1:2\\)\nQR : CZ\\(\\begin{array}{l}=60:60\\\\ =1:1\\\\ \\ne AP:AB\\end{array}\\)\n∴ 它們並不相似。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": [
+    "formula_reconstructed_from_solution"
+   ]
+  },
+  {
+   "num": 23,
+   "source_exam": "香港中學文憑 2016 卷一 第11題",
+   "exam_year": 2016,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某倒置直立圓錐形的容器載有一些水。將該容器鉛垂放置。該容器內水的深度為 16 cm。芷茵隨後將 456π cm³ 的水倒入該容器內，而水沒有溢出。她現知該容器內水的深度為 24 cm。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "以 π 表示該容器內水的最終體積。"
+    },
+    {
+     "label": "(b)",
+     "text": "芷茵宣稱該容器被浸濕的曲面的最終面積至少為 700 cm²。你是否同意？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 648π cm³ (b) 同意（約 724.7 cm² > 700 cm²）",
+   "solution": "(a) 設該容器內水的最終體積為 V cm³。\n\\(\\begin{array}{l}\\frac{V-456\\pi }{V}=\\left( \\frac{16}{24} \\right)^{3}\\\\ \\frac{V-456\\pi }{V}=\\frac{8}{27}\\\\ 27V-12\\,312\\pi =8V\\\\ 19V=12\\,312\\pi \\\\ V=648\\pi \\end{array}\\)\n∴ 該容器內水的最終體積是 648π cm³。\n(b) 設該容器內水面的最終半徑為 r cm。\n\\(\\begin{array}{l}\\frac{1}{3}\\pi r^{2}(24)=648\\pi \\\\ r^{2}=81\\\\ r=9\\end{array}\\)\n斜高\\(\\begin{array}{l}=\\sqrt{9^{2}+24^{2}}\\text{ cm}\\\\ =\\sqrt{657}\\text{ cm}\\end{array}\\) (畢氏定理)\n該容器被浸濕的曲面的最終面積\n\\(\\begin{array}{l}=\\pi \\times 9\\times \\sqrt{657}\\text{ cm}^{2}\\\\ \\approx 724.7280\\text{ cm}^{2}\\\\ >700\\text{ cm}^{2}\\end{array}\\)\n∴ 同意該宣稱。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 24,
+   "source_exam": "香港中學文憑 2014 卷一 第14題",
+   "exam_year": 2014,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "圖中所示為一個容器，其形狀是一個平截頭體。該平截頭體是從一個底半徑為 60 cm 及高為 80 cm 的倒置直立圓錐體切去其下部分造成的。該容器的高度為 32 cm。把該容器放在一水平桌上。現把一些水注入該容器內。明偉得知該容器內的水深為 12 cm。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該容器被浸濕的曲面面積，答案以 π 表示。"
+    },
+    {
+     "label": "(b)",
+     "text": "家輝宣稱若額外把 0.2 m³ 的水注入該容器內，水便會溢出。你是否同意？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 1215π cm² (b) 同意（尚餘空間約 0.174 m³ < 0.2 m³）",
+   "solution": "(a) 參看右圖。\n利用相似三角形，可得：\n\\(\\begin{array}{l}\\frac{r}{60}=\\frac{80-32}{80}\\\\ r=\\frac{48}{80}\\times 60\\\\ =36\\end{array}\\)\n\\(\\begin{array}{l}\\frac{R}{60}=\\frac{80-32+12}{80}\\\\ R=\\frac{60}{80}\\times 60\\\\ =45\\end{array}\\)\n切去部分的斜高\n\\(\\begin{array}{l}=\\sqrt{36^{2}+48^{2}}\\text{ cm}\\\\ =60\\text{ cm}\\end{array}\\) (畢氏定理)\n切去部分和被浸濕部分的斜高\n\\(\\begin{array}{l}=\\sqrt{45^{2}+60^{2}}\\text{ cm}\\\\ =75\\text{ cm}\\end{array}\\) (畢氏定理)\n該容器被浸濕的曲面面積\n\\(\\begin{array}{l}=(\\pi \\times 45\\times 75-\\pi \\times 36\\times 60)\\text{ cm}^{2}\\\\ =\\underline{1215\\pi \\text{ cm}^{2}}\\end{array}\\)\n(b) 該容器內尚餘的空間的體積\n\\(\\begin{array}{l}=\\left( \\frac{1}{3}\\pi \\times 60^{2}\\times 80-\\frac{1}{3}\\pi \\times 45^{2}\\times 60 \\right)\\text{ cm}^{3}\\\\ =55\\,500\\pi \\text{ cm}^{3}\\\\ =174\\,358.39......\\text{ cm}^{3}\\\\ =0.17435839......\\text{ m}^{3}\\\\ <0.2\\text{ m}^{3}\\end{array}\\)\n∴ 同意該宣稱。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 25,
+   "source_exam": "香港中學文憑 2020 卷一 第12題",
+   "exam_year": 2020,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "一實心直立圓錐體的高及底半徑分別為 120 cm 及 27 cm。將該圓錐體以兩平行於其底的平面分成三部分。該三部分的高相等。以 π 表示",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "該圓錐體的中間部分的體積；"
+    },
+    {
+     "label": "(b)",
+     "text": "該圓錐體的中間部分的曲面面積。"
+    }
+   ],
+   "reference_answer": "(a) 7560π cm³ (b) 1107π cm²",
+   "solution": "(a) 該圓錐體的中間部分的體積\n\\(\\begin{array}{l}=\\frac{1}{3}\\pi \\times 27^{2}\\times 120\\times \\frac{2^{3}-1^{3}}{3^{3}}\\text{ cm}^{3}\\\\ =\\underline{7560\\pi \\text{ cm}^{3}}\\end{array}\\)\n另解\n設該圓錐體的中間部分的較大底半徑和較小底半徑分別為 R cm 和 r cm。\n∴ \\(\\begin{array}{l}\\frac{r}{27}=\\frac{40}{120}\\\\ r=9\\end{array}\\) 及 \\(\\begin{array}{l}\\frac{R}{27}=\\frac{80}{120}\\\\ R=18\\end{array}\\)\n該圓錐體的中間部分的體積\n\\(\\begin{array}{l}=\\left( \\frac{1}{3}\\pi \\times 18^{2}\\times 80-\\frac{1}{3}\\pi \\times 9^{2}\\times 40 \\right)\\text{ cm}^{3}\\\\ =\\underline{7560\\pi \\text{ cm}^{3}}\\end{array}\\)\n(b) 該圓錐體的中間部分的曲面面積\n\\(\\begin{array}{l}=\\pi \\times 27\\times \\sqrt{27^{2}+120^{2}}\\times \\frac{2^{2}-1^{2}}{3^{2}}\\text{ cm}^{2}\\\\ =\\underline{1107\\pi \\text{ cm}^{2}}\\end{array}\\)\n另解\n該圓錐體的中間部分的曲面面積\n\\(\\begin{array}{l}=(\\pi \\times 18\\times \\sqrt{80^{2}+18^{2}}-\\pi \\times 9\\times \\sqrt{40^{2}+9^{2}}\\text{) cm}^{2}\\\\ =(\\pi \\times 18\\times 82-\\pi \\times 9\\times 41)\\text{ cm}^{2}\\\\ =\\underline{1107\\pi \\text{ cm}^{2}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 26,
+   "source_exam": "香港中學文憑 2020 卷一 第12題",
+   "exam_year": 2020,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "一實心直立圓錐體以兩平行於其底的平面分成三部分。已知該圓錐體的最上部分、中間部分及最下部分的體積分別為 400 cm³、2800 cm³ 及 7600 cm³。設該圓錐體的最上部分、中間部分及最下部分的高分別為 \\(h_{1}\\) cm、\\(h_{2}\\) cm 及 \\(h_{3}\\) cm。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 \\(h_{1}:h_{2}:h_{3}\\)。"
+    },
+    {
+     "label": "(b)",
+     "text": "若該圓錐體的中間部分的曲面面積為 1500 cm²，求最下部分的曲面面積。"
+    }
+   ],
+   "reference_answer": "(a) 1 : 1 : 1 (b) 2500 cm²",
+   "solution": "(a) \\(\\begin{array}{l}\\left( \\frac{h_{1}}{h_{1}+h_{2}} \\right)^{3}=\\frac{400}{400+2800}\\\\ \\left( \\frac{h_{1}}{h_{1}+h_{2}} \\right)^{3}=\\frac{1}{8}\\\\ \\frac{h_{1}}{h_{1}+h_{2}}=\\frac{1}{2}\\\\ 2h_{1}=h_{1}+h_{2}\\\\ h_{1}=h_{2}\\end{array}\\)\n∴ \\(h_{1}:h_{2}=1:1\\)\n\\(\\begin{array}{l}\\left( \\frac{h_{1}}{h_{1}+h_{2}+h_{3}} \\right)^{3}=\\frac{400}{400+2800+7600}\\\\ \\left( \\frac{h_{1}}{h_{1}+h_{2}+h_{3}} \\right)^{3}=\\frac{1}{27}\\\\ \\frac{h_{1}}{h_{1}+h_{2}+h_{3}}=\\frac{1}{3}\\\\ 3h_{1}=h_{1}+h_{2}+h_{3}\\\\ 2h_{1}=h_{2}+h_{3}\\\\ 2h_{2}=h_{2}+h_{3}\\\\ h_{2}=h_{3}\\end{array}\\)\n∴ \\(h_{2}:h_{3}=1:1\\)\n\\(\\begin{array}{l} h_{1}:h_{2} =1:1\\\\ \\overline{ h_{2}:h_{3}= 1:1}\\\\ \\therefore h_{1}:h_{2}:h_{3}=\\underline{1:1:1}\\end{array}\\)\n(b) 該圓錐體的曲面面積\n\\(\\begin{array}{l}=1500\\div \\frac{2^{2}-1^{2}}{3^{2}}\\text{ cm}^{2}\\\\ =4500\\text{ cm}^{2}\\end{array}\\)\n該圓錐體的最下部分的曲面面積\n\\(\\begin{array}{l}=4500\\times \\frac{3^{2}-2^{2}}{3^{2}}\\text{ cm}^{2}\\\\ =\\underline{2500\\text{ cm}^{2}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 27,
+   "source_exam": "香港中學文憑 2020 卷一 第12題",
+   "exam_year": 2020,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "一實心直立圓錐體的高及底半徑分別為 16 cm 及 12 cm。將該圓錐體以兩平行於其底的平面分成三部分。最上部分、中間部分及最下部分的高的比為 1 : 1 : 2。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該圓錐體的最上部分、中間部分及最下部分的曲面面積的比。"
+    },
+    {
+     "label": "(b)",
+     "text": "澤翔宣稱該圓錐體的中間部分的體積不超過 260 cm³。你是否同意？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 1 : 3 : 12 (b) 不同意（中間部分體積 84π cm³ ≈ 263.9 cm³ > 260 cm³）",
+   "solution": "(a) \\(\\begin{array}{l}\\frac{\\text{該圓錐體的最上部分的曲面面積}}{\\text{該圓錐體的最下部分的曲面面積}}=\\frac{1^{2}}{(1+1+2)^{2}-(1+1)^{2}}\\\\ =\\frac{1}{12}\\end{array}\\)\n\\(\\begin{array}{l}\\frac{\\text{該圓錐體的中間部分的曲面面積}}{\\text{該圓錐體的最下部分的曲面面積}}=\\frac{(1+1)^{2}-1^{2}}{(1+1+2)^{2}-(1+1)^{2}}\\\\ =\\frac{3}{12}\\end{array}\\)\n\\(\\begin{array}{l}\\text{該圓錐體的最上部分的曲面面積}:\\\\ \\text{該圓錐體的中間部分的曲面面積}:\\\\ \\text{該圓錐體的最下部分的曲面面積}=\\underline{1:3:12}\\end{array}\\)\n(b) 該圓錐體的中間部分的體積\\(\\begin{array}{l}=\\frac{1}{3}\\times \\pi \\times 12^{2}\\times 16\\times \\frac{(1+1)^{3}-1^{3}}{(1+1+2)^{3}}\\text{ cm}^{3}\\\\ =84\\pi \\text{ cm}^{3}\\\\ =263.89...\\text{ cm}^{3}\\\\ >260\\text{ cm}^{3}\\end{array}\\)\n∴ 不同意該宣稱。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 28,
+   "source_exam": "香港中學文憑 2018 卷二 第15題",
+   "exam_year": 2018,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j13_q28.png",
+   "kind": "mcq",
+   "stem": "圖中，實心直立角柱的體積是",
+   "options": {
+    "A": "1728 cm³。",
+    "B": "1920 cm³。",
+    "C": "2160 cm³。",
+    "D": "3456 cm³。"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 29,
+   "source_exam": "香港中學文憑 2016 卷二 第18題",
+   "exam_year": 2016,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j13_q29.png",
+   "kind": "mcq",
+   "stem": "圖中所示為一直立角柱。求該角柱的總表面面積。",
+   "options": {
+    "A": "650 cm²",
+    "B": "812 cm²",
+    "C": "944 cm²",
+    "D": "1512 cm²"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 30,
+   "source_exam": "香港中學文憑 2021 卷二 第15題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "高度為 15 cm 的實心直立角柱的底是一個等邊三角形。若其底的周界為 24 cm，則該角柱的總表面面積為",
+   "options": {
+    "A": "\\((180+16\\sqrt{3})\\) cm²。",
+    "B": "\\((360+16\\sqrt{3})\\) cm²。",
+    "C": "\\((180+32\\sqrt{3})\\) cm²。",
+    "D": "\\((360+32\\sqrt{3})\\) cm²。"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 31,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某實心直立角柱的底是一個正六邊形，其邊長為 4 cm。若該角柱的體積為 300 cm³，求該角柱的高準確至三位有效數字。",
+   "options": {
+    "A": "3.61 cm",
+    "B": "7.22 cm",
+    "C": "14.4 cm",
+    "D": "43.3 cm"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 32,
+   "source_exam": "香港中學文憑 2021 卷二 第15題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某實心直立角柱的底是一個正六邊形，其邊長為 10 cm。若該角柱的體積為 400 cm³，求該角柱的總表面面積準確至最接近的 cm²。",
+   "options": {
+    "A": "260 cm²",
+    "B": "569 cm²",
+    "C": "612 cm²",
+    "D": "742 cm²"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 33,
+   "source_exam": "香港中學文憑 2013 卷二 第17題",
+   "exam_year": 2013,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "圖中的立體由一個直立圓錐體和一個半球體組成，其中兩部分的底相同。該圓錐體的底半徑和高分別為 9 cm 和 12 cm。求該立體的總表面面積。",
+   "options": {
+    "A": "270π cm²",
+    "B": "297π cm²",
+    "C": "432π cm²",
+    "D": "459π cm²"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 34,
+   "source_exam": "香港中學文憑 2020 卷二 第10題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某公園的實際面積是 360 000 m²，而該公園在一地圖上的面積是 400 cm²。求該地圖的比例尺。",
+   "options": {
+    "A": "1 : 30",
+    "B": "1 : 90",
+    "C": "1 : 3000",
+    "D": "1 : 9000"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 35,
+   "source_exam": "香港中學文憑 2020 卷二 第10題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "一禮堂在某地圖上的面積為 500 cm²。若該地圖的比例尺為 1: 300，求該禮堂的實際面積。",
+   "options": {
+    "A": "1500 m²",
+    "B": "4500 m²",
+    "C": "150 000 m²",
+    "D": "450 000 m²"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 36,
+   "source_exam": "香港中學文憑 2023 卷二 第12題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某地圖的比例尺為 1 : 40 000。若一商場的實際面積為 1.12 km²，則這商場在該地圖上的面積為",
+   "options": {
+    "A": "7 cm²。",
+    "B": "14 cm²。",
+    "C": "70 cm²。",
+    "D": "140 cm²。"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 37,
+   "source_exam": "香港中學文憑 2023 卷二 第12題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某課室的平面圖的比例尺為 1 : 50。若一書桌的實際面積為 0.4 m²，則這書桌在平面圖上的面積為",
+   "options": {
+    "A": "1.6 cm²。",
+    "B": "3.2 cm²。",
+    "C": "16 cm²。",
+    "D": "32 cm²。"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 38,
+   "source_exam": "香港中學文憑 2025 卷二 第16題",
+   "exam_year": 2025,
+   "paper": "二",
+   "is_new": true,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某實心直立圓柱體的底半徑和總表面面積分別為 8 cm 和 608π cm²。若某實心球體的半徑等於該圓柱體的高，則該球體的體積是",
+   "options": {
+    "A": "18 000π cm³。",
+    "B": "36 000π cm³。",
+    "C": "72 000π cm³。",
+    "D": "108 000π cm³。"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 39,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": true,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某實心直立圓柱體的底半徑和總表面面積分別為 12 cm 和 936π cm²。若某實心半球體的半徑等於該圓柱體的高，則該半球體的體積是",
+   "options": {
+    "A": "13 122π cm³。",
+    "B": "26 244π cm³。",
+    "C": "39 366π cm³。",
+    "D": "78 732π cm³。"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 40,
+   "source_exam": "香港中學文憑 2023 卷二 第15題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某實心正方體的邊長為 33 cm。一實心直立圓柱體的體積等於該正方體的體積，而該圓柱體的曲面面積等於該正方體的總表面面積。求該圓柱體的底半徑。",
+   "options": {
+    "A": "11 cm",
+    "B": "16.5 cm",
+    "C": "42 cm",
+    "D": "94.5 cm"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 41,
+   "source_exam": "香港中學文憑 2023 卷二 第15題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某實心正方體的邊長為 72 cm。一實心直立圓柱體的體積是該正方體的體積的 2 倍，而該圓柱體的曲面面積等於該正方體的總表面面積。求該圓柱體的底直徑。",
+   "options": {
+    "A": "32 cm",
+    "B": "48 cm",
+    "C": "64 cm",
+    "D": "96 cm"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 42,
+   "source_exam": "香港中學會考 2011 卷二 第18題",
+   "exam_year": 2011,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "一個底半徑為 R 的直立圓錐體的體積是另一個底半徑為 r 的直立圓錐體的體積的 5 倍。若它們的高相等，則 r : R =",
+   "options": {
+    "A": "1 : \\(\\sqrt{5}\\)。",
+    "B": "1 : 5。",
+    "C": "\\(\\sqrt{5}\\) : 1。",
+    "D": "5 : 1。"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": [
+    "formula_reconstructed_from_solution"
+   ]
+  },
+  {
+   "num": 43,
+   "source_exam": "香港中學文憑 2022 卷二 第15題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "一個實心半球體的直徑與一個實心直立圓柱體的底直徑相等。若該圓柱體的高等於其底半徑，則該半球體的總表面面積與該圓柱體的總表面面積之比為",
+   "options": {
+    "A": "1 : 1。",
+    "B": "1 : 2。",
+    "C": "2 : 3。",
+    "D": "3 : 4。"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 44,
+   "source_exam": "香港中學文憑 2022 卷二 第15題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "一個實心半球體的半徑與一個實心直立圓柱體的底直徑相等。若該圓柱體的高等於其底直徑，則該半球體的總表面面積與該圓柱體的總表面面積之比為",
+   "options": {
+    "A": "2 : 1。",
+    "B": "4 : 3。",
+    "C": "8 : 3。",
+    "D": "8 : 5。"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 45,
+   "source_exam": "香港中學會考 2009 卷二 第19題",
+   "exam_year": 2009,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "已知 X、Y 和 Z 為三個實心正方體。若 X 的體積 : Y 的體積 = 27 : 125，而 X 的表面面積 : Z 的表面面積 = 9 : 64，則 Y 的邊長 : Z 的邊長 =",
+   "options": {
+    "A": "2 : 3。",
+    "B": "3 : 5。",
+    "C": "3 : 8。",
+    "D": "5 : 8。"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 46,
+   "source_exam": "香港中學文憑 樣本試卷 卷二 第17題",
+   "exam_year": null,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "圖中所示為一個直立圓柱體、一個球體及一個直立圓錐體。若它們的總表面面積分別為 x cm²、y cm² 及 z cm²，下列何者為正確？",
+   "options": {
+    "A": "x < y < z",
+    "B": "x < z < y",
+    "C": "y < x < z",
+    "D": "y < z < x"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 47,
+   "source_exam": "香港中學文憑 2015 卷二 第16題",
+   "exam_year": 2015,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j13q_03.png",
+   "kind": "mcq",
+   "stem": "一個直立圓錐體的底半徑為 10 cm。圖中所示的平截頭體是從該圓錐體切去其上部分而成。該平截頭體的上底半徑和高分別為 4 cm 和 9 cm。求該平截頭體的體積。",
+   "options": {
+    "A": "360π cm³",
+    "B": "468π cm³",
+    "C": "492π cm³",
+    "D": "1404π cm³"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 48,
+   "source_exam": "香港中學文憑 2019 卷二 第15題",
+   "exam_year": 2019,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某實心直立角錐體的底為一正方形，其邊長為 20 cm。若該角錐體的高為 24 cm，則該角錐體的總表面面積為",
+   "options": {
+    "A": "960 cm²。",
+    "B": "1040 cm²。",
+    "C": "1360 cm²。",
+    "D": "1440 cm²。"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 49,
+   "source_exam": "香港中學文憑 2017 卷二 第15題",
+   "exam_year": 2017,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "一直立圓錐體的底半徑為一直立圓柱體的底半徑的 5 倍，而該圓柱體的高為該圓錐體的高的 4 倍。若該圓柱體的體積為 132π cm³，則該圓錐體的體積為",
+   "options": {
+    "A": "275π cm³。",
+    "B": "660π cm³。",
+    "C": "825π cm³。",
+    "D": "1980π cm³。"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 50,
+   "source_exam": "香港中學文憑 2024 卷二 第16題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "一直立圓柱體的高與一直立圓錐的高之比為 25 : 64，而該圓柱體的體積與該圓錐的體積之比為 3 : 4。若該圓柱體的底半徑為 12 cm，則該圓錐的底半徑是",
+   "options": {
+    "A": "10 cm。",
+    "B": "15 cm。",
+    "C": "18 cm。",
+    "D": "24 cm。"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 51,
+   "source_exam": "香港中學文憑 2024 卷二 第16題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "一直立圓柱體的底面積與一直立圓錐的底面積之比為 25 : 36，而該圓柱體的體積與該圓錐的體積之比為 20 : 3。若該圓錐的高為 45 cm，則該圓柱體的高是",
+   "options": {
+    "A": "105 cm。",
+    "B": "120 cm。",
+    "C": "144 cm。",
+    "D": "168 cm。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 52,
+   "source_exam": "香港中學文憑 2020 卷二 第16題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若一底半徑為 11x cm 及高為 8y cm 的直立圓錐體的體積為 5808 cm³，則一底半徑為 8x cm 及高為 11y cm 的直立圓柱體的體積為",
+   "options": {
+    "A": "1408 cm³。",
+    "B": "1936 cm³。",
+    "C": "11 264 cm³。",
+    "D": "12 672 cm³。"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 53,
+   "source_exam": "香港中學文憑 2020 卷二 第16題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若一底半徑為 2a cm 及斜高為 6a cm 的直立圓錐體的總表面面積為 624 cm²，則一底半徑為 5a cm 及斜高為 9a cm 的直立圓錐體的曲面面積為",
+   "options": {
+    "A": "1755 cm²。",
+    "B": "2340 cm²。",
+    "C": "2730 cm²。",
+    "D": "3640 cm²。"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 54,
+   "source_exam": "香港中學文憑 2021 卷二 第16題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "兩個實心半球體的總表面面積之和為 918π cm²。若較小的半球體的半徑與較大的半球體的半徑之比為 3 : 5，則該兩個半球體的體積之差是",
+   "options": {
+    "A": "1764π cm³。",
+    "B": "2552π cm³。",
+    "C": "3528π cm³。",
+    "D": "5104π cm³。"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 55,
+   "source_exam": "香港中學文憑 2021 卷二 第16題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "兩個實心半球體的總表面面積之差為 1260π cm²。若較小的半球體的半徑與較大的半球體的半徑之比為 4 : 11，則該兩個半球體的體積之和是",
+   "options": {
+    "A": "3720π cm³。",
+    "B": "7440π cm³。",
+    "C": "11 160π cm³。",
+    "D": "14 880π cm³。"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  }
+ ]
+}

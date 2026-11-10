@@ -1,0 +1,1857 @@
+{
+ "topic": "J-04",
+ "title": "課題 4\t代數分式與公式",
+ "source_files": [
+  "Junior_DSE_04c-2025.docx",
+  "Junior_DSE_Sol_04c-2025.docx"
+ ],
+ "key_points": [
+  "代數分式",
+  "1.\t乘法和除法 例如：\\(\\frac{x^{5}}{y^{4}}\\times \\frac{y^{2}}{x^{6}}=\\frac{x^{5}}{y^{4}}\\times \\frac{y^{2}}{x^{6}}=\\frac{1}{xy^{2}}\\) 和\n\t\t \\(\\frac{a^{3}}{3b^{4}}\\div \\frac{a}{6b^{3}}=\\frac{a^{3}}{3b^{4}}\\times \\frac{6b^{3}}{a}=\\frac{a^{3}}{3b^{4}}\\times \\frac{6b^{3}}{a}=\\frac{2a^{2}}{b}\\) b b 2 2 \\(a^{2}\\) \\(a^{2}\\) x x [[FORMULA?]] [[FORMULA?]] 2.\t加法和減法 例如：\\(\\frac{1}{4y}+\\frac{5}{2y}=\\frac{1}{4y}+\\frac{10}{4y}=\\frac{1+10}{4y}=\\frac{11}{4y}\\) 和\n\t\t \\(\\frac{1}{n-1}-\\frac{1}{n}=\\frac{n}{n(n-1)}-\\frac{n-1}{n(n-1)}=\\frac{n-(n-1)}{n(n-1)}=\\frac{n-n+1}{n(n-1)}=\\frac{1}{n(n-1)}\\)\n公式及代入法\n公式是表示兩個或以上變數關係的等式。 例如：V = Ah 是一個公式。 當已知公式中其他變數的值時，我們便可利用代入法求得餘下的一個變數的值。\n例如：(i)  當 A = 8 及 h = 3 時， 則 \\(V=(8)(3)=\\underline{24}\\) | (ii)\t當 V = 36 及 A = 4時， 則 \\(\\begin{array}{l}36=4h\\\\ h=\\frac{36}{4}\\\\ h=\\underline{9}\\end{array}\\)\n公式的主項變換\n在公式中，當一個變數以其他變數表示時，則該變數稱為公式的主項。 例如：s 是 s = 5r – 2 的主項。 我們可以重寫一個公式使其他變數成為主項。 例如：把公式 s = 5r – 2 的主項變換為 r。 \\(\\begin{array}{l}s=5r-2\\\\ s+2=5r\\\\ r=\\frac{s+2}{5}\\end{array}\\)"
+ ],
+ "questions": [
+  {
+   "num": 1,
+   "section": "open",
+   "lines": [
+    "1.\t化簡",
+    "\t(a)\t\\(\\frac{4x^{3}}{y^{4}}\\times \\frac{y^{8}}{8x^{5}}\\)；\t\t\t\t\t\t(b)\t\\(\\frac{3a^{6}}{b}\\div \\frac{a^{9}}{9b^{7}}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 2,
+   "section": "open",
+   "lines": [
+    "2.\t化簡",
+    "\t(a)\t\\(\\frac{5}{6n}+\\frac{1}{n}\\)；\t\t\t\t\t\t(b)\t\\(\\frac{2}{3q}-\\frac{1}{6q}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2016 卷一 第3題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 3,
+   "section": "open",
+   "lines": [
+    "3.\t化簡 \\(\\frac{1}{2-a}+\\frac{3}{3a+5}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2016 卷一 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2016 卷一 第3題"
+   ],
+   "source": "香港中學文憑 2016 卷一 第3題",
+   "is_new": false,
+   "exam_year": 2016,
+   "paper": "一"
+  },
+  {
+   "num": 4,
+   "section": "open",
+   "lines": [
+    "4.\t化簡 \\(\\frac{2}{y-1}-\\frac{4}{2y+3}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2016 卷一 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2016 卷一 第3題"
+   ],
+   "source": "香港中學文憑 2016 卷一 第3題",
+   "is_new": false,
+   "exam_year": 2016,
+   "paper": "一"
+  },
+  {
+   "num": 5,
+   "section": "open",
+   "lines": [
+    "5.\t化簡 \\(\\frac{1}{5-b}+\\frac{6}{6b-1}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2016 卷一 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷一 第3題"
+   ],
+   "source": "香港中學文憑 2016 卷一 第3題",
+   "is_new": false,
+   "exam_year": 2016,
+   "paper": "一"
+  },
+  {
+   "num": 6,
+   "section": "open",
+   "lines": [
+    "6.\t化簡 \\(\\frac{5}{m+10}-\\frac{2}{3m-4}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷一 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷一 第3題"
+   ],
+   "source": "香港中學文憑 2022 卷一 第3題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "一"
+  },
+  {
+   "num": 7,
+   "section": "open",
+   "lines": [
+    "7.\t化簡 \\(\\frac{6}{a-3}+\\frac{8}{5a+4}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷一 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2025 卷一 第2題",
+    "新題目"
+   ],
+   "source": "香港中學文憑 2022 卷一 第3題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "一"
+  },
+  {
+   "num": 8,
+   "section": "open",
+   "lines": [
+    "8.\t化簡 \\(\\frac{3}{9y-8}-\\frac{1}{3y+2}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "新題目"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷一 第1題"
+   ],
+   "source": null,
+   "is_new": true,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 9,
+   "section": "open",
+   "lines": [
+    "9.\t化簡 \\(\\frac{6}{3x+5}-\\frac{4}{2x-9}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2024 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "一"
+  },
+  {
+   "num": 10,
+   "section": "open",
+   "lines": [
+    "10.\t化簡 \\(\\frac{10}{6-5u}+\\frac{4}{2u+7}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷一 第2題"
+   ],
+   "source": "香港中學文憑 2024 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "一"
+  },
+  {
+   "num": 11,
+   "section": "open",
+   "lines": [
+    "11.\t令 x 成為公式 \\(\\frac{9-5x}{y}=3\\) 的主項。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷一 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2017 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2021 卷一 第2題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "一"
+  },
+  {
+   "num": 12,
+   "section": "open",
+   "lines": [
+    "12.\t令 n 成為公式 \\(\\frac{5m+n}{n}=r\\) 的主項。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2017 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2017 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2017 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "一"
+  },
+  {
+   "num": 13,
+   "section": "open",
+   "lines": [
+    "13.\t令 u 成為公式 \\(s=\\frac{8u-v}{u}\\) 的主項。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2017 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷一 第2題"
+   ],
+   "source": "香港中學文憑 2017 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "一"
+  },
+  {
+   "num": 14,
+   "section": "open",
+   "lines": [
+    "14.\t令 s 成為公式 \\(\\frac{Ps+Q}{R}=2s\\) 的主項。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷一 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷一 第2題"
+   ],
+   "source": "香港中學文憑 2024 卷一 第2題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "一"
+  },
+  {
+   "num": 15,
+   "section": "open",
+   "lines": [
+    "15.\t令 y 成為公式 \\(7y=\\frac{U-Vy}{W}\\) 的主項。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷一 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2015 卷一 第2題"
+   ],
+   "source": "香港中學文憑 2024 卷一 第2題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "一"
+  },
+  {
+   "num": 16,
+   "section": "open",
+   "lines": [
+    "16.\t令 x 成為公式 \\(\\frac{3x+9y-2}{y}=5\\) 的主項。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷一 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2015 卷一 第2題"
+   ],
+   "source": "香港中學文憑 2015 卷一 第2題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "一"
+  },
+  {
+   "num": 17,
+   "section": "open",
+   "lines": [
+    "17.\t令 d 成為公式 \\(\\frac{6d-2c+7}{d}=9\\) 的主項。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷一 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2015 卷一 第2題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "一"
+  },
+  {
+   "num": 18,
+   "section": "open",
+   "lines": [
+    "18.\t令 h 成為公式 \\(5h+4=7(h-6k)\\) 的主項。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2019 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "一"
+  },
+  {
+   "num": 19,
+   "section": "open",
+   "lines": [
+    "19.\t令 a 成為公式 \\(8(a+5b)=3a+10\\) 的主項。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2019 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "一"
+  },
+  {
+   "num": 20,
+   "section": "open",
+   "lines": [
+    "20.\t令 c 成為公式 \\(4(3d-c)=2c+6\\) 的主項。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2019 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "一"
+  },
+  {
+   "num": 21,
+   "section": "open",
+   "lines": [
+    "21.\t令 b 成為公式 \\(\\frac{a-7}{5}=\\frac{b+3}{4}\\) 的主項。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2018 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "一"
+  },
+  {
+   "num": 22,
+   "section": "open",
+   "lines": [
+    "22.\t令 h 成為公式 \\(\\frac{2-k}{3}=\\frac{6-h}{8}\\) 的主項。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2012 卷一 第2題"
+   ],
+   "source": "香港中學文憑 2018 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "一"
+  },
+  {
+   "num": 23,
+   "section": "open",
+   "lines": [
+    "23.\t令 d 成為公式 \\(\\frac{3c-5d}{4}=d-2\\) 的主項。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2012 卷一 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2012 卷一 第2題",
+   "is_new": false,
+   "exam_year": 2012,
+   "paper": "一"
+  },
+  {
+   "num": 24,
+   "section": "open",
+   "lines": [
+    "24.\t令 y 成為公式 \\(\\frac{2}{y+z}=\\frac{z}{y+1}\\) 的主項。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷一 第1題"
+   ],
+   "source": "香港中學文憑 2023 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "一"
+  },
+  {
+   "num": 25,
+   "section": "open",
+   "lines": [
+    "25.\t令 h 成為公式 \\(\\frac{5k}{h-k}=\\frac{2}{h+3}\\) 的主項。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷一 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2016 卷一 第2題"
+   ],
+   "source": "香港中學文憑 2023 卷一 第1題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "一"
+  },
+  {
+   "num": 26,
+   "section": "open",
+   "lines": [
+    "26.\t令 y 成為公式 \\(By=(3y-C)A\\) 的主項。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2016 卷一 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2016 卷一 第2題"
+   ],
+   "source": "香港中學文憑 2016 卷一 第2題",
+   "is_new": false,
+   "exam_year": 2016,
+   "paper": "一"
+  },
+  {
+   "num": 27,
+   "section": "open",
+   "lines": [
+    "27.\t令 q 成為公式 \\((7-qM)N=Lq\\) 的主項。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2016 卷一 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2016 卷一 第2題"
+   ],
+   "source": "香港中學文憑 2016 卷一 第2題",
+   "is_new": false,
+   "exam_year": 2016,
+   "paper": "一"
+  },
+  {
+   "num": 28,
+   "section": "open",
+   "lines": [
+    "28.\t令 E 成為公式 \\(D(6-E)=F(7+8E)\\) 的主項。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2016 卷一 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013 卷一 第2題"
+   ],
+   "source": "香港中學文憑 2016 卷一 第2題",
+   "is_new": false,
+   "exam_year": 2016,
+   "paper": "一"
+  },
+  {
+   "num": 29,
+   "section": "open",
+   "lines": [
+    "29.\t令 y 成為公式 \\(\\frac{3}{x}+\\frac{7}{y}=8\\) 的主項。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2013 卷一 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013 卷一 第2題"
+   ],
+   "source": "香港中學文憑 2013 卷一 第2題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "一"
+  },
+  {
+   "num": 30,
+   "section": "open",
+   "lines": [
+    "30.\t令 q 成為公式 \\(\\frac{1}{4p}-\\frac{1}{8q}=\\frac{3}{4}\\) 的主項。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2013 卷一 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2013 卷一 第2題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "一"
+  },
+  {
+   "num": 31,
+   "section": "open",
+   "lines": [
+    "31.\t考慮公式 \\(3(2g+h)=g+9\\)。",
+    "\t(a)\t令 h 成為上述公式的主項。",
+    "\t(b)\t若 g 的值增加 6，寫出 h 的值的改變。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷一 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2014 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "一"
+  },
+  {
+   "num": 32,
+   "section": "open",
+   "lines": [
+    "32.\t考慮公式 \\(6(7+4y-7x)=26y\\)。",
+    "\t(a)\t令 y 成為上述公式的主項。",
+    "\t(b)\t若 x 的值減少 3，寫出 y 的值的改變。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷一 第5題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2014 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "一"
+  },
+  {
+   "num": 33,
+   "section": "mcq",
+   "lines": [
+    "33.\t\\(\\frac{4}{x-4}-\\frac{5}{x-5}=\\)",
+    "\tA.\t\\(\\frac{x}{(x-4)(x-5)}\\)。\t\t\t\t\tB.\t\\(\\frac{x}{(x-4)(5-x)}\\)。",
+    "\tC.\t\\(\\frac{x+40}{(x-4)(x-5)}\\)。\t\t\t\t\tD.\t\\(\\frac{x+40}{(x-4)(5-x)}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷二 第4題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2008 卷二 第3題"
+   ],
+   "source": "香港中學文憑 2021 卷二 第4題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二"
+  },
+  {
+   "num": 34,
+   "section": "mcq",
+   "lines": [
+    "34.\t\\(\\frac{4}{5a-4}+\\frac{5a}{4-5a}=\\)",
+    "\tA.\t-1。\t\t\t\t\t\t\tB.\t1。",
+    "\tC.\t\\(\\frac{4+5a}{4-5a}\\)。\t\t\t\t\t\t\tD.\t\\(\\frac{4+5a}{5a-4}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學會考 2008 卷二 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷二 第4題"
+   ],
+   "source": "香港中學會考 2008 卷二 第3題",
+   "is_new": false,
+   "exam_year": 2008,
+   "paper": "二"
+  },
+  {
+   "num": 35,
+   "section": "mcq",
+   "lines": [
+    "35.\t\\(\\frac{1}{5x+8}-\\frac{1}{5x-8}=\\)",
+    "\tA.\t\\(\\frac{16}{64-25x^{2}}\\)。\t\t\t\t\t\tB.\t\\(\\frac{16}{25x^{2}-64}\\)。",
+    "\tC.\t\\(\\frac{10x}{64-25x^{2}}\\)。\t\t\t\t\t\tD.\t\\(\\frac{10x}{25x^{2}-64}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷二 第4題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷二 第4題"
+   ],
+   "source": "香港中學文憑 2018 卷二 第4題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "二"
+  },
+  {
+   "num": 36,
+   "section": "mcq",
+   "lines": [
+    "36.\t\\(\\frac{1}{2+9x}-\\frac{1}{2-9x}=\\)",
+    "\tA.\t\\(\\frac{4}{4-81x^{2}}\\)。\t\t\t\t\t\tB.\t\\(\\frac{4}{81x^{2}-4}\\)。",
+    "\tC.\t\\(\\frac{18x}{4-81x^{2}}\\)。\t\t\t\t\t\tD.\t\\(\\frac{18x}{81x^{2}-4}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷二 第4題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷二 第2題"
+   ],
+   "source": "香港中學文憑 2018 卷二 第4題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "二"
+  },
+  {
+   "num": 37,
+   "section": "mcq",
+   "lines": [
+    "37.\t\\(\\frac{3}{8-3x}-\\frac{1}{8+3x}=\\)",
+    "\tA.\t\\(\\frac{16+6x}{64-9x^{2}}\\)。\t\t\t\t\t\tB.\t\\(\\frac{16-6x}{64-9x^{2}}\\)。",
+    "\tC.\t\\(\\frac{16+12x}{64-9x^{2}}\\)。\t\t\t\t\t\tD.\t\\(\\frac{16-12x}{64-9x^{2}}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷二 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷二 第3題"
+   ],
+   "source": "香港中學文憑 2023 卷二 第2題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "二"
+  },
+  {
+   "num": 38,
+   "section": "mcq",
+   "lines": [
+    "38.\t\\(\\frac{8}{3h+7}-\\frac{5}{3h-7}=\\)",
+    "\tA.\t\\(\\frac{9h-91}{9h^{2}-49}\\)。\t\t\t\t\t\tB.\t\\(\\frac{9h+21}{9h^{2}-49}\\)。",
+    "\tC.\t\\(\\frac{21h-91}{9h^{2}-49}\\)。\t\t\t\t\t\tD.\t\\(\\frac{21h+21}{9h^{2}-49}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷二 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷二 第3題"
+   ],
+   "source": "香港中學文憑 2020 卷二 第3題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "二"
+  },
+  {
+   "num": 39,
+   "section": "mcq",
+   "lines": [
+    "39.\t\\(\\frac{3}{6t+5}+\\frac{7}{5-6t}=\\)",
+    "\tA.\t\\(\\frac{24t+50}{36t^{2}-25}\\)。\t\t\t\t\t\tB.\t\\(\\frac{24t+50}{25-36t^{2}}\\)。",
+    "\tC.\t\\(\\frac{24t-50}{36t^{2}-25}\\)。\t\t\t\t\t\tD.\t\\(\\frac{24t-50}{25-36t^{2}}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷二 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷二 第2題"
+   ],
+   "source": "香港中學文憑 2020 卷二 第3題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "二"
+  },
+  {
+   "num": 40,
+   "section": "mcq",
+   "lines": [
+    "40.\t若 \\(p(p-2x)=2x(1-p)\\)，則 \\(x=\\)",
+    "\tA.\tp。\t\t\t\t\t\t\t\tB.\t\\(\\frac{p^{2}}{2}\\)。",
+    "\tC.\t\\(2p^{2}\\)。\t\t\t\t\t\t\tD.\t\\(\\frac{p^{2}+2p}{2}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷二 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷二 第2題"
+   ],
+   "source": "香港中學文憑 2021 卷二 第2題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二"
+  },
+  {
+   "num": 41,
+   "section": "mcq",
+   "lines": [
+    "41.\t若 \\(c(c-d)=3(c+d)\\)，則 \\(d=\\)",
+    "\tA.\t\\(\\frac{c^{2}+c}{c+3}\\)。\t\t\t\t\t\t\tB.\t\\(\\frac{c^{2}-3c}{c+3}\\)。",
+    "\tC.\t\\(\\frac{c^{2}+c}{c-3}\\)。\t\t\t\t\t\t\tD.\t\\(\\frac{c^{2}-3c}{c-3}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷二 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷二 第2題"
+   ],
+   "source": "香港中學文憑 2020 卷二 第2題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "二"
+  },
+  {
+   "num": 42,
+   "section": "mcq",
+   "lines": [
+    "42.\t若 \\(x(x^{2}+3y)=4(2y-x)\\)，則 \\(y=\\)",
+    "\tA.\t\\(\\frac{x^{3}+4x}{8+3x}\\)。\t\t\t\t\t\tB.\t\\(\\frac{x^{3}-4x}{8+3x}\\)。",
+    "\tC.\t\\(\\frac{x^{3}+4x}{8-3x}\\)。\t\t\t\t\t\tD.\t\\(\\frac{x^{3}-4x}{8-3x}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷二 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2025 卷二 第4題",
+    "新題目"
+   ],
+   "source": "香港中學文憑 2020 卷二 第2題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "二"
+  },
+  {
+   "num": 43,
+   "section": "mcq",
+   "lines": [
+    "43.\t若 \\((m+8)(3-n)=4n(7m-6)\\)，則 \\(m=\\)",
+    "\tA.\t\\(\\frac{16n+24}{29n-3}\\)。\t\t\t\t\t\tB.\t\\(\\frac{16n-24}{29n+3}\\)。",
+    "\tC.\t\\(\\frac{29n-3}{16n+24}\\)。\t\t\t\t\t\tD.\t\\(\\frac{29+3}{16n-24}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2025 卷二 第4題",
+    "新題目"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2025 卷二 第4題",
+    "新題目"
+   ],
+   "source": "香港中學文憑 2025 卷二 第4題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "二"
+  },
+  {
+   "num": 44,
+   "section": "mcq",
+   "lines": [
+    "44.\t若 \\((2a+5)(5-3b)=3b(2a-1)\\)，則 \\(a=\\)",
+    "\tA.\t\\(\\frac{12b+25}{10-12b}\\)。\t\t\t\t\t\tB.\t\\(\\frac{12b-25}{10-12b}\\)。",
+    "\tC.\t\\(\\frac{10+12b}{12b-25}\\)。\t\t\t\t\t\tD.\t\\(\\frac{10-12b}{12b+25}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "新題目"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2009 卷二 第2題"
+   ],
+   "source": null,
+   "is_new": true,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 45,
+   "section": "mcq",
+   "lines": [
+    "45.\t若 \\(C=\\frac{EF}{D}+7\\)，則 \\(F=\\)",
+    "\tA.\t\\(\\frac{(7-C)E}{D}\\)。\t\t\t\t\t\tB.\t\\(\\frac{(7-C)D}{E}\\)。",
+    "\tC.\t\\(\\frac{(C-7)E}{D}\\)。\t\t\t\t\t\tD.\t\\(\\frac{(C-7)D}{E}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學會考 2009 卷二 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷二 第3題"
+   ],
+   "source": "香港中學會考 2009 卷二 第2題",
+   "is_new": false,
+   "exam_year": 2009,
+   "paper": "二"
+  },
+  {
+   "num": 46,
+   "section": "mcq",
+   "lines": [
+    "46.\tIf \\(r=\\frac{3}{4s}+t\\)，則 \\(s=\\)",
+    "\tA.\t\\(\\frac{3}{4(r-t)}\\)。\t\t\t\t\t\tB.\t\\(\\frac{3}{4(t-r)}\\)。",
+    "\tC.\t\\(\\frac{4(r-t)}{3}\\)。\t\t\t\t\t\tD.\t\\(\\frac{4(t-r)}{3}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷二 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷二 第3題"
+   ],
+   "source": "香港中學文憑 2024 卷二 第3題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "二"
+  },
+  {
+   "num": 47,
+   "section": "mcq",
+   "lines": [
+    "47.\t若 \\(q=8v+\\frac{9}{7u}\\)，則 \\(u=\\)",
+    "\tA.\t\\(\\frac{7(q-8v)}{9}\\)。\t\t\t\t\t\tB.\t\\(\\frac{7(8v-q)}{9}\\)。",
+    "\tC.\t\\(\\frac{9}{7(q-8v)}\\)。\t\t\t\t\t\tD.\t\\(\\frac{9}{7(8v-q)}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷二 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷二 第2題"
+   ],
+   "source": "香港中學文憑 2024 卷二 第3題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "二"
+  },
+  {
+   "num": 48,
+   "section": "mcq",
+   "lines": [
+    "48.\t若 \\(\\frac{a}{y}=\\frac{2b}{1-y}\\)，則 \\(y=\\)",
+    "\tA.\t\\(\\frac{a}{a-2b}\\)。\t\t\t\t\t\t\tB.\t\\(\\frac{a}{a+2b}\\)。",
+    "\tC.\t\\(\\frac{b}{a-2b}\\)。\t\t\t\t\t\t\tD.\t\\(\\frac{b}{a+2b}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷二 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷二 第2題"
+   ],
+   "source": "香港中學文憑 2018 卷二 第2題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "二"
+  },
+  {
+   "num": 49,
+   "section": "mcq",
+   "lines": [
+    "49.\t若 \\(\\frac{c}{3(1+z)}=\\frac{d}{z}\\)，則 \\(z=\\)",
+    "\tA.\t\\(\\frac{3c}{c-3d}\\)。\t\t\t\t\t\t\tB.\t\\(\\frac{3c}{c+3d}\\)。",
+    "\tC.\t\\(\\frac{3d}{c-3d}\\)。\t\t\t\t\t\t\tD.\t\\(\\frac{3d}{c+3d}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷二 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2010 卷二 第1題"
+   ],
+   "source": "香港中學文憑 2018 卷二 第2題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "二"
+  },
+  {
+   "num": 50,
+   "section": "mcq",
+   "lines": [
+    "50.\t若 \\(p=\\frac{7r}{5q-3r}\\)，則 \\(r=\\)",
+    "\tA.\t\\(\\frac{5pq}{3p-7}\\)。\t\t\t\t\t\t\tB.\t\\(\\frac{5pq}{3p+7}\\)。",
+    "\tC.\t\\(\\frac{2pq}{7}\\)。\t\t\t\t\t\t\tD.\t\\(\\frac{8pq}{7}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2010 卷二 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷二 第5題"
+   ],
+   "source": "香港中學文憑 2010 卷二 第1題",
+   "is_new": false,
+   "exam_year": 2010,
+   "paper": "二"
+  },
+  {
+   "num": 51,
+   "section": "mcq",
+   "lines": [
+    "51.\t若 \\(s=\\frac{5}{8-t}+4\\)，則 \\(t=\\)",
+    "\tA.\t\\(\\frac{37-8s}{s-4}\\)。\t\t\t\t\t\tB.\t\\(\\frac{8s-37}{s-4}\\)。",
+    "\tC.\t\\(\\frac{8s+37}{s-4}\\)。\t\t\t\t\t\tD.\t\\(\\frac{8s+37}{s+4}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷二 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷二 第5題"
+   ],
+   "source": "香港中學文憑 2019 卷二 第5題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "二"
+  },
+  {
+   "num": 52,
+   "section": "mcq",
+   "lines": [
+    "52.\t若 \\(k=7-\\frac{2}{h+9}\\)，則 \\(h=\\)",
+    "\tA.\t\\(\\frac{9k-61}{7-k}\\)。\t\t\t\t\t\tB.\t\\(\\frac{9k-65}{7-k}\\)。",
+    "\tC.\t\\(\\frac{9k-61}{7+k}\\)。\t\t\t\t\t\tD.\t\\(\\frac{9k-65}{7+k}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷二 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷二 第5題"
+   ],
+   "source": "香港中學文憑 2019 卷二 第5題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "二"
+  },
+  {
+   "num": 53,
+   "section": "mcq",
+   "lines": [
+    "53.\t若 \\(\\frac{6}{a}+\\frac{8}{b}=7\\)，則 \\(a=\\)",
+    "\tA.\t\\(\\frac{6b}{7b-8}\\)。\t\t\t\t\t\t\tB.\t\\(\\frac{6b}{8-7b}\\)。",
+    "\tC.\t\\(\\frac{8b}{7b-6}\\)。\t\t\t\t\t\t\tD.\t\\(\\frac{8b}{6-7b}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷二 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷二 第5題"
+   ],
+   "source": "香港中學文憑 2022 卷二 第5題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二"
+  },
+  {
+   "num": 54,
+   "section": "mcq",
+   "lines": [
+    "54.\t若 \\(5=\\frac{4}{x}+\\frac{7}{y}\\)，則 \\(x=\\)",
+    "\tA.\t\\(\\frac{7y}{5y-4}\\)。\t\t\t\t\t\t\tB.\t\\(\\frac{7y}{4-5y}\\)。",
+    "\tC.\t\\(\\frac{4y}{5y-7}\\)。\t\t\t\t\t\t\tD.\t\\(\\frac{4y}{7-5y}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷二 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2016 卷二 第2題"
+   ],
+   "source": "香港中學文憑 2022 卷二 第5題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二"
+  },
+  {
+   "num": 55,
+   "section": "mcq",
+   "lines": [
+    "55.\t若 [[FORMULA?]]，則 [[FORMULA?]]",
+    "\tA.\t\\(\\frac{cv}{5v+d}\\)。\t\t\t\t\t\t\tB.\t\\(\\frac{cv}{5v-d}\\)。",
+    "\tC.\t\\(\\frac{dv}{5v+c}\\)。\t\t\t\t\t\t\tD.\t\\(\\frac{dv}{5v-c}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2016 卷二 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2016 卷二 第2題"
+   ],
+   "source": "香港中學文憑 2016 卷二 第2題",
+   "is_new": false,
+   "exam_year": 2016,
+   "paper": "二"
+  },
+  {
+   "num": 56,
+   "section": "mcq",
+   "lines": [
+    "56.\t若 \\(4=\\frac{m}{p}-\\frac{n}{q}\\)，則 \\(q=\\)",
+    "\tA.\t\\(\\frac{np}{m-4p}\\)。\t\t\t\t\t\tB.\t\\(\\frac{np}{m+4p}\\)。",
+    "\tC.\t\\(\\frac{mp}{n-4p}\\)。\t\t\t\t\t\tD.\t\\(\\frac{mp}{n+4p}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2016 卷二 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013 卷二 第2題"
+   ],
+   "source": "香港中學文憑 2016 卷二 第2題",
+   "is_new": false,
+   "exam_year": 2016,
+   "paper": "二"
+  },
+  {
+   "num": 57,
+   "section": "mcq",
+   "lines": [
+    "57.\t若 \\(\\frac{y+3}{m}=\\frac{y-3}{n}\\)，則 \\(y=\\)",
+    "\tA.\t\\(\\frac{m+n}{3(m-n)}\\)。\t\t\t\t\t\tB.\t\\(\\frac{m+n}{3(n-m)}\\)。",
+    "\tC.\t\\(\\frac{3(m+n)}{m-n}\\)。\t\t\t\t\t\tD.\t\\(\\frac{3(m+n)}{n-m}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2013 卷二 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013 卷二 第2題"
+   ],
+   "source": "香港中學文憑 2013 卷二 第2題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "二"
+  },
+  {
+   "num": 58,
+   "section": "mcq",
+   "lines": [
+    "58.\t若 \\(\\frac{5-d}{d}=\\frac{5+z}{z}\\)，則 \\(z=\\)",
+    "\tA.\t\\(\\frac{2d}{2-5d}\\)。\t\t\t\t\t\t\tB.\t\\(\\frac{2d}{2+5d}\\)。",
+    "\tC.\t\\(\\frac{5d}{5-2d}\\)。\t\t\t\t\t\t\tD.\t\\(\\frac{5d}{5+2d}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2013 卷二 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷二 第1題"
+   ],
+   "source": "香港中學文憑 2013 卷二 第2題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "二"
+  },
+  {
+   "num": 59,
+   "section": "mcq",
+   "lines": [
+    "59.\t若 \\(\\frac{s+2t}{5s+9t}=\\frac{1}{t+4}\\)，則 \\(s=\\)",
+    "\tA.\t\\(\\frac{2t^{2}-t}{1-t}\\)。\t\t\t\t\t\t\tB.\t\\(\\frac{2t^{2}-t}{1+t}\\)。",
+    "\tC.\t\\(\\frac{1-t}{2t^{2}-t}\\)。\t\t\t\t\t\t\tD.\t\\(\\frac{1+t}{2t^{2}-t}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷二 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷二 第1題"
+   ],
+   "source": "香港中學文憑 2023 卷二 第1題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "二"
+  },
+  {
+   "num": 60,
+   "section": "mcq",
+   "lines": [
+    "60.\t若 \\(\\frac{2x+3y}{4x-5y}=\\frac{y}{y-3}\\)，則 \\(x=\\)",
+    "\tA.\t\\(\\frac{2y-6}{8y^{2}-9y}\\)。\t\t\t\t\t\tB.\t\\(\\frac{2y+6}{8y^{2}-9y}\\)。",
+    "\tC.\t\\(\\frac{8y^{2}-9y}{2y-6}\\)。\t\t\t\t\t\tD.\t\\(\\frac{8y^{2}-9y}{2y+6}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷二 第1題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2017 卷二 第3題"
+   ],
+   "source": "香港中學文憑 2023 卷二 第1題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "二"
+  },
+  {
+   "num": 61,
+   "section": "mcq",
+   "lines": [
+    "61.\t若 \\(\\frac{h+7k}{4h}=5+\\frac{k}{h}\\)，則 \\(h=\\)",
+    "\tA.\t\\(\\frac{3k}{19}\\)。\t\t\t\t\t\t\tB.\t\\(\\frac{19k}{3}\\)。",
+    "\tC.\t\\(\\frac{11k}{21}\\)。\t\t\t\t\t\t\tD.\t\\(\\frac{21k}{11}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2017 卷二 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2017 卷二 第3題"
+   ],
+   "source": "香港中學文憑 2017 卷二 第3題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "二"
+  },
+  {
+   "num": 62,
+   "section": "mcq",
+   "lines": [
+    "62.\t若 \\(\\frac{8p-5q}{3p}=4+\\frac{2q}{p}\\)，則 \\(p=\\)",
+    "\tA.\t\\(-\\frac{11q}{4}\\)。\t\t\t\t\t\t\tB.\t\\(-\\frac{4q}{11}\\)。",
+    "\tC.\t\\(\\frac{q}{20}\\)。\t\t\t\t\t\t\tD.\t\\(20q\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2017 卷二 第3題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2017 卷二 第3題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "二"
+  }
+ ],
+ "solutions": [
+  {
+   "num": 1,
+   "section": "open",
+   "lines": [
+    "1.\t(a)\t\\(\\begin{array}{l}\\frac{4x^{3}}{y^{4}}\\times \\frac{y^{8}}{8x^{5}}=\\frac{4x^{3}}{y^{4}}\\times \\frac{y^{8}}{8x^{5}}\\\\ =\\underline{\\frac{y^{4}}{2x^{2}}}\\end{array}\\)",
+    "\t(b)\t\\(\\begin{array}{l}\\frac{3a^{6}}{b}\\div \\frac{a^{9}}{9b^{7}}=\\frac{3a^{6}}{b}\\times \\frac{9b^{7}}{a^{9}}\\\\ =\\underline{\\frac{27b^{6}}{a^{3}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 2,
+   "section": "open",
+   "lines": [
+    "2.\t(a)\t\\(\\begin{array}{l}\\frac{5}{6n}+\\frac{1}{n}=\\frac{5}{6n}+\\frac{6}{6n}\\\\ =\\frac{5+6}{6n}\\\\ =\\underline{\\frac{11}{6n}}\\end{array}\\)",
+    "\t(b)\t\\(\\begin{array}{l}\\frac{2}{3q}-\\frac{1}{6q}=\\frac{4}{6q}-\\frac{1}{6q}\\\\ =\\frac{4-1}{6q}\\\\ =\\frac{3}{6q}\\\\ =\\underline{\\frac{1}{2q}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 3,
+   "section": "open",
+   "lines": [
+    "3.\t\\(\\begin{array}{l}\\frac{1}{2-a}+\\frac{3}{3a+5}=\\frac{3a+5}{(2-a)(3a+5)}+\\frac{3(2-a)}{(2-a)(3a+5)}\\\\ =\\frac{3a+5+3(2-a)}{(2-a)(3a-5)}\\\\ =\\frac{3a+5+6-3a}{(2-a)(3a-5)}\\\\ =\\underline{\\frac{11}{(2-a)(3a-5)}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 4,
+   "section": "open",
+   "lines": [
+    "4.\t\\(\\begin{array}{l}\\frac{2}{y-1}-\\frac{4}{2y+3}=\\frac{2(2y+3)}{(y-1)(2y+3)}-\\frac{4(y-1)}{(y-1)(2y+3)}\\\\ =\\frac{2(2y+3)-4(y-1)}{(y-1)(2y+3)}\\\\ =\\frac{4y+6-4y+4}{(y-1)(2y+3)}\\\\ =\\underline{\\frac{10}{(y-1)(2y+3)}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 5,
+   "section": "open",
+   "lines": [
+    "5.\t\\(\\begin{array}{l}\\frac{1}{5-b}+\\frac{6}{6b-1}=\\frac{6b-1}{(5-b)(6b-1)}+\\frac{6(5-b)}{(5-b)(6b-1)}\\\\ =\\frac{6b-1+6(5-b)}{(5-b)(6b-1)}\\\\ =\\frac{6b-1+30-6b}{(5-b)(6b-1)}\\\\ =\\underline{\\frac{29}{(5-b)(6b-1)}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 6,
+   "section": "open",
+   "lines": [
+    "6.\t\\(\\begin{array}{l}\\frac{5}{m-10}-\\frac{2}{3m-4}=\\frac{5(3m-4)}{(m-10)(3m-4)}-\\frac{2(m-10)}{(m-10)(3m-4)}\\\\ =\\frac{5(3m-4)-2(m-10)}{(m-10)(3m-4)}\\\\ =\\frac{15m-20-2m+20}{(m-10)(3m-4)}\\\\ =\\underline{\\frac{13m}{(m-10)(3m-4)}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 7,
+   "section": "open",
+   "lines": [
+    "7.\t\\(\\begin{array}{l}\\frac{6}{a-3}+\\frac{8}{5a+4}=\\frac{6(5a+4)}{(a-3)(5a+4)}+\\frac{8(a-3)}{(a-3)(5a+4)}\\\\ =\\frac{6(5a+4)+8(a-3)}{(a-3)(5a+4)}\\\\ =\\frac{30a+24+8a-24}{(a-3)(5a+4)}\\\\ =\\underline{\\frac{38a}{(a-3)(5a+4)}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 8,
+   "section": "open",
+   "lines": [
+    "8.\t\\(\\begin{array}{l}\\frac{3}{9y-8}-\\frac{1}{3y+2}=\\frac{3(3y+2)}{(9y-8)(3y+2)}-\\frac{9y-8}{(y-8)(3y+2)}\\\\ =\\frac{3(3y+2)-(9y-8)}{(9y-8)(3y+2)}\\\\ =\\frac{9y+6-9y+8}{(9y-8)(3y+2)}\\\\ =\\underline{\\frac{14}{(9y-8)(3y+2)}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 9,
+   "section": "open",
+   "lines": [
+    "9.\t\\(\\begin{array}{l}\\frac{6}{3x+5}-\\frac{4}{2x-9}=\\frac{6(2x-9)}{(3x+5)(2x-9)}-\\frac{4(3x+5)}{(3x+5)(2x-9)}\\\\ =\\frac{6(2x-9)-4(3x+5)}{(3x+5)(2x-9)}\\\\ =\\frac{12x-54-12x-20}{(3x+5)(2x-9)}\\\\ =\\underline{\\frac{-74}{(3x+5)(2x-9)}} \\left( 或 \\frac{74}{(3x+5)(9-2x)} \\right)\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 10,
+   "section": "open",
+   "lines": [
+    "10.\t\\(\\begin{array}{l}\\frac{10}{6-5u}+\\frac{4}{2u+7}=\\frac{10(2u+7)}{(6-5u)(2u+7)}+\\frac{4(6-5u)}{(6-5u)(2u+7)}\\\\ =\\frac{10(2u+7)+4(6-5u)}{(6-5u)(2u+7)}\\\\ =\\frac{20u+70+24-20u}{(6-5u)(2u+7)}\\\\ =\\underline{\\frac{94}{(6-5u)(2u+7)}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 11,
+   "section": "open",
+   "lines": [
+    "11.\t\\(\\begin{array}{l}\\frac{9-5x}{y}=3\\\\ 9-5x=3y\\\\ 9-3y=5x\\\\ x=\\frac{9-3y}{5}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 12,
+   "section": "open",
+   "lines": [
+    "12.\t\\(\\begin{array}{l}\\frac{5m+n}{n}=r\\\\ 5m+n=nr\\\\ 5m=nr-n\\\\ 5m=n(r-1)\\\\ n=\\frac{5m}{r-1}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 13,
+   "section": "open",
+   "lines": [
+    "13.\t\\(\\begin{array}{l}s=\\frac{8u-v}{u}\\\\ su=8u-v\\\\ v=8u-su\\\\ v=u(8-s)\\\\ u=\\frac{v}{8-s}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 14,
+   "section": "open",
+   "lines": [
+    "14.\t\\(\\begin{array}{l}\\frac{Ps+Q}{R}=2s\\\\ Ps+Q=2Rs\\\\ Q=2Rs-Ps\\\\ Q=s(2R-P)\\\\ s=\\frac{Q}{2R-P}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 15,
+   "section": "open",
+   "lines": [
+    "15.\t\\(\\begin{array}{l}7y=\\frac{U-Vy}{W}\\\\ 7Wy=U-Vy\\\\ 7Wy+Vy=U\\\\ y(7W+V)=U\\\\ y=\\frac{U}{7W+V}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 16,
+   "section": "open",
+   "lines": [
+    "16.\t\\(\\begin{array}{l}\\frac{3x+9y-2}{y}=5\\\\ 3x+9y-2=5y\\\\ 3x=\\text{5}y-9y+2\\\\ 3x=2-4y\\\\ x=\\frac{2-4y}{3}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 17,
+   "section": "open",
+   "lines": [
+    "17.\t\\(\\begin{array}{l}\\frac{6d-2c+7}{d}=9\\\\ 6d-2c+7=9d\\\\ 7-2c=9d-6d\\\\ 7-2c=3d\\\\ d=\\frac{7-2c}{3}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 18,
+   "section": "open",
+   "lines": [
+    "18.\t\\(\\begin{array}{l}5h+4=7(h-6k)\\\\ 5h+4=7h-42k\\\\ 42k+4=7h-5h\\\\ 2(21k+2)=2h\\\\ h=\\text{21}k+2\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 19,
+   "section": "open",
+   "lines": [
+    "19.\t\\(\\begin{array}{l}\\text{8(}a+5b)=3a+10\\\\ 8a+40b=3a+10\\\\ 8a-3a=10-40b\\\\ 5a=10(1-4b)\\\\ a=2(1-4b)\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 20,
+   "section": "open",
+   "lines": [
+    "20.\t\\(\\begin{array}{l}4(3d-c)=2c+6\\\\ 12d-4c=2c+6\\\\ 12d-6=2c+4c\\\\ 6(2d-1)=6c\\\\ c=2d-1\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 21,
+   "section": "open",
+   "lines": [
+    "21.\t\\(\\begin{array}{l}\\frac{a-7}{5}=\\frac{b+3}{4}\\\\ 4(a-7)=5(b+3)\\\\ 4a-28=5b+15\\\\ 4a-28-15=5b\\\\ 4a-43=5b\\\\ b=\\frac{4a-43}{5}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 22,
+   "section": "open",
+   "lines": [
+    "22.\t\\(\\begin{array}{l}\\frac{2-k}{3}=\\frac{6-h}{8}\\\\ 8(2-k)=3(6-h)\\\\ 16-8k=18-3h\\\\ 3h=18-16+8k\\\\ 3h=8k+2\\\\ h=\\frac{8k+2}{3}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 23,
+   "section": "open",
+   "lines": [
+    "23.\t\\(\\begin{array}{l}\\frac{3c-5d}{4}=d-2\\\\ 3c-5d=4(d-2)\\\\ 3c-5d=4d-8\\\\ 3c+8=4d+5d\\\\ 3c+8=9d\\\\ d=\\frac{3c+8}{9}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 24,
+   "section": "open",
+   "lines": [
+    "24.\t\\(\\begin{array}{l}\\frac{2}{y+z}=\\frac{z}{y+1}\\\\ 2(y+1)=z(y+z)\\\\ 2y+2=yz+z^{2}\\\\ 2y-yz=z^{2}-2\\\\ y(2-z)=z^{2}-2\\\\ y=\\frac{z^{2}-2}{2-z}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 25,
+   "section": "open",
+   "lines": [
+    "25.\t\\(\\begin{array}{l}\\frac{5k}{h-k}=\\frac{2}{h+3}\\\\ 5k(h+3)=2(h-k)\\\\ 5hk+15k=2h-2k\\\\ 15k+2k=2h-5hk\\\\ 17k=h(2-5k)\\\\ h=\\frac{17k}{2-5k}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 26,
+   "section": "open",
+   "lines": [
+    "26.\t\\(\\begin{array}{l}By=(3y-C)A\\\\ By=3Ay-AC\\\\ AC=3Ay-By\\\\ AC=y(3A-B)\\\\ y=\\frac{AC}{3A-B}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 27,
+   "section": "open",
+   "lines": [
+    "27.\t\\(\\begin{array}{l}(7-qM)N=Lq\\\\ 7N-qMN=Lq\\\\ 7N=Lq+qMN\\\\ 7N=q(L+MN)\\\\ q=\\frac{7N}{L+MN}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 28,
+   "section": "open",
+   "lines": [
+    "28.\t\\(\\begin{array}{l}D(6-E)=F(7+8E)\\\\ 6D-DE=7F+8EF\\\\ 6D-7F=8EF+DE\\\\ 6D-7F=E(8F+D)\\\\ E=\\frac{6D-7F}{8F+D}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 29,
+   "section": "open",
+   "lines": [
+    "29.\t\\(\\begin{array}{l}\\frac{3}{x}+\\frac{7}{y}=8\\\\ \\left( \\frac{3}{x}+\\frac{7}{y} \\right)\\times xy=8\\times xy\\\\ 3y+7x=8xy\\\\ 7x=8xy-3y\\\\ 7x=y(8x-3)\\\\ y=\\frac{7x}{8x-3}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 30,
+   "section": "open",
+   "lines": [
+    "30.\t\\(\\begin{array}{l}\\frac{1}{\\text{4}p}-\\frac{1}{8q}=\\frac{3}{4}\\\\ \\left( \\frac{1}{\\text{4}p}-\\frac{1}{8q} \\right)\\times 8pq=\\frac{3}{4}\\times 8pq\\\\ 2q-p=6pq\\\\ 2q-6pq=p\\\\ 2q(1-3p)=p\\\\ q=\\frac{p}{2(1-3p)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 31,
+   "section": "open",
+   "lines": [
+    "31.\t(a)\t\\(\\begin{array}{l}3(2g+h)=g+9\\\\ 6g+3h=g+9\\\\ 3h=g+9-6g\\\\ 3h=9-5g\\\\ h=\\frac{9-5g}{3}\\end{array}\\)",
+    "\t(b)\th 的值的改變",
+    "\t\t\\(\\begin{array}{l}=\\frac{9-5(g+6)}{3}-\\frac{9-5g}{3}\\\\ =\\frac{9-5g-30}{\\text{3}}-\\frac{9-5g}{3}\\\\ =\\frac{9-5g}{3}-\\frac{30}{3}-\\frac{9-5g}{3}\\\\ =-10\\end{array}\\)",
+    "\t\t∴\th 的值減少 10。"
+   ],
+   "images": []
+  },
+  {
+   "num": 32,
+   "section": "open",
+   "lines": [
+    "32.\t(a)\t\\(\\begin{array}{l}\\text{6}(7+4y-7x)=26y\\\\ 3(7+4y-7x)=13y\\\\ 21+12y-21x=13y\\\\ 21-21x=13y-12y\\\\ y=21-21x\\end{array}\\)",
+    "\t(b)\ty 的值的改變",
+    "\t\t\\(\\begin{array}{l}=[21-21(x-3)]-(21-21x)\\\\ =21-21x+63-(21-21x)\\\\ =63\\end{array}\\)",
+    "\t\t∴\ty 的值增加 63。"
+   ],
+   "images": []
+  },
+  {
+   "num": 33,
+   "section": "mcq",
+   "lines": [
+    "33.\t B",
+    "\t\\(\\begin{array}{l}\\frac{4}{x-4}-\\frac{5}{x-5}=\\frac{4(x-5)}{(x-4)(x-5)}-\\frac{5(x-4)}{(x-4)(x-5)}\\\\ =\\frac{4(x-5)-5(x-4)}{(x-4)(x-5)}\\\\ =\\frac{4x-20-5x+20}{(x-4)(x-5)}\\\\ =\\frac{-x}{(x-4)(x-5)}\\\\ =\\underline{\\frac{x}{(x-4)(5-x)}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 34,
+   "section": "mcq",
+   "lines": [
+    "34.\t A",
+    "\t\\(\\begin{array}{l}\\frac{4}{5a-4}+\\frac{5a}{4-5a}=\\frac{4}{5a-4}-\\frac{5a}{5a-4}\\\\ =\\frac{4-5a}{5a-4}\\\\ =\\frac{-(5a-4)}{5a-4}\\\\ =\\underline{-1}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 35,
+   "section": "mcq",
+   "lines": [
+    "35.\t A",
+    "\t\\(\\begin{array}{l}\\frac{1}{5x+8}-\\frac{1}{5x-8}=\\frac{5x-8}{(5x+8)(5x-8)}-\\frac{5x+8}{(5x+8)(5x-8)}\\\\ =\\frac{5x-8-(5x+8)}{(5x+8)(5x-8)}\\\\ =\\frac{5x-8-5x-8}{(5x+8)(5x-8)}\\\\ =-\\frac{16}{\\text{25}x^{2}-64}\\\\ =\\underline{\\frac{16}{64-25x^{2}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 36,
+   "section": "mcq",
+   "lines": [
+    "36.\t D",
+    "\t\\(\\begin{array}{l}\\frac{1}{2+9x}-\\frac{1}{2-9x}=\\frac{2-9x}{(2+9x)(2-9x)}-\\frac{2+9x}{(2+9x)(2-9x)}\\\\ =\\frac{2-9x-(2+9x)}{(2+9x)(2-9x)}\\\\ =\\frac{2-9x-2-9x}{(2+9x)(2-9x)}\\\\ =\\frac{-18x}{4-81x^{2}}\\\\ =\\underline{\\frac{18x}{81x^{2}-4}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 37,
+   "section": "mcq",
+   "lines": [
+    "37.\t C",
+    "\t\\(\\begin{array}{l}\\frac{3}{8-3x}-\\frac{1}{8+3x}=\\frac{3(8+3x)}{(8-3x)(8+3x)}-\\frac{8-3x}{(8-3x)(8+3x)}\\\\ =\\frac{24+9x-8+3x}{(8-3x)(8+3x)}\\\\ =\\underline{\\frac{16+12x}{64-9x^{2}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 38,
+   "section": "mcq",
+   "lines": [
+    "38.\t A",
+    "\t\\(\\begin{array}{l}\\frac{8}{3h+7}-\\frac{5}{3h-7}=\\frac{8(3h-7)}{(\\text{3}h+7)(3h-7)}-\\frac{5(3h+7)}{(3h+7)(3h-7)}\\\\ =\\frac{24h-56-15h-35}{(3h+7)(3h-7)}\\\\ =\\underline{\\frac{\\text{9}h-91}{9h^{2}-49}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 39,
+   "section": "mcq",
+   "lines": [
+    "39.\t B",
+    "\t\\(\\begin{array}{l}\\frac{3}{6t+5}+\\frac{7}{5-6t}=\\frac{3(5-6t)}{\\text{(6}t+5)(5-6t)}+\\frac{7(6t+5)}{(6t+5)(5-6t)}\\\\ =\\frac{15-18t+42t+35}{(6t+5)(5-6t)}\\\\ =\\underline{\\frac{24t+50}{25-36t^{2}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 40,
+   "section": "mcq",
+   "lines": [
+    "40.\t B",
+    "\t\\(\\begin{array}{l}p(p-2x)=2x(1-p)\\\\ p^{2}-2px=2x-2px\\\\ p^{2}=2x\\\\ x=\\frac{p^{2}}{2}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 41,
+   "section": "mcq",
+   "lines": [
+    "41.\t B",
+    "\t\\(\\begin{array}{l}c(c-d)=3(c+d)\\\\ c^{2}-cd=3c+3d\\\\ c^{2}-3c=3d+cd\\\\ c^{2}-3c=d(3+c)\\\\ d=\\frac{c^{2}-3c}{3+c}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 42,
+   "section": "mcq",
+   "lines": [
+    "42.\t C",
+    "\t\\(\\begin{array}{l}x(x^{2}+3y)=4(2y-x)\\\\ x^{3}+3xy=8y-4x\\\\ x^{3}+4x=8y-3xy\\\\ x^{3}+4x=y(8-3x)\\\\ y=\\frac{x^{3}+4x}{8-3x}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 43,
+   "section": "mcq",
+   "lines": [
+    "43.\t A",
+    "\t\\(\\begin{array}{l}(m+8)(3-n)=4n(7m-6)\\\\ 3m-mn+24-8n=28mn-24n\\\\ 16n+24=29mn-3m\\\\ 16n+24=m(29n-3)\\\\ m=\\frac{16n+24}{29n-3}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 44,
+   "section": "mcq",
+   "lines": [
+    "44.\t B",
+    "\t\\(\\begin{array}{l}(2a+5)(5-3b)=3b(2a-1)\\\\ 10a-6ab+25-15b=6ab-3b\\\\ 10a-12ab=12b-25\\\\ a(10-12b)=12b-25\\\\ a=\\frac{12b-25}{10-12b}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 45,
+   "section": "mcq",
+   "lines": [
+    "45.\t D",
+    "\t\\(\\begin{array}{l}C=\\frac{EF}{D}+7\\\\ CD=EF+7D\\\\ CD-7D=EF\\\\ F=\\frac{(C-7)D}{E}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 46,
+   "section": "mcq",
+   "lines": [
+    "46.\t A",
+    "\t\\(\\begin{array}{l}r=\\frac{3}{4s}+t\\\\ r-t=\\frac{3}{4s}\\\\ s=\\frac{3}{4(r-t)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 47,
+   "section": "mcq",
+   "lines": [
+    "47.\t C",
+    "\t\\(\\begin{array}{l}q=8v+\\frac{9}{7u}\\\\ q-8v=\\frac{9}{7u}\\\\ u=\\frac{9}{7(q-8v)}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 48,
+   "section": "mcq",
+   "lines": [
+    "48.\t B",
+    "\t\\(\\begin{array}{l}\\frac{a}{y}=\\frac{2b}{1-y}\\\\ a(1-y)=2by\\\\ a-ay=2by\\\\ a=ay+2by\\\\ a=y(a+2b)\\\\ y=\\frac{a}{a+2b}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 49,
+   "section": "mcq",
+   "lines": [
+    "49.\t C",
+    "\t\\(\\begin{array}{l}\\frac{c}{3(1+z)}=\\frac{d}{z}\\\\ cz=3d(1+z)\\\\ cz=3d+3dz\\\\ cz-3dz=3d\\\\ z(c-3d)=3d\\\\ z=\\frac{3d}{c-3d}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 50,
+   "section": "mcq",
+   "lines": [
+    "50.\t B",
+    "\t\\(\\begin{array}{l}p=\\frac{7r}{5q-3r}\\\\ 5pq-3pr=7r\\\\ 5pq=3pr+7r\\\\ 5pq=r(3p+7)\\\\ r=\\frac{5pq}{3p+7}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 51,
+   "section": "mcq",
+   "lines": [
+    "51.\t B",
+    "\t\\(\\begin{array}{l}s=\\frac{5}{8-t}+4\\\\ s(8-t)=5+4(8-t)\\\\ 8s-st=5+32-4t\\\\ 8s-37=st-4t\\\\ 8s-37=t(s-4)\\\\ t=\\frac{8s-37}{s-4}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 52,
+   "section": "mcq",
+   "lines": [
+    "52.\t A",
+    "\t\\(\\begin{array}{l}k=7-\\frac{2}{h+9}\\\\ k(h+9)=7(h+9)-2\\\\ hk+9k=7h+63-2\\\\ 9k-61=7h-hk\\\\ 9k-61=h(7-k)\\\\ h=\\frac{9k-61}{7-k}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 53,
+   "section": "mcq",
+   "lines": [
+    "53.\t A",
+    "\t\\(\\begin{array}{l}\\frac{6}{a}+\\frac{8}{b}=7\\\\ 6b+8a=7ab\\\\ 6b=7ab-8a\\\\ 6b=a(7b-8)\\\\ a=\\frac{6b}{7b-8}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 54,
+   "section": "mcq",
+   "lines": [
+    "54.\t C",
+    "\t\\(\\begin{array}{l}5=\\frac{4}{x}+\\frac{7}{y}\\\\ 5xy=4y+7x\\\\ 5xy-7x=4y\\\\ x(5y-7)=4y\\\\ x=\\frac{4y}{5y-7}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 55,
+   "section": "mcq",
+   "lines": [
+    "55.\t A",
+    "\t\\(\\begin{array}{l}\\frac{c}{w}-\\frac{d}{v}=5\\\\ cv-dw=5vw\\\\ cv=5vw+dw\\\\ cv=w(5v+d)\\\\ w=\\frac{cv}{5v+d}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 56,
+   "section": "mcq",
+   "lines": [
+    "56.\t A",
+    "\t\\(\\begin{array}{l}4=\\frac{m}{p}-\\frac{n}{q}\\\\ 4pq=mq-np\\\\ np=mq-4pq\\\\ np=q(m-4p)\\\\ q=\\frac{np}{m-4p}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 57,
+   "section": "mcq",
+   "lines": [
+    "57.\t C",
+    "\t\\(\\begin{array}{l}\\frac{y+3}{m}=\\frac{y-3}{n}\\\\ n(y+3)=m(y-3)\\\\ ny+3n=my-3m\\\\ 3m+3n=my-ny\\\\ 3(m+n)=y(m-n)\\\\ y=\\frac{3(m+n)}{m-n}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 58,
+   "section": "mcq",
+   "lines": [
+    "58.\t C",
+    "\t\\(\\begin{array}{l}\\frac{5-d}{d}=\\frac{5+z}{z}\\\\ z(5-d)=d(5+z)\\\\ 5z-dz=5d+dz\\\\ 5z-dz-dz=5d\\\\ 5z-2dz=5d\\\\ z(5-2d)=5d\\\\ z=\\frac{5d}{5-2d}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 59,
+   "section": "mcq",
+   "lines": [
+    "59.\t A",
+    "\t\\(\\begin{array}{l}\\frac{s+2t}{5s+9t}=\\frac{1}{t+4}\\\\ (s+2t)(t+4)=5s+9t\\\\ st+4s+2t^{2}+8t=5s+9t\\\\ 2t^{2}+8t-9t=5s-4s-st\\\\ 2t^{2}-t=s-st\\\\ 2t^{2}-t=s(1-t)\\\\ s=\\frac{2t^{2}-t}{1-t}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 60,
+   "section": "mcq",
+   "lines": [
+    "60.\t D",
+    "\t\\(\\begin{array}{l}\\frac{2x+3y}{4x-5y}=\\frac{y}{y-3}\\\\ (2x+3y)(y-3)=y(4x-5y)\\\\ 2xy-6x+3y^{2}-9y=4xy-5y^{2}\\\\ 3y^{2}+5y^{2}-9y=4xy-2xy+6x\\\\ 8y^{2}-9y=2xy+6x\\\\ 8y^{2}-9y=x(2y+6)\\\\ x=\\frac{8y^{2}-9y}{2y+6}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 61,
+   "section": "mcq",
+   "lines": [
+    "61.\t A",
+    "\t\\(\\begin{array}{l}\\frac{h+7k}{4h}=5+\\frac{k}{h}\\\\ h+7k=5(4h)+4k\\\\ h+7k=20h+4k\\\\ 7k-4k=20h-h\\\\ 3k=19h\\\\ h=\\frac{3k}{19}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 62,
+   "section": "mcq",
+   "lines": [
+    "62.\t A",
+    "\t\\(\\begin{array}{l}\\frac{8p-5q}{3p}=4+\\frac{2q}{p}\\\\ 8p-5q=4(3p)+2q(3)\\\\ 8p-5q=\\text{12}p+6q\\\\ -5q-6q=12p-8p\\\\ -11q=4p\\\\ p=-\\frac{11q}{4}\\end{array}\\)"
+   ],
+   "images": []
+  }
+ ],
+ "warnings": [
+  "embeddings/oleObject3.bin: parse error: unknown record tag 131 at 36",
+  "embeddings/oleObject3.bin: parse error: unknown record tag 131 at 36",
+  "embeddings/oleObject4.bin: parse error: unknown record tag 131 at 36",
+  "embeddings/oleObject169.bin: parse error: unknown record tag 131 at 36"
+ ],
+ "formula_count": 283
+}

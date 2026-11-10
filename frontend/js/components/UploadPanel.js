@@ -288,7 +288,12 @@ const UploadPanel = {
                                                 <label class="qe-label">{{ t('knowledgeCode') }}</label>
                                                 <select class="qe-select" v-model="q.editForm.knowledge_code">
                                                     <option value="">{{ t('knowledgeCode') }}...</option>
-                                                    <option v-for="tp in topics" :key="tp.code" :value="tp.code">{{ tp.code }} - {{ tp.name }}</option>
+                                                    <optgroup label="初中 S1–S3">
+                                                        <option v-for="tp in topics.filter(x => (x.stage === 'junior') === true)" :key="tp.code" :value="tp.code">{{ tp.code }} - {{ tp.name }}</option>
+                                                    </optgroup>
+                                                    <optgroup label="高中 S4–S6">
+                                                        <option v-for="tp in topics.filter(x => (x.stage === 'junior') === false)" :key="tp.code" :value="tp.code">{{ tp.code }} - {{ tp.name }}</option>
+                                                    </optgroup>
                                                 </select>
                                             </div>
                                             <div class="qe-meta-item" style="flex:0 0 120px;">
@@ -451,7 +456,12 @@ const UploadPanel = {
                                 <label class="qe-label">{{ t('knowledgeCode') }}</label>
                                 <select class="qe-select" v-model="parsedQuestions[fullscreenEditIdx].editForm.knowledge_code">
                                     <option value="">{{ t('knowledgeCode') }}...</option>
-                                    <option v-for="tp in topics" :key="tp.code" :value="tp.code">{{ tp.code }} - {{ tp.name }}</option>
+                                    <optgroup label="初中 S1–S3">
+                                        <option v-for="tp in topics.filter(x => (x.stage === 'junior') === true)" :key="tp.code" :value="tp.code">{{ tp.code }} - {{ tp.name }}</option>
+                                    </optgroup>
+                                    <optgroup label="高中 S4–S6">
+                                        <option v-for="tp in topics.filter(x => (x.stage === 'junior') === false)" :key="tp.code" :value="tp.code">{{ tp.code }} - {{ tp.name }}</option>
+                                    </optgroup>
                                 </select>
                             </div>
                             <div class="qe-meta-item" style="flex:0 0 120px;">

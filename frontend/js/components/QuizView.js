@@ -10,6 +10,7 @@ const QuizView = {
             selectedAnswer: null,
             feedback: null,
             submitting: false,
+            showRef: {},        // { index: true } 非選擇題已展開參考答案
             feedbackCache: {},  // { index: { is_correct, correct_answer, hkdse_trap, solution, ... } }
         };
     },
@@ -51,7 +52,24 @@ const QuizView = {
 
                 <div class="question-text" ref="questionText" v-html="sanitize(currentQuestion.question, currentQuestion.format)"></div>
 
-                <div class="options-list">
+                <!-- 非選擇題：先作答 → 展開參考答案 → 自評 -->
+                <div v-if="isOpen" class="open-box">
+                    <div v-if="currentQuestion.source_exam" class="qz-meta-item qz-source">{{ currentQuestion.source_exam }}</div>
+                    <div v-if="!feedback && !showRef[currentIndex]" class="open-hint">{{ t('openHint') }}</div>
+                    <button v-if="!feedback && !showRef[currentIndex]" class="btn btn-outline btn-lg" @click="revealRef">{{ t('openShowAnswer') }}</button>
+                    <div v-if="showRef[currentIndex] || feedback" class="open-ref">
+                        <h4>{{ t('openRefAnswer') }}</h4>
+                        <div class="solution-text" ref="refText" v-html="sanitize(currentQuestion.reference_answer, currentQuestion.format)"></div>
+                        <div v-if="currentQuestion.solution" class="solution-text" ref="openSolText" v-html="formatSolution(currentQuestion.solution, currentQuestion.format)"></div>
+                    </div>
+                    <div v-if="showRef[currentIndex] && !feedback" class="open-grade">
+                        <div class="open-hint" style="width:100%">{{ t('openSelfGradePrompt') }}</div>
+                        <button class="btn btn-success btn-lg" :disabled="submitting" @click="selfGrade('✓')">{{ t('openGotIt') }}</button>
+                        <button class="btn btn-outline btn-lg" :disabled="submitting" @click="selfGrade('✗')">{{ t('openMissed') }}</button>
+                    </div>
+                </div>
+
+                <div class="options-list" v-else>
                     <button
                         v-for="letter in ['A','B','C','D']"
                         :key="letter"
@@ -73,6 +91,7 @@ const QuizView = {
                 <div v-if="feedback" class="feedback-panel" :class="feedback.is_correct ? 'feedback-correct' : 'feedback-wrong'">
                     <div class="feedback-header">
                         <template v-if="feedback.is_correct">&#10004; {{ t('correctAnswer') }}</template>
+                        <template v-else-if="isOpen">&#10008; {{ t('openSelfGraded') }}: {{ t('openMissed') }}</template>
                         <template v-else>&#10008; {{ t('wrongAnswer', { answer: feedback.correct_answer }) }}</template>
                     </div>
                     <div class="feedback-body">
@@ -92,10 +111,10 @@ const QuizView = {
                     <button class="btn btn-outline btn-lg" :disabled="currentIndex === 0" @click="prevQuestion">
                         &larr; {{ t('prevQuestion') }}
                     </button>
-                    <button v-if="!feedback" class="btn btn-primary btn-lg" :disabled="!selectedAnswer || submitting" @click="submitAnswer">
+                    <button v-if="!feedback && !isOpen" class="btn btn-primary btn-lg" :disabled="!selectedAnswer || submitting" @click="submitAnswer">
                         {{ submitting ? t('submitting') : t('confirmAnswer') }}
                     </button>
-                    <template v-else>
+                    <template v-else-if="feedback">
                         <button v-if="currentIndex < totalQuestions - 1" class="btn btn-primary btn-lg" :disabled="loadingNext" @click="nextQuestion">
                             {{ loadingNext ? t('loadingNext') : t('nextQuestion') }} &rarr;
                         </button>
@@ -110,6 +129,9 @@ const QuizView = {
     computed: {
         currentQuestion() {
             return this.questions[this.currentIndex] || null;
+        },
+        isOpen() {
+            return !!this.currentQuestion && this.currentQuestion.question_kind === 'open';
         },
         totalQuestions() {
             return (this.session && this.session.total_questions) || this.questions.length;
@@ -152,11 +174,20 @@ const QuizView = {
             KatexRender.typeset(this.$refs.questionText, format);
             KatexRender.typeset(this.$refs.solutionText, format);
             KatexRender.typeset(this.$refs.trapText, format);
+            KatexRender.typeset(this.$refs.refText, format);
+            KatexRender.typeset(this.$refs.openSolText, format);
             this.$el.querySelectorAll('.option-text').forEach(el => KatexRender.typeset(el, format));
         },
         selectAnswer(letter) {
             if (this.feedback) return;
             this.selectedAnswer = letter;
+        },
+        revealRef() {
+            this.showRef = { ...this.showRef, [this.currentIndex]: true };
+        },
+        selfGrade(mark) {
+            this.selectedAnswer = mark;
+            return this.submitAnswer();
         },
         async submitAnswer() {
             if (!this.selectedAnswer || this.submitting) return;

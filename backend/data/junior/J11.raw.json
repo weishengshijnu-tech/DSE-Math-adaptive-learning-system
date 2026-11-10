@@ -1,0 +1,2355 @@
+{
+ "topic": "J-11",
+ "title": "課題 11\t 平面幾何 (中三級)",
+ "source_files": [
+  "Junior_DSE_11c-2025.docx",
+  "Junior_DSE_Sol_11c-2025.docx"
+ ],
+ "key_points": [
+  "平行四邊形",
+  "\t1.\t平行四邊形的定義和性質\n定義 | 有兩組對邊分別平行的四邊形\n性質 | 對邊長度相等 | 對角相等 | 對角線互相平分\n簡寫 | 平行四邊形對邊 | 平行四邊形對角 | 平行四邊形對角線",
+  "\t2.\t平行四邊形的判定條件\n\t\t(a)\t兩組對邊分別相等\t\t\t\t(b)\t兩組對角分別相等\n\t\t\t[簡寫：對邊相等]\t\t\t\t\t[簡寫：對角相等]\n\t\t(c)\t兩條對角線互相平分\t\t\t\t(d)\t一組對邊相等且平行\n\t\t\t[簡寫：對角線互相平分]\t\t\t\t[簡寫：一組對邊相等且 //]\n特殊四邊形",
+  "\t1.\t菱形的定義和性質\n定義 | 四邊長度相等的四邊形\n性質 | 平行四邊形的所有性質 | 對角線互相垂直 [[IMG:j11q_01.emf]] | 各內角被[[IMG:j11q_02.emf]]對角線平分\n簡寫 | 菱形性質",
+  "\t2.\t長方形的定義和性質\n定義 | 四個內角皆為直角的四邊形\n性質 | 平行四邊形的所有性質 | 對角線長度相等 [[IMG:j11q_03.emf]] A B C D A B C D AC = BD | 對角線互相平分成 [[FORMULA?]]四條長度相等的線段\n簡寫 | 長方形性質",
+  "\t3.\t正方形的定義和性質\n定義 | 四個內角皆為直角，且四邊長度相等的四邊形\n性質 | 菱形的所有性質 | 長方形的所有性質 | 對角線與任意一條邊的\n夾角都是 45°。 45° 45° 45° 45° 45° 45° 45° 45° 45° 45° 45° 45° 45° 45° 45° 45°\n簡寫 | 正方形性質\n中點定理及截線定理",
+  "[[IMG:j11q_04.png]]\t1.\t中點定理\n\t\t在 △ABC 中，若 AM = MB 及 AN = NC，則\n\t\t(i)\tMN // BC；\t\t(ii)\t\\(MN=\\frac{1}{2}BC\\)。\n\t\t[簡寫：中點定理]",
+  "\t2.\t截線定理\n\t\t(a)\t若 L1 // L2 // L3 及 AB = BC，\t\t\t(b)\t在 △ABC中，若 AE = EB\n\t\t\t則 DE = EF。\t\t\t\t\t\t\t及 EF // BC，則 AF = FC。\n[[IMG:j11q_05.png]][[IMG:j11q_06.png]]\n\t\t\t[簡寫：截線定理] \t\t\t\t\t\t[簡寫：截線定理]\n三角形的一些特殊的線",
+  "1.\t 平分三角形的一個內角的直線，稱為\n\t 該三角形的角平分線。 [[IMG:j11q_07.png]] 在 △ABC 中，AD 是 ∠BAC 的角平分線。 | 2.\t 垂直於三角形的一條邊，且平分該條邊的直線，\t \t 稱為該三角形的垂直平分線。 [[IMG:j11q_08.png]] 在 △ABC 中，MN 是 BC 的垂直平分線。\n3.\t 連接三角形的一個頂點與其對邊的中點的\t 線段，稱為該三角形的中線。 [[IMG:j11q_09.png]] AF 是 △ABC 的一條中線。 | 4.\t 從三角形的一個頂點向其對邊作垂直線，該頂點\t \t 與垂足之間的直線，稱為該三角形的高線。 \t\t\t\t [[IMG:j11q_10.png]] AG 是 △ABC 的一條高線。\n |\n三角形的中心",
+  "1.\t 內心是三角形的三條角平分線的交點。 [[IMG:j11q_11.png]] I 是 △ABC 的內心。 注意： (a)\t三角形的內心與該三角形的三條邊\t\t\t等距。 (b)\t三角形的內心必定位於三角形之內。 | 2.\t 外心是三角形的三條垂直平分線的交點。 [[IMG:j11q_12.png]] O是 △ABC 的外心。 注意： (a)\t三角形的外心與該三角形的三個頂點\t\t\t等距。 (b)\t三角形的外心可位於三角形之內、三角形\t\t之外，或是在其邊上。\n3.\t 形心是三角形的三條中線的交點。 [[IMG:j11q_13.png]] G 是 △ABC 的形心。 注意： 三角形的形心必定位於三角形之內。 | 4.\t 垂心是三角形的三條高線的交點。 \t\t\t \t   [[IMG:j11q_14.png]] H 是 △ABC 的垂心。 注意： 三角形的垂心可位於三角形之內、三角形\t\t 之外，或是在其頂點上。"
+ ],
+ "questions": [
+  {
+   "num": 1,
+   "section": "open",
+   "lines": [
+    "1.\t在圖中，PQRS 是一個平行四邊形。T 是 QR 上的",
+    "\t一點，使 RS = RT。已知 ∠PST = 65°。求 ∠RST 和",
+    "\t∠QPS。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學會考 2006 卷一 第5題",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "65°"
+   ],
+   "notes_trailing": [
+    "A",
+    "D",
+    "52°",
+    "C",
+    "E",
+    "B",
+    "~香港中學會考 2006 卷一 第5題"
+   ],
+   "source": "香港中學會考 2006 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2006,
+   "paper": "一",
+   "figure": "j11_q01.png"
+  },
+  {
+   "num": 2,
+   "section": "open",
+   "lines": [
+    "2.\t在圖中，ABCD 是一個平行四邊形。E 是 BC 上的",
+    "\t一點，使 AB = AE。已知 ∠BAE = 52°。求 ∠AEC 和",
+    "\t∠ADC。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "A",
+    "D",
+    "52°",
+    "C",
+    "E",
+    "B",
+    "~香港中學會考 2006 卷一 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2015 卷一 第13題",
+    "A",
+    "B",
+    "C",
+    "F",
+    "D",
+    "E",
+    "G"
+   ],
+   "source": "香港中學會考 2006 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2006,
+   "paper": "一",
+   "figure": "j11_q02.png"
+  },
+  {
+   "num": 3,
+   "section": "open",
+   "lines": [
+    "3.\t在圖中，ABCD 是一個正方形。E 和 F 分別是 AB 和",
+    "\tAD 上的點，使 CF = DE。CF 與 DE 相交於 G。",
+    "\t(a)\t證明 △ADE ≅ △DCF。",
+    "\t(b)\t∠DGF 是否一個直角？試解釋你的答案。",
+    "\t(c)\t若 AE = 26 cm 及 DG = 24 cm，求 FG 的長度。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "A",
+    "B",
+    "C",
+    "F",
+    "D",
+    "E",
+    "G"
+   ],
+   "notes_trailing": [
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "~香港中學文憑 2015 卷一 第13題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null,
+   "figure": "j11_q03.png"
+  },
+  {
+   "num": 4,
+   "section": "open",
+   "lines": [
+    "4.\t在圖中，PQRS 是一個長方形。T 和 V 均是 PS 上的點，",
+    "\t使 PT = SV。QV 與 RT 相交於 U。",
+    "\t(a)\t證明 △PQV ≅ △SRT。",
+    "\t(b)\t已知 PQ = ST。",
+    "\t\t(i)\t證明 △TUV 是一個直角三角形。",
+    "\t\t(ii)\t若 QR = 10 cm 及 SR = 8 cm，求 UV 的長度。",
+    "\t\t\t(答案以根式表示。)"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "~香港中學文憑 2015 卷一 第13題"
+   ],
+   "notes_trailing": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "~香港中學文憑 2019 卷一 第14題"
+   ],
+   "source": "香港中學文憑 2015 卷一 第13題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "一",
+   "figure": "j11_q04.png"
+  },
+  {
+   "num": 5,
+   "section": "open",
+   "lines": [
+    "5.\t在圖中，BCFG 是一個正方形，而 ABHG",
+    "\t是一個平行四邊形。BHDE、CDF、CHG 和",
+    "\tEFG 都是直線。",
+    "\t(a)\t證明 △BGH ∼ △DCH。",
+    "\t(b)\t設 AB = BG = d。",
+    "\t\t(i)\t以 d 分別表示 CG 和 CH 的長度。",
+    "\t\t(ii)\t佩嘉聲稱 CD = DF。你是否同意？",
+    "\t\t\t試解釋你的答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "~香港中學文憑 2019 卷一 第14題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷一 第14題"
+   ],
+   "source": "香港中學文憑 2019 卷一 第14題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "一",
+   "figure": "j11_q05.png"
+  },
+  {
+   "num": 6,
+   "section": "open",
+   "lines": [
+    "6.\t在圖中，ABCD 是一個正方形。已知 E 是 AD 上的一點， \tAC 與 BE 相交於 F。設 G 為一點，使 AC // BG 及",
+    "\tBE // GC。",
+    "\t(a)\t證明",
+    "\t\t(i)\t△BCG ≅ △CBF；",
+    "\t\t(ii)\t△AEF ∼ △CBF。",
+    "\t(b)\t假定 ∠BGC = ∠BCG。設 BC = x。",
+    "\t\t(i)\t以 x 表示 AF。",
+    "\t\t(ii)\t美詩聲稱 DE > AF。你是否同意？試解釋你的答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷一 第14題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷一 第17(a) 題",
+    "B",
+    "A",
+    "C",
+    "I"
+   ],
+   "source": "香港中學文憑 2019 卷一 第14題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "一",
+   "figure": "j11_q06.png"
+  },
+  {
+   "num": 7,
+   "section": "open",
+   "lines": [
+    "7.\t在圖中，I 是 △ABC 的內心。AB = 17 cm、",
+    "\tBC = 25 cm 及 AC = 26 cm。現有一個圓剛好於 △ABC",
+    "\t內，而該圓的半徑為 6 cm，求 △ABC 的面積。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷一 第17(a) 題",
+    "B",
+    "A",
+    "C",
+    "I"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷一 第17(a) 題"
+   ],
+   "source": "香港中學文憑 2019 卷一 第17(a) 題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "一",
+   "figure": "j11_q07.png"
+  },
+  {
+   "num": 8,
+   "section": "open",
+   "lines": [
+    "8.\t設 A 和 P 分別為 △XYZ 的面積和周界。現有一個圓剛好於 △XYZ 內。把該圓的",
+    "\t半徑記為 r。證明 \\(r=\\frac{2A}{P}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷一 第17(a) 題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2019 卷一 第17(a) 題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "一"
+  },
+  {
+   "num": 9,
+   "section": "mcq",
+   "lines": [
+    "9.\t在圖中，PQRS 是一個平行四邊形。T 是 PQ 上的一點，使 PS = ST。",
+    "\t若 ∠PQR = 109°，則 ∠PST =",
+    "\tA.\t38°。",
+    "\tB.\t42°。",
+    "\tC.\t45°。",
+    "\tD.\t58°。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "P",
+    "S",
+    "Q",
+    "R",
+    "T"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2016 卷二 第17題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷二 第20題"
+   ],
+   "source": "香港中學文憑 2016 卷二 第17題",
+   "is_new": false,
+   "exam_year": 2016,
+   "paper": "二",
+   "figure": "j11_q09.png"
+  },
+  {
+   "num": 10,
+   "section": "mcq",
+   "lines": [
+    "10.\t在圖中，CDEF 是一個菱形。AFE 和 BCF 都是直線，使 AB = AF。若 ∠EDF = 52°，",
+    "\t則 ∠BAF =",
+    "\tA.\t28°。",
+    "\tB. \t48°。",
+    "\tC.\t52°。",
+    "\tD.\t68°。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "A",
+    "F",
+    "C",
+    "E",
+    "D",
+    "B"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷二 第20題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷二 第20題"
+   ],
+   "source": "香港中學文憑 2019 卷二 第20題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "二",
+   "figure": "j11_q10.png"
+  },
+  {
+   "num": 11,
+   "section": "mcq",
+   "lines": [
+    "11.\t在圖中，ABCD 是一個菱形。AFC 和 CDE 都是直線。AE = DE 及 BF ⊥ AC。",
+    "\t若 ∠ABF = 62°，則 ∠AED =",
+    "\tA.\t68°。",
+    "\tB. \t70°。",
+    "\tC.\t72°。",
+    "\tD.\t74°。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷二 第20題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷二 第18題"
+   ],
+   "source": "香港中學文憑 2019 卷二 第20題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "二",
+   "figure": "j11_q11.png"
+  },
+  {
+   "num": 12,
+   "section": "mcq",
+   "lines": [
+    "12.\t在圖中，PQRS 是一個菱形。T 和 U 分別是 PS 和 RS 上的點，使 ST = SU。",
+    "\t若 ∠TSU = 62° 及 ∠TQU = 14°，則 ∠PTQ =",
+    "\tA.\t28°。",
+    "\tB. \t32°。",
+    "\tC.\t38°。",
+    "\tD.\t42°。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "P",
+    "T",
+    "S",
+    "U",
+    "Q",
+    "R"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷二 第18題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷二 第18題"
+   ],
+   "source": "香港中學文憑 2018 卷二 第18題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "二",
+   "figure": "j11_q12.png"
+  },
+  {
+   "num": 13,
+   "section": "mcq",
+   "lines": [
+    "13.\t在圖中，ABCD 是一個菱形。E 和 F 分別是 AD 和 BC 上的點，使 AE = CF。",
+    "\t若 ∠BAD = 72° 及 ∠CDF = 23°，則 ∠EBD =",
+    "\tA.\t23°。",
+    "\tB. \t31°。",
+    "\tC.\t46°。",
+    "\tD.\t54°。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "A",
+    "D",
+    "E",
+    "C",
+    "B",
+    "F"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷二 第18題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2005 卷二 第27題"
+   ],
+   "source": "香港中學文憑 2018 卷二 第18題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "二",
+   "figure": "j11_q13.png"
+  },
+  {
+   "num": 14,
+   "section": "mcq",
+   "lines": [
+    "14.\t在圖中，ABF 是一個等邊三角形。若 CDEF 是一個正方形及 AF = EF，則 ∠BFC =",
+    "\tA.\t100°。",
+    "\tB. \t110°。",
+    "\tC.\t120°。",
+    "\tD.\t130°。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "A",
+    "E",
+    "40°",
+    "D",
+    "F",
+    "B",
+    "C"
+   ],
+   "notes_leading": [
+    "~香港中學會考 2005 卷二 第27題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2005 卷二 第27題"
+   ],
+   "source": "香港中學會考 2005 卷二 第27題",
+   "is_new": false,
+   "exam_year": 2005,
+   "paper": "二",
+   "figure": "j11_q14.png"
+  },
+  {
+   "num": 15,
+   "section": "mcq",
+   "lines": [
+    "15.\t在圖中，WXYZ 是一個正方形。VY 與 WZ 相交於 U。已知 ∠VZW = 42°。若 △VZY",
+    "\t是一個等腰三角形，其中 VZ = YZ，則 ∠WVY =",
+    "\tA.\t40°。",
+    "\tB. \t42°。",
+    "\tC.\t45°。",
+    "\tD.\t50°。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "W",
+    "X",
+    "Y",
+    "Z",
+    "V",
+    "U"
+   ],
+   "notes_leading": [
+    "~香港中學會考 2005 卷二 第27題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷二 第16題"
+   ],
+   "source": "香港中學會考 2005 卷二 第27題",
+   "is_new": false,
+   "exam_year": 2005,
+   "paper": "二",
+   "figure": "j11_q15.png"
+  },
+  {
+   "num": 16,
+   "section": "mcq",
+   "lines": [
+    "16.\t在圖中，PR 是長方形 PQRS 的對角線。PS 延長至 T，使 SP = PT 及 ∠PTQ = 55°。",
+    "\t若 U 是 PQ 上的一點，使 ∠QUR = 58°，則 ∠PRU =",
+    "\tA.\t15°。",
+    "\tB. \t20°。",
+    "\tC.\t23°。",
+    "\tD.\t28°。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "P",
+    "S",
+    "T",
+    "Q",
+    "R",
+    "U"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷二 第16題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷二 第16題"
+   ],
+   "source": "香港中學文憑 2014 卷二 第16題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "二",
+   "figure": "j11_q16.png"
+  },
+  {
+   "num": 17,
+   "section": "mcq",
+   "lines": [
+    "17.\t在圖中，ABCD 是一個正方形。BA 延長至 E，使 ∠AED = 69°。G 是 BC 上的一點，\t使 AE = CG。若 F 是 AB 上的一點，使 ∠ADF = 24°，則 ∠DGF =",
+    "\tA.\t60°。",
+    "\tB. \t66°。",
+    "\tC.\t69°。",
+    "\tD.\t72°。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "A",
+    "E",
+    "D",
+    "F",
+    "C",
+    "B",
+    "G"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷二 第16題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷二 第16題"
+   ],
+   "source": "香港中學文憑 2014 卷二 第16題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "二",
+   "figure": "j11_q17.png"
+  },
+  {
+   "num": 18,
+   "section": "mcq",
+   "lines": [
+    "18.\t在圖中，PQRS 是一個正方形。PS 延長至 T，使 ∠SRT = 19°。U 是 PQ 上的一點，\t使 RU = RT。若 V 是 PS 上的一點使 ∠SRV = 26°，則 ∠RVU =",
+    "\tA.\t60°。",
+    "\tB. \t64°。",
+    "\tC.\t71°。",
+    "\tD.\t74°。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "S",
+    "P",
+    "T",
+    "V",
+    "U",
+    "Q",
+    "R"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷二 第16題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷二 第20題"
+   ],
+   "source": "香港中學文憑 2014 卷二 第16題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "二",
+   "figure": "j11_q18.png"
+  },
+  {
+   "num": 19,
+   "section": "mcq",
+   "lines": [
+    "19.\t在圖中，ABCD 是一個正方形。E 是 BC 的延線上的一點，使 BE = 21 cm。AB 與 \tDE 相交於點 F。若 EF = 29 cm，則 DF =",
+    "\tA.\t369 cm。",
+    "\tB. \t400 cm。",
+    "\tC.\t551 cm。",
+    "\tD.\t580 cm。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "D",
+    "A",
+    "F",
+    "E",
+    "C",
+    "B"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷二 第20題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷二 第20題"
+   ],
+   "source": "香港中學文憑 2018 卷二 第20題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "二",
+   "figure": "j11_q19.png"
+  },
+  {
+   "num": 20,
+   "section": "mcq",
+   "lines": [
+    "20.\t在圖中，PQRS 是一個長方形，其中 PQ = 4QR。T 是 SR 上的一點，使RT = 16 cm。",
+    "\tPT 的延線與 QR 的延線相交於點 U。若 TU = 20 cm，則 PQ =",
+    "\tA.\t20 cm。",
+    "\tB. \t24 cm。",
+    "\tC.\t28 cm。",
+    "\tD.\t32 cm。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷二 第20題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷二 第18題"
+   ],
+   "source": "香港中學文憑 2018 卷二 第20題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "二",
+   "figure": "j11_q20.png"
+  },
+  {
+   "num": 21,
+   "section": "mcq",
+   "lines": [
+    "21.\t在圖中，ABC 是一個直角三角形，其中 ∠ABC = 90°。E 是 AC 的中點。D 是 AB 上\t的一點，使 4AE = 5AD。若 DE // BC 及 BC = 24 cm，則 BE =",
+    "\tA.\t16 cm。",
+    "\tB. \t18 cm。",
+    "\tC.\t20 cm。",
+    "\tD.\t22 cm。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷二 第18題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷二 第18題"
+   ],
+   "source": "香港中學文憑 2019 卷二 第18題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "二",
+   "figure": "j11_q21.png"
+  },
+  {
+   "num": 22,
+   "section": "mcq",
+   "lines": [
+    "22.\t在圖中，XYZ 是一個等腰三角形，其中 XY = XZ。M 和 N 均是 XY 上的點，",
+    "\t使 XM : MN : NY = 2 : 2 : 1 及 ZN ⊥ XY。P 是 XZ 上的一點，使 PM ⊥ XY。",
+    "\t若 NZ = 36 cm，則 PN =",
+    "\tA.\t26 cm。",
+    "\tB. \t28 cm。",
+    "\tC.\t30 cm。",
+    "\tD.\t32 cm。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "X",
+    "Y",
+    "Z",
+    "P",
+    "M",
+    "N"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷二 第18題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷二 第18題"
+   ],
+   "source": "香港中學文憑 2019 卷二 第18題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "二",
+   "figure": "j11_q22.png"
+  },
+  {
+   "num": 23,
+   "section": "mcq",
+   "lines": [
+    "23.\t在圖中，PQR 是一個等腰三角形，其中 PQ = PR。T 和 U 均是 PR 上的點，",
+    "\t使 3PT = 2RT，而 S 是 PQ 上的一點，使 PS = SQ 及 ST // QU。若 ∠PTS = 90°",
+    "\t及 SU = 30 cm，則 QU =",
+    "\tA.\t28 cm。",
+    "\tB. \t32 cm。",
+    "\tC.\t36 cm。",
+    "\tD.\t40 cm。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷二 第18題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷二 第20題"
+   ],
+   "source": "香港中學文憑 2019 卷二 第18題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "二",
+   "figure": "j11_q23.png"
+  },
+  {
+   "num": 24,
+   "section": "mcq",
+   "lines": [
+    "24.\t在圖中，WXYZ 是一個正方形。A 和 B 分別是 WX 和 WZ 上的點，使\tBZ = 20WB",
+    "\t及 ∠ABY = 90°。若 △ABY 的面積為 841 cm2，則 △ABW 的面積是",
+    "\tA.\t10 cm2。",
+    "\tB.\t20 cm2。",
+    "\tC.\t32 cm2。",
+    "\tD.\t40 cm2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "W",
+    "B",
+    "Z",
+    "A",
+    "X",
+    "Y"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷二 第20題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷二 第20題"
+   ],
+   "source": "香港中學文憑 2021 卷二 第20題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二",
+   "figure": "j11_q24.png"
+  },
+  {
+   "num": 25,
+   "section": "mcq",
+   "lines": [
+    "25.\t在圖中，PQRS 是一個正方形。T 和 U 分別是 PQ 和 QR 上的點，使\t5QU = 7UR",
+    "\t及 ∠SUT = 90°。若 △SUT 的面積為 1183 cm2，則 △PST 的面積是",
+    "\tA.\t1250 cm2。",
+    "\tB.\t1308 cm2。",
+    "\tC.\t1426 cm2。",
+    "\tD.\t1542 cm2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "Q",
+    "P",
+    "T",
+    "R",
+    "S",
+    "U"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷二 第20題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2007 卷二 第50題"
+   ],
+   "source": "香港中學文憑 2021 卷二 第20題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二",
+   "figure": "j11_q25.png"
+  },
+  {
+   "num": 26,
+   "section": "mcq",
+   "lines": [
+    "26.\t若 △ABC 是一個鋭角三角形，下列哪些點必定位於 △ABC 之內?",
+    "\tI.\t△ABC 的內心。",
+    "\tII.\t△ABC 的形心。",
+    "\tIII.\t△ABC 的外心。",
+    "\tA.\t只有 I 及 II",
+    "\tB. \t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "\tD.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學會考 2007 卷二 第50題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷二 第41題"
+   ],
+   "source": "香港中學會考 2007 卷二 第50題",
+   "is_new": false,
+   "exam_year": 2007,
+   "paper": "二"
+  },
+  {
+   "num": 27,
+   "section": "mcq",
+   "lines": [
+    "27.\t若 △PQR 是一個直角三角形，其中 ∠PQR = 90°，下列何者正確？",
+    "\tI.\t△PQR 的內心位於 △PQR 之內。",
+    "\tII.\t△PQR 的外心在 PR 上。",
+    "\tIII.\t△PQR 的垂心位於 △PQR 之外。",
+    "\tA.\t只有 I 及 II",
+    "\tB. \t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "\tD.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷二 第41題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2006 卷二 第49題"
+   ],
+   "source": "香港中學文憑 2019 卷二 第41題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "二"
+  },
+  {
+   "num": 28,
+   "section": "mcq",
+   "lines": [
+    "28.\t在圖中，△XYZ 是一個鈍角三角形，其中 XY = XZ。W 是 YZ 上的一點，使",
+    "\tXW ⊥ YZ。下列何者必為正確？",
+    "\tI.\t△XYZ 的內心在 XW 上。",
+    "\tII.\t△XYZ 的形心在 XW 上。",
+    "\tIII.\t△XYZ 的垂心在 XW 上。",
+    "\tA.\t只有 I 及 II",
+    "\tB. \t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "\tD.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "X",
+    "Y",
+    "W",
+    "Z"
+   ],
+   "notes_leading": [
+    "~香港中學會考 2006 卷二 第49題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷二 第41題"
+   ],
+   "source": "香港中學會考 2006 卷二 第49題",
+   "is_new": false,
+   "exam_year": 2006,
+   "paper": "二",
+   "figure": "j11_q28.png"
+  },
+  {
+   "num": 29,
+   "section": "mcq",
+   "lines": [
+    "29.\t設 T、U、V 和 W 分別為 △ABC 的形心、垂心、內心和外心。若\n∠ABC = ∠ACB = 34°，則下列何者正確？",
+    "\tI.\tV 位於 △ABC 之內。",
+    "\tII.\tW 位於 △ABC 之外。",
+    "\tIII.\tA、T 與 U 共線。",
+    "\tA.\t只有 I 及 II",
+    "\tB. \t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "\tD.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷二 第41題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷二 第41題"
+   ],
+   "source": "香港中學文憑 2024 卷二 第41題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "二"
+  },
+  {
+   "num": 30,
+   "section": "mcq",
+   "lines": [
+    "30.\t設 A、B、C 和 D 分別為 △XYZ 的形心、垂心、內心和外心。若 XY = YZ 及\n∠XYZ = 91°，則下列何者正確？",
+    "\tI.\tB 位於 △XYZ 之外。",
+    "\tII.\tD 位於 △XYZ 之外。",
+    "\tIII.\tA、C 與 X 共線。",
+    "\tA.\t只有 I 及 II",
+    "\tB. \t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "\tD.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷二 第41題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷二 第19題"
+   ],
+   "source": "香港中學文憑 2024 卷二 第41題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "二"
+  },
+  {
+   "num": 31,
+   "section": "mcq",
+   "lines": [
+    "31.\t在圖中，ABCDE 是一個正五邊形。AD 與 BE 相交於點 F。下列何者正確？",
+    "\tI.\tDE = DF",
+    "\tII.\tBFDC 是一個菱形。",
+    "\tIII.\t∠CFD + ∠FDE = 90°",
+    "\tA.\t只有 I 及 II",
+    "\tB. \t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "\tD.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷二 第19題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷二 第19題"
+   ],
+   "source": "香港中學文憑 2018 卷二 第19題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "二",
+   "figure": "j11_q31.png"
+  },
+  {
+   "num": 32,
+   "section": "mcq",
+   "lines": [
+    "32.\t在圖中，ABCDEF 是一個正六邊形，而 DEFP 是一個菱形。Q 是 EF 上的一點，\t使 PQ ⊥ EF。下列何者正確？",
+    "\tI.\tPE = CD",
+    "\tII.\tBF // PQ",
+    "\tIII.\tBF 是 ∠AFP 的角平分線。",
+    "\tA.\t只有 I 及 II",
+    "\tB. \t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "\tD.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "A",
+    "F",
+    "Q",
+    "B",
+    "E",
+    "P",
+    "D",
+    "C"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷二 第19題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2017 卷二 第20題"
+   ],
+   "source": "香港中學文憑 2018 卷二 第19題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "二",
+   "figure": "j11_q32.png"
+  },
+  {
+   "num": 33,
+   "section": "mcq",
+   "lines": [
+    "33.\tPQRS 是一個平行四邊形。設 T 為 PS 上的一點，使 QT 為 △PQS 的一條中線。",
+    "\t若 QT 和 QS 把 ∠PQR 分成三等份，下列何者正確？",
+    "\tI.\tPQ = QS",
+    "\tII.\t∠PQS = 90°",
+    "\tIII.\tQT 是 △PQS 的一條高線。",
+    "\tA.\t只有 I 及 II",
+    "\tB. \t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "\tD.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2017 卷二 第20題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷二 第19題"
+   ],
+   "source": "香港中學文憑 2017 卷二 第20題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "二"
+  },
+  {
+   "num": 34,
+   "section": "mcq",
+   "lines": [
+    "34.\t在圖中，PQRS 是一個長方形。T 是 PR 上的一點，使 QT ⊥ PR。QT 延長至點 U，",
+    "\t使 PU = RS。PS 與 QU 相交於 V。下列何者正確？",
+    "\tI.\t∠PRS = ∠SVU",
+    "\tII.\t△PQT ~ △VPT",
+    "\tIII.\t△PQT ≅ △PUT",
+    "\tA.\t只有 I 及 II",
+    "\tB. \t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "\tD.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷二 第19題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷二 第19題"
+   ],
+   "source": "香港中學文憑 2021 卷二 第19題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二",
+   "figure": "j11_q34.png"
+  },
+  {
+   "num": 35,
+   "section": "mcq",
+   "lines": [
+    "35.\t在圖中，ABCD 是一個長方形。E 是 AC 上的一點，使 AC ⊥ DE。DE 延長至點 F，",
+    "\t使 ∠AFD = ∠ADF。AB 與 DF 相交於 G。下列何者正確？",
+    "\tI.\tAF = BC",
+    "\tII.\t△ABC ~ △CED",
+    "\tIII.\t△ADE ≅ △AFE",
+    "\tA.\t只有 I 及 II",
+    "\tB. \t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "\tD.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "F",
+    "D",
+    "E",
+    "A",
+    "G",
+    "C",
+    "B"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷二 第19題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷二 第19題"
+   ],
+   "source": "香港中學文憑 2021 卷二 第19題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二",
+   "figure": "j11_q35.png"
+  },
+  {
+   "num": 36,
+   "section": "mcq",
+   "lines": [
+    "36.\t已知 PQRS 是一個菱形。把 PR 與 QS 的交點記為 T。下列何者必為正確？",
+    "\tI.\tPT = QT",
+    "\tII.\t\\(\\frac{QT}{QS}=\\frac{PT}{PR}\\)",
+    "\tIII.\t\\(PT^{2}+QT^{2}=RS^{2}\\)",
+    "\tA.\t只有 I 及 II",
+    "\tB. \t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "\tD.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷二 第19題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷二 第19題"
+   ],
+   "source": "香港中學文憑 2023 卷二 第19題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "二"
+  },
+  {
+   "num": 37,
+   "section": "mcq",
+   "lines": [
+    "37.\t已知 VWXY 是一個菱形。把 VX 與 WY 的交點記為 Z。下列何者必為正確？",
+    "\tI.\t∠WVX = ∠VXY",
+    "\tII.\t\\(WZ\\text{?}YZ=VZ\\text{?}XZ\\)",
+    "\tIII.\t\\(WY^{2}+VX^{2}=4XY^{2}\\)",
+    "\tA.\t只有 I 及 II",
+    "\tB. \t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "\tD.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷二 第19題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷二 第21題"
+   ],
+   "source": "香港中學文憑 2023 卷二 第19題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "二"
+  },
+  {
+   "num": 38,
+   "section": "mcq",
+   "lines": [
+    "38.\t在圖中，MNPQ 是一個菱形。把 MP 與 NQ 的交點記為 R。設 S 為一點，使\nNU // RS 且 PTUS 為一個長方形，其中 T 和 U 分別為 MP 的延線和 NP 的延線上的點。把 PQ 與 RS 的交點記為 V。下列何者必為正確？",
+    "\tI.\tPV = RV",
+    "\tII.\t∠UPT + ∠QRS = 90°",
+    "\tIII.\t△MRN ≅ △USP",
+    "\tA.\t只有 I 及 II",
+    "\tB. \t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "\tD.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "Q",
+    "P",
+    "M",
+    "N",
+    "R",
+    "V",
+    "S",
+    "U",
+    "T"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷二 第21題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷二 第21題"
+   ],
+   "source": "香港中學文憑 2024 卷二 第21題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "二",
+   "figure": "j11_q38.png"
+  },
+  {
+   "num": 39,
+   "section": "mcq",
+   "lines": [
+    "39.\t在圖中，EFGH 是一個菱形。把 EG 與 FH 的交點記為 M。設 K 為一點，使\nFJ // MK 且 IGKJ 為一個長方形，其中 I 和 J 分別為 EG 的延線和 FG 的延線上的點。把 GH 與 MK 的交點記為 L。下列何者必為正確？",
+    "\tI.\tFJ = 2MK",
+    "\tII.\tLM 平分 ∠GMH。",
+    "\tIII.\t△GKM ≅ △MHG",
+    "\tA.\t只有 I 及 II",
+    "\tB. \t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "\tD.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "M",
+    "L",
+    "K",
+    "I",
+    "J"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷二 第21題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2025 卷二 第19題",
+    "新題目"
+   ],
+   "source": "香港中學文憑 2024 卷二 第21題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "二",
+   "figure": "j11_q39.png"
+  },
+  {
+   "num": 40,
+   "section": "mcq",
+   "lines": [
+    "40.\t在圖中，PQRS 是一個正方形。設 T 為一點，使 PSUT 為一個菱形，其中 U 是 QS 的延線上的一點。延長 PU 至點 V，使 QU // RV。下列何者正確？",
+    "\tI.\tU 是 PV 的中點。",
+    "\tII.\t△PSU ∼ △RUV",
+    "\tIII.\t∠QRV + ∠SPT = 180°",
+    "\tA.\t只有 I 及 II",
+    "\tB. \t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "\tD.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "P",
+    "Q",
+    "R",
+    "S",
+    "U",
+    "T",
+    "V"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2025 卷二 第19題",
+    "新題目"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2025 卷二 第19題",
+    "新題目"
+   ],
+   "source": "香港中學文憑 2025 卷二 第19題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "二",
+   "figure": "j11_q40.png"
+  },
+  {
+   "num": 41,
+   "section": "mcq",
+   "lines": [
+    "41.\t在圖中，EFGH 是一個正方形。設 M 為一點，使 FGMN 為一個菱形，其中 N 是 HF 的延線上的一點。延長 GN 至點 P，使 PE // NH。下列何者正確？",
+    "\tI.\t△EFN ≅ △GFN",
+    "\tII.\t△PEN ∼ △GNM",
+    "\tIII.\t∠FGM + ∠PEN = 67.5°",
+    "\tA.\t只有 I 及 II",
+    "\tB. \t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "\tD.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "M",
+    "N",
+    "P"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2025 卷二 第19題",
+    "新題目"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2025 卷二 第19題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "二",
+   "figure": "j11_q41.png"
+  }
+ ],
+ "solutions": [
+  {
+   "num": 1,
+   "section": "open",
+   "lines": [
+    "1.\t\\(\\begin{array}{l}\\angle RTS=\\angle PST\\\\ =65^{\\circ}\\end{array}\\)\t(錯角，PS // QR)",
+    "\t∵\tRS = RT",
+    "\t∴\t\\(\\begin{array}{l}\\angle RST=\\angle RTS\\\\ =\\underline{65^{\\circ}}\\end{array}\\)\t(等腰 △ 底角)",
+    "\t在 △RST 中，",
+    "\t\\(\\begin{array}{l}\\angle RST+\\angle RTS+\\angle SRT=180^{\\circ}\\\\ 65^{\\circ}+65^{\\circ}+\\angle SRT=180^{\\circ}\\\\ \\angle SRT=50^{\\circ}\\end{array}\\)\t(△ 內角和)",
+    "\t\\(\\begin{array}{l}\\angle QPS=\\angle QRS\\\\ =\\underline{50^{\\circ}}\\end{array}\\)\t(平行四邊形對角)"
+   ],
+   "images": []
+  },
+  {
+   "num": 2,
+   "section": "open",
+   "lines": [
+    "2.\t∵\tAB = AE",
+    "\t∴\t\\(\\angle ABE=\\angle AEB\\)\t(等腰 △ 底角)",
+    "\t在 △ABE 中，",
+    "\t\\(\\begin{array}{l}\\angle BAE+\\angle ABE+\\angle AEB=180^{\\circ}\\\\ 52^{\\circ}+2\\angle ABE=180^{\\circ}\\\\ \\angle ABE=64^{\\circ}\\end{array}\\)\t(△ 內角和)",
+    "\t\\(\\begin{array}{l}\\angle AEC=\\angle BAE+\\angle ABE\\\\ =52^{\\circ}+64^{\\circ}\\\\ =\\underline{116^{\\circ}}\\end{array}\\)\t(△ 外角)",
+    "\t\\(\\begin{array}{l}\\angle ADC=\\angle ABC\\\\ =\\underline{64^{\\circ}}\\end{array}\\)\t(平行四邊形對角)"
+   ],
+   "images": []
+  },
+  {
+   "num": 3,
+   "section": "open",
+   "lines": [
+    "\t3.\t(a)\t在 △ADE 和 △DCF 中，",
+    "\t\t\t\\(\\angle DAE=\\angle CDF=90^{\\circ}\\)\t\t 正方形的定義",
+    "\t\t\tDE = CF\t\t\t\t\t 已知",
+    "\t\t\tAD = DC\t\t\t\t\t 正方形的定義",
+    "\t\t\t∴\t△ADE ≅ △DCF\t\t RHS",
+    "\t(b)\t∵\t△ADE ≅ △DCF\t(在 (a) 已證)",
+    "\t\t∴\t\\(\\angle AED=\\angle DFC\\)\t(全等 △ 的對應角)",
+    "\t\t在 △ADE 中，",
+    "\t\t\\(\\begin{array}{l}\\angle ADE=180^{\\circ}-\\angle DAE-\\angle AED\\\\ =180^{\\circ}-90^{\\circ}-\\angle DFC\\\\ =90^{\\circ}-\\angle DFC\\end{array}\\)\t(△ 內角和)",
+    "\t\t在 △DFG 中，",
+    "\t\t\\(\\begin{array}{l}\\angle DGF=180^{\\circ}-\\angle FDG-\\angle DFG\\\\ =180^{\\circ}-(90^{\\circ}-\\angle DFC)-\\angle DFC\\\\ =90^{\\circ}\\end{array}\\)\t(△ 內角和)",
+    "\t\t∴\t∠DGF 是一個直角。",
+    "\t(c)\t∵\t△ADE ≅ △DCF\t(在 (a) 已證)",
+    "\t\t∴\t\\(\\begin{array}{l}DF=AE\\\\ =26\\text{ cm}\\end{array}\\)\t(全等 △ 的對應邊)",
+    "\t\t在 △DFG 中，",
+    "\t\t\\(\\begin{array}{l}FG=\\sqrt{DF^{2}-DG^{2}}\\\\ =\\sqrt{26^{2}-24^{2}}\\text{ cm}\\\\ =\\underline{10\\text{ cm}}\\end{array}\\)\t(畢氏定理)"
+   ],
+   "images": []
+  },
+  {
+   "num": 4,
+   "section": "open",
+   "lines": [
+    "\t4.\t(a)\t在 △PQV 和 △SRT 中，",
+    "\t\t\tPQ = SR\t\t\t\t\t 長方形性質",
+    "\t\t\t\\(\\angle QPV=\\angle RST=90^{\\circ}\\)\t\t 長方形的定義",
+    "\t\t\t\\(\\begin{array}{l}PV=PS-VS\\\\ =PS-PT\\\\ =ST\\end{array}\\)\t\t \t 已知",
+    "\t\t\t∴\t△PQV ≅ △SRT\t\t SAS",
+    "\t\t(b)\t(i)\t∵\tPV = ST",
+    "\t\t\t\t及\tPQ = ST\t\t\t\t\t\t已知",
+    "\t\t\t\t∴\tPV = PQ",
+    "\t\t\t\t∴\t∠PVQ = ∠PQV\t\t\t\t等腰 △ 底角",
+    "\t\t\t\t在 △PQV 中，",
+    "\t\t\t\t\\(\\begin{array}{l}\\angle QPV+\\angle PQV+\\angle PVQ=\\text{180}^{\\circ}\\\\ \\text{90}^{\\circ}+2\\angle PVQ=180^{\\circ}\\\\ \\angle PVQ=45^{\\circ}\\end{array}\\)\t\t△ 內角和",
+    "\t\t\t\t∵\t△PQV ≅ △SRT",
+    "\t\t\t\t\t\t\t∴\t∠STR\t= ∠PVQ\t\t\t\t全等 △ 的對應角",
+    "\t\t\t\t\t \t\t\t\t= 45°",
+    "\t\t\t\t在 △TUV 中，",
+    "\t\t\t\t\\(\\begin{array}{l}\\angle TUV+\\angle VTU+\\angle TVU=180^{\\circ}\\\\ \\angle TUV+45^{\\circ}+45^{\\circ}=180^{\\circ}\\\\ \\angle TUV=90^{\\circ}\\end{array}\\)\t\t△ 內角和",
+    "\t\t\t\t∴\t△TUV 是一個直角三角形。",
+    "\t\t(ii)\tPS = QR = 10 cm\t\t\t(長方形性質)",
+    "\t\t\tPV = PQ = 8 cm\t\t\t(在 (b)(i) 已證)",
+    "\t\t\t\\(\\begin{array}{l}VS=PS-PV\\\\ =(10-8)\\text{ cm}\\\\ =2\\text{ cm}\\end{array}\\)",
+    "\t\t\tST = PV = 8 cm \t\t\t(在 (a) 已證)",
+    "\t\t\t\\(\\begin{array}{l}TV=ST-VS\\\\ =(8-2)\\text{ cm}\\\\ =6\\text{ cm}\\end{array}\\)",
+    "\t\t\t∵\t∠VTU = ∠TVU = 45°",
+    "\t\t\t∴\tTU = UV\t\t\t\t(等角對等邊)",
+    "\t\t\t設 TU = UV = x cm。",
+    "\t\t\t在 △TUV 中，",
+    "\t\t\t\\(\\begin{array}{l}TU^{2}+UV^{2}=TV^{2}\\\\ x^{2}+x^{2}=6^{2}\\\\ 2x^{2}=36\\\\ x^{2}=18\\\\ x=\\sqrt{18}\\end{array}\\)\t\t\t(畢氏定理)",
+    "\t\t\t∴\t\\(UV=\\underline{\\sqrt{18}\\text{ cm (}\\text{或} 3\\sqrt{2}\\text{ cm)}}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 5,
+   "section": "open",
+   "lines": [
+    "\t5.\t(a)\t在 △BGH 和 △DCH 中，",
+    "\t\t\t\\(\\angle BGH=\\angle DCH\\)\t\t\t\t錯角，BG // CD",
+    "\t\t\t\\(\\angle BHG=\\angle DHC\\)\t\t\t\t對頂角",
+    "\t\t\t\\(\\angle GBH=\\angle CDH\\)\t\t\t\t錯角，BG // CD",
+    "\t\t\t∴\t△BGH ∼ △DCH\t\t\tAAA",
+    "\t(b)\t(i)\t\\(GH=AB=d\\)\t\t(平行四邊形對邊)",
+    "\t\t\t∠GBC = 90°\t\t(正方形的定義)",
+    "\t\t\t∠BGC = 45°\t\t(正方形性質)",
+    "\t\t\t在 △BCG 中，",
+    "\t\t\t\\(\\begin{array}{l}\\frac{BG}{CG}=\\cos 45^{\\circ}\\\\ \\frac{d}{CG}=\\frac{1}{\\sqrt{2}}\\\\ CG=\\sqrt{2}d\\end{array}\\)",
+    "\t\t\t\\(\\begin{array}{l}CH=CG-GH\\\\ =\\sqrt{2}d-d\\\\ =(\\sqrt{2}-1)d\\end{array}\\)",
+    "\t\t(ii)\t根據 (b)(i)，△BGH 是一個等腰三角形，其中 BG = GH。",
+    " \t\t\t根據 (a)，△DCH 是一個等腰三角形，其中 CD = CH。",
+    "\t\t\t\\(\\begin{array}{l}DF=CF-CD\\\\ =CF-CH\\\\ =d-(\\sqrt{2}-1)d\\\\ =(2-\\sqrt{2})d\\\\ >\\left( 2-\\frac{3}{2} \\right)d\\\\ =\\frac{d}{2}\\end{array}\\)\t(根據 (b)(i))",
+    "\t\t\t∵\tCD + DF = d",
+    "\t\t\t∴\t\\(CD<\\frac{d}{2}\\)",
+    "\t\t\t∴\tCD ≠ DF",
+    "\t\t\t∴\t不同意該聲稱。"
+   ],
+   "images": []
+  },
+  {
+   "num": 6,
+   "section": "open",
+   "lines": [
+    "\t6.\t(a)\t(i)\t在 △BCG 和 △CBF 中，",
+    "\t\t\t\t\\(\\angle BCG=\\angle CBF\\)\t\t\t錯角，BE // GC",
+    "\t\t\t\tBC = CB\t\t\t\t\t公共邊",
+    "\t\t\t\t\\(\\angle CBG=\\angle BCF\\)\t\t\t錯角，AC // BG",
+    "\t\t\t\t∴\t△BCG ≅ △CBF\t\tASA",
+    "\t\t\t(ii)\t在 △AEF 和 △CBF 中，",
+    "\t\t\t\t\\(\\angle AEF=\\angle CBF\\)\t\t\t錯角，AE // BC",
+    "\t\t\t\t\\(\\angle AFE=\\angle CFB\\)\t\t\t對頂角",
+    "\t\t\t\t\\(\\angle EAF=\\angle BCF\\)\t\t\t錯角，AE // BC",
+    "\t\t\t\t∴\t△AEF ∼ △CBF\t\tAAA",
+    "\t(b)\t(i)\t∵\t∠BGC = ∠BCG\t(已知)",
+    "\t\t\t∴\tBG = BC\t\t(等角對等邊)",
+    "\t\t\t∵\t△BCG ≅ △CBF \t(在 (a)(i) 已證)",
+    "\t\t\t∴\tBG = CF\t\t(全等 △ 的對應邊)",
+    "\t\t\t∴\tCF = BC = x",
+    "\t\t\t∠ABC = 90°\t\t(正方形的定義)",
+    "\t\t\t∠ACB = 45°\t\t(正方形性質)",
+    "\t\t\t在 △ABC 中，",
+    "\t\t\t\\(\\begin{array}{l}\\frac{BC}{AC}=\\cos 45^{\\circ}\\\\ \\frac{x}{AC}=\\frac{1}{\\sqrt{2}}\\\\ AC=\\sqrt{2}x\\end{array}\\)",
+    "\t\t\t\\(\\begin{array}{l}AF=AC-CF\\\\ =\\sqrt{2}x-x\\\\ =(\\sqrt{2}-1)x\\end{array}\\)",
+    "\t\t(ii)\t根據 (b)(i)，△BCF 是一個等腰三角形，其中 BC = FC。",
+    "\t\t\t根據 (a)(ii)，△AEF 是一個等腰三角形，其中 AE = AF。",
+    "\t\t\t\\(\\begin{array}{l}DE=AD-AE\\\\ =AD-AF\\\\ =x-(\\sqrt{2}-1)x\\\\ =(2-\\sqrt{2})x\\\\ >\\left( 2-\\frac{3}{2} \\right)x\\\\ =\\frac{x}{2}\\end{array}\\)\t\t(根據 (b)(i))",
+    "\t\t\t∵\t\\(DE+AE=x\\)",
+    "\t\t\t∴\t\\(AE<\\frac{x}{2}\\)",
+    "\t\t\t由於 AE = AF，我們可得 \\(AF<\\frac{x}{2}\\)。",
+    "\t\t\t因此，我們可得 DE > AF。",
+    "\t\t\t∴\t同意該聲稱。"
+   ],
+   "images": []
+  },
+  {
+   "num": 7,
+   "section": "open",
+   "lines": [
+    "7.",
+    "\t如圖標明，IX ⊥ AB、IY ⊥ AC 及 IZ ⊥ BC。",
+    "\t∵\tI 是 △ABC 的內心。",
+    "\t∴\tIX = IY = IZ = 6 cm",
+    " \t△ABC 的面積 = △ABI 的面積 + △ACI 的面積 + △BCI 的面積",
+    "                  \\(\\begin{array}{l}=\\left( \\frac{1}{2}\\times 17\\times 6+\\frac{1}{2}\\times 26\\times 6+\\frac{1}{2}\\times 25\\times 6 \\right)\\text{ cm}^{2}\\\\ =\\underline{204\\text{ cm}^{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 8,
+   "section": "open",
+   "lines": [
+    "8.",
+    "\t設 I 為 △XYZ 的內心。",
+    "\t如圖標明，IM ⊥ XY、IN ⊥ YZ、IP ⊥ XZ 及 IM = IN = IP = r。",
+    "\t△XYZ 的面積 = △XYI 的面積 + △YZI 的面積 + △XZI 的面積",
+    "\t∴          \\(\\begin{array}{l}A=\\frac{r(XY)}{2}+\\frac{r(YZ)}{2}+\\frac{r(XZ)}{2}\\\\ =\\frac{r}{\\text{2}}(XY+YZ+XZ)\\\\ =\\frac{rP}{2}\\\\ r=\\frac{2A}{P}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 9,
+   "section": "mcq",
+   "lines": [
+    "9.\t A",
+    "\t\\(\\begin{array}{l}\\angle SPQ+\\angle PQR=180^{\\circ}\\\\ \\angle SPQ+109^{\\circ}=180^{\\circ}\\\\ \\angle SPQ=71^{\\circ}\\end{array}\\)\t(同旁內角，PS // QR)",
+    "\t在 △PTS 中，",
+    "\t∵\tST = PS",
+    "\t∴\t\\(\\begin{array}{l}\\angle STP=\\angle SPT\\\\ =71^{\\circ}\\end{array}\\)\t(等腰 △ 底角)",
+    "\t\\(\\begin{array}{l}\\angle PST+\\angle SPT+\\angle STP=180^{\\circ}\\\\ \\angle PST+71^{\\circ}+71^{\\circ}=180^{\\circ}\\\\ \\angle PST=\\underline{38^{\\circ}}\\end{array}\\)\t(△ 內角和)"
+   ],
+   "images": []
+  },
+  {
+   "num": 10,
+   "section": "mcq",
+   "lines": [
+    "10.\t A",
+    "\t\\(\\angle CFD=\\angle DFE=\\angle EDF=52^{\\circ}\\)\t(菱形性質)",
+    "\t\\(\\begin{array}{l}\\angle AFB+\\angle CFD+\\angle DFE=180^{\\circ}\\\\ \\angle AFB+52^{\\circ}+52^{\\circ}=180^{\\circ}\\\\ \\angle AFB=76^{\\circ}\\end{array}\\)\t(直線上的鄰角)",
+    "\t在 △ABF 中，",
+    "\t∵\tAB = AF",
+    "\t∴\t\\(\\begin{array}{l}\\angle ABF=\\angle AFB\\\\ =76^{\\circ}\\end{array}\\)\t(等腰 △ 底角)",
+    "\t\\(\\begin{array}{l}\\angle BAF+\\angle ABF+\\angle AFB=180^{\\circ}\\\\ \\angle BAF+76^{\\circ}+76^{\\circ}=180^{\\circ}\\\\ \\angle BAF=\\underline{28^{\\circ}}\\end{array}\\)\t(△ 內角和)"
+   ],
+   "images": []
+  },
+  {
+   "num": 11,
+   "section": "mcq",
+   "lines": [
+    "11.\t A",
+    "\t在 △ABF 中，",
+    "\t\\(\\begin{array}{l}\\angle BAF+\\angle ABF+\\angle AFB=180^{\\circ}\\\\ \\angle BAF+62^{\\circ}+90^{\\circ}=180^{\\circ}\\\\ \\angle BAF=28^{\\circ}\\end{array}\\)\t(△ 內角和)",
+    "\t\\(\\angle DAC=\\angle DCA=\\angle BAF=28^{\\circ}\\)\t(菱形性質)",
+    "\t在 △ADC 中，",
+    "\t\\(\\begin{array}{l}\\angle ADE=\\angle DAC+\\angle DCA\\\\ =28^{\\circ}+28^{\\circ}\\\\ =56^{\\circ}\\end{array}\\)\t\t(△ 外角)",
+    "\t在 △AED 中，",
+    "\t∵\tAE = DE",
+    "\t∴\t\\(\\begin{array}{l}\\angle DAE=\\angle ADE\\\\ =56^{\\circ}\\end{array}\\)\t(等腰 △ 底角)",
+    "\t\\(\\begin{array}{l}\\angle AED+\\angle ADE+\\angle DAE=180^{\\circ}\\\\ \\angle AED+56^{\\circ}+56^{\\circ}=180^{\\circ}\\\\ \\angle AED=\\underline{68^{\\circ}}\\end{array}\\)\t(△ 內角和)"
+   ],
+   "images": []
+  },
+  {
+   "num": 12,
+   "section": "mcq",
+   "lines": [
+    "12.\t C",
+    "\t連接 QS。",
+    "\t在 △SQT 和 △SQU 中，",
+    "\tST = SU\t\t\t\t(已知)",
+    "\t∠QST = ∠QSU\t\t(菱形性質)",
+    "\tQS = QS\t\t\t\t(公共邊)",
+    "\t∴\t△SQT ≅ △SQU\t(SAS)",
+    "\t∴\t\\(\\begin{array}{l}\\angle SQT=\\angle SQU\\\\ =\\frac{14^{\\circ}}{2}\\\\ =7^{\\circ}\\end{array}\\)\t(全等 △ 的對應角)",
+    "\t\\(\\begin{array}{l}\\angle QST=\\angle QSU\\\\ =\\frac{62^{\\circ}}{2}\\\\ =31^{\\circ}\\end{array}\\)\t(已證)",
+    "\t在 △QST 中，",
+    "\t\\(\\begin{array}{l}\\angle PTQ=\\angle SQT+\\angle QST\\\\ =7^{\\circ}+31^{\\circ}\\\\ =\\underline{38^{\\circ}}\\end{array}\\)\t(△ 外角)"
+   ],
+   "images": []
+  },
+  {
+   "num": 13,
+   "section": "mcq",
+   "lines": [
+    "13.\t B",
+    "\t在 △ABE 和 △CDF 中，",
+    "\tAB = CD\t\t(菱形的定義)",
+    "\t\\(\\angle BAE=\\angle DCF\\)\t(菱形性質)",
+    "\tAE = CF\t\t(已知)",
+    "\t∴\t△ABE ≅ △CDF\t(SAS)",
+    "\t\t\t\t∴\t∠ABE\t= ∠CDF\t(全等 △ 的對應角)",
+    "\t\t\t\t\t\t= 23°",
+    "\t∠ABD = ∠ADB\t(菱形性質)",
+    "\t在 △ABD 中，",
+    "\t\\(\\begin{array}{l}\\angle ABD+\\angle BAD+\\angle ADB=180^{\\circ}\\\\ 2\\angle ABD+72^{\\circ}=180^{\\circ}\\\\ 2\\angle ABD=108^{\\circ}\\\\ \\angle ABD=54^{\\circ}\\end{array}\\)\t(△ 內角和)",
+    "\t\\(\\begin{array}{l}\\angle EBD=\\angle ABD-\\angle ABE\\\\ =54^{\\circ}-23^{\\circ}\\\\ =\\underline{31^{\\circ}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 14,
+   "section": "mcq",
+   "lines": [
+    "14.\t B",
+    "\t\\(\\angle AFB=60^{\\circ}\\)\t(等邊 △ 性質)",
+    "\t\\(\\angle EFC=90^{\\circ}\\)\t(正方形的定義)",
+    "\t在 △AFE 中，",
+    "\t∵\tAF = EF\t\t(已知)",
+    "\t∴\t\\(\\begin{array}{l}\\angle FAE=\\angle FEA\\\\ =40^{\\circ}\\end{array}\\)\t(等腰 △ 底角)",
+    "\t\\(\\begin{array}{l}\\angle AFE+\\angle FAE+\\angle FEA=180^{\\circ}\\\\ \\angle AFE+40^{\\circ}+40^{\\circ}=180^{\\circ}\\\\ \\angle AFE=100^{\\circ}\\end{array}\\)\t(△ 內角和)",
+    "\t\\(\\begin{array}{l}\\angle AFE+\\angle AFB+\\angle EFC+\\angle BFC=360^{\\circ}\\\\ 100^{\\circ}+60^{\\circ}+90^{\\circ}+\\angle BFC=360^{\\circ}\\\\ \\angle BFC=\\underline{110^{\\circ}}\\end{array}\\)\t(同頂角)"
+   ],
+   "images": []
+  },
+  {
+   "num": 15,
+   "section": "mcq",
+   "lines": [
+    "15.\t C",
+    "\t\\(\\angle WZY=90^{\\circ}\\) 和 WZ = YZ\t\t(正方形的定義)",
+    "\t在 △VYZ 中，",
+    "\t∵\tVZ = YZ",
+    "\t∴\t\\(\\angle ZVY=\\angle ZYV\\)\t\t\t(等腰 △ 底角)",
+    "\t\\(\\begin{array}{l}\\angle VZY+\\angle ZVY+\\angle ZYV=180^{\\circ}\\\\ (42^{\\circ}+90^{\\circ})+2\\angle ZVY=180^{\\circ}\\\\ 2\\angle ZVY=48^{\\circ}\\\\ \\angle ZVY=24^{\\circ}\\end{array}\\)\t(△ 內角和)",
+    "\t∵\tWZ = YZ 及 VZ = YZ",
+    "\t∴\tWZ = VZ",
+    "\t∴\t\\(\\angle WVZ=\\angle VWZ\\)\t(等腰 △ 底角)",
+    "\t在 △VWZ 中，",
+    "\t\\(\\begin{array}{l}\\angle VZW+\\angle WVZ+\\angle VWZ=180^{\\circ}\\\\ 42^{\\circ}+2\\angle WVZ=180^{\\circ}\\\\ \\angle WVZ=69^{\\circ}\\end{array}\\)\t(△ 內角和)",
+    "\t\\(\\begin{array}{l}\\angle WVY=\\angle WVZ-\\angle ZVY\\\\ =69^{\\circ}-24^{\\circ}\\\\ =\\underline{45^{\\circ}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 16,
+   "section": "mcq",
+   "lines": [
+    "16.\t C",
+    "\tPT // RQ\t\t(已知)",
+    "\t∵\tPT = SP\t(已知)",
+    "\t及\tSP = QR  (長方形的定義)",
+    "\t∴\tPT = QR",
+    "\t∴\tPTQR 是一個平行四邊形。\t(一組對邊相等且 //)",
+    "\t∴\t∠PRQ = ∠PTQ\t(平行四邊形對角)",
+    "              = 55°",
+    "\t∠PQR = 90°\t(長方形的定義)",
+    "\t在 △QUR 中，",
+    "\t\\(\\begin{array}{l}\\angle QUR+\\angle UQR+\\angle QRU=180^{\\circ}\\\\ 58^{\\circ}+90^{\\circ}+\\angle QRU=180^{\\circ}\\\\ \\angle QRU=32^{\\circ}\\end{array}\\)\t\t(△ 內角和)",
+    "\t\\(\\begin{array}{l}\\angle PRU=\\angle PRQ-\\angle QRU\\\\ =55^{\\circ}-32^{\\circ}\\\\ =\\underline{23^{\\circ}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 17,
+   "section": "mcq",
+   "lines": [
+    "17.\t C",
+    "\t在 △ADE 和 △CDG 中，",
+    "\tAD = CD \t\t\t(正方形的定義)",
+    "\t\\(\\angle DAF=\\angle DCG=90^{\\circ}\\)\t(正方形的定義)",
+    "\t\\(\\begin{array}{l}\\angle DAE=180^{\\circ}-\\angle DAF\\\\ =180^{\\circ}-90^{\\circ}\\\\ =90^{\\circ}\\end{array}\\)\t(直線上的鄰角)",
+    "\t∴\t∠DAE = ∠DCG",
+    "\tAE = CG\t\t(已知)",
+    "\t∴\t△ADE ≅ △CDG\t(SAS)",
+    "\tDE = DG\t\t(全等 △ 的對應邊)",
+    "\t在 △ADE 中，",
+    "\t\\(\\begin{array}{l}\\angle AED+\\angle ADE+\\angle DAE=180^{\\circ}\\\\ 69^{\\circ}+\\angle ADE+90^{\\circ}=180^{\\circ}\\\\ \\angle ADE=21^{\\circ}\\end{array}\\)\t(△ 內角和)",
+    "\t\\(\\begin{array}{l}\\angle EDF=\\angle ADE+\\angle ADF\\\\ =21^{\\circ}+24^{\\circ}\\\\ =45^{\\circ}\\end{array}\\)",
+    "\t\t∠CDG = ∠ADE\t(全等 △ 的對應角)",
+    "\t           = 21°",
+    "\t\\(\\begin{array}{l}\\angle ADC=90^{\\circ}\\\\ \\angle ADF+\\angle GDF+\\angle CDG=90^{\\circ}\\\\ 24^{\\circ}+\\angle GDF+21^{\\circ}=90^{\\circ}\\\\ \\angle GDF=45^{\\circ}\\end{array}\\)\t(正方形的定義)",
+    "\t在 △DEF 和 △DGF 中，",
+    "\tDE = DG",
+    "\t\\(\\angle EDF=\\angle GDF\\)",
+    "\tDF = DF\t\t(公共邊)",
+    "\t∴\t△DEF ≅ △DGF\t(SAS)",
+    "\t∴\t\\(\\begin{array}{l}\\angle DGF=\\angle DEF\\\\ =\\underline{69^{\\circ}}\\end{array}\\)\t(全等 △ 的對應角)"
+   ],
+   "images": []
+  },
+  {
+   "num": 18,
+   "section": "mcq",
+   "lines": [
+    "18.\t B",
+    "\t在 △RTS 和 △RUQ 中，",
+    "\tRS = RQ\t\t\t\t(正方形的定義)",
+    "\t\\(\\angle RSP=\\angle RQU=90^{\\circ}\\)\t(正方形的定義)",
+    "\t\\(\\begin{array}{l}\\angle RST=180^{\\circ}-\\angle RSP\\\\ =180^{\\circ}-90^{\\circ}\\\\ =90^{\\circ}\\end{array}\\)\t(直線上的鄰角)",
+    "\t∴\t∠RST = ∠RQU",
+    "\tRT = RU\t\t(已知)",
+    "\t∴\t△RTS ≅ △RUQ\t(RHS)",
+    "\t∠QRU = ∠SRT\t(全等 △ 的對應角)",
+    "           = 19°",
+    "\t\\(\\begin{array}{l}\\angle VRT=\\angle SRT+\\angle SRV\\\\ =19^{\\circ}+26^{\\circ}\\\\ =45^{\\circ}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\angle SRQ=90^{\\circ}\\\\ \\angle QRU+\\angle VRU+\\angle SRV=90^{\\circ}\\\\ 19^{\\circ}+\\angle VRU+26^{\\circ}=90^{\\circ}\\\\ \\angle VRU=45^{\\circ}\\end{array}\\)\t(正方形的定義)",
+    "\t在 △RSV 中，",
+    "\t\\(\\begin{array}{l}\\angle SRV+\\angle RVS=\\angle RST\\\\ 26^{\\circ}+\\angle RVS=90^{\\circ}\\\\ \\angle RVS=64^{\\circ}\\end{array}\\)\t\t(△ 外角)",
+    "\t在 △RUV 和 △RTV 中，",
+    "\tRU = RT",
+    "\t\\(\\angle VRU=\\angle VRT\\)",
+    "\tVR = VR\t\t(公共邊)",
+    "\t∴\t△RUV ≅ △RTV\t(SAS)",
+    "\t∴\t\\(\\begin{array}{l}\\angle RVU=\\angle RVT\\\\ =\\underline{64^{\\circ}}\\end{array}\\)\t(全等 △ 的對應角)"
+   ],
+   "images": []
+  },
+  {
+   "num": 19,
+   "section": "mcq",
+   "lines": [
+    "19.\t D",
+    "\t設 \\(BC=CD=x\\text{ cm}\\)。",
+    "\tAB ⊥ EC\t\t(正方形的定義)",
+    "\t在 △BEF 中，",
+    "\t\\(\\begin{array}{l}BF=\\sqrt{EF^{2}-BE^{2}}\\\\ =\\sqrt{29^{2}-21^{2}}\\text{ cm}\\\\ =20\\text{ cm}\\end{array}\\)\t(畢氏定理)",
+    "\t∵\t△BEF ∼ △CED\t\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{BF}{CD}=\\frac{BE}{CE}\\\\ \\frac{20}{x}=\\frac{21}{21+x}\\\\ 420+20x=21x\\\\ x=420\\end{array}\\)\t\t(相似 △ 的對應邊)",
+    "\t\t\\(\\begin{array}{l}\\frac{FE}{DE}=\\frac{BF}{CD}\\\\ \\frac{29\\text{ cm}}{DE}=\\frac{20}{420}\\\\ DE=609\\text{ cm}\\end{array}\\)\t\t(相似 △ 的對應邊)",
+    "\t\\(\\begin{array}{l}DF=DE-EF\\\\ =(609-29)\\text{ cm}\\\\ =\\underline{580\\text{ cm}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 20,
+   "section": "mcq",
+   "lines": [
+    "20.\t B",
+    "\t設 \\(QR=x\\text{ cm}\\)。",
+    "\t∵\t\\(PQ=4QR\\)",
+    "\t∴\t\\(PQ=4x\\text{ cm}\\)",
+    "\tTR ⊥ QU\t\t(長方形的定義)",
+    "\t在 △RUT 中，",
+    "\t\\(\\begin{array}{l}RU=\\sqrt{TU^{2}-RT^{2}}\\\\ =\\sqrt{20^{2}-16^{2}}\\text{ cm}\\\\ =12\\text{ cm}\\end{array}\\)\t(畢氏定理)",
+    "\t∵\t△RUT ∼ △QUP\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{RT}{QP}=\\frac{RU}{QU}\\\\ \\frac{16}{4x}=\\frac{12}{x+12}\\\\ x+12=3x\\\\ 2x=12\\\\ x=6\\end{array}\\)\t(相似 △ 的對應邊)",
+    "\t\\(\\begin{array}{l}PQ=4x\\text{ cm}\\\\ =4(6)\\text{ cm}\\\\ =\\underline{24\\text{ cm}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 21,
+   "section": "mcq",
+   "lines": [
+    "21.\t C",
+    "\t∵\t\\(4AE=5AD\\)",
+    "\t∴\t\\(\\frac{AE}{AD}=\\frac{5}{4}\\)",
+    "\t設 AE = 5x cm 及 AD = 4x cm。",
+    "\t在 △ABC 中，",
+    "\t∵\tDE // BC 和 AE = EC",
+    "\t∴\tAD = DB\t\t(截線定理)",
+    "\t∵\tAD = DB 及 AE = EC",
+    "\t∴\t\\(\\begin{array}{l}DE=\\frac{1}{2}\\times BC\\\\ =\\frac{1}{2}\\times 24\\text{ cm}\\\\ =12\\text{ cm}\\end{array}\\)\t(中點定理)",
+    "\t在 △ABC 中，",
+    "\t\\(\\begin{array}{l}AB^{2}+BC^{2}=AC^{2}\\\\ (4x+4x)^{2}+24^{2}=(5x+5x)^{2}\\\\ 64x^{2}+576=100x^{2}\\\\ 36x^{2}=576\\\\ x^{2}=16\\\\ x=4\\end{array}\\)\t(畢氏定理)",
+    "\t在 △BDE 中，",
+    "\t\\(\\begin{array}{l}\\angle BDE=180^{\\circ}-\\angle DBC\\\\ =180^{\\circ}-90^{\\circ}\\\\ =90^{\\circ}\\end{array}\\)\t\t(同旁內角，BC // DE)",
+    "\t\\(\\begin{array}{l}BE=\\sqrt{BD^{2}+DE^{2}}\\\\ =\\sqrt{\\text{[4(4)]}^{2}+12^{2}}\\text{ cm}\\\\ =\\underline{20\\text{ cm}}\\end{array}\\)\t\t(畢氏定理)"
+   ],
+   "images": []
+  },
+  {
+   "num": 22,
+   "section": "mcq",
+   "lines": [
+    "22.\t C",
+    "\t∵\t\\(XM:MN:NY=2:2:1\\)",
+    "\t∴\t設 XM = MN = 2x cm 及 NY = x cm。",
+    "\t∵\t\\(ZN\\perp XY\\) 和 \\(PM\\perp XY\\)",
+    "\t∴\tPM // ZN\t\t(同位角相等)",
+    "\t在 △XNZ 中，",
+    "\t∵\tXM = MN 和 PM // ZN",
+    "\t∴\tXP = PZ\t\t(截線定理)",
+    "\t\\(\\begin{array}{l}XZ=XY\\\\ =(2x+2x+x)\\text{ cm}\\\\ =5x\\text{ cm}\\end{array}\\)",
+    "\t在 △XNZ 中，",
+    "\t\\(\\begin{array}{l}XZ^{2}=XN^{2}+NZ^{2}\\\\ (5x)^{2}=(2x+2x)^{2}+36^{2}\\\\ 25x^{2}=16x^{2}+1296\\\\ 9x^{2}=1296\\\\ x^{2}=144\\\\ x=12\\end{array}\\)\t(畢氏定理)",
+    "\t在 △XNZ 中，",
+    "\t∵\tXM = MN 及 XP = PZ",
+    "\t∴\t\\(\\begin{array}{l}MP=\\frac{1}{2}\\times NZ\\\\ =\\frac{1}{2}\\times 36\\text{ cm}\\\\ =18\\text{ cm}\\end{array}\\)\t(中點定理)",
+    "\t\\(\\begin{array}{l}MN=2(12)\\text{ cm}\\\\ =24\\text{ cm}\\end{array}\\)",
+    "\t在 △PMN 中，",
+    "\t\\(\\begin{array}{l}PN=\\sqrt{PM^{2}+MN^{2}}\\\\ =\\sqrt{18^{2}+24^{2}}\\text{ cm}\\\\ =\\underline{30\\text{ cm}}\\end{array}\\)\t(畢氏定理)"
+   ],
+   "images": []
+  },
+  {
+   "num": 23,
+   "section": "mcq",
+   "lines": [
+    "23.\t C",
+    "\t在 △PQU 中，",
+    "\t∵\tPS = SQ 及 ST // QU",
+    "\t∴\tPT = TU\t\t(截線定理)",
+    "\t∵\t\\(3PT=2RT\\)",
+    "\t∴\t \\(\\frac{PT}{RT}=\\frac{2}{3}\\)",
+    "\t設 PT = 2x 及 RT = 3x cm。",
+    "\t\\(\\begin{array}{l}PQ=PR\\\\ =(2x+3x)\\text{ cm}\\\\ =5x\\text{ cm}\\end{array}\\)",
+    "\t∵\tPS = SQ",
+    "\t∴\t\\(PS=\\frac{1}{2}PQ=\\frac{1}{2}\\times 5x\\text{ cm}=2.5x\\text{ cm}\\)",
+    "\t在 △PST 和 △UST 中，",
+    "\tPT = UT",
+    "\t\\(\\angle PTS=\\angle UTS=90^{\\circ}\\)",
+    "\tST = ST\t(公共邊)",
+    "\t∴\t△PST ≅ △UST\t(SAS)",
+    "\t∴\t\\(\\begin{array}{l}PS=US\\\\ 2.5x=30\\\\ x=12\\end{array}\\)\t(全等 △ 的對應邊)",
+    "\t在 △PST 中，",
+    "\t\\(\\begin{array}{l}ST=\\sqrt{PS^{2}-PT^{2}}\\\\ =\\sqrt{[2.5(12)]^{2}-[2\\text{(12)]}^{\\text{2}}}\\text{ cm}\\\\ =18\\text{ cm}\\end{array}\\)\t(畢氏定理)",
+    "\t在 △PQU 中，",
+    "\t∵\tPS = SQ 及 PT = TU",
+    "\t∴\t\\(\\begin{array}{l}ST=\\frac{1}{2}\\times QU\\\\ QU=2\\times 18\\text{ cm}\\\\ =\\underline{36\\text{ cm}}\\end{array}\\)\t(中點定理)"
+   ],
+   "images": []
+  },
+  {
+   "num": 24,
+   "section": "mcq",
+   "lines": [
+    "24.\t B",
+    "\t\\(\\begin{array}{l}BZ=20WB\\\\ \\frac{BZ}{WB}=\\frac{20}{1}\\end{array}\\)",
+    "\t設 BZ = 20k cm 及 WB = k cm，其中 k ≠ 0。",
+    "\t\\(\\begin{array}{l}YZ=WZ\\\\ =WB+BZ\\\\ =(k+20k)\\text{ cm}\\\\ =21k\\text{ cm}\\end{array}\\)\t\t\t(正方形的定義)",
+    "\t在 △ABW 和 △BYZ 中，",
+    "\t∠AWB = ∠BZY = 90°\t\t(正方形的定義)",
+    "\t\\(\\begin{array}{l}\\angle AWB+\\angle BAW=\\angle ABY+\\angle YBZ\\\\ 90^{\\circ}+\\angle BAW=90^{\\circ}+\\angle YBZ\\\\ \\angle BAW=\\angle YBZ\\end{array}\\)\t(△ 外角)",
+    "\t∴\t△ABW ∼ △BYZ\t\t(AA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{AW}{BZ}=\\frac{BW}{YZ}\\\\ \\frac{AW}{20k\\text{ cm}}=\\frac{k\\text{ cm}}{21k\\text{ cm}}\\\\ AW=\\frac{20}{21}k\\text{ cm}\\end{array}\\)\t\t(相似 △ 的對應邊)",
+    "\t∵\t                                     △ABY 的面積 = 841 cm2",
+    "\t∴\t梯形 AWZY 的面積 − △ABW 的面積 − △BYZ 的面積 = 841 cm2",
+    "\t\t         \\(\\begin{array}{l}\\frac{1}{2}\\times \\left( \\frac{20}{21}k+21k \\right)\\times 21k-\\frac{1}{2}\\times k\\times \\frac{20}{21}k-\\frac{1}{2}\\times 20k\\times 21k=841\\\\ \\frac{841}{42}k^{2}=841\\\\ k^{2}=42\\\\ k=\\sqrt{42}\\end{array}\\)",
+    "\t△ABW 的面積\\(\\begin{array}{l}=\\frac{1}{2}\\times BW\\times AW\\\\ =\\frac{1}{2}\\times k\\times \\frac{20}{21}k\\text{ cm}^{2}\\\\ =\\frac{10}{21}k^{2}\\text{ cm}^{2}\\\\ =\\frac{10}{21}(\\sqrt{42})^{2}\\text{ cm}^{2}\\\\ =\\underline{20\\text{ cm}^{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 25,
+   "section": "mcq",
+   "lines": [
+    "25.\t B",
+    "\t\\(\\begin{array}{l}5QU=7UR\\\\ \\frac{QU}{UR}=\\frac{7}{5}\\end{array}\\)",
+    "\t設 QU = 7k cm 及 UR = 5k cm，其中 k ≠ 0。",
+    "\t\\(\\begin{array}{l}RS=QR\\\\ =QU+UR\\\\ =(7k+5k)\\text{ cm}\\\\ =12k\\text{ cm}\\end{array}\\)\t\t(正方形的定義)",
+    "\t在 △QUT 和 △RSU 中，",
+    "\t∠TQU = ∠URS = 90°\t(正方形的定義)",
+    "\t\\(\\begin{array}{l}\\angle TQU+\\angle QTU=\\angle SUT+\\angle RUS\\\\ 90^{\\circ}+\\angle QTU=90^{\\circ}+\\angle RUS\\\\ \\angle QTU=\\angle RUS\\end{array}\\)\t(△ 外角)",
+    "\t∴\t△QUT ∼ △RSU\t(AA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{QT}{UR}=\\frac{QU}{RS}\\\\ \\frac{QT}{5k\\text{ cm}}=\\frac{7k\\text{ cm}}{12k\\text{ cm}}\\\\ QT=\\frac{35}{12}k\\text{ cm}\\end{array}\\)\t(相似 △ 的對應邊)",
+    "\t∵\t                                    △SUT 的面積 = 1183 cm2",
+    "\t∴\t梯形 QRST 的面積 − △QUT 的面積 − △RSU 的面積 = 1183 cm2",
+    "\t\t     \\(\\begin{array}{l}\\frac{1}{2}\\times \\left( \\frac{35}{12}k+12k \\right)\\times (7k+5k)-\\frac{1}{2}\\times \\frac{35}{12}k\\times 7k-\\frac{1}{2}\\times 5k\\times 12k=1183\\\\ \\frac{1183}{24}k^{2}=1183\\\\ k^{2}=24\\\\ k=\\sqrt{24}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}PT=PQ-QT\\\\ =\\left( 12k-\\frac{35}{12}k \\right)\\text{ cm}\\\\ =\\frac{109}{12}k\\text{ cm}\\end{array}\\)",
+    "\t△PST 的面積\\(\\begin{array}{l}=\\frac{1}{2}\\times PS\\times PT\\\\ =\\frac{1}{2}\\times 12k\\times \\frac{109}{12}k\\text{ cm}^{2}\\\\ =\\frac{109}{2}k^{2}\\text{ cm}^{2}\\\\ =\\frac{109}{2}(\\sqrt{24})^{2}\\text{ cm}^{2}\\\\ =\\underline{1308\\text{ cm}^{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 26,
+   "section": "mcq",
+   "lines": [
+    "26.\t D"
+   ],
+   "images": []
+  },
+  {
+   "num": 27,
+   "section": "mcq",
+   "lines": [
+    "27.\t A"
+   ],
+   "images": []
+  },
+  {
+   "num": 28,
+   "section": "mcq",
+   "lines": [
+    "28.\t A",
+    "\t對於 I 及 II：",
+    "\t我們可證明 XW 是 ∠YXZ 的角平分線和 △XYZ 的一條中線。",
+    "\t因此，△XYZ 的內心和外心在 XW 上。",
+    "\t∴\tI 及 II 必為正確。",
+    "\t對於 III：",
+    "\tXW 是 △XYZ 的一條高線，但 △XYZ 的垂心位於 △XYZ 之外。",
+    "\t因此，△XYZ 的垂心在 WX 的延線上而非在 XW 上。",
+    "\t∴\tIII 必為錯誤。",
+    "\t∴\t答案是 A。"
+   ],
+   "images": []
+  },
+  {
+   "num": 29,
+   "section": "mcq",
+   "lines": [
+    "29.\t D",
+    "\t對於 I：",
+    "\t三角形的內心必定位於三角形之內。",
+    "\t即\tV 位於 △ABC 之內。",
+    "\t∴\tI 是正確的。",
+    "\t對於 II：",
+    "\t\\(\\begin{array}{l}\\angle ABC+\\angle ACB+\\angle BAC=180^{\\circ}\\\\ 34^{\\circ}+34^{\\circ}+\\angle BAC=180^{\\circ}\\\\ \\angle BAC=112^{\\circ}\\\\ >90^{\\circ}\\end{array}\\)\t(△ 內角和)",
+    "\t∴\t△ABC 是一個鈍角三角形。",
+    "\t∴\t△ABC 的外心位於 △ABC 之外。",
+    "\t即\tW 位於 △ABC 之外。",
+    "\t∴\tII 是正確的。",
+    "\t對於 III：",
+    "\t∵\t∠ABC = ∠ACB",
+    "\t∴\tAB = AC\t\t\t(等角對等邊)",
+    "\t設 D 為 BC 上的一點，使 BD = CD。",
+    "\t∵\tAD 是 △ABC 的一條中線。",
+    "\t∴\tT 在 AD 上。",
+    "\t∵\tAB = AC 及 BD = CD",
+    "\t∴\tAD 是 BC 的垂直平分線。\t(垂直平分線性質的逆定理)",
+    "\t∴\tAD ⊥ BC",
+    "\t即\tAD 是 △ABC 的一條高線。",
+    "\t∴\tU 在通過 A 和 D 的直線上。",
+    "\t∴\tA、T 與 U 共線。",
+    "\t∴\tIII 是正確的。",
+    "\t∴\t答案是 D。"
+   ],
+   "images": []
+  },
+  {
+   "num": 30,
+   "section": "mcq",
+   "lines": [
+    "30.\t A",
+    "\t對於 I 及 II：",
+    "\t∵\t∠XYZ = 91° > 90°",
+    "\t∴\t△XYZ 是一個鈍角三角形。",
+    "\t∴\t△XYZ 的垂心和外心均位於 △XYZ 之外。",
+    "\t即\tB 和 D 均位於 △XYZ 之外。",
+    "\t∴\tI 及 II 是正確的。",
+    "\t對於 III：",
+    "\t通過 X 的中線和角平分線是兩條不同的線。",
+    "\t由於 A 和 C 分別在這兩條線上，",
+    "\t因此 A、C 與 X 不是共線。",
+    "\t∴\tIII 並不正確。",
+    "\t∴\t答案是 A。"
+   ],
+   "images": []
+  },
+  {
+   "num": 31,
+   "section": "mcq",
+   "lines": [
+    "31.\t D",
+    "\t對於 I：",
+    "\tABCDE 的內角和\\(\\begin{array}{l}=(5-2)\\times 180^{\\circ}\\\\ =540^{\\circ}\\end{array}\\)\t\t(多邊形內角和)",
+    "\tABCDE 的每個內角的大小\\(\\begin{array}{l}=\\frac{540^{\\circ}}{5}\\\\ =108^{\\circ}\\end{array}\\)",
+    "\t∵\tAB = AE",
+    "\t∴\t∠ABE = ∠AEB\t(等腰 △ 底角)",
+    "\t在 △ABE 中，",
+    "\t\\(\\begin{array}{l}\\angle BAE+\\angle ABE+\\angle AEB=180^{\\circ}\\\\ 108^{\\circ}+2\\angle AEB=180^{\\circ}\\\\ \\angle AEB=36^{\\circ}\\end{array}\\)\t(△ 內角和)",
+    "\t在 △ABE 和 △EDA 中，",
+    "\tAB = ED",
+    "\t\\(\\angle BAE=\\angle DEA\\)",
+    "\tAE = EA",
+    "\t∴\t△ABE ≅ △EDA\t(SAS)",
+    "\t∴\t\\(\\angle AEB=\\angle EAD\\)\t(全等 △ 的對應角)",
+    "\t∴\t∠EAD = 36°",
+    "\t在 △AFE 中，",
+    "\t\\(\\begin{array}{l}\\angle DFE=\\angle EAF+\\angle AEF\\\\ =\\text{36}^{\\circ}+36^{\\circ}\\\\ =72^{\\circ}\\end{array}\\)\t\t(△ 外角)",
+    "\t\\(\\begin{array}{l}\\angle DEF=\\angle AED-\\angle AEB\\\\ =108^{\\circ}-36^{\\circ}\\\\ =72^{\\circ}\\end{array}\\)",
+    "\t∵\t\\(\\angle DEF=\\angle DFE\\)",
+    "\t∴\tDE = DF\t\t(等角對等邊)",
+    "\t∴\tI 是正確的。",
+    "\t對於 II：",
+    "\t利用類似的方法，BA = BF。",
+    "\t∵\tABCDE 是一個正五邊形。",
+    "\t∴\tBC = CD = BF = DF",
+    "\t∴\tBFDC 是一個菱形。",
+    "\t∴\tII 是正確的。",
+    "\t對於 III：",
+    "\t\\(\\begin{array}{l}\\angle BFD=\\angle BCD\\\\ =108^{\\circ}\\end{array}\\)\t\t(菱形性質)",
+    "\t\\(\\begin{array}{l}\\angle CFD=\\frac{1}{2}\\times \\angle BFD\\\\ =\\frac{1}{2}\\times 108^{\\circ}\\\\ =54^{\\circ}\\end{array}\\)\t(菱形性質)",
+    "\t\\(\\begin{array}{l}\\angle CFD+\\angle FDE=54^{\\circ}+36^{\\circ}\\\\ =90^{\\circ}\\end{array}\\)",
+    "\t∴\tIII 是正確的。",
+    "\t∴\t答案是 D。"
+   ],
+   "images": []
+  },
+  {
+   "num": 32,
+   "section": "mcq",
+   "lines": [
+    "32.\t D",
+    "\t對於 I：",
+    "\tABCDEF的內角和\\(\\begin{array}{l}=(6-2)\\times 180^{\\circ}\\\\ =720^{\\circ}\\end{array}\\)\t(多邊形內角和)",
+    "\tABCDEF的每個內角的大小\\(\\begin{array}{l}=\\frac{720^{\\circ}}{6}\\\\ =120^{\\circ}\\end{array}\\)",
+    "\t∵\t∠EPF = ∠PEF = ∠EPD = ∠PED\t\t(菱形性質)",
+    "\t∴\t\\(\\angle EPF=\\angle PEF=\\frac{120^{\\circ}}{2}=60^{\\circ}\\)",
+    "\t在 △PEF 中，",
+    "\t\\(\\begin{array}{l}\\angle EFP+\\angle PEF+\\angle EPF=180^{\\circ}\\\\ \\angle EFP+60^{\\circ}+60^{\\circ}=18\\text{0}^{\\circ}\\\\ \\angle EFP=60^{\\circ}\\end{array}\\)\t(△ 內角和)",
+    "\t∴\t△PEF 是一個等邊三角形。",
+    "\t∴\tPE = PF = EF",
+    "\t∵\tPE = EF 及 EF = CD",
+    "\t∴\tPE = CD",
+    "\t∴\tI 是正確的。",
+    "\t對於 II：",
+    "\t在 △ABF 中，",
+    "\t∵\tAB = AF",
+    "\t∴\t\\(\\angle ABF=\\angle AFB\\)\t(等腰 △ 底角)",
+    "\t\\(\\begin{array}{l}\\angle BAF+\\angle ABF+\\angle AFB=180^{\\circ}\\\\ 120^{\\circ}+2\\angle AFB=18\\text{0}^{\\circ}\\\\ \\angle AFB=30^{\\circ}\\end{array}\\)\t(△ 內角和)",
+    "\t\\(\\begin{array}{l}\\angle BFQ=\\angle AFE-\\angle AFB\\\\ =120^{\\circ}-30^{\\circ}\\\\ =90^{\\circ}\\end{array}\\)",
+    "\t∵\t\\(\\begin{array}{l}\\angle BFQ+\\angle PQF=90^{\\circ}+\\text{90}^{\\circ}\\\\ =\\text{18}0^{\\circ}\\end{array}\\)",
+    "\t∴\tBF // PQ\t\t(同旁內角互補)",
+    "\t∴\tII 是正確的。",
+    "\t對於 III：",
+    "\t\\(\\begin{array}{l}\\angle BFP=\\angle AFE-\\angle AFB-\\angle EFP\\\\ =120^{\\circ}-30^{\\circ}-60^{\\circ}\\\\ =\\text{3}0^{\\circ}\\end{array}\\)",
+    "\t∵\t∠AFB = ∠BFP",
+    "\t∴\tBF 是 ∠AFP 的角平分線。",
+    "\t∴\tIII 是正確的。",
+    "\t∴\t答案是 D。"
+   ],
+   "images": []
+  },
+  {
+   "num": 33,
+   "section": "mcq",
+   "lines": [
+    "33.\t D",
+    "\t設 \\(\\angle PQT=\\angle TQS=\\angle SQR=x\\)。",
+    "\t\\(\\begin{array}{l}\\angle PSQ=\\angle SQR\\\\ =x\\end{array}\\)\t(錯角，PS // QR)",
+    "\t∵\t\\(\\angle TQS=\\angle TSQ\\)",
+    "\t∴\tTQ = TS\t\t(等角對等邊)",
+    "\t∵\tQT 是 △PQS 的一條中線。",
+    "\t∴\tPT = TS",
+    "\t即\tPT = TQ",
+    "\t\\(\\begin{array}{l}\\angle TPQ=\\angle PQT\\\\ =x\\end{array}\\)\t(等腰 △ 底角)",
+    "\t\\(\\begin{array}{l}\\angle SPQ+\\angle PQR=180^{\\circ}\\\\ x+(x+x+x)=180^{\\circ}\\\\ x=45^{\\circ}\\end{array}\\)\t(同旁內角，PS // QR)",
+    "\t對於 I：",
+    "\t∵\t\\(\\angle SPQ=\\angle PSQ=45^{\\circ}\\)",
+    "\t∴\tPQ = QS\t\t(等角對等邊)",
+    "\t∴\tI 是正確的。",
+    "\t對於 II：",
+    "\t\\(\\begin{array}{l}\\angle PQS=\\angle PQT+\\angle TQS\\\\ =45^{\\circ}+45^{\\circ}\\\\ =90^{\\circ}\\end{array}\\)",
+    "\t∴\tII 是正確的。",
+    "\t對於 III：",
+    "\t在 △TQS 中，",
+    "\t\\(\\begin{array}{l}\\angle PTQ=\\angle TQS+\\angle TSQ\\\\ =45^{\\circ}+45^{\\circ}\\\\ =90^{\\circ}\\end{array}\\)\t(△ 外角)",
+    "\t∴\tQT 是 △PQS 的一條高線。",
+    "\t∴\tIII 是正確的。",
+    "\t∴\t答案是 D。"
+   ],
+   "images": []
+  },
+  {
+   "num": 34,
+   "section": "mcq",
+   "lines": [
+    "34.\t D",
+    "\t對於 I：",
+    "\t\t在 △PVT 中，",
+    "\t\t\\(\\begin{array}{l}\\angle PVT+\\angle TPV+\\angle PTV=180^{\\circ}\\\\ \\angle PVT+\\angle TPV+90^{\\circ}=180^{\\circ}\\\\ \\angle PVT=90^{\\circ}-\\angle TPV\\end{array}\\)   △ 內角和",
+    "\t\t\\(\\begin{array}{l}\\angle SVU=\\angle PVT\\\\ =90^{\\circ}-\\angle TPV\\end{array}\\)\t\t\t\t   對頂角",
+    "\t\t∠PSR = 90°\t\t\t\t\t\t   長方形的定義",
+    "\t\t在 △PRS 中，",
+    "\t\t\\(\\begin{array}{l}\\angle PRS+\\angle PSR+\\angle RPS=180^{\\circ}\\\\ \\angle PRS+90^{\\circ}+\\angle RPS=180^{\\circ}\\\\ \\angle PRS=90^{\\circ}-\\angle RPS\\end{array}\\)\t   △ 內角和",
+    "\t\t∴\t∠PRS = 90° − ∠TPV",
+    "\t\t∴\t∠PRS = ∠SVU",
+    "\t∴\tI 是正確的。",
+    "\t對於 II：",
+    "\t\t在 △PQT 和 △VPT 中，",
+    "\t\t∠PTQ = ∠VTP = 90°\t\t\t\t\t已知",
+    "\t\t\\(\\begin{array}{l}\\angle QPV=90^{\\circ}\\\\ \\angle QPT+\\angle TPV=90^{\\circ}\\\\ \\angle QPT=90^{\\circ}-\\angle TPV\\end{array}\\)\t\t\t長方形的定義",
+    "\t\t∵\t∠PVT = 90° − ∠TPV \t\t\t\t在 I 中已證",
+    "\t\t∴\t∠QPT = ∠PVT",
+    "\t\t∵\t∠PQT = 180° − ∠PTQ − ∠QPT\t\t△ 內角和",
+    "\t\t\t∠VPT = 180° − ∠VTP − ∠PVT\t\t△ 內角和",
+    "\t\t∴\t∠PQT = ∠VPT",
+    "\t\t∴\t△PQT ∼ △VPT \t\t\t\t\tAAA",
+    "\t∴\tII 是正確的。",
+    "\t對於 III：",
+    "\t\t在 △PQT 和 △PUT中，",
+    "\t\t∠PTQ = ∠PTU = 90°\t\t\t已知",
+    "\t\t∵\tPQ = RS\t\t\t\t\t長方形性質",
+    "\t\t及\tPU = RS\t\t\t\t\t已知",
+    "\t\t∴\tPQ = PU",
+    "\t\tPT = PT\t\t\t\t\t\t公共邊",
+    "\t\t∴\t△PQT ≅ △PUT\t\t\tRHS",
+    "\t∴\tIII 是正確的。",
+    "\t∴\t答案是 D。"
+   ],
+   "images": []
+  },
+  {
+   "num": 35,
+   "section": "mcq",
+   "lines": [
+    "35.\t D",
+    "\t對於 I：",
+    "\t\t∵\t∠AFD = ∠ADF",
+    "\t\t∴\tAF = AD\t\t\t\t等角對等邊",
+    "\t\t及\tAD = BC\t\t\t\t長方形性質",
+    "\t\t∴\tAF = BC",
+    "\t∴ \tI 是正確的。",
+    "\t對於 II：",
+    "\t\t在 △ABC 和 △CED 中，",
+    "\t\t∵\t∠ABC = 90°\t\t\t\t\t\t長方形的定義",
+    "\t\t及\t∠CED = 90°\t\t\t\t\t\t已知",
+    "\t\t∴\t∠ABC = ∠CED",
+    "\t\t\\(\\begin{array}{l}\\angle BCD=90^{\\circ}\\\\ \\angle ACB+\\angle DCE=90^{\\circ}\\\\ \\angle ACB=90^{\\circ}-\\angle DCE\\end{array}\\)\t\t\t長方形的定義",
+    "\t\t\\(\\begin{array}{l}\\angle CDE+\\angle DCE+\\angle CED=180^{\\circ}\\\\ \\angle CDE+\\angle DCE+90^{\\circ}=180^{\\circ}\\\\ \\angle CDE=90^{\\circ}-\\angle DCE\\end{array}\\)\t△ 內角和",
+    "\t\t∴\t∠ACB = ∠CDE",
+    "\t\t∵\t∠BAC = 180° − ∠ABC − ∠ACB\t\t△ 內角和",
+    "\t\t\t∠ECD = 180° − ∠CED − ∠CDE\t\t△ 內角和",
+    "\t\t∴\t∠BAC = ∠ECD",
+    "\t\t∴\t△ABC ∼ △CED\t\t\t\t\tAAA",
+    "\t∴\tII 是正確的。",
+    "\t對於 III：",
+    "\t\t在 △ADE 和 △AFE 中，",
+    "\t\t∠AED = ∠AEF\t\t\t\t已知",
+    "\t\tAD = AF\t\t\t\t\t\t在 I 中已證",
+    "\t\tAE = AE\t\t\t\t\t\t公共邊",
+    "\t\t∴\t△ADE ≅ △AFE\t\t\tRHS",
+    "\t∴\tIII 是正確的。",
+    "\t∴\t答案是 D。"
+   ],
+   "images": []
+  },
+  {
+   "num": 36,
+   "section": "mcq",
+   "lines": [
+    "36.\t C",
+    "\t對於 I：",
+    "\t∵\tPQRS 未必是一個正方形。",
+    "\t∴\tPT 未必等於 QT。",
+    "\t∴\tI 未必正確。",
+    "\t對於 II：",
+    "\t∵\tQT = ST\t\t(菱形性質)",
+    "\t∴\t\\(\\frac{QT}{QS}=\\frac{QT}{2QT}=\\frac{1}{2}\\)",
+    "\t∵\tPT = RT\t\t(菱形性質)",
+    "\t∴\t\\(\\frac{PT}{PR}=\\frac{PT}{2PT}=\\frac{1}{2}\\)",
+    "\t∴\t\\(\\frac{QT}{QS}=\\frac{PT}{PR}\\)",
+    "\t∴\tII 必為正確。",
+    "\t對於 III：",
+    "\t∠PTQ = 90°\t(菱形性質)",
+    "\tPQ = RS\t\t(菱形的定義)",
+    "\t在 △PQT 中，",
+    "\t\\(\\begin{array}{l}PT^{2}+QT^{2}=PQ^{2}\\\\ =RS^{2}\\end{array}\\)\t\t(畢氏定理)",
+    "\t∴\tIII 必為正確。",
+    "\t∴\t答案是 C。"
+   ],
+   "images": []
+  },
+  {
+   "num": 37,
+   "section": "mcq",
+   "lines": [
+    "37.\t B",
+    "\t對於 I：",
+    "\t∠WVX = ∠VXY\t(錯角，WV // XY)",
+    "\t∴\tI 必為正確。",
+    "\t對於 II：",
+    "\t∵\tWZ = YZ\t及 VZ = XZ\t(菱形性質)",
+    "\t∴\t\\(WZ\\text{?}YZ=WZ^{2}\\)",
+    "\t\t\\(VZ\\text{?}XZ=VZ^{2}\\)",
+    "\t∵\tVWXY 未必是一個正方形。",
+    "\t∴\tWZ 未必等於 VZ。",
+    "\t∴\t\\(WZ^{2}\\) 未必等於 \\(VZ^{2}\\)。",
+    "\t即\t\\(WZ\\text{?}YZ\\) 未必等於 \\(VZ\\text{?}XZ\\)。",
+    "\t∴\tII 未必正確。",
+    "\t對於 III：",
+    "\t∠VZW = 90°\t(菱形性質)",
+    "\tVW = XY\t\t(菱形的定義)",
+    "\t在 △VWZ 中，",
+    "\t\\(\\begin{array}{l}WZ^{2}+VZ^{2}=VW^{2}\\\\ \\left( \\frac{1}{2}WY \\right)^{2}+\\left( \\frac{1}{2}VX \\right)^{2}=XY^{2}\\\\ \\frac{1}{4}WY^{2}+\\frac{1}{4}VX^{2}=XY^{2}\\\\ WY^{2}+VX^{2}=4XY^{2}\\end{array}\\)\t\t(畢氏定理)",
+    "\t∴\tIII 必為正確。",
+    "\t∴\t答案是 B。"
+   ],
+   "images": []
+  },
+  {
+   "num": 38,
+   "section": "mcq",
+   "lines": [
+    "38.\t D",
+    "\t對於 I：",
+    "\t∠PRV = ∠NPR\t(錯角，NU // RS)",
+    "\t∠NPR = ∠RPV\t(菱形性質)",
+    "\t∴\t∠RPV = ∠PRV",
+    "\t∴\tPV = RV\t\t(等角對等邊)",
+    "\t∴\tI 必為正確。",
+    "\t對於 II：",
+    "\t∠UPT = ∠SRP\t(同位角，NU // RS)",
+    "\t∠PRQ = 90°\t\t(菱形性質)",
+    "\t\\(\\begin{array}{l}\\angle UPT+\\angle QRS=\\angle SRP+\\angle QRS\\\\ =\\angle PRQ\\\\ =90^{\\circ}\\end{array}\\)",
+    "\t∴\tII 必為正確。",
+    "\t對於 III：",
+    "\t\t在 △MRN 和 △USP 中，",
+    "\t\t∠SPT = 90°\t\t\t\t\t\t\t長方形的定義",
+    "\t\t      = ∠PRQ",
+    "\t\t∴\tNQ // PS\t\t\t\t\t\t\t同位角相等",
+    "\t\t∵\tNQ // PS 及 NU // RS",
+    "\t\t∴\tNPSR 是一個平行四邊形。",
+    "\t\t此外，SU // RP 及 RS // NU",
+    "\t\t∴\tPRSU 是一個平行四邊形。",
+    "\t\t∴\tNR = PS 及 PR = US\t\t\t\t平行四邊形對邊",
+    "\t\tMR = PR\t\t\t\t\t\t\t\t菱形性質",
+    "\t\t    = US",
+    "\t\t∠MRN = 90°\t\t\t\t\t\t\t菱形性質",
+    "\t\t∠USP = 90°\t\t\t\t\t\t\t長方形的定義",
+    "\t\t∴\t∠MRN = ∠USP",
+    "\t\t∴\t△MRN ≅ △USP\t\t\t\t\tSAS",
+    "\t∴\tIII 必為正確。",
+    "\t∴\t答案是 D。"
+   ],
+   "images": []
+  },
+  {
+   "num": 39,
+   "section": "mcq",
+   "lines": [
+    "39.\t B",
+    "\t對於 I：",
+    "\t∠IGK = 90° \t\t(長方形的定義)",
+    "\t∠GMH = 90°\t\t(菱形性質)",
+    "\t∴\t∠IGK = ∠GMH",
+    "\t∴\tFH // GK\t\t(同位角相等)",
+    "\t∵\tFH // GK 及 FJ // MK",
+    "\t∴\tFGKM 是一個平行四邊形。",
+    "\t此外，GM // JK 及 FJ // MK",
+    "\t∴\tGJKM 是一個平行四邊形。",
+    "\t∴\tFG = MK 及 GJ = MK\t\t(平行四邊形對邊)",
+    "\t∴\t\\(\\begin{array}{l}FJ=FG+GJ\\\\ =2MK\\end{array}\\)",
+    "\t∴\tI 必為正確。",
+    "\t對於 II：",
+    "\t沒有足夠資料去判斷 ∠GML 與 ∠HML 是否相等。",
+    "\t∴\tLM 未必平分 ∠GMH。",
+    "\t∴\tII 未必正確。",
+    "\t對於 III：",
+    "\t\t在 △GKM 和 △MHG 中，",
+    "\t\tGM = MG\t\t\t\t\t公共邊",
+    "\t\tGK = FM 及 MK = FG\t\t\t平行四邊形對邊",
+    "\t\tFM = MH\t\t\t\t\t菱形性質",
+    "\t\tFG = GH\t\t\t\t\t\t菱形的定義",
+    "\t\t∴\tGK = MH",
+    "\t\t\tMK = GH",
+    "\t\t∴\t△GKM ≅ △MHG\t\t\tSSS",
+    "\t∴\tIII 必為正確。",
+    "\t∴\t答案是 B。"
+   ],
+   "images": []
+  },
+  {
+   "num": 40,
+   "section": "mcq",
+   "lines": [
+    "40.\t D",
+    "\t對於 I：",
+    "\t在 △PQU 和 △RQU 中，",
+    "\tPQ = QR\t\t\t\t(正方形的定義)",
+    "\t∠PQU = ∠RQU = 45°\t(正方形性質)",
+    "\tQU = QU\t\t\t\t(公共邊)",
+    "\t∴\t△PQU ≅ △RQU\t(SAS)",
+    "\t∴\tPU = RU\t\t\t(全等 △ 的對應邊)",
+    "\t\t∠PUQ = ∠RUQ\t(全等 △ 的對應角)",
+    "\t∠PUQ = ∠UVR\t\t(同位角，QU // RV)",
+    "\t∠RUQ = ∠URV\t\t(錯角，QU // RV)",
+    "\t∴\t∠URV = ∠UVR",
+    "\t∴\tRU = VU\t\t\t(等角對等邊)",
+    "\t∴\tPU = VU",
+    "\t即\tU 是 PV 的中點。",
+    "\t∴\tI 是正確的。",
+    "\t對於 II：",
+    "\t\t在 △PSU 和 △RUV 中，",
+    "\t\t∠SPU = ∠PUS\t\t\t\t菱形性質",
+    "\t\t∠PUS = ∠UVR\t\t\t\t同位角，QU // RV",
+    "\t\t∠URV = ∠UVR\t\t\t\t在 I 中已證",
+    "\t\t∴\t∠SPU = ∠URV",
+    "\t\t∴\t△PSU ∼ △RUV\t\t\tAA",
+    "\t∴\tII 是正確的。",
+    "\t對於 III：",
+    "\t∠QPS = 90°\t\t\t\t(正方形的定義)",
+    "\t\\(\\begin{array}{l}\\angle PQS+\\angle QPT=180^{\\circ}\\\\ 45^{\\circ}+(90^{\\circ}+\\angle SPT)=180^{\\circ}\\\\ \\angle SPT=45^{\\circ}\\end{array}\\)\t(同旁內角，PT // QU)",
+    "\t\\(\\begin{array}{l}\\angle RQS+\\angle QRV=180^{\\circ}\\\\ 45^{\\circ}+\\angle QRV=180^{\\circ}\\\\ \\angle QRV=135^{\\circ}\\end{array}\\)\t\t(同旁內角，QU // RV)",
+    "\t\\(\\begin{array}{l}\\angle QRV+\\angle SPT=135^{\\circ}+45^{\\circ}\\\\ =180^{\\circ}\\end{array}\\)",
+    "\t∴\tIII 是正確的。",
+    "\t∴\t答案是 D。"
+   ],
+   "images": []
+  },
+  {
+   "num": 41,
+   "section": "mcq",
+   "lines": [
+    "41.\t D",
+    "\t對於 I：",
+    "\t\t在 △EFN 和 △GFN 中，",
+    "\t\tEF = GF\t\t\t\t\t\t正方形的定義",
+    "\t\t∠EFH = ∠GFH = 45°\t\t\t正方形性質",
+    "\t\t\\(\\begin{array}{l}\\angle EFN+\\angle EFH=180^{\\circ}\\\\ \\angle EFN+45^{\\circ}=180^{\\circ}\\\\ \\angle EFN=135^{\\circ}\\end{array}\\)\t\t\t直線上的鄰角",
+    "\t\t\\(\\begin{array}{l}\\angle GFN+\\angle GFH=180^{\\circ}\\\\ \\angle GFN+45^{\\circ}=180^{\\circ}\\\\ \\angle GFN=135^{\\circ}\\end{array}\\)\t\t\t直線上的鄰角",
+    "\t\t∴\t∠EFN = ∠GFN",
+    "\t\tFN = FN\t\t\t\t\t\t公共邊",
+    "\t\t∴\t△EFN ≅ △GFN\t\t\tSAS",
+    "\t∴\tI 是正確的。",
+    "\t對於 II：",
+    "\t\t在 △PEN 和 △GNM 中，",
+    "\t\t∠NGM = ∠GNM = ∠GNF\t\t\t\t菱形性質",
+    "\t\t∠ENF = ∠GNF\t\t\t\t\t\t全等 △ 的對應角",
+    "\t\t∠GNF = ∠EPN\t\t\t\t\t\t同位角，PE // NH",
+    "\t\t∠PEN = ∠ENF\t\t\t\t\t\t錯角，PE // NH",
+    "\t\t∴\t∠PEN = ∠GNM = ∠EPN = ∠NGM",
+    "\t\t∴\t△PEN ∼ △GNM\t\t\t\t\tAA",
+    "\t∴\tII 是正確的。",
+    "\t對於 III：",
+    "\t∠FHG = 45°\t(正方形性質)",
+    "\t∠FGH = 90°\t(正方形的定義)",
+    "\t\\(\\begin{array}{l}\\angle FHG+\\angle MGH=180^{\\circ}\\\\ 45^{\\circ}+(\\angle FGM+90^{\\circ})=180^{\\circ}\\\\ \\angle FGM=45^{\\circ}\\end{array}\\)\t(同旁內角，NH // MG)",
+    "\t∵\t∠FGN = ∠NGM\t(菱形性質)",
+    "\t及\t∠PEN = ∠NGM\t(在 II 中已證)",
+    "\t∴\t\\(\\begin{array}{l}\\angle PEN=\\frac{1}{2}\\times \\angle FGM\\\\ =\\frac{1}{2}\\times 45^{\\circ}\\\\ =22.5^{\\circ}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\angle FGM+\\angle PEN=45^{\\circ}+22.5^{\\circ}\\\\ =67.5^{\\circ}\\end{array}\\)",
+    "\t∴\tIII 是正確的。",
+    "\t∴\t答案是 D。"
+   ],
+   "images": []
+  }
+ ],
+ "warnings": [
+  "embeddings/oleObject1.bin: no Equation Native stream",
+  "embeddings/oleObject6.bin: unmapped private char U+E98F typeface 11",
+  "embeddings/oleObject6.bin: unmapped private char U+E98F typeface 11",
+  "embeddings/oleObject174.bin: unmapped private char U+E98F typeface 11",
+  "embeddings/oleObject175.bin: unmapped private char U+E98F typeface 11",
+  "embeddings/oleObject178.bin: unmapped private char U+E98F typeface 11",
+  "embeddings/oleObject179.bin: unmapped private char U+E98F typeface 11"
+ ],
+ "formula_count": 197
+}

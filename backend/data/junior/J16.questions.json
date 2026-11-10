@@ -1,0 +1,1414 @@
+{
+ "topic": "J-16",
+ "questions": [
+  {
+   "num": 1,
+   "source_exam": "香港中學文憑 2018 卷一 第4題",
+   "exam_year": 2018,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某盒子中有 2 個紅球、6 個橙球和 n 個黃球。若從該盒子中隨機抽出一個球，則抽出橙球的概率為 \\(\\frac{2}{3}\\)。求 n 的值。",
+   "parts": [],
+   "reference_answer": "n = 1",
+   "solution": "注意抽出橙球的概率為 \\(\\frac{6}{2+6+n}\\)。\n\\(\\begin{array}{l}\\frac{6}{2+6+n}=\\frac{2}{3}\\\\ \\frac{6}{8+n}=\\frac{2}{3}\\\\ 18=16+2n\\\\ n=\\underline{1}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 2,
+   "source_exam": "香港中學文憑 2018 卷一 第4題",
+   "exam_year": 2018,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某盒子中有 8 個藍球、n 個綠球和 4 個紫球。若從該盒子中隨機抽出一個球，則抽出綠球的概率為 \\(\\frac{3}{5}\\)。求 n 的值。",
+   "parts": [],
+   "reference_answer": "n = 18",
+   "solution": "注意抽出綠球的概率為 \\(\\frac{n}{8+n+4}\\)。\n\\(\\begin{array}{l}\\frac{n}{8+n+4}=\\frac{3}{5}\\\\ \\frac{n}{12+n}=\\frac{3}{5}\\\\ 5n=36+3n\\\\ 2n=36\\\\ n=\\underline{18}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 3,
+   "source_exam": "香港中學文憑 2016 卷一 第9題",
+   "exam_year": 2016,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "以下的頻數分佈表和累積頻數分佈表所示為某輸送帶上行李的重量的分佈。\n重量 (kg) | 頻數\n1 – 5 | a\n6 – 10 | 8\n11 – 15 | b\n16 – 20 | 14\n21 – 25 | c\n26 – 30 | 1\n\n重量小於 (kg) | 累積頻數\n5.5 | 3\n10.5 | p\n15.5 | 20\n20.5 | q\n25.5 | 39\n30.5 | r",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 p、q 和 r。"
+    },
+    {
+     "label": "(b)",
+     "text": "若從該輸送帶隨機選出一件行李，求該行李的重量小於 25.5 kg 但不小於 10.5 kg 的概率。"
+    }
+   ],
+   "reference_answer": "(a) p = 11, q = 34, r = 40 (b) \\(\\frac{7}{10}\\)",
+   "solution": "(a) \\(\\begin{array}{l}p=3+8\\\\ =\\underline{11}\\end{array}\\)\n\\(\\begin{array}{l}q=20+14\\\\ =\\underline{34}\\end{array}\\)\n\\(\\begin{array}{l}r=39+1\\\\ =\\underline{40}\\end{array}\\)\n(b) 所求的概率\\(\\begin{array}{l}=\\frac{39-11}{40}\\\\ =\\underline{\\frac{7}{10}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 4,
+   "source_exam": "香港中學文憑 2014 卷一 第4題",
+   "exam_year": 2014,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "下表所示為某組學生擁有的寵物數目的分佈。\n寵物數目 | 0 | 1 | 2 | 3\n學生人數 | 5 | 16 | 7 | 12\n求上述分佈的平均數、中位數和眾數。",
+   "parts": [],
+   "reference_answer": "平均數 1.65，中位數 1，眾數 1",
+   "solution": "平均數\\(\\begin{array}{l}=\\frac{0\\times 5+1\\times 16+2\\times 7+3\\times 12}{5+16+7+12}\\\\ =\\underline{1.65}\\end{array}\\)\n中位數\\(=\\underline{1}\\)\n眾數\\(=\\underline{1}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 5,
+   "source_exam": "香港中學文憑 2025 卷一 第9(a),(b) 題",
+   "exam_year": 2025,
+   "paper": "一",
+   "is_new": true,
+   "figure": null,
+   "kind": "open",
+   "stem": "下表所示為一些學生所擁有的直尺數目的分佈。\n直尺數目 | 1 | 2 | 3 | 4 | 5\n學生人數 | 10 | 6 | 2 | m | 4\n該分佈的中位數為 3。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 m 的最小可能值。"
+    },
+    {
+     "label": "(b)",
+     "text": "寫出 m 的最大可能值。"
+    }
+   ],
+   "reference_answer": "(a) 11 (b) 13",
+   "solution": "(a) \\(\\begin{array}{l}10+6<2+m+4\\\\ m>10\\end{array}\\)\n∴ m 的最小可能值是 11。\n(b) m 的最大可能值是 13。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 6,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": true,
+   "figure": null,
+   "kind": "open",
+   "stem": "下表所示為一些班房內的座椅數目的分佈。\n座椅數目 | 28 | 29 | 30 | 31 | 32\n班房數目 | n | 4 | 2 | 2 | 10\n該分佈的中位數為 31。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 n 的最小可能值。"
+    },
+    {
+     "label": "(b)",
+     "text": "寫出 n 的最大可能值。"
+    }
+   ],
+   "reference_answer": "(a) 3 (b) 5",
+   "solution": "(a) \\(\\begin{array}{l}n+4+2+2>10\\\\ n>2\\end{array}\\)\n∴ n 的最小可能值是 3。\n(b) n 的最大可能值是 5。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 7,
+   "source_exam": "香港中學文憑 2020 卷一 第9題",
+   "exam_year": 2020,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "下表所示為某班學生擁有的鉛筆數目的分佈。\n擁有的鉛筆數目 | 2 | 3 | 4 | 5\n學生人數 | 17 | 8 | 11 | 14",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "寫出上述分佈的平均數、中位數和眾數。"
+    },
+    {
+     "label": "(b)",
+     "text": "現有一新生加入該班。該新生擁有的鉛筆數目為 4。求加入該新生而引致該分佈的中位數的改變。"
+    }
+   ],
+   "reference_answer": "(a) 平均數 3.44，中位數 3.5，眾數 2 (b) 中位數增加 0.5",
+   "solution": "(a) 平均數\\(\\begin{array}{l}=\\frac{2\\times 17+3\\times 8+4\\times 11+5\\times 14}{17+8+11+14}\\\\ =\\underline{3.44}\\end{array}\\)\n中位數\\(\\begin{array}{l}=\\frac{3+4}{2}\\\\ =\\underline{3.5}\\end{array}\\)\n眾數\\(=\\underline{2}\\)\n(b) 新中位數 = 4\n中位數增加的值\\(\\begin{array}{l}=4-3.5\\\\ =\\underline{0.5}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 8,
+   "source_exam": "香港中學文憑 2020 卷一 第9題",
+   "exam_year": 2020,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "下表所示為某組工人的年資的分佈。\n工人的年資 | 1 | 2 | 3 | 4\n工人數目 | 31 | 19 | 28 | 22",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "寫出上述分佈的平均數、中位數和眾數。"
+    },
+    {
+     "label": "(b)",
+     "text": "現有其中一名工人離開該組。該名工人的年資為 3。求該名工人的離開而引致該分佈的中位數的改變。"
+    }
+   ],
+   "reference_answer": "(a) 平均數 2.41，中位數 2.5，眾數 1 (b) 中位數減少 0.5",
+   "solution": "(a) 平均數\\(\\begin{array}{l}=\\frac{1\\times 31+2\\times 19+3\\times 28+4\\times 22}{31+19+28+22}\\\\ =\\underline{2.41}\\end{array}\\)\n中位數\\(\\begin{array}{l}=\\frac{2+3}{2}\\\\ =\\underline{2.5}\\end{array}\\)\n眾數\\(=\\underline{1}\\)\n(b) 新中位數 = 2\n中位數減少的值\\(\\begin{array}{l}=2.5-2\\\\ =\\underline{0.5}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 9,
+   "source_exam": "香港中學文憑 2024 卷一 第9題",
+   "exam_year": 2024,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "下表所示為某組成年人擁有的流動裝置的數目的分佈。\n流動裝置的數目 | 1 | 2 | 3 | 4 | 5 | 6\n成年人人數 | 9 | 3 | 8 | a | 4 | 1\n若從該組中隨機選出一名成年人，則該成年人擁有最少 4 個流動裝置的概率為 \\(\\frac{3}{7}\\)。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 a。"
+    },
+    {
+     "label": "(b)",
+     "text": "寫出該分佈的平均數、眾數和中位數。"
+    }
+   ],
+   "reference_answer": "(a) a = 10 (b) 平均數 3，眾數 4，中位數 3",
+   "solution": "(a) \\(\\begin{array}{l}\\frac{a+4+1}{9+3+8+a+4+1}=\\frac{3}{7}\\\\ \\frac{a+5}{25+a}=\\frac{3}{7}\\\\ 7a+35=75+3a\\\\ 4a=40\\\\ a=\\underline{10}\\end{array}\\)\n(b) 平均數\\(\\begin{array}{l}=\\frac{1\\times 9+2\\times 3+3\\times 8+4\\times 10+5\\times 4+6\\times 1}{9+3+8+10+4+1}\\\\ =\\underline{3}\\end{array}\\)\n眾數\\(=\\underline{4}\\)\n中位數\\(=\\underline{3}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 10,
+   "source_exam": "香港中學文憑 2024 卷一 第9題",
+   "exam_year": 2024,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "下表所示為某組男士在某年的遠足次數的分佈。\n遠足次數 | 6 | 7 | 8 | 9 | 10 | 11\n男士人數 | 18 | x | 14 | 7 | 3 | 2\n若從該組中隨機選出一名男士，則該男士在該年的遠足次數少於 8 的概率為 \\(\\frac{12}{25}\\)。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 x。"
+    },
+    {
+     "label": "(b)",
+     "text": "寫出該分佈的平均數、眾數和中位數。"
+    }
+   ],
+   "reference_answer": "(a) x = 6 (b) 平均數 7.54，眾數 6，中位數 8",
+   "solution": "(a) \\(\\begin{array}{l}\\frac{18+x}{18+x+14+7+3+2}=\\frac{12}{25}\\\\ \\frac{18+x}{44+x}=\\frac{12}{25}\\\\ 450+25x=528+12x\\\\ 13x=78\\\\ x=\\underline{6}\\end{array}\\)\n(b) 平均數\\(\\begin{array}{l}=\\frac{6\\times 18+7\\times 6+8\\times 14+9\\times 7+10\\times 3+11\\times 2}{18+6+14+7+3+2}\\\\ =\\underline{7.54}\\end{array}\\)\n眾數\\(=\\underline{6}\\)\n中位數\\(=\\underline{8}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 11,
+   "source_exam": "香港中學文憑 2023 卷一 第11題",
+   "exam_year": 2023,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "下表所示為某組學生擁有的膠擦數目的分佈。\n擁有的膠擦數目 | 2 | 3 | 4 | 5\n學生人數 | 10 | 8 | n | 1\n該分佈的平均數為 3。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該分佈的中位數。"
+    },
+    {
+     "label": "(b)",
+     "text": "該組現有兩名學生退出。得知該分佈的平均數保持不變。問該組學生擁有的膠擦數目的最大值與最小值之差有否因該兩名學生退出而改變？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 3 (b) 沒有改變（最大值與最小值之差仍為 3）",
+   "solution": "(a) ∵ 平均數 = 3\n∴ \\(\\begin{array}{l}\\frac{2\\times 10+3\\times 8+4\\times n+5\\times 1}{10+8+n+1}=3\\\\ \\frac{49+4n}{19+n}=3\\\\ 49+4n=57+3n\\\\ n=8\\end{array}\\)\n中位數\\(=\\underline{3}\\)\n(b) 該組學生擁有的膠擦數目的最大值與最小值之差\n= 5 − 2\n= 3\n由於平均數保持不變，因此有兩種情況。\n情況 1：該兩名學生擁有的膠擦數目均為 3。\n該組學生擁有的膠擦數目的最大值與最小值之差\n= 5 − 2\n= 3\n情況 2：該兩名學生擁有的膠擦數目為 2 和 4。\n該組學生擁有的膠擦數目的最大值與最小值之差\n= 5 − 2\n= 3\n∴ 該組學生擁有的膠擦數目的最大值與最小值之差沒有改變。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 12,
+   "source_exam": "香港中學文憑 2023 卷一 第11題",
+   "exam_year": 2023,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "下表所示為某組運動員贏得的獎牌數目的分佈。\n贏得的獎牌數目 | 6 | 7 | 8 | 9\n運動員人數 | 7 | 12 | 5 | n\n該分佈的平均數為 7。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該分佈的中位數。"
+    },
+    {
+     "label": "(b)",
+     "text": "該組現有兩名運動員退出。得知該分佈的平均數保持不變。問該組運動員贏得的獎牌數目的最大值與最小值之差有否因該兩名運動員退出而改變？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 7 (b) 沒有改變（最大值與最小值之差仍為 3）",
+   "solution": "(a) ∵ 平均數 = 7\n∴ \\(\\begin{array}{l}\\frac{6\\times 7+7\\times 12+8\\times 5+9\\times n}{7+12+5+n}=7\\\\ \\frac{166+9n}{24+n}=7\\\\ 166+9n=168+7n\\\\ 2n=2\\\\ n=1\\end{array}\\)\n中位數\\(=\\underline{7}\\)\n(b) 該組運動員贏得的獎牌數目的最大值與最小值之差\n= 9 − 6\n= 3\n由於平均數保持不變，因此有兩種情況。\n情況 1：該兩名運動員贏得的獎牌數目均為 7。\n該組運動員贏得的獎牌數目的最大值與最小值之差\n= 9 − 6\n= 3\n情況 2：該兩名運動員贏得的獎牌數目為 6 和 8。\n該組運動員贏得的獎牌數目的最大值與最小值之差\n= 9 − 6\n= 3\n∴ 該組運動員贏得的獎牌數目的最大值與最小值之差沒有改變。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 13,
+   "source_exam": "香港中學文憑 2022 卷一 第9題",
+   "exam_year": 2022,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "以下頻數分佈表和累積頻數表所示為某公園中樹的高度。\n高度 (m) | 頻數\n2.0 – 2.4 | p\n2.5 – 2.9 | 18\n3.0 – 3.4 | q\n3.5 − 3.9 | 11\n\n高度小於 (m) | 累積頻數\n2.45 | 7\n2.95 | r\n3.45 | s\n3.95 | 50",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "寫出 r 的值。"
+    },
+    {
+     "label": "(b)",
+     "text": "求該分佈的平均數。"
+    },
+    {
+     "label": "(c)",
+     "text": "求從該公園中隨機選出的一顆樹的高度小於 2.95 m 的概率。"
+    }
+   ],
+   "reference_answer": "(a) r = 25 (b) 2.99 m (c) \\(\\frac{1}{2}\\)",
+   "solution": "(a) \\(\\begin{array}{l}r=7+18\\\\ =\\underline{25}\\end{array}\\)\n(b) p = 7\n\\(\\begin{array}{l}p+18+q+11=50\\\\ 7+18+q+11=50\\\\ q=14\\end{array}\\)\n平均數\\(\\begin{array}{l}=\\frac{2.2\\times 7+2.7\\times 18+3.2\\times 14+3.7\\times 11}{50}\\text{ m}\\\\ =\\underline{2.99\\text{ m}}\\end{array}\\)\n(c) 所求的概率\\(\\begin{array}{l}=\\frac{25}{50}\\\\ =\\underline{\\frac{1}{2}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 14,
+   "source_exam": "香港中學文憑 2022 卷一 第9題",
+   "exam_year": 2022,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "以下頻數分佈表和累積頻數表所示為某高速公路上的汽車的車速。\n車速 (km/h) | 頻數\n50 − 59 | h\n60 − 69 | 20\n70 − 79 | k\n80 − 89 | 31\n\n車速低於 (km/h) | 累積頻數\n59.5 | 16\n69.5 | m\n79.5 | 69\n89.5 | n",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "寫出 m 的值。"
+    },
+    {
+     "label": "(b)",
+     "text": "求該分佈的平均數。"
+    },
+    {
+     "label": "(c)",
+     "text": "求從該高速公路上隨機選出的一輛汽車的車速低於 69.5 km/h 的概率。"
+    }
+   ],
+   "reference_answer": "(a) m = 36 (b) 72.9 km/h (c) \\(\\frac{9}{25}\\)",
+   "solution": "(a) \\(\\begin{array}{l}m=16+20\\\\ =\\underline{36}\\end{array}\\)\n(b) h = 16\n\\(\\begin{array}{l}h+20+k=69\\\\ 16+20+k=69\\\\ k=33\\end{array}\\)\n\\(\\begin{array}{l}n=69+31\\\\ =100\\end{array}\\)\n平均數\\(\\begin{array}{l}=\\frac{55\\times 16+65\\times 20+75\\times 33+85\\times 31}{100}\\text{ km/h}\\\\ =\\underline{72.9\\text{ km/h}}\\end{array}\\)\n(c) 所求的概率\\(\\begin{array}{l}=\\frac{36}{100}\\\\ =\\underline{\\frac{9}{25}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 15,
+   "source_exam": "香港中學文憑 2018 卷一 第11題",
+   "exam_year": 2018,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "下表所示為某組人擁有的兄弟姐妹數目的分佈。\n兄弟姐妹數目 | 0 | 1 | 2 | 3 | 4\n人數 | k | 3 | 12 | 9 | 8\n已知 k 為一正整數。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "若該分佈的眾數為 2，寫出\n(i) k 的最小可能值；\n(ii) k 的最大可能值。"
+    },
+    {
+     "label": "(b)",
+     "text": "若該分佈的中位數為 2，寫出\n(i) k 的最小可能值；\n(ii) k 的最大可能值。"
+    },
+    {
+     "label": "(c)",
+     "text": "若該分佈的平均數為 2，求 k 的值。"
+    }
+   ],
+   "reference_answer": "(a)(i) 1 (ii) 11 (b)(i) 3 (ii) 25 (c) k = 11",
+   "solution": "(a) (i)k 的最小可能值是 1。\n(ii) k 的最大可能值是 11。\n(b) (i)k 的最小可能值是 3。\n(ii) k 的最大可能值是 25。\n(c) \\(\\begin{array}{l}\\frac{0\\times k+1\\times 3+2\\times 12+3\\times 9+4\\times 8}{k+3+12+9+8}=2\\\\ \\frac{86}{k+32}=2\\\\ 86=2k+64\\\\ 22=2k\\\\ k=\\underline{11}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 16,
+   "source_exam": "香港中學文憑 2021 卷一 第11題",
+   "exam_year": 2021,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "下表所示為某組學生擁有的鉛筆數目的分佈。\n鉛筆數目 | 1 | 2 | 3 | 4 | 5 | 6 | 7\n學生人數 | 4 | 7 | 9 | 7 | 13 | 8 | 2",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該分佈的平均數。"
+    },
+    {
+     "label": "(b)",
+     "text": "問該分佈的中位數與眾數是否相等？試解釋你的答案。"
+    },
+    {
+     "label": "(c)",
+     "text": "若多 n 名學生加入該組且其中每人均擁有 2 枝鉛筆，寫出\n(i) n 的值使該分佈的平均數減少 1；\n(ii) n 的最小值使該分佈的中位數減少 2；\n(iii) n 的最大值使該分佈的眾數保持不變。"
+    }
+   ],
+   "reference_answer": "(a) 4 (b) 不相等（中位數 4，眾數 5） (c)(i) 50 (ii) 29 (iii) 5",
+   "solution": "(a) 平均數\\(\\begin{array}{l}=\\frac{1\\times 4+2\\times 7+3\\times 9+4\\times 7+5\\times 13+6\\times 8+7\\times 2}{4+7+9+7+13+8+2}\\\\ =\\underline{4}\\end{array}\\)\n(b) 學生總人數\\(\\begin{array}{l}=4+7+9+7+13+8+2\\\\ =50\\end{array}\\)\n中位數\\(\\begin{array}{l}=\\frac{4+4}{2}\\\\ =4\\end{array}\\)\n眾數 = 5\n∴ 該分佈的中位數與眾數並不相等。\n(c) (i)\\(\\begin{array}{l}4\\times 50+2\\times n=(4-1)\\times (50+n)\\\\ 200+2n=150+3n\\\\ n=\\underline{50}\\end{array}\\)\n(ii) \\(\\begin{array}{l}4+7+n>9+7+13+8+2\\\\ 11+n>39\\\\ n>28\\end{array}\\)\nn 的最小值\\(=\\underline{29}\\)\n(iii) \\(\\begin{array}{l}7+n<13\\\\ n<6\\end{array}\\)\nn 的最大值\\(=\\underline{5}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 17,
+   "source_exam": "香港中學文憑 樣本試卷 卷一 第9題",
+   "exam_year": null,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j16_q17.png",
+   "kind": "open",
+   "stem": "以下圓形圖所示為某年某產品的市場佔有率的分佈。在該年，品牌 D 的市場佔有率較品牌 C 高 25%。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 x。"
+    },
+    {
+     "label": "(b)",
+     "text": "品牌 B 的市場佔有率是否較品牌 A 高？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) x = 48 (b) 否（代表品牌 B 的圓心角為 68°，較品牌 A 的小）",
+   "solution": "(a) \\(\\begin{array}{l}x(1+25\\%)=60\\\\ x=\\frac{60}{1+25\\%}\\\\ =\\underline{48}\\end{array}\\)\n(b) 設代表品牌 B 的扇形的圓心角為 y。\n\\(\\begin{array}{l}y=360^{\\circ}-74^{\\circ}-110^{\\circ}-60^{\\circ}-48^{\\circ}\\\\ =68^{\\circ}\\end{array}\\)\n由於代表品牌 A 的扇形的圓心角較品牌 B 的大，品牌 B 的市場佔有率並不是較品牌 A 高。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 18,
+   "source_exam": "香港中學文憑 2019 卷一 第8題",
+   "exam_year": 2019,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j16_q18.png",
+   "kind": "open",
+   "stem": "以下圓形圖所示為 180 名男孩擁有的玩具車數目的分佈。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "寫出該分佈的眾數。"
+    },
+    {
+     "label": "(b)",
+     "text": "求該分佈的平均數。"
+    },
+    {
+     "label": "(c)",
+     "text": "若從該組中隨機選出一名男孩，求所選出的男孩擁有少於 7 架玩具車的概率。"
+    }
+   ],
+   "reference_answer": "(a) 4 (b) 5 (c) \\(\\frac{13}{20}\\)",
+   "solution": "(a) 注意 360° − 90° − 36° − 126° = 108°。眾數是 4。\n(b) 該分佈的平均數\\(\\begin{array}{l}=\\frac{3\\times 108+4\\times 126+7\\times 36+8\\times 90}{360}\\\\ =\\underline{5}\\end{array}\\)\n(c) 所求的概率\\(\\begin{array}{l}=\\frac{108+126}{360}\\\\ =\\underline{\\frac{13}{20}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 19,
+   "source_exam": "香港中學文憑 2017 卷一 第7題",
+   "exam_year": 2017,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j16_q19.png",
+   "kind": "open",
+   "stem": "以下圓形圖所示為某校的學生最喜愛的運動的分佈。\n若從該校隨機選出一名學生，則該名學生最喜愛的運動是網球的概率為 \\(\\frac{1}{6}\\)。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 x。"
+    },
+    {
+     "label": "(b)",
+     "text": "該校有 132 名學生最喜愛足球。求該校的學生人數。"
+    }
+   ],
+   "reference_answer": "(a) x = 60° (b) 720",
+   "solution": "(a) \\(\\begin{array}{l}\\frac{x}{360^{\\circ}}=\\frac{1}{6}\\\\ 6x=360^{\\circ}\\\\ x=\\underline{60^{\\circ}}\\end{array}\\)\n(b) 設該校的學生人數為 n。\n\\(\\begin{array}{l}\\frac{132}{n}=\\frac{360^{\\circ}-90^{\\circ}-60^{\\circ}-144^{\\circ}}{360^{\\circ}}\\\\ \\frac{132}{n}=\\frac{66^{\\circ}}{360^{\\circ}}\\\\ n=720\\end{array}\\)\n∴ 該校的學生人數是 720。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 20,
+   "source_exam": "香港中學文憑 2024 卷一 第11 (a) 題",
+   "exam_year": 2024,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "以下幹葉圖所示為某組運動員一週的訓練時數的分佈。\n某組運動員一週的訓練時數的分佈\n幹 (十位) | 葉 (個位)\n1 | 1  1  3  3  6  7  9\n2 | 0  3  4  4  5  5  x  x\n3 | 1  y  y  y  9\n該分佈的平均數為 23。求 x 和 y。",
+   "parts": [],
+   "reference_answer": "x = 5, y = 3 或 x = 8, y = 1",
+   "solution": "∵ 平均數 = 23\n∴ \\(\\begin{array}{l}\\frac{\\begin{array}{l}11+11+13+13+16+17+19+20+23+24+24+25+25\\\\ +(20+x)+(20+x)+31+(30+y)+(30+y)+(30+y)+39\\end{array}}{20}=23\\\\ 441+2x+3y=460\\\\ 2x+3y=19\\end{array}\\)\n∵ 5 ≤ x ≤ 9 及 1 ≤ y ≤ 9，其中 x 和 y 都是正整數。\n∴ x 和 y 的可能值是：\nx = 5, y = 3 及 x = 8, y = 1。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 21,
+   "source_exam": "香港中學文憑 2024 卷一 第11 (a) 題",
+   "exam_year": 2024,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "以下幹葉圖所示為某班學生在一次中文科考試中所得的分數的分佈。\n某班學生在一次中文科考試中所得的分數\n幹 (十位) | 葉 (個位)\n5 | 1  4  5  6  9\n6 | 0  p  p  8  8  9  9\n7 | 0  0  1  2  3  q  q  q  q\n8 | 0  1  2\n該分佈的平均數為 68。求 p 和 q。",
+   "parts": [],
+   "reference_answer": "p = 2, q = 5 或 p = 4, q = 4 或 p = 6, q = 3",
+   "solution": "∵ 平均數 = 68\n∴ \\(\\begin{array}{l}\\frac{\\begin{array}{l}51+54+55+56+59+60+(60+p)+(60+p)+68+68+69+69+70\\\\ +70+71+72+73+(70+q)+(70+q)+(70+q)+(70+q)+80+81+82\\end{array}}{24}=68\\\\ 1608+2p+4q=1632\\\\ 2(p+2q)=24\\\\ p+2q=12\\end{array}\\)\n∵ 0 ≤ p ≤ 8 及 3 ≤ q ≤ 9，其中 p 和 q 都是正整數。\n∴ p 和 q 的可能值是：\np = 2, q = 5 及 p = 4, q = 4 及 p = 6, q = 3。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 22,
+   "source_exam": "香港中學文憑 2023 卷一 第9題",
+   "exam_year": 2023,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "以下幹葉圖所示為某組小孩擁有的 \\$1 硬幣數目的分佈。\n某組小孩擁有的 \\$1 硬幣數目\n幹 (十位) | 葉 (個位)\n1 | x  3  3  7  7  8  9  9\n2 | 2  3  4  4  6\n3 | 0  1  4  4  4  5  5\n該組小孩擁有的 \\$1 硬幣數目的最大值與最小值之差為 23。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該分佈的平均數和眾數。"
+    },
+    {
+     "label": "(b)",
+     "text": "若從該組中隨機選出一名小孩，求所選出的小孩擁有的 \\$1 硬幣數目小於該分佈的眾數的概率。"
+    }
+   ],
+   "reference_answer": "(a) 平均數 24，眾數 34 (b) \\(\\frac{3}{4}\\)",
+   "solution": "(a) \\(\\begin{array}{l}35-(10+x)=23\\\\ 25-x=23\\\\ x=2\\end{array}\\)\n平均數\n\\(\\begin{array}{l}=\\frac{12+13\\times 2+17\\times 2+18+19\\times 2+22+23+24\\times 2+26+30+31+34\\times 3+35\\times 2}{20}\\\\ =\\underline{24}\\end{array}\\)\n眾數\\(=\\underline{34}\\)\n(b) 所求的概率\\(\\begin{array}{l}=\\frac{15}{20}\\\\ =\\underline{\\frac{3}{4}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 23,
+   "source_exam": "香港中學文憑 2023 卷一 第9題",
+   "exam_year": 2023,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "以下幹葉圖所示為某組成年人的體重的分佈。\n某組成年人的體重\n幹 (10 kg) | 葉 (1 kg)\n5 | 0  1  5  5  5  6  9  9\n6 | 0  0  3  4  7  7  7  7  8\n7 | 6  6  6  8  k\n最高與最低的體重之差為 29 kg。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該分佈的平均數和眾數。"
+    },
+    {
+     "label": "(b)",
+     "text": "若從該組中隨機選出一名成年人，求所選出的成年人的體重不超過該分佈的眾數的概率。"
+    }
+   ],
+   "reference_answer": "(a) 平均數 64 kg，眾數 67 kg (b) \\(\\frac{8}{11}\\)",
+   "solution": "(a) \\(\\begin{array}{l}(70+k)-50=29\\\\ 20+k=29\\\\ k=9\\end{array}\\)\n平均數\n\\(\\begin{array}{l}=\\frac{50+51+55\\times 3+56+59\\times 2+60\\times 2+63+64+67\\times 4+68+76\\times 3+78+79}{22}\\text{ kg}\\\\ =\\underline{64\\text{ kg}}\\end{array}\\)\n眾數\\(=\\underline{67\\text{ kg}}\\)\n(b) 所求的概率\\(\\begin{array}{l}=\\frac{16}{22}\\\\ =\\underline{\\frac{8}{11}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 24,
+   "source_exam": "香港中學文憑 2017 卷一 第11題",
+   "exam_year": 2017,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "以下幹葉圖所示為某組小孩的儲蓄箱內的儲蓄 (單位為元) 的分佈。\n某組小孩的儲蓄箱內的儲蓄\n幹 (十位) | 葉 (個位)\n2 | 1  3  3  6  7  8  9\n3 | 0  1  3  4  5  a\n4 | 3  b\n已知上述分佈的平均數為 \\$31，而最高與最低的儲蓄金額之差為 \\$23。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求上述分佈的中位數。"
+    },
+    {
+     "label": "(b)",
+     "text": "求 a 和 b。"
+    },
+    {
+     "label": "(c)",
+     "text": "若從該組中隨機選出一名小孩，求所選出的小孩的儲蓄箱內的儲蓄超過 \\$35 的概率。"
+    }
+   ],
+   "reference_answer": "(a) \\$30 (b) a = 8, b = 4 (c) \\(\\frac{1}{5}\\)",
+   "solution": "(a) 中位數\\(=\\underline{\\$30}\\)\n(b) ∵最高與最低的儲蓄金額之差為 \\$23。\n∴ \\(\\begin{array}{l}(40+b)-21=23\\\\ b=\\underline{4}\\end{array}\\)\n∵ 平均數 = \\$31\n∴ \\(\\begin{array}{l}\\frac{21+23\\times 2+26+27+28+29+30+31+33+34+35+30+a+43+40+b}{15}=31\\\\ 453+a+b=465\\\\ a+b=12\\\\ a+4=12\\\\ a=\\underline{8}\\end{array}\\)\n(c) 所求的概率\\(\\begin{array}{l}=\\frac{3}{15}\\\\ =\\underline{\\frac{1}{5}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 25,
+   "source_exam": "香港中學文憑 2021 卷一 第9題",
+   "exam_year": 2021,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j16_q25.png",
+   "kind": "open",
+   "stem": "以下棒形圖所示為一組學生在某年內所觀看的電影數目的分佈。\n若從該組隨機選出一名學生，則所選出的學生觀看少於 6 部電影的概率為 0.56。\n求 k。",
+   "parts": [],
+   "reference_answer": "k = 16",
+   "solution": "\\(\\begin{array}{l}\\frac{5+7+k}{5+7+k+3+10+9}=0.56\\\\ \\frac{12+k}{34+k}=0.56\\\\ 12+k=19.04+0.56k\\\\ 0.44k=7.04\\\\ k=\\underline{16}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 26,
+   "source_exam": "香港中學文憑 2021 卷一 第9題",
+   "exam_year": 2021,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j16_q26.png",
+   "kind": "open",
+   "stem": "以下棒形圖所示為一組成人在某月內收到的來電數目的分佈。\n若從該組隨機選出一名成人，則所選出的成人收到多於 13 次來電的概率為 \\(\\frac{6}{13}\\)。\n求 k。",
+   "parts": [],
+   "reference_answer": "k = 18",
+   "solution": "\\(\\begin{array}{l}\\frac{k+4+8}{15+11+9+k+4+8}=\\frac{6}{13}\\\\ \\frac{k+12}{k+47}=\\frac{6}{13}\\\\ 13k+156=6k+282\\\\ 7k=126\\\\ k=\\underline{18}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 27,
+   "source_exam": "香港中學文憑 2016 卷一 第12題",
+   "exam_year": 2016,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j16_q27.png",
+   "kind": "open",
+   "stem": "以下棒形圖所示為某組成人的年齡的分佈，其中 h > 12 及 5 < k < 10。該組成人的年齡的中位數為 31.5。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 h 和 k。"
+    },
+    {
+     "label": "(b)",
+     "text": "現再有四名成人加入該組。得知該四名成人的年齡全不相同，且該組中最年長與最年輕的成人的年齡之差保持不變。求\n(i) 該組成人的年齡的最小可取中位數；\n(ii) 該組成人的年齡的最大可取平均數。"
+    }
+   ],
+   "reference_answer": "(a) h = 13, k = 8 或 h = 14, k = 9 (b)(i) 31.5 (ii) 31.82",
+   "solution": "(a) \\(\\begin{array}{l}h+10=k+5+10\\\\ h=k+5\\end{array}\\)\n注意 h > 12 及 5 < k < 10。\n∴ 我們可得 \\(\\left\\{ \\begin{array}{c}h=13\\\\ k=8\\end{array} \\right.\\) 或 \\(\\left\\{ \\begin{array}{c}h=14\\\\ k=9\\end{array} \\right.\\)。\n(b) (i) 當這四名成人的年齡為 30、31、32 和 33 時，中位數為最小。\n該組成人的年齡的最小可取中位數是 31.5。\n(ii) 當這四名成人的年齡為 31、32、33 和 34 時，平均數為最大。\n根據 (a)，共有兩種情況。\n情況 1：h = 13 及 k = 8\n該組成人的年齡的平均數\n\\(\\begin{array}{l}=\\frac{30\\times 13+31\\times 11+32\\times 9+33\\times 6+34\\times 11}{13+11+9+6+11}\\\\ =31.82\\end{array}\\)\n情況 2：h = 14 及 k = 9\n該組成人的年齡的平均數\n\\(\\begin{array}{l}=\\frac{30\\times 14+31\\times 11+32\\times 10+33\\times 6+34\\times 11}{14+11+10+6+11}\\\\ \\approx 31.788461 54\\end{array}\\)\n∴ 該組成人的年齡的最大可取平均數是 31.82。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "very_demanding",
+   "needs_review": []
+  },
+  {
+   "num": 28,
+   "source_exam": "香港中學文憑 2015 卷一 第12題",
+   "exam_year": 2015,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "以下幹葉圖所示為某籃球學會的學生的身高 (單位為 cm) 的分佈。\n某籃球學會的學生的身高\n幹 (十位) | 葉 (個位)\n15 | 7  9  9\n16 | 0  4  5  5  6\n17 | 0  1  1  3  4  7  8  8\n18 | 1  2  4  6",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求上述分佈的平均數和中位數。"
+    },
+    {
+     "label": "(b)",
+     "text": "現再有兩名學生加入該學會。得知身高的平均數增加 1 cm，而該學會中最高與最矮的學生的身高之差亦增加 1 cm。求這兩名學生的身高。"
+    }
+   ],
+   "reference_answer": "(a) 平均數 171 cm，中位數 171 cm (b) 177 cm 和 187 cm",
+   "solution": "(a) 平均數\n\\(\\begin{array}{l}=\\frac{\\begin{array}{l}157+159\\times 2+160+164+165\\times 2+166+170+171\\times 2+173+174+177+178\\times 2+\\\\ 181+182+184+186\\end{array}}{20}\\text{ cm}\\\\ =\\underline{171\\text{ cm}}\\end{array}\\)\n中位數\\(=\\underline{171\\text{ cm}}\\)\n(b) 設這兩名學生的身高分別為 a cm 和 b cm，其中 \\(a\\le b\\)。\n注意 \\(\\frac{171\\times 20+a+b}{22}=171+1\\)。\n∴ 我們可得 \\(a+b=364\\)。\n由於最高與最矮的學生的身高之差增加 1 cm，因此共有兩種情況。\n情況 1：a = 156 及 \\(157\\le b\\le 186\\)\n由於 a + b = 364，我們可得 b = 208。\n這是不可能的。\n情況 2：b = 187 及 \\(157\\le a\\le 187\\)\n由於 a + b = 364，我們可得 a = 177。\n因此，這兩名學生的身高為 177 cm 和 187 cm。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "very_demanding",
+   "needs_review": []
+  },
+  {
+   "num": 29,
+   "source_exam": "香港中學文憑 2014 卷二 第29題",
+   "exam_year": 2014,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j16_q29.png",
+   "kind": "mcq",
+   "stem": "右方圓形圖所示為某段期間內樂民在不同活動中所花的時間。樂民在該段期間內花了 90 小時玩樂。\n求樂民在該段期間的睡眠時間。",
+   "options": {
+    "A": "105 小時",
+    "B": "180 小時",
+    "C": "210 小時",
+    "D": "270 小時"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 30,
+   "source_exam": "香港中學文憑 2013 卷二 第30題",
+   "exam_year": 2013,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j16_q30.png",
+   "kind": "mcq",
+   "stem": "以下圓形圖所示為學校 A 和學校 B 的學生最喜愛的飲品的分佈。\n下列何者必為正確？",
+   "options": {
+    "A": "學校 A 最喜愛可樂的學生人數與學校 B 的相同。",
+    "B": "學校 A 最喜愛茶和最喜愛其他飲品的學生總人數多於該校最喜愛牛奶和最喜愛咖啡的學生總人數。",
+    "C": "θ = 81°",
+    "D": "x = 20"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 31,
+   "source_exam": "香港中學會考 2007 卷二 第36題",
+   "exam_year": 2007,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j16_q31.png",
+   "kind": "mcq",
+   "stem": "以下幹葉圖所示為某些學生的考試分數的分佈。\n某些學生的考試分數\n幹 (十位) | 葉 (個位)\n3 | 7\n4 | 0  3\n5 | 1  2  2  7\n6 | 1  3  5  7  8  8\n7 | 2  4  4  4  5  6  9  9\n8 | 0  0  2  4  7\n9 | 3\n下列哪個頻數曲線圖可表示他們的分數的分佈？",
+   "options": {
+    "A": "[[IMG:j16q_01.png]]",
+    "B": "[[IMG:j16q_02.png]]",
+    "C": "[[IMG:j16q_03.png]]",
+    "D": "[[IMG:j16q_04.png]]"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 32,
+   "source_exam": "香港中學文憑 2023 卷二 第30題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某百貨公司有 8 張單人床和 12 張雙人床。該些單人床的平均售價為 \\$1950，而該些雙人床的平均售價為 \\$4020。求該百貨公司這些床的平均售價。",
+   "options": {
+    "A": "\\$2571",
+    "B": "\\$2778",
+    "C": "\\$2985",
+    "D": "\\$3192"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 33,
+   "source_exam": "香港中學文憑 2023 卷二 第30題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某航空公司有 18 架貨機和 30 架客機。該些貨機的平均重量為 96 672 kg，而該些客機的平均重量為 65 376 kg。求該航空公司這些飛機的平均重量。",
+   "options": {
+    "A": "73 200 kg",
+    "B": "77 112 kg",
+    "C": "81 024 kg",
+    "D": "84 936 kg"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 34,
+   "source_exam": "香港中學文憑 2021 卷二 第30題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某 80 人的平均年齡為 43。若這 80 人中其中 32 人的平均年齡為 28，則餘下 48 人的平均年齡是",
+   "options": {
+    "A": "50。",
+    "B": "53。",
+    "C": "58。",
+    "D": "63。"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 35,
+   "source_exam": "香港中學文憑 2021 卷二 第30題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某 10 個練習的題數的平均數為 63。若這 10 個練習其中 3 個的題數的平均數為 126，則餘下 7 個練習的題數的平均數為",
+   "options": {
+    "A": "16。",
+    "B": "24。",
+    "C": "36。",
+    "D": "52。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 36,
+   "source_exam": "香港中學文憑 2022 卷二 第29題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "30 名男服務員和 50 名女服務員的平均身高為 167 cm。若男服務員的平均身高為 172 cm，則女服務員的平均身高為",
+   "options": {
+    "A": "162 cm。",
+    "B": "164 cm。",
+    "C": "165 cm。",
+    "D": "170 cm。"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 37,
+   "source_exam": "香港中學文憑 2022 卷二 第29題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "24 隻蝴蝶和 16 隻蜜蜂的平均長度為 52 mm。若蜜蜂的平均長度為 25 mm，則蝴蝶的平均長度為",
+   "options": {
+    "A": "60 mm。",
+    "B": "70 mm。",
+    "C": "75 mm。",
+    "D": "80 mm。"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 38,
+   "source_exam": "香港中學文憑 2016 卷二 第30題",
+   "exam_year": 2016,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "考慮以下數據：\n34 55 64 72 72 81 84 x y z\n若以上數據的平均數和眾數分別為 66 和 64，則以上數據的中位數為",
+   "options": {
+    "A": "64。",
+    "B": "67。",
+    "C": "70。",
+    "D": "72。"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 39,
+   "source_exam": "香港中學文憑 2024 卷二 第30題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "考慮以下正整數：\n7 9 9 9 11 13 15 18 a b\n設 x 和 y 分別為以上正整數的眾數和中位數。若以上正整數的平均數為 10，則下列何者必為正確？\nI. a < 9\nII. x = 9\nIII. y = 9",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 40,
+   "source_exam": "香港中學文憑 2024 卷二 第30題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "考慮以下正整數：\n10 11 13 17 19 20 20 24 c d\n設 h 和 k 分別為以上正整數的眾數和中位數。若以上正整數的平均數為 17，則下列何者必為正確？\nI. h ≤ 20\nII. k = 18\nIII. c + d = 36",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 41,
+   "source_exam": "香港中學文憑 2020 卷二 第30題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "考慮以下整數：\n2 4 5 5 5 13 13 x y\n設 a、b 和 c 分別為以上整數的平均數、中位數和眾數。若最大與最小的整數之差為 11，下列何者必為正確？\nI. a = 5\nII. b = 5\nIII. c = 5",
+   "options": {
+    "A": "只有 I",
+    "B": "只有 II",
+    "C": "只有 I 及 III",
+    "D": "只有 II 及 III"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 42,
+   "source_exam": "香港中學文憑 2020 卷二 第30題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "考慮以下整數：\nh 6 11 12 12 12 12 14 19 k\n設 p、q 和 r 分別為以上整數的平均數、中位數和眾數。若最大與最小的整數之差為 13，下列何者必為正確？\nI. p = 12\nII. q = 12\nIII. r = 12",
+   "options": {
+    "A": "只有 I",
+    "B": "只有 II",
+    "C": "只有 I 及 III",
+    "D": "只有 II 及 III"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 43,
+   "source_exam": "香港中學文憑 2017 卷二 第30題",
+   "exam_year": 2017,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "考慮以下正整數：\n1 3 4 5 7 9 11 a b\n設 x 和 y 分別為以上正整數的眾數和中位數。若以上正整數的平均數為 5，下列何者必為正確？\nI. x = 1\nII. y = 4\nIII. 最大與最小的正整數之差為 10。",
+   "options": {
+    "A": "只有 I",
+    "B": "只有 II",
+    "C": "只有 I 及 III",
+    "D": "只有 II 及 III"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 44,
+   "source_exam": "香港中學文憑 2015 卷二 第30題",
+   "exam_year": 2015,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "考慮以下整數：\n1 1 3 5 7 7 7 9 9 9 9 9 12 13 x\n設 a、b 和 c 分別為以上整數的平均數、中位數和眾數。若 \\(7\\le x\\le 9\\)，下列何者必為正確？\nI. a < b\nII. a < c\nIII. b < c",
+   "options": {
+    "A": "只有 I",
+    "B": "只有 II",
+    "C": "只有 I 及 III",
+    "D": "只有 II 及 III"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 45,
+   "source_exam": "香港中學文憑 2025 卷二 第30題",
+   "exam_year": 2025,
+   "paper": "二",
+   "is_new": true,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "考慮以下數據：\na b −6 −5 2 2 2 5\n把以上數據的眾數和中位數分別記為 x 和 y。若以上數據的平均數和最大與最小的數據之差分別為 0 和 12，則下列何者正確？\nI. x = 2\nII. y = 2\nIII. a + b = 0",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 46,
+   "source_exam": "香港中學文憑 2025 卷二 第30題",
+   "exam_year": 2025,
+   "paper": "二",
+   "is_new": true,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "考慮以下數據：\np q −8 −7 −3 −3 −1 4 8 10\n把以上數據的眾數和中位數分別記為 m 和 n。若以上數據的平均數和最大與最小的數據之差分別為 0 和 30，則下列何者正確？\nI. m = −3\nII. n = −3\nIII. p + q = 0",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 47,
+   "source_exam": "香港中學文憑 2020 卷二 第28題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "從四張分別記有數字 2、4、6 和 8 的紙卡中，隨機同時抽出兩個數字。求抽出的數字之積小於 24 的概率。",
+   "options": {
+    "A": "\\(\\frac{1}{2}\\)",
+    "B": "\\(\\frac{1}{3}\\)",
+    "C": "\\(\\frac{2}{3}\\)",
+    "D": "\\(\\frac{1}{6}\\)"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 48,
+   "source_exam": "香港中學文憑 2020 卷二 第28題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "從五張分別記有數字 1、4、7、10 和 13 的紙卡中，隨機同時抽出兩個數字。求抽出的數字之差大於 5 的概率。",
+   "options": {
+    "A": "\\(\\frac{1}{2}\\)",
+    "B": "\\(\\frac{2}{5}\\)",
+    "C": "\\(\\frac{3}{5}\\)",
+    "D": "\\(\\frac{7}{10}\\)"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 49,
+   "source_exam": "香港中學文憑 2024 卷二 第28題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "從七張分別記有數字 3、4、5、6、7、8 和 9 的紙卡中，隨機同時抽出兩個數字。求抽出的數字之積大於 24 的概率。",
+   "options": {
+    "A": "\\(\\frac{1}{3}\\)",
+    "B": "\\(\\frac{2}{3}\\)",
+    "C": "\\(\\frac{5}{21}\\)",
+    "D": "\\(\\frac{16}{21}\\)"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 50,
+   "source_exam": "香港中學文憑 2024 卷二 第28題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "從八張分別記有數字 2、3、5、6、7、9、10 和 15 的紙卡中，隨機同時抽出兩個數字。求抽出的數字之積不超過 30 的概率。",
+   "options": {
+    "A": "\\(\\frac{5}{14}\\)",
+    "B": "\\(\\frac{9}{14}\\)",
+    "C": "\\(\\frac{13}{28}\\)",
+    "D": "\\(\\frac{15}{28}\\)"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 51,
+   "source_exam": "香港中學文憑 2019 卷二 第28題",
+   "exam_year": 2019,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "從九張分別記有數字 11、12、13、15、16、17、18、19 和 21 的紙卡中，隨機同時抽出兩個數字。求抽出的兩個數字為連續整數的概率。",
+   "options": {
+    "A": "\\(\\frac{1}{2}\\)",
+    "B": "\\(\\frac{1}{4}\\)",
+    "C": "\\(\\frac{1}{6}\\)",
+    "D": "\\(\\frac{2}{9}\\)"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 52,
+   "source_exam": "香港中學文憑 2018 卷二 第28題",
+   "exam_year": 2018,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "從七張分別記有數字 3、3、5、6、6、8 和 8 的紙卡中，隨機同時抽出兩個數字。求抽出的數字之和為 11 的概率。",
+   "options": {
+    "A": "\\(\\frac{1}{7}\\)",
+    "B": "\\(\\frac{2}{7}\\)",
+    "C": "\\(\\frac{6}{49}\\)",
+    "D": "\\(\\frac{12}{49}\\)"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 53,
+   "source_exam": "香港中學文憑 2023 卷二 第28題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "一袋子內有四個分別記有數字 2、3、4 和 6 的球，而另一袋子內有五個分別記有數字 8、10、12、15 和 18 的球。若從每一袋子中各隨機抽出一個數字，求抽出的兩個數字之積可被 6 整除的概率。",
+   "options": {
+    "A": "\\(\\frac{1}{4}\\)",
+    "B": "\\(\\frac{3}{4}\\)",
+    "C": "\\(\\frac{3}{5}\\)",
+    "D": "\\(\\frac{9}{20}\\)"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 54,
+   "source_exam": "香港中學文憑 2023 卷二 第28題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "一抽屜內有四個分別記有數字 11、12、13 和 14 的紙卡，而另一抽屜內有五個分別記有數字 21、22、23、24 和 25 的紙卡。若從每一抽屜中各隨機抽出一個數字，求抽出的兩個數字之積可被 8 整除的概率。",
+   "options": {
+    "A": "\\(\\frac{1}{4}\\)",
+    "B": "\\(\\frac{1}{5}\\)",
+    "C": "\\(\\frac{1}{10}\\)",
+    "D": "\\(\\frac{3}{20}\\)"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 55,
+   "source_exam": "香港中學文憑 2022 卷二 第28題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "5■6 為三位數，其中 ■ 為 0 至 9 (包括 0 及 9) 內的整數。求該三位數可被 7 整除的概率。",
+   "options": {
+    "A": "\\(\\frac{1}{5}\\)",
+    "B": "\\(\\frac{1}{7}\\)",
+    "C": "\\(\\frac{1}{9}\\)",
+    "D": "\\(\\frac{1}{10}\\)"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 56,
+   "source_exam": "香港中學文憑 2022 卷二 第28題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "6◆2 為三位數，其中 ◆ 為 0 至 9 (包括 0 及 9) 內的整數。求該三位數可被 7 整除的概率。",
+   "options": {
+    "A": "\\(\\frac{1}{5}\\)",
+    "B": "\\(\\frac{1}{7}\\)",
+    "C": "\\(\\frac{1}{9}\\)",
+    "D": "\\(\\frac{1}{10}\\)"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 57,
+   "source_exam": "香港中學文憑 2012 卷二 第27題",
+   "exam_year": 2012,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "6■☆ 為三位數，其中 ■ 和 ☆ 均為 0 至 9 (包括 0 及 9) 內的整數。求該三位數可被 2 整除的概率。",
+   "options": {
+    "A": "\\(\\frac{1}{2}\\)",
+    "B": "\\(\\frac{17}{33}\\)",
+    "C": "\\(\\frac{49}{100}\\)",
+    "D": "\\(\\frac{51}{100}\\)"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 58,
+   "source_exam": "香港中學文憑 2012 卷二 第27題",
+   "exam_year": 2012,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "4◆● 為三位數，其中 ◆ 和 ● 均為 0 至 9 (包括 0 和 9) 的整數。求該三位數可被 10 整除的概率。",
+   "options": {
+    "A": "\\(\\frac{1}{9}\\)",
+    "B": "\\(\\frac{1}{10}\\)",
+    "C": "\\(\\frac{10}{99}\\)",
+    "D": "\\(\\frac{9}{100}\\)"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 59,
+   "source_exam": "香港中學文憑 2017 卷二 第28題",
+   "exam_year": 2017,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j16_q59.png",
+   "kind": "mcq",
+   "stem": "以下棒形圖所示為一些家庭擁有的電腦數目的分佈。\n若從該些家庭中隨機選出一個，求所選出的家庭擁有多於 3 台電腦的概率。",
+   "options": {
+    "A": "\\(\\frac{1}{3}\\)",
+    "B": "\\(\\frac{1}{4}\\)",
+    "C": "\\(\\frac{2}{5}\\)",
+    "D": "\\(\\frac{3}{5}\\)"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 60,
+   "source_exam": "香港中學文憑 2012 卷二 第28題",
+   "exam_year": 2012,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "以下幹葉圖所示為某動物園的鱷魚的長度 (單位為 m) 的分佈。\n某動物園的鱷魚的長度\n幹 (個位) | 葉 (十分位)\n2 | 0  1  4  6  9\n3 | 1  2\n4 | 2  3  3  5  7  8  9  9\n5 | 0  1  6  6  7\n從該動物園隨機選出一條鱷魚。求所選出的鱷魚不短於 4.9 m 的概率。",
+   "options": {
+    "A": "0.25",
+    "B": "0.35",
+    "C": "0.65",
+    "D": "0.75"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 61,
+   "source_exam": "香港中學文憑 2016 卷二 第29題",
+   "exam_year": 2016,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某袋子內有 2 個紅球、1 個藍球和 5 個綠球。在一幸運抽獎中，從該袋子內隨機抽出一個球，並將根據下表獲得若干個遊戲點數：\n所抽出的球的顔色 | 紅 | 藍 | 綠\n所獲的遊戲點數 | 56 | 144 | 16\n求在該幸運抽獎中所獲得的遊戲點數的期望值。",
+   "options": {
+    "A": "16",
+    "B": "42",
+    "C": "60",
+    "D": "72"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 62,
+   "source_exam": "香港中學文憑 2025 卷二 第28題",
+   "exam_year": 2025,
+   "paper": "二",
+   "is_new": true,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某袋子內有 6 個分別記有數字 3、4、4、5、6 和 6 的球。在一遊戲中，從該袋子內隨機抽出一個數字，並將根據下表獲得若干個點數：\n所抽出的數字 | 3 | 4 | 5 | 6\n所獲得的點數 | 10 | 20 | 30 | 50\n求在該遊戲中所獲得的點數的期望值。",
+   "options": {
+    "A": "3",
+    "B": "5",
+    "C": "27.5",
+    "D": "30"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 63,
+   "source_exam": "香港中學文憑 2025 卷二 第28題",
+   "exam_year": 2025,
+   "paper": "二",
+   "is_new": true,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某盒子內有 7 張分別記有數字 2、4、6、6、8、8 和 8 的紙卡。在一幸運抽獎中，從該盒子內隨機抽出一個數字，並將根據下表獲得一張現金券：\n所抽出的數字 | 2 | 4 | 6 | 8\n現金券的價值 (\\$) | 5 | 10 | 15 | 20\n求在該幸運抽獎中所獲得的現金券價值的期望值。",
+   "options": {
+    "A": "\\$4",
+    "B": "\\$6",
+    "C": "\\$12.5",
+    "D": "\\$15"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 64,
+   "source_exam": "香港中學文憑 2015 卷二 第27題",
+   "exam_year": 2015,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "在某遊戲中投擲兩枚匀稱骰子。若所擲得的兩數之和為 6，將賺得 \\$252；否則，將賺得 \\$36。求在該遊戲中所賺得的金額的期望值。",
+   "options": {
+    "A": "\\$66",
+    "B": "\\$72",
+    "C": "\\$216",
+    "D": "\\$222"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  }
+ ]
+}

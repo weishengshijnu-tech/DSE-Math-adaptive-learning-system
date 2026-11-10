@@ -1,0 +1,1619 @@
+[
+{
+"pair_key": "DSE-2012-P2-Q01",
+"current": "A-04",
+"question": "$\\dfrac{(2x^4)^3}{2x^5}=$",
+"options": {
+"A": "$3x^2$.",
+"B": "$3x^7$.",
+"C": "$4x^7$.",
+"D": "$4x^{59}$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q02",
+"current": "A-01",
+"question": "$(4x+y)^2-(4x-y)^2=$",
+"options": {
+"A": "$0$.",
+"B": "$2y^2$.",
+"C": "$8xy$.",
+"D": "$16xy$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q03",
+"current": "A-01",
+"question": "If $p$ and $q$ are constants such that $x^2+p\\equiv(x+2)(x+q)+10$, then $p=$",
+"options": {
+"A": "$-4$.",
+"B": "$-2$.",
+"C": "$6$.",
+"D": "$10$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q04",
+"current": "A-01",
+"question": "If $k$ is a constant such that $x^3+4x^2+kx-12$ is divisible by $x+3$, then $k=$",
+"options": {
+"A": "$-25$.",
+"B": "$-1$.",
+"C": "$1$.",
+"D": "$17$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q05",
+"current": "A-06",
+"question": "If $m+2n+6=2m-n=7$, then $n=$",
+"options": {
+"A": "$-4$.",
+"B": "$-1$.",
+"C": "$3$.",
+"D": "$11$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q06",
+"current": "A-02",
+"question": "The figure shows the graph of $y=a(x+b)^2$, where $a$ and $b$ are constants. Which of the following is true?\n\n\\includegraphics[width=0.52\\linewidth]{dseu_DSE-2012-P2-Q06_DSE-2012-P2-Q06_q6_fig_en.png}",
+"options": {
+"A": "$a>0$ and $b>0$",
+"B": "$a>0$ and $b<0$",
+"C": "$a<0$ and $b>0$",
+"D": "$a<0$ and $b<0$"
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q07",
+"current": "A-06",
+"question": "The solution of $15+4x<3$ or $9-2x>1$ is",
+"options": {
+"A": "$x<-3$.",
+"B": "$x>-3$.",
+"C": "$x<4$.",
+"D": "$x>4$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q08",
+"current": "A-08",
+"question": "In a company, $37.5\\%$ of the employees are female. If $60\\%$ of the male employees and $80\\%$ of the female employees are married, then the percentage of married employees in the company is",
+"options": {
+"A": "$32.5\\%$.",
+"B": "$45\\%$.",
+"C": "$55\\%$.",
+"D": "$67.5\\%$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q09",
+"current": "A-08",
+"question": "If $x$ and $y$ are non-zero numbers such that $\\dfrac{6x+5y}{3y-2x}=7$, then $x:y=$",
+"options": {
+"A": "$4:5$.",
+"B": "$4:13$.",
+"C": "$5:4$.",
+"D": "$13:4$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q10",
+"current": "A-08",
+"question": "It is given that $y$ partly varies directly as $x^2$ and partly varies inversely as $x$. When $x=1$, $y=-4$ and when $x=2$, $y=5$. When $x=-2$, $y=$",
+"options": {
+"A": "$-11$.",
+"B": "$-5$.",
+"C": "$5$.",
+"D": "$11$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q11",
+"current": "S-02",
+"question": "Mary performs a typing task for $7$ hours. Her average typing speeds for the first $3$ hours and the last $4$ hours are $63$ words per minute and $56$ words per minute respectively. Find her average typing speed for the $7$ hours.",
+"options": {
+"A": "$17$ words per minute",
+"B": "$35$ words per minute",
+"C": "$59$ words per minute",
+"D": "$60$ words per minute"
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q12",
+"current": "A-03",
+"question": "In the figure, the 1st pattern consists of $1$ dot. For any positive integer $n$, the $(n+1)$th pattern is formed by adding $n$ dots to the $n$th pattern. Find the number of dots in the 8th pattern.\n\n\\includegraphics[width=0.85\\linewidth]{dseu_DSE-2012-P2-Q12_DSE-2012-P2-Q12_q12_fig_en.png}",
+"options": {
+"A": "$22$",
+"B": "$29$",
+"C": "$36$",
+"D": "$37$"
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q13",
+"current": "A-05",
+"question": "$0.0322515=$",
+"options": {
+"A": "$0.032$ (correct to $3$ significant figures).",
+"B": "$0.0322$ (correct to $4$ decimal places).",
+"C": "$0.03225$ (correct to $5$ significant figures).",
+"D": "$0.032252$ (correct to $6$ decimal places)."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q14",
+"current": "A-05",
+"question": "The length of a piece of thin string is measured as $25\\text{ m}$ correct to the nearest $\\text{m}$. If the string is cut into $n$ pieces such that the length of each piece is measured as $5\\text{ cm}$ correct to the nearest $\\text{cm}$, find the greatest possible value of $n$.",
+"options": {
+"A": "$445$",
+"B": "$566$",
+"C": "$567$",
+"D": "$650$"
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q15",
+"current": "M-01",
+"question": "In the figure, the area of quadrilateral $ABCD$ is\n\n\\includegraphics[width=0.63\\linewidth]{dseu_DSE-2012-P2-Q15_DSE-2012-P2-Q15_q15_fig_en.png}",
+"options": {
+"A": "$144\\text{ cm}^2$.",
+"B": "$160\\text{ cm}^2$.",
+"C": "$178\\text{ cm}^2$.",
+"D": "$288\\text{ cm}^2$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q16",
+"current": "M-01",
+"question": "In the figure, $OAB$ and $OCD$ are sectors with centre $O$. If $\\overset{\\frown}{AB}=12\\pi\\text{ cm}$, $\\overset{\\frown}{CD}=16\\pi\\text{ cm}$ and $OA=30\\text{ cm}$, then $AC=$\n\n\\includegraphics[width=0.48\\linewidth]{dseu_DSE-2012-P2-Q16_DSE-2012-P2-Q16_q16_fig_en.png}",
+"options": {
+"A": "$5\\text{ cm}$.",
+"B": "$10\\text{ cm}$.",
+"C": "$20\\text{ cm}$.",
+"D": "$40\\text{ cm}$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q17",
+"current": "G-05",
+"question": "In the figure, $ABCD$ is a parallelogram. $E$ and $F$ are points lying on $AB$ and $CD$ respectively. $AD$ produced and $EF$ produced meet at $G$. It is given that $DF:FC=3:4$ and $AD:DG=1:1$. If the area of $\\triangle DFG$ is $3\\text{ cm}^2$, then the area of the parallelogram $ABCD$ is\n\n\\includegraphics[width=0.60\\linewidth]{dseu_DSE-2012-P2-Q17_DSE-2012-P2-Q17_q17_fig_en.png}",
+"options": {
+"A": "$12\\text{ cm}^2$.",
+"B": "$14\\text{ cm}^2$.",
+"C": "$18\\text{ cm}^2$.",
+"D": "$21\\text{ cm}^2$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q18",
+"current": "G-03",
+"question": "In the figure, $D$ is a point lying on $AC$ such that $BD$ is perpendicular to $AC$. If $BC=\\ell$, then $AB=$\n\n\\includegraphics[width=0.71\\linewidth]{dseu_DSE-2012-P2-Q18_DSE-2012-P2-Q18_q18_fig_en.png}",
+"options": {
+"A": "$\\dfrac{\\ell\\sin\\alpha}{\\cos\\beta}$.",
+"B": "$\\dfrac{\\ell\\sin\\beta}{\\cos\\alpha}$.",
+"C": "$\\dfrac{\\ell\\cos\\alpha}{\\sin\\beta}$.",
+"D": "$\\dfrac{\\ell\\cos\\beta}{\\sin\\alpha}$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q19",
+"current": "G-03",
+"question": "$\\dfrac{\\cos60^\\circ}{1-\\cos(90^\\circ-\\theta)}+\\dfrac{\\cos240^\\circ}{1-\\cos(270^\\circ-\\theta)}=$",
+"options": {
+"A": "$\\dfrac{1}{\\cos^2\\theta}$.",
+"B": "$\\dfrac{\\cos\\theta}{\\tan\\theta}$.",
+"C": "$\\dfrac{\\tan\\theta}{\\cos\\theta}$.",
+"D": "$\\dfrac{1}{\\cos\\theta\\tan\\theta}$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q20",
+"current": "G-06",
+"question": "In the figure, $O$ is the centre of the circle $ABCD$. If $\\angle BAO=28^\\circ$, $\\angle BCD=114^\\circ$ and $\\angle CDO=42^\\circ$, then $\\angle ABC=$\n\n\\includegraphics[width=0.50\\linewidth]{dseu_DSE-2012-P2-Q20_DSE-2012-P2-Q20_q20_fig_en.png}",
+"options": {
+"A": "$90^\\circ$.",
+"B": "$96^\\circ$.",
+"C": "$100^\\circ$.",
+"D": "$138^\\circ$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q21",
+"current": "M-01",
+"question": "In the figure, $AB$ is a diameter of the circle $ABCD$. If $AB=12\\text{ cm}$ and $CD=6\\text{ cm}$, then the area of the shaded region is\n\n\\includegraphics[width=0.51\\linewidth]{dseu_DSE-2012-P2-Q21_DSE-2012-P2-Q21_q21_fig_en.png}",
+"options": {
+"A": "$(12\\pi-9)\\text{ cm}^2$.",
+"B": "$(12\\pi+9)\\text{ cm}^2$.",
+"C": "$(12\\pi-9\\sqrt{3})\\text{ cm}^2$.",
+"D": "$(12\\pi+9\\sqrt{3})\\text{ cm}^2$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q22",
+"current": "G-05",
+"question": "Which of the following statements about a regular 12-sided polygon are true?\n\nI. Each exterior angle is $30^\\circ$.\n\nII. Each interior angle is $150^\\circ$.\n\nIII. The number of axes of reflectional symmetry is $6$.",
+"options": {
+"A": "I and II only",
+"B": "I and III only",
+"C": "II and III only",
+"D": "I, II and III"
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q23",
+"current": "G-07",
+"question": "The rectangular coordinates of the point $P$ are $(-3,-3\\sqrt{3})$. If $P$ is rotated anticlockwise about the origin through $90^\\circ$, then the polar coordinates of its image are",
+"options": {
+"A": "$(3,150^\\circ)$.",
+"B": "$(3,330^\\circ)$.",
+"C": "$(6,150^\\circ)$.",
+"D": "$(6,330^\\circ)$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q24",
+"current": "G-07",
+"question": "If $P$ is a moving point in the rectangular coordinate plane such that the distance between $P$ and the point $(20,12)$ is equal to $5$, then the locus of $P$ is a",
+"options": {
+"A": "circle.",
+"B": "square.",
+"C": "parabola.",
+"D": "triangle."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q25",
+"current": "G-01",
+"question": "In the figure, the equations of the straight lines $L_1$ and $L_2$ are $ax+y=b$ and $cx+y=d$ respectively. Which of the following are true?\n\n\\includegraphics[width=0.54\\linewidth]{dseu_DSE-2012-P2-Q25_DSE-2012-P2-Q25_q25_fig_en.png}\n\nI. $a<0$\n\nII. $a<c$\n\nIII. $b>d$\n\nIV. $ad>bc$",
+"options": {
+"A": "I, II and III only",
+"B": "I, II and IV only",
+"C": "I, III and IV only",
+"D": "II, III and IV only"
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q26",
+"current": "G-02",
+"question": "In the figure, the radius of the circle and the coordinates of the centre are $r$ and $(h,k)$ respectively. Which of the following are true?\n\n\\includegraphics[width=0.49\\linewidth]{dseu_DSE-2012-P2-Q26_DSE-2012-P2-Q26_q26_fig_en.png}\n\nI. $h+k>0$\n\nII. $r-h>0$\n\nIII. $r-k>0$",
+"options": {
+"A": "I and II only",
+"B": "I and III only",
+"C": "II and III only",
+"D": "I, II and III"
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q27",
+"current": "P-01",
+"question": "9★◆ is a 3-digit number, where ★ and ◆ are integers from $0$ to $9$ inclusive. Find the probability that the 3-digit number is divisible by $5$.",
+"options": {
+"A": "$\\dfrac{1}{5}$",
+"B": "$\\dfrac{7}{33}$",
+"C": "$\\dfrac{20}{99}$",
+"D": "$\\dfrac{19}{100}$"
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q28",
+"current": "S-01",
+"question": "The stem-and-leaf diagram below shows the distribution of the ages of a group of members in a recreational centre.\n\n\\begin{center}\n\\begin{tabular}{r|llllllll}\n\\textbf{Stem (tens)} & \\multicolumn{8}{l}{\\textbf{Leaf (units)}} \\\\\n\\hline\n$5$ & $0$ & $5$ & $6$ & $6$ & $8$ &  &  &  \\\\\n$6$ & $1$ & $4$ & $5$ & $5$ & $7$ & $8$ & $8$ & $9$ \\\\\n$7$ & $3$ & $4$ & $4$ & $6$ & $7$ & $9$ &  &  \\\\\n$8$ &  &  &  &  &  &  &  &  \\\\\n$9$ & $1$ &  &  &  &  &  &  & \n\\end{tabular}\n\\end{center}\n\nA member is randomly selected from the group. Find the probability that the selected member is not under the age of $74$.",
+"options": {
+"A": "$0.2$",
+"B": "$0.3$",
+"C": "$0.7$",
+"D": "$0.8$"
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q29",
+"current": "S-03",
+"question": "The bar chart below shows the distribution of the numbers of rings owned by the girls in a group. Find the standard deviation of the distribution correct to $2$ decimal places.\n\n\\includegraphics[width=0.71\\linewidth]{dseu_DSE-2012-P2-Q29_DSE-2012-P2-Q29_q29_fig_en.png}",
+"options": {
+"A": "$1.04$",
+"B": "$1.16$",
+"C": "$1.19$",
+"D": "$2.09$"
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q30",
+"current": "S-02",
+"question": "Consider the following data:\n\n\\[\n19 \\qquad 10 \\qquad 12 \\qquad 12 \\qquad 13 \\qquad 13 \\qquad 14 \\qquad 15 \\qquad 16 \\qquad m \\qquad n\n\\]\n\nIf both the mean and the median of the above data are $14$, which of the following are true?\n\nI. $m\\ge14$\n\nII. $n\\le16$\n\nIII. $m+n=30$",
+"options": {
+"A": "I and II only",
+"B": "I and III only",
+"C": "II and III only",
+"D": "I, II and III"
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q31",
+"current": "A-01",
+"question": "The H.C.F. and the L.C.M. of three expressions are $ab^2$ and $4a^4b^5c^6$ respectively. If the first expression and the second expression are $2a^2b^4c$ and $4a^4b^2c^6$ respectively, then the third expression is",
+"options": {
+"A": "$ab^2$.",
+"B": "$ab^5$.",
+"C": "$2ab^2c$.",
+"D": "$2ab^5c$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q32",
+"current": "A-04",
+"question": "The graph in the figure shows the linear relation between $x$ and $\\log_3 y$. If $y=mn^x$, then $n=$\n\n\\includegraphics[width=0.49\\linewidth]{dseu_DSE-2012-P2-Q32_DSE-2012-P2-Q32_q32_fig_en.png}",
+"options": {
+"A": "$\\dfrac{1}{81}$.",
+"B": "$\\dfrac{1}{9}$.",
+"C": "$9$.",
+"D": "$81$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q33",
+"current": "A-05",
+"question": "$\\text{AD}0000002012_{16}=$",
+"options": {
+"A": "$(10)16^{11}+(13)16^{10}+8210$.",
+"B": "$(10)16^{12}+(13)16^{11}+131360$.",
+"C": "$(11)16^{11}+(14)16^{10}+8210$.",
+"D": "$(11)16^{12}+(14)16^{11}+131360$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q34",
+"current": "A-02",
+"question": "Let $f(x)$ be a quadratic function. If the coordinates of the vertex of the graph of $y=f(x)$ are $(3,-4)$, which of the following must be true?",
+"options": {
+"A": "The roots of the equation $f(x)=0$ are integers.",
+"B": "The roots of the equation $f(x)-3=0$ are rational numbers.",
+"C": "The roots of the equation $f(x)+4=0$ are real numbers.",
+"D": "The roots of the equation $f(x)+5=0$ are nonreal numbers."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q35",
+"current": "A-09",
+"question": "$i^3(\\beta i-3)=$",
+"options": {
+"A": "$\\beta+3i$.",
+"B": "$\\beta-3i$.",
+"C": "$-\\beta+3i$.",
+"D": "$-\\beta-3i$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q36",
+"current": "A-07",
+"question": "The figure shows a shaded region (including the boundary). If $(h,k)$ is a point lying in the shaded region, which of the following are true?\n\n\\includegraphics[width=0.61\\linewidth]{dseu_DSE-2012-P2-Q36_DSE-2012-P2-Q36_q36_fig_en.png}\n\nI. $k\\ge3$\n\nII. $h-k\\ge-3$\n\nIII. $2h+k\\le6$",
+"options": {
+"A": "I and II only",
+"B": "I and III only",
+"C": "II and III only",
+"D": "I, II and III"
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q37",
+"current": "A-03",
+"question": "Let $a_n$ be the $n$th term of an arithmetic sequence. If $a_{18}=26$ and $a_{23}=61$, which of the following are true?\n\nI. $a_{14}<0$\n\nII. $a_1-a_2<0$\n\nIII. $a_1+a_2+a_3+\\cdots+a_{27}>0$",
+"options": {
+"A": "I and II only",
+"B": "I and III only",
+"C": "II and III only",
+"D": "I, II and III"
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q38",
+"current": "G-08",
+"question": "Which of the following may represent the graph of $y=f(x)$ and the graph of $y=f(x-2)+1$ on the same rectangular coordinate system?",
+"options": {
+"A": "\\includegraphics[width=0.47\\linewidth]{dseu_DSE-2012-P2-Q38_DSE-2012-P2-Q38_q38_figA_en.png}",
+"B": "\\includegraphics[width=0.47\\linewidth]{dseu_DSE-2012-P2-Q38_DSE-2012-P2-Q38_q38_figB_en.png}",
+"C": "\\includegraphics[width=0.51\\linewidth]{dseu_DSE-2012-P2-Q38_DSE-2012-P2-Q38_q38_figC_en.png}",
+"D": "\\includegraphics[width=0.46\\linewidth]{dseu_DSE-2012-P2-Q38_DSE-2012-P2-Q38_q38_figD_en.png}"
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q39",
+"current": "G-03",
+"question": "The figure shows\n\n\\includegraphics[width=0.64\\linewidth]{dseu_DSE-2012-P2-Q39_DSE-2012-P2-Q39_q39_fig_en.png}",
+"options": {
+"A": "the graph of $y=1+3\\cos\\dfrac{x^\\circ}{2}$.",
+"B": "the graph of $y=1+3\\cos2x^\\circ$.",
+"C": "the graph of $y=4+3\\cos\\dfrac{x^\\circ}{2}$.",
+"D": "the graph of $y=4+3\\cos2x^\\circ$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q40",
+"current": "G-03",
+"question": "The figure shows a regular tetrahedron $ABCD$. Find the angle between the plane $ABC$ and the plane $BCD$ correct to the nearest degree.\n\n\\includegraphics[width=0.56\\linewidth]{dseu_DSE-2012-P2-Q40_DSE-2012-P2-Q40_q40_fig_en.png}",
+"options": {
+"A": "$48^\\circ$",
+"B": "$53^\\circ$",
+"C": "$60^\\circ$",
+"D": "$71^\\circ$"
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q41",
+"current": "G-06",
+"question": "In the figure, $PQ$ is the tangent to the circle $ABC$ at $O$, where $O$ is the centre of the semicircle $PBQ$. It is given that $BCP$ is a straight line. If $\\angle BPQ=12^\\circ$, then $\\angle BAC=$\n\n\\includegraphics[width=0.60\\linewidth]{dseu_DSE-2012-P2-Q41_DSE-2012-P2-Q41_q41_fig_en.png}",
+"options": {
+"A": "$18^\\circ$.",
+"B": "$24^\\circ$.",
+"C": "$36^\\circ$.",
+"D": "$54^\\circ$."
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q42",
+"current": "G-02",
+"question": "Find the range of values of $k$ such that the circle $x^2+y^2+2x-4y-13=0$ and the straight line $x-y+k=0$ intersect at two distinct points.",
+"options": {
+"A": "$-9<k<3$",
+"B": "$-3<k<9$",
+"C": "$k<-9$ or $k>3$",
+"D": "$k<-3$ or $k>9$"
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q43",
+"current": "P-01",
+"question": "A drama club is formed by $12$ boys and $8$ girls. If a team of $5$ students is selected from the club to participate in a competition and the team consists of at least one girl, how many different teams can be formed?",
+"options": {
+"A": "$3960$",
+"B": "$14712$",
+"C": "$15448$",
+"D": "$15504$"
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q44",
+"current": "P-01",
+"question": "A box contains six balls numbered $7$, $8$, $8$, $9$, $9$ and $9$ respectively. John repeats drawing one ball at a time randomly from the box without replacement until the number drawn is $9$. Find the probability that he needs exactly three draws.",
+"options": {
+"A": "$\\dfrac{1}{2}$",
+"B": "$\\dfrac{1}{6}$",
+"C": "$\\dfrac{1}{8}$",
+"D": "$\\dfrac{3}{20}$"
+}
+},
+{
+"pair_key": "DSE-2012-P2-Q45",
+"current": "S-03",
+"question": "Let $m_1$, $r_1$ and $v_1$ be the mean, the range and the variance of a group of numbers $\\{x_1,x_2,x_3,\\ldots,x_{100}\\}$ respectively. If $m_2$, $r_2$ and $v_2$ are the mean, the range and the variance of the group of numbers $\\{x_1,x_2,x_3,\\ldots,x_{100},m_1\\}$ respectively, which of the following must be true?\n\nI. $m_1=m_2$\n\nII. $r_1=r_2$\n\nIII. $v_1=v_2$",
+"options": {
+"A": "I and II only",
+"B": "I and III only",
+"C": "II and III only",
+"D": "I, II and III"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q01",
+"current": "A-04",
+"question": "$(27\\cdot9^{n+1})^3=$",
+"options": {
+"A": "$3^{6n+12}$",
+"B": "$3^{6n+15}$",
+"C": "$3^{9n+12}$",
+"D": "$3^{9n+18}$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q02",
+"current": "A-06",
+"question": "If $\\dfrac{y-1}{c}=\\dfrac{y+1}{d}$, then $y=$",
+"options": {
+"A": "$\\dfrac{c-d}{c+d}$",
+"B": "$\\dfrac{d-c}{c+d}$",
+"C": "$\\dfrac{c+d}{c-d}$",
+"D": "$\\dfrac{c+d}{d-c}$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q03",
+"current": "A-01",
+"question": "$h\\ell-k\\ell+hm-km-hn+kn=$",
+"options": {
+"A": "$(h+k)(\\ell-m+n)$",
+"B": "$(h+k)(\\ell+m-n)$",
+"C": "$(h-k)(\\ell-m+n)$",
+"D": "$(h-k)(\\ell+m-n)$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q04",
+"current": "A-05",
+"question": "$0.0504545=$",
+"options": {
+"A": "$0.051$ (correct to 2 significant figures)",
+"B": "$0.0505$ (correct to 3 decimal places)",
+"C": "$0.05045$ (correct to 4 significant figures)",
+"D": "$0.05046$ (correct to 5 decimal places)"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q05",
+"current": "A-06",
+"question": "The solution of $x-\\dfrac{x-1}{2}>5$ or $1<x-11$ is",
+"options": {
+"A": "$x>9$",
+"B": "$x>10$",
+"C": "$x>11$",
+"D": "$x>12$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q06",
+"current": "A-02",
+"question": "Let $k$ be a constant. Solve the equation $(x-k)^2=4k^2$.",
+"options": {
+"A": "$x=3k$",
+"B": "$x=5k$",
+"C": "$x=-k$ or $x=3k$",
+"D": "$x=-3k$ or $x=5k$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q07",
+"current": "A-02",
+"question": "The figure shows the graph of $y=-2x^2+ax+b$, where $a$ and $b$ are constants. The equation of the axis of symmetry of the graph is\n\n\\includegraphics[width=0.46\\linewidth]{dseu_DSE-2013-P2-Q07_DSE-2013-P2-Q07_q7_fig_en.png}",
+"options": {
+"A": "$x=2$",
+"B": "$x=3$",
+"C": "$x=5$",
+"D": "$y=8$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q08",
+"current": "A-01",
+"question": "If $a$, $b$ and $c$ are non-zero constants such that $x(x+3a)+a\\equiv x^2+2(bx+c)$, then $a:b:c=$",
+"options": {
+"A": "$2:3:1$",
+"B": "$2:3:4$",
+"C": "$3:2:6$",
+"D": "$6:4:3$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q09",
+"current": "A-01",
+"question": "Let $\\text{f}(x)=x^{13}-2x+k$, where $k$ is a constant. If $\\text{f}(x)$ is divisible by $x+1$, find the remainder when $\\text{f}(x)$ is divided by $x-1$.",
+"options": {
+"A": "$0$",
+"B": "$-1$",
+"C": "$2$",
+"D": "$-2$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q10",
+"current": "A-08",
+"question": "Susan sells two cars for $\\$80\\,080$ each. She gains $30\\%$ on one and loses $30\\%$ on the other. After the two transactions, Susan",
+"options": {
+"A": "loses $\\$15\\,840$",
+"B": "gains $\\$5\\,544$",
+"C": "gains $\\$10\\,296$",
+"D": "has no gain and no loss."
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q11",
+"current": "A-08",
+"question": "A sum of $\\$50\\,000$ is deposited at an interest rate of $8\\%$ per annum for $1$ year, compounded monthly. Find the interest correct to the nearest dollar.",
+"options": {
+"A": "$\\$4\\,000$",
+"B": "$\\$4\\,122$",
+"C": "$\\$4\\,143$",
+"D": "$\\$4\\,150$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q12",
+"current": "M-01",
+"question": "The actual area of a playground is $900\\text{ m}^2$. If the area of the playground on a map is $36\\text{ cm}^2$, then the scale of the map is",
+"options": {
+"A": "$1:25$",
+"B": "$1:50$",
+"C": "$1:500$",
+"D": "$1:250\\,000$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q13",
+"current": "A-08",
+"question": "It is given that $z$ varies directly as $x$ and inversely as $\\sqrt{y}$. If $y$ is decreased by $64\\%$ and $z$ is increased by $25\\%$, then $x$",
+"options": {
+"A": "is increased by $20\\%$",
+"B": "is increased by $80\\%$",
+"C": "is decreased by $25\\%$",
+"D": "is decreased by $75\\%$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q14",
+"current": "G-01",
+"question": "The figure shows the graph of the straight line $x+ay+b=0$. Which of the following are true?\n\n\\includegraphics[width=0.44\\linewidth]{dseu_DSE-2013-P2-Q14_DSE-2013-P2-Q14_q14_fig_en.png}\n\nI. $a<0$\n\nII. $b<0$\n\nIII. $a<b$",
+"options": {
+"A": "I and II only",
+"B": "I and III only",
+"C": "II and III only",
+"D": "I, II and III"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q15",
+"current": "G-08",
+"question": "In the figure, the regular octagon is divided into eight identical isosceles triangles and four of them are shaded. The number of axes of reflectional symmetry of the octagon is\n\n\\includegraphics[width=0.37\\linewidth]{dseu_DSE-2013-P2-Q15_DSE-2013-P2-Q15_q15_fig_en.png}",
+"options": {
+"A": "$2$",
+"B": "$4$",
+"C": "$8$",
+"D": "$16$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q16",
+"current": "G-06",
+"question": "In the figure, the diameter of the semicircle $ABC$ is $3\\text{ cm}$. If $AC=2\\text{ cm}$, find the area of the shaded region correct to the nearest $0.01\\text{ cm}^2$.\n\n\\includegraphics[width=0.50\\linewidth]{dseu_DSE-2013-P2-Q16_DSE-2013-P2-Q16_q16_fig_en.png}",
+"options": {
+"A": "$0.23\\text{ cm}^2$",
+"B": "$0.52\\text{ cm}^2$",
+"C": "$0.64\\text{ cm}^2$",
+"D": "$1.07\\text{ cm}^2$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q17",
+"current": "M-01",
+"question": "In the figure, the solid consists of a right circular cone and a hemisphere with a common base. The base radius and the height of the circular cone are $3\\text{ cm}$ and $4\\text{ cm}$ respectively. Find the total surface area of the solid.\n\n\\includegraphics[width=0.37\\linewidth]{dseu_DSE-2013-P2-Q17_DSE-2013-P2-Q17_q17_fig_en.png}",
+"options": {
+"A": "$30\\pi\\text{ cm}^2$",
+"B": "$33\\pi\\text{ cm}^2$",
+"C": "$48\\pi\\text{ cm}^2$",
+"D": "$51\\pi\\text{ cm}^2$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q18",
+"current": "G-05",
+"question": "In the figure, $ABCD$ is a trapezium with $AD\\parallel BC$ and $AD:BC=2:3$. Let $E$ be the mid-point of $BC$. $AC$ and $DE$ intersect at $F$. If the area of $\\triangle CEF$ is $36\\text{ cm}^2$, then the area of the trapezium $ABCD$ is\n\n\\includegraphics[width=0.54\\linewidth]{dseu_DSE-2013-P2-Q18_DSE-2013-P2-Q18_q18_fig_en.png}",
+"options": {
+"A": "$216\\text{ cm}^2$",
+"B": "$264\\text{ cm}^2$",
+"C": "$280\\text{ cm}^2$",
+"D": "$320\\text{ cm}^2$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q19",
+"current": "G-06",
+"question": "In the figure, $ABCD$ is a circle. $AC$ and $BD$ intersect at $E$. If $AB=AD$ and $AD\\parallel BC$, then $\\angle BAE=$\n\n\\includegraphics[width=0.45\\linewidth]{dseu_DSE-2013-P2-Q19_DSE-2013-P2-Q19_q19_fig_en.png}",
+"options": {
+"A": "$53^\\circ$",
+"B": "$57^\\circ$",
+"C": "$69^\\circ$",
+"D": "$74^\\circ$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q20",
+"current": "G-03",
+"question": "In the figure, the bearing of $P$ from $O$ is $\\text{S}86^\\circ\\text{E}$ and the bearing of $Q$ from $O$ is $\\text{N}32^\\circ\\text{E}$. If $P$ and $Q$ are equidistant from $O$, then the bearing of $P$ from $Q$ is\n\n\\includegraphics[width=0.45\\linewidth]{dseu_DSE-2013-P2-Q20_DSE-2013-P2-Q20_q20_fig_en.png}",
+"options": {
+"A": "$\\text{N}24^\\circ\\text{W}$",
+"B": "$\\text{N}27^\\circ\\text{W}$",
+"C": "$\\text{S}24^\\circ\\text{E}$",
+"D": "$\\text{S}27^\\circ\\text{E}$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q21",
+"current": "G-05",
+"question": "If an interior angle of a regular $n$-sided polygon is $4$ times an exterior angle of the polygon, which of the following is/are true?\n\nI. The value of $n$ is $10$.\n\nII. The number of diagonals of the polygon is $10$.\n\nIII. The number of folds of rotational symmetry of the polygon is $10$.",
+"options": {
+"A": "I only",
+"B": "II only",
+"C": "I and III only",
+"D": "II and III only"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q22",
+"current": "G-03",
+"question": "In $\\triangle ABC$, $AB:BC:AC=8:15:17$. Find $\\cos A:\\cos C$.",
+"options": {
+"A": "$8:15$",
+"B": "$8:17$",
+"C": "$15:8$",
+"D": "$15:17$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q23",
+"current": "G-03",
+"question": "If $0^\\circ<x<90^\\circ$, which of the following must be true?\n\nI. $\\tan x\\tan(90^\\circ-x)=1$\n\nII. $\\sin x-\\sin(90^\\circ-x)<0$\n\nIII. $\\cos x+\\cos(90^\\circ-x)>0$",
+"options": {
+"A": "I and II only",
+"B": "I and III only",
+"C": "II and III only",
+"D": "I, II and III"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q24",
+"current": "G-07",
+"question": "The coordinates of the points $A$ and $B$ are $(2,5)$ and $(4,-1)$ respectively. Let $P$ be a moving point in the rectangular coordinate plane such that $AP=BP$. Find the equation of the locus of $P$.",
+"options": {
+"A": "$x-3y+3=0$",
+"B": "$x-3y-7=0$",
+"C": "$x-3y+13=0$",
+"D": "$3x+y-11=0$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q25",
+"current": "G-02",
+"question": "The equation of the circle $C$ is $2x^2+2y^2-4x+8y-5=0$. The coordinates of the points $P$ and $Q$ are $(-1,2)$ and $(4,0)$ respectively. Which of the following is/are true?\n\nI. The radius of $C$ is $5$.\n\nII. The mid-point of $PQ$ lies outside $C$.\n\nIII. If $G$ is the centre of $C$, then $\\angle PGQ$ is an acute angle.",
+"options": {
+"A": "I only",
+"B": "II only",
+"C": "I and III only",
+"D": "II and III only"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q26",
+"current": "P-01",
+"question": "Two numbers are randomly drawn at the same time from seven cards numbered $1$, $2$, $3$, $4$, $5$, $6$ and $7$ respectively. Find the probability that the product of the numbers drawn is an odd number.",
+"options": {
+"A": "$\\dfrac{2}{7}$",
+"B": "$\\dfrac{4}{7}$",
+"C": "$\\dfrac{12}{49}$",
+"D": "$\\dfrac{16}{49}$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q27",
+"current": "S-02",
+"question": "If the mean and the mode of the nine numbers $14$, $6$, $4$, $5$, $7$, $5$, $x$, $y$ and $z$ are $8$ and $14$ respectively, then the median of these nine numbers is",
+"options": {
+"A": "$5$",
+"B": "$6$",
+"C": "$7$",
+"D": "$8$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q28",
+"current": "S-01",
+"question": "The scatter diagram below shows the relation between $x$ and $y$. Which of the following may represent the relation between $x$ and $y$?\n\n\\includegraphics[width=0.52\\linewidth]{dseu_DSE-2013-P2-Q28_DSE-2013-P2-Q28_q28_fig_en.png}",
+"options": {
+"A": "$y$ increases when $x$ increases.",
+"B": "$y$ decreases when $x$ increases.",
+"C": "$y$ varies inversely as $x^2$.",
+"D": "$y$ varies directly as $x^{-3}$."
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q29",
+"current": "S-01",
+"question": "The stem-and-leaf diagram below shows the distribution of the hourly wages (in dollars) of some workers.\n\nWhich of the following box-and-whisker diagrams may represent the distribution of their hourly wages?",
+"options": {
+"A": "\\includegraphics[width=0.35\\linewidth]{dseu_DSE-2013-P2-Q29_DSE-2013-P2-Q29_q29_figA_en.png}",
+"B": "\\includegraphics[width=0.35\\linewidth]{dseu_DSE-2013-P2-Q29_DSE-2013-P2-Q29_q29_figB_en.png}",
+"C": "\\includegraphics[width=0.35\\linewidth]{dseu_DSE-2013-P2-Q29_DSE-2013-P2-Q29_q29_figC_en.png}",
+"D": "\\includegraphics[width=0.35\\linewidth]{dseu_DSE-2013-P2-Q29_DSE-2013-P2-Q29_q29_figD_en.png}"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q30",
+"current": "S-01",
+"question": "The pie charts below show the distributions of the profits of stationery shop $X$ and stationery shop $Y$ from the sales of stationery in a certain month. Which of the following must be true?\n\n\\includegraphics[width=0.85\\linewidth]{dseu_DSE-2013-P2-Q30_DSE-2013-P2-Q30_q30_fig_en.png}",
+"options": {
+"A": "In that month, the profit from the sales of pencils of stationery shop $X$ is the same as that of stationery shop $Y$.",
+"B": "In that month, the total profit from the sales of pens and notebooks of stationery shop $X$ is less than the total profit from the sales of rulers and pencils of the shop.",
+"C": "$k=14$",
+"D": "$\\theta=36^\\circ$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q31",
+"current": "A-01",
+"question": "The L.C.M. of $a^2+4a+4$, $a^2-4$ and $a^3+8$ is",
+"options": {
+"A": "$a+2$",
+"B": "$(a-2)(a+2)^2(a^2-2a+4)$",
+"C": "$(a-2)(a+2)^2(a^2+2a+4)$",
+"D": "$(a-2)(a+2)^4(a^2-2a+4)$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q32",
+"current": "A-04",
+"question": "\\includegraphics[width=0.44\\linewidth]{dseu_DSE-2013-P2-Q32_DSE-2013-P2-Q32_q32_fig_en.png}\n\nThe figure above shows the graph of $y=ab^x$, where $a$ and $b$ are constants. Which of the following graphs may represent the relation between $x$ and $\\log_7 y$?",
+"options": {
+"A": "\\includegraphics[width=0.35\\linewidth]{dseu_DSE-2013-P2-Q32_DSE-2013-P2-Q32_q32_figA_en.png}",
+"B": "\\includegraphics[width=0.35\\linewidth]{dseu_DSE-2013-P2-Q32_DSE-2013-P2-Q32_q32_figB_en.png}",
+"C": "\\includegraphics[width=0.35\\linewidth]{dseu_DSE-2013-P2-Q32_DSE-2013-P2-Q32_q32_figC_en.png}",
+"D": "\\includegraphics[width=0.35\\linewidth]{dseu_DSE-2013-P2-Q32_DSE-2013-P2-Q32_q32_figD_en.png}"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q33",
+"current": "A-05",
+"question": "$\\text{A00000E00011}_{16}=$",
+"options": {
+"A": "$10\\times16^{11}+14\\times16^5+17$",
+"B": "$11\\times16^{11}+15\\times16^5+17$",
+"C": "$10\\times16^{12}+14\\times16^6+272$",
+"D": "$11\\times16^{12}+15\\times16^6+272$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q34",
+"current": "A-04",
+"question": "If $x-\\log y=x^2-\\log y^2-10=2$, then $y=$",
+"options": {
+"A": "$100$",
+"B": "$2\\text{ or }-4$",
+"C": "$\\dfrac{1}{100}\\text{ or }10\\,000$",
+"D": "$\\dfrac{1}{10\\,000}\\text{ or }100$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q35",
+"current": "A-02",
+"question": "If $\\alpha\\ne\\beta$ and $\\begin{cases}3\\alpha=\\alpha^2-5\\\\3\\beta=\\beta^2-5\\end{cases}$, then $\\alpha\\beta=$",
+"options": {
+"A": "$3$",
+"B": "$-3$",
+"C": "$5$",
+"D": "$-5$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q36",
+"current": "A-09",
+"question": "The real part of $i+2i^2+3i^3+4i^4$ is",
+"options": {
+"A": "$2$",
+"B": "$-2$",
+"C": "$6$",
+"D": "$-6$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q37",
+"current": "A-07",
+"question": "Consider the following system of inequalities:\n\n$\\begin{cases}x\\ge2\\\\y\\ge0\\\\x+4y\\le22\\\\4x-y\\le20\\end{cases}$\n\nLet $D$ be the region which represents the solution of the above system of inequalities. If $(x,y)$ is a point lying in $D$, then the greatest value of $3y-4x+15$ is",
+"options": {
+"A": "$3$",
+"B": "$17$",
+"C": "$22$",
+"D": "$30$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q38",
+"current": "A-03",
+"question": "The $n$th term of a sequence is $2n-19$. Which of the following is/are true?\n\nI. $25$ is a term of the sequence.\n\nII. The sequence has $10$ negative terms.\n\nIII. The sum of the first $n$ terms of the sequence is $n^2-18n$.",
+"options": {
+"A": "I only",
+"B": "II only",
+"C": "I and III only",
+"D": "II and III only"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q39",
+"current": "G-03",
+"question": "Let $h$ and $k$ be constants. The figure shows the graph of $y=h+k\\tan2x^\\circ$, where $0\\le x\\le\\alpha$. Which of the following are true?\n\n\\includegraphics[width=0.45\\linewidth]{dseu_DSE-2013-P2-Q39_DSE-2013-P2-Q39_q39_fig_en.png}\n\nI. $h>0$\n\nII. $k<0$\n\nIII. $\\tan\\alpha^\\circ=\\dfrac{1}{k}$",
+"options": {
+"A": "I and II only",
+"B": "I and III only",
+"C": "II and III only",
+"D": "I, II and III"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q40",
+"current": "M-01",
+"question": "If the height of a regular tetrahedron is $2\\text{ cm}$, then the volume of the tetrahedron is",
+"options": {
+"A": "$2\\text{ cm}^3$",
+"B": "$\\sqrt{3}\\text{ cm}^3$",
+"C": "$\\sqrt{6}\\text{ cm}^3$",
+"D": "$3\\sqrt{3}\\text{ cm}^3$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q41",
+"current": "G-06",
+"question": "In the figure, $O$ is the centre of the circle $ABC$. $DE$ is the tangent to the circle at $A$. If $AB$ is the angle bisector of $\\angle CAE$, then $\\angle ACO=$\n\n\\includegraphics[width=0.43\\linewidth]{dseu_DSE-2013-P2-Q41_DSE-2013-P2-Q41_q41_fig_en.png}",
+"options": {
+"A": "$26^\\circ$",
+"B": "$28^\\circ$",
+"C": "$31^\\circ$",
+"D": "$34^\\circ$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q42",
+"current": "G-02",
+"question": "Find the range of values of $k$ such that the circle $x^2+y^2+2x-2y-7=0$ and the straight line $3x-4y+k=0$ intersect.",
+"options": {
+"A": "$-8<k<22$",
+"B": "$-8\\le k\\le22$",
+"C": "$k<-22\\text{ or }k>8$",
+"D": "$k\\le-22\\text{ or }k\\ge8$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q43",
+"current": "G-05",
+"question": "Let $O$ be the origin. If the coordinates of the points $A$ and $B$ are $(0,12)$ and $(30,12)$ respectively, then the $y$-coordinate of the circumcentre of $\\triangle OAB$ is",
+"options": {
+"A": "$6$",
+"B": "$8$",
+"C": "$12$",
+"D": "$15$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q44",
+"current": "P-01",
+"question": "If the first three digits and the last five digits of an eight-digit phone number are formed by a permutation of $5,6,9$ and a permutation of $2,3,4,7,8$ respectively, how many different eight-digit phone numbers can be formed?",
+"options": {
+"A": "$15$",
+"B": "$126$",
+"C": "$720$",
+"D": "$40\\,320$"
+}
+},
+{
+"pair_key": "DSE-2013-P2-Q45",
+"current": "S-03",
+"question": "If the variance of the five numbers $x_1$, $x_2$, $x_3$, $x_4$ and $x_5$ is $13$, then the variance of the five numbers $3x_1+4$, $3x_2+4$, $3x_3+4$, $3x_4+4$ and $3x_5+4$ is",
+"options": {
+"A": "$39$",
+"B": "$43$",
+"C": "$117$",
+"D": "$121$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q01",
+"current": "A-04",
+"question": "$(2n^3)^{-5}=$",
+"options": {
+"A": "$\\dfrac{1}{32n^2}$",
+"B": "$\\dfrac{1}{32n^{15}}$",
+"C": "$\\dfrac{1}{10n^{125}}$",
+"D": "$\\dfrac{1}{10n^{243}}$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q02",
+"current": "A-01",
+"question": "$u^2-v^2-5u+5v=$",
+"options": {
+"A": "$(u-v)(u+v-5)$",
+"B": "$(u-v)(u+v+5)$",
+"C": "$(u+v)(u-v-5)$",
+"D": "$(u+v)(u-v+5)$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q03",
+"current": "A-01",
+"question": "If $p$ and $q$ are constants such that $px(x-1)+x^2\\equiv qx(x-2)+4x$, then $p=$",
+"options": {
+"A": "$1$",
+"B": "$2$",
+"C": "$3$",
+"D": "$4$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q04",
+"current": "A-02",
+"question": "Let $a$ be a constant. If the quadratic equation $x^2+ax+a=1$ has equal roots, then $a=$",
+"options": {
+"A": "$-1$",
+"B": "$2$",
+"C": "$0$ or $-4$",
+"D": "$0$ or $4$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q05",
+"current": "A-02",
+"question": "The figure shows the graph of $y=mx^2+x+n$, where $m$ and $n$ are constants. Which of the following is true?\n\n\\includegraphics[width=0.49\\linewidth]{dseu_DSE-2014-P2-Q05_DSE-2014-P2-Q05_q5_fig_en.png}",
+"options": {
+"A": "$m<0$ and $n<0$",
+"B": "$m<0$ and $n>0$",
+"C": "$m>0$ and $n<0$",
+"D": "$m>0$ and $n>0$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q06",
+"current": "A-06",
+"question": "If $a>b$ and $k<0$, which of the following must be true?\n\nI. $a^2>b^2$\n\nII. $a+k>b+k$\n\nIII. $\\dfrac{a}{k^2}>\\dfrac{b}{k^2}$",
+"options": {
+"A": "I only",
+"B": "II only",
+"C": "I and III only",
+"D": "II and III only"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q07",
+"current": "A-06",
+"question": "The solution of $-3x<6<2x$ is",
+"options": {
+"A": "$x>-2$",
+"B": "$x>0$",
+"C": "$x>3$",
+"D": "$-2<x<3$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q08",
+"current": "A-06",
+"question": "The price of $2$ bowls and $3$ cups is $\\$506$. If the price of $5$ bowls and the price of $4$ cups are the same, then the price of a bowl is",
+"options": {
+"A": "$\\$88$",
+"B": "$\\$92$",
+"C": "$\\$110$",
+"D": "$\\$115$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q09",
+"current": "A-08",
+"question": "There are $792$ workers in a factory. If the number of male workers is $20\\%$ less than that of female workers, then the number of male workers is",
+"options": {
+"A": "$352$",
+"B": "$360$",
+"C": "$432$",
+"D": "$440$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q10",
+"current": "M-01",
+"question": "If the angle and the radius of a sector are decreased by $x\\%$ and $50\\%$ respectively so that its area is decreased by $90\\%$, then $x=$",
+"options": {
+"A": "$20$",
+"B": "$40$",
+"C": "$60$",
+"D": "$80$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q11",
+"current": "A-05",
+"question": "The width and the length of a thin rectangular metal sheet are measured as $8\\text{ cm}$ and $10\\text{ cm}$ correct to the nearest cm respectively. Let $x\\text{ cm}^2$ be the actual area of the metal sheet. Find the range of values of $x$.",
+"options": {
+"A": "$71.25\\le x<89.25$",
+"B": "$71.25<x\\le 89.25$",
+"C": "$79.5\\le x<80.5$",
+"D": "$79.5<x\\le 80.5$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q12",
+"current": "A-08",
+"question": "It is given that $\\dfrac{4}{5a}=\\dfrac{5}{7b}=\\dfrac{7}{9c}$, where $a$, $b$ and $c$ are positive numbers. Which of the following is true?",
+"options": {
+"A": "$a<b<c$",
+"B": "$a<c<b$",
+"C": "$b<a<c$",
+"D": "$b<c<a$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q13",
+"current": "A-08",
+"question": "If $z$ varies inversely as $x$ and directly as the cube of $y$, which of the following must be constant?",
+"options": {
+"A": "$xy^3z$",
+"B": "$x^3yz^3$",
+"C": "$\\dfrac{y^3}{xz}$",
+"D": "$\\dfrac{y}{x^3z^3}$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q14",
+"current": "A-03",
+"question": "Let $a_n$ be the $n$th term of a sequence. If $a_2=7$, $a_4=63$ and $a_{n+2}=a_{n+1}+a_n$ for any positive integer $n$, then $a_5=$",
+"options": {
+"A": "$56$",
+"B": "$70$",
+"C": "$91$",
+"D": "$119$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q15",
+"current": "M-01",
+"question": "In the figure, $AB=AE$ and $\\angle BAE=\\angle BCD=\\angle CDE=90^\\circ$. If $BC=CD=DE=16\\text{ cm}$, then the area of the pentagon $ABCDE$ is\n\n\\includegraphics[width=0.35\\linewidth]{dseu_DSE-2014-P2-Q15_DSE-2014-P2-Q15_q15_fig_en.png}",
+"options": {
+"A": "$71\\text{ cm}^2$",
+"B": "$128\\text{ cm}^2$",
+"C": "$192\\text{ cm}^2$",
+"D": "$224\\text{ cm}^2$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q16",
+"current": "G-05",
+"question": "In the figure, $ABCD$ is a square. $BC$ is produced to $G$ such that $\\angle CDG=25^\\circ$. $E$ is a point lying on $AB$ such that $AE=CG$. If $F$ is a point lying on $BC$ such that $\\angle CDF=20^\\circ$, then $\\angle DFE=$\n\n\\includegraphics[width=0.42\\linewidth]{dseu_DSE-2014-P2-Q16_DSE-2014-P2-Q16_q16_fig_en.png}",
+"options": {
+"A": "$60^\\circ$",
+"B": "$65^\\circ$",
+"C": "$70^\\circ$",
+"D": "$73^\\circ$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q17",
+"current": "G-05",
+"question": "In the figure, $B$ is a point lying on $AC$ such that $AB:BC=3:2$. It is given that $AE\\parallel BD$. If the area of $\\triangle BCD$ and the area of $\\triangle CDE$ are $4\\text{ cm}^2$ and $8\\text{ cm}^2$ respectively, then the area of the trapezium $ABDE$ is\n\n\\includegraphics[width=0.51\\linewidth]{dseu_DSE-2014-P2-Q17_DSE-2014-P2-Q17_q17_fig_en.png}",
+"options": {
+"A": "$18\\text{ cm}^2$",
+"B": "$21\\text{ cm}^2$",
+"C": "$27\\text{ cm}^2$",
+"D": "$33\\text{ cm}^2$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q18",
+"current": "G-03",
+"question": "In the figure, $\\angle ABD=\\angle ADC=\\angle BCD=90^\\circ$. If $AB=\\ell$, then $CD=$\n\n\\includegraphics[width=0.42\\linewidth]{dseu_DSE-2014-P2-Q18_DSE-2014-P2-Q18_q18_fig_en.png}",
+"options": {
+"A": "$\\ell\\sin\\theta$",
+"B": "$\\ell\\cos\\theta$",
+"C": "$\\ell\\sin\\theta\\tan\\theta$",
+"D": "$\\dfrac{\\ell\\tan\\theta}{\\cos\\theta}$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q19",
+"current": "G-03",
+"question": "$\\left(\\cos(90^\\circ+\\theta)+1\\right)\\left(\\sin(360^\\circ-\\theta)-1\\right)=$",
+"options": {
+"A": "$-\\cos^2\\theta$",
+"B": "$-\\sin^2\\theta$",
+"C": "$\\cos^2\\theta$",
+"D": "$\\sin^2\\theta$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q20",
+"current": "G-06",
+"question": "In the figure, $AC$ is a diameter of the circle $ABCDE$. If $\\angle ADE=28^\\circ$, then $\\angle CBE=$\n\n\\includegraphics[width=0.39\\linewidth]{dseu_DSE-2014-P2-Q20_DSE-2014-P2-Q20_q20_fig_en.png}",
+"options": {
+"A": "$56^\\circ$",
+"B": "$62^\\circ$",
+"C": "$72^\\circ$",
+"D": "$76^\\circ$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q21",
+"current": "G-06",
+"question": "In the figure, $O$ is the centre of the circle $ABCDEF$. $\\triangle PQR$ intersects the circle at $A$, $B$, $C$, $D$, $E$ and $F$. If $\\angle QPR=38^\\circ$ and $AB=CD=EF$, then $\\angle QOR=$\n\n\\includegraphics[width=0.41\\linewidth]{dseu_DSE-2014-P2-Q21_DSE-2014-P2-Q21_q21_fig_en.png}",
+"options": {
+"A": "$109^\\circ$",
+"B": "$117^\\circ$",
+"C": "$123^\\circ$",
+"D": "$142^\\circ$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q22",
+"current": "G-05",
+"question": "If an interior angle of a regular $n$-sided polygon is greater than an exterior angle by $100^\\circ$, which of the following are true?\n\nI. The value of $n$ is $10$.\n\nII. Each exterior angle of the polygon is $40^\\circ$.\n\nIII. The number of axes of reflectional symmetry of the polygon is $9$.",
+"options": {
+"A": "I and II only",
+"B": "I and III only",
+"C": "II and III only",
+"D": "I, II and III"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q23",
+"current": "G-07",
+"question": "The rectangular coordinates of the point $P$ are $(-1,\\sqrt{3})$. If $P$ is reflected with respect to the $x$-axis, then the polar coordinates of its image are",
+"options": {
+"A": "$(2,210^\\circ)$",
+"B": "$(2,240^\\circ)$",
+"C": "$(4,210^\\circ)$",
+"D": "$(4,240^\\circ)$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q24",
+"current": "G-07",
+"question": "The equations of the straight lines $L_1$ and $L_2$ are $2x+3y=5$ and $4x+6y=7$ respectively. If $P$ is a moving point in the rectangular coordinate plane such that the perpendicular distance from $P$ to $L_1$ is equal to the perpendicular distance from $P$ to $L_2$, then the locus of $P$ is a",
+"options": {
+"A": "circle.",
+"B": "square.",
+"C": "parabola.",
+"D": "straight line."
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q25",
+"current": "G-01",
+"question": "In the figure, the two straight lines intersect at a point on the positive $y$-axis. Which of the following are true?\n\n\\includegraphics[width=0.58\\linewidth]{dseu_DSE-2014-P2-Q25_DSE-2014-P2-Q25_q25_fig_en.png}\n\nI. $a<0$\n\nII. $c>0$\n\nIII. $b=d$",
+"options": {
+"A": "I and II only",
+"B": "I and III only",
+"C": "II and III only",
+"D": "I, II and III"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q26",
+"current": "G-02",
+"question": "If a diameter of the circle $x^2+y^2-8x+ky-214=0$ passes through the point $(6,-5)$ and the slope of the diameter is $-4$, then $k=$",
+"options": {
+"A": "$-6$",
+"B": "$-4$",
+"C": "$13$",
+"D": "$70$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q27",
+"current": "P-01",
+"question": "A box contains $m$ yellow balls and $20$ black balls. If a ball is randomly drawn from the box, then the probability of drawing a yellow ball is $\\dfrac{1}{m}$. Find the value of $m$.",
+"options": {
+"A": "$4$",
+"B": "$5$",
+"C": "$15$",
+"D": "$25$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q28",
+"current": "S-02",
+"question": "The mean height of $25$ teachers and $140$ students is $150\\text{ cm}$. If the mean height of the students is $145\\text{ cm}$, then the mean height of the teachers is",
+"options": {
+"A": "$151\\text{ cm}$",
+"B": "$155\\text{ cm}$",
+"C": "$176\\text{ cm}$",
+"D": "$178\\text{ cm}$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q29",
+"current": "S-01",
+"question": "The pie chart below shows the expenditure of John in a certain week. John spends $\\$240$ on clothing that week. Find his expenditure on transportation that week.\n\n\\includegraphics[width=0.41\\linewidth]{dseu_DSE-2014-P2-Q29_DSE-2014-P2-Q29_q29_fig_en.png}",
+"options": {
+"A": "$\\$40$",
+"B": "$\\$60$",
+"C": "$\\$90$",
+"D": "$\\$135$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q30",
+"current": "S-01",
+"question": "The stem-and-leaf diagram below shows the distribution of the ages of the passengers in a bus.\n\nIf the range of the above distribution is at least $33$, which of the following must be true?\n\nI. $0\\le h\\le 3$\n\nII. $3\\le k\\le 9$\n\nIII. $3\\le k-h\\le 5$",
+"options": {
+"A": "I only",
+"B": "II only",
+"C": "I and III only",
+"D": "II and III only"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q31",
+"current": "A-01",
+"question": "The H.C.F. of $3x^4y^2z$, $4xy^5z$ and $6x^2y^3$ is",
+"options": {
+"A": "$xy^2$",
+"B": "$xy^2z$",
+"C": "$12x^4y^5z$",
+"D": "$12x^7y^9z^2$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q32",
+"current": "A-04",
+"question": "The figure shows the graph of $y=b^x$ and the graph of $y=c^x$ on the same rectangular coordinate system, where $b$ and $c$ are positive constants. If a horizontal line $L$ cuts the $y$-axis, the graph of $y=b^x$ and the graph of $y=c^x$ at $A$, $B$ and $C$ respectively, which of the following are true?\n\n\\includegraphics[width=0.46\\linewidth]{dseu_DSE-2014-P2-Q32_DSE-2014-P2-Q32_q32_fig_en.png}\n\nI. $b<c$\n\nII. $bc>1$\n\nIII. $\\dfrac{AB}{AC}=\\log_b c$",
+"options": {
+"A": "I and II only",
+"B": "I and III only",
+"C": "II and III only",
+"D": "I, II and III"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q33",
+"current": "A-04",
+"question": "Which of the following is the greatest?",
+"options": {
+"A": "$124^{241}$",
+"B": "$241^{214}$",
+"C": "$412^{142}$",
+"D": "$421^{124}$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q34",
+"current": "A-05",
+"question": "$7\\times 2^{10}+2^8+5\\times 2^3-2^3=$",
+"options": {
+"A": "$111010100000_2$",
+"B": "$111100010000_2$",
+"C": "$1110100100000_2$",
+"D": "$1111000010000_2$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q35",
+"current": "A-02",
+"question": "Let $\\mathrm{f}(x)=3x^2-6x+k$, where $k$ is a constant. If the $y$-coordinate of the vertex of the graph of $y=\\mathrm{f}(x)$ is $7$, then $k=$",
+"options": {
+"A": "$1$",
+"B": "$3$",
+"C": "$4$",
+"D": "$10$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q36",
+"current": "A-09",
+"question": "If $\\beta$ is a real number, then $\\dfrac{\\beta^2+4}{\\beta+2i}=$",
+"options": {
+"A": "$\\beta-2i$",
+"B": "$\\beta+2i$",
+"C": "$2-\\beta i$",
+"D": "$2+\\beta i$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q37",
+"current": "A-03",
+"question": "If $m>1$, which of the following are geometric sequences?\n\nI. $2^m,\\ 2^{2m},\\ 2^{3m},\\ 2^{4m}$\n\nII. $m,\\ 2m^2,\\ 3m^4,\\ 4m^8$\n\nIII. $\\log m,\\ \\log m^2,\\ \\log m^4,\\ \\log m^8$",
+"options": {
+"A": "I and II only",
+"B": "I and III only",
+"C": "II and III only",
+"D": "I, II and III"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q38",
+"current": "G-08",
+"question": "Which of the following may represent the graph of $y=\\mathrm{f}(x)$ and the graph of $y=1-\\mathrm{f}(x)$ on the same rectangular coordinate system?",
+"options": {
+"A": "\\includegraphics[width=0.35\\linewidth]{dseu_DSE-2014-P2-Q38_DSE-2014-P2-Q38_q38_figA_en.png}",
+"B": "\\includegraphics[width=0.35\\linewidth]{dseu_DSE-2014-P2-Q38_DSE-2014-P2-Q38_q38_figB_en.png}",
+"C": "\\includegraphics[width=0.35\\linewidth]{dseu_DSE-2014-P2-Q38_DSE-2014-P2-Q38_q38_figC_en.png}",
+"D": "\\includegraphics[width=0.35\\linewidth]{dseu_DSE-2014-P2-Q38_DSE-2014-P2-Q38_q38_figD_en.png}"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q39",
+"current": "G-03",
+"question": "For $0^\\circ\\le x\\le 360^\\circ$, how many roots does the equation $7\\sin^2 x=\\sin x$ have?",
+"options": {
+"A": "$2$",
+"B": "$3$",
+"C": "$4$",
+"D": "$5$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q40",
+"current": "G-03",
+"question": "In the figure, $AB$ is a vertical pole standing on the horizontal ground $BCD$, where $\\angle CBD=90^\\circ$. If the angle between the plane $ACD$ and the horizontal ground is $\\theta$, then $\\tan\\theta=$\n\n\\includegraphics[width=0.44\\linewidth]{dseu_DSE-2014-P2-Q40_DSE-2014-P2-Q40_q40_fig_en.png}",
+"options": {
+"A": "$\\dfrac{8}{15}$",
+"B": "$\\dfrac{15}{8}$",
+"C": "$\\dfrac{15}{17}$",
+"D": "$\\dfrac{17}{15}$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q41",
+"current": "G-06",
+"question": "In the figure, $PQS$ is a circle. $PQ$ is produced to $R$ such that $RS$ is the tangent to the circle at $S$. $I$ is the in-centre of $\\triangle QRS$. If $\\angle IRQ=12^\\circ$ and $\\angle PSQ=70^\\circ$, then $\\angle QPS=$\n\n\\includegraphics[width=0.47\\linewidth]{dseu_DSE-2014-P2-Q41_DSE-2014-P2-Q41_q41_fig_en.png}",
+"options": {
+"A": "$24^\\circ$",
+"B": "$37^\\circ$",
+"C": "$43^\\circ$",
+"D": "$62^\\circ$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q42",
+"current": "G-02",
+"question": "If the straight line $x-y=k$ and the circle $x^2+y^2+2x-4y-1=0$ intersect at $A$ and $B$, then the $x$-coordinate of the mid-point of $AB$ is",
+"options": {
+"A": "$1+k$",
+"B": "$1-k$",
+"C": "$\\dfrac{1+k}{2}$",
+"D": "$\\dfrac{1-k}{2}$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q43",
+"current": "P-01",
+"question": "There are $13$ boys and $17$ girls in a class. If a team of $2$ boys and $3$ girls is selected from the class to participate in a voluntary service, how many different teams can be formed?",
+"options": {
+"A": "$38\\,896$",
+"B": "$53\\,040$",
+"C": "$142\\,506$",
+"D": "$636\\,480$"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q44",
+"current": "S-03",
+"question": "In an examination, Peter gets $55$ marks and his standard score is $-3$ while Mary gets $95$ marks and her standard score is $2$. Find the mean of the examination scores.",
+"options": {
+"A": "$8$ marks",
+"B": "$64$ marks",
+"C": "$75$ marks",
+"D": "$79$ marks"
+}
+},
+{
+"pair_key": "DSE-2014-P2-Q45",
+"current": "S-03",
+"question": "If the variance of the four numbers $a$, $b$, $c$ and $d$ is $9$, then the variance of the four numbers $14-a$, $14-b$, $14-c$ and $14-d$ is",
+"options": {
+"A": "$5$",
+"B": "$9$",
+"C": "$23$",
+"D": "$121$"
+}
+},
+{
+"pair_key": "DSE-2015-P2-Q01",
+"current": "A-01",
+"question": "$(x+1)(x^2+x+1)=$",
+"options": {
+"A": "$x^3+1$",
+"B": "$(x+1)^3$",
+"C": "$x^3+x^2+x+1$",
+"D": "$x^3+2x^2+2x+1$"
+}
+},
+{
+"pair_key": "DSE-2015-P2-Q02",
+"current": "A-04",
+"question": "$\\dfrac{(3y^6)^4}{3y^2}=$",
+"options": {
+"A": "$4y^5$",
+"B": "$4y^8$",
+"C": "$27y^{12}$",
+"D": "$27y^{22}$"
+}
+},
+{
+"pair_key": "DSE-2015-P2-Q03",
+"current": "A-06",
+"question": "If $p+3q=4$ and $5p+9q=2$, then $p=$",
+"options": {
+"A": "$-5$",
+"B": "$-3$",
+"C": "$3$",
+"D": "$5$"
+}
+},
+{
+"pair_key": "DSE-2015-P2-Q04",
+"current": "A-05",
+"question": "$0.0023456789=$",
+"options": {
+"A": "$0.00235$ (correct to 6 decimal places).",
+"B": "$0.002345$ (correct to 6 decimal places).",
+"C": "$0.002346$ (correct to 6 significant figures).",
+"D": "$0.00234568$ (correct to 6 significant figures)."
+}
+},
+{
+"pair_key": "DSE-2015-P2-Q05",
+"current": "A-01",
+"question": "If $m$ and $n$ are constants such that $x^2+mx+n\\equiv(x+4)(x-m)+6$, then $n=$",
+"options": {
+"A": "$-8$",
+"B": "$-2$",
+"C": "$2$",
+"D": "$6$"
+}
+},
+{
+"pair_key": "DSE-2015-P2-Q06",
+"current": "A-06",
+"question": "The solution of $18+7x>4$ or $5-2x<3$ is",
+"options": {
+"A": "$x>-2$",
+"B": "$x>-1$",
+"C": "$x>1$",
+"D": "$-2<x<1$"
+}
+},
+{
+"pair_key": "DSE-2015-P2-Q07",
+"current": "A-02",
+"question": "If $\\beta$ is a root of the equation $4x^2-5x-1=0$, then $7+10\\beta-8\\beta^2=$",
+"options": {
+"A": "$5$",
+"B": "$7$",
+"C": "$9$",
+"D": "$11$"
+}
+},
+{
+"pair_key": "DSE-2015-P2-Q08",
+"current": "A-02",
+"question": "The figure shows the graph of $y=a(x+b)^2$, where $a$ and $b$ are constants. Which of the following is true?\n\n\\includegraphics[width=0.51\\linewidth]{dseu_DSE-2015-P2-Q08_DSE-2015-P2-Q08_q8_fig_en.png}",
+"options": {
+"A": "$a<0$ and $b<0$",
+"B": "$a<0$ and $b>0$",
+"C": "$a>0$ and $b<0$",
+"D": "$a>0$ and $b>0$"
+}
+},
+{
+"pair_key": "DSE-2015-P2-Q09",
+"current": "A-08",
+"question": "If the price of a souvenir is increased by $70\\%$ and then decreased by $60\\%$, find the percentage change in the price of the souvenir.",
+"options": {
+"A": "$-58\\%$",
+"B": "$-32\\%$",
+"C": "$2\\%$",
+"D": "$10\\%$"
+}
+},
+{
+"pair_key": "DSE-2015-P2-Q10",
+"current": "A-08",
+"question": "A sum of $\\$50\\,000$ is deposited at an interest rate of $6\\%$ per annum for $3$ years, compounded quarterly. Find the amount correct to the nearest dollar.",
+"options": {
+"A": "$\\$59\\,000$",
+"B": "$\\$59\\,551$",
+"C": "$\\$59\\,755$",
+"D": "$\\$59\\,781$"
+}
+},
+{
+"pair_key": "DSE-2015-P2-Q11",
+"current": "A-08",
+"question": "Let $a$, $b$ and $c$ be non-zero numbers. If $a:c=5:3$ and $b:c=3:2$, then $(a+c):(b+c)=$",
+"options": {
+"A": "$7:5$",
+"B": "$8:5$",
+"C": "$16:15$",
+"D": "$19:15$"
+}
+},
+{
+"pair_key": "DSE-2015-P2-Q12",
+"current": "A-08",
+"question": "It is given that $z$ varies as $x^3$ and $y^2$. When $x=2$ and $y=1$, $z=14$. When $x=3$ and $y=-2$, $z=$",
+"options": {
+"A": "$-189$",
+"B": "$-126$",
+"C": "$126$",
+"D": "$189$"
+}
+}
+]

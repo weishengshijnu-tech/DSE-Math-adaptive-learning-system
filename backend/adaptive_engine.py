@@ -1,16 +1,12 @@
 """
-Optimized IRT Adaptive Engine for DSE Math — 1PL/2PL/3PL + Bayesian + Information-based.
+IRT adaptive engine for DSE Math (3PL, 4-option MCQ → c = 0.25).
 
-Backward-compatible with original 1PL API but introduces:
-- 3PL guessing correction (c=0.25 for 4-option MCQ)
-- 2PL discrimination (a)
-- Fisher-information adaptive step & Bayesian shrinkage toward prior N(0,1)
-- MLE/MAP batch estimation via Newton-Raphson
-- Std-error & confidence interval
-- Information-maximised next difficulty (optimum b for 3PL)
-- Enriched session evaluation (accuracy + theta gain + SE)
-
-Original 1PL formulas remain the default (a=1, c=0) so existing tests pass.
+- Ability: grid posterior (EAP) over the student's answer history, with optional
+  recency weighting so the estimate keeps tracking a student who is improving.
+- Cross-topic prior: a new topic starts from what the student's other topics say.
+- Pass decision support: P(theta >= threshold) from the posterior.
+- Item difficulty: b from a population correct rate; field calibration of b (MAP).
+- Next difficulty: the b that maximises Fisher information at the current theta.
 """
 
 import math
@@ -19,24 +15,19 @@ import math
 class DSEAdaptiveEngine:
     """Item Response Theory engine supporting 1PL / 2PL / 3PL."""
 
+    # theta grid for the posterior: [-4, 4] in steps of 0.1
+    GRID = [round(-4.0 + 0.1 * i, 1) for i in range(81)]
+
     def __init__(
         self,
-        k_factor: float = 0.4,
         prior_mean: float = 0.0,
         prior_sd: float = 1.0,
         default_guessing: float = 0.0,  # 0.0 keeps 1PL compat; use 0.25 for DSE MCQ
-        decay_rate: float = 0.08,
-        k_min: float = 0.15,
     ):
-        self.K_FACTOR = k_factor
         self.PRIOR_MEAN = prior_mean
         self.PRIOR_SD = prior_sd
         self.PRIOR_VAR = prior_sd ** 2
         self.DEFAULT_GUESSING = default_guessing
-        self.DECAY_RATE = decay_rate
-        # Floor on the step size: ability is expected to grow with practice,
-        # so the estimate must keep tracking instead of freezing after many answers.
-        self.K_MIN = k_min
 
     # ── core IRT maths ────────────────────────────────────────────────
     def get_expected_score(
@@ -103,64 +94,122 @@ class DSEAdaptiveEngine:
         post_info = info + 1.0 / prior_var
         return 1.0 / math.sqrt(max(post_info, 1e-9))
 
-    def get_standard_error_from_items(
+    # ── ability: grid posterior ───────────────────────────────────────
+    def estimate_theta_eap(
         self,
-        theta: float,
-        items: list[tuple[float, float, float]],
-        prior_var: float = None,
-    ) -> float:
+        responses: list[bool],
+        difficulties: list[float],
+        discriminations: list[float] = None,
+        guessings: list[float] = None,
+        prior_mean: float = None,
+        prior_sd: float = None,
+        recency: float = 1.0,
+    ) -> dict:
         """
-        Posterior SE over every answered item: SE = 1 / sqrt(sum_i I_i(theta) + 1/prior_var).
-        items: [(b, a, c), ...]. With no items this is the prior SD.
+        Posterior of theta given the answer history, computed directly on GRID.
+
+        responses / difficulties are ordered oldest first. `recency` < 1 discounts
+        older answers: the k-th most recent answer has weight recency**k, so the
+        estimate follows a student whose ability is changing.
+
+        Returns {theta, se, density}: posterior mean (clamped to [-3, 3], not
+        rounded), posterior SD, and the normalised posterior over GRID.
+        No iteration, so nothing can fail to converge.
         """
-        if prior_var is None:
-            prior_var = self.PRIOR_VAR
-        total_info = sum(self.get_information(theta, b, a, c) for b, a, c in items)
-        return 1.0 / math.sqrt(max(total_info + 1.0 / prior_var, 1e-9))
+        if prior_mean is None:
+            prior_mean = self.PRIOR_MEAN
+        if prior_sd is None:
+            prior_sd = self.PRIOR_SD
+        n = len(responses)
+        if discriminations is None:
+            discriminations = [1.0] * n
+        if guessings is None:
+            guessings = [self.DEFAULT_GUESSING] * n
 
-    # ── theta update ────────────────────────────────────────────────
-    def update_theta(
-        self,
-        current_theta: float,
-        question_difficulty: float,
-        is_correct: bool,
-        discrimination_a: float = 1.0,
-        guessing_c: float = None,
-        attempts: int = 0,
-    ) -> float:
+        grid = self.GRID
+        logp = [-((t - prior_mean) ** 2) / (2.0 * prior_sd * prior_sd) for t in grid]
+        for i, (x, b, a, c) in enumerate(zip(responses, difficulties, discriminations, guessings)):
+            w = recency ** (n - 1 - i)
+            for k, t in enumerate(grid):
+                p = min(max(self.get_expected_score(t, b, a, c), 1e-9), 1 - 1e-9)
+                logp[k] += w * math.log(p if x else 1.0 - p)
+
+        top = max(logp)
+        density = [math.exp(v - top) for v in logp]
+        total = sum(density)
+        density = [d / total for d in density]
+        if n == 0:
+            # the prior itself: report it exactly rather than its grid approximation
+            return {"theta": max(-3.0, min(3.0, prior_mean)), "se": prior_sd, "density": density}
+        mean = sum(t * d for t, d in zip(grid, density))
+        var = sum((t - mean) ** 2 * d for t, d in zip(grid, density))
+        return {"theta": max(-3.0, min(3.0, mean)), "se": math.sqrt(var), "density": density}
+
+    def probability_at_least(self, estimate: dict, threshold: float) -> float:
         """
-        Online update: one stochastic-gradient step on the 3PL log-likelihood.
-
-        theta += K_eff * d logL/d theta, where the 3PL score is
-            a * (X - P) * (P - c) / ((1 - c) * P)
-        - Its expectation is zero at the true theta, so the estimate is unbiased
-          (an ad-hoc asymmetric residual scaling would drift theta downwards).
-        - Guessing is handled by the likelihood itself: a correct answer on an item
-          far above theta (P close to c) moves theta very little.
-        - For c=0 it reduces to the familiar a * (X - P).
-        Step size: K_eff = max(K_MIN, K / (1 + decay*attempts)) — large early,
-        then floored so ability can keep growing with practice.
-
-        The raw value is returned (clamped to [-3, 3], not rounded): with a small
-        step, per-update rounding would erase the change. Round only for display.
+        P(theta >= threshold) under the posterior returned by estimate_theta_eap.
+        Each grid point stands for the 0.1-wide bin around it, so the bin the
+        threshold falls in counts in proportion to the part above the threshold.
         """
-        if guessing_c is None:
-            guessing_c = self.DEFAULT_GUESSING
+        half = 0.05
+        return sum(
+            d * min(1.0, max(0.0, (t + half - threshold) / (2 * half)))
+            for t, d in zip(self.GRID, estimate["density"])
+        )
 
-        actual = 1.0 if is_correct else 0.0
-        expected = self.get_expected_score(current_theta, question_difficulty, discrimination_a, guessing_c)
-        expected = min(max(expected, 1e-6), 1 - 1e-6)
+    def cross_topic_prior(self, estimates: list[tuple[float, float]], rho: float = 0.6) -> tuple[float, float]:
+        """
+        Prior (mean, sd) for one topic from the same student's other topics.
 
-        k_eff = max(self.K_MIN, self.K_FACTOR / (1.0 + self.DECAY_RATE * max(0, attempts)))
+        Model: theta_topic = g + e, with a student-level g ~ N(0, rho) and a
+        topic-specific e ~ N(0, 1 - rho); rho is the correlation between topics.
+        estimates: [(theta, se)] of the other topics, each estimated on its own
+        data under the N(0, 1) prior. Each one is un-shrunk back to a data-only
+        estimate and combined by precision. With no usable estimate this is N(0, 1).
+        """
+        precision, weighted, used = 1.0 / rho, 0.0, 0
+        for theta, se in estimates:
+            s2 = se * se
+            if s2 >= 0.98:  # essentially unmeasured
+                continue
+            data_var = s2 / (1.0 - s2)  # variance of the data-only estimate
+            # undo the shrinkage toward 0; an all-correct / all-wrong topic stays on the theta scale
+            data_theta = max(-3.0, min(3.0, theta / (1.0 - s2)))
+            w = 1.0 / ((1.0 - rho) + data_var)
+            precision += w
+            weighted += w * data_theta
+            used += 1
+        if not used:
+            return 0.0, 1.0
+        g_mean, g_var = weighted / precision, 1.0 / precision
+        return g_mean, math.sqrt(g_var + (1.0 - rho))
 
-        if guessing_c:
-            score = discrimination_a * (actual - expected) * (expected - guessing_c) / ((1.0 - guessing_c) * expected)
-        else:
-            score = discrimination_a * (actual - expected)
+    # ── item difficulty from a population correct rate ────────────────
+    def _population_correct_rate(self, difficulty_b: float, guessing_c: float) -> float:
+        """Share of a theta ~ N(0, 1) population answering an item of difficulty b correctly."""
+        weights = [math.exp(-t * t / 2.0) for t in self.GRID]
+        hit = sum(w * self.get_expected_score(t, difficulty_b, 1.0, guessing_c) for t, w in zip(self.GRID, weights))
+        return hit / sum(weights)
 
-        new_theta = current_theta + k_eff * score
-        return max(-3.0, min(3.0, new_theta))
+    def b_from_correct_rate(self, rate: float, guessing_c: float = 0.25) -> float:
+        """
+        The b at which a theta ~ N(0, 1) population answers correctly at `rate` (0-1).
+        Bisection; clamped to [-3, 3] (a rate at or below the guessing floor gives 3).
+        """
+        lo, hi = -3.0, 3.0
+        if rate >= self._population_correct_rate(lo, guessing_c):
+            return lo
+        if rate <= self._population_correct_rate(hi, guessing_c):
+            return hi
+        for _ in range(40):
+            mid = (lo + hi) / 2.0
+            if self._population_correct_rate(mid, guessing_c) > rate:
+                lo = mid
+            else:
+                hi = mid
+        return (lo + hi) / 2.0
 
+    # ── batch MAP (used for item calibration) ─────────────────────────
     def estimate_theta_map(
         self,
         responses: list[bool],
@@ -176,8 +225,6 @@ class DSEAdaptiveEngine:
         Batch MAP/MLE via Newton-Raphson over full response history.
 
         Solves for theta that maximises log L + log Prior.
-        More accurate than sequential SGD for reporting and for next-difficulty decisions
-        after a session.
 
         Returns {theta, se, iterations, converged}
         """
@@ -196,8 +243,6 @@ class DSEAdaptiveEngine:
 
         prior_var = prior_sd ** 2
         theta = prior_mean  # start at prior
-
-        # Use sequential estimate as warm start if available? caller can pass mean difficulties
 
         for it in range(1, max_iter + 1):
             first_deriv = 0.0  # d/dθ log posterior
@@ -324,6 +369,17 @@ class DSEAdaptiveEngine:
         p = self.get_expected_score(theta, 0.0, 1.0, 0.0)
         return round(p * 100, 1)
 
+    @staticmethod
+    def confidence_band(se: float) -> str:
+        """
+        How far to trust a θ whose posterior SD is `se`.
+
+        With adaptive item choice the SD falls from 1.0 (nothing answered) to about
+        0.68 after 10 answers, 0.57 after 20 and 0.49 after 40; recency weighting
+        keeps it from going much below 0.4.
+        """
+        return "high" if se < 0.5 else "medium" if se < 0.7 else "low"
+
     # ── session evaluation ────────────────────────────────────────────
     def evaluate_session(
         self,
@@ -334,7 +390,8 @@ class DSEAdaptiveEngine:
         avg_se: float = None,
     ) -> dict:
         """
-        Enriched evaluation: primary threshold 90% accuracy, secondary signals from theta gain & SE.
+        Session feedback rating from this session's accuracy (plus theta gain & SE).
+        It is feedback only — whether the topic is passed is decided from the posterior.
 
         Returns {action, accuracy, theta_gain, se, confidence, message}
         Actions: EXCELLENT | GOOD | NEEDS_PRACTICE
@@ -370,8 +427,7 @@ class DSEAdaptiveEngine:
             result["theta_gain"] = round(theta_after - theta_before, 2)
         if avg_se is not None:
             result["se"] = round(avg_se, 3)
-            # confidence band
-            result["confidence"] = "high" if avg_se < 0.35 else "medium" if avg_se < 0.6 else "low"
+            result["confidence"] = self.confidence_band(avg_se)
 
         # Keep original keys so old clients still work
         return result

@@ -1,0 +1,1532 @@
+{
+ "topic": "J-14",
+ "title": "課題 14\t 坐標幾何",
+ "source_files": [
+  "Junior_DSE_14c-2025.docx",
+  "Junior_DSE_Sol_14c-2025.docx"
+ ],
+ "key_points": [
+  "點的變換",
+  "\t  設 P 的坐標為 (x, y)，而 P′ 為其經變換所得的影像。",
+  "變換的方法 | P′ 的坐標\n平移 | 向右方平移 a 單位 | (x + a, y)\n | 向左方平移 b 單位 | (x – b, y)\n | 向上方平移 c 單位 | (x, y + c)\n | 向下方平移 d 單位 | (x, y – d)\n反射 | 沿 x 軸反射 | (x, –y)\n | 沿 y 軸反射 | (–x, y)\n旋轉 | 繞原點按逆時針方向旋轉 90°\n(或繞原點按順時針方向旋轉 270°) | (–y, x)\n | 繞原點按逆時針方向旋轉 180°\n(或繞原點按順時針方向旋轉 180°) | (–x, –y)\n | 繞原點按逆時針方向旋轉 270°\n(或繞原點按順時針方向旋轉 90°) | (y, –x)",
+  "距離公式",
+  "[[IMG:j14q_01.png]]在直角坐標平面上，任意兩點 A(x1, y1) 與 B(x2, y2) 之間的距離 可用以下公式計算： [[FORMULA?]]",
+  "斜率公式",
+  "通過 A(x1, y1) 和 B(x2, y2) 的直線的斜率 m 可用以下公式求得： [[FORMULA?]]",
+  "平行線與垂直線",
+  "設直線L1 和 L2 的斜率分別為 m1 和 m2。\n(a)\t平行線 (i)\t若 L1 // L2，則 m1 = m2。 (ii)\t若 m1 = m2，則 L1 // L2。 [[IMG:j14q_02.png]] | (b)\t垂直線 (i)\t若 [[FORMULA?]]，則 [[FORMULA?]]。 (ii)\t若 [[FORMULA?]]，則 [[FORMULA?]]。 [[IMG:j14q_03.png]]",
+  "中點公式",
+  "若 M(x, y) 是連接A(x1, y1) 和 B(x2, y2) 的線段的中點，則 [[FORMULA?]]，[[FORMULA?]] | [[IMG:j14q_04.png]]"
+ ],
+ "questions": [
+  {
+   "num": 1,
+   "section": "open",
+   "lines": [
+    "1.\t在圖中，點 A 和點 B 的坐標分別為 (2, 7) 和 (7, 3)。 \tB 向下方平移 5 單位至 B’。",
+    "\t(a)\t寫出 B’ 的坐標。",
+    "\t(b)\tOA 和 OB’ 的長度是否相等？試解釋你的答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學會考 2006 卷一 第7題",
+    "x",
+    "y",
+    "O",
+    "A(2, 7)",
+    "B(7, 3)"
+   ],
+   "notes_trailing": [
+    "x",
+    "y",
+    "O",
+    "P(2, 8)",
+    "Q(6, 6)",
+    "~香港中學會考 2006 卷一 第7題"
+   ],
+   "source": "香港中學會考 2006 卷一 第7題",
+   "is_new": false,
+   "exam_year": 2006,
+   "paper": "一",
+   "figure": "j14_q01.png"
+  },
+  {
+   "num": 2,
+   "section": "open",
+   "lines": [
+    "2.\t在圖中，點 P 和點 Q 的坐標分別為 (2, 8) 和 (6, 6)。 \tP 繞原點 O 按逆時針方向旋轉 90° 至 P’。Q’ 為 Q \t沿 y 軸反射所得的影像。",
+    "\t(a)\t寫出 P’ 和 Q’ 的坐標。",
+    "\t(b)\tPQ 和 P’Q’ 的長度是否相等？試解釋你的答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "x",
+    "y",
+    "O",
+    "P(2, 8)",
+    "Q(6, 6)",
+    "~香港中學會考 2006 卷一 第7題"
+   ],
+   "notes_trailing": [
+    "x",
+    "y",
+    "O",
+    "C(–5, 2)",
+    "D(3, 4)",
+    "~香港中學會考 2009 卷一 第9題"
+   ],
+   "source": "香港中學會考 2006 卷一 第7題",
+   "is_new": false,
+   "exam_year": 2006,
+   "paper": "一",
+   "figure": "j14_q02.png"
+  },
+  {
+   "num": 3,
+   "section": "open",
+   "lines": [
+    "3.\t在圖中，點 C 和點 D 的坐標分別為 (-5, 2) 和",
+    "\t(3, 4)。C 繞原點 O 按逆時針方向旋轉 180° 至 C’。\tD’ 為 D 沿 x 軸反射所得的影像。",
+    "\t(a)\t寫出 C’ 和 D’ 的坐標。",
+    "\t(b)\tCD 是否平行於 C’D’？試解釋你的答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "x",
+    "y",
+    "O",
+    "C(–5, 2)",
+    "D(3, 4)",
+    "~香港中學會考 2009 卷一 第9題"
+   ],
+   "notes_trailing": [
+    "x",
+    "y",
+    "O",
+    "P(6, –4)",
+    "~香港中學文憑 樣本試卷 卷一 第8題"
+   ],
+   "source": "香港中學會考 2009 卷一 第9題",
+   "is_new": false,
+   "exam_year": 2009,
+   "paper": "一",
+   "figure": "j14_q03.png"
+  },
+  {
+   "num": 4,
+   "section": "open",
+   "lines": [
+    "4.\t在圖中，點 P 的坐標為 (6, -4)。P 繞原點 O 按 \t順時針方向旋轉 270° 至 P’。P’ 向左方平移 7 單位 \t至 P’’。",
+    "\t(a)\t寫出 P’ 和 P’’ 的坐標。",
+    "\t(b)\tOP’ 是否垂直於 PP’’？試解釋你的答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "x",
+    "y",
+    "O",
+    "P(6, –4)",
+    "~香港中學文憑 樣本試卷 卷一 第8題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2008 卷一 第12題",
+    "x",
+    "y",
+    "O",
+    "A(–3, 5)"
+   ],
+   "source": "香港中學文憑 樣本試卷 卷一 第8題",
+   "is_new": false,
+   "exam_year": null,
+   "paper": "一",
+   "figure": "j14_q04.png"
+  },
+  {
+   "num": 5,
+   "section": "open",
+   "lines": [
+    "5.\t在圖中，點 A的坐標為 (-3, 5)。A 繞原點 O 按逆時針\t方向旋轉 90° 至 B。C 為 A 沿 y 軸反射所得的影像。",
+    "\t(a)\t寫出 B 和 C 的坐標。",
+    "\t(b)\tO、B 和 C 是否共線？試解釋你的答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "x",
+    "y",
+    "O",
+    "A(–3, 5)"
+   ],
+   "notes_trailing": [
+    "x",
+    "y",
+    "O",
+    "X(8, –6)",
+    "~香港中學會考 2008 卷一 第12題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null,
+   "figure": "j14_q05.png"
+  },
+  {
+   "num": 6,
+   "section": "open",
+   "lines": [
+    "6.\t在圖中，點 X 的坐標為 (8, -6)。X 繞原點 O 按",
+    "\t順時針方向旋轉 90° 至 Y。Z 為 X 沿 x 軸反射所得\t的影像。",
+    "\t(a)\t寫出 Y 和 Z 的坐標。",
+    "\t(b)\tO、Y 和 Z 是否共線？試解釋你的答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "x",
+    "y",
+    "O",
+    "X(8, –6)",
+    "~香港中學會考 2008 卷一 第12題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷一 第7題"
+   ],
+   "source": "香港中學會考 2008 卷一 第12題",
+   "is_new": false,
+   "exam_year": 2008,
+   "paper": "一",
+   "figure": "j14_q06.png"
+  },
+  {
+   "num": 7,
+   "section": "open",
+   "lines": [
+    "7.\t點 A 和 B 的坐標分別為 (7, −8) 和 (−5, −2)。A 繞原點 O 按順時針方向旋轉 90° 至",
+    "\tA’。B’ 為 B 沿 x 軸反射所得的影像。",
+    "\t(a)\t寫出 A’ 和 B’ 的坐標。",
+    "\t(b)\t求 A’B’ 的斜率。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷一 第7題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷一 第7題"
+   ],
+   "source": "香港中學文憑 2022 卷一 第7題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "一"
+  },
+  {
+   "num": 8,
+   "section": "open",
+   "lines": [
+    "8.\t點 P 和 Q 的坐標分別為 (−3, −2) 和 (6, −4)。P 繞原點 O 按順時針方向旋轉 270°",
+    "\t至 P’。Q’ 為 Q 沿 y 軸反射所得的影像。",
+    "\t(a)\t寫出 P’ 和 Q’ 的坐標。",
+    "\t(b)\t求 P’Q’ 的斜率。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷一 第7題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷一 第7題"
+   ],
+   "source": "香港中學文憑 2022 卷一 第7題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "一"
+  },
+  {
+   "num": 9,
+   "section": "open",
+   "lines": [
+    "9.\t點 R 和 S 的坐標分別為 (9, −6) 和 (−8, 1)。R 繞原點 O 按逆時針方向旋轉 270° 至",
+    "\tR’。S’ 為 S 沿 x 軸反射所得的影像。",
+    "\t(a)\t寫出 R’ 和 S’ 的坐標。",
+    "\t(b)\t求 R’S’ 的斜率。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷一 第7題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷一 第8題"
+   ],
+   "source": "香港中學文憑 2022 卷一 第7題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "一"
+  },
+  {
+   "num": 10,
+   "section": "open",
+   "lines": [
+    "10.\t點 C 和點 D 的坐標分別為 (-6, -3) 和 (9, -7)。C 繞原點 O 按逆時針方向旋轉 180° \t至 C’。D 向左方平移 14 單位至 D’。",
+    "\t(a)\t寫出 C’ 和 D’ 的坐標。",
+    "\t(b)\t證明 CD 不垂直於 C’D’。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷一 第8題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2017 卷一 第6題"
+   ],
+   "source": "香港中學文憑 2014 卷一 第8題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "一"
+  },
+  {
+   "num": 11,
+   "section": "open",
+   "lines": [
+    "11.\t點 E 和點 F 的坐標分別為 (5, -3) 和 (-7, 7)。E 繞原點按順時針方向旋轉 90° 至 \tE’。F 沿 y 軸反射至 F’。",
+    "\t(a)\t寫出 E’ 和 F’ 的坐標。",
+    "\t(b)\t證明 EF 垂直於 E’F’。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2017 卷一 第6題"
+   ],
+   "notes_trailing": [
+    "新題目",
+    "~香港中學文憑 2025 卷一 第4題"
+   ],
+   "source": "香港中學文憑 2017 卷一 第6題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "一"
+  },
+  {
+   "num": 12,
+   "section": "open",
+   "lines": [
+    "12.\t點 D 的坐標為 (9, −15)。D 繞原點 O 按順時針方向旋轉 90° 至 E。",
+    "(a)\t寫出 E 的坐標。",
+    "(b)\t假設 E 向上方平移 k 單位至點 F。若 ∠DOF = 180°，求 k。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "新題目",
+    "~香港中學文憑 2025 卷一 第4題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2025 卷一 第4題",
+    "新題目"
+   ],
+   "source": "香港中學文憑 2025 卷一 第4題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "一"
+  },
+  {
+   "num": 13,
+   "section": "open",
+   "lines": [
+    "13.\t點 P 的坐標為 (64, −16)。P 繞原點 O 按逆時針方向旋轉 90° 至 Q。",
+    "(a)\t寫出 Q 的坐標。",
+    "(b)\t假設 Q 向下方平移 m 單位至點 R。若 P、O 與 R 共線，求 m。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "新題目"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2011 卷一 第8題"
+   ],
+   "source": null,
+   "is_new": true,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 14,
+   "section": "open",
+   "lines": [
+    "14.\t點 P 的坐標為 (-9, 3)。P 繞原點 O 按逆時針方向旋轉 90° 至 Q。R 為 P 向右方",
+    "\t平移 24 單位所得的影像。",
+    "\t(a)\t求 Q 和 R 的坐標。",
+    "\t(b)\t設 M 為 QR 的中點。O、M 和 P 是否共線？試解釋你的答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學會考 2011 卷一 第8題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2007 卷一 第13題",
+    "y",
+    "P",
+    "x",
+    "O",
+    "Q",
+    "R"
+   ],
+   "source": "香港中學會考 2011 卷一 第8題",
+   "is_new": false,
+   "exam_year": 2011,
+   "paper": "一"
+  },
+  {
+   "num": 15,
+   "section": "open",
+   "lines": [
+    "15.\t圖中所示為一個三角形，其頂點為 P(1, a)、Q(b, -2) 和 \tR(2, -2)。已知 PQ = QR 及 PR 的斜率為 -5。",
+    "\t(a)\t求 a 和 b 的值。",
+    "\t(b)\t(i)\t求 △PQR 的面積。",
+    "\t\t(ii)\tS 是 PR 上的一點，使 QS ⊥ PR。證明 QS",
+    "\t\t\t的長度為 \\(\\frac{65\\sqrt{26}}{26}\\) 單位。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學會考 2007 卷一 第13題",
+    "y",
+    "P",
+    "x",
+    "O",
+    "Q",
+    "R"
+   ],
+   "notes_trailing": [
+    "P(5, 36)",
+    "Q(29, 26)",
+    "y",
+    "x",
+    "O",
+    "R",
+    "~香港中學會考 2010 卷一 第12題"
+   ],
+   "source": "香港中學會考 2007 卷一 第13題",
+   "is_new": false,
+   "exam_year": 2007,
+   "paper": "一",
+   "figure": "j14_q15.png"
+  },
+  {
+   "num": 16,
+   "section": "open",
+   "lines": [
+    "16.\t在圖中，通過 P 和 Q 的直線垂直於通過 P 和 R",
+    "\t的直線，其中 R 是 x 軸上的一點。",
+    "\t(a)\t求 R 的坐標。",
+    "\t(b)\t求 △PQR 的面積。",
+    "\t(c)\t一條通過 P 的直線與線段 QR 相交於 S，使",
+    "\t\t△PQS 的面積為 169 平方單位。",
+    "\t\t\t設 QS : SR = a : 1。求 a 的值。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "P(5, 36)",
+    "Q(29, 26)",
+    "y",
+    "x",
+    "O",
+    "R",
+    "~香港中學會考 2010 卷一 第12題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷一 第12題"
+   ],
+   "source": "香港中學會考 2010 卷一 第12題",
+   "is_new": false,
+   "exam_year": 2010,
+   "paper": "一",
+   "figure": "j14_q16.png"
+  },
+  {
+   "num": 17,
+   "section": "open",
+   "lines": [
+    "17.\t把原點記為 O。",
+    "(a)\tW 和 X 均為正 x 軸上的點，使 W 的 x 坐標大於 X 的 x 坐標。Y 是一點，其坐標為 (a, am)，使 XY 為一條鉛垂線及 WX = XY，其中 a 和 m 均為正常數。設 Z 為一點，使 WXYZ 為一個正方形。試以 m 表示 OZ 的斜率。",
+    "(b)\t點 E 和點 F 的坐標分別為 (8, 12) 和 (36, 0)。設 G 和 H 分別為 OE 和 EF 上的點，而 J 和 K 均為 x 軸上的點。若四邊形 GHJK 為一個正方形，求 G 的\nx 坐標。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷一 第12題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷一 第12題"
+   ],
+   "source": "香港中學文憑 2024 卷一 第12題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "一"
+  },
+  {
+   "num": 18,
+   "section": "open",
+   "lines": [
+    "18.\t把原點記為 O。",
+    "(a)\tP 和 Q 均為正 x 軸上的點，使 P 的 x 坐標大於 Q 的 x 坐標。R 是一點，其坐標為 (r, −kr)，使 QR 為一條鉛垂線及 PQ = QR，其中 k 和 r 均為正常數。設 S 為一點，使 PQRS 為一個正方形。試以 k 表示 OS 的斜率。",
+    "(b)\t點 U 和點 V 的坐標分別為 (10, −18) 和 (18, 0)。設 A 和 B 分別為 OU 和 UV 上的點，而 C 和 D 均為 x 軸上的點。若四邊形 ABCD 為一個正方形，求 A 的 x 坐標。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷一 第12題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2024 卷一 第12題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "一"
+  },
+  {
+   "num": 19,
+   "section": "mcq",
+   "lines": [
+    "19.\t點 P 的坐標為 (8, -7)。P 向上方平移 9 單位至點 Q。Q 繞原點按逆時針方向旋轉 \t90° 至點 R。求 R 的 x 坐標。",
+    "\tA.\t-8\t\t\t\t\t\t\t\tB.\t-2",
+    "\tC.\t2\t\t\t\t\t\t\t\tD.\t8"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷二 第25題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷二 第25題"
+   ],
+   "source": "香港中學文憑 2019 卷二 第25題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "二"
+  },
+  {
+   "num": 20,
+   "section": "mcq",
+   "lines": [
+    "20.\t點 X 的坐標為 (3, -9)。X 向左方平移 7 單位至點 Y。Y 繞原點按順時針方向旋轉 \t90° 至點 Z。求 Z 的 y 坐標。",
+    "\tA.\t-9\t\t\t\t\t\t\t\tB.\t-4",
+    "\tC.\t4\t\t\t\t\t\t\t\tD.\t9"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷二 第25題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷二 第23題"
+   ],
+   "source": "香港中學文憑 2019 卷二 第25題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "二"
+  },
+  {
+   "num": 21,
+   "section": "mcq",
+   "lines": [
+    "21.\t點 A 的坐標為 (−2, 8)。A 沿 x 軸反射至點 B。B 繞原點按順時針方向旋轉 90° 至",
+    "\t點 C。求 C 的 x 坐標。",
+    "\tA.\t-8\t\t\t\t\t\t\t\tB.\t-2",
+    "\tC.\t2\t\t\t\t\t\t\t\tD.\t8"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷二 第23題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷二 第23題"
+   ],
+   "source": "香港中學文憑 2021 卷二 第23題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二"
+  },
+  {
+   "num": 22,
+   "section": "mcq",
+   "lines": [
+    "22.\t點 D 的坐標為 (−1, −6)。D 沿 y 軸反射至點 E。E 繞原點按逆時針方向旋轉 90°",
+    "\t至點 F。求 F 的 y 坐標。",
+    "\tA.\t-6\t\t\t\t\t\t\t\tB.\t-1",
+    "\tC.\t1\t\t\t\t\t\t\t\tD.\t6"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷二 第23題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 樣本試卷 卷二 第26題"
+   ],
+   "source": "香港中學文憑 2021 卷二 第23題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二"
+  },
+  {
+   "num": 23,
+   "section": "mcq",
+   "lines": [
+    "23.\t已知 L 為一條通過點 (2, -3) 的鉛垂線。求點 (-5, 1) 沿 L 反射所得的影像的坐標。",
+    "\tA.\t(-5, -4)\t\t\t\t\t\t\tB.\t(-5, 5)",
+    "\tC.\t(1, 1)\t\t\t\t\t\t\tD.\t(9, 1)"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 樣本試卷 卷二 第26題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷二 第24題"
+   ],
+   "source": "香港中學文憑 樣本試卷 卷二 第26題",
+   "is_new": false,
+   "exam_year": null,
+   "paper": "二"
+  },
+  {
+   "num": 24,
+   "section": "mcq",
+   "lines": [
+    "24.\t點 A 的坐標為 (−2, 7)，而 L 為一條通過點 (1, 8) 的鉛垂線。A 繞原點按順時針方向旋轉 90° 至點 B，然後 B 沿 L 反射至點 C。求 C 的 x 坐標。",
+    "\tA.\t−5\t\t\t\t\t\t\t\tB.\t0",
+    "\tC.\t4\t\t\t\t\t\t\t\tD.\t9"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷二 第24題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷二 第24題"
+   ],
+   "source": "香港中學文憑 2024 卷二 第24題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "二"
+  },
+  {
+   "num": 25,
+   "section": "mcq",
+   "lines": [
+    "25.\t點 P 的坐標為 (4, 5)，而 L 為一條通過點 (6, −3) 的水平線。P 繞原點按逆時針方向旋轉 180° 至點 Q，然後 Q 沿 L 反射至點 R。求 R 的 y 坐標。",
+    "\tA.\t−11\t\t\t\t\t\t\t\tB.\t−10",
+    "\tC.\t−2\t\t\t\t\t\t\t\tD.\t−1"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷二 第24題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2008 卷二 第32題",
+    "L1",
+    "x",
+    "y",
+    "O",
+    "L3",
+    "L4",
+    "L2"
+   ],
+   "source": "香港中學文憑 2024 卷二 第24題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "二"
+  },
+  {
+   "num": 26,
+   "section": "mcq",
+   "lines": [
+    "26.\t在圖中，L1、L2、L3 和 L4 都是直線。若 \tm1、m2、m3 和 m4 分別為 L1、L2、L3 和 \tL4 的斜率，下列何者必為正確？",
+    "\tA.\t\\(m_{1}>m_{2}>m_{3}>m_{4}\\)",
+    "\tB.\t\\(m_{1}>m_{2}>m_{4}>m_{3}\\)",
+    "\tC.\t\\(m_{2}>m_{1}>m_{3}>m_{4}\\)",
+    "\tD.\t\\(m_{2}>m_{1}>m_{4}>m_{3}\\)"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學會考 2008 卷二 第32題",
+    "L1",
+    "x",
+    "y",
+    "O",
+    "L3",
+    "L4",
+    "L2"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2005 卷二 第31題"
+   ],
+   "source": "香港中學會考 2008 卷二 第32題",
+   "is_new": false,
+   "exam_year": 2008,
+   "paper": "二",
+   "figure": "j14_q26.png"
+  },
+  {
+   "num": 27,
+   "section": "mcq",
+   "lines": [
+    "27.\tP(9, -6) 和 Q(-2, -5) 是直角坐標平面上的兩點。若 R 是 x 軸上的一點，使",
+    "\tPR = QR，則 R 的 x 坐標為",
+    "\tA.\t-4。\t\t\t\t\t\t\tB.\t0。",
+    "\tC.\t1。\t\t\t\t\t\t\t\tD.\t4。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學會考 2005 卷二 第31題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2008 卷二 第29題"
+   ],
+   "source": "香港中學會考 2005 卷二 第31題",
+   "is_new": false,
+   "exam_year": 2005,
+   "paper": "二"
+  },
+  {
+   "num": 28,
+   "section": "mcq",
+   "lines": [
+    "28.\t點 A 和點 B 的坐標分別為 (c, -6) 和 (9, d)。若 AB 的中點的坐標為 (1, -4)，則 c =",
+    "\tA.\t-5。\t\t\t\t\t\t\tB.\t5。",
+    "\tC.\t-7。\t\t\t\t\t\t\tD.\t7。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學會考 2008 卷二 第29題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2005 卷二 第32題"
+   ],
+   "source": "香港中學會考 2008 卷二 第29題",
+   "is_new": false,
+   "exam_year": 2008,
+   "paper": "二"
+  },
+  {
+   "num": 29,
+   "section": "mcq",
+   "lines": [
+    "29.\t在圖中，PQRS 是一個平行四邊形。",
+    "\tR 的坐標為",
+    "\tA.\t(5, 2)。\t\t\t\t\t\t\tB.\t(5, 3)。",
+    "\tC.\t(6, 2)。\t\t\t\t\t\t\tD.\t(6, 3)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "y",
+    "x",
+    "O",
+    "P(–6, 2)",
+    "Q(–1, –1)",
+    "S(0, 6)",
+    "R"
+   ],
+   "notes_leading": [
+    "~香港中學會考 2005 卷二 第32題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2015 卷二 第42題"
+   ],
+   "source": "香港中學會考 2005 卷二 第32題",
+   "is_new": false,
+   "exam_year": 2005,
+   "paper": "二",
+   "figure": "j14_q29.png"
+  },
+  {
+   "num": 30,
+   "section": "mcq",
+   "lines": [
+    "30.\t設原點為 O。點 P 和點 Q 的坐標分別為 (-12, 36) 和 (-45, 0)。△OPQ 的垂心的",
+    "\ty 坐標為",
+    "\tA.\t11。\t\t\t\t\t\t\t\tB.\t12。",
+    "\tC.\t15。\t\t\t\t\t\t\tD.\t18。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷二 第42題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2015 卷二 第42題"
+   ],
+   "source": "香港中學文憑 2015 卷二 第42題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "二"
+  },
+  {
+   "num": 31,
+   "section": "mcq",
+   "lines": [
+    "31.\t設 O 為原點。點 A 和點 B 的坐標分別為 (0, -18) 和 (24, -6)。△OAB 的垂心的",
+    "\tx 坐標為",
+    "\tA.\t2。\t\t\t\t\t\t\t\tB.\t3。",
+    "\tC.\t12。\t\t\t\t\t\t\tD.\t18。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷二 第42題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013 卷二 第43題"
+   ],
+   "source": "香港中學文憑 2015 卷二 第42題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "二"
+  },
+  {
+   "num": 32,
+   "section": "mcq",
+   "lines": [
+    "32.\t設 O 為原點。若點 R 和點 S 的坐標分別為 (-24, 0) 和 (-24, -40)，則 △ORS 的\n\t外心的 x 坐標為",
+    "\tA.\t-24。\t\t\t\t\t\t\tB.\t-20。",
+    "\tC.\t-12。\t\t\t\t\t\t\tD.\t-6。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2013 卷二 第43題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013 卷二 第43題"
+   ],
+   "source": "香港中學文憑 2013 卷二 第43題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "二"
+  },
+  {
+   "num": 33,
+   "section": "mcq",
+   "lines": [
+    "33.\t設 O 為原點。若點 A 和點 B 的坐標分別為 (32, 40) 和 (52, 24)，則 △OAB 的外心\t的 y 坐標為",
+    "\tA.\t12。\t\t\t\t\t\t\tB.\t26。",
+    "\tC.\t32。\t\t\t\t\t\t\tD.\t40。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2013 卷二 第43題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2009 卷二 第52題"
+   ],
+   "source": "香港中學文憑 2013 卷二 第43題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "二"
+  },
+  {
+   "num": 34,
+   "section": "mcq",
+   "lines": [
+    "34.\t某三角形的兩個頂點的坐標為 (-12, 8) 和 (8, -2)。若該三角形的外心的坐標為",
+    "\t(-4, a)，則 a =",
+    "\tA.\t-7。\t\t\t\t\t\t\tB.\t-1。",
+    "\tC.\t0。\t\t\t\t\t\t\t\tD.\t3。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學會考 2009 卷二 第52題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷二 第41題"
+   ],
+   "source": "香港中學會考 2009 卷二 第52題",
+   "is_new": false,
+   "exam_year": 2009,
+   "paper": "二"
+  },
+  {
+   "num": 35,
+   "section": "mcq",
+   "lines": [
+    "35.\t設 O 為原點。A 的坐標為 (12, −12)。若 △OAB 的垂心的坐標為 (10, −2)，則 B 的",
+    "\tx 坐標是",
+    "\tA.\t-15。\t\t\t\t\t\t\tB.\t-3。",
+    "\tC.\t3。\t\t\t\t\t\t\t\tD.\t15。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷二 第41題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷二 第41題"
+   ],
+   "source": "香港中學文憑 2021 卷二 第41題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二"
+  },
+  {
+   "num": 36,
+   "section": "mcq",
+   "lines": [
+    "36.\t設 O 為原點。C 的坐標為 (−4, −4)。若 △OCD 的垂心的坐標為 (20, −10)，則 D 的",
+    "\ty 坐標是",
+    "\tA.\t-8。\t\t\t\t\t\t\tB.\t-2。",
+    "\tC.\t2。\t\t\t\t\t\t\t\tD.\t8。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷二 第41題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷二 第41題"
+   ],
+   "source": "香港中學文憑 2021 卷二 第41題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二"
+  },
+  {
+   "num": 37,
+   "section": "mcq",
+   "lines": [
+    "37.\t設 O 為原點。點 P 和點 Q 的坐標分別為 (0, p) 和 (q, 0)，其中 p 和 q 均為正數。",
+    "\t若 △OPQ 的外心位於方程 6x + 20y = 23p 的圖像上，則 p : q =",
+    "\tA.\t1 : 4。\t\t\t\t\t\t\tB.\t4 : 1。",
+    "\tC.\t3 : 13。\t\t\t\t\t\t\tD.\t13 : 3。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷二 第41題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷二 第41題"
+   ],
+   "source": "香港中學文憑 2022 卷二 第41題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二"
+  },
+  {
+   "num": 38,
+   "section": "mcq",
+   "lines": [
+    "38.\t設 O 為原點。點 R 和點 S 的坐標分別為 (r, 0) 和 (0, s)，其中 r 和 s 均為正數。",
+    "\t若 △ORS 的外心位於方程 8x + 14y = 31s 的圖像上，則 r : s =",
+    "\tA.\t1 : 6。\t\t\t\t\t\t\tB.\t6 : 1。",
+    "\tC.\t7 : 27。\t\t\t\t\t\t\tD.\t27 : 7。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷二 第41題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2022 卷二 第41題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二"
+  }
+ ],
+ "solutions": [
+  {
+   "num": 1,
+   "section": "open",
+   "lines": [
+    "1.\t(a)\tB’ 的坐標\\(\\begin{array}{l}=(7, 3-5)\\\\ =\\underline{(7, -2)}\\end{array}\\)",
+    "\t(b)\t\\(\\begin{array}{l}OA=\\sqrt{(2-0)^{2}+(7-0)^{2}}\\\\ =\\sqrt{53}\\end{array}\\)",
+    "\t\t\\(\\begin{array}{l}OB'=\\sqrt{(7-0)^{2}+(-2-0)^{2}}\\\\ =\\sqrt{53}\\end{array}\\)",
+    "\t\t∴\tOA 和 OB’ 的長度相等。"
+   ],
+   "images": []
+  },
+  {
+   "num": 2,
+   "section": "open",
+   "lines": [
+    "2.\t(a)\tP’ 的坐標\\(=\\underline{(-8, 2)}\\)",
+    "\t\tQ’ 的坐標\\(=\\underline{(-6, 6)}\\)",
+    "\t(b)\t\\(\\begin{array}{l}PQ=\\sqrt{(6-2)^{2}+(6-8)^{2}}\\\\ =\\sqrt{20}\\end{array}\\)",
+    "\t\t\\(\\begin{array}{l}P'Q'=\\sqrt{[-6-(-\\text{8})]^{2}+(6-2)^{2}}\\\\ =\\sqrt{20}\\end{array}\\)",
+    "\t\t∴\tPQ 和 P’Q’ 的長度相等。"
+   ],
+   "images": []
+  },
+  {
+   "num": 3,
+   "section": "open",
+   "lines": [
+    "3.\t(a)\tC’ 的坐標\\(=\\underline{(5, -2)}\\)",
+    "\t\tD’ 的坐標\\(=\\underline{(3, -4)}\\)",
+    "\t(b)\tCD 的斜率\\(\\begin{array}{l}=\\frac{4-2}{3-(-5)}\\\\ =\\frac{1}{4}\\end{array}\\)",
+    "\t\tC’D’ 的斜率\\(\\begin{array}{l}=\\frac{-2-(-4)}{5-3}\\\\ =1\\end{array}\\)",
+    "\t\t∵\tCD 的斜率 ≠ C’D’ 的斜率",
+    "\t\t∴\tCD 並不平行於 C’D’。"
+   ],
+   "images": []
+  },
+  {
+   "num": 4,
+   "section": "open",
+   "lines": [
+    "4.\t(a)\tP’ 的坐標\\(=\\underline{(4, 6)}\\)",
+    "\t\tP’’ 的坐標\\(\\begin{array}{l}=(4-7, 6)\\\\ =\\underline{(-3, 6)}\\end{array}\\)",
+    "\t(b)\tOP’ 的斜率\\(\\begin{array}{l}=\\frac{6-0}{4-0}\\\\ =\\frac{3}{2}\\end{array}\\)",
+    "\t\tPP’’ 的斜率\\(\\begin{array}{l}=\\frac{6-(-4)}{-3-6}\\\\ =-\\frac{10}{9}\\end{array}\\)",
+    "\t\t∵\tOP’ 的斜率 × PP’’ 的斜率\\(\\begin{array}{l}=\\frac{3}{2}\\times -\\frac{10}{9}\\\\ =-\\frac{5}{3}\\\\ \\ne -\\text{1}\\end{array}\\)",
+    "\t\t∴\tOP’ 並不垂直於 PP’’。"
+   ],
+   "images": []
+  },
+  {
+   "num": 5,
+   "section": "open",
+   "lines": [
+    "5.\t(a)\tB 的坐標\\(=\\underline{(-5, -3)}\\)",
+    "\t\tC 的坐標\\(=\\underline{(3, 5)}\\)",
+    "\t(b)\tOB 的斜率\\(\\begin{array}{l}=\\frac{0-(-3)}{0-(-5)}\\\\ =\\frac{3}{\\text{5}}\\end{array}\\)",
+    "\t\tOC 的斜率\\(\\begin{array}{l}=\\frac{5-0}{3-0}\\\\ =\\frac{5}{\\text{3}}\\end{array}\\)",
+    "\t\t∵\tOB 的斜率 ≠ OC 的斜率",
+    "\t\t∴\tO、B 和 C 並不共線。"
+   ],
+   "images": []
+  },
+  {
+   "num": 6,
+   "section": "open",
+   "lines": [
+    "6.\t(a)\tY 的坐標\\(=\\underline{(-6, -8)}\\)",
+    "\t\tZ 的坐標\\(=\\underline{(8, 6)}\\)",
+    "\t(b)\tOY 的斜率\\(\\begin{array}{l}=\\frac{0-(-8)}{0-(-6)}\\\\ =\\frac{4}{\\text{3}}\\end{array}\\)",
+    "\t\tOZ 的斜率\\(\\begin{array}{l}=\\frac{6-0}{8-0}\\\\ =\\frac{3}{\\text{4}}\\end{array}\\)",
+    "\t\t∵\tOY 的斜率 ≠ OZ 的斜率",
+    "\t\t∴\tO、Y 和 Z 並不共線。"
+   ],
+   "images": []
+  },
+  {
+   "num": 7,
+   "section": "open",
+   "lines": [
+    "7.\t(a)\tA’ 的坐標\\(=\\underline{(-8, -7)}\\)",
+    "\t\tB’ 的坐標\\(=\\underline{(-5,\\text{ 2})}\\)",
+    "\t(b)\tA’B’ 的斜率\\(\\begin{array}{l}=\\frac{2-(-7)}{-5-(-8)}\\\\ =\\frac{9}{3}\\\\ =\\underline{3}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 8,
+   "section": "open",
+   "lines": [
+    "8.\t(a)\tP’ 的坐標\\(=\\underline{(2, -3)}\\)",
+    "\t\tQ’ 的坐標\\(=\\underline{(-6, -4)}\\)",
+    "\t(b)\tP’Q’ 的斜率\\(\\begin{array}{l}=\\frac{-3-(-4)}{2-(-6)}\\\\ =\\underline{\\frac{1}{8}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 9,
+   "section": "open",
+   "lines": [
+    "9.\t(a)\tR’ 的坐標\\(=\\underline{(-6, -9)}\\)",
+    "\t\tS’ 的坐標\\(=\\underline{(-8, -1)}\\)",
+    "\t(b)\tR’S’ 的斜率\\(\\begin{array}{l}=\\frac{-1-(-9)}{-8-(-6)}\\\\ =\\frac{8}{-2}\\\\ =\\underline{-4}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 10,
+   "section": "open",
+   "lines": [
+    "10.\t(a)\tC’ 的坐標\\(=\\underline{(6, 3)}\\)",
+    "\t\tD’ 的坐標\\(\\begin{array}{l}=(9-14, -7)\\\\ =\\underline{(-5, -7)}\\end{array}\\)",
+    "\t(b)\tCD 的斜率\\(\\begin{array}{l}=\\frac{-7-(-3)}{9-(-6)}\\\\ =-\\frac{4}{\\text{15}}\\end{array}\\)",
+    "\t\tC’D’ 的斜率\\(\\begin{array}{l}=\\frac{3-(-7)}{6-(-5)}\\\\ =\\frac{10}{\\text{11}}\\end{array}\\)",
+    "\t\t∵\tCD 的斜率 × C’D’ 的斜率\\(\\begin{array}{l}=-\\frac{4}{15}\\times \\frac{10}{11}\\\\ =-\\frac{\\text{8}}{\\text{33}}\\\\ \\ne -\\text{1}\\end{array}\\)",
+    "\t\t∴\tCD 並不垂直於 C’D’。"
+   ],
+   "images": []
+  },
+  {
+   "num": 11,
+   "section": "open",
+   "lines": [
+    "11.\t(a)\tE’ 的坐標\\(=\\underline{(-3, -5)}\\)",
+    "\t\tF’ 的坐標\\(=\\underline{(7, 7)}\\)",
+    "\t(b)\tEF 的斜率\\(\\begin{array}{l}=\\frac{7-(-3)}{-7-5}\\\\ =-\\frac{5}{\\text{6}}\\end{array}\\)",
+    "\t\tE’F’ 的斜率\\(\\begin{array}{l}=\\frac{7-(-5)}{7-(-3)}\\\\ =\\frac{6}{\\text{5}}\\end{array}\\)",
+    "\t\t∵\tEF 的斜率 × E’F’ 的斜率\\(\\begin{array}{l}=-\\frac{5}{6}\\times \\frac{6}{5}\\\\ =-\\text{1}\\end{array}\\)",
+    "\t\t∴\tEF 垂直於 E’F’。"
+   ],
+   "images": []
+  },
+  {
+   "num": 12,
+   "section": "open",
+   "lines": [
+    "12.\t(a)\tE 的坐標\\(=\\underline{(-15,-\\text{9})}\\)",
+    "\t(b)\tF 的坐標 = (−15, −9 + k)",
+    "\t\t∵\t∠DOF = 180°",
+    "\t\t∴\tD、O 與 F 共線。",
+    "\t\t即\tOF 的斜率 = OD 的斜率",
+    "              \\(\\begin{array}{l}\\frac{-9+k-0}{-15-0}=\\frac{-15-0}{9-0}\\\\ -9+k=25\\\\ k=\\underline{34}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 13,
+   "section": "open",
+   "lines": [
+    "13.\t(a)\tQ 的坐標\\(\\begin{array}{l}=(-(-16),64)\\\\ =\\underline{(16,64)}\\end{array}\\)",
+    "\t(b)\tR 的坐標 = (16, 64 − m)",
+    "\t\t∵\tP、O 與 R 共線。",
+    "\t\t∴\tOR 的斜率 = OP 的斜率",
+    "              \\(\\begin{array}{l}\\frac{64-m-0}{16-0}=\\frac{-16-0}{64-0}\\\\ 64-m=-4\\\\ m=\\underline{68}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 14,
+   "section": "open",
+   "lines": [
+    "14.\t(a)\tQ 的坐標\\(=\\underline{(-3, -\\text{9})}\\)",
+    "\t\tR 的坐標\\(\\begin{array}{l}=(-9+24, 3)\\\\ =\\underline{(15, 3)}\\end{array}\\)",
+    "\t(b)\tM 的坐標\\(\\begin{array}{l}=\\left( \\frac{-3+15}{2}, \\frac{-9+3}{2} \\right)\\\\ =(6, -3)\\end{array}\\)",
+    "\t\tOM 的斜率\\(\\begin{array}{l}=\\frac{0-(-3)}{0-6}\\\\ =-\\frac{1}{\\text{2}}\\end{array}\\)",
+    "\t\tOP 的斜率\\(\\begin{array}{l}=\\frac{3-0}{-9-0}\\\\ =-\\frac{1}{\\text{3}}\\end{array}\\)",
+    "\t\t∵\tOM 的斜率 ≠ OP 的斜率",
+    "\t\t∴\tO、M 和 P 並不共線。"
+   ],
+   "images": []
+  },
+  {
+   "num": 15,
+   "section": "open",
+   "lines": [
+    "15.\t(a)\t∵\tPR 的斜率 = –5",
+    "\t\t∴\t   \\(\\begin{array}{l}\\frac{a-(-2)}{1-2}=-5\\\\ a+2=5\\\\ a=\\underline{3}\\end{array}\\)",
+    "\t\t∵\t\t\t\t   PQ = QR",
+    "\t\t∴\t\\(\\begin{array}{l}\\sqrt{(1-b)^{2}+[3-(-2)]^{2}}=2-b\\\\ (1-b)^{2}+25=(2-b)^{\\text{2}}\\\\ 1-2b+b^{2}+25=4-4b+b^{2}\\\\ 2b=-22\\\\ b=\\underline{-11}\\end{array}\\)",
+    "\t(b)\t(i)\t△PQR 的面積\\(\\begin{array}{l}=\\frac{1}{2}\\times [2-(-11)]\\times [3-(-2)] 平方單位\\\\ =\\frac{1}{\\text{2}}\\times 13\\times 5 平方單位\\\\ =\\underline{\\frac{65}{2} 平方單位}\\end{array}\\)",
+    "\t\t(ii)\t△PQR 的面積\\(=\\frac{1}{2}\\times PR\\times QS\\)",
+    "\t\t\t∵\t\t\t\t    △PQR的面積\\(=\\frac{65}{2} 平方單位\\)",
+    "\t\t\t∴\t\\(\\begin{array}{l}\\frac{1}{2}\\times \\sqrt{(2-1)^{2}+(-2-3)^{2}} 單位\\times QS=\\frac{65}{2} 平方單位\\\\ \\frac{1}{2}\\times \\sqrt{26} 單位\\times QS=\\frac{65}{\\text{2}} 平方單位\\\\ QS=\\frac{65}{\\sqrt{26}} 單位\\\\ =\\frac{65\\sqrt{26}}{26} 單位\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 16,
+   "section": "open",
+   "lines": [
+    "16.\t(a)\t設 R 的坐標為 (r, 0)。",
+    "\t\t∵\tPQ ⊥ PR",
+    "\t\t∴\tPQ 的斜率 × PR 的斜率 = –1",
+    "\t\t\t\t\t \\(\\begin{array}{l}\\frac{26-36}{29-5}\\times \\frac{36-0}{5-r}=-1\\\\ -\\frac{5}{12}\\times \\frac{36}{5-r}=-1\\\\ 15=5-r\\\\ r=-10\\end{array}\\)",
+    "\t\t∴\tR 的坐標為 (–10, 0)。",
+    "\t(b)\t\\(\\begin{array}{l}PQ=\\sqrt{(29-5)^{2}+(26-36)^{2}} 單位\\\\ =26 單位\\end{array}\\)",
+    "\t\t\\(\\begin{array}{l}PR=\\sqrt{[(5-(-10)]^{2}+(36-0)^{2}} 單位\\\\ =39 單位\\end{array}\\)",
+    "\t\t△PQR 的面積\\(\\begin{array}{l}=\\frac{1}{2}\\times PQ\\times PR\\\\ =\\frac{1}{2}\\times 26\\times 39 平方單位\\\\ =\\underline{507 平方單位}\\end{array}\\)",
+    "\t(c)\t△PQS 的面積與 △PRS 的面積之比為 a : 1。",
+    "\t\t\\(\\begin{array}{l}\\frac{169}{507-169}=\\frac{a}{1}\\\\ 169=338a\\\\ a=\\underline{\\frac{1}{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 17,
+   "section": "open",
+   "lines": [
+    "17.\t(a)\t∵\tXY 是一條鉛垂線。",
+    "\t\t∴\tX 的坐標 = (a, 0)",
+    "\t\t∵\tWX = XY",
+    "\t\t∴\tW 的坐標 = (a + am, 0)",
+    "\t\t∵\tWXYZ 是一個正方形。",
+    "\t\t∴\tZ 的坐標 = (a + am, am)",
+    "\t\tOZ 的斜率\\(\\begin{array}{l}=\\frac{am-0}{(a+am)-0}\\\\ =\\frac{am}{a(1+m)}\\\\ =\\underline{\\frac{m}{1+m}}\\end{array}\\)",
+    "\t(b)\t設 G 的坐標為 (a, am)。",
+    "\t\tOG 的斜率 = OE 的斜率",
+    "\t\t     \\(\\begin{array}{l}\\frac{am-0}{a-0}=\\frac{12-0}{8-0}\\\\ m=\\frac{3}{2}\\end{array}\\)",
+    "\t\t設 H 的坐標為 (h, k)。",
+    "\t\t由 (a)，",
+    "\t\tOH 的斜率\\(=\\frac{\\frac{3}{2}}{1+\\frac{3}{2}}\\)",
+    "\t\t       \\(\\begin{array}{l}\\frac{k-0}{h-0}=\\frac{3}{5}\\\\ k=\\frac{3}{5}h\\end{array}\\)",
+    "\t\tFH 的斜率 = EF 的斜率",
+    "\t\t     \\(\\begin{array}{l}\\frac{\\frac{3}{5}h-0}{h-36}=\\frac{12-0}{8-36}\\\\ \\frac{3}{5}h=-\\frac{3}{7}(h-36)\\\\ 7h=-5(h-36)\\\\ 7h=-5h+180\\\\ 12h=180\\\\ h=15\\end{array}\\)",
+    "\t\t∴\tH 的坐標\\(=\\left( 15,\\frac{3}{5}(15) \\right)=(15,9)\\)",
+    "\t\t∴\t正方形 GHJK 的邊長 = 9 單位",
+    "\t\tG 的 x 坐標\\(=15-9=\\underline{6}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 18,
+   "section": "open",
+   "lines": [
+    "18.\t(a)\t∵\tQR 是一條鉛垂線。",
+    "\t\t∴\tQ 的坐標 = (r, 0)",
+    "\t\t∵\tPQ = QR",
+    "\t\t∴\tP 的坐標 = (r + kr, 0)",
+    "\t\t∵\tPQRS 是一個正方形。",
+    "\t\t∴\tS 的坐標 = (r + kr, −kr)",
+    "\t\tOS 的斜率\\(\\begin{array}{l}=\\frac{-kr-0}{(r+kr)-0}\\\\ =\\frac{-kr}{r(1+k)}\\\\ =\\underline{-\\frac{k}{1+k}}\\end{array}\\)",
+    "\t(b)\t設 A 的坐標為 (r, −kr)。",
+    "\t\tOA 的斜率 = OU 的斜率",
+    "\t\t    \\(\\begin{array}{l}\\frac{-kr-0}{r-0}=\\frac{-18-0}{10-0}\\\\ -k=-\\frac{9}{5}\\\\ k=\\frac{9}{5}\\end{array}\\)",
+    "\t\t設 B 的坐標為 (a, b)。",
+    "\t\t由 (a)，",
+    "\t\tOB 的斜率\\(=-\\frac{\\frac{9}{5}}{1+\\frac{9}{5}}\\)",
+    "\t\t      \\(\\begin{array}{l}\\frac{b-0}{a-0}=-\\frac{9}{14}\\\\ b=-\\frac{9}{14}a\\end{array}\\)",
+    "\t\tBV 的斜率 = UV 的斜率",
+    "\t\t  \\(\\begin{array}{l}\\frac{-\\frac{9}{14}a-0}{a-18}=\\frac{0-(-18)}{18-10}\\\\ -\\frac{9}{14}a=\\frac{9}{4}(a-18)\\\\ -4a=14(a-18)\\\\ -4a=14a-252\\\\ 252=18a\\\\ a=14\\end{array}\\)",
+    "\t\t∴\tB 的坐標\\(=\\left( 14,-\\frac{9}{14}(14) \\right)=(14,-9)\\)",
+    "\t\t∴\t正方形 ABCD 的邊長 = 9 單位",
+    "\t\tA 的 x 坐標\\(=14-9=\\underline{5}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 19,
+   "section": "mcq",
+   "lines": [
+    "19.\t B",
+    "\tQ 的坐標\\(\\begin{array}{l}=(\\text{8}, -7+9)\\\\ =(8, 2)\\end{array}\\)",
+    "\tR 的坐標\\(=(-2, 8)\\)",
+    "\t∴\tR 的 x 坐標\\(=\\underline{-2}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 20,
+   "section": "mcq",
+   "lines": [
+    "20.\t C",
+    "\tY 的坐標\\(\\begin{array}{l}=(3-7, -9)\\\\ =(-4, -9)\\end{array}\\)",
+    "\tZ 的坐標\\(\\begin{array}{l}=(-9, -(-4))\\\\ =(-9, 4)\\end{array}\\)",
+    "\t∴\tZ 的 y 坐標\\(=\\underline{4}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 21,
+   "section": "mcq",
+   "lines": [
+    "21.\t A",
+    "\tB 的坐標\\(=(-2,-8)\\)",
+    "\tC 的坐標\\(\\begin{array}{l}=(-8,-(-2))\\\\ =(-8,2)\\end{array}\\)",
+    "\t∴\tC的 x 坐標\\(=\\underline{-8}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 22,
+   "section": "mcq",
+   "lines": [
+    "22.\t C",
+    "\tE 的坐標\\(\\begin{array}{l}=(-(-1),-6)\\\\ =(1,-6)\\end{array}\\)",
+    "\tF 的坐標\\(\\begin{array}{l}=(-(-6),1)\\\\ =(6,1)\\end{array}\\)",
+    "\t∴\tF 的 y 坐標\\(=\\underline{1}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 23,
+   "section": "mcq",
+   "lines": [
+    "23.\t D",
+    "\tL 與點 (2, –3) 之間的距離\\(\\begin{array}{l}=2-(-5)\\\\ =7\\end{array}\\)",
+    "\t該影像的坐標\\(\\begin{array}{l}=(2+7, 1)\\\\ =\\underline{(9,\\text{ 1})}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 24,
+   "section": "mcq",
+   "lines": [
+    "24.\t A",
+    "\tB 的坐標 = (7, 2)",
+    "\tL 與 B 之間的距離\\(\\begin{array}{l}=7-1\\\\ =6\\end{array}\\)",
+    "\tC 的 x 坐標\\(\\begin{array}{l}=7-6\\times 2\\\\ =\\underline{-5}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 25,
+   "section": "mcq",
+   "lines": [
+    "25.\t D",
+    "\tQ 的坐標 = (−4, −5)",
+    "\tL 與 Q 之間的距離\\(\\begin{array}{l}=-3-(-5)\\\\ =2\\end{array}\\)",
+    "\tR 的 y 坐標\\(\\begin{array}{l}=-5+2\\times 2\\\\ =\\underline{-1}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 26,
+   "section": "mcq",
+   "lines": [
+    "26.\t D"
+   ],
+   "images": []
+  },
+  {
+   "num": 27,
+   "section": "mcq",
+   "lines": [
+    "27.\t D",
+    "\t設 R 的坐標為 (x, 0)。",
+    "\t∵\t\t\t\t    PR = QR",
+    "\t∴\t\\(\\begin{array}{l}\\sqrt{(x-9)^{2}+[0-(-6)]^{2}}=\\sqrt{[x-(-2)]^{2}+[0-(-5)]^{2}}\\\\ x^{2}-18x+81+36=x^{2}+4x+4+25\\\\ 88=22x\\\\ x=\\text{4}\\end{array}\\)",
+    "\t∴\tR 的 x 坐標是 4。"
+   ],
+   "images": []
+  },
+  {
+   "num": 28,
+   "section": "mcq",
+   "lines": [
+    "28.\t C",
+    "\t\\(\\begin{array}{l}\\frac{c+9}{2}=1\\\\ c+9=2\\\\ c=\\underline{-7}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 29,
+   "section": "mcq",
+   "lines": [
+    "29.\t B",
+    "\t設 PR 與 QS 的交點為 T。",
+    "\t∵\tQT = TS  (平行四邊形對角線)",
+    "\t∴\tT 是 QS 的中點。",
+    "\tT 的坐標\\(\\begin{array}{l}=\\left( \\frac{-1+0}{2}, \\frac{-1+6}{2} \\right)\\\\ =\\left( -\\frac{1}{2}, \\frac{5}{2} \\right)\\end{array}\\)",
+    "\t設 R 的坐標為 (x, y)。",
+    "\t∵\tPT = TR  (平行四邊形對角線)",
+    "\t∴\tT 是 PR 的中點。",
+    "\t\t\\(\\begin{array}{l}-\\frac{1}{2}=\\frac{-6+x}{2} \\text{及} \\frac{5}{2}=\\frac{2+y}{2}\\\\ -1=-6+x \\text{及} 5=2+y\\\\ x=5 \\text{及} y=3\\end{array}\\)",
+    "\t∴\tR 的坐標\\(=\\underline{(5, 3)}\\)",
+    "\t另解",
+    "\t設 R 的坐標為 (x, y)。",
+    "\t∵\tPS 的斜率 = QR 的斜率",
+    "\t∴\t   \\(\\begin{array}{l}\\frac{6-2}{0-(-6)}=\\frac{y-(-1)}{x-(-1)}\\\\ \\frac{2}{3}=\\frac{y+1}{x+1}\\\\ 2x+2=3y+3\\\\ 2x=3y+1\\\\ x=\\frac{3y+1}{2} ......(1)\\end{array}\\)",
+    "\t∵\tPQ 的斜率 = SR 的斜率",
+    "\t∴\t\\(\\begin{array}{l}\\frac{-1-2}{-1-(-6)}=\\frac{y-6}{x-0}\\\\ \\frac{-3}{5}=\\frac{y-6}{x}\\\\ -3x=5y-30 ......(2)\\end{array}\\)",
+    "\t把 (1) 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}-3\\left( \\frac{3y+1}{2} \\right)=5y-30\\\\ -9y-3=10y-60\\\\ 57=19y\\\\ y=3\\end{array}\\)",
+    "\t把 y = 3 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}x=\\frac{3(3)+1}{2}\\\\ =5\\end{array}\\)",
+    "\t∴\tR 的坐標\\(=\\underline{(5, 3)}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 30,
+   "section": "mcq",
+   "lines": [
+    "30.\t A",
+    "\t如圖標明，",
+    "\t∵\tR 是 △OPQ 的兩條高線的交點。",
+    "\t∴\tR 是 △OPQ 的垂心。",
+    "\t設 R 的坐標為 (–12, y)。",
+    "\tPQ 的斜率\\(=\\frac{36-0}{-12-(-45)}=\\frac{12}{11}\\)",
+    "\tOR 的斜率\\(=\\frac{y-0}{-12-0}=-\\frac{y}{12}\\)",
+    "\t∵\tOR ⊥ PQ",
+    "\t∴\t \\(\\begin{array}{l}OR 的斜率\\times PQ 的斜率=-1\\\\ -\\frac{y}{12}\\times \\frac{12}{11}=-1\\\\ y=11\\end{array}\\)",
+    "\t∴\t△OPQ 的垂心的 y 坐標是 11。"
+   ],
+   "images": []
+  },
+  {
+   "num": 31,
+   "section": "mcq",
+   "lines": [
+    "31.\t B",
+    "\t如圖標明，",
+    "\t∵\tC 是 △OAB 的兩條高線的交點。",
+    "\t∴\tC 是 △OAB 的垂心。",
+    "\t設 C 的坐標為 (x, −6)。",
+    "\tAB 的斜率\\(=\\frac{-6-(-18)}{24-0}=\\frac{1}{2}\\)",
+    "\tOC 的斜率\\(=\\frac{-6-0}{x-0}=-\\frac{6}{x}\\)",
+    "\t∵\tOC ⊥ AB",
+    "\t∴\t\\(\\begin{array}{l}OC 的斜率\\times AB 的斜率=-1\\\\ -\\frac{6}{x}\\times \\frac{1}{2}=-1\\\\ x=3\\end{array}\\)",
+    "\t∴\t△OAB 的垂心的 x 坐標是 3。"
+   ],
+   "images": []
+  },
+  {
+   "num": 32,
+   "section": "mcq",
+   "lines": [
+    "32.\t C",
+    "\t如圖標明，",
+    "\t∵\tT 是 △ORS 的兩條垂直平分線的交點。",
+    "\t∴\tT 是 △ORS 的外心。",
+    "\t∵\tM 是OR 的中點，而 MT 是一條鉛垂線。",
+    "\t∴\t\\(\\begin{array}{l} T \\text{的} x \\text{坐標}= M \\text{的} x \\text{坐標}\\\\ =\\frac{-24+0}{2}\\\\ =-12\\end{array}\\)",
+    "\t∴\t△ORS 的外心的 x 坐標是 −12。"
+   ],
+   "images": []
+  },
+  {
+   "num": 33,
+   "section": "mcq",
+   "lines": [
+    "33.\t A",
+    "\tOA 的斜率\\(=\\frac{40-0}{32-0}=\\frac{5}{4}\\)",
+    "\tAB 的斜率\\(=\\frac{40-24}{32-52}=-\\frac{4}{5}\\)",
+    "\t∵\t\\(\\begin{array}{l}OA 的斜率\\times AB 的斜率=\\frac{5}{4}\\times \\left( -\\frac{4}{5} \\right)\\\\ =-1\\end{array}\\)",
+    "\t∴\tOA ⊥ AB",
+    "\t∴\t∠OAB = 90°",
+    "\t如圖標明，",
+    "\t∵\tC 是 △OAB 的兩條垂直平分線的交點。",
+    "\t∴\tC 是 △OAB 的外心。",
+    "\t∵\t∠OMC = ∠OAB",
+    "\t∴\tMC // AB\t\t(同位角相等)",
+    "\t∵\tMC // AB 及 OM = MA",
+    "\t∴\tOC = CB\t\t(截線定理)",
+    "\t∵\tC 是 OB 的中點。",
+    "\t∴\t\\(\\begin{array}{l} C \\text{的} y \\text{坐標}=\\frac{0+24}{2}\\\\ =12\\end{array}\\)",
+    "\t∴\t△OAB 的外心的 y 坐標是 12。"
+   ],
+   "images": []
+  },
+  {
+   "num": 34,
+   "section": "mcq",
+   "lines": [
+    "34.\t B",
+    "\t∵\t三角形的外心與該三角形的三個頂點等距。",
+    "\t∴\t\\(\\begin{array}{l}\\sqrt{[-4-(-12)]^{2}+(a-8)^{2}}=\\sqrt{(-4-8)^{2}+[a-(-2)]^{2}}\\\\ 64+a^{2}-16a+64=144+a^{2}+4a+4\\\\ -20=20a\\\\ a=\\underline{-1}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 35,
+   "section": "mcq",
+   "lines": [
+    "35.\t D",
+    "\t設 B 的坐標為 (h, k) 及 △OAB 的垂心為 C。",
+    "\t∵\tBO ⊥ AC",
+    "\t∴\tBO 的斜率 × AC 的斜率 = −1",
+    "\t             \\(\\begin{array}{l}\\frac{k-0}{h-0}\\times \\frac{-12-(-2)}{12-10}=-1\\\\ \\frac{k}{h}\\times (-5)=-1\\\\ k=\\frac{1}{5}h\\text{ ......(1)}\\end{array}\\)",
+    "\t∵\tAO ⊥ BC",
+    "\t∴\tAO 的斜率 × BC 的斜率 = −1",
+    "\t\t        \\(\\begin{array}{l}\\frac{-12-0}{12-0}\\times \\frac{k-(-2)}{h-10}=-1\\\\ -1\\times \\frac{k+2}{h-10}=-1\\\\ k+2=h-10\\\\ h-k=12\\text{ ......(2)}\\end{array}\\)",
+    "\t把 (1) 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}h-\\frac{1}{5}h=12\\\\ \\frac{4}{5}h=12\\\\ h=15\\end{array}\\)",
+    "\t∴\tB 的 x 坐標\\(=\\underline{15}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 36,
+   "section": "mcq",
+   "lines": [
+    "36.\t D",
+    "\t設 D 的坐標為 (h, k) 及 △OCD 的垂心為 E。",
+    "\t∵\tDO ⊥ CE",
+    "\t∴\tDO 的斜率 × CE 的斜率 = −1",
+    "\t\t        \\(\\begin{array}{l}\\frac{k-0}{h-0}\\times \\frac{-4-(-10)}{-4-20}=-1\\\\ \\frac{k}{h}\\times \\left( -\\frac{1}{4} \\right)=-1\\\\ h=\\frac{1}{4}k\\text{ ......(1)}\\end{array}\\)",
+    "\t∵\tCO ⊥ DE",
+    "\t∴\tCO 的斜率 × DE 的斜率 = −1",
+    "\t\t        \\(\\begin{array}{l}\\frac{-4-0}{-4-0}\\times \\frac{k-(-10)}{h-20}=-1\\\\ 1\\times \\frac{k+10}{h-20}=-1\\\\ k+10=-h+20\\\\ h+k=10\\text{ ......(2)}\\end{array}\\)",
+    "\t把 (1) 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}\\frac{1}{4}k+k=10\\\\ \\frac{5}{4}k=10\\\\ k=8\\end{array}\\)",
+    "\t∴\tD 的 y 坐標\\(=\\underline{8}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 37,
+   "section": "mcq",
+   "lines": [
+    "37.\t C",
+    "\t∵\t△OPQ 是一個直角三角形。",
+    "\t∴\t△OPQ 的外心位於斜邊的中點。",
+    "\t∴\t△OPQ 的外心的坐標\\(\\begin{array}{l}=\\left( \\frac{0+q}{2}, \\frac{p+0}{2} \\right)\\\\ =\\left( \\frac{q}{2},\\frac{p}{2} \\right)\\end{array}\\)",
+    "\t把 \\(x=\\frac{q}{2}\\) 及 \\(y=\\frac{p}{2}\\) 代入方程 6x + 20y = 23p 中，可得：",
+    "\t\t\\(\\begin{array}{l}6\\left( \\frac{q}{2} \\right)+20\\left( \\frac{p}{2} \\right)=23p\\\\ 3q+10p=23p\\\\ 3q=13p\\\\ \\frac{p}{q}=\\frac{3}{13}\\end{array}\\)",
+    "\t∴\t\\(p:q=\\underline{3:13}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 38,
+   "section": "mcq",
+   "lines": [
+    "38.\t B",
+    "\t∵\t△ORS 是一個直角三角形。",
+    "\t∴\t△ORS 的外心位於斜邊的中點。",
+    "\t∴\t△ORS 的外心的坐標\\(\\begin{array}{l}=\\left( \\frac{r+0}{2}, \\frac{0+s}{2} \\right)\\\\ =\\left( \\frac{r}{2},\\frac{s}{2} \\right)\\end{array}\\)",
+    "\t把 \\(x=\\frac{r}{2}\\) 及 \\(y=\\frac{s}{2}\\) 代入方程 8x + 14y = 31s 中，可得：",
+    "\t\t\\(\\begin{array}{l}8\\left( \\frac{r}{2} \\right)+14\\left( \\frac{s}{2} \\right)=31s\\\\ 4r+7s=31s\\\\ 4r=24s\\\\ \\frac{r}{s}=\\frac{6}{1}\\end{array}\\)",
+    "\t∴\t\\(r:s=\\underline{6:1}\\)"
+   ],
+   "images": []
+  }
+ ],
+ "warnings": [
+  "embeddings/oleObject1.bin: parse error: unknown record tag 131 at 36",
+  "embeddings/oleObject2.bin: parse error: unknown record tag 131 at 36",
+  "embeddings/oleObject3.bin: parse error: unknown record tag 131 at 36",
+  "embeddings/oleObject4.bin: parse error: unknown record tag 131 at 36",
+  "embeddings/oleObject5.bin: parse error: unknown record tag 131 at 36",
+  "embeddings/oleObject6.bin: parse error: unknown record tag 131 at 36",
+  "embeddings/oleObject7.bin: parse error: unknown record tag 131 at 36",
+  "embeddings/oleObject8.bin: parse error: unknown record tag 131 at 36"
+ ],
+ "formula_count": 148
+}

@@ -1,0 +1,439 @@
+{
+ "topic": "J-02",
+ "questions": [
+  {
+   "num": 1,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "若一條電纜的長度量得 765 m，準確至最接近的 m，則稱它的長度為標準。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求一條標準電纜的最小可能長度。"
+    },
+    {
+     "label": "(b)",
+     "text": "問 4 條標準電纜的總長度是否可能量得 3.0 km，準確至最近的 0.1 km？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 764.5 m (b) 不可能（最小可能總長度 3.058 km > 3.05 km）",
+   "solution": "(a) 最大絕對誤差\\(\\begin{array}{l}=\\frac{1}{2}\\times 1\\text{ m}\\\\ =0.5\\text{ m}\\end{array}\\)\n一條標準電纜的最小可能長度\\(\\begin{array}{l}=(765-0.5)\\text{ m}\\\\ =\\underline{764.5\\text{ m}}\\end{array}\\)\n(b) 4 條標準電纜的最小可能總長度\\(\\begin{array}{l}=764.5\\times 4\\text{ m}\\\\ =3058\\text{ m}\\\\ =3.058\\text{ km}\\end{array}\\)\n若 4 條標準電纜的總長度是 3.0 km，準確至最接近的 0.1 km，則\n真確總長度的上限\\(\\begin{array}{l}=\\left( 3.0+\\frac{1}{2}\\times 0.1 \\right)\\text{ km}\\\\ =3.05\\text{ km}\\end{array}\\)\n由於 3.058 km > 3.05 km，因此 4 條標準電纜的總長度不可能量得 3.0 km，準確至 最接近的 0.1 km。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 2,
+   "source_exam": "香港中學會考 2007 卷一 第10題",
+   "exam_year": 2007,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "完成下列各題。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "若一個杯子的容量量得 137 mL，準確至最接近的 mL，求該杯子的真確容量的下限。"
+    },
+    {
+     "label": "(b)",
+     "text": "一個水瓶的容量量得 1.9 L，準確至最接近的 0.1 L。"
+    },
+    {
+     "label": "(b)(i)",
+     "text": "該水瓶的真確容量是否可能超過 1951 mL？試解釋你的答案。"
+    },
+    {
+     "label": "(b)(ii)",
+     "text": "該水瓶盛滿水。水瓶內的水是否可注滿 15 個杯子，其中每個杯子的容量量得 137 mL，準確至最接近的 mL？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 136.5 mL (b)(i) 不可能（上限 1950 mL < 1951 mL） (b)(ii) 不可能（15 個杯子真確總容量下限 2047.5 mL > 1950 mL）",
+   "solution": "(a) 最大絕對誤差\\(\\begin{array}{l}=\\frac{1}{2}\\times 1\\text{ mL}\\\\ =0.5\\text{ mL}\\end{array}\\)\n該杯子的真確容量的下限\\(\\begin{array}{l}=(137-0.5)\\text{ mL}\\\\ =\\underline{136.5\\text{ mL}}\\end{array}\\)\n(b) (i) 最大絕對誤差\\(\\begin{array}{l}=\\frac{1}{2}\\times 0.1\\text{ L}\\\\ =0.05\\text{ L}\\end{array}\\)\n該水瓶的真確容量的上限\\(\\begin{array}{l}=(1.9+0.05)\\text{ L}\\\\ =1.95\\text{ L}\\\\ =1950\\text{ mL}\\end{array}\\)\n∵ 1951 mL > 1950 mL，該水瓶的真確容量不可能超過 1951 mL。\n(ii) 15 個杯子的真確總容量的下限\\(\\begin{array}{l}=136.5\\times 15\\text{ mL}\\\\ =2047.5\\text{ mL}\\end{array}\\)\n∵ 2047.5 mL > 1950 mL，該水瓶內的水不可能注滿 15 個杯子，其中每個\n杯子的容量量得 137 mL，準確至最接近的 mL。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 3,
+   "source_exam": "香港中學文憑 2013 卷一 第8題",
+   "exam_year": 2013,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "一個蛋糕的重量量得 2.1 kg，準確至最接近的 0.1 kg。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該蛋糕的真確重量的上限。"
+    },
+    {
+     "label": "(b)",
+     "text": "有沒有可能將該蛋糕切成 14 小件，且每小件的重量均量得 170 g 準確至最接近的 10 g？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 2.15 kg (b) 不可能（n 的最大可能值是 13）",
+   "solution": "(a) 最大絕對誤差\\(\\begin{array}{l}=\\frac{1}{2}\\times 0.1\\text{ kg}\\\\ =0.05\\text{ kg}\\end{array}\\)\n該蛋糕的真確重量的上限\\(\\begin{array}{l}=(2.1+0.05)\\text{ kg}\\\\ =\\underline{2.15\\text{ kg}}\\end{array}\\)\n(b) 最大絕對誤差\\(\\begin{array}{l}=\\frac{1}{2}\\times 10\\text{ g}\\\\ =5\\text{ g}\\end{array}\\)\n每小件蛋糕的真確重量的下限\\(\\begin{array}{l}=(170-5)\\text{ g}\\\\ =165\\text{ g}\\end{array}\\)\n設該蛋糕切成 n 小件。\n\\(\\begin{array}{l}n<\\frac{\\text{2.15 kg}}{165\\text{ g}}\\\\ n<\\frac{2150}{165}\\\\ n<13.03...\\end{array}\\)\n∴ n 的最大可能值是 13。\n∴ 該蛋糕不可切成 14 小件。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 4,
+   "source_exam": "香港中學文憑 2023 卷一 第3題",
+   "exam_year": 2023,
+   "paper": "一",
+   "is_new": true,
+   "figure": null,
+   "kind": "open",
+   "stem": "若一包薯片的重量量得 110 g，準確至最接近的 10 g，則稱它為普通裝。某人聲稱 50 包普通裝薯片的總重量可量得 5.9 kg，準確至最接近的 0.1 kg。該聲稱是否正確？試解釋你的答案。",
+   "parts": [],
+   "reference_answer": "該聲稱並不正確（真確總重量上限 5.75 kg < 5.85 kg）",
+   "solution": "一包普通裝薯片重量的量度值的最大絕對誤差\\(\\begin{array}{l}=\\frac{1}{2}\\times 10\\text{ g}\\\\ =5\\text{ g}\\end{array}\\)\n一包普通裝薯片的真確重量的上限\\(\\begin{array}{l}=(110+5)\\text{ g}\\\\ =115\\text{ g}\\end{array}\\)\n50 包普通裝薯片的真確總重量的上限\\(\\begin{array}{l}=115\\times 50\\text{ g}\\\\ =5750\\text{ g}\\\\ =5.75\\text{ kg}\\end{array}\\)\n若 50 包普通裝薯片的總重量是 5.9 kg，準確至最接近的 0.1 kg，則\n真確總重量的下限\\(\\begin{array}{l}=\\left( 5.9-\\frac{1}{2}\\times 0.1 \\right)\\text{ kg}\\\\ =5.85\\text{ kg}\\end{array}\\)\n由於 5.75 kg < 5.85 kg，因此 50 包普通裝薯片的總重量不可能量得 5.9 kg，準確至\n最接近的 0.1 kg。\n∴ 該聲稱並不正確。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 5,
+   "source_exam": "香港中學文憑 2023 卷一 第3題",
+   "exam_year": 2023,
+   "paper": "一",
+   "is_new": true,
+   "figure": null,
+   "kind": "open",
+   "stem": "若一個小酒杯的容量量得 40 mL，準確至最接近的 mL，則稱它為標準。文麗聲稱 500 個標準小酒杯的總容量可量得 19.5 L，準確至最接近的 0.1 L。該聲稱是否正確？試解釋你的答案。",
+   "parts": [],
+   "reference_answer": "該聲稱並不正確（真確總容量下限 19.75 L > 19.55 L）",
+   "solution": "一個標準小酒杯容量的量度值的最大絕對誤差\\(\\begin{array}{l}=\\frac{1}{2}\\times 1\\text{ mL}\\\\ =0.5\\text{ mL}\\end{array}\\)\n一個標準小酒杯的真確容量的下限\\(\\begin{array}{l}=(40-0.5)\\text{ mL}\\\\ =39.5\\text{ mL}\\end{array}\\)\n500 個標準小酒杯的真確總容量的下限\\(\\begin{array}{l}=39.5\\times 500\\text{ mL}\\\\ =19\\,750\\text{ mL}\\\\ =19.75\\text{ L}\\end{array}\\)\n若 500 個標準小酒杯的總容量是 19.5 L，準確至最接近的 0.1 L，則\n真確總容量的上限\\(\\begin{array}{l}=\\left( 19.5+\\frac{1}{2}\\times 0.1 \\right)\\text{ L}\\\\ =19.55\\text{ L}\\end{array}\\)\n由於 19.75 L > 19.55 L，因此 500 個標準小酒杯的總容量不可能量得 19.5 L，準確至\n最接近的 0.1 L。\n∴ 該聲稱並不正確。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 6,
+   "source_exam": "香港中學會考 2007 卷一 第10題",
+   "exam_year": 2007,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "完成下列各題。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "若一塊金磚的體積量得 11 mm³，準確至最接近的 mm³，求該金磚的真確體積的下限。"
+    },
+    {
+     "label": "(b)",
+     "text": "另一塊金磚的體積量得 0.6 cm³，準確至最接近的 0.1 cm³。"
+    },
+    {
+     "label": "(b)(i)",
+     "text": "該金磚的真確體積是否可能超過 651 mm³？試解釋你的答案。"
+    },
+    {
+     "label": "(b)(ii)",
+     "text": "把該金磚熔解後，有沒有可能重鑄成 62 塊較小的金磚，且每塊的體積均量得 11 mm³ 準確至最接近的 mm³？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 10.5 mm³ (b)(i) 不可能（上限 650 mm³ < 651 mm³） (b)(ii) 不可能（n 的最大值是 61）",
+   "solution": "(a) 最大絕對誤差\\(\\begin{array}{l}=\\frac{1}{2}\\times 1\\text{ mm}^{3}\\\\ =0.5\\text{ mm}^{3}\\end{array}\\)\n該塊金磚的真確體積的下限\\(\\begin{array}{l}=(11-0.5)\\text{ mm}^{3}\\\\ =\\underline{10.5\\text{ mm}^{3}}\\end{array}\\)\n(b) (i) 最大絕對誤差\\(\\begin{array}{l}=\\frac{1}{2}\\times 0.1\\text{ cm}^{3}\\\\ =0.05\\text{ cm}^{3}\\end{array}\\)\n該金磚的真確體積的上限\\(\\begin{array}{l}=(0.6+0.05)\\text{ cm}^{3}\\\\ =0.65\\text{ cm}^{3}\\\\ =650\\text{ mm}^{3}\\end{array}\\)\n∵ 651 mm³ > 650 mm³\n∴ 該金磚的真確體積不可能超過 651 mm³。\n(ii) 設較小的金磚數目為 n。\n\\(\\begin{array}{l}n<\\frac{650}{10.5}\\\\ n<61.90...\\end{array}\\)\n∴ n 的最大值是 61。\n∴ 把該金磚熔解後不可重鑄成 62 塊較小的金磚，且每塊的體積均量得\n11 mm³，準確至最接近的 mm³。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 7,
+   "source_exam": "香港中學會考 2006 卷一 第11題",
+   "exam_year": 2006,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j02_q07.png",
+   "kind": "open",
+   "stem": "在圖中，ABCD 是一個梯形，其中所有量度值均準確至最接近的 cm。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "寫出該些量度值的最大絕對誤差。"
+    },
+    {
+     "label": "(b)",
+     "text": "求該梯形的最小可能面積。"
+    },
+    {
+     "label": "(c)",
+     "text": "若該梯形的真確面積為 P cm²，求 P 值的範圍。"
+    }
+   ],
+   "reference_answer": "(a) 0.5 cm (b) 61.75 cm² (c) 61.75 ≤ P < 78.75",
+   "solution": "(a) 最大絕對誤差\\(\\begin{array}{l}=\\frac{1}{2}\\times 1\\text{ cm}\\\\ =\\underline{0.5\\text{ cm}}\\end{array}\\)\n(b) 該梯形的最小可能面積\\(\\begin{array}{l}=\\frac{[(8-0.5)+(12-0.5)]\\times (7-0.5)}{2}\\text{ cm}^{2}\\\\ =\\underline{61.75\\text{ cm}^{2}}\\end{array}\\)\n(c) 該梯形的真確面積的上限\\(\\begin{array}{l}=\\frac{[(8+0.5)+(12+0.5)]\\times (7+0.5)}{2}\\text{ cm}^{2}\\\\ =78.75\\text{ cm}^{2}\\end{array}\\)\n∴ P 值的範圍是：\n\\(61.75\\le P<78.75\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 8,
+   "source_exam": "香港中學會考 2006 卷一 第11題",
+   "exam_year": 2006,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j02_q08.png",
+   "kind": "open",
+   "stem": "圖中顯示一個多邊形 ABCDEF。所有量度值均準確至最接近的 cm。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該些量度值的最大絕對誤差。"
+    },
+    {
+     "label": "(b)",
+     "text": "求該圖形的真確面積的下限。"
+    },
+    {
+     "label": "(c)",
+     "text": "若該圖形的真確面積為 x cm²，求 x 值的範圍。"
+    }
+   ],
+   "reference_answer": "(a) 0.5 cm (b) 75.5 cm² (c) 75.5 ≤ x < 105.5",
+   "solution": "(a) 最大絕對誤差\\(\\begin{array}{l}=\\frac{1}{2}\\times 1\\text{ cm}\\\\ =\\underline{0.5\\text{ cm}}\\end{array}\\)\n(b) ABGF 的真確面積的下限\n\\(\\begin{array}{l}=(12-0.5)\\times (5-0.5)\\text{ cm}^{2}\\\\ =\\text{51.75 cm}^{2}\\end{array}\\)\nCDEG 的真確面積的下限\n\\(\\begin{array}{l}=(10-0.5)\\times (3-0.5)\\text{ cm}^{2}\\\\ =\\text{23.75 cm}^{2}\\end{array}\\)\n該圖形的真確面積的下限\n\\(\\begin{array}{l}=(51.75+23.75)\\text{ cm}^{2}\\\\ =\\underline{75.5\\text{ cm}^{2}}\\end{array}\\)\n(c) ABGF 的真確面積的上限\\(\\begin{array}{l}=(12+0.5)\\times (5+0.5)\\text{ cm}^{2}\\\\ =68.75\\text{ cm}^{2}\\end{array}\\)\nCDEG 的真確面積的上限\\(\\begin{array}{l}=(10+0.5)\\times (3+0.5)\\text{ cm}^{2}\\\\ =36.75\\text{ cm}^{2}\\end{array}\\)\n該圖形的真確面積的上限\\(\\begin{array}{l}=(68.75+36.75)\\text{ cm}^{2}\\\\ =105.5\\text{ cm}^{2}\\end{array}\\)\n∴ x 值的範圍是：\n\\(75.5\\le x<105.5\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 9,
+   "source_exam": "香港中學文憑 2014 卷二 第11題",
+   "exam_year": 2014,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "一個平行四邊形的底邊和高度分別量得 13 cm 和 6 cm，準確至最接近的 cm。設該平行四邊形的真確面積為 A cm²。求 A 值的範圍。",
+   "options": {
+    "A": "\\(68.75\\le A<87.75\\)",
+    "B": "\\(68.75<A\\le 87.75\\)",
+    "C": "\\(77.5\\le A<78.5\\)",
+    "D": "\\(77.5<A\\le 78.5\\)"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 10,
+   "source_exam": "香港中學文憑 2014 卷二 第11題",
+   "exam_year": 2014,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "一個三角形的底和高分別量得 9 cm 和 17 cm，準確至最接近的 cm。設該三角形的真確面積為 A cm²。求 A 值的範圍。",
+   "options": {
+    "A": "\\(70.125\\le A<83.125\\)",
+    "B": "\\(70.125<A\\le 83.125\\)",
+    "C": "\\(76\\le A<77\\)",
+    "D": "\\(76<A\\le 77\\)"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 11,
+   "source_exam": "香港中學文憑 2015 卷二 第14題",
+   "exam_year": 2015,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "一條繩的長度量得 70.0 cm，準確至最接近的 0.1 cm。若將該繩分割成 n 份，使每份的長度量得 14 mm 準確至最接近的 mm，求 n 的最大可能值。",
+   "options": {
+    "A": "48",
+    "B": "49",
+    "C": "51",
+    "D": "52"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 12,
+   "source_exam": "香港中學文憑 2015 卷二 第14題",
+   "exam_year": 2015,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某水箱內的水的體積量得 40 L，準確至最接近的 L。若把該水箱內的水注入 n 個杯中，使每杯水的體積均量得 100 mL 準確至最接近的 mL，求 n 的最大可能值。",
+   "options": {
+    "A": "393",
+    "B": "400",
+    "C": "407",
+    "D": "408"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 13,
+   "source_exam": "香港中學文憑 樣本試卷 卷二 第15題",
+   "exam_year": null,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "一個三角形的三條邊的長度分別量得 15 cm、18 cm 和 26 cm。若該三個量度值均準確至最接近的 cm，求當計算該三角形的周界時的相對誤差。",
+   "options": {
+    "A": "\\(\\frac{1}{118}\\)",
+    "B": "\\(\\frac{1}{59}\\)",
+    "C": "\\(\\frac{3}{118}\\)",
+    "D": "\\(\\frac{3}{59}\\)"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 14,
+   "source_exam": "香港中學文憑 樣本試卷 卷二 第15題",
+   "exam_year": null,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "四袋米的重量分別量得 7.6 kg、8.3 kg、9.1 kg 和 10.0 kg。若該四個量度值均準確至最接近的 0.1 kg，求當計算該四袋米的總重量時的百分誤差，準確至三位有效數字。",
+   "options": {
+    "A": "0.143%",
+    "B": "0.571%",
+    "C": "2.86%",
+    "D": "11.4%"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 15,
+   "source_exam": "香港中學文憑 2018 卷二 第14題",
+   "exam_year": 2018,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j02_q15.png",
+   "kind": "mcq",
+   "stem": "在圖中，ABCDEFGH 是一個八邊形，其中所有量度值均準確至最接近的 cm。設該八邊形的真確面積為 x cm²。求 x 值的範圍。",
+   "options": {
+    "A": "\\(30.5\\le x<50.5\\)",
+    "B": "\\(30.5<x\\le 50.5\\)",
+    "C": "\\(39.5\\le x<40.5\\)",
+    "D": "\\(39.5<x\\le 40.5\\)"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 16,
+   "source_exam": "香港中學文憑 2018 卷二 第14題",
+   "exam_year": 2018,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j02_q16.png",
+   "kind": "mcq",
+   "stem": "在圖中，ABCDEFGH 是一個八邊形，其中所有量度值均準確至最接近的 cm。設該八邊形的真確面積為 y cm²。求 y 值的範圍。",
+   "options": {
+    "A": "29.5 < y < 43.5",
+    "B": "29.5 < y < 48.5",
+    "C": "34.5 < y < 43.5",
+    "D": "34.5 < y < 48.5"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 17,
+   "source_exam": "香港中學文憑 2020 卷二 第14題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j02_q17.png",
+   "kind": "mcq",
+   "stem": "在圖中，ABCDEF 是一個六邊形，其中所有量度值均準確至最接近的 cm。設該六邊形的真確面積為 x cm²。求 x 值的範圍。",
+   "options": {
+    "A": "\\(61.25\\le x<76\\)",
+    "B": "\\(61.25\\le x<81.25\\)",
+    "C": "\\(63.5\\le x<76\\)",
+    "D": "\\(63.5\\le x<81.25\\)"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 18,
+   "source_exam": "香港中學文憑 2020 卷二 第14題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j02_q18.png",
+   "kind": "mcq",
+   "stem": "在圖中，ABCDE 是一個五邊形，其中所有量度值均準確至最接近的 cm。設該五邊形的真確面積為 y cm²。求 y 值的範圍。",
+   "options": {
+    "A": "\\(122.75\\le y<141.75\\)",
+    "B": "\\(122.75\\le y<147.75\\)",
+    "C": "\\(127.75\\le y<141.75\\)",
+    "D": "\\(127.75\\le y<147.75\\)"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 19,
+   "source_exam": "香港中學文憑 2020 卷二 第14題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j02_q19.png",
+   "kind": "mcq",
+   "stem": "在圖中，PQRSTU 是一個六邊形，其中所有量度值均準確至最接近的 cm。設該六邊形的真確面積為 z cm²。求 z 值的範圍。",
+   "options": {
+    "A": "83.25 < z < 106.25",
+    "B": "83.25 < z < 111.25",
+    "C": "88.25 < z < 106.25",
+    "D": "88.25 < z < 111.25"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  }
+ ]
+}

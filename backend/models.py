@@ -91,9 +91,12 @@ class StudentKnowledgeState(Base):
         ForeignKey("dse_knowledge_graph.code"),
         primary_key=True,
     )
-    theta_ability = Column(Float, default=0.0)
+    theta_ability = Column(Float, default=0.0)    # 后验均值（先验来自该生其他知识点）
+    theta_se = Column(Float)                      # 后验标准差；NULL = 尚未按后验重算
+    own_theta = Column(Float)                     # 只用本章作答、先验 N(0,1) 的估计；
+    own_se = Column(Float)                        # 供其他知识点的先验使用，NULL = 本章未测
     is_unlocked = Column(Boolean, default=False)  # 冗余快照；以前置是否全部 is_passed 为准
-    is_passed = Column(Boolean, default=False)    # 正式会话（非重练）达标才置 True
+    is_passed = Column(Boolean, default=False)    # 本章后验达到过关把握时置 True（重练不计）
     updated_at = Column(DateTime, default=lambda: datetime.now(timezone.utc))
 
 

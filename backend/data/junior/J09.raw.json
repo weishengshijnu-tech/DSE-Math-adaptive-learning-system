@@ -1,0 +1,892 @@
+{
+ "topic": "J-09",
+ "title": "課題 9\t平面幾何 (中一級)",
+ "source_files": [
+  "Junior_DSE_09c-2024.docx",
+  "Junior_DSE_Sol_09c-2024.docx"
+ ],
+ "key_points": [
+  "三角形",
+  "在 △ABC 中， a + b + c = 180°\t\t(△ 內角和) A B C a b c A B C a b c",
+  "與相交線相關的角",
+  "(a)\t直線上的鄰角 a b A B C O a b A B C O | (b)\t同頂角 A a b c O C B A a b c O C B | (c)\t對頂角 A C B D a O c b d A C B D a O c b d\n若 AOC 是一條直線， 則 a + b = 180°。 (直線上的鄰角) | a + b + c = 360° (同頂角) | 若 AB 與 CD 相交於 O， 則 a = b 及 c = d。 (對頂角)",
+  "與平行線相關的角",
+  "(a)\t同位角 | (b)\t錯角 | (c)\t截線上的同旁內角\nA B C D a b A B C D a b 若 AB // CD，則 a = b。 (同位角，AB // CD) 若 a = b，則 AB // CD。 (同位角相等) | A B C D c d A B C D c d 若 AB // CD，則 c = d。 (錯角，AB // CD) 若 c = d，則 AB // CD。 (錯角相等) | A B C D e f A B C D e f 若 AB // CD，則 e + f = 180°。 (同旁內角，AB // CD) 若 e + f = 180°，則 AB // CD。 (同旁內角互補)"
+ ],
+ "questions": [
+  {
+   "num": 1,
+   "section": "open",
+   "lines": [
+    "1.\t在圖中，S 及 T 分別為 PQ 及 QR 上的點。PT 與 RS",
+    "\t相交於點 U。已知 PR // ST、∠SQR = ∠SRQ = 42° 及",
+    "\t∠STQ = 68°。",
+    "\t(a)\t求 ∠PRS。",
+    "\t(b)\t設 ∠PTS = y。以 y 表示 ∠PUS。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "S",
+    "P",
+    "Q",
+    "T",
+    "R",
+    "U"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷一 第8題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷一 第8題"
+   ],
+   "source": "香港中學文憑 2020 卷一 第8題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "一",
+   "figure": "j09_q01.png"
+  },
+  {
+   "num": 2,
+   "section": "open",
+   "lines": [
+    "2.\t在圖中，G 及 H 分別為 DE 及 EF 上的點。DH 與 GF",
+    "\t相交於點 J。已知 ∠EGH = ∠EDF、∠EHG = 80° 及",
+    "\t∠DFG = 50°。",
+    "\t(a)\t求 ∠GFH。",
+    "\t(b)\t設 ∠FDH = b。以 b 表示 ∠DJG。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "E",
+    "H",
+    "F",
+    "D",
+    "G",
+    "J"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷一 第8題"
+   ],
+   "notes_trailing": [
+    "K",
+    "Q",
+    "N",
+    "M",
+    "P",
+    "R",
+    "~香港中學文憑 2020 卷一 第8題"
+   ],
+   "source": "香港中學文憑 2020 卷一 第8題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "一",
+   "figure": "j09_q02.png"
+  },
+  {
+   "num": 3,
+   "section": "open",
+   "lines": [
+    "3.\t在圖中，P 及 Q 分別為 KM 及 KN 上的點。\n\tPN 與 QM 相交於點 R。已知 PQ // MN、\n\t∠MRN = 105° 及 \t∠PNM = 40°。",
+    "\t(a)\t求 ∠PQR。",
+    "\t(b)\t設 ∠PMQ = α。若 ∠PKN = ∠PNK = β，以 α 表示 β。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "K",
+    "Q",
+    "N",
+    "M",
+    "P",
+    "R",
+    "~香港中學文憑 2020 卷一 第8題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2020 卷一 第8題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "一",
+   "figure": "j09_q03.png"
+  },
+  {
+   "num": 4,
+   "section": "mcq",
+   "lines": [
+    "4.\t在圖中，D 是 CE 上的一點，使 ∠CBD = ∠CDB。若 AB // CE，求 ∠ABC。",
+    "\tA.\t32°",
+    "\tB.\t42°",
+    "\tC.\t52°",
+    "\tD.\t62°"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "116°",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "notes_leading": [
+    "~香港中學會考 2010 卷二 第25題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 練習卷 卷二 第19題"
+   ],
+   "source": "香港中學會考 2010 卷二 第25題",
+   "is_new": false,
+   "exam_year": 2010,
+   "paper": "二",
+   "figure": "j09_q04.png"
+  },
+  {
+   "num": 5,
+   "section": "mcq",
+   "lines": [
+    "5.\t在圖中，∠SPT = ∠STP，而 R 是 PT 上的一點使 ∠RPQ = ∠RQP。若 PQ // ST，\n\t求 ∠PRQ。",
+    "\tA.\t48°",
+    "\tB.\t56°",
+    "\tC.\t62°",
+    "\tD.\t72°"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "56°"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 練習卷 卷二 第19題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2008 卷一 第9題"
+   ],
+   "source": "香港中學文憑 練習卷 卷二 第19題",
+   "is_new": false,
+   "exam_year": null,
+   "paper": "二",
+   "figure": "j09_q05.png"
+  },
+  {
+   "num": 6,
+   "section": "mcq",
+   "lines": [
+    "6.\t在圖中，AB // CD。E 是 AD 上的一點，使 ∠DBE = ∠DEB。求 ∠BDE。",
+    "\tA.\t25°",
+    "\tB.\t30°",
+    "\tC.\t35°",
+    "\tD.\t40°"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "50°",
+    "25°",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "notes_leading": [
+    "~香港中學會考 2008 卷一 第9題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2009 卷二 第28題"
+   ],
+   "source": "香港中學會考 2008 卷一 第9題",
+   "is_new": false,
+   "exam_year": 2008,
+   "paper": "一",
+   "figure": "j09_q06.png"
+  },
+  {
+   "num": 7,
+   "section": "mcq",
+   "lines": [
+    "7.\t在圖中，x =",
+    "\tA.\t40°。",
+    "\tB.\t50°。",
+    "\tC.\t60°。",
+    "\tD.\t70°。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "x",
+    "235°",
+    "115°"
+   ],
+   "notes_leading": [
+    "~香港中學會考 2009 卷二 第28題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2005 卷二 第28題"
+   ],
+   "source": "香港中學會考 2009 卷二 第28題",
+   "is_new": false,
+   "exam_year": 2009,
+   "paper": "二",
+   "figure": "j09_q07.png"
+  },
+  {
+   "num": 8,
+   "section": "mcq",
+   "lines": [
+    "8.\t在圖中，BCD 是一條直線。y =",
+    "\tA.\t50°。",
+    "\tB.\t60°。",
+    "\tC.\t70°。",
+    "\tD.\t80°。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "y",
+    "130°",
+    "230°",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "notes_leading": [
+    "~香港中學會考 2005 卷二 第28題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2005 卷二 第28題"
+   ],
+   "source": "香港中學會考 2005 卷二 第28題",
+   "is_new": false,
+   "exam_year": 2005,
+   "paper": "二",
+   "figure": "j09_q08.png"
+  },
+  {
+   "num": 9,
+   "section": "mcq",
+   "lines": [
+    "9.\t在圖中，z =",
+    "\tA.\t105°。",
+    "\tB.\t115°。",
+    "\tC.\t125°。",
+    "\tD.\t135°。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "120°",
+    "z",
+    "305°"
+   ],
+   "notes_leading": [
+    "~香港中學會考 2005 卷二 第28題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷二 第19題"
+   ],
+   "source": "香港中學會考 2005 卷二 第28題",
+   "is_new": false,
+   "exam_year": 2005,
+   "paper": "二",
+   "figure": "j09_q09.png"
+  },
+  {
+   "num": 10,
+   "section": "mcq",
+   "lines": [
+    "10.\t根據圖中所示，下列何者必為正確？",
+    "\tI.\tx + z = 270°",
+    "\tII.\ty − z = 90°",
+    "\tIII. \tx − y + z = 180°",
+    "\tA.\t只有 I",
+    "\tB.\t只有 III",
+    "\tC.\t只有 I 及 II",
+    "\tD.\t只有 II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "x",
+    "y",
+    "z"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷二 第19題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷二 第19題"
+   ],
+   "source": "香港中學文憑 2020 卷二 第19題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "二",
+   "figure": "j09_q10.png"
+  },
+  {
+   "num": 11,
+   "section": "mcq",
+   "lines": [
+    "11.\t根據圖中所示，下列何者必為正確？",
+    "\tI.\ta = b",
+    "\tII.\ta + b − c = 360°",
+    "\tIII. \tb + c = 450°",
+    "\tA.\t只有 I",
+    "\tB.\t只有 II",
+    "\tC.\t只有 I 及 III",
+    "\tD.\t只有 II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "a",
+    "b",
+    "c"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷二 第19題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷二 第19題"
+   ],
+   "source": "香港中學文憑 2020 卷二 第19題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "二",
+   "figure": "j09_q11.png"
+  },
+  {
+   "num": 12,
+   "section": "mcq",
+   "lines": [
+    "12.\t根據圖中所示，下列何者必為正確？",
+    "\tI.\ta = b + c",
+    "\tII.\ta + 2b = c",
+    "\tIII.\ta − b + c = 180°",
+    "\tA.\t只有 II",
+    "\tB.\t只有 III",
+    "\tC.\t只有 I 及 II",
+    "\tD.\t只有 I 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "b",
+    "c",
+    "a"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷二 第19題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷二 第19題",
+    "新題目",
+    "z",
+    "w",
+    "x",
+    "y"
+   ],
+   "source": "香港中學文憑 2020 卷二 第19題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "二",
+   "figure": "j09_q12.png"
+  },
+  {
+   "num": 13,
+   "section": "mcq",
+   "lines": [
+    "13.\t根據圖中所示，下列何者必為正確？",
+    "\tA.\tw + x + y = 450°",
+    "\tB.\tw + x − z = 90°",
+    "\tC.\tw + x − y − z = 180°",
+    "\tD.\tw + x + y + z = 540°"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷二 第19題",
+    "新題目",
+    "z",
+    "w",
+    "x",
+    "y"
+   ],
+   "notes_trailing": [
+    "新題目",
+    "~香港中學文憑 2024 卷二 第19題",
+    "θ",
+    "α",
+    "β",
+    "φ"
+   ],
+   "source": "香港中學文憑 2024 卷二 第19題",
+   "is_new": true,
+   "exam_year": 2024,
+   "paper": "二",
+   "figure": "j09_q13.png"
+  },
+  {
+   "num": 14,
+   "section": "mcq",
+   "lines": [
+    "14.\t根據圖中所示，下列何者必為正確？",
+    "\tA.\tα + β − φ = 270°",
+    "\tB.\tα − β + θ = 360°",
+    "\tC.\tα − β + θ − φ = 540°",
+    "\tD.\tα + β + θ + φ = 900°"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "新題目",
+    "~香港中學文憑 2024 卷二 第19題",
+    "θ",
+    "α",
+    "β",
+    "φ"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷二 第20題"
+   ],
+   "source": "香港中學文憑 2024 卷二 第19題",
+   "is_new": true,
+   "exam_year": 2024,
+   "paper": "二",
+   "figure": "j09_q14.png"
+  },
+  {
+   "num": 15,
+   "section": "mcq",
+   "lines": [
+    "15.\t圖中所示為一個平行四邊形。下列何者必為正確？",
+    "\tI.\tp + q = 180°",
+    "\tII.\tp + r = 360°",
+    "\tIII.\tr + s = 540°",
+    "\tA.\t只有 I 及 II",
+    "\tB.\t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "\tD.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "p",
+    "q",
+    "r",
+    "s"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷二 第20題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷二 第20題"
+   ],
+   "source": "香港中學文憑 2022 卷二 第20題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二",
+   "figure": "j09_q15.png"
+  },
+  {
+   "num": 16,
+   "section": "mcq",
+   "lines": [
+    "16.\t圖中所示為一個平行四邊形。下列何者必為正確？",
+    "\tI.\tw + x = 180°",
+    "\tII.\ty − w = 180°",
+    "\tIII.\tw + x + y + z = 720°",
+    "\tA.\t只有 I 及 II",
+    "\tB.\t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "\tD.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "w",
+    "y",
+    "x",
+    "z"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷二 第20題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷二 第18題"
+   ],
+   "source": "香港中學文憑 2022 卷二 第20題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二",
+   "figure": "j09_q16.png"
+  },
+  {
+   "num": 17,
+   "section": "mcq",
+   "lines": [
+    "17.\t根據圖中所示，下列何者必為正確？",
+    "\tI.\tx + z = 135°",
+    "\tII.\tw + y = 180°",
+    "\tIII.\tw + z = y",
+    "\tA.\t只有 I 及 II",
+    "\tB.\t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "\tD.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "x",
+    "w",
+    "y",
+    "z",
+    "135°"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷二 第18題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷二 第18題"
+   ],
+   "source": "香港中學文憑 2023 卷二 第18題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "二"
+  },
+  {
+   "num": 18,
+   "section": "mcq",
+   "lines": [
+    "18.\t根據圖中所示，下列何者必為正確？",
+    "\tI.\tp + q = 90°",
+    "\tII.\tr + s = 360°",
+    "\tIII.\tq + s = 360°",
+    "\tA.\t只有I",
+    "\tB.\t只有 II",
+    "\tC.\t只有 I 及 III",
+    "\tD.\t只有 II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "p",
+    "q",
+    "r",
+    "s"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷二 第18題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2023 卷二 第18題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "二",
+   "figure": "j09_q18.png"
+  }
+ ],
+ "solutions": [
+  {
+   "num": 1,
+   "section": "open",
+   "lines": [
+    "1.\t(a)\t\\(\\begin{array}{l}\\angle PRQ=\\angle STQ\\\\ =68^{\\circ}\\end{array}\\)\t(同位角，PR // ST)",
+    "\t\t\\(\\begin{array}{l}\\angle PRS=\\angle PRQ-\\angle SRQ\\\\ =68^{\\circ}-42^{\\circ}\\\\ =\\underline{26^{\\circ}}\\end{array}\\)",
+    "\t(b)\t\\(\\begin{array}{l}\\angle RST=\\angle PRS\\\\ =26^{\\circ}\\end{array}\\)\t(錯角，PR // ST)",
+    "\t\t在 △STU 中，",
+    "\t\t\\(\\begin{array}{l}\\angle UST+\\angle UTS+\\angle SUT=180^{\\circ}\\\\ 26^{\\circ}+y+\\angle SUT=180^{\\circ}\\\\ \\angle SUT=154^{\\circ}-y\\end{array}\\)\t(△ 內角和)",
+    "\t\t\\(\\begin{array}{l}\\angle PUS+\\angle SUT=180^{\\circ}\\\\ \\angle PUS+(154^{\\circ}-y)=180^{\\circ}\\\\ \\angle PUS=\\underline{y+26^{\\circ}}\\end{array}\\)\t(直線上的鄰角)"
+   ],
+   "images": []
+  },
+  {
+   "num": 2,
+   "section": "open",
+   "lines": [
+    "2.\t(a)\t∵\t\\(\\angle EGH=\\angle EDF\\)",
+    "\t\t∴\tGH // DF\t\t(同位角相等)",
+    "\t\t\\(\\begin{array}{l}\\angle EFD=\\angle EHG\\\\ =80^{\\circ}\\end{array}\\)\t(同位角，GH // DF)",
+    "\t\t\\(\\begin{array}{l}\\angle GFH=\\angle EFD-\\angle DFG\\\\ =80^{\\circ}-50^{\\circ}\\\\ =\\underline{30^{\\circ}}\\end{array}\\)",
+    "\t(b)\t在 △DJF 中，",
+    "\t\t\\(\\begin{array}{l}\\angle FDJ+\\angle DFJ+\\angle DJF=180^{\\circ}\\\\ b+50^{\\circ}+\\angle DJF=180^{\\circ}\\\\ \\angle DJF=130^{\\circ}-b\\end{array}\\)\t(△ 內角和)",
+    "\t\t\\(\\begin{array}{l}\\angle DJG+\\angle DJF=180^{\\circ}\\\\ \\angle DJG+(130^{\\circ}-b)=\\text{180}^{\\circ}\\\\ \\angle DJG=\\underline{b+50^{\\circ}}\\end{array}\\)\t(直線上的鄰角)"
+   ],
+   "images": []
+  },
+  {
+   "num": 3,
+   "section": "open",
+   "lines": [
+    "3.\t(a)\t在 △MRN 中，",
+    "\t\t\\(\\begin{array}{l}\\angle MRN+\\angle RNM+\\angle RMN=180^{\\circ}\\\\ 105^{\\circ}+40^{\\circ}+\\angle RMN=180^{\\circ}\\\\ \\angle RMN=35^{\\circ}\\end{array}\\)\t\t(△ 內角和)",
+    "\t\t\\(\\begin{array}{l}\\angle PQR=\\angle RMN\\\\ =\\underline{35^{\\circ}}\\end{array}\\)\t(錯角，PQ // MN)",
+    "\t(b)\t在 △KNM 中，",
+    "\t\t\\(\\begin{array}{l}\\angle MKN+\\angle MNK+\\angle KMN=180^{\\circ}\\\\ \\beta +(\\beta +40^{\\circ})+(\\alpha +35^{\\circ})=180^{\\circ}\\\\ 2\\beta +\\alpha +75^{\\circ}=180^{\\circ}\\\\ 2\\beta =105^{\\circ}-\\alpha \\\\ \\beta =\\underline{\\frac{105^{\\circ}-\\alpha }{2}}\\end{array}\\)\t\t(△ 內角和)"
+   ],
+   "images": []
+  },
+  {
+   "num": 4,
+   "section": "mcq",
+   "lines": [
+    "4.\t C",
+    "\t\\(\\begin{array}{l}\\angle CDB+116^{\\circ}=180^{\\circ}\\\\ \\angle CDB=64^{\\circ}\\end{array}\\)\t(直線上的鄰角)",
+    "\t\\(\\begin{array}{l}\\angle CBD=\\angle CDB\\\\ =64^{\\circ}\\end{array}\\)\t(已知)",
+    "\t\\(\\begin{array}{l}\\angle ABD=116^{\\circ}\\\\ \\angle ABC+\\angle CBD=116^{\\circ}\\\\ \\angle ABC+64^{\\circ}=116^{\\circ}\\\\ \\angle ABC=\\underline{52^{\\circ}}\\end{array}\\)\t(錯角，AB // CE)"
+   ],
+   "images": []
+  },
+  {
+   "num": 5,
+   "section": "mcq",
+   "lines": [
+    "5.\t B",
+    "\t\\(\\angle SPT=\\angle STP\\)\t(已知)",
+    "\t在 △PST 中，",
+    "\t\\(\\begin{array}{l}\\angle PST+\\angle STP+\\angle SPT=180^{\\circ}\\\\ 56^{\\circ}+\\angle STP+\\angle STP=180^{\\circ}\\\\ 56^{\\circ}+2\\angle STP=180^{\\circ}\\\\ 2\\angle STP=124^{\\circ}\\\\ \\angle STP=62^{\\circ}\\end{array}\\)\t(△ 內角和)",
+    "\t\\(\\begin{array}{l}\\angle RPQ=\\angle STP\\\\ =62^{\\circ}\\end{array}\\)\t(錯角，PQ // ST)",
+    "\t\\(\\begin{array}{l}\\angle RQP=\\angle RPQ\\\\ =62^{\\circ}\\end{array}\\)\t(已知)",
+    "\t在 △PRQ 中，",
+    "\t\\(\\begin{array}{l}\\angle PRQ+\\angle RQP+\\angle RPQ=180^{\\circ}\\\\ \\angle PRQ+62^{\\circ}+62^{\\circ}=180^{\\circ}\\\\ \\angle PRQ=\\underline{56^{\\circ}}\\end{array}\\)\t(△ 內角和)"
+   ],
+   "images": []
+  },
+  {
+   "num": 6,
+   "section": "mcq",
+   "lines": [
+    "6.\t B",
+    "\t\\(\\angle BAD=25^{\\circ}\\)\t(錯角，AB // CD)",
+    "\t在 △AEB 中，",
+    "\t\\(\\begin{array}{l}\\angle ABE+\\angle BAE+\\angle AEB=180^{\\circ}\\\\ 50^{\\circ}+25^{\\circ}+\\angle AEB=180^{\\circ}\\\\ \\angle AEB=105^{\\circ}\\end{array}\\)\t(△ 內角和)",
+    "\t\\(\\begin{array}{l}\\angle AEB+\\angle DEB=180^{\\circ}\\\\ 105^{\\circ}+\\angle DEB=180^{\\circ}\\\\ \\angle DEB=75^{\\circ}\\end{array}\\)\t(直線上的鄰角)",
+    "\t\\(\\begin{array}{l}\\angle DBE=\\angle DEB\\\\ =75^{\\circ}\\end{array}\\)\t(已知)",
+    "\t在 △BED 中，",
+    "\t\\(\\begin{array}{l}\\angle BDE+\\angle DBE+\\angle DEB=180^{\\circ}\\\\ \\angle BDE+75^{\\circ}+75^{\\circ}=180^{\\circ}\\\\ \\angle BDE=\\underline{30^{\\circ}}\\end{array}\\)\t(△ 內角和)"
+   ],
+   "images": []
+  },
+  {
+   "num": 7,
+   "section": "mcq",
+   "lines": [
+    "7.\t C",
+    "\t如圖標明，繪畫一條直線 CF，",
+    "\t使 CF // AB // DE。",
+    "\t\\(\\begin{array}{l}\\angle ABC+235^{\\circ}=360^{\\circ}\\\\ \\angle ABC=125^{\\circ}\\end{array}\\)\t(同頂角)",
+    "\t\\(\\begin{array}{l}115^{\\circ}+\\angle DCF=180^{\\circ}\\\\ \\angle DCF=65^{\\circ}\\end{array}\\)\t(同旁內角，DE // CF)",
+    "\t\\(\\begin{array}{l}\\angle ABC=x+\\angle DCF\\\\ 125^{\\circ}=x+65^{\\circ}\\\\ x=\\underline{60^{\\circ}}\\end{array}\\)\t(錯角，AB // CF)"
+   ],
+   "images": []
+  },
+  {
+   "num": 8,
+   "section": "mcq",
+   "lines": [
+    "8.\t D",
+    "\t如圖標明，繪畫一條直線 GC，使 GC // AB // FE。",
+    "\t\\(\\begin{array}{l}\\angle ABC+230^{\\circ}=\\text{360}^{\\circ}\\\\ \\angle ABC=130^{\\circ}\\end{array}\\)\t(同頂角)",
+    "\t\\(\\begin{array}{l}\\angle GCE+130^{\\circ}=180^{\\circ}\\\\ \\angle GCE=50^{\\circ}\\end{array}\\)\t(同旁內角，GC // FE)",
+    "\t\\(\\begin{array}{l}\\angle GCD=\\angle ABC\\\\ \\text{50}^{\\circ}+y=130^{\\circ}\\\\ y=\\underline{80^{\\circ}}\\end{array}\\)\t(同位角，AB // GC)"
+   ],
+   "images": []
+  },
+  {
+   "num": 9,
+   "section": "mcq",
+   "lines": [
+    "9.\t B",
+    "\t如圖標明，繪畫一條直線 CF，使 CF // BA // ED。",
+    "\t\\(\\begin{array}{l}\\text{120}^{\\circ}+\\angle BCF=180^{\\circ}\\\\ \\angle BCF=60^{\\circ}\\end{array}\\)\t(同旁內角，BA // CF)",
+    "\t\\(\\begin{array}{l}\\angle CDE+305^{\\circ}=\\text{360}^{\\circ}\\\\ \\angle CDE=55^{\\circ}\\end{array}\\)\t(同頂角)",
+    "\t\\(\\begin{array}{l}\\angle FCD=\\angle CDE\\\\ =55^{\\circ}\\end{array}\\)\t(錯角，CF // ED)",
+    "\t\\(\\begin{array}{l}z=\\angle BCF+\\angle FCD\\\\ =60^{\\circ}+55^{\\circ}\\\\ =\\underline{115^{\\circ}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 10,
+   "section": "mcq",
+   "lines": [
+    "10.\t B",
+    "\t如圖標明，繪畫一條直線 FC，使 FC // DE // AB。",
+    "\t\\(\\angle DCF=z\\)\t(錯角，FC // DE)",
+    "\t\\(\\begin{array}{l}\\angle ABC+x=\\text{360}^{\\circ}\\\\ \\angle ABC=360^{\\circ}-x\\end{array}\\)\t(同頂角)",
+    "\t\\(\\begin{array}{l}\\angle ABC+\\angle BCF=180^{\\circ}\\\\ (360^{\\circ}-x)+\\angle BCF=180^{\\circ}\\\\ \\angle BCF=x-180^{\\circ}\\end{array}\\)\t(同旁內角，AB // FC)",
+    "\t\\(\\begin{array}{l}y=\\angle DCF+\\angle BCF\\\\ y=z+(x-180^{\\circ})\\\\ x-y+z=180^{\\circ}\\end{array}\\)",
+    "\t∴\t只有 III 必為正確。",
+    "\t∴\t答案是 B。"
+   ],
+   "images": []
+  },
+  {
+   "num": 11,
+   "section": "mcq",
+   "lines": [
+    "11.\t B",
+    "\t如圖標明，繪畫一條直線 FC，使 FC // DE // AB。",
+    "\t\\(\\begin{array}{l}a+\\angle CAB=\\text{360}^{\\circ}\\\\ \\angle CAB=360^{\\circ}-a\\end{array}\\)\t(同頂角)",
+    "\t\\(\\begin{array}{l}\\angle ACF=\\angle CAB\\\\ =360^{\\circ}-a\\end{array}\\)\t(錯角，FC // AB)",
+    "\t\\(\\begin{array}{l}b+\\angle CDE=\\text{360}^{\\circ}\\\\ \\angle CDE=360^{\\circ}-b\\end{array}\\)\t(同頂角)",
+    "\t\\(\\begin{array}{l}\\angle DCF=\\angle CDE\\\\ =360^{\\circ}-b\\end{array}\\)\t(錯角，DE // FC)",
+    "\t\\(\\begin{array}{l}\\angle ACF+\\angle DCF+c=\\text{360}^{\\circ}\\\\ (360^{\\circ}-a)+(360^{\\circ}-b)+c=360^{\\circ}\\\\ a+b-c=360^{\\circ}\\end{array}\\)\t(同頂角)",
+    "\t∴\t只有 II 必為正確。",
+    "\t∴\t答案是 B。"
+   ],
+   "images": []
+  },
+  {
+   "num": 12,
+   "section": "mcq",
+   "lines": [
+    "12.\t B",
+    "\t如圖標明，繪畫一條直線 CF，",
+    "\t使 CF // AB // DE。",
+    "\t\\(\\begin{array}{l}c+\\angle DCF=\\text{180}^{\\circ}\\\\ \\angle DCF=180^{\\circ}-c\\end{array}\\)\t(同旁內角，DE // CF)",
+    "\t\\(\\begin{array}{l}\\angle ABC=b+DCF\\\\ a=b+(180^{\\circ}-c)\\\\ a-b+c=180^{\\circ}\\end{array}\\)\t(錯角，AB // CF)",
+    "\t∴\t只有 III 必為正確。",
+    "\t∴\t答案是 B。"
+   ],
+   "images": []
+  },
+  {
+   "num": 13,
+   "section": "mcq",
+   "lines": [
+    "13.\t C",
+    "\t如圖標明，繪畫直線 CD 和 EF，使",
+    "\tAB // CD // EF // GH。",
+    "\t\\(\\begin{array}{l}\\angle BAD+w=360^{\\circ}\\\\ \\angle BAD=360^{\\circ}-w\\end{array}\\)\t(同頂角)",
+    "\t\\(\\begin{array}{l}\\angle ADC=\\angle BAD\\\\ =360^{\\circ}-w\\end{array}\\)\t\t(錯角，AB // CD)",
+    "\t\\(\\begin{array}{l}\\angle FEG+z=180^{\\circ}\\\\ \\angle FEG=180^{\\circ}-z\\end{array}\\)\t(同旁內角，EF // GH)",
+    "\t\\(\\begin{array}{l}\\angle DEF=y-\\angle FEG\\\\ =y-(180^{\\circ}-z)\\\\ =y+z-180^{\\circ}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\angle CDE=\\angle DEF\\\\ =y+z-180^{\\circ}\\end{array}\\)\t(錯角，CD // EF)",
+    "\t\\(\\begin{array}{l}\\angle ADC+\\angle CDE=x\\\\ (360^{\\circ}-w)+(y+z-180^{\\circ})=x\\\\ w+x-y-z=180^{\\circ}\\end{array}\\)",
+    "\t∴\t答案是 C。"
+   ],
+   "images": []
+  },
+  {
+   "num": 14,
+   "section": "mcq",
+   "lines": [
+    "14.\t D",
+    "\t如圖標明，繪畫直線 CD 和 EF，使",
+    "\tAB // CD // EF // GH。",
+    "\t\\(\\begin{array}{l}\\angle ABC+\\phi =360^{\\circ}\\\\ \\angle ABC=360^{\\circ}-\\phi \\end{array}\\)\t(同頂角)",
+    "\t\\(\\begin{array}{l}\\angle BCD=\\angle ABC\\\\ =360^{\\circ}-\\phi \\end{array}\\)\t\t(錯角，AB // CD)",
+    "\t\\(\\begin{array}{l}\\angle DCE=\\theta -\\angle BCD\\\\ =\\theta -(360^{\\circ}-\\phi )\\\\ =\\theta +\\phi -360^{\\circ}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\angle CEF+\\angle DCE=180^{\\circ}\\\\ \\angle CEF+(\\theta +\\phi -360^{\\circ})=180^{\\circ}\\\\ \\angle CEF=540^{\\circ}-\\theta -\\phi \\end{array}\\)\t(同旁內角，CD // EF)",
+    "\t\\(\\begin{array}{l}\\angle EHG+\\alpha =360^{\\circ}\\\\ \\angle EHG=360^{\\circ}-\\alpha \\end{array}\\)\t(同頂角)",
+    "\t\\(\\begin{array}{l}\\angle FEH=\\angle EHG\\\\ =360^{\\circ}-\\alpha \\end{array}\\)\t\t(錯角，EF // GH)",
+    "\t\\(\\begin{array}{l}\\angle CEF+\\angle FEH=\\beta \\\\ (540^{\\circ}-\\theta -\\phi )+(360^{\\circ}-\\alpha )=\\beta \\\\ \\alpha +\\beta +\\theta +\\phi =900^{\\circ}\\end{array}\\)",
+    "\t∴\t答案是 D。"
+   ],
+   "images": []
+  },
+  {
+   "num": 15,
+   "section": "mcq",
+   "lines": [
+    "15.\t B",
+    "\t如圖標明，",
+    "\t對於 I：",
+    "\t\\(p+q=180^{\\circ}\\)\t(同旁內角，AB // DC)",
+    "\t∴\tI 必為正確。",
+    "\t對於 II：",
+    "\t∵\tr < 270° 及 p < 90°",
+    "\t∴\tp + r < 270° + 90° = 360°",
+    "\t∴\tII 並不正確。",
+    "\t對於 III：",
+    "\t\\(\\begin{array}{l}\\angle BAD+r=360^{\\circ}\\\\ \\angle BAD=360^{\\circ}-r\\end{array}\\)\t(同頂角)",
+    "\t\\(\\begin{array}{l}\\angle ADC+s=360^{\\circ}\\\\ \\angle ADC=360^{\\circ}-s\\end{array}\\)\t(同頂角)",
+    "\t\\(\\begin{array}{l}\\angle BAD+\\angle ADC=180^{\\circ}\\\\ (360^{\\circ}-r)+(360^{\\circ}-s)=180^{\\circ}\\\\ r+s=540^{\\circ}\\end{array}\\)\t\t(同旁內角，AB // DC)",
+    "\t∴\tIII 必為正確。",
+    "\t∴\t答案是 B。"
+   ],
+   "images": []
+  },
+  {
+   "num": 16,
+   "section": "mcq",
+   "lines": [
+    "16.\t D",
+    "\t如圖標明，",
+    "\t對於 I：",
+    "\t\\(w+x=180^{\\circ}\\)\t(同旁內角，AD // BC)",
+    "\t∴\tI 必為正確。",
+    "\t對於 II：",
+    "\t\\(\\begin{array}{l}\\angle BAD+y=360^{\\circ}\\\\ \\angle BAD=360^{\\circ}-y\\end{array}\\)\t(同頂角)",
+    "\t\\(\\begin{array}{l}\\angle BAD+w=180^{\\circ}\\\\ (360^{\\circ}-y)+w=180^{\\circ}\\\\ y-w=180^{\\circ}\\end{array}\\)\t(同旁內角，AB // DC)",
+    "\t∴\tII 必為正確。",
+    "\t對於 III：",
+    "\t\\(\\begin{array}{l}\\angle ABC+z=360^{\\circ}\\\\ \\angle ABC=360^{\\circ}-z\\end{array}\\)\t(同頂角)",
+    "\t\\(\\begin{array}{l}\\angle BAD+\\angle ABC=180^{\\circ}\\\\ (360^{\\circ}-y)+(360^{\\circ}-z)=180^{\\circ}\\\\ y+z=540^{\\circ}\\end{array}\\)\t(同旁內角，AD // BC)",
+    "\t\\(\\begin{array}{l}w+x+y+z=(w+x)+(y+z)\\\\ =180^{\\circ}+540^{\\circ}\\\\ =720^{\\circ}\\end{array}\\)",
+    "\t∴\tIII 必為正確。",
+    "\t∴\t答案是 D。"
+   ],
+   "images": []
+  },
+  {
+   "num": 17,
+   "section": "mcq",
+   "lines": [
+    "17.\t A",
+    "\t如圖標明，",
+    "\t對於 I：",
+    "\t∠BDE = z\t(同位角，BC // DE)",
+    "\t∠EDF = x\t(同位角，DE // FG)",
+    "\t∴\tx + z = 135°",
+    "\t∴\tI 必為正確。",
+    "\t對於 II：",
+    "\tw + y = 180°\t(同旁內角，BC // FG)",
+    "\t∴\tII 必為正確。",
+    "\t對於 III：",
+    "\t沒有足夠資料去判斷 III 是否必為正確。",
+    "\t∴\t答案是 A。"
+   ],
+   "images": []
+  },
+  {
+   "num": 18,
+   "section": "mcq",
+   "lines": [
+    "18.\t A",
+    "\t如圖標明，",
+    "\t對於 I：",
+    "\t∠BDE = p\t(同位角，BC // DE)",
+    "\t∠EDF = q\t(同位角，DE // FG)",
+    "\t∴\tp + q = 90°",
+    "\t∴\tI 必為正確。",
+    "\t對於 II：",
+    "\t∵\tr > 90° 及 s > 270°",
+    "\t∴\tr + s > 90° + 270° = 360°",
+    "\t∴\tII 並不正確。",
+    "\t對於 III：",
+    "\t\\(\\begin{array}{l}\\angle EGF+s=360^{\\circ}\\\\ \\angle EGF=360^{\\circ}-s\\end{array}\\)\t(同頂角)",
+    "\t∵\tCG 未必平行於 DH。",
+    "\t∴\tq 未必等於 ∠EGF，即 360° − s。",
+    "\t∴\tq + s 未必等於 360°。",
+    "\t∴\tIII 未必正確。",
+    "\t∴\t答案是 A。"
+   ],
+   "images": []
+  }
+ ],
+ "warnings": [],
+ "formula_count": 71
+}

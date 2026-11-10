@@ -1,0 +1,740 @@
+{
+ "topic": "J-05",
+ "questions": [
+  {
+   "num": 1,
+   "source_exam": "香港中學文憑 2020 卷一 第4題",
+   "exam_year": 2020,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "設 a、b 及 c 均為非零的數使 \\(3a=5c\\) 及 \\(\\frac{b}{c}=\\frac{2}{7}\\)。求 \\(\\frac{a+3b}{2a+c}\\)。",
+   "parts": [],
+   "reference_answer": "\\(\\frac{53}{91}\\)",
+   "solution": "\\(\\begin{array}{l}3a=5c\\\\ a=\\frac{5}{3}c\\end{array}\\) 及 \\(\\begin{array}{l}\\frac{b}{c}=\\frac{2}{7}\\\\ b=\\frac{2}{7}c\\end{array}\\)\n\\(\\begin{array}{l}\\frac{a+3b}{2a+c}=\\frac{\\frac{5}{3}c+3\\left( \\frac{2}{7}c \\right)}{2\\left( \\frac{5}{3}c \\right)+c}\\\\ =\\frac{\\frac{53}{21}c}{\\frac{13}{3}c}\\\\ =\\underline{\\frac{53}{91}}\\end{array}\\)\n另解\n\\(\\begin{array}{l}3a=5c\\\\ \\frac{a}{c}=\\frac{5}{3}\\end{array}\\)\n\\(\\begin{array}{l}\\frac{a+3b}{2a+c}=\\frac{\\frac{a+3b}{c}}{\\frac{2a+c}{c}}\\\\ =\\frac{\\frac{a}{c}+3\\left( \\frac{b}{c} \\right)}{2\\left( \\frac{a}{c} \\right)+1}\\\\ =\\frac{\\frac{5}{3}+3\\left( \\frac{2}{7} \\right)}{2\\left( \\frac{5}{3} \\right)+1}\\\\ =\\frac{\\frac{53}{21}}{\\frac{13}{3}}\\\\ =\\underline{\\frac{53}{91}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 2,
+   "source_exam": "香港中學文憑 2020 卷一 第4題",
+   "exam_year": 2020,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "設 x、y 及 z 均為非零的數使 \\(\\frac{x}{z}=\\frac{4}{9}\\) 及 \\(3x=7y\\)。求 \\(\\frac{3y+2z}{4x-9y}\\)。",
+   "parts": [],
+   "reference_answer": "\\(\\frac{81}{2}\\)",
+   "solution": "\\(\\begin{array}{l}\\frac{x}{z}=\\frac{4}{\\text{9}}\\\\ z=\\frac{9}{4}x\\end{array}\\) 及 \\(\\begin{array}{l}3x=7y\\\\ y=\\frac{3}{7}x\\end{array}\\)\n\\(\\begin{array}{l}\\frac{3y+2z}{4x-9y}=\\frac{3\\left( \\frac{3}{7}x \\right)+2\\left( \\frac{9}{4}x \\right)}{4x-9\\left( \\frac{3}{7}x \\right)}\\\\ =\\frac{\\frac{81}{14}x}{\\frac{1}{7}x}\\\\ =\\underline{\\frac{81}{2}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 3,
+   "source_exam": "香港中學文憑 2023 卷一 第6題",
+   "exam_year": 2023,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "設 x、y 及 z 均為非零的數使 \\(11x=3y\\) 及 \\(\\frac{x+3z}{y+z}=2\\)。求",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "x : y : z。"
+    },
+    {
+     "label": "(b)",
+     "text": "\\(\\frac{3y-6x}{7y-3z}\\)。"
+    }
+   ],
+   "reference_answer": "(a) 3 : 11 : 19 (b) \\(\\frac{3}{4}\\)",
+   "solution": "(a) \\(\\begin{array}{l}11x=3y\\\\ x=\\frac{3}{11}y\\\\ \\frac{x}{y}=\\frac{3}{11}\\end{array}\\)\n∴ x : y = 3 : 11\n\\(\\begin{array}{l}\\frac{x+3z}{y+z}=2\\\\ \\frac{\\frac{3}{11}y+3z}{y+z}=2\\\\ \\frac{3}{11}y+3z=2y+2z\\\\ z=\\frac{19}{11}y\\\\ \\frac{y}{z}=\\frac{11}{19}\\end{array}\\)\n∴ y : z = 11 : 19\nx : y = 3 : 11\ny : z = 11 : 19\n∴ x : y : z = \\(\\underline{3: 11: 19}\\)\n(b) 設 x = 3k，y = 11k 及 z = 19k，其中 k ≠ 0。\n\\(\\begin{array}{l}\\frac{3y-6x}{7y-3z}=\\frac{3(11k)-6(3k)}{7(11k)-3(19k)}\\\\ =\\frac{15k}{20k}\\\\ =\\underline{\\frac{3}{4}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 4,
+   "source_exam": "香港中學文憑 2023 卷一 第6題",
+   "exam_year": 2023,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "設 p、q 及 r 均為非零的數使 \\(5q=4r\\) 及 \\(\\frac{3p-2r}{3q-r}=5\\)。求",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "p : q : r。"
+    },
+    {
+     "label": "(b)",
+     "text": "\\(\\frac{4p+5q}{6q+5r}\\)。"
+    }
+   ],
+   "reference_answer": "(a) 15 : 4 : 5 (b) \\(\\frac{80}{49}\\)",
+   "solution": "(a) \\(\\begin{array}{l}5q=4r\\\\ q=\\frac{4}{5}r\\\\ \\frac{q}{r}=\\frac{4}{5}\\end{array}\\)\n∴ q : r = 4 : 5\n\\(\\begin{array}{l}\\frac{3p-2r}{3q-r}=5\\\\ \\frac{3p-2r}{3\\left( \\frac{4}{5}r \\right)-r}=5\\\\ \\frac{3p-2r}{\\frac{7}{5}r}=5\\\\ 3p-2r=7r\\\\ 3p=9r\\\\ \\frac{p}{r}=\\frac{3}{1}\\end{array}\\)\n∴ p : r = 3 : 1\np : r = 3 : 1\nq : r = 4 : 5\np : r = 3 × 5 : 1 × 5\nq : r = 4 : 5\n∴ p : q : r = \\(\\underline{15: 4: 5}\\)\n(b) 設 p = 15k，q = 4k 及 r = 5k，其中 k ≠ 0。\n\\(\\begin{array}{l}\\frac{4p+5q}{6q+5r}=\\frac{4(15k)+5(4k)}{6(4k)+5(5k)}\\\\ =\\frac{80k}{49k}\\\\ =\\underline{\\frac{80}{49}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 5,
+   "source_exam": "香港中學文憑 2024 卷一 第5題",
+   "exam_year": 2024,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "設 r、s 及 t 均為非零的數使 \\(2r=3s\\) 及 \\(\\frac{5r+t}{r+t}=2\\)。求 \\(\\frac{5s+2t}{4r+s}\\)。",
+   "parts": [],
+   "reference_answer": "2",
+   "solution": "\\(\\begin{array}{l}2r=3s\\\\ \\frac{r}{s}=\\frac{3}{2}\\end{array}\\)\n∴ r : s = 3 : 2\n\\(\\begin{array}{l}\\frac{5r+t}{r+t}=2\\\\ 5r+t=2(r+t)\\\\ 5r+t=2r+2t\\\\ 3r=t\\\\ \\frac{r}{t}=\\frac{1}{3}\\end{array}\\)\n∴ r : t = 1 : 3\nr : s = 3 : 2\nr : t = 1 : 3\nr : s = 3 : 2\nr : t = 1 × 3 : 3 × 3\n∴ r : s : t = 3 : 2 : 9\n設 r = 3k，s = 2k 及 t = 9k，其中 k ≠ 0。\n\\(\\begin{array}{l}\\frac{5s+2t}{4r+s}=\\frac{5(2k)+2(9k)}{4(3k)+2k}\\\\ =\\frac{28k}{14k}\\\\ =\\underline{2}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 6,
+   "source_exam": "香港中學文憑 2024 卷一 第5題",
+   "exam_year": 2024,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "設 u、v 及 w 均為非零的數使 \\(4u=7w\\) 及 \\(\\frac{3v-w}{v-w}=6\\)。求 \\(\\frac{8u+3v}{2v+3w}\\)。",
+   "parts": [],
+   "reference_answer": "3",
+   "solution": "\\(\\begin{array}{l}4u=7w\\\\ \\frac{u}{w}=\\frac{7}{4}\\end{array}\\)\n∴ u : w = 7 : 4\n\\(\\begin{array}{l}\\frac{3v-w}{v-w}=6\\\\ 3v-w=6(v-w)\\\\ 3v-w=6v-6w\\\\ 5w=3v\\\\ \\frac{v}{w}=\\frac{5}{3}\\end{array}\\)\n∴ v : w = 5 : 3\nu : w = 7 : 4\nv : w = 5 : 3\nu : v = 7 × 3 : 4 × 3\nv : w = 5 × 4 : 3 × 4\n∴ u : v : w = 21 : 20 : 12\n設 u = 21k，v = 20k 及 w = 12k，其中 k ≠ 0。\n\\(\\begin{array}{l}\\frac{8u+3v}{2v+3w}=\\frac{8(21k)+3(20k)}{2(20k)+3(12k)}\\\\ =\\frac{228k}{76k}\\\\ =\\underline{3}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 7,
+   "source_exam": "香港中學文憑 2019 卷一 第7題",
+   "exam_year": 2019,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "在某巴士上，男乘客人數與女乘客人數之比為 4 : 7。8 名男乘客和 12 名女乘客在某巴士站下車後，男乘客人數與女乘客人數之比變為 5 : 9。求在該巴士上原來的男乘客人數。",
+   "parts": [],
+   "reference_answer": "48",
+   "solution": "設該巴士上原本的男乘客人數和女乘客人數分別為 4k 和 7k。\n\\(\\begin{array}{l}\\frac{4k-8}{7k-12}=\\frac{5}{9}\\\\ 36k-72=35k-60\\\\ k=12\\end{array}\\)\n∴ 該巴士上原本的男乘客人數為 48。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 8,
+   "source_exam": "香港中學文憑 2019 卷一 第7題",
+   "exam_year": 2019,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "慧玲製作的杯子蛋糕和餅乾的數量之比為 2 : 3。她把其中 6 件杯子蛋糕和 4 塊餅乾分給志樂後，餘下的杯子蛋糕和餅乾的數量之比為 9 : 16。求慧玲所製作的杯子蛋糕的總數。",
+   "parts": [],
+   "reference_answer": "24",
+   "solution": "設慧玲所製作的杯子蛋糕和餅乾的總數分別為 2k 和 3k。\n\\(\\begin{array}{l}\\frac{2k-6}{3k-4}=\\frac{9}{16}\\\\ 32k-96=27k-36\\\\ 5k=60\\\\ k=12\\end{array}\\)\n∴ 慧玲所製作的杯子蛋糕的總數為 24。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 9,
+   "source_exam": "香港中學文憑 2018 卷一 第9題",
+   "exam_year": 2018,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某汽車以平均速率 60 km/h 由 A 城駛至 B 城，該汽車然後以平均速率 80 km/h 由 B 城駛至 C 城。已知該汽車在整段行程中以 246 分鐘行駛 295 km。該汽車由 B 城駛至 C 城需時多久？",
+   "parts": [],
+   "reference_answer": "2.45 小時 (或 147 分鐘)",
+   "solution": "設該汽車由 B 城駛至 C 城所用的時間為 x 小時，\n則該汽車由 A 城駛至 B 城所用的時間為 \\(\\left( \\frac{246}{60}-x \\right)\\) 小時。\n\\(\\begin{array}{l}60\\left( \\frac{246}{60}-x \\right)+80x=295\\\\ 246-60x+80x=295\\\\ 20x=49\\\\ x=2.45\\end{array}\\)\n∴ 該汽車由 B 城駛至 C 城所用的時間為 2.45 小時 (或 147 分鐘)。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 10,
+   "source_exam": "香港中學文憑 2018 卷一 第9題",
+   "exam_year": 2018,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某汽車以平均速率 72 km/h 由 D 城駛至 E 城，該汽車然後以平均速率 84 km/h 由 E 城駛至 F 城。已知該汽車在整段行程中以 273 分鐘行駛 360 km。司機宣稱若他在下午 4 時由 D 城出發，他便能在下午 6 時前抵達 E 城。你是否同意？試解釋你的答案。",
+   "parts": [],
+   "reference_answer": "同意。該汽車由 D 城駛至 E 城需 111 分鐘 (1.85 小時)，若下午 4 時出發，會在下午 5 時 51 分抵達 E 城，早於下午 6 時。",
+   "solution": "設該汽車由 D 城駛至 E 城所用的時間為 x 小時，\n則該汽車由 E 城駛至 F 城所用的時間為 \\(\\left( \\frac{273}{60}-x \\right)\\) 小時。\n\\(\\begin{array}{l}72x+84\\left( \\frac{273}{60}-x \\right)=360\\\\ 72x+\\frac{1911}{5}-84x=360\\\\ \\frac{1911}{5}-12x=360\\\\ 1911-60x=1800\\\\ -60x=-111\\\\ x=1.85\\end{array}\\)\n∴ 該汽車由 D 城駛至 E 城所用的時間為 111 分鐘 (或 1.85 小時)。\n∴ 若該司機在下午 4 時由 D 城出發，他便會在下午 5 時 51 分抵達 E 城。\n∴ 同意該司機的説法。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 11,
+   "source_exam": "香港中學文憑 2014 卷一 第10題",
+   "exam_year": 2014,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j05_q11.png",
+   "kind": "open",
+   "stem": "P 城與 Q 城相距 150 km。下圖顯示在某下午 4:00 至 7:00 期間，在 P 城與 Q 城之間的同一直路上汽車 A 及汽車 B 行駛的圖像。汽車 A 在該期間以恆速率行駛。汽車 B 中途停下前以 80 km/h 行駛。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "汽車 B 中途於甚麼時間開始停下？"
+    },
+    {
+     "label": "(b)",
+     "text": "在該下午 4:00 之後，汽車 A 與汽車 B 於甚麼時間首次相遇？"
+    },
+    {
+     "label": "(c)",
+     "text": "汽車 A 的司機宣稱在該下午由 (a) 的時間至 7:00 期間，汽車 A 的平均速率較汽車 B 高。你是否同意？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 下午 4:45 (b) 下午 5:12 (c) 同意 (汽車 A 平均速率 50 km/h > 汽車 B 平均速率 40 km/h)",
+   "solution": "(a) 汽車 B 中途停下前所行駛的時間\n\\(\\begin{array}{l}=\\frac{60}{80} \\text{小時}\\\\ =0.75 \\text{小時}\\end{array}\\)\n∴ 汽車 B 中途於下午 4:45 開始停下。\n(b) 假設汽車 A 與汽車 B 於下午 4:00 後 t 小時首次相遇。\n\\(\\begin{array}{l}\\frac{t}{3}=\\frac{60}{150}\\\\ t=1.2\\end{array}\\)\n∴ 汽車 A 與汽車 B 於下午 5:12 首次相遇。\n(c) 汽車 A 在該下午由 (a) 的時間至 7:00 期間的平均速率\n\\(\\begin{array}{l}=\\frac{150-0}{3-0}\\text{ km/h}\\\\ =50\\text{ km/h}\\end{array}\\)\n汽車 B 在該下午由 (a) 的時間至 7:00 期間的平均速率\n\\(\\begin{array}{l}=\\frac{150-60}{3-0.75}\\text{ km/h}\\\\ =40\\text{ km/h}\\end{array}\\)\n∵ 50 km/h > 40 km/h\n∴ 同意該司機的説法。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": [
+    "figure"
+   ]
+  },
+  {
+   "num": 12,
+   "source_exam": "香港中學文憑 2014 卷一 第10題",
+   "exam_year": 2014,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j05_q12.png",
+   "kind": "open",
+   "stem": "下圖顯示在某早上 8:00 至 10:00 期間，在 X 城與 Y 城之間的同一直路上子瑤及嘉儀跑步的圖像。子瑤以恆速率跑步。已知 X 城與 Y 城相距 25 km。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "嘉儀在該期間靜止了多久？"
+    },
+    {
+     "label": "(b)",
+     "text": "子瑤與嘉儀於距離 Y 城多遠的地點相遇？"
+    },
+    {
+     "label": "(c)",
+     "text": "子瑤宣稱在該期間她的平均速率較嘉儀高。你是否同意？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 35 分鐘 (b) 12.1 km (c) 不同意 (子瑤 9 km/h < 嘉儀 10 km/h)",
+   "solution": "(a) 嘉儀在該期間靜止的時間\n\\(\\begin{array}{l}=(11+60-36) \\text{分鐘}\\\\ =\\underline{35 \\text{分鐘}}\\end{array}\\)\n(b) 設子瑤與嘉儀於距離 X 城 d km 的地點相遇。\n\\(\\begin{array}{l}\\frac{d}{86\\div 60}=\\frac{18-0}{10-8}\\\\ \\frac{30}{43}d=9\\\\ d=12.9\\end{array}\\)\n∴ 子瑤與嘉儀於距離 Y 城 12.1 km 的地點相遇。\n(c) 子瑤在該期間的平均速率\n\\(\\begin{array}{l}=\\frac{18-0}{10-8}\\text{ km/h}\\\\ =9\\text{ km/h}\\end{array}\\)\n嘉儀在該期間的平均速率\n\\(\\begin{array}{l}=\\frac{25-5}{10-8}\\text{ km/h}\\\\ =10\\text{ km/h}\\end{array}\\)\n∵ 9 km/h < 10 km/h\n∴ 不同意子瑤的説法。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": [
+    "figure",
+    "answer_check"
+   ]
+  },
+  {
+   "num": 13,
+   "source_exam": "香港中學文憑 2016 卷二 第11題",
+   "exam_year": 2016,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 x 及 y 均為非零的數，使 (4x + 2y) : (–3x + 5y) = 3 : 1，則 x : y =",
+   "options": {
+    "A": "1 : 1",
+    "B": "3 : 5",
+    "C": "7 : 3",
+    "D": "3 : 13"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 14,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 x、y 及 z 均為非零的數，使 3x = 5y 及 4y = 9z，則 (x – z) : (x – y) =",
+   "options": {
+    "A": "3 : 9",
+    "B": "6 : 33",
+    "C": "11 : 6",
+    "D": "33 : 8"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 15,
+   "source_exam": "香港中學文憑 2018 卷二 第10題",
+   "exam_year": 2018,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "設 a、b 及 c 均為非零的數。若 2a = 3b 及 b : c = 5 : 6，則 \\(\\frac{7a-4b}{3b+2c}=\\)",
+   "options": {
+    "A": "\\(\\frac{1}{7}\\)",
+    "B": "\\(\\frac{10}{81}\\)",
+    "C": "\\(\\frac{39}{28}\\)",
+    "D": "\\(\\frac{65}{54}\\)"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 16,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "設 x、y 及 z 均為非零的數。若 x : y = 9 : 8 及 4x = 3y + 8z，則 y : z =",
+   "options": {
+    "A": "3 : 16",
+    "B": "16 : 3",
+    "C": "5 : 72",
+    "D": "72 : 5"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 17,
+   "source_exam": "香港中學文憑 2022 卷二 第12題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "設 a、b 及 c 均為非零的數。若 a : b = 7 : 4 及 3a = 5c − 2b，則 b : c =",
+   "options": {
+    "A": "20 : 29",
+    "B": "29 : 20",
+    "C": "26 : 35",
+    "D": "35 : 26"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 18,
+   "source_exam": "香港中學文憑 2022 卷二 第12題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "設 p、q 及 r 均為非零的數。若 p : q = 2 : 3 及 7p = 9r − 4q，則 q : r =",
+   "options": {
+    "A": "18 : 29",
+    "B": "29 : 18",
+    "C": "26 : 27",
+    "D": "27 : 26"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 19,
+   "source_exam": "香港中學文憑 2021 卷二 第11題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 a 及 b 均為非零的數，使 \\(\\frac{3a+2b}{7a+11b}=\\frac{2}{5}\\)，則 \\(\\frac{3a+4b}{a+8b}=\\)",
+   "options": {
+    "A": "1",
+    "B": "\\(\\frac{7}{9}\\)",
+    "C": "\\(\\frac{5}{11}\\)",
+    "D": "2"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 20,
+   "source_exam": "香港中學文憑 2021 卷二 第11題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 x 及 y 均為非零的數，使 \\(\\frac{x+2y}{6x+7y}=\\frac{2}{11}\\)，則 \\(\\frac{2x+2y}{x+4y}=\\)",
+   "options": {
+    "A": "1",
+    "B": "\\(\\frac{3}{2}\\)",
+    "C": "\\(\\frac{4}{5}\\)",
+    "D": "\\(\\frac{6}{7}\\)"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 21,
+   "source_exam": "香港中學文憑 2025 卷二 第11題",
+   "exam_year": 2025,
+   "paper": "二",
+   "is_new": true,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 a、b 和 c 均為非零常數，使 (a + b) : (b + c) : (c + a) = 9 : 14 : 11，則 a : b =",
+   "options": {
+    "A": "1 : 2",
+    "B": "2 : 1",
+    "C": "3 : 4",
+    "D": "4 : 3"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 22,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": true,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 x、y 和 z 均為非零常數，使 (x + 3y) : (y + 3z) : (z + 3x) = 24 : 23 : 33，則 x : y =",
+   "options": {
+    "A": "5 : 9",
+    "B": "9 : 5",
+    "C": "6 : 11",
+    "D": "11 : 6"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 23,
+   "source_exam": "香港中學文憑 2024 卷二 第6題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 p、q 及 r 均為非零常數，使 \\(2x^{2}+3px+4p\\equiv x(2x+q)+3r\\)，則 p : q : r =",
+   "options": {
+    "A": "3 : 1 : 4",
+    "B": "3 : 9 : 4",
+    "C": "4 : 12 : 3",
+    "D": "12 : 4 : 9"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 24,
+   "source_exam": "香港中學文憑 2024 卷二 第6題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 k、m 及 n 均為非零常數，使 \\(6x^{2}+3kx+k\\equiv (6x+5m)x+4n\\)，則 k : m : n =",
+   "options": {
+    "A": "3 : 5 : 12",
+    "B": "5 : 3 : 20",
+    "C": "12 : 20 : 3",
+    "D": "20 : 12 : 5"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": [
+    "stem_fixed"
+   ]
+  },
+  {
+   "num": 25,
+   "source_exam": "香港中學文憑 2021 卷二 第6題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 p、q 及 r 均為非零常數，使 \\(p(x+5)+q(7x+2)\\equiv r(x+3)\\)，則 p : q =",
+   "options": {
+    "A": "1 : 7",
+    "B": "2 : 19",
+    "C": "7 : 1",
+    "D": "19 : 2"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 26,
+   "source_exam": "香港中學文憑 2021 卷二 第6題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 a、b 及 c 均為非零常數，使 \\(a(x-6)+b(4x-3)\\equiv c(x-5)\\)，則 a : b =",
+   "options": {
+    "A": "1 : 4",
+    "B": "1 : 17",
+    "C": "4 : 1",
+    "D": "17 : 1"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 27,
+   "source_exam": "香港中學文憑 2013 卷二 第8題",
+   "exam_year": 2013,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 a、b 及 c 均為非零常數，使 \\(x^{2}-a(x-3)\\equiv x^{2}-2bx+4c\\)，則 a : b : c =",
+   "options": {
+    "A": "1 : 2 : 3",
+    "B": "3 : 2 : 1",
+    "C": "3 : 6 : 4",
+    "D": "4 : 2 : 3"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 28,
+   "source_exam": "香港中學文憑 2014 卷二 第12題",
+   "exam_year": 2014,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "已知 \\(\\frac{2}{3a}=\\frac{4}{7b}=\\frac{5}{9c}\\)，其中 a、b 及 c 均為正數。下列何者正確？",
+   "options": {
+    "A": "\\(c<b<a\\)",
+    "B": "\\(b<a<c\\)",
+    "C": "\\(c<a<b\\)",
+    "D": "\\(a<c<b\\)"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 29,
+   "source_exam": "香港中學文憑 2024 卷二 第12題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某匹馬以平均速率 5 m/s 移動 9 分鐘，然後該匹馬以平均速率 9 m/s 移動 3 分鐘。該匹馬在整段行程的平均速率為",
+   "options": {
+    "A": "5.5 m/s",
+    "B": "6 m/s",
+    "C": "7.5 m/s",
+    "D": "8 m/s"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 30,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某火車以平均速率 128 km/h 行駛 45 分鐘，然後該火車以平均速率 100 km/h 行駛 18 分鐘。該火車在整段行程的平均速率為",
+   "options": {
+    "A": "108 km/h",
+    "B": "114 km/h",
+    "C": "120 km/h",
+    "D": "124 km/h"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 31,
+   "source_exam": "香港中學文憑 2012 卷二 第11題",
+   "exam_year": 2012,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某網球場首 2 小時的場租是 \\$70，其後每小時的場租是 \\$52。求租用該網球場 5 小時平均每小時的場租。",
+   "options": {
+    "A": "每小時 \\$45.2",
+    "B": "每小時 \\$56",
+    "C": "每小時 \\$57.1",
+    "D": "每小時 \\$62"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 32,
+   "source_exam": "香港中學文憑 2012 卷二 第11題",
+   "exam_year": 2012,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "子俊跑步 70 分鐘，平均速率為 2.7 m/s。若他首 30 分鐘的平均速率是 2.3 m/s，求他最後 40 分鐘的平均速率。",
+   "options": {
+    "A": "2.8 m/s",
+    "B": "3 m/s",
+    "C": "3.2 m/s",
+    "D": "3.4 m/s"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 33,
+   "source_exam": "香港中學文憑 2019 卷二 第12題",
+   "exam_year": 2019,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "A 牌和 B 牌的橙汁的成本分別為 \\$18/L 及 \\$27/L。若 x L 的 A 牌橙汁與 y L 的 B 牌橙汁混合使得混合後的橙汁的成本為 \\$24/L，則 x : y =",
+   "options": {
+    "A": "1 : 2",
+    "B": "2 : 1",
+    "C": "2 : 3",
+    "D": "3 : 2"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 34,
+   "source_exam": "香港中學會考 2004 卷二 第15題",
+   "exam_year": 2004,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某地圖的比例尺是 1 : 40 000。若兩幢大廈在地圖上相距 4.6 cm，則該兩幢大廈的實際距離是",
+   "options": {
+    "A": "0.0184 km",
+    "B": "0.184 km",
+    "C": "1.84 km",
+    "D": "18.4 km"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 35,
+   "source_exam": "香港中學會考 2002 卷二 第10題",
+   "exam_year": 2002,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某道路的實際長度是 450 m，而該道路在一地圖上量得的長度是 15 cm。求該地圖的 比例尺。",
+   "options": {
+    "A": "1 : 30",
+    "B": "1 : 300",
+    "C": "1 : 3000",
+    "D": "1 : 30 000"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 36,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 1 日圓相當於 0.071 港元且 1 英鎊相當於 10.11 港元，則 20 英鎊相當於多少 日圓？答案須準確至最接近的日圓。",
+   "options": {
+    "A": "1845",
+    "B": "2012",
+    "C": "2562",
+    "D": "2848"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  }
+ ]
+}

@@ -1,0 +1,765 @@
+{
+ "topic": "J-15",
+ "questions": [
+  {
+   "num": 1,
+   "source_exam": "香港中學文憑 2012 卷二 第18題",
+   "exam_year": 2012,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15q_03.png",
+   "kind": "mcq",
+   "stem": "在圖中，D 是 BC 上的一點，使 AD 垂直於 BC。若 AB = k，則 AC =",
+   "options": {
+    "A": "\\(\\frac{k\\sin \\alpha }{\\sin \\beta }\\)。",
+    "B": "\\(\\frac{k\\sin \\beta }{\\sin \\alpha }\\)。",
+    "C": "\\(\\frac{\\sin \\beta }{k\\sin \\alpha }\\)。",
+    "D": "\\(\\frac{\\sin \\alpha }{k\\sin \\beta }\\)。"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 2,
+   "source_exam": "香港中學文憑 2021 卷二 第24題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15q_04.png",
+   "kind": "mcq",
+   "stem": "在圖中，D 是 AC 上的一點，使 BD 垂直於 AC。若 AB = k，則 CD =",
+   "options": {
+    "A": "\\(\\frac{k\\cos \\alpha }{\\tan \\beta }\\)。",
+    "B": "\\(\\frac{k\\tan \\beta }{\\cos \\alpha }\\)。",
+    "C": "\\(k\\cos \\alpha \\tan \\beta\\)。",
+    "D": "\\(k\\tan \\alpha \\cos \\beta\\)。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 3,
+   "source_exam": "香港中學文憑 2021 卷二 第24題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15q_05.png",
+   "kind": "mcq",
+   "stem": "在圖中，\\(\\frac{AB}{CD}=\\)",
+   "options": {
+    "A": "\\(\\sin \\alpha \\sin \\beta\\)。",
+    "B": "\\(\\frac{\\sin \\alpha }{\\sin \\beta }\\)。",
+    "C": "\\(\\frac{\\sin \\beta }{\\sin \\alpha }\\)。",
+    "D": "\\(\\frac{1}{\\sin \\alpha \\sin \\beta }\\)。"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 4,
+   "source_exam": "香港中學文憑 2021 卷二 第24題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15q_06.png",
+   "kind": "mcq",
+   "stem": "在圖中，\\(\\frac{CD}{AD}=\\)",
+   "options": {
+    "A": "\\(\\tan \\alpha \\cos \\beta\\)。",
+    "B": "\\(\\cos \\alpha \\tan \\beta\\)。",
+    "C": "\\(\\frac{\\tan \\alpha }{\\cos \\beta }\\)。",
+    "D": "\\(\\frac{\\cos \\beta }{\\tan \\alpha }\\)。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 5,
+   "source_exam": "香港中學文憑 2021 卷二 第24題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15q_07.png",
+   "kind": "mcq",
+   "stem": "在圖中，\\(\\frac{AD}{CD}=\\)",
+   "options": {
+    "A": "\\(\\tan \\alpha \\sin \\beta\\)。",
+    "B": "\\(\\sin \\alpha \\tan \\beta\\)。",
+    "C": "\\(\\frac{\\tan \\alpha }{\\sin \\beta }\\)。",
+    "D": "\\(\\frac{\\sin \\beta }{\\tan \\alpha }\\)。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 6,
+   "source_exam": "香港中學文憑 2024 卷二 第23題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15q_08.png",
+   "kind": "mcq",
+   "stem": "在圖中，\\(\\frac{BC}{AD}=\\)",
+   "options": {
+    "A": "\\(\\sin \\alpha \\cos \\beta\\)。",
+    "B": "\\(\\cos \\alpha \\sin \\beta\\)。",
+    "C": "\\(\\frac{\\sin \\alpha }{\\cos \\beta }\\)。",
+    "D": "\\(\\frac{\\cos \\beta }{\\sin \\alpha }\\)。"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 7,
+   "source_exam": "香港中學文憑 2024 卷二 第23題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15_q07.png",
+   "kind": "mcq",
+   "stem": "在圖中，PSR 是一條直線。\\(\\frac{QS}{PR}=\\)",
+   "options": {
+    "A": "\\(\\frac{\\sin b}{\\cos a}\\)。",
+    "B": "\\(\\frac{\\cos a}{\\sin b}\\)。",
+    "C": "\\(\\frac{\\sin a}{\\tan b}\\)。",
+    "D": "\\(\\frac{\\tan b}{\\sin a}\\)。"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 8,
+   "source_exam": "香港中學文憑 2024 卷二 第23題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15_q08.png",
+   "kind": "mcq",
+   "stem": "在圖中，WXY 是一條直線。\\(\\frac{XZ}{WZ}=\\)",
+   "options": {
+    "A": "\\(\\frac{\\cos \\beta }{\\sin \\alpha }\\)。",
+    "B": "\\(\\frac{\\cos \\alpha }{\\sin \\beta }\\)。",
+    "C": "\\(\\frac{\\sin \\alpha }{\\cos \\beta }\\)。",
+    "D": "\\(\\frac{\\sin \\beta }{\\cos \\alpha }\\)。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 9,
+   "source_exam": "香港中學文憑 2016 卷二 第21題",
+   "exam_year": 2016,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15q_09.png",
+   "kind": "mcq",
+   "stem": "在圖中，AD =",
+   "options": {
+    "A": "\\(AB\\sin \\alpha +BC\\sin \\beta\\)。",
+    "B": "\\(AB\\sin \\alpha +BC\\cos \\beta\\)。",
+    "C": "\\(AB\\cos \\alpha +BC\\sin \\beta\\)。",
+    "D": "\\(AB\\cos \\alpha +BC\\cos \\beta\\)。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 10,
+   "source_exam": "香港中學文憑 2014 卷二 第18題",
+   "exam_year": 2014,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15q_10.png",
+   "kind": "mcq",
+   "stem": "在圖中，AD =",
+   "options": {
+    "A": "\\(BC\\sin \\alpha +CD\\sin \\beta\\)。",
+    "B": "\\(BC\\sin \\alpha +CD\\cos \\beta\\)。",
+    "C": "\\(BC\\cos \\alpha +CD\\sin \\beta\\)。",
+    "D": "\\(BC\\cos \\alpha +CD\\cos \\beta\\)。"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 11,
+   "source_exam": "香港中學文憑 2014 卷二 第18題",
+   "exam_year": 2014,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15q_11.png",
+   "kind": "mcq",
+   "stem": "在圖中，∠ADC = ∠BAD = ∠CBD = 90°。若 BC = k，則 AD =",
+   "options": {
+    "A": "\\(k\\sin \\theta\\)。",
+    "B": "\\(k\\cos \\theta\\)。",
+    "C": "\\(k\\sin \\theta \\cos \\theta\\)。",
+    "D": "\\(\\frac{k\\cos \\theta }{\\tan \\theta }\\)。"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 12,
+   "source_exam": "香港中學文憑 2014 卷二 第18題",
+   "exam_year": 2014,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15q_12.png",
+   "kind": "mcq",
+   "stem": "在圖中，∠ADC = ∠BAC = ∠BCD = 90°。若 AB = k，則 AD =",
+   "options": {
+    "A": "\\(k\\sin \\theta\\)。",
+    "B": "\\(k\\cos \\theta\\)。",
+    "C": "\\(k\\sin \\theta \\tan \\theta\\)。",
+    "D": "\\(\\frac{k\\cos \\theta }{\\tan \\theta }\\)。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 13,
+   "source_exam": "香港中學文憑 2019 卷二 第22題",
+   "exam_year": 2019,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15q_13.png",
+   "kind": "mcq",
+   "stem": "在圖中，ABCD 是一個長方形。E 是 BC 上的一點。求 \\(\\frac{AC}{AE}\\)。",
+   "options": {
+    "A": "\\(\\sin \\alpha \\sin \\beta\\)",
+    "B": "\\(\\cos \\alpha \\cos \\beta\\)",
+    "C": "\\(\\frac{\\sin \\beta }{\\sin \\alpha }\\)",
+    "D": "\\(\\frac{\\cos \\beta }{\\cos \\alpha }\\)"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 14,
+   "source_exam": "香港中學文憑 2019 卷二 第22題",
+   "exam_year": 2019,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15q_14.png",
+   "kind": "mcq",
+   "stem": "在圖中，ABCD 是一個長方形。E 是 AB 上的一點。求 \\(\\frac{AC}{CE}\\)。",
+   "options": {
+    "A": "\\(\\sin \\alpha \\cos \\beta\\)",
+    "B": "\\(\\cos \\alpha \\sin \\beta\\)",
+    "C": "\\(\\frac{\\cos \\beta }{\\sin \\alpha }\\)",
+    "D": "\\(\\frac{\\sin \\beta }{\\cos \\alpha }\\)"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 15,
+   "source_exam": "香港中學文憑 2023 卷二 第23題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15_q15.png",
+   "kind": "mcq",
+   "stem": "在圖中，PQRS 是一個梯形，其中 PS // QR。設 T 為 QR 的中點。已知∠PST = ∠QPT = 90°。求 \\(\\frac{ST}{RT}\\)。",
+   "options": {
+    "A": "1",
+    "B": "\\(\\frac{1}{2}\\)",
+    "C": "\\(\\sin \\theta \\cos \\theta\\)",
+    "D": "\\(\\tan \\theta\\)"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 16,
+   "source_exam": "香港中學文憑 2023 卷二 第23題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15_q16.png",
+   "kind": "mcq",
+   "stem": "在圖中，VWXY 是一個梯形，其中 VY // WX。設 Z 為 WX 上的一點，使 VW = XZ。已知 ∠XYZ = ∠YVZ = 90°。求 \\(\\frac{VW}{VZ}\\)。",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "\\(\\frac{1}{\\cos a}\\)",
+    "D": "\\(\\frac{1}{\\sin a\\cos a}\\)"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 17,
+   "source_exam": "香港中學文憑 2025 卷二 第23題",
+   "exam_year": 2025,
+   "paper": "二",
+   "is_new": true,
+   "figure": "j15_q17.png",
+   "kind": "mcq",
+   "stem": "圖中所示為四邊形 WXYZ。若 ∠WXY + ∠WZY = ∠WYZ = ∠XWY = 90°，則下列何者必為正確？",
+   "options": {
+    "A": "\\(\\tan \\angle WYX=\\frac{WX}{WZ}\\)",
+    "B": "\\(\\tan \\angle WYX=\\frac{WX}{YZ}\\)",
+    "C": "\\(\\tan \\angle WZY=\\frac{XY}{WZ}\\)",
+    "D": "\\(\\tan \\angle WZY=\\frac{XY}{YZ}\\)"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 18,
+   "source_exam": "香港中學文憑 2025 卷二 第23題",
+   "exam_year": 2025,
+   "paper": "二",
+   "is_new": true,
+   "figure": "j15_q18.png",
+   "kind": "mcq",
+   "stem": "圖中所示為四邊形 PQRS。若 △PQS ∼ △SRQ 及 ∠PSQ = 90°，則下列何者必為正確？",
+   "options": {
+    "A": "\\(\\tan \\angle QPS=\\frac{RS}{PS}\\)",
+    "B": "\\(\\tan \\angle QPS=\\frac{RS}{PQ}\\)",
+    "C": "\\(\\tan \\angle QSR=\\frac{QR}{PQ}\\)",
+    "D": "\\(\\tan \\angle QSR=\\frac{QR}{PS}\\)"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 19,
+   "source_exam": "香港中學文憑 2022 卷二 第23題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "已知 ABCD 是一個菱形。設 E 為 AC 與 BD 的交點。若 ∠CBE = θ，則 \\(\\frac{AB}{DE}=\\)",
+   "options": {
+    "A": "\\(\\sin \\theta\\)。",
+    "B": "\\(\\cos \\theta\\)。",
+    "C": "\\(\\frac{1}{\\sin \\theta }\\)。",
+    "D": "\\(\\frac{1}{\\cos \\theta }\\)。"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 20,
+   "source_exam": "香港中學文憑 2022 卷二 第23題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "已知 EFGH 是一個菱形。設 P 為 EG 與 FH 的交點。若 ∠HEP = φ，則 \\(\\frac{GH}{FP}=\\)",
+   "options": {
+    "A": "\\(\\sin \\phi\\)。",
+    "B": "\\(\\cos \\phi\\)。",
+    "C": "\\(\\frac{1}{\\sin \\phi }\\)。",
+    "D": "\\(\\frac{1}{\\cos \\phi }\\)。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 21,
+   "source_exam": "香港中學文憑 2013 卷二 第23題",
+   "exam_year": 2013,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 0° < x < 90°，下列何者必為正確？\nI. \\(\\frac{\\tan(90^{\\circ}-x)}{\\tan x}=1\\)\nII. \\(\\sin(90^{\\circ}-x)+\\sin x>0\\)\nIII. \\(\\cos(90^{\\circ}-x)+\\cos x<0\\)",
+   "options": {
+    "A": "只有 I",
+    "B": "只有 II",
+    "C": "只有 I 及 II",
+    "D": "只有 II 及 III"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 22,
+   "source_exam": "香港中學文憑 2013 卷二 第23題",
+   "exam_year": 2013,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 0° < x < 90°，下列何者必為正確？\nI. \\(\\tan x+\\frac{1}{\\tan(90^{\\circ}-x)}>0\\)\nII. \\(\\sin x-\\sin(90^{\\circ}-x)<0\\)\nIII. \\(\\cos x+\\cos(90^{\\circ}-x)>0\\)",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 23,
+   "source_exam": "香港中學文憑 2018 卷二 第21題",
+   "exam_year": 2018,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15q_15.png",
+   "kind": "mcq",
+   "stem": "在圖中，ABCD 是一個梯形，其中 ∠ABC = ∠BCD = 90°。E 和 F 都是 BC 上的點，使 E 和 F 把 BC 分成三等份。下列何者正確？\nI. \\(AF\\sin \\alpha =DE\\sin \\beta\\)\nII. \\(AF\\cos \\alpha =DE\\cos \\beta\\)\nIII. \\(AB\\tan \\alpha =CD\\tan \\beta\\)",
+   "options": {
+    "A": "只有 I",
+    "B": "只有 II",
+    "C": "只有 I 及 III",
+    "D": "只有 II 及 III"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 24,
+   "source_exam": "香港中學文憑 2018 卷二 第21題",
+   "exam_year": 2018,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15q_16.png",
+   "kind": "mcq",
+   "stem": "在圖中，ABCD 是一個梯形，其中 ∠ABC = ∠BCD = 90°。E 和 F 都是 BC 上的點，使 E 和 F 把 BC 分成三等份。下列何者正確？\nI. \\(AF\\sin \\alpha =DE\\cos \\beta\\)\nII. \\(CD\\cos \\alpha =AB\\sin \\beta\\)\nIII. \\(AB\\tan \\alpha \\tan \\beta =CD\\)",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 25,
+   "source_exam": "香港中學文憑 2017 卷二 第22題",
+   "exam_year": 2017,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15q_17.png",
+   "kind": "mcq",
+   "stem": "在圖中，ABCD 是一個長方形。若 E 是 BC 上的一點，使 ∠BAE = 64°，求 ∠CED，準確至最接近的度。",
+   "options": {
+    "A": "32°",
+    "B": "37°",
+    "C": "53°",
+    "D": "58°"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 26,
+   "source_exam": "香港中學文憑 2017 卷二 第22題",
+   "exam_year": 2017,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15q_18.png",
+   "kind": "mcq",
+   "stem": "在圖中，ABCD 是一個長方形。若 E 是 AB 上的一點，使 ∠BCE = 42°，求 ∠AED，準確至最接近的度。",
+   "options": {
+    "A": "42°",
+    "B": "44°",
+    "C": "46°",
+    "D": "48°"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 27,
+   "source_exam": "香港中學文憑 2013 卷二 第22題",
+   "exam_year": 2013,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "在 △ABC 中，AB : BC : AC = 20 : 21 : 29。求 sin ∠A : sin ∠C。",
+   "options": {
+    "A": "20 : 21",
+    "B": "21 : 20",
+    "C": "20 : 29",
+    "D": "29 : 21"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 28,
+   "source_exam": "香港中學文憑 2013 卷二 第22題",
+   "exam_year": 2013,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "在 △PQR 中，PQ : QR : PR = 12 : 37 : 35。求 cos ∠Q : cos ∠R。",
+   "options": {
+    "A": "12 : 35",
+    "B": "35 : 12",
+    "C": "37 : 12",
+    "D": "35 : 37"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 29,
+   "source_exam": "香港中學文憑 2025 卷二 第20題",
+   "exam_year": 2025,
+   "paper": "二",
+   "is_new": true,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "已知 ABCD 是一個梯形，其中 AB // DC。若 AD = 34 cm、CD = 48 cm、∠ADC = 120° 及 ∠BCD = 150°，則 AB =",
+   "options": {
+    "A": "68 cm。",
+    "B": "96 cm。",
+    "C": "100 cm。",
+    "D": "116 cm。"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 30,
+   "source_exam": "香港中學文憑 2025 卷二 第20題",
+   "exam_year": 2025,
+   "paper": "二",
+   "is_new": true,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "已知 WXYZ 是一個梯形，其中 WX // ZY。若 WZ = 27 cm、YZ = 33 cm、∠XWZ = 60° 及 ∠WXY = 30°，則 WX =",
+   "options": {
+    "A": "66 cm。",
+    "B": "70 cm。",
+    "C": "87 cm。",
+    "D": "96 cm。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 31,
+   "source_exam": "香港中學文憑 2013 卷二 第20題",
+   "exam_year": 2013,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15q_19.png",
+   "kind": "mcq",
+   "stem": "在圖中，由 O 測得 A 的方位為 S32°E，且由 O 測得 B 的方位為 N46°E。若 A 及 B 與 O 等距，則由 B 測得 A 的方位是",
+   "options": {
+    "A": "N7°E。",
+    "B": "N13°E。",
+    "C": "S7°W。",
+    "D": "S13°W。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 32,
+   "source_exam": "香港中學文憑 2013 卷二 第20題",
+   "exam_year": 2013,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15q_20.png",
+   "kind": "mcq",
+   "stem": "在圖中，由 O 測得 A 的方位為 S12°E，且由 O 測得 B 的方位為S76°W。若 A 及 B 與 O 等距，則由 B 測得 A 的方位是",
+   "options": {
+    "A": "N58°W。",
+    "B": "N66°W。",
+    "C": "S58°E。",
+    "D": "S66°E。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 33,
+   "source_exam": "香港中學文憑 2020 卷二 第23題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某車位於燈塔的正西方 20 km 處。若該車沿 S37°E 行駛，求該車與燈塔之間的最短距離，準確至最接近的整數。",
+   "options": {
+    "A": "10 km",
+    "B": "12 km",
+    "C": "14 km",
+    "D": "16 km"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 34,
+   "source_exam": "香港中學文憑 2020 卷二 第23題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "志明位於博物館的正東方 400 m 處。若志明沿 S20°W 行走，求志明與博物館之間的最短距離，準確至最接近的整數。",
+   "options": {
+    "A": "137 m",
+    "B": "255 m",
+    "C": "376 m",
+    "D": "389 m"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 35,
+   "source_exam": "香港中學文憑 2018 卷二 第17題",
+   "exam_year": 2018,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15q_21.png",
+   "kind": "mcq",
+   "stem": "在圖中，O 為扇形 OAB 的圓心。AB 與 OC 互相垂直且相交於點 D。F 是 AB 上的一點，使 EF 垂直於 AB。若AF = 11 cm、BF = 37 cm 及 OD = 10 cm，則扇形 OCE 的面積是",
+   "options": {
+    "A": "\\(\\frac{169}{3}\\pi\\) cm²。",
+    "B": "\\(60\\pi\\) cm²。",
+    "C": "\\(\\frac{196}{3}\\pi\\) cm²。",
+    "D": "\\(70\\pi\\) cm²。"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 36,
+   "source_exam": "香港中學文憑 2018 卷二 第17題",
+   "exam_year": 2018,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15q_22.png",
+   "kind": "mcq",
+   "stem": "圖中，O 為扇形 OAB 的圓心。AB 與 OE 互相垂直且相交於點 F。D 是 AB 上的一點，使 CD 垂直於 AB。若 AD = 26 cm、BD = 94 cm 及 OF = 32 cm，則扇形 OCE 的面積是",
+   "options": {
+    "A": "\\(\\frac{1156}{3}\\pi\\) cm²。",
+    "B": "\\(400\\pi\\) cm²。",
+    "C": "\\(\\frac{1250}{3}\\pi\\) cm²。",
+    "D": "\\(420\\pi\\) cm²。"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 37,
+   "source_exam": "香港中學文憑 2023 卷二 第16題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15_q37.png",
+   "kind": "mcq",
+   "stem": "在圖中，QS 為圓 PQRS 的一直徑而 PR 和 TU 均為圓 PTRU 的直徑。已知 Q 和 U 均在 TS 上。設 V 為 PR 與 TS 的交點。若 QV = 16 cm 及 VS = 60 cm，求陰影區域的面積準確至最接近的 cm²。",
+   "options": {
+    "A": "1090 cm²",
+    "B": "1652 cm²",
+    "C": "2203 cm²",
+    "D": "2885 cm²"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "very_demanding",
+   "needs_review": []
+  },
+  {
+   "num": 38,
+   "source_exam": "香港中學文憑 2023 卷二 第16題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j15_q38.png",
+   "kind": "mcq",
+   "stem": "在圖中，FH 為圓 EFGH 的一直徑而 EG 和 KJ 均為圓 EKGJ 的直徑。已知 H 和 K 均在 FJ 上。設 L 為 EG 與 KJ 的交點。若 FL = 58 cm 及 HL = 22 cm，求陰影區域的面積準確至最接近的 cm²。",
+   "options": {
+    "A": "238 cm²",
+    "B": "594 cm²",
+    "C": "881 cm²",
+    "D": "1146 cm²"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "very_demanding",
+   "needs_review": []
+  }
+ ]
+}

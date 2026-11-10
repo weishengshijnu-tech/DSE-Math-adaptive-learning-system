@@ -1,0 +1,745 @@
+{
+ "topic": "J-12",
+ "questions": [
+  {
+   "num": 1,
+   "source_exam": "香港中學會考 2004 卷一 第9題",
+   "exam_year": 2004,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j12_q01.png",
+   "kind": "open",
+   "stem": "在圖中，扇形的面積為 125π cm²。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該扇形的半徑。"
+    },
+    {
+     "label": "(b)",
+     "text": "求該扇形的周界，答案以 π 表示。"
+    }
+   ],
+   "reference_answer": "(a) 25 cm (b) (10π + 50) cm",
+   "solution": "(a) 設該扇形的半徑為 r cm。\n\\(\\begin{array}{l}\\pi r^{2}\\times \\frac{72^{\\circ}}{360^{\\circ}}=125\\pi \\\\ r^{2}=625\\\\ r=25\\end{array}\\)\n∴ 該扇形的半徑是 25 cm。\n(b) 扇形的周界\\(\\begin{array}{l}=\\left[ 2\\pi \\times 25\\times \\frac{72^{\\circ}}{360^{\\circ}}+2(25) \\right]\\text{ cm}\\\\ =\\underline{(10\\pi +50)\\text{ cm}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 2,
+   "source_exam": "香港中學文憑 2015 卷一 第9題",
+   "exam_year": 2015,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某扇形的半徑和面積分別為 15 cm 和 40π cm²。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求該扇形的角。"
+    },
+    {
+     "label": "(b)",
+     "text": "以 π 表示該扇形的周界。"
+    }
+   ],
+   "reference_answer": "(a) 64° (b) (16π/3 + 30) cm",
+   "solution": "(a) 設該扇形的角為 θ。\n\\(\\begin{array}{l}\\pi \\times 15^{2}\\times \\frac{\\theta }{360^{\\circ}}=40\\pi \\\\ \\theta =64^{\\circ}\\end{array}\\)\n∴ 該扇形的角是 64°。\n(b) 扇形的周界\\(\\begin{array}{l}=\\left[ 2\\pi \\times 15\\times \\frac{64^{\\circ}}{360^{\\circ}}+2(15) \\right]\\text{ cm}\\\\ =\\underline{\\left( \\frac{16\\pi }{3}+30 \\right)\\text{ cm}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 3,
+   "source_exam": "香港中學會考 2003 卷一 第13題",
+   "exam_year": 2003,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j12_q03.png",
+   "kind": "open",
+   "stem": "扇形 OAD 為一金屬薄片。薄片 ABCD 是由扇形 OAD 剪去扇形 OBC 而成，如圖所示。若 \\(\\overset{\\frown}{AD}=28\\pi\\) cm，\\(\\overset{\\frown}{BC}=16\\pi\\) cm 及 OA = 21 cm，",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 θ 和 OB 的長度；"
+    },
+    {
+     "label": "(b)",
+     "text": "求 ABCD 的面積，答案以 π 表示。"
+    }
+   ],
+   "reference_answer": "(a) θ = 240°，OB = 12 cm (b) 198π cm²",
+   "solution": "(a) \\(\\begin{array}{l}2\\pi \\times 21\\times \\frac{\\theta }{360^{\\circ}}=28\\pi \\\\ \\theta =\\underline{240^{\\circ}}\\end{array}\\)\n\\(\\begin{array}{l}2\\pi \\times OB\\times \\frac{240^{\\circ}}{360^{\\circ}}=16\\pi \\text{ cm}\\\\ OB=\\underline{12\\text{ cm}}\\end{array}\\)\n另解\n\\(\\begin{array}{l}\\frac{\\theta }{360^{\\circ}}=\\frac{28\\pi }{2\\pi (21)}\\\\ \\theta =\\underline{240^{\\circ}}\\end{array}\\)\n設 OB = x cm。\n\\(\\begin{array}{l}\\frac{240^{\\circ}}{360^{\\circ}}=\\frac{16\\pi }{2\\pi x}\\\\ x=12\\end{array}\\)\n∴ OB 的長度是 12 cm。\n(b) ABCD 的面積\\(\\begin{array}{l}=扇形 OAD 的面積-扇形 OBC 的面積\\\\ =\\left( \\pi \\times 21^{2}\\times \\frac{240^{\\circ}}{360^{\\circ}}-\\pi \\times 12^{2}\\times \\frac{240^{\\circ}}{360^{\\circ}} \\right)\\text{ cm}^{2}\\\\ =(294\\pi -96\\pi )\\text{ cm}^{2}\\\\ =\\underline{198\\pi \\text{ cm}^{2}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": [
+    "formula_reconstructed_from_solution"
+   ]
+  },
+  {
+   "num": 4,
+   "source_exam": "香港中學會考 2003 卷一 第13題",
+   "exam_year": 2003,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j12_q04.png",
+   "kind": "open",
+   "stem": "扇形 OSR 為一金屬薄片。薄片 PQRS 是由扇形 OSR 剪去扇形 OPQ 而成，如圖所示。已知 ∠POQ = x°，PS = QR = 24 cm，OP = OQ = 48 cm 及 \\(\\overset{\\frown}{SR}=18\\pi\\) cm。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 x。"
+    },
+    {
+     "label": "(b)",
+     "text": "求 PQRS 的面積，答案以 π 表示。"
+    }
+   ],
+   "reference_answer": "(a) 45 (b) 360π cm²",
+   "solution": "(a) \\(\\begin{array}{l}2\\pi \\times (48+24)\\times \\frac{x^{\\circ}}{360^{\\circ}}=18\\pi \\\\ x=\\underline{45}\\end{array}\\)\n(b) PQRS 的面積\\(\\begin{array}{l}=扇形 OSR 的面積-扇形 OPQ 的面積\\\\ =\\left[ \\pi \\times (48+24)^{2}\\times \\frac{45^{\\circ}}{360^{\\circ}}-\\pi \\times 48^{2}\\times \\frac{45^{\\circ}}{360^{\\circ}} \\right]\\text{ cm}^{2}\\\\ =(648\\pi -288\\pi )\\text{ cm}^{2}\\\\ =\\underline{360\\pi \\text{ cm}^{2}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": [
+    "formula_reconstructed_from_solution"
+   ]
+  },
+  {
+   "num": 5,
+   "source_exam": "香港中學文憑 2017 卷一 第10題",
+   "exam_year": 2017,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j12_q05.png",
+   "kind": "open",
+   "stem": "在圖中，ODEF 是一個四邊形，使 OD = OE = OF。OE 與 DF 相交於點 G。已知 ∠DOG = ∠FOG。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "證明 △ODG ≅ △OFG。"
+    },
+    {
+     "label": "(b)",
+     "text": "已知 O 為通過 D、E 和 F 的圓的圓心。若 OD = 45 cm 及 ∠EDG = 16°，求扇形 ODEF 的面積，答案以 π 表示。"
+    }
+   ],
+   "reference_answer": "(a) 證明題（見解答） (b) 360π cm²",
+   "solution": "(a) 在 △ODG 和 △OFG 中，\nOD = OF  已知\n\\(\\angle DOG=\\angle FOG\\)     已知\nOG = OG  公共邊\n∴ △ODG ≅ △OFG  SAS\n(b) ∵ △ODG ≅ △OFG\n∴ ∠DGO = ∠FGO  (全等 △ 的對應角)\n\\(\\begin{array}{l}\\angle DGO+\\angle FGO=180^{\\circ}\\\\ 2\\angle DGO=180^{\\circ}\\\\ \\angle DGO=90^{\\circ}\\end{array}\\)  (直線上的鄰角)\n在 △DGE 中，\n\\(\\begin{array}{l}\\angle DEG+\\angle EDG=\\angle DGO\\\\ \\angle DEG+16^{\\circ}=90^{\\circ}\\\\ \\angle DEG=74^{\\circ}\\end{array}\\) (△ 外角)\n∵ OD = OE\n∴ ∠ODE = ∠OED (等腰 △ 底角) = 74°\n在 △ODE 中，\n\\(\\begin{array}{l}\\angle DOE+\\angle ODE+\\angle OED=180^{\\circ}\\\\ \\angle DOE+74^{\\circ}+74^{\\circ}=180^{\\circ}\\\\ \\angle DOE=32^{\\circ}\\end{array}\\)  ( △ 內角和)\n∠FOE = ∠DOE = 32°\n\\(\\begin{array}{l}\\angle DOF=\\angle DOE+\\angle FOE\\\\ =32^{\\circ}+32^{\\circ}\\\\ =64^{\\circ}\\end{array}\\)\n扇形 ODEF 的面積\\(\\begin{array}{l}=\\pi \\times 45^{2}\\times \\frac{64^{\\circ}}{360^{\\circ}}\\text{ cm}^{2}\\\\ =\\underline{360\\pi \\text{ cm}^{2}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 6,
+   "source_exam": "香港中學文憑 2017 卷一 第10題",
+   "exam_year": 2017,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j12_q06.png",
+   "kind": "open",
+   "stem": "在圖中，OABC 是一個四邊形，使 OA = OB = OC。OB 與 AC 相交於點 D。已知 OD ⊥ AC。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "證明 △OAD ≅ △OCD。"
+    },
+    {
+     "label": "(b)",
+     "text": "已知 O 為通過 A、B 和 C 的圓的圓心。若 OA = 24 cm 及 ∠BAD = 15°，求扇形 OABC 的面積，答案以 π 表示。"
+    }
+   ],
+   "reference_answer": "(a) 證明題（見解答） (b) 96π cm²",
+   "solution": "(a) 在 △OAD 和 △OCD 中，\n\\(\\angle ODA=\\angle ODC=90^{\\circ}\\)    已知\nOA = OC  已知\nOD = OD  公共邊\n∴ △OAD ≅ △OCD  RHS\n(b) 在 △ABD 中，\n\\(\\begin{array}{l}\\angle ABD+\\angle BAD=\\angle ADO\\\\ \\angle ABD+15^{\\circ}=90^{\\circ}\\\\ \\angle ABD=75^{\\circ}\\end{array}\\) (△ 外角)\n∵ OB = OA\n∴ ∠OBA = ∠OAB (等腰 △ 底角) = 75°\n在 △OAB 中，\n\\(\\begin{array}{l}\\angle AOB+\\angle OAB+\\angle OBA=180^{\\circ}\\\\ \\angle AOB+75^{\\circ}+75^{\\circ}=180^{\\circ}\\\\ \\angle AOB=30^{\\circ}\\end{array}\\)  ( △ 內角和)\n∵ △OAD ≅ △OCD\n∴ ∠BOC = ∠AOB (全等 △ 的對應角) = 30°\n\\(\\begin{array}{l}\\angle AOC=\\angle AOB+\\angle BOC\\\\ =30^{\\circ}+30^{\\circ}\\\\ =60^{\\circ}\\end{array}\\)\n扇形 OABC 的面積\\(\\begin{array}{l}=\\pi \\times 24^{2}\\times \\frac{60^{\\circ}}{360^{\\circ}}\\text{ cm}^{2}\\\\ =\\underline{96\\pi \\text{ cm}^{2}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 7,
+   "source_exam": "香港中學文憑 2016 卷二 第19題",
+   "exam_year": 2016,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j12_q07.png",
+   "kind": "mcq",
+   "stem": "在圖中，扇形 OPQ 和扇形 ORS 的圓心均為 O，其中 OP = 20 cm 及 OR = 28 cm。陰影區域 PQSR 的面積為 48π cm²。下列何者正確？\nI. 扇形 OPQ 的角為 45°。\nII. 扇形 ORS 的面積為 98π cm²。\nIII. 扇形 OPQ 的周界為 5π cm。",
+   "options": {
+    "A": "只有 II",
+    "B": "只有 III",
+    "C": "只有 I 及 II",
+    "D": "只有 I 及 III"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 8,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "扇形 OPQ 的面積為 2π cm²，其中 O 是扇形 OPQ 的圓心。若 ∠POQ = 45°，下列何者正確？\nI. ∠OPQ = 67.5°\nII. 扇形 OPQ 的半徑是 4 cm。\nIII. 扇形 OPQ 的周界是 π cm。",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 9,
+   "source_exam": "香港中學文憑 2025 卷二 第15題",
+   "exam_year": 2025,
+   "paper": "二",
+   "is_new": true,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "扇形 OAB 的周界為 15π cm，其中 O 是扇形 OAB 的圓心。若扇形 OAB 的半徑為 4π cm，則下列何者正確？\nI. 扇形 OAB 的面積為 \\(14\\pi^{2}\\) cm²。\nII. △OAB 的周界小於 45 cm。\nIII. 扇形 OAB 的角大於 100°。",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 10,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": true,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "扇形 OXY 的周界為 6π cm，其中 O 是扇形 OXY 的圓心。若扇形 OXY 的半徑為 2π cm，則下列何者必為正確？\nI. 扇形 OXY 的面積為 \\(2\\pi^{2}\\) cm²。\nII. XY 的長度小於 6 cm。\nIII. 扇形 OXY 的角大於 57°。",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 11,
+   "source_exam": "香港中學文憑 樣本試卷 卷二 第18題",
+   "exam_year": null,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j12_q11.png",
+   "kind": "mcq",
+   "stem": "在圖中，WXYZ 是一個平行四邊形。P 是 XY 上的一點，使 PZ 垂直於 XY。已知 PZ = 15 cm 及 2XP = 3PY。若平行四邊形 WXYZ 的面積為 300 cm²，則平行四邊形 WXYZ 的周界為",
+   "options": {
+    "A": "68 cm。",
+    "B": "70 cm。",
+    "C": "72 cm。",
+    "D": "74 cm。"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 12,
+   "source_exam": "香港中學文憑 2014 卷二 第10題",
+   "exam_year": 2014,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若某扇形的角減少 20%，而該扇形的半徑增加 x%，使其面積增加 400%，則 x =",
+   "options": {
+    "A": "150。",
+    "B": "250。",
+    "C": "525。",
+    "D": "625。"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 13,
+   "source_exam": "香港中學文憑 2020 卷二 第15題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "某扇形的角增加 25%，而該扇形的半徑減少 a%。若該扇形的弧的長度保持不變，求 a 的值。",
+   "options": {
+    "A": "20",
+    "B": "25",
+    "C": "75",
+    "D": "80"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 14,
+   "source_exam": "香港中學文憑 2024 卷二 第15題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若某扇形的弧長和面積分別為 4π cm 和 18π cm²，則該扇形的角是",
+   "options": {
+    "A": "60°。",
+    "B": "80°。",
+    "C": "120°。",
+    "D": "140°。"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 15,
+   "source_exam": "香港中學文憑 2024 卷二 第15題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若某扇形的面積和弧長分別為 54π cm² 和 9π cm，則該扇形的角是",
+   "options": {
+    "A": "105°。",
+    "B": "120°。",
+    "C": "135°。",
+    "D": "150°。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 16,
+   "source_exam": "香港中學文憑 2017 卷二 第16題",
+   "exam_year": 2017,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j12_q16.png",
+   "kind": "mcq",
+   "stem": "在圖中，ABCD 和 BPDQ 都是平行四邊形。P 是 AD 上的一點，使 AP : PD = 9 : 5。 AC 分別與 BP 及 DQ 相交於 R 及 S。若 △ABR 的面積為 252 cm²，則四邊形 DPRS 的面積為",
+   "options": {
+    "A": "90 cm²。",
+    "B": "162 cm²。",
+    "C": "180 cm²。",
+    "D": "230 cm²。"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 17,
+   "source_exam": "香港中學文憑 2017 卷二 第16題",
+   "exam_year": 2017,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j12_q17.png",
+   "kind": "mcq",
+   "stem": "在圖中，WXYZ 和 EWFY 都是平行四邊形。E 是 WZ 上的一點，使 WE : EZ = 2 : 11。 XZ 分別與 FW 及 EY 相交於 G 及 H。若 △HYZ 的面積為 286 cm²，則四邊形 EHGW 的面積為",
+   "options": {
+    "A": "44 cm²。",
+    "B": "52 cm²。",
+    "C": "96 cm²。",
+    "D": "104 cm²。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 18,
+   "source_exam": "香港中學文憑 2012 卷二 第17題",
+   "exam_year": 2012,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j12_q18.png",
+   "kind": "mcq",
+   "stem": "在圖中，PQRS 是一個平行四邊形。T 和 U 分別為 RS 和 PQ 上的點。SP 的延線與 TU 的延線相交於 V。已知 VP : PS = 2 : 5 及 RT : TS = 1 : 7。若 △PUV 的面積為 8 cm²，則平行四邊形 PQRS 的面積為",
+   "options": {
+    "A": "120 cm²。",
+    "B": "140 cm²。",
+    "C": "160 cm²。",
+    "D": "180 cm²。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 19,
+   "source_exam": "香港中學文憑 2013 卷二 第18題",
+   "exam_year": 2013,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j12_q19.png",
+   "kind": "mcq",
+   "stem": "在圖中，PQRS 是一個梯形，其中 PS // QR 及 PS : QR = 4 : 7。T 是 QR 的中點。 PT 與 QS 相交於 U。若 △QUT 的面積為 98 cm²，則梯形 PQRS 的面積為",
+   "options": {
+    "A": "524 cm²。",
+    "B": "576 cm²。",
+    "C": "660 cm²。",
+    "D": "686 cm²。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 20,
+   "source_exam": "香港中學文憑 2018 卷二 第16題",
+   "exam_year": 2018,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j12_q20.png",
+   "kind": "mcq",
+   "stem": "在圖中，PQRS 是一個平行四邊形。U 是 QR 上的一點，使 QU : UR = 3 : 7。PR 與 SU 相交於點 T。若 △RST 的面積為 140 cm²，則四邊形 PQUT 的面積為",
+   "options": {
+    "A": "182 cm²。",
+    "B": "210 cm²。",
+    "C": "242 cm²。",
+    "D": "360 cm²。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 21,
+   "source_exam": "香港中學文憑 2018 卷二 第16題",
+   "exam_year": 2018,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j12_q21.png",
+   "kind": "mcq",
+   "stem": "在圖中，PQRS 是一個平行四邊形。C 是 PS 上的一點，使 PC : CS = 3 : 5。QP 的延線與 RC 的延線相交於 A，而 QC 的延線與 RS 的延線相交於 B。若 △BCS 的面積為 125 cm²，則 △APC 的面積為",
+   "options": {
+    "A": "9 cm²。",
+    "B": "15 cm²。",
+    "C": "27 cm²。",
+    "D": "45 cm²。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 22,
+   "source_exam": "香港中學文憑 2014 卷二 第17題",
+   "exam_year": 2014,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j12_q22.png",
+   "kind": "mcq",
+   "stem": "在圖中，ADB、AEF 和 BFC 都是直線。已知 DE // BC 及 AD : DB = 5 : 7。若 △ADE 和 △ACE 的面積分別為 25 cm² 和 75 cm²，則梯形 BCED 的面積為",
+   "options": {
+    "A": "200 cm²。",
+    "B": "224 cm²。",
+    "C": "225 cm²。",
+    "D": "248 cm²。"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 23,
+   "source_exam": "香港中學文憑 2014 卷二 第17題",
+   "exam_year": 2014,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j12_q23.png",
+   "kind": "mcq",
+   "stem": "在圖中，Q 是 PR 上的一點，使 PQ : QR = 5 : 3。已知 PT // QS。若 △QSR 的面積和 △RST 的面積分別為 9 cm² 和 27 cm²，則梯形 PQST 的面積為",
+   "options": {
+    "A": "81 cm²。",
+    "B": "90 cm²。",
+    "C": "100 cm²。",
+    "D": "136 cm²。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 24,
+   "source_exam": "香港中學文憑 2020 卷二 第17題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j12_q24.png",
+   "kind": "mcq",
+   "stem": "在圖中，A 和 B 均為 OC 上的點，而 D 和 E 均為 OF 上的點，使 OA = 2AB = 2BC 及 AD // BE // CF。梯形 ABED 的面積與梯形 BCFE 的面積之比為",
+   "options": {
+    "A": "1 : 2。",
+    "B": "2 : 3。",
+    "C": "5 : 7。",
+    "D": "9 : 16。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 25,
+   "source_exam": "香港中學文憑 2020 卷二 第17題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j12_q25.png",
+   "kind": "mcq",
+   "stem": "在圖中，B 和 C 均為 AD 上的點，而 E 和 F 均為 AG 上的點，使 AE = FG 及 BE // CF // DG。已知 △ABE 的面積與梯形 BCFE 的面積之比為 1 : 15。梯形 BCFE 的面積與梯形 CDGF 的面積之比為",
+   "options": {
+    "A": "3 : 2。",
+    "B": "4 : 1。",
+    "C": "5 : 3。",
+    "D": "15 : 11。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 26,
+   "source_exam": "香港中學文憑 2020 卷二 第18題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j12_q26.png",
+   "kind": "mcq",
+   "stem": "在圖中，PQRS 是一個平行四邊形。T 是 PS 上的一點，使 PT : TS = 1 : 2。把 RQ延長至點 U，使 QU = TS。PQ 與 TU 相交於點 V，而 QS 與 RV 相交於點 W。若 △PTV 的面積為 30 cm²，則 △RSW 的面積為",
+   "options": {
+    "A": "60 cm²。",
+    "B": "72 cm²。",
+    "C": "162 cm²。",
+    "D": "270 cm²。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "very_demanding",
+   "needs_review": []
+  },
+  {
+   "num": 27,
+   "source_exam": "香港中學文憑 2020 卷二 第18題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j12_q27.png",
+   "kind": "mcq",
+   "stem": "在圖中，XAY 和 CWZ 都是直線。已知 WXYZ 是一個平行四邊形。AC 與 WX 相交於 點 B，而 BZ 與 WY 相交於點 D，使 WD : DY = 6 : 7 及 CW = AY。若 △DYZ 的面積為 686 cm²，則 △ABX 的面積為",
+   "options": {
+    "A": "14 cm²。",
+    "B": "26 cm²。",
+    "C": "52 cm²。",
+    "D": "84 cm²。"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "very_demanding",
+   "needs_review": []
+  },
+  {
+   "num": 28,
+   "source_exam": "香港中學文憑 2019 卷二 第16題",
+   "exam_year": 2019,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j12_q28.png",
+   "kind": "mcq",
+   "stem": "在圖中，ABCD 是一個平行四邊形及 CQPR 是一個正方形。已知 BD 分別與 PR 及 CQ 相交於點 S 及 T，使 BS : ST : TD = 8 : 4 : 3。若 △DQT 的面積為 9 cm²，則四邊形 ABSP 的面積為",
+   "options": {
+    "A": "96 cm²。",
+    "B": "131 cm²。",
+    "C": "144 cm²。",
+    "D": "256 cm²。"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "very_demanding",
+   "needs_review": []
+  },
+  {
+   "num": 29,
+   "source_exam": "香港中學文憑 2019 卷二 第16題",
+   "exam_year": 2019,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j12_q29.png",
+   "kind": "mcq",
+   "stem": "在圖中，PQRS 是一個平行四邊形及 QTUV 是一個正方形。已知PT : TU : US = 1 : 3 : 2。 PR 分別與 QT 及 UV 相交於點 M 及 N。若 △PMQ 的面積為 18 cm²，則四邊形 NRSU的面積為",
+   "options": {
+    "A": "36 cm²。",
+    "B": "72 cm²。",
+    "C": "78 cm²。",
+    "D": "108 cm²。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "very_demanding",
+   "needs_review": []
+  },
+  {
+   "num": 30,
+   "source_exam": "香港中學文憑 2022 卷二 第17題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j12_q30.png",
+   "kind": "mcq",
+   "stem": "在圖中，D 和 E 分別是 AC 和 BC 上的點，使 AD : DC = 2 : 5 及 BE : EC = 7 : 4。若四邊形 ABED 的面積為 57 cm²，則 △CDE 的面積是",
+   "options": {
+    "A": "18 cm²。",
+    "B": "20 cm²。",
+    "C": "22 cm²。",
+    "D": "24 cm²。"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 31,
+   "source_exam": "香港中學文憑 2022 卷二 第17題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j12_q31.png",
+   "kind": "mcq",
+   "stem": "在圖中，Y 和 Z 分別是 VW 和 VX 上的點，使 VY : YW = 3 : 5 及 VZ : ZX = 2 : 1。若四邊形 WXZY 的面積為 108 cm²，則 △VWX 的面積是",
+   "options": {
+    "A": "126 cm²。",
+    "B": "144 cm²。",
+    "C": "150 cm²。",
+    "D": "162 cm²。"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 32,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": false,
+   "figure": "j12_q32.png",
+   "kind": "mcq",
+   "stem": "在圖中，WXYZ 是一個正方形。設 A 為 XY 的中點。B 是 WZ 上的一點，使 BZ = 5BW。C 是 YX 的延線上的一點，使 BC // ZA。WX 與 BC 相交於點 D，而 AZ 與 DY 相交於點 E。若 △AEY 的面積為 9 cm²，則梯形 BDEZ 的面積是",
+   "options": {
+    "A": "35 cm²。",
+    "B": "60 cm²。",
+    "C": "65 cm²。",
+    "D": "70 cm²。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "very_demanding",
+   "needs_review": []
+  },
+  {
+   "num": 33,
+   "source_exam": "香港中學文憑 2024 卷二 第17題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j12_q33.png",
+   "kind": "mcq",
+   "stem": "在圖中，PQRS 是一個正方形。設 T 為 RS 的中點。U 是 PQ 上的一點，使PU : UQ = 3 : 7。V 是 RS 的延線上的一點，使 UV // QT。PS 與 UV 相交於點 W，而 QT 與 RW 相交於點 X。若 △RTX 的面積為 25 cm²，則梯形 QUWX 的面積是",
+   "options": {
+    "A": "145 cm²。",
+    "B": "251 cm²。",
+    "C": "278 cm²。",
+    "D": "301 cm²。"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "very_demanding",
+   "needs_review": []
+  },
+  {
+   "num": 34,
+   "source_exam": "香港中學文憑 2025 卷二 第17題",
+   "exam_year": 2025,
+   "paper": "二",
+   "is_new": true,
+   "figure": "j12_q34.png",
+   "kind": "mcq",
+   "stem": "在圖中，PQRS 是一個平行四邊形。設 T、U 和 V 分別為 PQ、PS 和 RS 上的點，使 QT = 3PT、SU = 3PU 及 3SV = 5RV。已知 QR 的延線與 TV 的延線相交於點 W。若 △RVW 的面積為 18 cm²，則四邊形 SUTV 的面積是",
+   "options": {
+    "A": "33 cm²。",
+    "B": "39 cm²。",
+    "C": "45 cm²。",
+    "D": "52 cm²。"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "very_demanding",
+   "needs_review": []
+  },
+  {
+   "num": 35,
+   "source_exam": "香港中學文憑 2025 卷二 第17題",
+   "exam_year": 2025,
+   "paper": "二",
+   "is_new": true,
+   "figure": "j12_q35.png",
+   "kind": "mcq",
+   "stem": "在圖中，EFGH 是一個平行四邊形。設 I、J 和 K 分別為 EH、GH 和 FG 上的點，使 EI = 2HI、HJ = 4GJ 及 3FK = 2GK。已知 EF 的延線與 IK 的延線相交於點 M。若 △FKM 的面積為 81 cm²，則四邊形 GJIK 的面積是",
+   "options": {
+    "A": "87 cm²。",
+    "B": "90 cm²。",
+    "C": "95 cm²。",
+    "D": "102 cm²。"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "very_demanding",
+   "needs_review": []
+  }
+ ]
+}

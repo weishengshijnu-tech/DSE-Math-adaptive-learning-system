@@ -37,3 +37,14 @@ Thumbs.db
 dist/
 build/
 *.zip
+
+# ── 本地数据库备份 / 救援现场（含密码哈希与学生数据）──
+backend/dse_math.db.bak-*
+backend/db_rescue/
+
+# ── 初中题册转出的 PDF 与页面截图（由 import_junior_docs.py 重新生成，体积大）──
+backend/data/junior/pdf/
+
+# ── 本地工具配置 ──
+.claude/launch.json
+.wbapp_*.genie

@@ -1,0 +1,1232 @@
+{
+ "topic": "J-10",
+ "questions": [
+  {
+   "num": 1,
+   "source_exam": "香港中學會考 2008 卷一 第9題",
+   "exam_year": 2008,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j10_q01.png",
+   "kind": "open",
+   "stem": "在圖中，PQ // RS。T 是 PS 上的一點，使 PQ = PT。求 x、y 和 z。",
+   "parts": [],
+   "reference_answer": "x = 52°，y = 64°，z = 116°",
+   "solution": "\\(x=\\underline{52^{\\circ}}\\) (錯角，PQ // RS)\n在 △PQT 中，\n∵ PT = PQ\n∴ ∠PTQ = ∠PQT = y (等腰 △ 底角)\n\\(\\begin{array}{l}x+\\angle PTQ+y=180^{\\circ}\\\\ 52^{\\circ}+y+y=180^{\\circ}\\\\ 2y=128^{\\circ}\\\\ y=\\underline{64^{\\circ}}\\end{array}\\) (△ 內角和)\n\\(\\begin{array}{l}z=x+y\\\\ =52^{\\circ}+64^{\\circ}\\\\ =\\underline{116^{\\circ}}\\end{array}\\) (△ 外角)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 2,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": false,
+   "figure": "j10_q02.png",
+   "kind": "open",
+   "stem": "在圖中，CDEF 是一條直線。△ACD 是一個等腰三角形，其中 AC = AD。已知 AB // CF 及 EA ⊥ CA。求 x、y 和 z。",
+   "parts": [],
+   "reference_answer": "x = 62°，y = 28°，z = 152°",
+   "solution": "∵ AC = AD\n∴ ∠ADC = ∠ACD = x (等腰 △ 底角)\n在 △ACD 中，\n\\(\\begin{array}{l}x+\\angle ADC+56^{\\circ}=180^{\\circ}\\\\ x+x+56^{\\circ}=180^{\\circ}\\\\ 2x=124^{\\circ}\\\\ x=\\underline{62^{\\circ}}\\end{array}\\) (△ 內角和)\n\\(\\begin{array}{l}\\angle ACF+\\angle BAC=180^{\\circ}\\\\ x+(90^{\\circ}+y)=180^{\\circ}\\\\ 62^{\\circ}+90^{\\circ}+y=180^{\\circ}\\\\ y=\\underline{28^{\\circ}}\\end{array}\\) (同旁內角，AB // CF)\n在 △ACE 中，\n\\(\\begin{array}{l}z=x+90^{\\circ}\\\\ =62^{\\circ}+90^{\\circ}\\\\ =\\underline{152^{\\circ}}\\end{array}\\) (△ 外角)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 3,
+   "source_exam": "香港中學文憑 2020 卷一 第8題",
+   "exam_year": 2020,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j10_q03.png",
+   "kind": "open",
+   "stem": "在圖中，D 和 E 分別為 AB 和 BC 上的點。AE 與 CD 相交於點 F。已知 BD = CD、AC // DE、∠DBE = 40° 及 ∠BED = 65°。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 ∠ACD。"
+    },
+    {
+     "label": "(b)",
+     "text": "設 ∠AED = x。以 x 表示 ∠AFD。"
+    }
+   ],
+   "reference_answer": "(a) 25° (b) x + 25°",
+   "solution": "(a) ∵ CD = BD\n∴ \\(\\begin{array}{l}\\angle DCE=\\angle DBE\\\\ =40^{\\circ}\\end{array}\\) (等腰 △ 底角)\n\\(\\begin{array}{l}\\angle ACD+\\angle DCE=\\angle BED\\\\ \\angle ACD+40^{\\circ}=65^{\\circ}\\\\ \\angle ACD=\\underline{25^{\\circ}}\\end{array}\\) (同位角，AC // DE)\n(b) \\(\\begin{array}{l}\\angle FDE=\\angle ACD\\\\ =25^{\\circ}\\end{array}\\) (錯角，AC // DE)\n在 △DEF 中，\n\\(\\begin{array}{l}\\angle AFD=x+\\angle FDE\\\\ =\\underline{x+25^{\\circ}}\\end{array}\\) (△ 外角)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 4,
+   "source_exam": "香港中學文憑 2020 卷一 第8題",
+   "exam_year": 2020,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j10_q04.png",
+   "kind": "open",
+   "stem": "在圖中，Q 和 T 分別為 PR 和 PS 上的點。QS 與 RT 相交於點 U。已知 ∠QTU = ∠SRU 及 ∠PTQ = 55°。設 ∠QSR = a。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "以 a 表示 ∠PSQ。"
+    },
+    {
+     "label": "(b)",
+     "text": "若 PQ = QS 及 QT ⊥ PR，求 a。"
+    }
+   ],
+   "reference_answer": "(a) 55° − a (b) 20°",
+   "solution": "(a) ∵ \\(\\angle QTU=\\angle SRU\\)\n∴ QT // RS (錯角相等)\n\\(\\begin{array}{l}\\angle PSR=\\angle PTQ\\\\ \\angle PSQ+a=55^{\\circ}\\\\ \\angle PSQ=\\underline{55^{\\circ}-a}\\end{array}\\) (同位角，QT // RS)\n(b) 在 △PQT 中，\n\\(\\begin{array}{l}\\angle QPT+\\angle PQT+\\angle PTQ=180^{\\circ}\\\\ \\angle QPT+90^{\\circ}+55^{\\circ}=180^{\\circ}\\\\ \\angle QPT=35^{\\circ}\\end{array}\\) (△ 內角和)\n∵ PQ = QS\n∴ \\(\\begin{array}{l}\\angle PSQ=\\angle QPS\\\\ 55^{\\circ}-a=35^{\\circ}\\\\ a=\\underline{20^{\\circ}}\\end{array}\\) (等腰 △ 底角)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 5,
+   "source_exam": "香港中學會考 2005 卷一 第8題",
+   "exam_year": 2005,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j10_q05.png",
+   "kind": "open",
+   "stem": "在圖中，PQRSTU 是一個正六邊形。RT 與 SU 相交於 W。求 p、q 和 r。",
+   "parts": [],
+   "reference_answer": "p = 120°，q = 30°，r = 120°",
+   "solution": "PQRSTU 的內角和\\(\\begin{array}{l}=(6-2)\\times 180^{\\circ}\\\\ =720^{\\circ}\\end{array}\\) (多邊形內角和)\n\\(\\begin{array}{l}p=\\frac{720^{\\circ}}{6}\\\\ =\\underline{120^{\\circ}}\\end{array}\\)\n在 △RST 中，\n∵ ST = SR\n∴ ∠RTS = q (等腰 △ 底角)\n∠RST = p = 120°\n\\(\\begin{array}{l}\\angle RST+q+\\angle RTS=\\text{180}^{\\circ}\\\\ \\text{120}^{\\circ}+q+q=180^{\\circ}\\\\ 2q=60^{\\circ}\\\\ q=\\underline{30^{\\circ}}\\end{array}\\) (△ 內角和)\n在 △RST 和 △STU 中，\n∠RST = ∠STU = 120°\nRS = ST\nST = TU\n∴ △RST \\(\\cong\\) △STU (SAS)\n∴ ∠TSU = q = 30° (全等 △ 的對應角)\n\\(\\begin{array}{l}\\angle RSU=\\angle RST-\\angle TSU\\\\ =120^{\\circ}-30^{\\circ}\\\\ =90^{\\circ}\\end{array}\\)\n在 △RSW 中，\n\\(\\begin{array}{l}r=\\angle SRT+\\angle RSU\\\\ =30^{\\circ}+90^{\\circ}\\\\ =\\underline{120^{\\circ}}\\end{array}\\) (△ 外角)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": [
+    "formula_reconstructed_from_solution"
+   ]
+  },
+  {
+   "num": 6,
+   "source_exam": "香港中學文憑 2016 卷一 第13題",
+   "exam_year": 2016,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j10_q06.png",
+   "kind": "open",
+   "stem": "在圖中，XYZ 是一個三角形。S、U 和 T 是 XY 上的點，使 XS = SU = UT = TY 及 ZU ⊥ XY。假定 TY = 3 cm 及 SZ = \\(3\\sqrt{5}\\) cm。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 ZU。"
+    },
+    {
+     "label": "(b)",
+     "text": "問 △XYZ 是否一個直角三角形？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 6 cm (b) 是，XY² = XZ² + YZ²，△XYZ 是直角三角形（畢氏定理的逆定理）",
+   "solution": "(a) SU = TY = 3 cm\n在 △SUZ 中，\n\\(\\begin{array}{l}ZU^{2}+SU^{2}=SZ^{2}\\\\ ZU=\\sqrt{SZ^{2}-SU^{2}}\\\\ =\\sqrt{(3\\sqrt{5})^{2}-3^{2}}\\text{ cm}\\\\ =\\underline{\\text{6 cm}}\\end{array}\\) (畢氏定理)\n(b) \\(\\begin{array}{l}XU=XS+SU\\\\ =(3+3)\\text{ cm}\\\\ =6\\text{ cm}\\end{array}\\)\n\\(\\begin{array}{l}XZ^{2}=XU^{2}+ZU^{2}\\\\ XZ=\\sqrt{XU^{2}+ZU^{2}}\\\\ =\\sqrt{6^{2}+6^{2}}\\text{ cm}\\\\ =\\sqrt{72}\\text{ cm}\\end{array}\\) (畢氏定理)\n\\(\\begin{array}{l}UY=UT+TY\\\\ =(3+3)\\text{ cm}\\\\ =6\\text{ cm}\\end{array}\\)\n\\(\\begin{array}{l}YZ^{2}=UY^{2}+ZU^{2}\\\\ YZ=\\sqrt{UY^{2}+ZU^{2}}\\\\ =\\sqrt{6^{2}+6^{2}}\\text{ cm}\\\\ =\\sqrt{72}\\text{ cm}\\end{array}\\) (畢氏定理)\n\\(XY^{2}=(3+3+3+3)^{2}\\text{ cm}^{2}=12^{2}\\text{ cm}^{2}=144\\text{ cm}^{2}\\)\n\\(XZ^{2}+YZ^{2}=[(\\sqrt{72})^{2}+(\\sqrt{72})^{2}]\\text{ cm}^{2}=144\\text{ cm}^{2}\\)\n∵ \\(XY^{2}=XZ^{2}+YZ^{2}\\)\n∴ △XYZ 是一個直角三角形。 (畢氏定理的逆定理)\n另解\n\\(\\begin{array}{l}XU=XS+SU\\\\ =(3+3)\\text{ cm}\\\\ =6\\text{ cm}\\end{array}\\)\n∴ XU = ZU\n∴ ∠UXZ = ∠UZX (等腰 △ 底角)\n在 △UXZ 中，\n\\(\\begin{array}{l}\\angle UXZ+\\angle UZX+\\angle XUZ=180^{\\circ}\\\\ \\angle UXZ+\\angle UXZ+90^{\\circ}=180^{\\circ}\\\\ 2\\angle UXZ=90^{\\circ}\\\\ \\angle UXZ=45^{\\circ}\\end{array}\\) (△ 內角和)\n\\(\\begin{array}{l}UY=UT+TY\\\\ =(3+3)\\text{ cm}\\\\ =6\\text{ cm}\\end{array}\\)\n∴ UY = UZ\n∴ ∠UYZ = ∠UZY (等腰 △ 底角)\n在 △UYZ 中，\n\\(\\begin{array}{l}\\angle UYZ+\\angle UZY+\\angle YUZ=180^{\\circ}\\\\ \\angle UYZ+\\angle UYZ+90^{\\circ}=180^{\\circ}\\\\ 2\\angle UYZ=90^{\\circ}\\\\ \\angle UYZ=45^{\\circ}\\end{array}\\) (△ 內角和)\n在 △XYZ 中，\n\\(\\begin{array}{l}\\angle XZY+\\angle YXZ+\\angle XYZ=180^{\\circ}\\\\ \\angle XZY+45^{\\circ}+45^{\\circ}=180^{\\circ}\\\\ \\angle XZY=90^{\\circ}\\end{array}\\) (△ 內角和)\n∴ △XYZ 是一個直角三角形。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 7,
+   "source_exam": "香港中學會考 2010 卷一 第9題",
+   "exam_year": 2010,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j10_q07.png",
+   "kind": "open",
+   "stem": "在圖中，AC 與 BD 相交於 F。已知 BA // ED、AB = DC、∠CDE = 46° 及 ∠ABC = 113°。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 ∠BCD。"
+    },
+    {
+     "label": "(b)",
+     "text": "證明 △ABC ≅ △DCB。"
+    }
+   ],
+   "reference_answer": "(a) 113° (b) 證明：∠ABC = ∠DCB、AB = DC、BC = CB，△ABC ≅ △DCB (SAS)",
+   "solution": "(a) 繪畫直線 CG，使 BA // CG // ED。\n\\(\\begin{array}{l}\\angle ABC+\\angle BCG=180^{\\circ}\\\\ 113^{\\circ}+\\angle BCG=180^{\\circ}\\\\ \\angle BCG=67^{\\circ}\\end{array}\\) (同旁內角，BA // CG)\n\\(\\begin{array}{l}\\angle DCG=\\angle CDE\\\\ =46^{\\circ}\\end{array}\\) (錯角，CG // ED)\n\\(\\begin{array}{l}\\angle BCD=\\angle BCG+\\angle DCG\\\\ =67^{\\circ}+46^{\\circ}\\\\ =\\underline{113^{\\circ}}\\end{array}\\)\n(b) 在 △ABC 和 △DCB 中，\n∠ABC = ∠DCB = 113° 由 (a) 可得\nAB = DC 已知\nBC = CB 公共邊\n∴ △ABC \\(\\cong\\) △DCB SAS",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": [
+    "formula_reconstructed_from_solution"
+   ]
+  },
+  {
+   "num": 8,
+   "source_exam": "香港中學會考 2011 卷一 第9題",
+   "exam_year": 2011,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j10_q08.png",
+   "kind": "open",
+   "stem": "在圖中，PTR、PSQ 和 QUR 都是直線。△PST 和 △RUT 是全等的等邊三角形，QT 是 ∠PQR 的角平分線。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "證明 △QST ≅ △QUT。"
+    },
+    {
+     "label": "(b)",
+     "text": "問 S 是否 PQ 的中點？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 證明：△QST ≅ △QUT (AAS) (b) 是，PS = SQ，S 是 PQ 的中點",
+   "solution": "(a) 在 △QST 和 △QUT 中，\n∵ △PST 和 △RUT 是等邊三角形。\n∴ ∠PST = ∠RUT = 60°\n∵ ∠QST = 180° − ∠PST 直線上的鄰角\n∠QUT = 180° − ∠RUT 直線上的鄰角\n∴ ∠QST = ∠QUT\n∵ QT 是 ∠PQR 的角平分線。\n∴ ∠SQT = ∠UQT\nQT = QT 公共邊\n∴ △QST \\(\\cong\\) △QUT AAS\n(b) ∵ △PST 和 △RUT 是等邊三角形。\n∴ ∠SPT = ∠URT = 60°\n在 △PQR 中，\n\\(\\begin{array}{l}\\angle PQR+\\angle QPR+\\angle PRQ=180^{\\circ}\\\\ \\angle PQR+60^{\\circ}+60^{\\circ}=180^{\\circ}\\\\ \\angle PQR=60^{\\circ}\\end{array}\\) (△ 內角和)\n∵ ∠SQT = ∠UQT (在 (a) 中已證)\n∴ \\(\\angle SQT=\\frac{1}{2}\\angle PQR=\\frac{1}{2}(60^{\\circ})=30^{\\circ}\\)\n在 △SQT 中，\n\\(\\begin{array}{l}\\angle STQ+\\angle SQT=\\angle PST\\\\ \\angle STQ+30^{\\circ}=60^{\\circ}\\\\ \\angle STQ=30^{\\circ}\\end{array}\\) (△ 外角)\n∴ ∠SQT = ∠STQ\n∴ SQ = ST (等角對等邊)\n∵ △PST 是一個等邊三角形。\n∴ PS = ST\n∴ PS = SQ\n∴ S 是 PQ 的中點。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "very_demanding",
+   "needs_review": [
+    "formula_reconstructed_from_solution"
+   ]
+  },
+  {
+   "num": 9,
+   "source_exam": "香港中學文憑 2022 卷一 第8題",
+   "exam_year": 2022,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j10_q09.png",
+   "kind": "open",
+   "stem": "在圖中，P 是位於四邊形 QRST 以內的一點，使 PS // QR 及 PR // TS。已知 ∠PQR = ∠PTS 及 PQ = PT。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "證明 △PQR ≅ △PTS。"
+    },
+    {
+     "label": "(b)",
+     "text": "若 ∠PTS = 43° 及 ∠QPR = 81°，求 ∠PSR。"
+    }
+   ],
+   "reference_answer": "(a) 證明：△PQR ≅ △PTS (AAS) (b) 62°",
+   "solution": "(a) 在 △PQR 和 △PTS 中，\n∵ ∠PRQ = ∠RPS 錯角，PS // QR\n及 ∠RPS = ∠PST 錯角，PR // TS\n∴ ∠PRQ = ∠PST\n∠PQR = ∠PTS 已知\nPQ = PT 已知\n∴ △PQR \\(\\cong\\) △PTS AAS\n(b) ∵ △PQR \\(\\cong\\) △PTS (在 (a) 中已證)\n∴ \\(\\begin{array}{l}\\angle TPS=\\angle QPR\\\\ =81^{\\circ}\\end{array}\\) (全等 △ 的對應角)\n及 PR = PS (全等 △ 的對應邊)\n在 △PST 中，\n\\(\\begin{array}{l}\\angle PST+\\angle PTS+\\angle TPS=180^{\\circ}\\\\ \\angle PST+43^{\\circ}+81^{\\circ}=180^{\\circ}\\\\ \\angle PST=56^{\\circ}\\end{array}\\) (△ 內角和)\n∴ ∠RPS = 56°\n在 △PRS 中，\n∵ PR = PS\n∴ ∠PRS = ∠PSR (等腰 △ 底角)\n\\(\\begin{array}{l}\\angle PRS+\\angle PSR+\\angle RPS=180^{\\circ}\\\\ 2\\angle PSR+56^{\\circ}=180^{\\circ}\\\\ 2\\angle PSR=124^{\\circ}\\\\ \\angle PSR=\\underline{62^{\\circ}}\\end{array}\\) (△ 內角和)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 10,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": false,
+   "figure": "j10_q10.png",
+   "kind": "open",
+   "stem": "在圖中，V 是位於四邊形 WXYZ 以內的一點，使 WV // XY 及 WZ // XV。已知 ∠VZW = ∠VYX 及 WZ = XY。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "證明 △VWZ ≅ △VXY。"
+    },
+    {
+     "label": "(b)",
+     "text": "若 ∠WXV = 61° 及 ∠VYX = 27°，求 ∠WVZ。"
+    }
+   ],
+   "reference_answer": "(a) 證明：△VWZ ≅ △VXY (AAS) (b) 95°",
+   "solution": "(a) 在 △VWZ 和 △VXY 中，\n∵ ∠VWZ = ∠WVX 錯角，WZ // XV\n及 ∠WVX = ∠VXY 錯角，WV // XY\n∴ ∠VWZ = ∠VXY\n∠VZW = ∠VYX 已知\nWZ = XY 已知\n∴ △VWZ \\(\\cong\\) △VXY AAS\n(b) ∵ △VWZ \\(\\cong\\) △VXY (在 (a) 中已證)\n∴ VW = VX (全等 △ 的對應邊)\n∴ \\(\\begin{array}{l}\\angle VWX=\\angle WXV\\\\ =61^{\\circ}\\end{array}\\) (等腰 △ 底角)\n在 △VWX 中，\n\\(\\begin{array}{l}\\angle WVX+\\angle VWX+\\angle WXV=180^{\\circ}\\\\ \\angle WVX+61^{\\circ}+61^{\\circ}=180^{\\circ}\\\\ \\angle WVX=58^{\\circ}\\end{array}\\) (△ 內角和)\n∴ ∠VWZ = 58°\n\\(\\begin{array}{l}\\angle VZW=\\angle VYX\\\\ =27^{\\circ}\\end{array}\\)\n在 △VWZ 中，\n\\(\\begin{array}{l}\\angle WVZ+\\angle VWZ+\\angle VZW=180^{\\circ}\\\\ \\angle WVZ+58^{\\circ}+27^{\\circ}=180^{\\circ}\\\\ \\angle WVZ=\\underline{95^{\\circ}}\\end{array}\\) (△ 內角和)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 11,
+   "source_exam": "香港中學文憑 2013 卷一 第7題",
+   "exam_year": 2013,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j10_q11.png",
+   "kind": "open",
+   "stem": "在圖中，PQRS 是一個四邊形。對角線 PR 與 QS 相交於 T。已知 ∠PSQ = ∠SPR 及 ∠PQS = ∠SRP。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "證明 △QPS ≅ △RSP。"
+    },
+    {
+     "label": "(b)",
+     "text": "考慮圖中的三角形。\n(i) 有多少對全等三角形？\n(ii) 有多少對相似三角形？"
+    }
+   ],
+   "reference_answer": "(a) 證明：△QPS ≅ △RSP (AAS) (b) (i) 3 對 (ii) 4 對",
+   "solution": "(a) 在 △QPS 和 △RSP 中，\n∠PSQ = ∠SPR 已知\nPS = SP 公共邊\n∠PQS = ∠SRP 已知\n∴ △QPS \\(\\cong\\) △RSP AAS\n(b) (i) 圖中共有3對全等三角形，它們是 △QPS 和 △RSP、\n△PQT 和 △SRT、△PQR 和 △SRQ。\n(ii) 圖中共有4對相似三角形，它們是 △PST 和 △QRT、△QPS 和 △RSP、\n△PQT 和 △SRT、△PQR 和 △SRQ。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "very_demanding",
+   "needs_review": [
+    "formula_reconstructed_from_solution"
+   ]
+  },
+  {
+   "num": 12,
+   "source_exam": "香港中學文憑 2014 卷一 第9題",
+   "exam_year": 2014,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j10_q12.png",
+   "kind": "open",
+   "stem": "在圖中，G 是 FH 上的一點，使 ∠GEH = ∠EFH。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "證明 △EFH ~ △GEH。"
+    },
+    {
+     "label": "(b)",
+     "text": "假定 EH = 30 cm、GH = 18 cm 及 EF = 40 cm。\n(i) 求 FH 的長度。\n(ii) 問 △EFH 是否一個直角三角形？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 證明：△EFH ~ △GEH (AAA) (b) (i) 50 cm (ii) 是，FH² = EF² + EH²，△EFH 是直角三角形",
+   "solution": "(a) 在 △EFH 和 △GEH 中，\n∠EFH = ∠GEH 已知\n∠EHF = ∠GHE 公共角\n∵ ∠FEH = 180° − ∠EFH − ∠EHF △ 內角和\n∠EGH = 180° − ∠GEH − ∠GHE △ 內角和\n∴ ∠FEH = ∠EGH\n∴ △EFH ~ △GEH AAA\n(b) (i) ∵ △EFH ~ △GEH (在 (a) 中已證)\n∴ \\(\\begin{array}{l}\\frac{FH}{EH}=\\frac{EH}{GH}\\\\ \\frac{FH}{30\\text{ cm}}=\\frac{30\\text{ cm}}{18\\text{ cm}}\\\\ FH=\\frac{30}{18}\\times 30\\text{ cm}\\\\ =\\underline{50\\text{ cm}}\\end{array}\\) (相似 △ 的對應邊)\n(ii) \\(FH^{2}=50^{2}\\text{ cm}^{2}=2500\\text{ cm}^{2}\\)\n\\(EF^{2}+EH^{2}=(40^{2}+30^{2})\\text{ cm}^{2}=2500\\text{ cm}^{2}\\)\n∴ \\(FH^{2}=EF^{2}+EH^{2}\\)\n∴ △EFH 是一個直角三角形。 (畢氏定理的逆定理)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 13,
+   "source_exam": "香港中學文憑 2023 卷一 第8題",
+   "exam_year": 2023,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j10_q13.png",
+   "kind": "open",
+   "stem": "在圖中，PR 與 QS 相交於 T。已知 PQ // SR。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "證明 △PQT ~ △RST。"
+    },
+    {
+     "label": "(b)",
+     "text": "假定 PQ = 58 cm、QS = 60 cm、RS = 29 cm 及 RT = 21 cm。證明 PR ⊥ QS。"
+    }
+   ],
+   "reference_answer": "(a) 證明：△PQT ~ △RST (AAA) (b) ST = 20 cm，RT² + ST² = RS²，∠RTS = 90°，故 PR ⊥ QS",
+   "solution": "(a) 在 △PQT 和 △RST 中，\n∠PQT = ∠RST 錯角，PQ // SR\n∠QPT = ∠SRT 錯角，PQ // SR\n∠PTQ = ∠RTS 對頂角\n∴ △PQT ∼ △RST AAA\n(b) 設 ST = x cm，\n則 QT = (60 − x) cm。\n∵ △PQT ∼ △RST 在 (a) 中已證\n∴ \\(\\begin{array}{l}\\frac{ST}{QT}=\\frac{RS}{PQ}\\\\ \\frac{x}{60-x}=\\frac{29}{58}\\\\ \\frac{x}{60-x}=\\frac{1}{2}\\\\ 2x=60-x\\\\ 3x=60\\\\ x=20\\end{array}\\) 相似 △ 的對應邊\n在 △RST 中，\n\\(\\begin{array}{l}RT^{2}+ST^{2}=(21^{2}+20^{2})\\text{ cm}^{2}\\\\ =841\\text{ cm}^{2}\\end{array}\\)\n\\(\\begin{array}{l}RS^{2}=29^{2}\\text{ cm}^{2}\\\\ =841\\text{ cm}^{2}\\end{array}\\)\n∵ \\(RT^{2}+ST^{2}=RS^{2}\\)\n∴ △RST 是一個直角三角形，\n其中∠RTS = 90°。 畢氏定理的逆定理\n∴ PR ⊥ QS",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "very_demanding",
+   "needs_review": []
+  },
+  {
+   "num": 14,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": false,
+   "figure": "j10_q14.png",
+   "kind": "open",
+   "stem": "在圖中，VX 與 WY 相交於 Z。已知 VW // YX。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "證明 △VWZ ~ △XYZ。"
+    },
+    {
+     "label": "(b)",
+     "text": "假定 VW = 20 cm、VX = 40 cm、WZ = 16 cm 及 XY = 12 cm。問 △VWZ 是否一個直角三角形？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 證明：△VWZ ~ △XYZ (AAA) (b) 不是，VZ = 25 cm，VW² + WZ² ≠ VZ²",
+   "solution": "(a) 在 △VWZ 和 △XYZ 中，\n∠VWZ = ∠XYZ 錯角，VW // YX\n∠WVZ = ∠YXZ 錯角，VW // YX\n∠VZW = ∠XZY 對頂角\n∴ △VWZ ∼ △XYZ AAA\n(b) 設 VZ = x cm，\n則 XZ = (40 − x) cm。\n∵ △VWZ ∼ △XYZ (在 (a) 中已證)\n∴ \\(\\begin{array}{l}\\frac{VZ}{XZ}=\\frac{VW}{XY}\\\\ \\frac{x}{40-x}=\\frac{20}{12}\\\\ \\frac{x}{40-x}=\\frac{5}{3}\\\\ 3x=200-5x\\\\ 8x=200\\\\ x=25\\end{array}\\) (相似 △ 的對應邊)\n在 △VWZ 中，\n\\(\\begin{array}{l}VW^{2}+WZ^{2}=(20^{2}+16^{2})\\text{ cm}^{2}\\\\ =656\\text{ cm}^{2}\\end{array}\\)\n\\(\\begin{array}{l}VZ^{2}=25^{2}\\text{ cm}^{2}\\\\ =625\\text{ cm}^{2}\\end{array}\\)\n∵ \\(VW^{2}+WZ^{2}\\ne VZ^{2}\\)\n∴ △VWZ 不是一個直角三角形。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 15,
+   "source_exam": "香港中學文憑 2024 卷一 第8題",
+   "exam_year": 2024,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j10_q15.png",
+   "kind": "open",
+   "stem": "在圖中，T 為 PR 與 QS 的交點。已知 ∠PRQ = ∠PSQ = 90° 及 PR = QS。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "證明 △PQR ≅ △QPS。"
+    },
+    {
+     "label": "(b)",
+     "text": "若 PS = 15 cm 及 RT = 8 cm，求五邊形 PQRTS 的面積。"
+    }
+   ],
+   "reference_answer": "(a) 證明：△PQR ≅ △QPS (RHS) (b) 247.5 cm²",
+   "solution": "(a) 在 △PQR 和 △QPS 中，\n∠PRQ = ∠QSP = 90° 已知\nPR = QS 已知\nPQ = QP 公共邊\n∴ △PQR ≅ △QPS RHS\n(b) ∵ △PQR ≅ △QPS (在 (a) 中已證)\n∴ \\(\\begin{array}{l}QR=PS\\\\ =15\\text{ cm}\\end{array}\\) (全等 △ 的對應邊)\n在 △QRT 中，\n\\(\\begin{array}{l}QT^{2}=QR^{2}+RT^{2}\\\\ QT=\\sqrt{15^{2}+8^{2}}\\text{ cm}\\\\ =17\\text{ cm}\\end{array}\\) (畢氏定理)\n∵ ∠QPR = ∠PQS (全等 △ 的對應角)\n∴ \\(\\begin{array}{l}PT=QT\\\\ =17\\text{ cm}\\end{array}\\) (等角對等邊)\n\\(\\begin{array}{l}QS=PR\\\\ =(17+8)\\text{ cm}\\\\ =25\\text{ cm}\\end{array}\\)\n五邊形 PQRTS 的面積\n\\(\\begin{array}{l}=\\triangle PQS \\text{的面積}+\\triangle QRT \\text{的面積}\\\\ =\\frac{1}{2}\\times QS\\times PS+\\frac{1}{2}\\times QR\\times RT\\\\ =\\left( \\frac{1}{2}\\times 25\\times 15+\\frac{1}{2}\\times 15\\times 8 \\right)\\text{ cm}^{2}\\\\ =\\underline{247.5\\text{ cm}^{2}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 16,
+   "source_exam": "香港中學文憑 2024 卷一 第8題",
+   "exam_year": 2024,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j10_q16.png",
+   "kind": "open",
+   "stem": "在圖中，VX 與 WY 相交於點 Z。已知 XV ⊥ YV，XW ⊥ YW 及 VY = WX。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "證明 △VYZ ≅ △WXZ。"
+    },
+    {
+     "label": "(b)",
+     "text": "若 VZ = 20 cm 及 WX = 21 cm，求五邊形 VYXWZ 的面積。"
+    }
+   ],
+   "reference_answer": "(a) 證明：△VYZ ≅ △WXZ (AAS) (b) 724.5 cm²",
+   "solution": "(a) 在 △VYZ 和 △WXZ 中，\n∠VZY = ∠WZX 對頂角\n∠YVZ = ∠XWZ = 90° 已知\nVY = WX 已知\n∴ △VYZ ≅ △WXZ AAS\n(b) \\(\\begin{array}{l}VY=WX\\\\ =21\\text{ cm}\\end{array}\\)\n在 △VYZ 中，\n\\(\\begin{array}{l}YZ^{2}=VY^{2}+VZ^{2}\\\\ YZ=\\sqrt{21^{2}+20^{2}}\\text{ cm}\\\\ =29\\text{ cm}\\end{array}\\) (畢氏定理)\n∵ △VYZ ≅ △WXZ (在 (a) 中已證)\n∴ \\(\\begin{array}{l}XZ=YZ\\\\ =29\\text{ cm}\\end{array}\\) (全等 △ 的對應邊)\n\\(\\begin{array}{l}WZ=VZ\\\\ =20\\text{ cm}\\end{array}\\) (全等 △ 的對應邊)\n五邊形 VYXWZ 的面積\n\\(\\begin{array}{l}=\\triangle VXY \\text{的面積}+\\triangle WXZ \\text{的面積}\\\\ =\\frac{1}{2}\\times VX\\times VY+\\frac{1}{2}\\times WX\\times WZ\\\\ =\\left[ \\frac{1}{2}\\times (20+29)\\times 21+\\frac{1}{2}\\times 21\\times 20 \\right]\\text{ cm}^{2}\\\\ =\\underline{724.5\\text{ cm}^{2}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 17,
+   "source_exam": "香港中學文憑 2021 卷一 第8題",
+   "exam_year": 2021,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j10_q17.png",
+   "kind": "open",
+   "stem": "在圖中，ABC 和 AED 都是直線，且 ∠ABE = ∠ADC。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "證明 △ABE ~ △ADC。"
+    },
+    {
+     "label": "(b)",
+     "text": "已知 AC = 25 cm、AD = 20 cm、BE = 12 cm 及 CD = 15 cm。\n(i) 證明 ∠ADC = 90°。\n(ii) 求 △ABE 的面積。"
+    }
+   ],
+   "reference_answer": "(a) 證明：△ABE ~ △ADC (AAA) (b) (i) 證明：AD² + CD² = AC²，∠ADC = 90° (ii) 96 cm²",
+   "solution": "(a) 在 △ABE 和 △ADC 中，\n∠ABE = ∠ADC 已知\n∠BAE = ∠DAC 公共角\n∵ ∠AEB = 180° − ∠ABE − ∠BAE △ 內角和\n∠ACD = 180° − ∠ADC − ∠DAC △ 內角和\n∴ ∠AEB = ∠ACD\n∴ △ABE ∼ △ADC AAA\n(b) (i) 在 △ACD 中，\n\\(\\begin{array}{l}AD^{2}+CD^{2}=(20^{2}+15^{2})\\text{ cm}^{2}\\\\ =625\\text{ cm}^{2}\\end{array}\\)\n\\(\\begin{array}{l}AC^{2}=25^{2}\\text{ cm}^{2}\\\\ =625\\text{ cm}^{2}\\end{array}\\)\n∵ \\(AD^{2}+CD^{2}=AC^{2}\\)\n∴ △ACD 是一個直角三角形，\n其中 ∠ADC = 90°。 畢氏定理的逆定理\n(ii) \\(\\begin{array}{l}\\angle ABE=\\angle ADC\\\\ =90^{\\circ}\\end{array}\\) (已知)\n∵ △ABE ∼ △ADC (在 (a) 中已證)\n∴ \\(\\begin{array}{l}\\frac{AB}{AD}=\\frac{BE}{DC}\\\\ \\frac{AB}{20\\text{ cm}}=\\frac{12\\text{ cm}}{15\\text{ cm}}\\\\ AB=16\\text{ cm}\\end{array}\\) (相似 △ 的對應邊)\n△ABE 的面積\\(\\begin{array}{l}=\\frac{1}{2}\\times AB\\times BE\\\\ =\\frac{1}{2}\\times 16\\times 12\\text{ cm}^{2}\\\\ =\\underline{96\\text{ cm}^{2}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 18,
+   "source_exam": "香港中學文憑 2021 卷一 第8題",
+   "exam_year": 2021,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j10_q18.png",
+   "kind": "open",
+   "stem": "在圖中，PQ 的延線與 RS 的延線相交於點 T。已知 ∠RPT = ∠QST。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "證明 △PRT ~ △SQT。"
+    },
+    {
+     "label": "(b)",
+     "text": "已知 PR = 21 cm、PT = 72 cm、RT = 75 cm 及 QS = 14 cm。\n(i) 問 △PRT 是否一個直角三角形？試解釋你的答案。\n(ii) 求 △QST 的面積。"
+    }
+   ],
+   "reference_answer": "(a) 證明：△PRT ~ △SQT (AAA) (b) (i) 是，PR² + PT² = RT²，∠RPT = 90° (ii) 336 cm²",
+   "solution": "(a) 在 △PRT 和 △SQT 中，\n∠RPT = ∠QST 已知\n∠PTR = ∠STQ 公共角\n∵ ∠PRT = 180° − ∠RPT − ∠PTR △ 內角和\n∠SQT = 180° − ∠QST − ∠STQ △ 內角和\n∴ ∠PRT = ∠SQT\n∴ △PRT ∼ △SQT AAA\n(b) (i) 在 △PRT 中，\n\\(\\begin{array}{l}PR^{2}+PT^{2}=(21^{2}+72^{2})\\text{ cm}^{2}\\\\ =5625\\text{ cm}^{2}\\end{array}\\)\n\\(\\begin{array}{l}RT^{2}=75^{2}\\text{ cm}^{2}\\\\ =5625\\text{ cm}^{2}\\end{array}\\)\n∵ \\(PR^{2}+PT^{2}=RT^{2}\\)\n∴ △PRT 是一個直角三角形，其中 ∠RPT = 90°。(畢氏定理的逆定理)\n(ii) \\(\\begin{array}{l}\\angle QST=\\angle RPT\\\\ =90^{\\circ}\\end{array}\\) (已知)\n∵ △PRT ∼ △SQT (在 (a) 中已證)\n∴ \\(\\begin{array}{l}\\frac{ST}{PT}=\\frac{QS}{RP}\\\\ \\frac{ST}{\\text{72 cm}}=\\frac{\\text{14 cm}}{\\text{21 cm}}\\\\ ST=48\\text{ cm}\\end{array}\\) (相似 △ 的對應邊)\n△QST 的面積\\(\\begin{array}{l}=\\frac{1}{2}\\times ST\\times QS\\\\ =\\frac{1}{2}\\times 48\\times 14\\text{ cm}^{2}\\\\ =\\underline{336\\text{ cm}^{2}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 19,
+   "source_exam": "香港中學文憑 2018 卷一 第13題",
+   "exam_year": 2018,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j10_q19.png",
+   "kind": "open",
+   "stem": "在圖中，ABCD 是一個梯形，且 ∠ADC = 90° 及 AD // BC。E 是 CD 上的一點，使 ∠AEB = 90°。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "證明 △ADE ∼ △ECB。"
+    },
+    {
+     "label": "(b)",
+     "text": "若 BC = 16 cm、CE = 12 cm 及 DE = 8 cm，求梯形 ABCD 的面積。"
+    }
+   ],
+   "reference_answer": "(a) 證明：△ADE ~ △ECB (AAA) (b) 220 cm²",
+   "solution": "(a) \\(\\begin{array}{l}\\angle ADC+\\angle DCB=180^{\\circ}\\\\ 90^{\\circ}+\\angle ECB=180^{\\circ}\\\\ \\angle ECB=90^{\\circ}\\end{array}\\) 同旁內角，AD // BC\n∴ ∠ADE = ∠ECB\n在 △BCE 中，\n\\(\\begin{array}{l}\\angle BED=\\angle EBC+\\angle ECB\\\\ \\angle AEB+\\angle AED=\\angle EBC+\\angle ECB\\\\ 90^{\\circ}+\\angle AED=\\angle EBC+90^{\\circ}\\\\ \\angle AED=\\angle EBC\\end{array}\\) △ 外角\n在 △ADE 和 △ECB 中，\n∠ADE = ∠ECB\n∠AED = ∠EBC\n∵ ∠DAE = 180° − ∠ADE − ∠AED △ 內角和\n∠CEB = 180° − ∠ECB − ∠EBC △ 內角和\n∴ ∠DAE = ∠CEB\n∴ △ADE ~ △ECB AAA\n(b) ∵ △ADE ~ △ECB (在 (a) 中已證)\n∴ \\(\\begin{array}{l}\\frac{AD}{EC}=\\frac{DE}{CB}\\\\ \\frac{AD}{\\text{12 cm}}=\\frac{\\text{8 cm}}{\\text{16 cm}}\\\\ AD=\\frac{8}{16}\\times 12\\text{ cm}\\\\ =6\\text{ cm}\\end{array}\\) (相似 △ 的對應邊)\n梯形 ABCD 的面積\n\\(\\begin{array}{l}=\\frac{1}{2}\\times (AD+BC)\\times DC\\\\ =\\frac{1}{2}\\times (6+16)\\times (8+12)\\text{ cm}^{2}\\\\ =\\underline{220\\text{ cm}^{2}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "very_demanding",
+   "needs_review": []
+  },
+  {
+   "num": 20,
+   "source_exam": "香港中學文憑 2025 卷一 第8題",
+   "exam_year": 2025,
+   "paper": "一",
+   "is_new": true,
+   "figure": "j10_q20.png",
+   "kind": "open",
+   "stem": "在圖中，E 同時是 AB 和 CD 的中點。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "證明 △ACE ≅ △BDE。"
+    },
+    {
+     "label": "(b)",
+     "text": "設 F 為 BE 上的一點，使 △ACE ∼ △DFE。若 AC = 30 cm、AE = 28 cm 及 EF = 7 cm，求 △BDF 的周界。"
+    }
+   ],
+   "reference_answer": "(a) 證明：△ACE ≅ △BDE (SAS) (b) 66 cm",
+   "solution": "(a) 在 △ACE 和 △BDE 中，\nAE = BE 已知\n∠AEC = ∠BED 對頂角\nCE = DE 已知\n∴ △ACE ≅ △BDE SAS\n(b) 設 CE = DE = x cm。\n∵ △ACE ~ △DFE\n∴ \\(\\begin{array}{l}\\frac{CE}{FE}=\\frac{AE}{DE}\\\\ \\frac{x}{7}=\\frac{28}{x}\\\\ x^{2}=196\\\\ x=14\\end{array}\\) (相似 △ 的對應邊)\n\\(\\begin{array}{l}\\frac{DF}{AC}=\\frac{FE}{CE}\\\\ \\frac{DF}{30\\text{ cm}}=\\frac{7\\text{ cm}}{14\\text{ cm}}\\\\ DF=15\\text{ cm}\\end{array}\\) (相似 △ 的對應邊)\n\\(\\begin{array}{l}BD=AC\\\\ =30\\text{ cm}\\end{array}\\) (全等 △ 的對應邊)\n\\(\\begin{array}{l}BE=AE\\\\ BF+7\\text{ cm}=28\\text{ cm}\\\\ BF=21\\text{ cm}\\end{array}\\) (全等 △ 的對應邊)\n∴ △BDF 的周界\\(\\begin{array}{l}=BD+BF+DF\\\\ =(30+21+15)\\text{ cm}\\\\ =\\underline{66\\text{ cm}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 21,
+   "source_exam": "香港中學文憑 2025 卷一 第8題",
+   "exam_year": 2025,
+   "paper": "一",
+   "is_new": true,
+   "figure": "j10_q21.png",
+   "kind": "open",
+   "stem": "在圖中，PQ 與 RS 相交於點 T。已知 PS // RQ 及 PS = RQ。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "證明 △PST ≅ △QRT。"
+    },
+    {
+     "label": "(b)",
+     "text": "設 U 為 RT 上的一點，使 △PST ∼ △UQT。若 PS = 24 cm、ST = 16 cm 及 TU = 9 cm，求 △QRU 的周界。"
+    }
+   ],
+   "reference_answer": "(a) 證明：△PST ≅ △QRT (ASA) (b) 49 cm",
+   "solution": "(a) 在 △PST 和 △QRT 中，\n∠SPT = ∠RQT 錯角，PS // RQ\nPS = RQ 已知\n∠PST = ∠QRT 錯角，PS // RQ\n∴ △PST ≅ △QRT ASA\n(b) ∵ △PST ≅ △QRT (在 (a) 中已證)\n∴ PT = QT (全等 △ 的對應邊)\n設 PT = QT = x cm。\n∵ △PST ~ △UQT\n∴ \\(\\begin{array}{l}\\frac{PT}{UT}=\\frac{ST}{QT}\\\\ \\frac{x}{9}=\\frac{16}{x}\\\\ x^{2}=144\\\\ x=12\\end{array}\\) (相似 △ 的對應邊)\n\\(\\begin{array}{l}\\frac{QU}{SP}=\\frac{UT}{PT}\\\\ \\frac{QU}{\\text{24 cm}}=\\frac{9\\text{ cm}}{12\\text{ cm}}\\\\ QU=18\\text{ cm}\\end{array}\\) (相似 △ 的對應邊)\n\\(\\begin{array}{l}QR=PS\\\\ =24\\text{ cm}\\end{array}\\) (全等 △ 的對應邊)\n\\(\\begin{array}{l}RT=ST\\\\ RU+9\\text{ cm}=16\\text{ cm}\\\\ RU=7\\text{ cm}\\end{array}\\) (全等 △ 的對應邊)\n∴ △QRU 的周界\\(\\begin{array}{l}=QR+QU+RU\\\\ =(24+18+7)\\text{ cm}\\\\ =\\underline{49\\text{ cm}}\\end{array}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 22,
+   "source_exam": "香港中學文憑 練習卷 卷二 第19題",
+   "exam_year": null,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q22.png",
+   "kind": "mcq",
+   "stem": "在圖中，PS 與 RT 相交於 Q，使 RS = RQ。若 PT // RS，則 ∠PQR =",
+   "options": {
+    "A": "102°",
+    "B": "107°",
+    "C": "112°",
+    "D": "117°"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 23,
+   "source_exam": "香港中學文憑 2021 卷二 第18題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q23.png",
+   "kind": "mcq",
+   "stem": "在圖中，PQ = QR 及 PQ // RS。PS 與 QR 相交於 T。若 ∠RST = 24° 及 ∠PTQ = 98°，則 ∠RPT =",
+   "options": {
+    "A": "31°",
+    "B": "34°",
+    "C": "37°",
+    "D": "41°"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 24,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": false,
+   "figure": "j10_q24.png",
+   "kind": "mcq",
+   "stem": "在圖中，VY = XY 及 VW // XY。VY 與 WX 相交於 Z。若 ∠VWX = 37° 及 ∠WZY = 75°，則 ∠VXZ =",
+   "options": {
+    "A": "30°",
+    "B": "32°",
+    "C": "34°",
+    "D": "36°"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 25,
+   "source_exam": "香港中學文憑 2016 卷二 第16題",
+   "exam_year": 2016,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q25.png",
+   "kind": "mcq",
+   "stem": "在圖中，YWZ 是一條直線。若 XZ = 156 cm、WZ = 144 cm、XW = 60 cm 及 XY = 65 cm，則 YW =",
+   "options": {
+    "A": "20 cm",
+    "B": "25 cm",
+    "C": "27 cm",
+    "D": "30 cm"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 26,
+   "source_exam": "香港中學文憑 2024 卷二 第18題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q26.png",
+   "kind": "mcq",
+   "stem": "在圖中，PQR 是一條直線。已知 PT = 17 cm、QR = 6 cm、QT = 8 cm、RT = 10 cm 及 RS = 20 cm。若 ∠PRS = 90°，求四邊形 PSRT 的周界。",
+   "options": {
+    "A": "74 cm",
+    "B": "76 cm",
+    "C": "78 cm",
+    "D": "80 cm"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 27,
+   "source_exam": "香港中學文憑 2024 卷二 第18題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q27.png",
+   "kind": "mcq",
+   "stem": "在圖中，WZY 是一條直線。已知 VW = 73 cm、VY = 50 cm、VZ = 48 cm、WZ = 55 cm 及 XY = 92 cm。若 ∠WYX = 90°，求四邊形 VWXY 的周界。",
+   "options": {
+    "A": "300 cm",
+    "B": "315 cm",
+    "C": "330 cm",
+    "D": "345 cm"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 28,
+   "source_exam": "香港中學文憑 2019 卷二 第19題",
+   "exam_year": 2019,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q28.png",
+   "kind": "mcq",
+   "stem": "在圖中，ABCD 是一個梯形，其中 AB // DC 及 ∠BAC = 90°。若 AB = 28 cm、BC = 35 cm 及 AD = 29 cm，求梯形 ABCD 的面積。",
+   "options": {
+    "A": "420 cm²",
+    "B": "486 cm²",
+    "C": "504 cm²",
+    "D": "588 cm²"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 29,
+   "source_exam": "香港中學文憑 2017 卷二 第19題",
+   "exam_year": 2017,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q29.png",
+   "kind": "mcq",
+   "stem": "在圖中，AB = 14 cm、BC = FG = 8 cm、CD = DE = 4 cm 及 EF = 5 cm。求 A 與 G 之間的距離。",
+   "options": {
+    "A": "11 cm",
+    "B": "12 cm",
+    "C": "13 cm",
+    "D": "15 cm"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 30,
+   "source_exam": "香港中學文憑 樣本試卷 卷二 第23題",
+   "exam_year": null,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q30.png",
+   "kind": "mcq",
+   "stem": "在圖中，ABC 是一個三角形。D、E 和 F 分別是 AB、AC 和 BC 上的點，使 ADFE 為一個平行四邊形。若 CE : EA = 2 : 3，則 BF : FC =",
+   "options": {
+    "A": "2 : 1",
+    "B": "3 : 2",
+    "C": "5 : 2",
+    "D": "5 : 3"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 31,
+   "source_exam": "香港中學文憑 2015 卷二 第22題",
+   "exam_year": 2015,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若一個正多邊形的內角和為該多邊形的一外角的 17 倍，則下列何者正確？\nI. 該多邊形的每一內角均為 170°。\nII. 該多邊形的內角和為 6120°。\nIII. 該多邊形的對角線數目為 36。",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 32,
+   "source_exam": "香港中學文憑 2017 卷二 第18題",
+   "exam_year": 2017,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q32.png",
+   "kind": "mcq",
+   "stem": "在圖中，AD = CD，且 B 是 CE 上的一點，使 AC = BC。若 AD // BC，則 ∠ADC =",
+   "options": {
+    "A": "28°",
+    "B": "52°",
+    "C": "64°",
+    "D": "76°"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 33,
+   "source_exam": "香港中學文憑 2017 卷二 第14題",
+   "exam_year": 2017,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q33.png",
+   "kind": "mcq",
+   "stem": "在圖中，D 是 BC 上的一點，使 AD ⊥ BC。已知 BC = 28 cm 及 AD = 24 cm。若 △ABD 的面積較 △ACD 的面積大 96 cm²，則 △ABC 的周界為",
+   "options": {
+    "A": "60 cm",
+    "B": "72 cm",
+    "C": "84 cm",
+    "D": "96 cm"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 34,
+   "source_exam": "香港中學文憑 2017 卷二 第20題",
+   "exam_year": 2017,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q34.png",
+   "kind": "mcq",
+   "stem": "在圖中，S 和 T 分別是 PQ 和 PR 上的點，使 QS = RT。已知 ∠QPR = ∠TQR。下列哪項/些必爲正確？\nI. △PQR 是一個等腰三角形。\nII. △PQR ~ △QTR\nIII. △SQR ≅ △TRQ",
+   "options": {
+    "A": "只有 II",
+    "B": "只有 III",
+    "C": "只有 I 及 II",
+    "D": "只有 I 及 III"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 35,
+   "source_exam": "香港中學文憑 2017 卷二 第17題",
+   "exam_year": 2017,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q35.png",
+   "kind": "mcq",
+   "stem": "在圖中，ADB 和 ACE 都是直線。已知 AD = BC = CD。若 ∠BCE = 72°，則 ∠CAD =",
+   "options": {
+    "A": "20°",
+    "B": "24°",
+    "C": "36°",
+    "D": "40°"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 36,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": false,
+   "figure": "j10_q36.png",
+   "kind": "mcq",
+   "stem": "在圖中，ABC 是一個邊長 25 cm 的等邊三角形。D 和 E 分別是 AC 和 AB 上的點，使 CD = 5 cm 及 ∠BDE = 60°。求 BE。",
+   "options": {
+    "A": "16 cm",
+    "B": "17 cm",
+    "C": "20 cm",
+    "D": "21 cm"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 37,
+   "source_exam": "香港中學文憑 2022 卷二 第19題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q37.png",
+   "kind": "mcq",
+   "stem": "在圖中，PQR 是一個等邊三角形。S 和 T 分別是 PQ 和 QR 上的點，使 PS = QT。若 ∠QRS = 41°，則 ∠PTR =",
+   "options": {
+    "A": "70°",
+    "B": "72°",
+    "C": "76°",
+    "D": "79°"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 38,
+   "source_exam": "香港中學文憑 2022 卷二 第19題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q38.png",
+   "kind": "mcq",
+   "stem": "在圖中，VWX 是一個等邊三角形。Y 和 Z 分別是 WX 和 VX 上的點，使 VZ = XY。若 ∠WZX = 102°，則 ∠WVY =",
+   "options": {
+    "A": "16°",
+    "B": "18°",
+    "C": "20°",
+    "D": "22°"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 39,
+   "source_exam": "香港中學文憑 2018 卷二 第19題",
+   "exam_year": 2018,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q39.png",
+   "kind": "mcq",
+   "stem": "在圖中，PQRST 是一個正五邊形。PR 及 PS 分別與 QT 相交於 X 和 Y。下列何者正確？\nI. PY = TY\nII. △PXY ∼ △PRS\nIII. ∠XYS = 3∠PQX",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "very_demanding",
+   "needs_review": []
+  },
+  {
+   "num": 40,
+   "source_exam": "香港中學文憑 2021 卷二 第21題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 ABCDEFGH 是一個正八邊形，下列何者正確？\nI. AC // HD\nII. AC = HF\nIII. ∠ABC = 3∠CAE",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "very_demanding",
+   "needs_review": []
+  },
+  {
+   "num": 41,
+   "source_exam": "香港中學文憑 2021 卷二 第21題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 PQRSTUVW 是一個正八邊形，下列何者正確？\nI. ∠QWV + ∠RVW = 180°\nII. US = WU\nIII. ∠RPV = 2∠QUS",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "very_demanding",
+   "needs_review": []
+  },
+  {
+   "num": 42,
+   "source_exam": "香港中學文憑 2016 卷二 第24題",
+   "exam_year": 2016,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若一個正 n 邊形的內角和為 3960°，則下列何者正確？",
+   "options": {
+    "A": "n 的值為 20。",
+    "B": "該多邊形的對角線數目為 24。",
+    "C": "該多邊形的每一內角均為 162°。",
+    "D": "該多邊形的每一外角均為 15°。"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 43,
+   "source_exam": "香港中學文憑 2023 卷二 第21題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q43.png",
+   "kind": "mcq",
+   "stem": "在圖中，ABCD 是一個長方形。設 E 為 AD 上的一點，使 ∠BEC = 90°。BE 的延線與 CD 的延線相交於點 F。延長 CE 至點 G，使 AE = GE。下列何者必為正確？",
+   "options": {
+    "A": "AG // BF",
+    "B": "∠AEB = ∠CED",
+    "C": "△BCE ∼ △EFD",
+    "D": "△ABE ≅ △DEC"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 44,
+   "source_exam": "香港中學文憑 2023 卷二 第21題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q44.png",
+   "kind": "mcq",
+   "stem": "在圖中，WXYZ 是一個長方形。設 K 為 XY 上的一點，使 WK ⊥ KZ。WX 的延線與 ZK 的延線相交於點 M。延長 WK 至點 N，使 ∠KNY = ∠KYN。下列何者必為正確？",
+   "options": {
+    "A": "MZ // NY",
+    "B": "KX = KY",
+    "C": "△KMX ≅ △KWX",
+    "D": "△KWZ ∼ △YZK"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 45,
+   "source_exam": "香港中學文憑 2020 卷二 第20題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q45.png",
+   "kind": "mcq",
+   "stem": "在圖中，PQT 為一等邊三角形及 RST 為一等腰三角形且 RT = ST。若 ∠RST = 56° 及 ∠PST = ∠SPT = 38°，則 ∠QTR =",
+   "options": {
+    "A": "123°",
+    "B": "128°",
+    "C": "133°",
+    "D": "138°"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 46,
+   "source_exam": "香港中學文憑 2020 卷二 第20題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q46.png",
+   "kind": "mcq",
+   "stem": "在圖中，CDE 為一等邊三角形及 ABE 為一等腰三角形且 AE = BE。若 ∠CBE = 32°、∠AEB = 56° 及 ∠DAE = ∠ADE = θ，則 θ =",
+   "options": {
+    "A": "16°",
+    "B": "21°",
+    "C": "26°",
+    "D": "31°"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 47,
+   "source_exam": "香港中學文憑 2023 卷二 第20題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q47.png",
+   "kind": "mcq",
+   "stem": "圖中所示為正六邊形 ABCDEI、正方形 EFGI 和等邊三角形 GHI。求 ∠HAI。",
+   "options": {
+    "A": "35°",
+    "B": "40°",
+    "C": "45°",
+    "D": "50°"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 48,
+   "source_exam": "香港中學文憑 2023 卷二 第20題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q48.png",
+   "kind": "mcq",
+   "stem": "圖中所示為正五邊形 ABCDM、正八邊形 AMGHIJKL 和正方形 DEFM。求 ∠GFM。",
+   "options": {
+    "A": "71°",
+    "B": "73.5°",
+    "C": "75°",
+    "D": "76.5°"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 49,
+   "source_exam": "香港中學文憑 2020 卷二 第21題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q49.png",
+   "kind": "mcq",
+   "stem": "在圖中，PQRS 為一長方形。T 為 PS 上的一點，使 QT = 20 cm 及 RT = 21 cm。若 QR = 29 cm，求長方形 PQRS 的面積。",
+   "options": {
+    "A": "210 cm²",
+    "B": "290 cm²",
+    "C": "420 cm²",
+    "D": "580 cm²"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 50,
+   "source_exam": "香港中學文憑 2020 卷二 第21題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q50.png",
+   "kind": "mcq",
+   "stem": "在圖中，CDEF 為一長方形。G 為 CD 上的一點，使 FG = 18 cm 及 EG = 24 cm。若 EF = 30 cm，求 △CFG 的面積，準確至最接近的 cm²。",
+   "options": {
+    "A": "78 cm²",
+    "B": "156 cm²",
+    "C": "138 cm²",
+    "D": "276 cm²"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 51,
+   "source_exam": "香港中學文憑 2022 卷二 第18題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q51.png",
+   "kind": "mcq",
+   "stem": "在圖中，長方形 PQRS 的周界為 80 cm。TQU 是一條直線及 ∠PTQ = ∠QUR = 90°。若 PQ = RU = 15 cm，則 TU =",
+   "options": {
+    "A": "20 cm",
+    "B": "25 cm",
+    "C": "29 cm",
+    "D": "40 cm"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 52,
+   "source_exam": "香港中學文憑 2022 卷二 第18題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j10_q52.png",
+   "kind": "mcq",
+   "stem": "在圖中，長方形 UVWX 的周界為 130 cm。YXZ 是一條直線及 ∠UYX = ∠WZX = 90°。若 UX = 26 cm 及 WZ = 15 cm，則 YZ =",
+   "options": {
+    "A": "36 cm",
+    "B": "46 cm",
+    "C": "50 cm",
+    "D": "65 cm"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 53,
+   "source_exam": "香港中學文憑 2025 卷二 第18題",
+   "exam_year": 2025,
+   "paper": "二",
+   "is_new": true,
+   "figure": "j10_q53.png",
+   "kind": "mcq",
+   "stem": "圖中所示為三角形 PQR。設 S 為 PQ 上的一點，使 PQ : PR = PR : PS。若 QR = 15 cm、QS = 9 cm 及 RS = 12 cm，則 PR =",
+   "options": {
+    "A": "15 cm",
+    "B": "16 cm",
+    "C": "20 cm",
+    "D": "25 cm"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 54,
+   "source_exam": "香港中學文憑 2025 卷二 第18題",
+   "exam_year": 2025,
+   "paper": "二",
+   "is_new": true,
+   "figure": "j10_q54.png",
+   "kind": "mcq",
+   "stem": "圖中所示為三角形 ABC。設 D 為 AC 上的一點，使 AC : BC = BC : CD。若 AB = 175 cm、AD = 49 cm 及 BD = 168 cm，則 BC =",
+   "options": {
+    "A": "551 cm",
+    "B": "576 cm",
+    "C": "600 cm",
+    "D": "625 cm"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 55,
+   "source_exam": "香港中學文憑 2025 卷二 第21題",
+   "exam_year": 2025,
+   "paper": "二",
+   "is_new": true,
+   "figure": "j10_q55.png",
+   "kind": "mcq",
+   "stem": "在圖中，PQRS 是一個正方形。已知 ST = 136 cm 及 ∠PTS = 90°。若 △PST 的面積為 17 340 cm²，則由 T 至 QR 的垂直距離是",
+   "options": {
+    "A": "169 cm",
+    "B": "225 cm",
+    "C": "255 cm",
+    "D": "289 cm"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 56,
+   "source_exam": "香港中學文憑 2025 卷二 第21題",
+   "exam_year": 2025,
+   "paper": "二",
+   "is_new": true,
+   "figure": "j10_q56.png",
+   "kind": "mcq",
+   "stem": "在圖中，VWXY 是一個正方形。已知 YZ = 80 cm 及 ∠XZY = 90°。若 △XYZ 的面積為 2400 cm²，則由 Z 至 VY 的垂直距離是",
+   "options": {
+    "A": "36 cm",
+    "B": "48 cm",
+    "C": "52 cm",
+    "D": "64 cm"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  }
+ ]
+}

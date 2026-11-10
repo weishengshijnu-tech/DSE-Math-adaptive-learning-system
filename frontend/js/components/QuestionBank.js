@@ -44,7 +44,12 @@ const QuestionBank = {
                         @keyup.enter="loadQuestions" />
                     <select class="form-input" v-model="filters.knowledge_code" @change="loadQuestions">
                         <option value="">{{ t('filterKnowledgeCode') }}</option>
-                        <option v-for="t in topics" :key="t.code" :value="t.code">{{ t.code }} - {{ t.name }}</option>
+                        <optgroup label="初中 S1–S3">
+                            <option v-for="t in topics.filter(x => (x.stage === 'junior') === true)" :key="t.code" :value="t.code">{{ t.code }} - {{ t.name }}</option>
+                        </optgroup>
+                        <optgroup label="高中 S4–S6">
+                            <option v-for="t in topics.filter(x => (x.stage === 'junior') === false)" :key="t.code" :value="t.code">{{ t.code }} - {{ t.name }}</option>
+                        </optgroup>
                     </select>
                     <input class="form-input" v-model="filters.exam_year" :placeholder="t('filterExamYear')"
                         @keyup.enter="loadQuestions" style="max-width:120px;" />
@@ -389,7 +394,12 @@ const QuestionBank = {
                             <div class="form-group" style="flex:1;">
                                 <label>{{ t('knowledgeCode') }}</label>
                                 <select class="form-input" v-model="editForm.knowledge_code">
-                                    <option v-for="t in topics" :key="t.code" :value="t.code">{{ t.code }} - {{ t.name }}</option>
+                                    <optgroup label="初中 S1–S3">
+                                        <option v-for="t in topics.filter(x => (x.stage === 'junior') === true)" :key="t.code" :value="t.code">{{ t.code }} - {{ t.name }}</option>
+                                    </optgroup>
+                                    <optgroup label="高中 S4–S6">
+                                        <option v-for="t in topics.filter(x => (x.stage === 'junior') === false)" :key="t.code" :value="t.code">{{ t.code }} - {{ t.name }}</option>
+                                    </optgroup>
                                 </select>
                             </div>
                             <div class="form-group" style="flex:0 0 120px;">

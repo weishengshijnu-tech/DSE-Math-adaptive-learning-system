@@ -1,0 +1,737 @@
+[
+ {
+  "pair_key": "DSE-2015-P2-Q13",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q14",
+  "target": "J-02",
+  "reason": "最大可能n：由5kg與10g的量度誤差範圍求值"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q15",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q16",
+  "target": "J-13",
+  "reason": "求平截頭體體積"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q17",
+  "target": "J-12",
+  "reason": "平行四邊形中三角形面積比（同初中樣例）"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q18",
+  "target": "J-15",
+  "reason": "直角三角形三角比求邊比"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q19",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q20",
+  "target": "J-11",
+  "reason": "圓周角、直徑所對圓周角"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q21",
+  "target": "J-12",
+  "reason": "以半徑為直角邊求三角形面積"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q22",
+  "target": "J-09",
+  "reason": "正多邊形內角與外角"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q23",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q24",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q25",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q26",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q27",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q28",
+  "target": "J-16",
+  "reason": "由棒形圖求簡單概率"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q29",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q30",
+  "target": "J-16",
+  "reason": "平均數、中位數、眾數比較"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q31",
+  "target": "J-04",
+  "reason": "代數分式加減及因式分解分母"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q32",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q33",
+  "target": "J-07",
+  "reason": "二進制數值轉換"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q34",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q35",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q36",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q37",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q38",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q39",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q40",
+  "target": "J-11",
+  "reason": "圓的切線與相似三角形"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q41",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q42",
+  "target": "J-14",
+  "reason": "三角形垂心坐標"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q43",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q44",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2015-P2-Q45",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q01",
+  "target": "J-07",
+  "reason": "整數指數律運算"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q02",
+  "target": "J-04",
+  "reason": "轉換公式主項"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q03",
+  "target": "J-03",
+  "reason": "平方差因式分解"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q04",
+  "target": "J-01",
+  "reason": "有效數字與小數位近似"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q05",
+  "target": "J-06",
+  "reason": "聯立一次方程"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q06",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q07",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q08",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q09",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q10",
+  "target": "J-08",
+  "reason": "增減百分率"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q11",
+  "target": "J-05",
+  "reason": "比的運算"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q12",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q13",
+  "target": "J-06",
+  "reason": "混合物成本一元一次方程"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q14",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q15",
+  "target": "J-09",
+  "reason": "圖中角的關係"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q16",
+  "target": "J-10",
+  "reason": "勾股定理"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q17",
+  "target": "J-10",
+  "reason": "平行四邊形與等腰三角形角度"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q18",
+  "target": "J-13",
+  "reason": "直棱柱體積"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q19",
+  "target": "J-12",
+  "reason": "扇形面積、弧長與周界"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q20",
+  "target": "J-12",
+  "reason": "正方形圖形中面積比"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q21",
+  "target": "J-15",
+  "reason": "直角三角形三角比"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q22",
+  "target": "J-11",
+  "reason": "圓與菱形角度，圓心角"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q23",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q24",
+  "target": "J-09",
+  "reason": "正多邊形內角和與外角"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q25",
+  "target": "J-14",
+  "reason": "垂直直線的斜率及交點"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q26",
+  "target": "J-14",
+  "reason": "兩點距離及直線上的點"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q27",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q28",
+  "target": "J-16",
+  "reason": "簡單概率列舉"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q29",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q30",
+  "target": "J-16",
+  "reason": "平均數、眾數、中位數"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q31",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q32",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q33",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q34",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q35",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q36",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q37",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q38",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q39",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q40",
+  "target": "J-11",
+  "reason": "圓切線與圓周角"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q41",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q42",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q43",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q44",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2016-P2-Q45",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q01",
+  "target": "J-03",
+  "reason": "分組因式分解"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q02",
+  "target": "J-07",
+  "reason": "整數指數律"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q03",
+  "target": "J-04",
+  "reason": "代數分式方程求主項"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q04",
+  "target": "J-01",
+  "reason": "有效數字與小數位近似"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q05",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q06",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q07",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q08",
+  "target": "J-03",
+  "reason": "恆等式比較係數"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q09",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q10",
+  "target": "J-08",
+  "reason": "複利息"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q11",
+  "target": "J-05",
+  "reason": "地圖比例尺"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q12",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q13",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q14",
+  "target": "J-10",
+  "reason": "勾股定理求周界"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q15",
+  "target": "J-13",
+  "reason": "圓錐及圓柱體積"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q16",
+  "target": "J-12",
+  "reason": "平行四邊形中面積比"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q17",
+  "target": "J-10",
+  "reason": "等邊三角形性質"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q18",
+  "target": "J-10",
+  "reason": "等腰三角形與平行線"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q19",
+  "target": "J-10",
+  "reason": "勾股定理求距離"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q20",
+  "target": "J-10",
+  "reason": "平行四邊形與全等三角形"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q21",
+  "target": "J-11",
+  "reason": "圓內接四邊形、圓周角"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q22",
+  "target": "J-15",
+  "reason": "直角三角形三角比求角"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q23",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q24",
+  "target": "J-14",
+  "reason": "垂直直線方程"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q25",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q26",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q27",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q28",
+  "target": "J-16",
+  "reason": "由棒形圖求概率"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q29",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q30",
+  "target": "J-16",
+  "reason": "眾數、中位數、全距、平均數"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q31",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q32",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q33",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q34",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q35",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q36",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q37",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q38",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q39",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q40",
+  "target": "J-11",
+  "reason": "圓切線與圓周角"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q41",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q42",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q43",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q44",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2017-P2-Q45",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q01",
+  "target": "J-07",
+  "reason": "整數指數律"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q02",
+  "target": "J-04",
+  "reason": "代數方程轉換主項"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q03",
+  "target": "J-03",
+  "reason": "分組因式分解"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q04",
+  "target": "J-04",
+  "reason": "代數分式減法"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q05",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q06",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q07",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q08",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q09",
+  "target": "J-08",
+  "reason": "複利息"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q10",
+  "target": "J-05",
+  "reason": "比與連比"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q11",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q12",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q13",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q14",
+  "target": "J-02",
+  "reason": "量度值求真確面積範圍"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q15",
+  "target": "J-13",
+  "reason": "直三角柱體積"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q16",
+  "target": "J-12",
+  "reason": "平行四邊形中面積比"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q17",
+  "target": "J-12",
+  "reason": "扇形面積"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q18",
+  "target": "J-10",
+  "reason": "菱形與等腰三角形角度"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q19",
+  "target": "J-11",
+  "reason": "正五邊形性質及全等三角形（同初中樣例）"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q20",
+  "target": "J-11",
+  "reason": "相似三角形求線段長"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q21",
+  "target": "J-15",
+  "reason": "直角三角形三角比關係"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q22",
+  "target": "J-11",
+  "reason": "圓周角與圓內接四邊形"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q23",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ },
+ {
+  "pair_key": "DSE-2018-P2-Q24",
+  "target": "keep",
+  "reason": "屬高中內容或超出初中範圍，保持"
+ }
+]

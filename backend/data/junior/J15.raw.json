@@ -1,0 +1,1714 @@
+{
+ "topic": "J-15",
+ "title": "課題 15\t三角學",
+ "source_files": [
+  "Junior_DSE_15c-2025.docx",
+  "Junior_DSE_Sol_15c-2025.docx"
+ ],
+ "key_points": [
+  "鋭角 θ 的三角比",
+  "[[IMG:j15q_01.png]]對於一個鋭角為 θ 的直角三角形， \\(\\sin \\theta =\\frac{\\text{對邊}}{\\text{斜邊}}\\) \\(\\cos \\theta =\\frac{\\text{鄰邊}}{\\text{斜邊}}\\) \\(\\tan \\theta =\\frac{\\text{對邊}}{\\text{鄰邊}}\\)",
+  "三角恆等式",
+  "(i)\t\\(\\frac{\\sin \\theta }{\\cos \\theta }=\\tan \\theta\\)\t\t\t\t\t\t(ii)\t\\(\\sin ^{2}\\theta +\\cos ^{2}\\theta =1\\) (iii)\t\\(\\sin \\theta =\\mathrm{cos(}90^{\\circ}-\\theta )\\)\t\t(iv)\t\\(\\cos \\theta =\\mathrm{sin(}90^{\\circ}-\\theta )\\)\t\t(v)\t\\(\\tan \\theta =\\frac{1}{\\mathrm{tan(}90^{\\circ}-\\theta )}\\)",
+  "方位角",
+  "(a)\t真方位角 以真方位角表示方位時，我們須由正北方開始按順時針方向量度。真方位角是以 x° 表示， 其中 0 ≤ x < 360 及 x 的整數部分必須是三位數。 (b)\t羅盤方位角 以羅盤方位角表示方位時，我們須由正北方或正南方開始量度。羅盤方位角是以 Nx°E (北偏東 x°)、\tNx°W (北偏西 x°)、Sx°E (南偏東 x°) 或 Sx°W (南偏西 x°) 的形式表示，其中 0 < x < 90。\n[[IMG:j15q_02.jpeg]]例如：\t(a)\t(i)\t由 Q 測得 P 的真方位角為 230°。 (ii)\t由 P 測得 Q 的真方位角為 050°。 (b)\t(i)\t由 Q 測得 P 的羅盤方位角為 S50°W。 (ii)\t由 P 測得 Q 的羅盤方位角為 N50°E。"
+ ],
+ "questions": [
+  {
+   "num": 1,
+   "section": "mcq",
+   "lines": [
+    "[[IMG:j15q_03.png]]1.\t在圖中，D 是 BC 上的一點，使 AD 垂直於 BC。若 AB = k，則 AC =",
+    "\tA.\t\\(\\frac{k\\sin \\alpha }{\\sin \\beta }\\)。",
+    "B.\t\\(\\frac{k\\sin \\beta }{\\sin \\alpha }\\)。",
+    "\tC.\t\\(\\frac{\\sin \\beta }{k\\sin \\alpha }\\)。",
+    "D.\t\\(\\frac{\\sin \\alpha }{k\\sin \\beta }\\)。"
+   ],
+   "tables": [],
+   "images": [
+    "j15q_03.png"
+   ],
+   "notes_inside": [
+    "~香港中學文憑 2012 卷二 第18題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2012 卷二 第18題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2012 卷二 第18題",
+   "is_new": false,
+   "exam_year": 2012,
+   "paper": "二",
+   "figure": "j15q_03.png"
+  },
+  {
+   "num": 2,
+   "section": "mcq",
+   "lines": [
+    "[[IMG:j15q_04.png]]2.\t在圖中，D 是 AC 上的一點，使 BD 垂直於 AC。若 AB = k，則 CD =",
+    "\tA.\t\\(\\frac{k\\cos \\alpha }{\\tan \\beta }\\)。",
+    "B.\t\\(\\frac{k\\tan \\beta }{\\cos \\alpha }\\)。",
+    "\tC.\t\\(k\\cos \\alpha \\tan \\beta\\)。",
+    "D.\t\\(k\\tan \\alpha \\cos \\beta\\)。"
+   ],
+   "tables": [],
+   "images": [
+    "j15q_04.png"
+   ],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷二 第24題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null,
+   "figure": "j15q_04.png"
+  },
+  {
+   "num": 3,
+   "section": "mcq",
+   "lines": [
+    "[[IMG:j15q_05.png]]3.\t在圖中，\\(\\frac{AB}{CD}=\\)",
+    "\tA.\t\\(\\sin \\alpha \\sin \\beta\\)。",
+    "B.\t\\(\\frac{\\sin \\alpha }{\\sin \\beta }\\)。",
+    "\tC.\t\\(\\frac{\\sin \\beta }{\\sin \\alpha }\\)。",
+    "D.\t\\(\\frac{1}{\\sin \\alpha \\sin \\beta }\\)。"
+   ],
+   "tables": [],
+   "images": [
+    "j15q_05.png"
+   ],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷二 第24題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷二 第24題"
+   ],
+   "source": "香港中學文憑 2021 卷二 第24題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二",
+   "figure": "j15q_05.png"
+  },
+  {
+   "num": 4,
+   "section": "mcq",
+   "lines": [
+    "[[IMG:j15q_06.png]]4.\t在圖中，\\(\\frac{CD}{AD}=\\)",
+    "\tA.\t\\(\\tan \\alpha \\cos \\beta\\)。",
+    "B.\t\\(\\cos \\alpha \\tan \\beta\\)。",
+    "\tC.\t\\(\\frac{\\tan \\alpha }{\\cos \\beta }\\)。",
+    "D.\t\\(\\frac{\\cos \\beta }{\\tan \\alpha }\\)。"
+   ],
+   "tables": [],
+   "images": [
+    "j15q_06.png"
+   ],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷二 第24題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷二 第24題"
+   ],
+   "source": "香港中學文憑 2021 卷二 第24題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二",
+   "figure": "j15q_06.png"
+  },
+  {
+   "num": 5,
+   "section": "mcq",
+   "lines": [
+    "[[IMG:j15q_07.png]]5.\t在圖中，\\(\\frac{AD}{CD}=\\)",
+    "\tA.\t\\(\\tan \\alpha \\sin \\beta\\)。",
+    "B.\t\\(\\sin \\alpha \\tan \\beta\\)。",
+    "\tC.\t\\(\\frac{\\tan \\alpha }{\\sin \\beta }\\)。",
+    "D.\t\\(\\frac{\\sin \\beta }{\\tan \\alpha }\\)。",
+    "[[IMG:j15q_08.png]]"
+   ],
+   "tables": [],
+   "images": [
+    "j15q_07.png",
+    "j15q_08.png"
+   ],
+   "notes_inside": [
+    "~香港中學文憑 2021 卷二 第24題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷二 第24題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2021 卷二 第24題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二",
+   "figure": "j15q_07.png"
+  },
+  {
+   "num": 6,
+   "section": "mcq",
+   "lines": [
+    "6.\t在圖中，\\(\\frac{BC}{AD}=\\)",
+    "\tA.\t\\(\\sin \\alpha \\cos \\beta\\)。",
+    "B.\t\\(\\cos \\alpha \\sin \\beta\\)。",
+    "\tC.\t\\(\\frac{\\sin \\alpha }{\\cos \\beta }\\)。",
+    "D.\t\\(\\frac{\\cos \\beta }{\\sin \\alpha }\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷二 第23題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 7,
+   "section": "mcq",
+   "lines": [
+    "7.\t在圖中，PSR 是一條直線。\\(\\frac{QS}{PR}=\\)",
+    "\tA.\t\\(\\frac{\\sin b}{\\cos a}\\)。",
+    "B.\t\\(\\frac{\\cos a}{\\sin b}\\)。",
+    "\tC.\t\\(\\frac{\\sin a}{\\tan b}\\)。",
+    "D.\t\\(\\frac{\\tan b}{\\sin a}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "P",
+    "Q",
+    "R",
+    "S",
+    "a",
+    "b"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷二 第23題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷二 第23題"
+   ],
+   "source": "香港中學文憑 2024 卷二 第23題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "二",
+   "figure": "j15_q07.png"
+  },
+  {
+   "num": 8,
+   "section": "mcq",
+   "lines": [
+    "8.\t在圖中，WXY 是一條直線。\\(\\frac{XZ}{WZ}=\\)",
+    "\tA.\t\\(\\frac{\\cos \\beta }{\\sin \\alpha }\\)。",
+    "B.\t\\(\\frac{\\cos \\alpha }{\\sin \\beta }\\)。",
+    "\tC.\t\\(\\frac{\\sin \\alpha }{\\cos \\beta }\\)。",
+    "D.\t\\(\\frac{\\sin \\beta }{\\cos \\alpha }\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "W",
+    "Z",
+    "Y",
+    "α",
+    "X",
+    "β"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷二 第23題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2016 卷二 第21題"
+   ],
+   "source": "香港中學文憑 2024 卷二 第23題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "二",
+   "figure": "j15_q08.png"
+  },
+  {
+   "num": 9,
+   "section": "mcq",
+   "lines": [
+    "[[IMG:j15q_09.png]]9.\t在圖中，AD =",
+    "\tA.\t\\(AB\\sin \\alpha +BC\\sin \\beta\\)。",
+    "B.\t\\(AB\\sin \\alpha +BC\\cos \\beta\\)。",
+    "\tC.\t\\(AB\\cos \\alpha +BC\\sin \\beta\\)。",
+    "D.\t\\(AB\\cos \\alpha +BC\\cos \\beta\\)。",
+    "[[IMG:j15q_10.png]]"
+   ],
+   "tables": [],
+   "images": [
+    "j15q_09.png",
+    "j15q_10.png"
+   ],
+   "notes_inside": [
+    "~香港中學文憑 2016 卷二 第21題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2016 卷二 第21題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2016 卷二 第21題",
+   "is_new": false,
+   "exam_year": 2016,
+   "paper": "二",
+   "figure": "j15q_09.png"
+  },
+  {
+   "num": 10,
+   "section": "mcq",
+   "lines": [
+    "10.\t在圖中，AD =",
+    "\tA.\t\\(BC\\sin \\alpha +CD\\sin \\beta\\)。",
+    "B.\t\\(BC\\sin \\alpha +CD\\cos \\beta\\)。",
+    "\tC.\t\\(BC\\cos \\alpha +CD\\sin \\beta\\)。",
+    "D.\t\\(BC\\cos \\alpha +CD\\cos \\beta\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷二 第18題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 11,
+   "section": "mcq",
+   "lines": [
+    "[[IMG:j15q_11.png]]11.\t在圖中，∠ADC = ∠BAD = ∠CBD = 90°。若 BC = k，則 AD =",
+    "\tA.\t\\(k\\sin \\theta\\)。",
+    "B.\t\\(k\\cos \\theta\\)。",
+    "\tC.\t\\(k\\sin \\theta \\cos \\theta\\)。",
+    "D.\t\\(\\frac{k\\cos \\theta }{\\tan \\theta }\\)。"
+   ],
+   "tables": [],
+   "images": [
+    "j15q_11.png"
+   ],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷二 第18題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷二 第18題"
+   ],
+   "source": "香港中學文憑 2014 卷二 第18題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "二",
+   "figure": "j15q_11.png"
+  },
+  {
+   "num": 12,
+   "section": "mcq",
+   "lines": [
+    "[[IMG:j15q_12.png]]12.\t在圖中，∠ADC = ∠BAC = ∠BCD = 90°。若 AB = k，則 AD =",
+    "\tA.\t\\(k\\sin \\theta\\)。",
+    "B.\t\\(k\\cos \\theta\\)。",
+    "\tC.\t\\(k\\sin \\theta \\tan \\theta\\)。",
+    "D.\t\\(\\frac{k\\cos \\theta }{\\tan \\theta }\\)。"
+   ],
+   "tables": [],
+   "images": [
+    "j15q_12.png"
+   ],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷二 第18題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷二 第22題"
+   ],
+   "source": "香港中學文憑 2014 卷二 第18題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "二",
+   "figure": "j15q_12.png"
+  },
+  {
+   "num": 13,
+   "section": "mcq",
+   "lines": [
+    "[[IMG:j15q_13.png]]13.\t在圖中，ABCD 是一個長方形。E 是 BC 上的一點。求 \\(\\frac{AC}{AE}\\)。",
+    "\tA.\t\\(\\sin \\alpha \\sin \\beta\\)",
+    "B.\t\\(\\cos \\alpha \\cos \\beta\\)",
+    "\tC.\t\\(\\frac{\\sin \\beta }{\\sin \\alpha }\\)",
+    "D.\t\\(\\frac{\\cos \\beta }{\\cos \\alpha }\\)"
+   ],
+   "tables": [],
+   "images": [
+    "j15q_13.png"
+   ],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷二 第22題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷二 第22題"
+   ],
+   "source": "香港中學文憑 2019 卷二 第22題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "二",
+   "figure": "j15q_13.png"
+  },
+  {
+   "num": 14,
+   "section": "mcq",
+   "lines": [
+    "[[IMG:j15q_14.png]]14.\t在圖中，ABCD 是一個長方形。E 是 AB 上的一點。求 \\(\\frac{AC}{CE}\\)。",
+    "\tA.\t\\(\\sin \\alpha \\cos \\beta\\)",
+    "B.\t\\(\\cos \\alpha \\sin \\beta\\)",
+    "\tC.\t\\(\\frac{\\cos \\beta }{\\sin \\alpha }\\)",
+    "D.\t\\(\\frac{\\sin \\beta }{\\cos \\alpha }\\)"
+   ],
+   "tables": [],
+   "images": [
+    "j15q_14.png"
+   ],
+   "notes_inside": [
+    "~香港中學文憑 2023 卷二 第23題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷二 第22題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2019 卷二 第22題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "二",
+   "figure": "j15q_14.png"
+  },
+  {
+   "num": 15,
+   "section": "mcq",
+   "lines": [
+    "15.\t在圖中，PQRS 是一個梯形，其中 PS // QR。設 T 為 QR 的中點。已知",
+    "\t∠PST = ∠QPT = 90°。求 \\(\\frac{ST}{RT}\\)。",
+    "\tA.\t1",
+    "B.\t\\(\\frac{1}{2}\\)",
+    "\tC.\t\\(\\sin \\theta \\cos \\theta\\)",
+    "D.\t\\(\\tan \\theta\\)"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "θ"
+   ],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷二 第23題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null,
+   "figure": "j15_q15.png"
+  },
+  {
+   "num": 16,
+   "section": "mcq",
+   "lines": [
+    "16.\t在圖中，VWXY 是一個梯形，其中 VY // WX。設 Z 為 WX 上的一點，使 VW = XZ。已知 ∠XYZ = ∠YVZ = 90°。求 \\(\\frac{VW}{VZ}\\)。",
+    "\tA.\t1",
+    "B.\t2",
+    "\tC.\t\\(\\frac{1}{\\cos a}\\)",
+    "D.\t\\(\\frac{1}{\\sin a\\cos a}\\)"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "V",
+    "W",
+    "Y",
+    "a",
+    "Z",
+    "X"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷二 第23題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2025 卷二 第23題",
+    "新題目"
+   ],
+   "source": "香港中學文憑 2023 卷二 第23題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "二",
+   "figure": "j15_q16.png"
+  },
+  {
+   "num": 17,
+   "section": "mcq",
+   "lines": [
+    "17.\t圖中所示為四邊形 WXYZ。若 ∠WXY + ∠WZY = ∠WYZ = ∠XWY = 90°，則下列何者必為正確？",
+    "A.\t\\(\\tan \\angle WYX=\\frac{WX}{WZ}\\)",
+    "\tB.\t\\(\\tan \\angle WYX=\\frac{WX}{YZ}\\)",
+    "C.\t\\(\\tan \\angle WZY=\\frac{XY}{WZ}\\)",
+    "\tD.\t\\(\\tan \\angle WZY=\\frac{XY}{YZ}\\)"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "Y",
+    "W",
+    "X",
+    "Z"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2025 卷二 第23題",
+    "新題目"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2025 卷二 第23題",
+    "新題目"
+   ],
+   "source": "香港中學文憑 2025 卷二 第23題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "二",
+   "figure": "j15_q17.png"
+  },
+  {
+   "num": 18,
+   "section": "mcq",
+   "lines": [
+    "18.\t圖中所示為四邊形 PQRS。若 △PQS ∼ △SRQ 及 ∠PSQ = 90°，則下列何者必為正確？",
+    "A.\t\\(\\tan \\angle QPS=\\frac{RS}{PS}\\)",
+    "\tB.\t\\(\\tan \\angle QPS=\\frac{RS}{PQ}\\)",
+    "C.\t\\(\\tan \\angle QSR=\\frac{QR}{PQ}\\)",
+    "\tD.\t\\(\\tan \\angle QSR=\\frac{QR}{PS}\\)"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2025 卷二 第23題",
+    "新題目"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷二 第23題"
+   ],
+   "source": "香港中學文憑 2025 卷二 第23題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "二",
+   "figure": "j15_q18.png"
+  },
+  {
+   "num": 19,
+   "section": "mcq",
+   "lines": [
+    "19.\t已知 ABCD 是一個菱形。設 E 為 AC 與 BD 的交點。若 ∠CBE = θ，則 \\(\\frac{AB}{DE}=\\)",
+    "\tA.\t\\(\\sin \\theta\\)。",
+    "\tB.\t\\(\\cos \\theta\\)。",
+    "\tC.\t\\(\\frac{1}{\\sin \\theta }\\)。",
+    "\tD.\t\\(\\frac{1}{\\cos \\theta }\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷二 第23題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷二 第23題"
+   ],
+   "source": "香港中學文憑 2022 卷二 第23題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二"
+  },
+  {
+   "num": 20,
+   "section": "mcq",
+   "lines": [
+    "20.\t已知 EFGH 是一個菱形。設 P 為 EG 與 FH 的交點。若 ∠HEP = φ，則 \\(\\frac{GH}{FP}=\\)",
+    "\tA.\t\\(\\sin \\phi\\)。",
+    "\tB.\t\\(\\cos \\phi\\)。",
+    "\tC.\t\\(\\frac{1}{\\sin \\phi }\\)。",
+    "\tD.\t\\(\\frac{1}{\\cos \\phi }\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷二 第23題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013 卷二 第23題"
+   ],
+   "source": "香港中學文憑 2022 卷二 第23題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二"
+  },
+  {
+   "num": 21,
+   "section": "mcq",
+   "lines": [
+    "21.\t若 0° < x < 90°，下列何者必為正確？",
+    "\tI.\t\\(\\frac{\\mathrm{tan(}90^{\\circ}-x)}{\\tan x}=1\\)",
+    "\tII.\t\\(\\mathrm{sin(}90^{\\circ}-x)+\\sin x>0\\)",
+    "\tIII.\t\\(\\mathrm{cos(}90^{\\circ}-x)+\\cos x<0\\)",
+    "\tA.\t只有 I",
+    "B.\t只有 II",
+    "\tC.\t只有 I 及 II",
+    "D.\t只有 II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2013 卷二 第23題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013 卷二 第23題"
+   ],
+   "source": "香港中學文憑 2013 卷二 第23題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "二"
+  },
+  {
+   "num": 22,
+   "section": "mcq",
+   "lines": [
+    "22.\t若 0° < x < 90°，下列何者必為正確？",
+    "\tI.\t\\(\\tan x+\\frac{1}{\\mathrm{tan(}90^{\\circ}-x)}>0\\)",
+    "\tII.\t\\(\\sin x-\\mathrm{sin(}90^{\\circ}-x)<0\\)",
+    "\tIII.\t\\(\\cos x+\\mathrm{cos(}90^{\\circ}-x)>0\\)",
+    "\tA.\t只有 I 及 II",
+    "B.\t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "D.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2013 卷二 第23題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷二 第21題"
+   ],
+   "source": "香港中學文憑 2013 卷二 第23題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "二"
+  },
+  {
+   "num": 23,
+   "section": "mcq",
+   "lines": [
+    "[[IMG:j15q_15.png]]23.\t在圖中，ABCD 是一個梯形，其中 ∠ABC = ∠BCD = 90°。E 和 F 都是 BC 上的點，\t使 E 和 F 把 BC 分成三等份。下列何者正確？",
+    "\tI.\t\\(AF\\sin \\alpha =DE\\sin \\beta\\)",
+    "\tII.\t\\(AF\\cos \\alpha =DE\\cos \\beta\\)",
+    "\tIII.\t\\(AB\\tan \\alpha =CD\\tan \\beta\\)",
+    "\tA.\t只有 I",
+    "B.\t只有 II",
+    "\tC.\t只有 I 及 III",
+    "D.\t只有 II 及 III"
+   ],
+   "tables": [],
+   "images": [
+    "j15q_15.png"
+   ],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷二 第21題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷二 第21題"
+   ],
+   "source": "香港中學文憑 2018 卷二 第21題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "二",
+   "figure": "j15q_15.png"
+  },
+  {
+   "num": 24,
+   "section": "mcq",
+   "lines": [
+    "[[IMG:j15q_16.png]]24.\t在圖中，ABCD 是一個梯形，其中 ∠ABC = ∠BCD = 90°。E 和 F 都是 BC 上的點，\t使 E 和 F 把 BC 分成三等份。下列何者正確？",
+    "\tI.\t\\(AF\\sin \\alpha =DE\\cos \\beta\\)",
+    "\tII.\t\\(CD\\cos \\alpha =AB\\sin \\beta\\)",
+    "\tIII.\t\\(AB\\tan \\alpha \\tan \\beta =CD\\)",
+    "\tA.\t只有 I 及 II",
+    "B.\t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "D.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [
+    "j15q_16.png"
+   ],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷二 第21題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2017 卷二 第22題"
+   ],
+   "source": "香港中學文憑 2018 卷二 第21題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "二",
+   "figure": "j15q_16.png"
+  },
+  {
+   "num": 25,
+   "section": "mcq",
+   "lines": [
+    "[[IMG:j15q_17.png]]25.\t在圖中，ABCD 是一個長方形。若 E 是 BC 上的一點，使 ∠BAE = 64°，求 ∠CED，\t準確至最接近的度。",
+    "\tA.\t32°",
+    "B.\t37°",
+    "\tC.\t53°",
+    "D.\t58°"
+   ],
+   "tables": [],
+   "images": [
+    "j15q_17.png"
+   ],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2017 卷二 第22題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2017 卷二 第22題"
+   ],
+   "source": "香港中學文憑 2017 卷二 第22題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "二",
+   "figure": "j15q_17.png"
+  },
+  {
+   "num": 26,
+   "section": "mcq",
+   "lines": [
+    "26.\t在圖中，ABCD 是一個長方形。若 E 是 AB 上的一點，使 ∠BCE = 42°，求 ∠AED，",
+    "[[IMG:j15q_18.png]]\t準確至最接近的度。",
+    "\tA.\t42°",
+    "B.\t44°",
+    "\tC.\t46°",
+    "D.\t48°"
+   ],
+   "tables": [],
+   "images": [
+    "j15q_18.png"
+   ],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2017 卷二 第22題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013 卷二 第22題"
+   ],
+   "source": "香港中學文憑 2017 卷二 第22題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "二",
+   "figure": "j15q_18.png"
+  },
+  {
+   "num": 27,
+   "section": "mcq",
+   "lines": [
+    "27.\t在 △ABC 中，AB : BC : AC = 20 : 21 : 29。求 sin ∠A : sin ∠C。",
+    "\tA.\t20 : 21",
+    "B.\t21 : 20",
+    "\tC.\t20 : 29",
+    "D.\t29 : 21"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2013 卷二 第22題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013 卷二 第22題"
+   ],
+   "source": "香港中學文憑 2013 卷二 第22題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "二"
+  },
+  {
+   "num": 28,
+   "section": "mcq",
+   "lines": [
+    "28.\t在 △PQR 中，PQ : QR : PR = 12 : 37 : 35。求 cos ∠Q : cos ∠R。",
+    "\tA.\t12 : 35",
+    "B.\t35 : 12",
+    "\tC.\t37 : 12",
+    "D.\t35 : 37"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2013 卷二 第22題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2025 卷二 第20題",
+    "新題目"
+   ],
+   "source": "香港中學文憑 2013 卷二 第22題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "二"
+  },
+  {
+   "num": 29,
+   "section": "mcq",
+   "lines": [
+    "29.\t已知 ABCD 是一個梯形，其中 AB // DC。若 AD = 34 cm、CD = 48 cm、∠ADC = 120° 及 ∠BCD = 150°，則 AB =",
+    "\tA.\t68 cm。",
+    "B.\t96 cm。",
+    "\tC.\t100 cm。",
+    "D.\t116 cm。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2025 卷二 第20題",
+    "新題目"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2025 卷二 第20題",
+    "新題目"
+   ],
+   "source": "香港中學文憑 2025 卷二 第20題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "二"
+  },
+  {
+   "num": 30,
+   "section": "mcq",
+   "lines": [
+    "30.\t已知 WXYZ 是一個梯形，其中 WX // ZY。若 WZ = 27 cm、YZ = 33 cm、∠XWZ = 60° 及 ∠WXY = 30°，則 WX =",
+    "\tA.\t66 cm。",
+    "B.\t70 cm。",
+    "\tC.\t87 cm。",
+    "D.\t96 cm。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2025 卷二 第20題",
+    "新題目"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013 卷二 第20題"
+   ],
+   "source": "香港中學文憑 2025 卷二 第20題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "二"
+  },
+  {
+   "num": 31,
+   "section": "mcq",
+   "lines": [
+    "[[IMG:j15q_19.png]]31.\t在圖中，由 O 測得 A 的方位為 S32°E，且由 O 測得 B 的方位為 N46°E。若 A 及 B 與 O 等距，則由 B 測得 A 的方位是",
+    "\tA.\tN7°E。",
+    "B.\tN13°E。",
+    "\tC.\tS7°W。",
+    "D.\tS13°W。"
+   ],
+   "tables": [],
+   "images": [
+    "j15q_19.png"
+   ],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2013 卷二 第20題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013 卷二 第20題"
+   ],
+   "source": "香港中學文憑 2013 卷二 第20題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "二",
+   "figure": "j15q_19.png"
+  },
+  {
+   "num": 32,
+   "section": "mcq",
+   "lines": [
+    "[[IMG:j15q_20.png]]32.\t在圖中，由 O 測得 A 的方位為 S12°E，且由 O 測得 B 的方位為S76°W。若 A 及 B 與 O 等距，則由 B 測得 A 的方位是",
+    "\tA.\tN58°W。",
+    "B.\tN66°W。",
+    "\tC.\tS58°E。",
+    "D.\tS66°E。"
+   ],
+   "tables": [],
+   "images": [
+    "j15q_20.png"
+   ],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2013 卷二 第20題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷二 第23題"
+   ],
+   "source": "香港中學文憑 2013 卷二 第20題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "二",
+   "figure": "j15q_20.png"
+  },
+  {
+   "num": 33,
+   "section": "mcq",
+   "lines": [
+    "33.\t某車位於燈塔的正西方 20 km 處。若該車沿 S37°E 行駛，求該車與燈塔之間的最短\t距離，準確至最接近的整數。",
+    "\tA.\t10 km",
+    "B.\t12 km",
+    "\tC.\t14 km",
+    "D.\t16 km"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷二 第23題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷二 第23題"
+   ],
+   "source": "香港中學文憑 2020 卷二 第23題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "二"
+  },
+  {
+   "num": 34,
+   "section": "mcq",
+   "lines": [
+    "34.\t志明位於博物館的正東方 400 m 處。若志明沿 S20°W 行走，求志明與博物館之間的\t最短距離，準確至最接近的整數。",
+    "\tA.\t137 m",
+    "B.\t255 m",
+    "\tC.\t376 m",
+    "D.\t389 m"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷二 第23題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷二 第17題"
+   ],
+   "source": "香港中學文憑 2020 卷二 第23題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "二"
+  },
+  {
+   "num": 35,
+   "section": "mcq",
+   "lines": [
+    "[[IMG:j15q_21.png]]35.\t在圖中，O 為扇形 OAB 的圓心。AB 與 OC 互相垂直且相交於點 D。F 是 AB 上的\t一點，使 EF 垂直於 AB。若AF = 11 cm、BF = 37 cm 及 OD = 10 cm，則扇形 OCE \t的面積是",
+    "\tA.\t\\(\\frac{169}{3}\\pi\\) cm2。",
+    "B.\t\\(60\\pi\\) cm2。",
+    "\tC.\t\\(\\frac{196}{3}\\pi\\) cm2。",
+    "D.\t\\(70\\pi\\) cm2。"
+   ],
+   "tables": [],
+   "images": [
+    "j15q_21.png"
+   ],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷二 第17題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷二 第17題"
+   ],
+   "source": "香港中學文憑 2018 卷二 第17題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "二",
+   "figure": "j15q_21.png"
+  },
+  {
+   "num": 36,
+   "section": "mcq",
+   "lines": [
+    "[[IMG:j15q_22.png]]36.\t圖中，O 為扇形 OAB 的圓心。AB 與 OE 互相垂直且相交於點 F。D 是 AB 上的一\t點，使 CD 垂直於 AB。若 AD = 26 cm、BD = 94 cm 及 OF = 32 cm，則扇形 OCE \t的面積是",
+    "\tA.\t\\(\\frac{1156}{3}\\pi\\) cm2。",
+    "B.\t\\(400\\pi\\) cm2。",
+    "\tC.\t\\(\\frac{1250}{3}\\pi\\) cm2。",
+    "D.\t\\(420\\pi\\) cm2。"
+   ],
+   "tables": [],
+   "images": [
+    "j15q_22.png"
+   ],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷二 第17題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷二 第16題"
+   ],
+   "source": "香港中學文憑 2018 卷二 第17題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "二",
+   "figure": "j15q_22.png"
+  },
+  {
+   "num": 37,
+   "section": "mcq",
+   "lines": [
+    "37.\t在圖中，QS 為圓 PQRS 的一直徑而 PR 和 TU 均為圓 PTRU 的直徑。已知 Q 和 U 均在 TS 上。設 V 為 PR 與 TS 的交點。若 QV = 16 cm 及 VS = 60 cm，求陰影區域的面積準確至最接近的 cm2。",
+    "\tA.\t1090 cm2",
+    "B.\t1652 cm2",
+    "\tC.\t2203 cm2",
+    "D.\t2885 cm2"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "P",
+    "Q",
+    "S",
+    "T",
+    "U",
+    "V",
+    "R"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷二 第16題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷二 第16題"
+   ],
+   "source": "香港中學文憑 2023 卷二 第16題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "二",
+   "figure": "j15_q37.png"
+  },
+  {
+   "num": 38,
+   "section": "mcq",
+   "lines": [
+    "38.\t在圖中，FH 為圓 EFGH 的一直徑而 EG 和 KJ 均為圓 EKGJ 的直徑。已知 H 和 K 均在 FJ 上。設 L 為 EG 與 KJ 的交點。若 FL = 58 cm 及 HL = 22 cm，求陰影區域的面積準確至最接近的 cm2。",
+    "\tA.\t238 cm2",
+    "B.\t594 cm2",
+    "\tC.\t881 cm2",
+    "D.\t1146 cm2"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "E",
+    "G",
+    "L",
+    "F",
+    "J",
+    "H",
+    "K"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷二 第16題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2023 卷二 第16題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "二",
+   "figure": "j15_q38.png"
+  }
+ ],
+ "solutions": [
+  {
+   "num": 1,
+   "section": "mcq",
+   "lines": [
+    "1.\t A",
+    "\t\t\t\t在 △ABD 中，",
+    "\\(\\begin{array}{l}\\sin \\angle ABD=\\frac{AD}{AB}\\\\ \\sin \\alpha =\\frac{AD}{k}\\\\ AD=k\\sin \\alpha \\end{array}\\)",
+    "\t\t\t\t在 △ACD 中，",
+    "\\(\\begin{array}{l}\\sin \\angle ACD=\\frac{AD}{AC}\\\\ \\sin \\beta =\\frac{k\\sin \\alpha }{AC}\\\\ AC=\\underline{\\frac{k\\sin \\alpha }{\\sin \\beta }}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 2,
+   "section": "mcq",
+   "lines": [
+    "2.\t C",
+    "\t\t\t\t在 △ABD 中，",
+    "\\(\\begin{array}{l}\\cos \\angle ABD=\\frac{BD}{AB}\\\\ \\cos \\alpha =\\frac{BD}{k}\\\\ BD=k\\cos \\alpha \\end{array}\\)",
+    "\t\t\t\t在 △BCD 中，",
+    "\\(\\begin{array}{l}\\tan \\angle CBD=\\frac{CD}{BD}\\\\ \\tan \\beta =\\frac{CD}{k\\cos \\alpha }\\\\ CD=\\underline{k\\cos \\alpha \\tan \\beta }\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 3,
+   "section": "mcq",
+   "lines": [
+    "3.\t D",
+    "\t\t\t\t在 △ACD 中，",
+    "\\(\\begin{array}{l}\\sin \\angle CAD=\\frac{CD}{AC}\\\\ \\sin \\alpha =\\frac{CD}{AC}\\\\ CD=AC\\sin \\alpha \\end{array}\\)",
+    "\t\t\t\t在 △ABC 中，",
+    "\\(\\begin{array}{l}\\sin \\angle ABC=\\frac{AC}{AB}\\\\ \\sin \\beta =\\frac{AC}{AB}\\\\ AB=\\frac{AC}{\\sin \\beta }\\end{array}\\)",
+    "∴\t\\(\\begin{array}{l}\\frac{AB}{CD}=\\frac{\\frac{AC}{\\sin \\beta }}{AC\\sin \\alpha }\\\\ =\\underline{\\frac{1}{\\sin \\alpha \\sin \\beta }}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 4,
+   "section": "mcq",
+   "lines": [
+    "4.\t C",
+    "\t\t\t\t在 △BCD 中，",
+    "\\(\\begin{array}{l}\\tan \\angle CBD=\\frac{CD}{BD}\\\\ \\tan \\alpha =\\frac{CD}{BD}\\\\ CD=BD\\tan \\alpha \\end{array}\\)",
+    "\t\t\t\t在 △ABD 中，",
+    "\\(\\begin{array}{l}\\cos \\angle ADB=\\frac{AD}{BD}\\\\ \\cos \\beta =\\frac{AD}{BD}\\\\ AD=BD\\cos \\beta \\end{array}\\)",
+    "∴\t\\(\\begin{array}{l}\\frac{CD}{AD}=\\frac{BD\\tan \\alpha }{BD\\cos \\beta }\\\\ =\\underline{\\frac{\\tan \\alpha }{\\cos \\beta }}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 5,
+   "section": "mcq",
+   "lines": [
+    "5.\t C",
+    "\t\t\t\t在 △ABD 中，",
+    "\\(\\begin{array}{l}\\tan \\angle ABD=\\frac{AD}{BD}\\\\ \\tan \\alpha =\\frac{AD}{BD}\\\\ AD=BD\\tan \\alpha \\end{array}\\)",
+    "\t\t\t\t在 △BCD 中，",
+    "\\(\\begin{array}{l}\\sin \\angle CBD=\\frac{CD}{BD}\\\\ \\sin \\beta =\\frac{CD}{BD}\\\\ CD=BD\\sin \\beta \\end{array}\\)",
+    "∴\t\\(\\begin{array}{l}\\frac{AD}{CD}=\\frac{BD\\tan \\alpha }{BD\\sin \\beta }\\\\ =\\underline{\\frac{\\tan \\alpha }{\\sin \\beta }}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 6,
+   "section": "mcq",
+   "lines": [
+    "6.\t B",
+    "\t\t\t\t在 △ABC 中，",
+    "\\(\\begin{array}{l}\\cos \\angle ACB=\\frac{BC}{AC}\\\\ \\cos \\alpha =\\frac{BC}{AC}\\\\ BC=AC\\cos \\alpha \\end{array}\\)",
+    "\t\t\t\t在 △ACD 中，",
+    "\\(\\begin{array}{l}\\sin \\angle ADC=\\frac{AC}{AD}\\\\ \\sin \\beta =\\frac{AC}{AD}\\\\ AD=\\frac{AC}{\\sin \\beta }\\end{array}\\)",
+    "∴\t\\(\\begin{array}{l}\\frac{BC}{AD}=\\frac{AC\\cos \\alpha }{\\frac{AC}{\\sin \\beta }}\\\\ =\\underline{\\cos \\alpha \\sin \\beta }\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 7,
+   "section": "mcq",
+   "lines": [
+    "7.\t D",
+    "\t在 △PQS 中，",
+    "\t\\(\\begin{array}{l}\\sin a=\\frac{PQ}{QS}\\\\ QS=\\frac{PQ}{\\sin a}\\end{array}\\)",
+    "\t在 △PQR 中，",
+    "\t\\(\\begin{array}{l}\\tan b=\\frac{PQ}{PR}\\\\ PR=\\frac{PQ}{\\tan b}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\frac{QS}{PR}=\\frac{\\frac{PQ}{\\sin a}}{\\frac{PQ}{\\tan b}}\\\\ =\\underline{\\frac{\\tan b}{\\sin a}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 8,
+   "section": "mcq",
+   "lines": [
+    "8.\t C",
+    "\t在 △XYZ 中，",
+    "\t\\(\\begin{array}{l}\\cos \\beta =\\frac{YZ}{XZ}\\\\ XZ=\\frac{YZ}{\\cos \\beta }\\end{array}\\)",
+    "\t在 △WYZ 中，",
+    "\t\\(\\begin{array}{l}\\sin \\alpha =\\frac{YZ}{WZ}\\\\ WZ=\\frac{YZ}{\\sin \\alpha }\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\frac{XZ}{WZ}=\\frac{\\frac{YZ}{\\cos \\beta }}{\\frac{YZ}{\\sin \\alpha }}\\\\ =\\underline{\\frac{\\sin \\alpha }{\\cos \\beta }}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 9,
+   "section": "mcq",
+   "lines": [
+    "9.\t C",
+    "\t如圖所示，繪畫 BE⊥AD 及 BF⊥CD。",
+    "\t[[IMG:j15s_01.png]]",
+    "在 △ABE 中，",
+    "\t\t\t\t\\(\\begin{array}{l}\\cos \\alpha =\\frac{AE}{AB}\\\\ AE=AB\\cos \\alpha \\end{array}\\)",
+    "在 △BCF 中，",
+    "\t\t\t\t\\(\\begin{array}{l}\\sin \\beta =\\frac{BF}{BC}\\\\ BF=BC\\sin \\beta \\end{array}\\)",
+    "\t\t\t\t∴\t\\(\\begin{array}{l}AD=AE+DE\\\\ =AE+BF\\\\ =\\underline{AB\\cos \\alpha +BC\\sin \\beta }\\end{array}\\)"
+   ],
+   "images": [
+    "j15s_01.png"
+   ]
+  },
+  {
+   "num": 10,
+   "section": "mcq",
+   "lines": [
+    "10.\t B",
+    "\t如圖所示，繪畫 CE⊥AD 及 CF⊥AB。",
+    "\t[[IMG:j15s_02.png]]",
+    "在 △BCF 中，",
+    "\t\t\t\t\\(\\begin{array}{l}\\sin \\alpha =\\frac{CF}{BC}\\\\ CF=BC\\sin \\alpha \\end{array}\\)",
+    "在 △CDE 中，",
+    "\t\t\t\t\\(\\begin{array}{l}\\cos \\beta =\\frac{DE}{CD}\\\\ DE=CD\\cos \\beta \\end{array}\\)",
+    "\t\t\t\t∴\t\\(\\begin{array}{l}AD=AE+DE\\\\ =CF+DE\\\\ =\\underline{BC\\sin \\alpha +CD\\cos \\beta }\\end{array}\\)"
+   ],
+   "images": [
+    "j15s_02.png"
+   ]
+  },
+  {
+   "num": 11,
+   "section": "mcq",
+   "lines": [
+    "11.\t B",
+    "在 △BCD 中，",
+    "\t\t\t\t\\(\\begin{array}{l}\\tan \\angle BDC=\\frac{BC}{BD}\\\\ \\tan \\theta =\\frac{k}{BD}\\\\ BD=\\frac{k}{\\tan \\theta }\\end{array}\\)",
+    "在 △ABD 中，",
+    "\t\\(\\begin{array}{l}\\angle ABD+\\angle BAD+\\angle ADB=180^{\\circ}\\\\ \\angle ABD+90^{\\circ}+(90^{\\circ}-\\theta )=180^{\\circ}\\\\ \\angle ABD=\\theta \\end{array}\\)\t(△ 內角和)",
+    "\t\t\t\t\\(\\begin{array}{l}\\sin \\angle ABD=\\frac{AD}{BD}\\\\ \\sin \\theta =\\frac{AD}{\\frac{k}{\\tan \\theta }}\\\\ AD=\\sin \\theta \\times \\frac{k}{\\tan \\theta }\\\\ =\\sin \\theta \\times \\frac{k\\cos \\theta }{\\sin \\theta }\\\\ =\\underline{k\\cos \\theta }\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 12,
+   "section": "mcq",
+   "lines": [
+    "12.\t C",
+    "\t在 △ABC 中，",
+    "\t\\(\\begin{array}{l}\\angle ABC+\\angle BAC+\\angle ACB=180^{\\circ}\\\\ \\theta +90^{\\circ}+\\angle ACB=180^{\\circ}\\\\ \\angle ACB=90^{\\circ}-\\theta \\end{array}\\)\t(△ 內角和)",
+    "\t\\(\\begin{array}{l}\\angle ACD=\\angle BCD-\\angle ACB\\\\ =90^{\\circ}-(90^{\\circ}-\\theta )\\\\ =\\theta \\end{array}\\)",
+    "\t\t\t\t\\(\\begin{array}{l}\\tan \\angle ABC=\\frac{AC}{AB}\\\\ \\tan \\theta =\\frac{AC}{k}\\\\ AC=k\\tan \\theta \\end{array}\\)",
+    "在 △ACD 中，",
+    "\t\t\t\t\\(\\begin{array}{l}\\sin \\angle ACD=\\frac{AD}{AC}\\\\ \\sin \\theta =\\frac{AD}{k\\tan \\theta }\\\\ AD=\\underline{k\\sin \\theta \\tan \\theta }\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 13,
+   "section": "mcq",
+   "lines": [
+    "13.\t D",
+    "在 △ACD 中，",
+    "\\(\\begin{array}{l}\\cos \\angle ACD=\\frac{CD}{AC}\\\\ \\cos \\alpha =\\frac{CD}{AC}\\\\ AC=\\frac{CD}{\\cos \\alpha }\\end{array}\\)",
+    "在 △ABE 中，",
+    "\\(\\begin{array}{l}\\cos \\angle BAE=\\frac{AB}{AE}\\\\ \\cos \\beta =\\frac{AB}{AE}\\\\ AE=\\frac{AB}{\\cos \\beta }\\end{array}\\)",
+    "AB = CD\t\t(長方形性質)",
+    "\\(\\begin{array}{l}\\frac{AC}{AE}=\\frac{\\frac{CD}{\\cos \\alpha }}{\\frac{AB}{\\cos \\beta }}\\\\ =\\frac{\\frac{AB}{\\cos \\alpha }}{\\frac{AB}{\\cos \\beta }}\\\\ =\\underline{\\frac{\\cos \\beta }{\\cos \\alpha }}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 14,
+   "section": "mcq",
+   "lines": [
+    "14.\t C",
+    "在 △ACD 中，",
+    "\\(\\begin{array}{l}\\sin \\angle ACD=\\frac{AD}{AC}\\\\ \\sin \\alpha =\\frac{AD}{AC}\\\\ AC=\\frac{AD}{\\sin \\alpha }\\end{array}\\)",
+    "在 △BCE 中，",
+    "\\(\\begin{array}{l}\\cos \\angle BCE=\\frac{BC}{CE}\\\\ \\cos \\beta =\\frac{BC}{CE}\\\\ CE=\\frac{BC}{\\cos \\beta }\\end{array}\\)",
+    "AD = BC\t\t(長方形性質)",
+    "\\(\\begin{array}{l}\\frac{AC}{AE}=\\frac{\\frac{AD}{\\sin \\alpha }}{\\frac{BC}{\\cos \\beta }}\\\\ =\\frac{\\frac{AD}{\\sin \\alpha }}{\\frac{AD}{\\cos \\beta }}\\\\ =\\underline{\\frac{\\cos \\beta }{\\sin \\alpha }}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 15,
+   "section": "mcq",
+   "lines": [
+    "15.\t C",
+    "\t∵\tT 是 QR 的中點。",
+    "\t∴\tQT = RT",
+    "\t\\(\\begin{array}{l}\\angle RTS=\\angle PST\\\\ =90^{\\circ}\\end{array}\\)\t(錯角，PS // QR)",
+    "\t在 △PQT 中，",
+    "\t\\(\\begin{array}{l}\\angle PQT+\\angle QPT=\\angle PTR\\\\ \\angle PQT+90^{\\circ}=\\theta +90^{\\circ}\\\\ \\angle PQT=\\theta \\end{array}\\)\t(△ 外角)",
+    "\t\\(\\begin{array}{l}\\sin \\angle PQT=\\frac{PT}{QT}\\\\ \\sin \\theta =\\frac{PT}{RT}\\\\ PT=RT\\sin \\theta \\end{array}\\)",
+    "\t在 △PST 中，",
+    "\t\\(\\begin{array}{l}\\cos \\theta =\\frac{ST}{PT}\\\\ \\cos \\theta =\\frac{ST}{RT\\sin \\theta }\\\\ \\frac{ST}{RT}=\\underline{\\sin \\theta \\cos \\theta }\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 16,
+   "section": "mcq",
+   "lines": [
+    "16.\t D",
+    "\t\\(\\begin{array}{l}\\angle VYZ=\\angle XZY\\\\ =a\\end{array}\\)\t(錯角，VY // WX)",
+    "\t在 △XYZ 中，",
+    "\t\\(\\begin{array}{l}\\cos \\angle XZY=\\frac{YZ}{XZ}\\\\ \\cos a=\\frac{YZ}{XZ}\\\\ YZ=XZ\\cos a\\end{array}\\)",
+    "\t在 △VYZ 中，",
+    "\t\\(\\begin{array}{l}\\sin \\angle VYZ=\\frac{VZ}{YZ}\\\\ \\sin a=\\frac{VZ}{XZ\\cos a}\\\\ VZ=XZ\\sin a\\cos a\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\frac{VW}{VZ}=\\frac{XZ}{XZ\\sin a\\cos a}\\\\ =\\underline{\\frac{1}{\\sin a\\cos a}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 17,
+   "section": "mcq",
+   "lines": [
+    "17.\t C",
+    "\t\\(\\begin{array}{l}\\angle WXY+\\angle WZY=90^{\\circ}\\\\ \\angle WZY=90^{\\circ}-\\angle WXY\\end{array}\\)",
+    "\t在 △WXY 中，",
+    "\t\\(\\begin{array}{l}\\angle WXY+\\angle WYX+\\angle XWY=180^{\\circ}\\\\ \\angle WXY+\\angle WYX+90^{\\circ}=180^{\\circ}\\\\ \\angle WYX=90^{\\circ}-\\angle WXY\\end{array}\\)\t(△ 內角和)",
+    "\t∴\t∠WYX = ∠WZY",
+    "\t\\(\\begin{array}{l}\\cos \\angle WYX=\\frac{WY}{XY}\\\\ \\cos \\angle WZY=\\frac{WY}{XY}\\end{array}\\)",
+    "\t在 △WYZ 中，",
+    "\t\\(\\sin \\angle WZY=\\frac{WY}{WZ}\\)",
+    "\t∴\t\\(\\begin{array}{l}\\tan \\angle WZY=\\frac{\\sin \\angle WZY}{\\cos \\angle WZY}\\\\ =\\frac{\\frac{WY}{WZ}}{\\frac{WY}{XY}}\\\\ =\\frac{XY}{WZ}\\end{array}\\)",
+    "\t∴\t答案是 C。"
+   ],
+   "images": []
+  },
+  {
+   "num": 18,
+   "section": "mcq",
+   "lines": [
+    "18.\t B",
+    "\t∵\t△PQS ∼ △SRQ",
+    "\t∴\t∠RSQ = ∠QPS\t(相似 △ 的對應角)",
+    "\t\t\\(\\begin{array}{l}\\angle SQR=\\angle PSQ\\\\ =90^{\\circ}\\end{array}\\)\t(相似 △ 的對應角)",
+    "\t在 △PQS 中，",
+    "\t\\(\\sin \\angle QPS=\\frac{QS}{PQ}\\)",
+    "\t在 △SRQ 中，",
+    "\t\\(\\begin{array}{l}\\cos \\angle RSQ=\\frac{QS}{RS}\\\\ \\cos \\angle QPS=\\frac{QS}{RS}\\end{array}\\)",
+    "\t∴\t\\(\\begin{array}{l}\\tan \\angle QPS=\\frac{\\sin \\angle QPS}{\\cos \\angle QPS}\\\\ =\\frac{\\frac{QS}{PQ}}{\\frac{QS}{RS}}\\\\ =\\frac{RS}{PQ}\\end{array}\\)",
+    "\t∴\t答案是 B。"
+   ],
+   "images": []
+  },
+  {
+   "num": 19,
+   "section": "mcq",
+   "lines": [
+    "19.\t D",
+    "\tBE = DE\t\t(菱形性質)",
+    "\tBC = AB\t\t(菱形的定義)",
+    "\t∠BEC = 90°\t(菱形性質)",
+    "\t在 △BCE 中，",
+    "\t\\(\\begin{array}{l}\\cos \\theta =\\frac{BE}{BC}\\\\ \\cos \\theta =\\frac{DE}{AB}\\\\ \\frac{AB}{DE}=\\underline{\\frac{1}{\\cos \\theta }}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 20,
+   "section": "mcq",
+   "lines": [
+    "20.\t C",
+    "\tHP = FP\t\t(菱形性質)",
+    "\tEH = GH\t\t(菱形的定義)",
+    "\t∠EPH = 90°\t(菱形性質)",
+    "\t在 △EHP 中，",
+    "\t\\(\\begin{array}{l}\\sin \\phi =\\frac{HP}{EH}\\\\ \\sin \\phi =\\frac{FP}{GH}\\\\ \\frac{GH}{FP}=\\underline{\\frac{1}{\\sin \\phi }}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 21,
+   "section": "mcq",
+   "lines": [
+    "21.\t B",
+    "對於 I：",
+    "\\(\\begin{array}{l}\\frac{\\mathrm{tan(}90^{\\circ}-x)}{\\tan x}=\\frac{\\frac{1}{\\tan x}}{\\tan x}\\\\ =\\frac{1}{\\tan ^{2}x}\\\\ \\ne 1 (\\text{對於} x\\ne 45^{\\circ})\\end{array}\\)",
+    "∴\tI 不一定正確。",
+    "對於 II：",
+    "\\(\\mathrm{sin(}90^{\\circ}-x)+\\sin x=\\cos x+\\sin x\\)",
+    "∵\t當 0° < x < 90° 時，sin x > 0 及 cos x > 0。",
+    "∴\t\\(\\cos x+\\sin x>0\\)",
+    "∴\tII 必為正確。",
+    "對於 III：",
+    "\\(\\mathrm{cos(}90^{\\circ}-x)+\\cos x=\\sin x+\\cos x\\)",
+    "從 II 可得，\\(\\cos x+\\sin x>0\\)。",
+    "∴\tIII 並不正確。",
+    "∴\t答案是 B。"
+   ],
+   "images": []
+  },
+  {
+   "num": 22,
+   "section": "mcq",
+   "lines": [
+    "22.\t B",
+    "對於 I：",
+    "\\(\\begin{array}{l}\\tan x+\\frac{1}{\\mathrm{tan(}90^{\\circ}-x)}=\\tan x+\\tan x\\\\ =2\\tan x\\end{array}\\)",
+    "∵\t當 0° < x < 90° 時，tan x > 0。",
+    "∴\t2tan x > 0",
+    "∴\tI 必為正確。",
+    "對於 II：",
+    "考慮 x = 45°。",
+    "\\(\\begin{array}{l}\\sin 45^{\\circ}-\\mathrm{sin(}90^{\\circ}-45^{\\circ})=\\sin 45^{\\circ}-\\sin 45^{\\circ}\\\\ =0\\end{array}\\)",
+    "∴\tII 不一定正確。",
+    "對於 III：",
+    "\\(\\cos x+\\mathrm{cos(}90^{\\circ}-x)=\\cos x+\\sin x\\)",
+    "∵\t當 0° < x < 90° 時，sin x > 0 及 cos x > 0。",
+    "∴\t\\(\\cos x+\\sin x>0\\)",
+    "∴\tIII 必為正確。",
+    "∴\t答案是 B。"
+   ],
+   "images": []
+  },
+  {
+   "num": 23,
+   "section": "mcq",
+   "lines": [
+    "23.\t C",
+    "對於 I：",
+    "在 △ABF 中，",
+    "\\(\\begin{array}{l}\\sin \\angle BAF=\\frac{BF}{AF}\\\\ \\sin \\alpha =\\frac{BF}{AF}\\\\ BF=AF\\sin \\alpha \\end{array}\\)",
+    "在 △CDE 中，",
+    "\\(\\begin{array}{l}\\sin \\angle CDE=\\frac{CE}{DE}\\\\ \\sin \\beta =\\frac{CE}{DE}\\\\ CE=DE\\sin \\beta \\end{array}\\)",
+    "∵\tBE = EF = FC",
+    "∴\t\\(\\begin{array}{l}BF=BE+EF\\\\ =FC+EF\\\\ =CE\\end{array}\\)",
+    "∴\t\\(AF\\sin \\alpha =DE\\sin \\beta\\)",
+    "∴\tI 必為正確。",
+    "對於 II：",
+    "在 △ABF 中，",
+    "\\(\\begin{array}{l}\\cos \\angle BAF=\\frac{AB}{AF}\\\\ \\cos \\alpha =\\frac{AB}{AF}\\\\ AB=AF\\cos \\alpha \\end{array}\\)",
+    "在 △CDE 中，",
+    "\\(\\begin{array}{l}\\cos \\angle CDE=\\frac{CD}{DE}\\\\ \\cos \\beta =\\frac{CD}{DE}\\\\ CD=DE\\cos \\beta \\end{array}\\)",
+    "∵\tAB ≠ CD",
+    "∴\t\\(AF\\cos \\alpha \\ne DE\\cos \\beta\\)",
+    "∴\tII 並不正確。",
+    "\t對於 III：",
+    "在 △ABF 中，",
+    "\\(\\begin{array}{l}\\tan \\angle BAF=\\frac{BF}{AB}\\\\ \\tan \\alpha =\\frac{BF}{AB}\\\\ BF=AB\\tan \\alpha \\end{array}\\)",
+    "在 △CDE 中，",
+    "\\(\\begin{array}{l}\\tan \\angle CDE=\\frac{CE}{CD}\\\\ \\tan \\beta =\\frac{CE}{CD}\\\\ CE=CD\\tan \\beta \\end{array}\\)",
+    "∵\t\\(BF=CE\\)",
+    "∴\t\\(AB\\tan \\alpha =CD\\tan \\beta\\)",
+    "∴\tIII 必為正確。",
+    "∴\t答案是 C。"
+   ],
+   "images": []
+  },
+  {
+   "num": 24,
+   "section": "mcq",
+   "lines": [
+    "24.\t B",
+    "對於 I：",
+    "在 △ABF 中，",
+    "\\(\\begin{array}{l}\\sin \\angle BAF=\\frac{BF}{AF}\\\\ \\sin \\alpha =\\frac{BF}{AF}\\\\ BF=AF\\sin \\alpha \\end{array}\\)",
+    "在 △CDE 中，",
+    "\\(\\begin{array}{l}\\cos \\angle CED=\\frac{CE}{DE}\\\\ \\cos \\beta =\\frac{CE}{DE}\\\\ CE=DE\\cos \\beta \\end{array}\\)",
+    "∵\tBE = EF = FC",
+    "∴\t\\(\\begin{array}{l}BF=BE+EF\\\\ =FC+EF\\\\ =CE\\end{array}\\)",
+    "∴\t\\(AF\\sin \\alpha =DE\\cos \\beta\\)",
+    "∴\tI 必為正確。",
+    "對於 II：",
+    "在 △ABF 中，",
+    "\\(\\begin{array}{l}\\cos \\angle BAF=\\frac{AB}{AF}\\\\ \\cos \\alpha =\\frac{AB}{AF}\\\\ AF=\\frac{AB}{\\cos \\alpha }\\end{array}\\)",
+    "在 △CDE 中，",
+    "\\(\\begin{array}{l}\\sin \\angle CED=\\frac{CD}{DE}\\\\ \\sin \\beta =\\frac{CD}{DE}\\\\ DE=\\frac{CD}{\\sin \\beta }\\end{array}\\)",
+    "\\(AF=\\sqrt{AB^{2}+BF^{2}}\\)\t\t(畢氏定理)",
+    "\\(DE=\\sqrt{CD^{2}+CE^{2}}\\)\t\t(畢氏定理)",
+    "∵\tAB ≠ CD 及 BF = CE",
+    "∴\tAF ≠ DE",
+    "∴\t\\(\\begin{array}{l}\\frac{AB}{\\cos \\alpha }\\ne \\frac{CD}{\\sin \\beta }\\\\ CD\\cos \\alpha \\ne AB\\sin \\beta \\end{array}\\)",
+    "∴\tII 並不正確。",
+    "\t對於 III：",
+    "在 △ABF 中，",
+    "\\(\\begin{array}{l}\\tan \\angle BAF=\\frac{BF}{AB}\\\\ \\tan \\alpha =\\frac{BF}{AB}\\\\ BF=AB\\tan \\alpha \\end{array}\\)",
+    "在 △CDE 中，",
+    "\\(\\begin{array}{l}\\tan \\angle CED=\\frac{CD}{CE}\\\\ \\tan \\beta =\\frac{CD}{CE}\\\\ CE=\\frac{CD}{\\tan \\beta }\\end{array}\\)",
+    "∵\t\\(BF=CE\\)",
+    "∴\t\\(\\begin{array}{l}AB\\tan \\alpha =\\frac{CD}{\\tan \\beta }\\\\ AB\\tan \\alpha \\tan \\beta =CD\\end{array}\\)",
+    "∴\tIII 必為正確。",
+    "∴\t答案是 B。"
+   ],
+   "images": []
+  },
+  {
+   "num": 25,
+   "section": "mcq",
+   "lines": [
+    "25.\t D",
+    "∠ABE = ∠DCE = 90°\t(長方形的定義)",
+    "在 △ABE 中，",
+    "\\(\\begin{array}{l}\\tan \\angle BAE=\\frac{BE}{AB}\\\\ \\tan 64^{\\circ}=\\frac{BE}{\\text{9 cm}}\\\\ BE=9\\tan 64^{\\circ}\\text{ cm}\\end{array}\\)",
+    "\\(\\begin{array}{l}BC=AD\\\\ =24\\text{ cm}\\end{array}\\)\t(長方形性質)",
+    "\\(\\begin{array}{l}CE=BC-BE\\\\ =(24-9\\tan 64^{\\circ})\\text{ cm}\\end{array}\\)",
+    "\\(\\begin{array}{l}CD=AB\\\\ =9\\text{ cm}\\end{array}\\)\t(長方形性質)",
+    "在 △CDE 中，",
+    "\\(\\begin{array}{l}\\tan \\angle CED=\\frac{CD}{CE}\\\\ \\tan \\angle CED=\\frac{\\text{9 cm}}{(24-9\\tan 64^{\\circ})\\text{ cm}}\\\\ \\angle CED=\\underline{58^{\\circ}} (\\text{準確至最接近的整數})\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 26,
+   "section": "mcq",
+   "lines": [
+    "26.\t C",
+    "∠DAE = ∠CBE = 90°\t(長方形的定義)",
+    "在 △BCE 中，",
+    "\\(\\begin{array}{l}\\tan \\angle BCE=\\frac{BE}{BC}\\\\ \\tan 42^{\\circ}=\\frac{BE}{\\text{7 cm}}\\\\ BE=7\\tan 42^{\\circ}\\text{ cm}\\end{array}\\)",
+    "\\(\\begin{array}{l}AB=CD\\\\ =13\\text{ cm}\\end{array}\\)\t(長方形性質)",
+    "\\(\\begin{array}{l}AE=AB-BE\\\\ =(13-7\\tan 42^{\\circ})\\text{ cm}\\end{array}\\)",
+    "\\(\\begin{array}{l}AD=BC\\\\ =7\\text{ cm}\\end{array}\\)\t(長方形性質)",
+    "在 △ADE 中，",
+    "\\(\\begin{array}{l}\\tan \\angle AED=\\frac{AD}{AE}\\\\ \\tan \\angle AED=\\frac{\\text{7 cm}}{(13-7\\tan 42^{\\circ})\\text{ cm}}\\\\ \\angle AED=\\underline{46^{\\circ}} (\\text{準確至最接近的整數})\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 27,
+   "section": "mcq",
+   "lines": [
+    "27.\t B",
+    "設 AB = 20k，BC = 21k 及 AC = 29k，其中 k ≠ 0。",
+    "\\(AB^{2}+BC^{2}=(20k)^{2}+(21k)^{2}=400k^{2}+441k^{2}=841k^{2}\\)",
+    "\\(AC^{2}=(29k)^{2}=841k^{2}\\)",
+    "∵\t\\(AB^{2}+BC^{2}=AC^{2}\\)",
+    "∴\t△ABC 是一個直角三角形，其中 ∠B = 90°。(畢氏定理的逆定理)",
+    "sin ∠A : sin ∠C\\(\\begin{array}{l}=\\frac{BC}{AC}:\\frac{AB}{AC}\\\\ =BC:AB\\\\ =21k:20k\\\\ =\\underline{21:20}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 28,
+   "section": "mcq",
+   "lines": [
+    "28.\t A",
+    "設 PQ = 12k，QR = 37k 及 PR = 35k，其中 k ≠ 0。",
+    "\\(PQ^{2}+PR^{2}=(12k)^{2}+(35k)^{2}=144k^{2}+1225k^{2}=1369k^{2}\\)",
+    "\\(QR^{2}=(37k)^{2}=1369k^{2}\\)",
+    "∵\t\\(PQ^{2}+PR^{2}=QR^{2}\\)",
+    "∴\t△PQR 是一個直角三角形，其中 ∠P = 90°。(畢氏定理的逆定理)",
+    "cos ∠Q : cos ∠R\\(\\begin{array}{l}=\\frac{PQ}{QR}:\\frac{PR}{QR}\\\\ =PQ:PR\\\\ =12k:35k\\\\ =\\underline{12:35}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 29,
+   "section": "mcq",
+   "lines": [
+    "29.\t D",
+    "\t設 E 為 AB 上的一點，使 AD // EC。",
+    "\t注意 ADCE 是一個平行四邊形。",
+    "\t\\(\\begin{array}{l}CE=AD\\\\ =34\\text{ cm}\\end{array}\\)\t(平行四邊形對邊)",
+    "\t\\(\\begin{array}{l}AE=CD\\\\ =48\\text{ cm}\\end{array}\\)\t(平行四邊形對邊)",
+    "\t\\(\\begin{array}{l}\\angle ADC+\\angle DCE=180^{\\circ}\\\\ 120^{\\circ}+\\angle DCE=180^{\\circ}\\\\ \\angle DCE=60^{\\circ}\\end{array}\\)\t(同旁內角，AD // EC)",
+    "\t\\(\\begin{array}{l}\\angle BCE=\\angle BCD-\\angle DCE\\\\ =150^{\\circ}-60^{\\circ}\\\\ =90^{\\circ}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\angle CBE+\\angle BCD=180^{\\circ}\\\\ \\angle CBE+150^{\\circ}=180^{\\circ}\\\\ \\angle CBE=30^{\\circ}\\end{array}\\)\t(同旁內角，AB // DC)",
+    "\t在 △BCE 中，",
+    "\t\\(\\begin{array}{l}\\sin \\angle CBE=\\frac{CE}{BE}\\\\ \\sin 30^{\\circ}=\\frac{34\\text{ cm}}{BE}\\\\ BE=68\\text{ cm}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}AB=AE+BE\\\\ =(48+68)\\text{ cm}\\\\ =\\underline{116\\text{ cm}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 30,
+   "section": "mcq",
+   "lines": [
+    "30.\t D",
+    "\t設 V 為 WX 上的一點，使 VY // WZ。",
+    "\t注意 WVYZ 是一個平行四邊形。",
+    "\t\\(\\begin{array}{l}VY=WZ\\\\ =27\\text{ cm}\\end{array}\\)\t(平行四邊形對邊)",
+    "\t\\(\\begin{array}{l}WV=YZ\\\\ =33\\text{ cm}\\end{array}\\)\t(平行四邊形對邊)",
+    "\t\\(\\begin{array}{l}\\angle XVY=\\angle XWZ\\\\ =60^{\\circ}\\end{array}\\)\t(同位角，VY // WZ)",
+    "\t在 △VXY 中，",
+    "\t\\(\\begin{array}{l}\\angle VYX+\\angle VXY+\\angle XVY=180^{\\circ}\\\\ \\angle VYX+30^{\\circ}+60^{\\circ}=180^{\\circ}\\\\ \\angle VYX=90^{\\circ}\\end{array}\\)\t(△ 內角和)",
+    "\t\\(\\begin{array}{l}\\sin \\angle VXY=\\frac{VY}{VX}\\\\ \\sin 30^{\\circ}=\\frac{27\\text{ cm}}{VX}\\\\ VX=54\\text{ cm}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}WX=WV+VX\\\\ =(33+54)\\text{ cm}\\\\ =\\underline{87\\text{ cm}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 31,
+   "section": "mcq",
+   "lines": [
+    "31.\t C",
+    "[[IMG:j15s_03.png]]",
+    "如圖標明，",
+    "\\(\\begin{array}{l}\\angle AOB+46^{\\circ}+32^{\\circ}=180^{\\circ}\\\\ \\angle AOB=102^{\\circ}\\end{array}\\)\t(直線上的鄰角)",
+    "∵\tOA = OB",
+    "∴\t\\(\\angle OAB=\\angle OBA\\)\t(等腰 △ 底角)",
+    "在 △OAB 中，",
+    "\\(\\begin{array}{l}\\angle AOB+\\angle OAB+\\angle OBA=180^{\\circ}\\\\ 102^{\\circ}+2\\angle OBA=180^{\\circ}\\\\ 2\\angle OBA=78^{\\circ}\\\\ \\angle OBA=39^{\\circ}\\end{array}\\)\t(△ 內角和)",
+    "\\(\\begin{array}{l}\\angle OBC=\\angle BOD\\\\ \\angle CBA+39^{\\circ}=46^{\\circ}\\\\ \\angle CBA=7^{\\circ}\\end{array}\\)\t(錯角，BC // DO)",
+    "∴\t由 B 測得 A 的方位是 S7°W。"
+   ],
+   "images": [
+    "j15s_03.png"
+   ]
+  },
+  {
+   "num": 32,
+   "section": "mcq",
+   "lines": [
+    "32.\t C",
+    "[[IMG:j15s_04.png]]",
+    "如圖標明，",
+    "∵\tOA = OB",
+    "∴\t\\(\\angle OAB=\\angle OBA\\)\t(等腰 △ 底角)",
+    "在 △OAB 中，",
+    "\\(\\begin{array}{l}\\angle AOB+\\angle OAB+\\angle OBA=180^{\\circ}\\\\ (76^{\\circ}+12^{\\circ})+2\\angle OBA=180^{\\circ}\\\\ 2\\angle OBA=92^{\\circ}\\\\ \\angle OBA=46^{\\circ}\\end{array}\\)\t(△ 內角和)",
+    "\\(\\begin{array}{l}\\angle DBO+\\angle BOC=180^{\\circ}\\\\ (\\angle DBA+46^{\\circ})+76^{\\circ}=180^{\\circ}\\\\ \\angle DBA=58^{\\circ}\\end{array}\\)\t(同旁內角，BD // OC)",
+    "∴\t由 B 測得 A 的方位是 S58°E。"
+   ],
+   "images": [
+    "j15s_04.png"
+   ]
+  },
+  {
+   "num": 33,
+   "section": "mcq",
+   "lines": [
+    "33.\t D",
+    "[[IMG:j15s_05.png]]",
+    "如圖標明，",
+    "所求的距離為 BC。",
+    "在 △ABC 中，",
+    "\\(\\begin{array}{l}\\angle CAB=90^{\\circ}-37^{\\circ}\\\\ =53^{\\circ}\\end{array}\\)",
+    "\\(\\begin{array}{l}\\sin \\angle CAB=\\frac{BC}{AB}\\\\ \\sin 53^{\\circ}=\\frac{BC}{20\\text{ km}}\\\\ BC=16\\text{ km (}\\text{準確至最接近的整數})\\end{array}\\)",
+    "∴\t該車與燈塔之間的最短距離是 16 km。"
+   ],
+   "images": [
+    "j15s_05.png"
+   ]
+  },
+  {
+   "num": 34,
+   "section": "mcq",
+   "lines": [
+    "34.\t C",
+    "[[IMG:j15s_06.png]]",
+    "如圖標明，",
+    "所求的距離為 AC。",
+    "在 △ABC 中，",
+    "\\(\\begin{array}{l}\\angle ABC=90^{\\circ}-20^{\\circ}\\\\ =70^{\\circ}\\end{array}\\)",
+    "\\(\\begin{array}{l}\\sin \\angle ABC=\\frac{AC}{AB}\\\\ \\sin 70^{\\circ}=\\frac{AC}{400\\text{ m}}\\\\ BC=376\\text{ m (}\\text{準確至最接近的整數})\\end{array}\\)",
+    "∴\t志明與博物館之間的最短距離是 376 m。"
+   ],
+   "images": [
+    "j15s_06.png"
+   ]
+  },
+  {
+   "num": 35,
+   "section": "mcq",
+   "lines": [
+    "35.\t A",
+    "[[IMG:j15s_07.png]]",
+    "設 G 為 OC 上的一點，使 EG ⊥ OC。",
+    "∵\t△OAD ≅ △OBD\t(RHS)",
+    "∴\tAD = BD\t\t\t(全等 △ 的對應邊)",
+    "∴\t\\(\\begin{array}{l}AD=\\frac{AB}{2}\\\\ =\\frac{AF+BF}{2}\\\\ =\\frac{11+37}{2}\\text{ cm}\\\\ =24\\text{ cm}\\end{array}\\)",
+    "在 △AOD 中，",
+    "\\(\\begin{array}{l}AO^{2}=AD^{2}+OD^{2}\\\\ AO=\\sqrt{24^{2}+10^{2}}\\text{ cm}\\\\ =26\\text{ cm }\\end{array}\\)\t(畢氏定理)",
+    "\\(\\begin{array}{l}EO=AO\\\\ =26\\text{ cm }\\end{array}\\)\t\t\t(半徑)",
+    "\t\\(\\begin{array}{l}EG=FD\\\\ =AD-AF\\\\ =(24-11)\\text{ cm}\\\\ =13\\text{ cm }\\end{array}\\)",
+    "在 △OEG 中，",
+    "\\(\\begin{array}{l}\\sin \\angle EOG=\\frac{EG}{EO}\\\\ \\sin \\angle EOG=\\frac{13\\text{ cm}}{26\\text{ cm}}\\\\ \\angle EOG=30^{\\circ}\\end{array}\\)",
+    "\t扇形 OCE 的面積",
+    "\t\\(\\begin{array}{l}=\\frac{30^{\\circ}}{360^{\\circ}}\\times \\pi \\times 26^{2}\\text{ cm}^{2}\\\\ =\\underline{\\frac{169}{3}\\pi \\text{ cm}^{2}}\\end{array}\\)"
+   ],
+   "images": [
+    "j15s_07.png"
+   ]
+  },
+  {
+   "num": 36,
+   "section": "mcq",
+   "lines": [
+    "36.\t A",
+    "[[IMG:j15s_08.png]]",
+    "設 G 為 OE 上的一點，使 CG ⊥ OE。",
+    "∵\t△OAF ≅ △OBF\t(RHS)",
+    "∴\tAF = BF\t\t\t(全等 △ 的對應邊)",
+    "∴\t\\(\\begin{array}{l}AF=\\frac{AB}{2}\\\\ =\\frac{AD+BD}{2}\\\\ =\\frac{26+94}{2}\\text{ cm}\\\\ =60\\text{ cm}\\end{array}\\)",
+    "在 △AOF 中，",
+    "\\(\\begin{array}{l}AO^{2}=AF^{2}+OF^{2}\\\\ AO=\\sqrt{60^{2}+32^{2}}\\text{ cm}\\\\ =68\\text{ cm }\\end{array}\\)\t(畢氏定理)",
+    "\\(\\begin{array}{l}CO=AO\\\\ =68\\text{ cm }\\end{array}\\)\t\t\t(半徑)",
+    "\t\\(\\begin{array}{l}CG=DF\\\\ =AF-AD\\\\ =(60-26)\\text{ cm}\\\\ =34\\text{ cm }\\end{array}\\)",
+    "在 △OCG 中，",
+    "\\(\\begin{array}{l}\\sin \\angle COG=\\frac{CG}{CO}\\\\ \\sin \\angle COG=\\frac{34\\text{ cm}}{68\\text{ cm}}\\\\ \\angle COG=30^{\\circ}\\end{array}\\)",
+    "\t扇形 OCE 的面積",
+    "\t\\(\\begin{array}{l}=\\frac{30^{\\circ}}{360^{\\circ}}\\times \\pi \\times 68^{2}\\text{ cm}^{2}\\\\ =\\underline{\\frac{1156}{3}\\pi \\text{ cm}^{2}}\\end{array}\\)"
+   ],
+   "images": [
+    "j15s_08.png"
+   ]
+  },
+  {
+   "num": 37,
+   "section": "mcq",
+   "lines": [
+    "37.\t C",
+    "\t設圓 PQRS 的圓心為 O。連接 OP 和 OR。",
+    "\t圓 PQRS 的半徑\\(\\begin{array}{l}=\\frac{16+60}{2}\\text{ cm}\\\\ =38\\text{ cm}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}OV=OQ-QV\\\\ =(38-16)\\text{ cm}\\\\ =22\\text{ cm}\\end{array}\\)",
+    "\t注意 V 是圓 PTRU 的圓心。",
+    "\t∵\tOP = OR 及 PV = RV",
+    "\t∴\tOV ⊥ PR\t\t(垂直平分線性質的逆定理)",
+    "\t在 △OPV 中，",
+    "\t\\(\\begin{array}{l}OV^{2}+PV^{2}=OP^{2} (畢氏定理)\\\\ PV=\\sqrt{38^{2}-22^{2}}\\text{ cm}\\\\ =\\sqrt{960}\\text{ cm}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\cos \\angle POV=\\frac{OV}{OP}\\\\ \\cos \\angle POV=\\frac{22\\text{ cm}}{38\\text{ cm}}\\\\ \\angle POV\\approx 54.6235^{\\circ}\\end{array}\\)",
+    "\t同樣地，∠ROV ≈ 54.6235°。",
+    "\t陰影區域的面積",
+    "\t\\(\\begin{array}{l}=半圓 PRU 的面積+扇形 OPQR 的面積- \\triangle OPR 的面積\\\\ \\approx \\left[ \\frac{1}{2}\\times \\pi \\times (\\sqrt{960})^{2}+\\frac{54.6235^{\\circ}+54.6235^{\\circ}}{360^{\\circ}}\\times \\pi \\times 38^{2}-\\frac{1}{2}\\times (2\\times \\sqrt{960})\\times 22 \\right]\\text{ cm}^{2}\\\\ =\\underline{2203\\text{ cm}^{2}} (準確至最接近的\\text{ cm}^{2})\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 38,
+   "section": "mcq",
+   "lines": [
+    "38.\t C",
+    "\t設圓 EFGH 的圓心為 O。連接 EO 和 GO。",
+    "\t圓 EFGH 的半徑\\(\\begin{array}{l}=\\frac{58+22}{2}\\text{ cm}\\\\ =40\\text{ cm}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}LO=HO-HL\\\\ =(40-22)\\text{ cm}\\\\ =18\\text{ cm}\\end{array}\\)",
+    "\t注意 L 是圓 EKGJ 的圓心。",
+    "\t∵\tOE = OG 及 EL = GL",
+    "\t∴\tOL ⊥ EG\t\t(垂直平分線性質的逆定理)",
+    "\t在 △ELO 中，",
+    "\t\\(\\begin{array}{l}EL^{2}+LO^{2}=EO^{2} (畢氏定理)\\\\ EL=\\sqrt{40^{2}-18^{2}}\\text{ cm}\\\\ =\\sqrt{1276}\\text{ cm}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\cos \\angle EOL=\\frac{LO}{EO}\\\\ \\cos \\angle EOL=\\frac{\\text{18 cm}}{\\text{40 cm}}\\\\ \\angle EOL\\approx 63.2563^{\\circ}\\end{array}\\)",
+    "\t同樣地，∠GOL ≈ 63.2563°。",
+    "\t陰影區域的面積",
+    "\t\\(\\begin{array}{l}=半圓 EGJ 的面積+ \\triangle EGO 的面積-扇形 OEHG 的面積\\\\ \\approx \\left[ \\frac{1}{2}\\times \\pi \\times (\\sqrt{1276})^{2}+\\frac{1}{2}\\times (2\\times \\sqrt{1276})\\times 18-\\frac{63.2563^{\\circ}+63.2563^{\\circ}}{360^{\\circ}}\\times \\pi \\times 40^{2} \\right]\\text{ cm}^{2}\\\\ =\\underline{\\text{881 cm}^{2}} (準確至最接近的\\text{ cm}^{2})\\end{array}\\)"
+   ],
+   "images": []
+  }
+ ],
+ "warnings": [],
+ "formula_count": 274
+}

@@ -1,0 +1,383 @@
+{
+ "topic": "J-09",
+ "questions": [
+  {
+   "num": 1,
+   "source_exam": "香港中學文憑 2020 卷一 第8題",
+   "exam_year": 2020,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j09_q01.png",
+   "kind": "open",
+   "stem": "在圖中，S 及 T 分別為 PQ 及 QR 上的點。PT 與 RS 相交於點 U。已知 PR // ST、∠SQR = ∠SRQ = 42° 及 ∠STQ = 68°。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 ∠PRS。"
+    },
+    {
+     "label": "(b)",
+     "text": "設 ∠PTS = y。以 y 表示 ∠PUS。"
+    }
+   ],
+   "reference_answer": "(a) 26° (b) \\(y+26^{\\circ}\\)",
+   "solution": "(a) \\(\\angle PRQ=\\angle STQ\\)\n\\(=68^{\\circ}\\) (同位角，PR // ST)\n\\(\\angle PRS=\\angle PRQ-\\angle SRQ\\)\n\\(=68^{\\circ}-42^{\\circ}\\)\n\\(=\\underline{26^{\\circ}}\\)\n(b) \\(\\angle RST=\\angle PRS\\)\n\\(=26^{\\circ}\\) (錯角，PR // ST)\n在 △STU 中，\n\\(\\angle UST+\\angle UTS+\\angle SUT=180^{\\circ}\\)\n\\(26^{\\circ}+y+\\angle SUT=180^{\\circ}\\)\n\\(\\angle SUT=154^{\\circ}-y\\) (△ 內角和)\n\\(\\angle PUS+\\angle SUT=180^{\\circ}\\)\n\\(\\angle PUS+(154^{\\circ}-y)=180^{\\circ}\\)\n\\(\\angle PUS=\\underline{y+26^{\\circ}}\\) (直線上的鄰角)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 2,
+   "source_exam": "香港中學文憑 2020 卷一 第8題",
+   "exam_year": 2020,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j09_q02.png",
+   "kind": "open",
+   "stem": "在圖中，G 及 H 分別為 DE 及 EF 上的點。DH 與 GF 相交於點 J。已知 ∠EGH = ∠EDF、∠EHG = 80° 及 ∠DFG = 50°。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 ∠GFH。"
+    },
+    {
+     "label": "(b)",
+     "text": "設 ∠FDH = b。以 b 表示 ∠DJG。"
+    }
+   ],
+   "reference_answer": "(a) 30° (b) \\(b+50^{\\circ}\\)",
+   "solution": "(a) ∵ \\(\\angle EGH=\\angle EDF\\)\n∴ GH // DF (同位角相等)\n\\(\\angle EFD=\\angle EHG\\)\n\\(=80^{\\circ}\\) (同位角，GH // DF)\n\\(\\angle GFH=\\angle EFD-\\angle DFG\\)\n\\(=80^{\\circ}-50^{\\circ}\\)\n\\(=\\underline{30^{\\circ}}\\)\n(b) 在 △DJF 中，\n\\(\\angle FDJ+\\angle DFJ+\\angle DJF=180^{\\circ}\\)\n\\(b+50^{\\circ}+\\angle DJF=180^{\\circ}\\)\n\\(\\angle DJF=130^{\\circ}-b\\) (△ 內角和)\n\\(\\angle DJG+\\angle DJF=180^{\\circ}\\)\n\\(\\angle DJG+(130^{\\circ}-b)=180^{\\circ}\\)\n\\(\\angle DJG=\\underline{b+50^{\\circ}}\\) (直線上的鄰角)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 3,
+   "source_exam": "香港中學文憑 2020 卷一 第8題",
+   "exam_year": 2020,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j09_q03.png",
+   "kind": "open",
+   "stem": "在圖中，P 及 Q 分別為 KM 及 KN 上的點。PN 與 QM 相交於點 R。已知 PQ // MN、∠MRN = 105° 及 ∠PNM = 40°。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "求 ∠PQR。"
+    },
+    {
+     "label": "(b)",
+     "text": "設 ∠PMQ = α。若 ∠PKN = ∠PNK = β，以 α 表示 β。"
+    }
+   ],
+   "reference_answer": "(a) 35° (b) \\(\\beta=\\frac{105^{\\circ}-\\alpha}{2}\\)",
+   "solution": "(a) 在 △MRN 中，\n\\(\\angle MRN+\\angle RNM+\\angle RMN=180^{\\circ}\\)\n\\(105^{\\circ}+40^{\\circ}+\\angle RMN=180^{\\circ}\\)\n\\(\\angle RMN=35^{\\circ}\\) (△ 內角和)\n\\(\\angle PQR=\\angle RMN\\)\n\\(=\\underline{35^{\\circ}}\\) (錯角，PQ // MN)\n(b) 在 △KNM 中，\n\\(\\angle MKN+\\angle MNK+\\angle KMN=180^{\\circ}\\)\n\\(\\beta +(\\beta +40^{\\circ})+(\\alpha +35^{\\circ})=180^{\\circ}\\)\n\\(2\\beta +\\alpha +75^{\\circ}=180^{\\circ}\\)\n\\(2\\beta =105^{\\circ}-\\alpha\\)\n\\(\\beta =\\underline{\\frac{105^{\\circ}-\\alpha }{2}}\\) (△ 內角和)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 4,
+   "source_exam": "香港中學會考 2010 卷二 第25題",
+   "exam_year": 2010,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j09_q04.png",
+   "kind": "mcq",
+   "stem": "在圖中，D 是 CE 上的一點，使 ∠CBD = ∠CDB。若 AB // CE，求 ∠ABC。",
+   "options": {
+    "A": "32°",
+    "B": "42°",
+    "C": "52°",
+    "D": "62°"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 5,
+   "source_exam": "香港中學文憑 練習卷 卷二 第19題",
+   "exam_year": null,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j09_q05.png",
+   "kind": "mcq",
+   "stem": "在圖中，∠SPT = ∠STP，而 R 是 PT 上的一點使 ∠RPQ = ∠RQP。若 PQ // ST，\n\t求 ∠PRQ。",
+   "options": {
+    "A": "48°",
+    "B": "56°",
+    "C": "62°",
+    "D": "72°"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 6,
+   "source_exam": "香港中學會考 2008 卷一 第9題",
+   "exam_year": 2008,
+   "paper": "一",
+   "is_new": false,
+   "figure": "j09_q06.png",
+   "kind": "mcq",
+   "stem": "在圖中，AB // CD。E 是 AD 上的一點，使 ∠DBE = ∠DEB。求 ∠BDE。",
+   "options": {
+    "A": "25°",
+    "B": "30°",
+    "C": "35°",
+    "D": "40°"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 7,
+   "source_exam": "香港中學會考 2009 卷二 第28題",
+   "exam_year": 2009,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j09_q07.png",
+   "kind": "mcq",
+   "stem": "在圖中，x =",
+   "options": {
+    "A": "40°。",
+    "B": "50°。",
+    "C": "60°。",
+    "D": "70°。"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 8,
+   "source_exam": "香港中學會考 2005 卷二 第28題",
+   "exam_year": 2005,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j09_q08.png",
+   "kind": "mcq",
+   "stem": "在圖中，BCD 是一條直線。y =",
+   "options": {
+    "A": "50°。",
+    "B": "60°。",
+    "C": "70°。",
+    "D": "80°。"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 9,
+   "source_exam": "香港中學會考 2005 卷二 第28題",
+   "exam_year": 2005,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j09_q09.png",
+   "kind": "mcq",
+   "stem": "在圖中，z =",
+   "options": {
+    "A": "105°。",
+    "B": "115°。",
+    "C": "125°。",
+    "D": "135°。"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 10,
+   "source_exam": "香港中學文憑 2020 卷二 第19題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j09_q10.png",
+   "kind": "mcq",
+   "stem": "根據圖中所示，下列何者必為正確？\nI. x + z = 270°\nII. y − z = 90°\nIII. x − y + z = 180°",
+   "options": {
+    "A": "只有 I",
+    "B": "只有 III",
+    "C": "只有 I 及 II",
+    "D": "只有 II 及 III"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 11,
+   "source_exam": "香港中學文憑 2020 卷二 第19題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j09_q11.png",
+   "kind": "mcq",
+   "stem": "根據圖中所示，下列何者必為正確？\nI. a = b\nII. a + b − c = 360°\nIII. b + c = 450°",
+   "options": {
+    "A": "只有 I",
+    "B": "只有 II",
+    "C": "只有 I 及 III",
+    "D": "只有 II 及 III"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 12,
+   "source_exam": "香港中學文憑 2020 卷二 第19題",
+   "exam_year": 2020,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j09_q12.png",
+   "kind": "mcq",
+   "stem": "根據圖中所示，下列何者必為正確？\nI. a = b + c\nII. a + 2b = c\nIII. a − b + c = 180°",
+   "options": {
+    "A": "只有 II",
+    "B": "只有 III",
+    "C": "只有 I 及 II",
+    "D": "只有 I 及 III"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 13,
+   "source_exam": "香港中學文憑 2024 卷二 第19題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": true,
+   "figure": "j09_q13.png",
+   "kind": "mcq",
+   "stem": "根據圖中所示，下列何者必為正確？",
+   "options": {
+    "A": "w + x + y = 450°",
+    "B": "w + x − z = 90°",
+    "C": "w + x − y − z = 180°",
+    "D": "w + x + y + z = 540°"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 14,
+   "source_exam": "香港中學文憑 2024 卷二 第19題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": true,
+   "figure": "j09_q14.png",
+   "kind": "mcq",
+   "stem": "根據圖中所示，下列何者必為正確？",
+   "options": {
+    "A": "α + β − φ = 270°",
+    "B": "α − β + θ = 360°",
+    "C": "α − β + θ − φ = 540°",
+    "D": "α + β + θ + φ = 900°"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "very_demanding",
+   "needs_review": []
+  },
+  {
+   "num": 15,
+   "source_exam": "香港中學文憑 2022 卷二 第20題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j09_q15.png",
+   "kind": "mcq",
+   "stem": "圖中所示為一個平行四邊形。下列何者必為正確？\nI. p + q = 180°\nII. p + r = 360°\nIII. r + s = 540°",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 16,
+   "source_exam": "香港中學文憑 2022 卷二 第20題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j09_q16.png",
+   "kind": "mcq",
+   "stem": "圖中所示為一個平行四邊形。下列何者必為正確？\nI. w + x = 180°\nII. y − w = 180°\nIII. w + x + y + z = 720°",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 17,
+   "source_exam": "香港中學文憑 2023 卷二 第18題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "根據圖中所示，下列何者必為正確？\nI. x + z = 135°\nII. w + y = 180°\nIII. w + z = y",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 18,
+   "source_exam": "香港中學文憑 2023 卷二 第18題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": "j09_q18.png",
+   "kind": "mcq",
+   "stem": "根據圖中所示，下列何者必為正確？\nI. p + q = 90°\nII. r + s = 360°\nIII. q + s = 360°",
+   "options": {
+    "A": "只有I",
+    "B": "只有 II",
+    "C": "只有 I 及 III",
+    "D": "只有 II 及 III"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  }
+ ]
+}

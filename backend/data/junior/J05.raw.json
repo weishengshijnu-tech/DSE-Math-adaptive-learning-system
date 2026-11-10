@@ -1,0 +1,1294 @@
+{
+ "topic": "J-05",
+ "title": "課題 5\t率及比",
+ "source_files": [
+  "Junior_DSE_05c-2025.docx",
+  "Junior_DSE_Sol_05c-2025.docx"
+ ],
+ "key_points": [
+  "率",
+  "率是以除法的形式，對兩個不同類的量作出的比較。率表達一個量與每一單位的另一個量的關係。一般來説，率是有單位的。 例如：若子明在 4 小時內摺了 80 朵紙花，則他的摺花速率 =\\(\\frac{80 \\text{朵}}{4 \\text{小時}}=20 \\text{朵}/\\text{小時}\\)。",
+  "比",
+  "(a)\t比是以除法的形式，對同類的量作出的比較。比是沒有單位的。 (b)\t兩個量 a 與 b 的比可表示為 a : b 或 [[FORMULA?]]，其中 a ≠ 0 及 b ≠ 0。 例如：把 2 L提子汁和 3 L檸檬汁混合製成一杯飲品，\n\t      則提子汁的體積：檸檬汁的體積 = 2 : 3。 (c)\t三個或以上的量的比稱為連比。 若已知兩個相關的比 a : b 和 b : c，我們可把它們合併寫成一個連比 a : b : c。 例如：若 a : b = 7 : 4及b : c = 4 : 5，則 a : b : c = 7 : 4 : 5。"
+ ],
+ "questions": [
+  {
+   "num": 1,
+   "section": "open",
+   "lines": [
+    "1.\t設 a、b 及 c 均為非零的數使 \\(3a=5c\\) 及 \\(\\frac{b}{c}=\\frac{2}{7}\\)。求 \\(\\frac{a+3b}{2a+c}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷一 第4題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷一 第4題"
+   ],
+   "source": "香港中學文憑 2020 卷一 第4題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "一"
+  },
+  {
+   "num": 2,
+   "section": "open",
+   "lines": [
+    "2.\t設 x、y 及 z 均為非零的數使 \\(\\frac{x}{z}=\\frac{4}{9}\\) 及 \\(3x=7y\\)。求 \\(\\frac{3y+2z}{4x-9y}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷一 第4題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷一 第6題"
+   ],
+   "source": "香港中學文憑 2020 卷一 第4題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "一"
+  },
+  {
+   "num": 3,
+   "section": "open",
+   "lines": [
+    "3.\t設 x、y 及 z 均為非零的數使 \\(11x=3y\\) 及 \\(\\frac{x+3z}{y+z}=2\\)。求",
+    "\t(a)\tx : y : z，",
+    "\t(b)\t\\(\\frac{3y-6x}{7y-3z}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷一 第6題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷一 第6題"
+   ],
+   "source": "香港中學文憑 2023 卷一 第6題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "一"
+  },
+  {
+   "num": 4,
+   "section": "open",
+   "lines": [
+    "4.\t設 p、q 及 r 均為非零的數使 \\(5q=4r\\) 及 \\(\\frac{3p-2r}{3q-r}=5\\)。求",
+    "\t(a)\tp : q : r，",
+    "\t(b)\t\\(\\frac{4p+5q}{6q+5r}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷一 第6題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2023 卷一 第6題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "一"
+  },
+  {
+   "num": 5,
+   "section": "open",
+   "lines": [
+    "5.\t設 r、s 及 t 均為非零的數使 \\(2r=3s\\) 及 \\(\\frac{5r+t}{r+t}=2\\)。求 \\(\\frac{5s+2t}{4r+s}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷一 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2024 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "一"
+  },
+  {
+   "num": 6,
+   "section": "open",
+   "lines": [
+    "6.\t設 u、v 及 w 均為非零的數使 \\(4u=7w\\) 及 \\(\\frac{3v-w}{v-w}=6\\)。求 \\(\\frac{8u+3v}{2v+3w}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷一 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷一 第7題"
+   ],
+   "source": "香港中學文憑 2024 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "一"
+  },
+  {
+   "num": 7,
+   "section": "open",
+   "lines": [
+    "7.\t在某巴士上，男乘客人數與女乘客人數之比為 4 : 7。8 名男乘客和 12 名女乘客在某",
+    "巴士站下車後，男乘客人數與女乘客人數之比變為 5 : 9。求在該巴士上原來的男乘客人數。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷一 第7題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷一 第7題"
+   ],
+   "source": "香港中學文憑 2019 卷一 第7題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "一"
+  },
+  {
+   "num": 8,
+   "section": "open",
+   "lines": [
+    "8.\t慧玲製作的杯子蛋糕和餅乾的數量之比為 2 : 3。她把其中 6 件杯子蛋糕和 4 塊餅乾分給志樂後，餘下的杯子蛋糕和餅乾的數量之比為 9 : 16。求慧玲所製作的杯子蛋糕的總數。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷一 第7題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷一 第9題"
+   ],
+   "source": "香港中學文憑 2019 卷一 第7題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "一"
+  },
+  {
+   "num": 9,
+   "section": "open",
+   "lines": [
+    "9.\t某汽車以平均速率 60 km/h 由 A 城駛至 B 城，該汽車然後以平均速率 80 km/h 由",
+    "B 城駛至 C 城。已知該汽車在整段行程中以 246 分鐘行駛 295 km。該汽車由 B 城駛至 C 城需時多久？"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷一 第9題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷一 第9題"
+   ],
+   "source": "香港中學文憑 2018 卷一 第9題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "一"
+  },
+  {
+   "num": 10,
+   "section": "open",
+   "lines": [
+    "10.\t某汽車以平均速率 72 km/h 由 D 城駛至 E 城，該汽車然後以平均速率 84 km/h 由\nE 城駛至 F 城。已知該汽車在整段行程中以 273 分鐘行駛 360 km。司機宣稱若他在下午 4 時由 D 城出發，他便能在下午 6 時前抵達 E 城。你是否同意？試解釋你的答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷一 第9題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷一 第10題"
+   ],
+   "source": "香港中學文憑 2018 卷一 第9題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "一"
+  },
+  {
+   "num": 11,
+   "section": "open",
+   "lines": [
+    "11.\tP 城與 Q 城相距 150 km。下圖顯示在某下午 4:00 至 7:00 期間，在 P 城與 Q 城",
+    "之間的同一直路上汽車 A 及汽車 B 行駛的圖像。汽車 A 在該期間以恆速率行駛。",
+    "汽車 B 中途停下前以 80 km/h 行駛。",
+    "\t(a)\t汽車 B 中途於甚麼時間開始停下？",
+    "\t(b)\t在該下午 4:00 之後，汽車 A 與汽車 B 於甚麼時間首次相遇？",
+    "\t(c)\t汽車 A 的司機宣稱在該下午由 (a) 的時間至 7:00 期間，汽車 A 的平均速率",
+    "較汽車 B 高。你是否同意？試解釋你的答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "150",
+    "60",
+    "0",
+    "P",
+    "Q",
+    "與 P 城間之距離 （km）",
+    "4:00",
+    "7:00",
+    "時間",
+    "汽車 A",
+    "汽車 B"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷一 第10題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷一 第10題"
+   ],
+   "source": "香港中學文憑 2014 卷一 第10題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "一",
+   "figure": "j05_q11.png"
+  },
+  {
+   "num": 12,
+   "section": "open",
+   "lines": [
+    "12.\t下圖顯示在某早上 8:00 至 10:00 期間，在 X 城與 Y 城之間的同一直路上子瑤及",
+    "嘉儀跑步的圖像。子瑤以恆速率跑步。已知 X 城與 Y 城相距 25 km。",
+    "\t(a)\t嘉儀在該期間靜止了多久？",
+    "\t(b)\t子瑤與嘉儀於距離 Y 城多遠的地點相遇？",
+    "\t(c)\t子瑤宣稱在該期間她的平均速率較嘉儀高。你是否同意？試解釋你的答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "25",
+    "18",
+    "Y",
+    "與 X 城間之距離 （km）",
+    "子瑤",
+    "嘉儀",
+    "時間",
+    "10:00",
+    "8:00",
+    "X",
+    "0",
+    "8:36",
+    "9:11",
+    "9:26",
+    "5"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷一 第10題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2014 卷一 第10題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "一",
+   "figure": "j05_q12.png"
+  },
+  {
+   "num": 13,
+   "section": "mcq",
+   "lines": [
+    "13.\t若 x 及 y 均為非零的數，使 (4x + 2y) : (–3x + 5y) = 3 : 1，則 x : y =",
+    "\tA.\t1 : 1。\t\t\t\t\t\t\tB.\t3 : 5。",
+    "\tC.\t7 : 3。\t\t\t\t\t\t\tD.\t3 : 13。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2015 卷二 第11題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2016 卷二 第11題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2016 卷二 第11題",
+   "is_new": false,
+   "exam_year": 2016,
+   "paper": "二"
+  },
+  {
+   "num": 14,
+   "section": "mcq",
+   "lines": [
+    "14.\t若 x、y 及 z 均為非零的數，使 3x = 5y 及 4y = 9z，則 (x – z) : (x – y) =",
+    "\tA.\t3 : 9。\t\t\t\t\t\t\tB.\t6 : 33。",
+    "\tC.\t11 : 6。\t\t\t\t\t\t\tD.\t33 : 8。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷二 第10題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 15,
+   "section": "mcq",
+   "lines": [
+    "15.\t設 a、b 及 c 均為非零的數。若 2a = 3b 及 b : c = 5 : 6，則 [[FORMULA?]]",
+    "\tA.\t[[FORMULA?]]。\t\t\t\t\t\t\t\tB.\t[[FORMULA?]]。",
+    "\tC.\t[[FORMULA?]]。\t\t\t\t\t\t\tD.\t[[FORMULA?]]。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2022 卷二 第12題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷二 第10題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2018 卷二 第10題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "二"
+  },
+  {
+   "num": 16,
+   "section": "mcq",
+   "lines": [
+    "16.\t設 x、y 及 z 均為非零的數。若 x : y = 9 : 8 及 4x = 3y + 8z，則 y : z =",
+    "\tA.\t3 : 16。\t\t\t\t\t\t\tB.\t16 : 3。",
+    "\tC.\t5 : 72。\t\t\t\t\t\t\tD.\t72 : 5。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷二 第12題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 17,
+   "section": "mcq",
+   "lines": [
+    "17.\t設 a、b 及 c 均為非零的數。若 a : b = 7 : 4 及 3a = 5c − 2b，則 b : c =",
+    "\tA.\t20 : 29。\t\t\t\t\t\t\tB.\t29 : 20。",
+    "\tC.\t26 : 35。\t\t\t\t\t\t\tD.\t35 : 26。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷二 第12題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷二 第12題"
+   ],
+   "source": "香港中學文憑 2022 卷二 第12題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二"
+  },
+  {
+   "num": 18,
+   "section": "mcq",
+   "lines": [
+    "18.\t設 p、q 及 r 均為非零的數。若 p : q = 2 : 3 及 7p = 9r − 4q，則 q : r =",
+    "\tA.\t18 : 29。\t\t\t\t\t\t\tB.\t29 : 18。",
+    "\tC.\t26 : 27。\t\t\t\t\t\t\tD.\t27 : 26。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷二 第12題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷二 第11題"
+   ],
+   "source": "香港中學文憑 2022 卷二 第12題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二"
+  },
+  {
+   "num": 19,
+   "section": "mcq",
+   "lines": [
+    "19.\t若 a 及 b 均為非零的數，使 \\(\\frac{3a+2b}{7a+11b}=\\frac{2}{5}\\)，則 \\(\\frac{3a+4b}{a+8b}=\\)",
+    "\tA.\t1。\t\t\t\t\t\t\t\tB.\t\\(\\frac{7}{9}\\)。",
+    "\tC.\t\\(\\frac{5}{11}\\)。\t\t\t\t\t\t\tD.\t2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷二 第11題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷二 第11題"
+   ],
+   "source": "香港中學文憑 2021 卷二 第11題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二"
+  },
+  {
+   "num": 20,
+   "section": "mcq",
+   "lines": [
+    "20.\t若 x 及 y 均為非零的數，使 \\(\\frac{x+2y}{6x+7y}=\\frac{2}{11}\\)，則 \\(\\frac{2x+2y}{x+4y}=\\)",
+    "\tA.\t1。\t\t\t\t\t\t\t\tB.\t\\(\\frac{3}{2}\\)。",
+    "\tC.\t\\(\\frac{4}{5}\\)。\t\t\t\t\t\t\tD.\t\\(\\frac{6}{7}\\)。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷二 第11題"
+   ],
+   "notes_trailing": [
+    "新題目",
+    "~香港中學文憑 2025 卷二 第11題"
+   ],
+   "source": "香港中學文憑 2021 卷二 第11題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二"
+  },
+  {
+   "num": 21,
+   "section": "mcq",
+   "lines": [
+    "21.\t若 a、b 和 c 均為非零常數，使 (a + b) : (b + c) : (c + a) = 9 : 14 : 11，則 a : b =",
+    "\tA.\t1 : 2。\t\t\t\t\t\t\tB.\t2 : 1。",
+    "\tC.\t3 : 4。\t\t\t\t\t\t\tD.\t4 : 3。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2025 卷二 第11題"
+   ],
+   "notes_leading": [
+    "新題目",
+    "~香港中學文憑 2025 卷二 第11題"
+   ],
+   "notes_trailing": [
+    "新題目"
+   ],
+   "source": "香港中學文憑 2025 卷二 第11題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "二"
+  },
+  {
+   "num": 22,
+   "section": "mcq",
+   "lines": [
+    "22.\t若 x、y 和 z 均為非零常數，使 (x + 3y) : (y + 3z) : (z + 3x) = 24 : 23 : 33，則 x : y =",
+    "\tA.\t5 : 9。\t\t\t\t\t\t\tB.\t9 : 5。",
+    "\tC.\t6 : 11。\t\t\t\t\t\t\tD.\t11 : 6。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "新題目"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷二 第6題"
+   ],
+   "source": null,
+   "is_new": true,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 23,
+   "section": "mcq",
+   "lines": [
+    "23.\t若 p、q 及 r 均為非零常數，使 \\(2x^{2}+3px+4p\\equiv x(2x+q)+3r\\)，則 p : q : r =",
+    "\tA.\t3 : 1 : 4。\t\t\t\t\t\tB.\t3 : 9 : 4。",
+    "\tC.\t4 : 12 : 3。\t\t\t\t\t\tD.\t12 : 4 : 9。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷二 第6題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷二 第6題"
+   ],
+   "source": "香港中學文憑 2024 卷二 第6題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "二"
+  },
+  {
+   "num": 24,
+   "section": "mcq",
+   "lines": [
+    "24.\t若 p、q 及 r 均為非零常數，使 \\(6x^{2}+3kx+k\\equiv (6x+5m)x+4n\\)，則 k : m : n =",
+    "\tA.\t3 : 5 : 12。\t\t\t\t\t\tB.\t5 : 3 : 20。",
+    "\tC.\t12 : 20 : 3。\t\t\t\t\t\tD.\t20 : 12 : 5。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷二 第6題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷二 第6題"
+   ],
+   "source": "香港中學文憑 2024 卷二 第6題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "二"
+  },
+  {
+   "num": 25,
+   "section": "mcq",
+   "lines": [
+    "25.\t若 p、q 及 r 均為非零常數，使 \\(p(x+5)+q(7x+2)\\equiv r(x+3)\\)，則 p : q =",
+    "\tA.\t1 : 7。\t\t\t\t\t\t\tB.\t2 : 19。",
+    "\tC.\t7 : 1。\t\t\t\t\t\t\tD.\t19 : 2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷二 第6題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷二 第6題"
+   ],
+   "source": "香港中學文憑 2021 卷二 第6題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二"
+  },
+  {
+   "num": 26,
+   "section": "mcq",
+   "lines": [
+    "26.\t若 a、b 及 c 均為非零常數，使 \\(a(x-6)+b(4x-3)\\equiv c(x-5)\\)，則 a : b =",
+    "\tA.\t1 : 4。\t\t\t\t\t\t\tB.\t1 : 17。",
+    "\tC.\t4 : 1。\t\t\t\t\t\t\tD.\t17 : 1。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷二 第6題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013 卷二 第8題"
+   ],
+   "source": "香港中學文憑 2021 卷二 第6題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二"
+  },
+  {
+   "num": 27,
+   "section": "mcq",
+   "lines": [
+    "27.\t若 a、b 及 c 均為非零常數，使 [[FORMULA?]]，則 a : b : c =",
+    "\tA.\t1 : 2 : 3。\t\t\t\t\t\tB.\t3 : 2 : 1。",
+    "\tC.\t3 : 6 : 4。\t\t\t\t\t\tD.\t4 : 2 : 3。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2013 卷二 第8題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷二 第12題"
+   ],
+   "source": "香港中學文憑 2013 卷二 第8題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "二"
+  },
+  {
+   "num": 28,
+   "section": "mcq",
+   "lines": [
+    "28.\t已知 [[FORMULA?]]，其中 a、b 及 c 均為正數。下列何者正確？",
+    "\tA.\t[[FORMULA?]]\t\t\t\t\t\t\tB.\t[[FORMULA?]]",
+    "\tC.\t[[FORMULA?]]\t\t\t\t\t\t\tD.\t[[FORMULA?]]"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2024 卷二 第12題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷二 第12題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2014 卷二 第12題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "二"
+  },
+  {
+   "num": 29,
+   "section": "mcq",
+   "lines": [
+    "29.\t某匹馬以平均速率 5 m/s 移動 9 分鐘，然後該匹馬以平均速率 9 m/s 移動 3 分鐘。該匹馬在整段行程的平均速率為",
+    "\tA.\t5.5 m/s。\t\t\t\t\t\t\tB.\t6 m/s。",
+    "\tC.\t7.5 m/s。\t\t\t\t\t\t\tD.\t8 m/s。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2024 卷二 第12題"
+   ],
+   "notes_leading": [],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2024 卷二 第12題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "二"
+  },
+  {
+   "num": 30,
+   "section": "mcq",
+   "lines": [
+    "30.\t某火車以平均速率 128 km/h 行駛 45 分鐘，然後該火車以平均速率 100 km/h 行駛\n18 分鐘。該火車在整段行程的平均速率為",
+    "\tA.\t108 km/h。\t\t\t\t\t\tB.\t114 km/h。",
+    "\tC.\t120 km/h。\t\t\t\t\t\tD.\t124 km/h。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2012 卷二 第11題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 31,
+   "section": "mcq",
+   "lines": [
+    "31.\t某網球場首 2 小時的場租是 $70，其後每小時的場租是 $52。求租用該網球場\n5 小時平均每小時的場租。",
+    "\tA.\t每小時 $45.2\t\t\t\t\t\tB.\t每小時 $56",
+    "\tC.\t每小時 $57.1\t\t\t\t\t\tD.\t每小時 $62"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2012 卷二 第11題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2012 卷二 第11題"
+   ],
+   "source": "香港中學文憑 2012 卷二 第11題",
+   "is_new": false,
+   "exam_year": 2012,
+   "paper": "二"
+  },
+  {
+   "num": 32,
+   "section": "mcq",
+   "lines": [
+    "32.\t子俊跑步 70 分鐘，平均速率為 2.7 m/s。若他首 30 分鐘的平均速率是 2.3 m/s，",
+    "求他最後 40 分鐘的平均速率。",
+    "\tA.\t2.8 m/s\t\t\t\t\t\tB.\t3 m/s",
+    "\tC.\t3.2 m/s\t\t\t\t\t\tD.\t3.4 m/s"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2012 卷二 第11題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷二 第12題"
+   ],
+   "source": "香港中學文憑 2012 卷二 第11題",
+   "is_new": false,
+   "exam_year": 2012,
+   "paper": "二"
+  },
+  {
+   "num": 33,
+   "section": "mcq",
+   "lines": [
+    "33.\tA 牌和 B 牌的橙汁的成本分別為 $18/L 及 $27/L。若 x L 的 A 牌橙汁與 y L 的",
+    "B 牌橙汁混合使得混合後的橙汁的成本為 $24/L，則 x : y =",
+    "\tA.\t1 : 2。\t\t\t\t\t\t\tB.\t2 : 1。",
+    "\tC.\t2 : 3。\t\t\t\t\t\t\tD.\t3 : 2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學會考 2004 卷二 第15題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷二 第12題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2019 卷二 第12題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "二"
+  },
+  {
+   "num": 34,
+   "section": "mcq",
+   "lines": [
+    "34.\t某地圖的比例尺是 1 : 40 000。若兩幢大廈在地圖上相距 4.6 cm，則該兩幢大廈的實際距離是",
+    "\tA.\t0.0184 km。\t\t\t\t\t\tB.\t0.184 km。",
+    "\tC.\t1.84 km。\t\t\t\t\t\tD.\t18.4 km。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學會考 2004 卷二 第15題"
+   ],
+   "notes_leading": [],
+   "notes_trailing": [],
+   "source": "香港中學會考 2004 卷二 第15題",
+   "is_new": false,
+   "exam_year": 2004,
+   "paper": "二"
+  },
+  {
+   "num": 35,
+   "section": "mcq",
+   "lines": [
+    "35.\t某道路的實際長度是 450 m，而該道路在一地圖上量得的長度是 15 cm。求該地圖的\n比例尺。",
+    "\tA.\t1 : 30\t\t\t\t\t\t\tB.\t1 : 300",
+    "\tC.\t1 : 3000\t\t\t\t\t\t\tD.\t1 : 30 000"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學會考 2002 卷二 第10題"
+   ],
+   "notes_leading": [],
+   "notes_trailing": [],
+   "source": "香港中學會考 2002 卷二 第10題",
+   "is_new": false,
+   "exam_year": 2002,
+   "paper": "二"
+  },
+  {
+   "num": 36,
+   "section": "mcq",
+   "lines": [
+    "36.\t若 1 日圓相當於 0.071 港元且 1 英鎊相當於 10.11 港元，則 20 英鎊相當於多少\n日圓？答案須準確至最接近的日圓。",
+    "\tA.\t1845\t\t\t\t\t\t\tB.\t2012",
+    "\tC.\t2562\t\t\t\t\t\t\tD.\t2848"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  }
+ ],
+ "solutions": [
+  {
+   "num": 1,
+   "section": "open",
+   "lines": [
+    "1.\t\\(\\begin{array}{l}3a=5c\\\\ a=\\frac{5}{3}c\\end{array}\\) 及 \\(\\begin{array}{l}\\frac{b}{c}=\\frac{2}{7}\\\\ b=\\frac{2}{7}c\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\frac{a+3b}{2a+c}=\\frac{\\frac{5}{3}c+3\\left( \\frac{2}{7}c \\right)}{2\\left( \\frac{5}{3}c \\right)+c}\\\\ =\\frac{\\frac{\\text{5}3}{2\\text{1}}c}{\\frac{13}{3}c}\\\\ =\\underline{\\frac{53}{91}}\\end{array}\\)",
+    "\t另解",
+    "\t\\(\\begin{array}{l}3a=5c\\\\ \\frac{a}{c}=\\frac{5}{3}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\frac{a+3b}{2a+c}=\\frac{\\frac{a+3b}{c}}{\\frac{2a+c}{c}}\\\\ =\\frac{\\frac{a}{c}+3\\left( \\frac{b}{c} \\right)}{2\\left( \\frac{a}{c} \\right)+1}\\\\ =\\frac{\\frac{5}{3}+3\\left( \\frac{2}{7} \\right)}{2\\left( \\frac{5}{3} \\right)+1}\\\\ =\\frac{\\frac{53}{21}}{\\frac{13}{3}}\\\\ =\\underline{\\frac{53}{91}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 2,
+   "section": "open",
+   "lines": [
+    "2.\t\\(\\begin{array}{l}\\frac{x}{z}=\\frac{4}{\\text{9}}\\\\ z=\\frac{9}{4}x\\end{array}\\) 及 \\(\\begin{array}{l}3x=7y\\\\ y=\\frac{3}{7}x\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\frac{3y+2z}{4x-9y}=\\frac{3\\left( \\frac{3}{7}x \\right)+2\\left( \\frac{9}{4}x \\right)}{4x-9\\left( \\frac{3}{7}x \\right)}\\\\ =\\frac{\\frac{81}{14}x}{\\frac{1}{7}x}\\\\ =\\underline{\\frac{81}{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 3,
+   "section": "open",
+   "lines": [
+    "3.\t(a)\t\\(\\begin{array}{l}11x=3y\\\\ x=\\frac{3}{11}y\\\\ \\frac{x}{y}=\\frac{3}{11}\\end{array}\\)",
+    "\t\t∴\tx : y = 3 : 11",
+    "\t\t\\(\\begin{array}{l}\\frac{x+3z}{y+z}=2\\\\ \\frac{\\frac{3}{11}y+3z}{y+z}=2\\\\ \\frac{3}{11}y+3z=2y+2z\\\\ z=\\frac{19}{11}y\\\\ \\frac{y}{z}=\\frac{11}{19}\\end{array}\\)",
+    "\t\t∴\ty : z = 11 : 19",
+    "\t\t\t\tx  :  y        =  3  :  11",
+    "\t\t\t\t      y  :  z  =        11  :  19",
+    "\t\t\t∴\tx  :  y  :  z  =  \\(\\underline{3: 11: 19}\\)",
+    "\t(b)\t設 x = 3k，y = 11k 及 z = 19k，其中 k ≠ 0。",
+    "\t\t\\(\\begin{array}{l}\\frac{3y-6x}{7y-3z}=\\frac{3(11k)-6(3k)}{7(11k)-3(19k)}\\\\ =\\frac{15k}{20k}\\\\ =\\underline{\\frac{3}{4}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 4,
+   "section": "open",
+   "lines": [
+    "4.\t(a)\t\\(\\begin{array}{l}5q=4r\\\\ q=\\frac{4}{5}r\\\\ \\frac{q}{r}=\\frac{4}{5}\\end{array}\\)",
+    "\t\t∴\tq : r = 4 : 5",
+    "\t\t\\(\\begin{array}{l}\\frac{3p-2r}{3q-r}=5\\\\ \\frac{3p-2r}{3\\left( \\frac{4}{5}r \\right)-r}=5\\\\ \\frac{3p-2r}{\\frac{7}{5}r}=5\\\\ 3p-2r=7r\\\\ 3p=9r\\\\ \\frac{p}{r}=\\frac{3}{1}\\end{array}\\)",
+    "\t\t∴\tp : r = 3 : 1",
+    "\t\t\t\tp  :        r  =  3         :   1",
+    "\t\t\t\t      q  :  r  =         4  :   5",
+    "\t\t\t\tp  :       r   =  3 × 5 :       1 × 5",
+    "\t\t\t\t      q  :  r  =         4  :   5",
+    "\t\t\t∴\tp  :  q  :  r  =   \\(\\underline{15: 4: 5}\\)",
+    "\t(b)\t設 p = 15k，q = 4k 及 r = 5k，其中 k ≠ 0。",
+    "\t\t\\(\\begin{array}{l}\\frac{4p+5q}{6q+5r}=\\frac{4(15k)+5(4k)}{6(4k)+5(5k)}\\\\ =\\frac{80k}{49k}\\\\ =\\underline{\\frac{80}{49}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 5,
+   "section": "open",
+   "lines": [
+    "5.\t\\(\\begin{array}{l}2r=3s\\\\ \\frac{r}{s}=\\frac{3}{2}\\end{array}\\)",
+    "\t∴\tr : s = 3 : 2",
+    "\t\\(\\begin{array}{l}\\frac{5r+t}{r+t}=2\\\\ 5r+t=2(r+t)\\\\ 5r+t=2r+2t\\\\ 3r=t\\\\ \\frac{r}{t}=\\frac{1}{3}\\end{array}\\)",
+    "\t∴\tr : t = 1 : 3",
+    "\t\t\tr  :  s       =  3  :  2",
+    "\t\t\tr  :        t  =  1  :        3",
+    "\t\t\tr  :  s       =  3  :  2",
+    "\t\t\tr  :        t  = 1 × 3 :      3 × 3",
+    "\t\t∴\tr  :  s  :  t  =  3  :  2  :  9",
+    "\t設 r = 3k，s = 2k 及 t = 9k，其中 k ≠ 0。",
+    "\t\\(\\begin{array}{l}\\frac{5s+2t}{4r+s}=\\frac{5(2k)+2(9k)}{4(3k)+2k}\\\\ =\\frac{28k}{14k}\\\\ =\\underline{2}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 6,
+   "section": "open",
+   "lines": [
+    "6.\t\\(\\begin{array}{l}4u=7w\\\\ \\frac{u}{w}=\\frac{7}{4}\\end{array}\\)",
+    "\t∴\tu : w = 7 : 4",
+    "\t\\(\\begin{array}{l}\\frac{3v-w}{v-w}=6\\\\ 3v-w=6(v-w)\\\\ 3v-w=6v-6w\\\\ 5w=3v\\\\ \\frac{v}{w}=\\frac{5}{3}\\end{array}\\)",
+    "\t∴\tv : w = 5 : 3",
+    "\t\t\tu  :        w  =  7  :         4",
+    "\t\t\t      v  :  w  =         5  :  3",
+    "\t\t\tu  :  v        = 7 × 3 :       4 × 3",
+    "\t\t\t      v  :  w  =       5 × 4 : 3 × 4",
+    "\t\t∴\tu  :  v  :  w  =  21  :  20  :  12",
+    "\t設 u = 21k，v = 20k 及 w = 12k，其中 k ≠ 0。",
+    "\t\\(\\begin{array}{l}\\frac{8u+3v}{2v+3w}=\\frac{8(21k)+3(20k)}{2(20k)+3(12k)}\\\\ =\\frac{228k}{76k}\\\\ =\\underline{3}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 7,
+   "section": "open",
+   "lines": [
+    "7.\t設該巴士上原本的男乘客人數和女乘客人數分別為 4k 和 7k。",
+    "\t\\(\\begin{array}{l}\\frac{4k-8}{7k-12}=\\frac{5}{9}\\\\ 36k-72=35k-60\\\\ k=12\\end{array}\\)",
+    "\t∴\t該巴士上原本的男乘客人數為 48。"
+   ],
+   "images": []
+  },
+  {
+   "num": 8,
+   "section": "open",
+   "lines": [
+    "8.\t設慧玲所製作的杯子蛋糕和餅乾的總數分別為 2k 和 3k。",
+    "\t\t\\(\\begin{array}{l}\\frac{2k-6}{3k-4}=\\frac{9}{16}\\\\ 32k-96=27k-36\\\\ 5k=60\\\\ k=12\\end{array}\\)",
+    "\t∴\t慧玲所製作的杯子蛋糕的總數為 24。"
+   ],
+   "images": []
+  },
+  {
+   "num": 9,
+   "section": "open",
+   "lines": [
+    "9.\t設該汽車由 B 城駛至 C 城所用的時間為 x 小時，",
+    "\t則該汽車由 A 城駛至 B 城所用的時間為 \\(\\left( \\frac{246}{60}-x \\right)\\) 小時。",
+    "\t\\(\\begin{array}{l}60\\left( \\frac{246}{60}-x \\right)+80x=295\\\\ 246-60x+80x=295\\\\ 20x=49\\\\ x=2.45\\end{array}\\)",
+    "∴\t該汽車由 B 城駛至 C 城所用的時間為 2.45 小時 (或 147 分鐘)。"
+   ],
+   "images": []
+  },
+  {
+   "num": 10,
+   "section": "open",
+   "lines": [
+    "10.\t設該汽車由 D 城駛至 E 城所用的時間為 x 小時，",
+    "\t則該汽車由 E 城駛至 F 城所用的時間為 \\(\\left( \\frac{273}{60}-x \\right)\\) 小時。",
+    "\t\\(\\begin{array}{l}72x+84\\left( \\frac{273}{60}-x \\right)=360\\\\ 72x+\\frac{1911}{5}-84x=360\\\\ \\frac{1911}{5}-12x=360\\\\ 1911-60x=1800\\\\ -60x=-111\\\\ x=1.85\\end{array}\\)",
+    "∴\t該汽車由 D 城駛至 E 城所用的時間為 111 分鐘 (或 1.85 小時)。",
+    "∴\t若該司機在下午 4 時由 D 城出發，他便會在下午 5 時 51 分抵達 E 城。",
+    "∴\t同意該司機的説法。"
+   ],
+   "images": []
+  },
+  {
+   "num": 11,
+   "section": "open",
+   "lines": [
+    "11.\t(a)\t汽車 B 中途停下前所行駛的時間",
+    "\t\t\\(\\begin{array}{l}=\\frac{60}{80} \\text{小時}\\\\ =0.75 \\text{小時}\\end{array}\\)",
+    "\t\t∴\t汽車 B 中途於下午 4:45 開始停下。",
+    "\t(b)\t假設汽車 A 與汽車 B 於下午 4:00 後 t 小時首次相遇。",
+    "\t\t\t\\(\\begin{array}{l}\\frac{t}{3}=\\frac{60}{150}\\\\ t=1.2\\end{array}\\)",
+    "\t\t∴\t汽車 A 與汽車 B 於下午 5:12 首次相遇。",
+    "\t(c)\t汽車 A 在該下午由 (a) 的時間至 7:00 期間的平均速率",
+    "\t\t\\(\\begin{array}{l}=\\frac{150-0}{3-0}\\text{ km/h}\\\\ =50\\text{ km/h}\\end{array}\\)",
+    "\t\t汽車 B 在該下午由 (a) 的時間至 7:00 期間的平均速率",
+    "\t\t\\(\\begin{array}{l}=\\frac{150-60}{3-0.75}\\text{ km/h}\\\\ =40\\text{ km/h}\\end{array}\\)",
+    "\t\t∵\t50 km/h > 40 km/h",
+    "\t\t∴\t同意該司機的説法。"
+   ],
+   "images": []
+  },
+  {
+   "num": 12,
+   "section": "open",
+   "lines": [
+    "12.\t(a)\t嘉儀在該期間靜止的時間",
+    "\t\t\\(\\begin{array}{l}=(11+60-36) \\text{分鐘}\\\\ =\\underline{35 \\text{分鐘}}\\end{array}\\)",
+    "\t(b)\t設子瑤與嘉儀於距離 X 城 d km 的地點相遇。",
+    "\t\t\t\\(\\begin{array}{l}\\frac{d}{86\\div 60}=\\frac{18-0}{10-8}\\\\ \\frac{30}{43}d=9\\\\ d=12.9\\end{array}\\)",
+    "\t\t∴\t子瑤與嘉儀於距離 Y 城 12.1 km 的地點相遇。",
+    "\t(c)\t子瑤在該期間的平均速率",
+    "\t\t\\(\\begin{array}{l}=\\frac{18-0}{10-8}\\text{ km/h}\\\\ =9\\text{ km/h}\\end{array}\\)",
+    "\t\t嘉儀在該期間的平均速率",
+    "\t\t\\(\\begin{array}{l}=\\frac{25-5}{10-8}\\text{ km/h}\\\\ =10\\text{ km/h}\\end{array}\\)",
+    "\t\t∵\t9 km/h < 10 km/h",
+    "\t\t∴\t不同意子瑤的説法。"
+   ],
+   "images": []
+  },
+  {
+   "num": 13,
+   "section": "mcq",
+   "lines": [
+    "13.\t A",
+    "\t∵\t(4x + 2y) : (-3x + 5y) = 3 : 1",
+    "∴\t\\(\\begin{array}{l}\\frac{4x+2y}{-3x+5y}=3\\\\ 4x+2y=-9x+15y\\\\ 13x=13y\\\\ x=y\\end{array}\\)",
+    "∴\t\\(x:y=\\underline{1:1}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 14,
+   "section": "mcq",
+   "lines": [
+    "14.\t C",
+    "\t\\(\\begin{array}{l}3x=5y\\\\ x=\\frac{5}{3}y\\end{array}\\) 及 \\(\\begin{array}{l}4y=9z\\\\ z=\\frac{4}{9}y\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\frac{x-z}{x-y}=\\frac{\\frac{5}{3}y-\\frac{4}{9}y}{\\frac{5}{3}y-y}\\\\ =\\frac{\\frac{11}{9}y}{\\frac{2}{3}y}\\\\ =\\frac{11}{6}\\end{array}\\)",
+    "\t∴\t\\((x-z):(x-y)=\\underline{11:6}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 15,
+   "section": "mcq",
+   "lines": [
+    "15.\t D",
+    "\t\\(\\begin{array}{l}2a=3b\\\\ a=\\frac{3}{2}b\\\\ \\end{array}\\) 及 [[FORMULA?]]",
+    "\t\\(\\begin{array}{l}\\frac{7a-4b}{3b+2c}=\\frac{7\\left( \\frac{3}{2}b \\right)-4b}{3b+2\\left( \\frac{6}{5}b \\right)}\\\\ =\\frac{\\frac{13}{2}b}{\\frac{27}{5}b}\\\\ =\\underline{\\frac{65}{54}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 16,
+   "section": "mcq",
+   "lines": [
+    "16.\t B",
+    "\t設 x = 9k 及 y = 8k，其中 k ≠ 0。",
+    "\t\\(\\begin{array}{l}4x=3y+8z\\\\ 4(9k)=3(8k)+8z\\\\ 36k=24k+8z\\\\ 12k=8z\\\\ z=\\frac{3}{2}k\\end{array}\\)",
+    "\t∴\t\\(\\begin{array}{l}y:z=8k:\\frac{3}{2}k\\\\ =\\underline{16:3}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 17,
+   "section": "mcq",
+   "lines": [
+    "17.\t A",
+    "\t設 a = 7k 及 b = 4k，其中 k ≠ 0。",
+    "\t\\(\\begin{array}{l}3a=5c-2b\\\\ 3(7k)=5c-2(4k)\\\\ 21k=5c-8k\\\\ 29k=5c\\\\ c=\\frac{29}{5}k\\end{array}\\)",
+    "\t∴\t\\(\\begin{array}{l}b:c=4k:\\frac{29}{5}k\\\\ =\\underline{20:29}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 18,
+   "section": "mcq",
+   "lines": [
+    "18.\t D",
+    "\t設 p = 2k 及 q = 3k，其中 k ≠ 0。",
+    "\t\\(\\begin{array}{l}7p=9r-4q\\\\ 7(2k)=9r-4(3k)\\\\ 14k=9r-12k\\\\ 26k=9r\\\\ r=\\frac{26}{9}k\\end{array}\\)",
+    "\t∴\t\\(\\begin{array}{l}q:r=3k:\\frac{26}{9}k\\\\ =\\underline{27:26}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 19,
+   "section": "mcq",
+   "lines": [
+    "19.\t D",
+    "\t\\(\\begin{array}{l}\\frac{3a+2b}{7a+11b}=\\frac{2}{5}\\\\ 5(3a+2b)=2(7a+11b)\\\\ 15a+10b=14a+22b\\\\ a=12b\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\frac{3a+4b}{a+8b}=\\frac{3(12b)+4b}{12b+8b}\\\\ =\\frac{40b}{20b}\\\\ =\\underline{2}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 20,
+   "section": "mcq",
+   "lines": [
+    "20.\t B",
+    "\t\\(\\begin{array}{l}\\frac{x+2y}{6x+7y}=\\frac{2}{11}\\\\ 11(x+2y)=2(6x+7y)\\\\ 11x+22y=12x+14y\\\\ x=8y\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\frac{2x+2y}{x+4y}=\\frac{2(8y)+2y}{8y+4y}\\\\ =\\frac{18y}{12y}\\\\ =\\underline{\\frac{3}{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 21,
+   "section": "mcq",
+   "lines": [
+    "21.\t A",
+    "\t∵\t(b + c) : (c + a) = 14 : 11",
+    "\t∴\t     \\(\\begin{array}{l}\\frac{b+c}{c+a}=\\frac{14}{11}\\\\ 11b+11c=14c+14a\\\\ 11b-14a=3c\\\\ c=\\frac{11b-14a}{3}\\text{ ......(1)}\\end{array}\\)",
+    "\t∵\t(a + b) : (b + c) = 9 : 14",
+    "\t∴\t     \\(\\begin{array}{l}\\frac{a+b}{b+c}=\\frac{9}{14}\\\\ 14a+14b=9b+9c\\\\ 14a+5b=9c\\text{ ......(2)}\\end{array}\\)",
+    "\t把 (1) 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}14a+5b=9\\left( \\frac{11b-14a}{3} \\right)\\\\ 14a+5b=33b-42a\\\\ 56a=28b\\\\ \\frac{a}{b}=\\frac{1}{2}\\end{array}\\)",
+    "\t∴\t\\(a:b=\\underline{1:2}\\)",
+    "\t另解",
+    "\t設 a + b = 9k，b + c = 14k 及 c + a = 11k，其中 k ≠ 0。",
+    "\t\\(\\begin{array}{l}a+b+c=\\frac{9k+14k+11k}{2}\\\\ =17k\\end{array}\\)",
+    "\ta : b\\(\\begin{array}{l}=(17k-14k):(17k-11k)\\\\ =3k:6k\\\\ =\\underline{1:2}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 22,
+   "section": "mcq",
+   "lines": [
+    "22.\t B",
+    "\t∵\t(y + 3z) : (z + 3x) = 23 : 33",
+    "\t∴\t      \\(\\begin{array}{l}\\frac{y+3z}{z+3x}=\\frac{23}{33}\\\\ 33y+99z=23z+69x\\\\ 76z=69x-33y\\\\ z=\\frac{69x-33y}{76}\\text{ ......(1)}\\end{array}\\)",
+    "\t∵\t(x + 3y) : (y + 3z) = 24 : 23",
+    "\t∴\t      \\(\\begin{array}{l}\\frac{x+3y}{y+3z}=\\frac{24}{23}\\\\ 23x+69y=24y+72z\\\\ 23x+45y=72z\\text{ ......(2)}\\end{array}\\)",
+    "\t把 (1) 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}23x+45y=72\\left( \\frac{69x-33y}{76} \\right)\\\\ 437x+855y=1242x-594y\\\\ 1449y=805x\\\\ \\frac{x}{y}=\\frac{9}{5}\\end{array}\\)",
+    "\t∴\t\\(x:y=\\underline{9:5}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 23,
+   "section": "mcq",
+   "lines": [
+    "23.\t B",
+    "\t\\(\\begin{array}{l}2x^{2}+3px+4p\\equiv x(2x+q)+3r\\\\ 2x^{2}+3px+4p\\equiv 2x^{2}+qx+3r\\end{array}\\)",
+    "\t比較同類項，可得：",
+    "\t\t\\(\\begin{array}{l}3p=q\\\\ \\frac{p}{q}=\\frac{1}{3}\\end{array}\\)",
+    "\t∴\tp : q = 1 : 3",
+    "\t\t\\(\\begin{array}{l}4p=3r\\\\ \\frac{p}{r}=\\frac{3}{4}\\end{array}\\)",
+    "\t∴\tp : r = 3 : 4",
+    "\t\t\tp  :  q        =  1  :  3",
+    "\t\t\tp  :        r  =  3  :       4",
+    "\t\t\tp  :  q        = 1 × 3 : 3 × 3",
+    "\t\t\tp  :        r  =  3   :       4",
+    "\t\t∴\tp  :  q  :  r  =  \\(\\underline{3: 9:\\text{4}}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 24,
+   "section": "mcq",
+   "lines": [
+    "24.\t D",
+    "\t\\(\\begin{array}{l}6x^{2}+3kx+k\\equiv (6x+5m)x+4n\\\\ 6x^{2}+3kx+k\\equiv 6x^{2}+5mx+4n\\end{array}\\)",
+    "\t比較同類項，可得：",
+    "\t\t\\(\\begin{array}{l}3k=5m\\\\ \\frac{k}{m}=\\frac{5}{3}\\end{array}\\)",
+    "\t∴\tk : m = 5 : 3",
+    "\t\t\\(\\begin{array}{l}k=4n\\\\ \\frac{k}{n}=\\frac{4}{1}\\end{array}\\)",
+    "\t∴\tk : n = 4 : 1",
+    "\t\t\tk  :  m        =  5  :  3",
+    "\t\t\tk  :        n   =  4  :        1",
+    "\t\t\tk  :  m        = 5 × 4 : 3 × 4",
+    "\t\t\tk  :        n   = 4 × 5 :       1 × 5",
+    "\t\t∴\tk  :  m  :  n  =  \\(\\underline{20: 12: 5}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 25,
+   "section": "mcq",
+   "lines": [
+    "25.\t D",
+    "\t把 x = −3 代入恆等式，可得：",
+    "\t\t\\(\\begin{array}{l}p(-3+5)+q[7(-3)+2]=r(-3+3)\\\\ 2p-19q=0\\\\ 2p=19q\\\\ \\frac{p}{q}=\\frac{19}{2}\\end{array}\\)",
+    "\t∴\t\\(p:q=\\underline{19:2}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 26,
+   "section": "mcq",
+   "lines": [
+    "26.\t D",
+    "\t把 x = 5 代入恆等式，可得：",
+    "\t\t\\(\\begin{array}{l}a(5-6)+b[4(5)-3]=c(5-5)\\\\ -a+17b=0\\\\ a=17b\\\\ \\frac{a}{b}=\\frac{17}{1}\\end{array}\\)",
+    "\t∴\t\\(a:b=\\underline{17:1}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 27,
+   "section": "mcq",
+   "lines": [
+    "27.\t D",
+    "\t\\(\\begin{array}{l}x^{2}-a(x-3)\\equiv x^{2}-2bx+4c\\\\ x^{2}-ax+3a\\equiv x^{2}-2bx+4c\\end{array}\\)",
+    "\t比較同類項，可得：",
+    "\t\\(\\begin{array}{l}-a=-2b\\\\ \\frac{a}{b}=2\\end{array}\\)",
+    "∴\t\\(a:b=2:1\\)",
+    "\t\\(\\begin{array}{l}3a=4c\\\\ \\frac{a}{c}=\\frac{4}{3}\\end{array}\\)",
+    "∴\ta : c = 4 : 3",
+    "\t\t∴[[FORMULA?]]"
+   ],
+   "images": []
+  },
+  {
+   "num": 28,
+   "section": "mcq",
+   "lines": [
+    "28.\t A",
+    "\t\\(\\begin{array}{l}\\frac{2}{3a}=\\frac{4}{7b}\\\\ b=\\frac{4\\times 3}{7\\times 2}a\\\\ =\\frac{6}{7}a\\\\ <a\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\frac{4}{7b}=\\frac{5}{9c}\\\\ c=\\frac{5\\times 7}{9\\times 4}b\\\\ =\\frac{35}{36}b\\\\ <b\\end{array}\\)",
+    "\t∴\tc < b < a"
+   ],
+   "images": []
+  },
+  {
+   "num": 29,
+   "section": "mcq",
+   "lines": [
+    "29.\t B",
+    "\t該匹馬在整段行程中移動的總距離\\(\\begin{array}{l}=(5\\times 9\\times 60+9\\times 3\\times 60)\\text{ m}\\\\ =4320\\text{ m}\\end{array}\\)",
+    "\t該匹馬在整段行程的平均速率\\(\\begin{array}{l}=\\frac{4320\\text{ m}}{(9+3)\\times 60\\text{ s}}\\\\ =\\underline{6\\text{ m/s}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 30,
+   "section": "mcq",
+   "lines": [
+    "30.\t C",
+    "\t該火車在整段行程中行駛的總距離\\(\\begin{array}{l}=\\left( 128\\times \\frac{45}{60}+100\\times \\frac{18}{60} \\right)\\text{ km}\\\\ =126\\text{ km}\\end{array}\\)",
+    "\t該火車在整段行程的平均速率\\(\\begin{array}{l}=\\frac{126\\text{ km}}{\\frac{45+18}{60}\\text{ h}}\\\\ =\\underline{120\\text{ km/h}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 31,
+   "section": "mcq",
+   "lines": [
+    "31.\t A",
+    "\t租用該網球場 5 小時平均每小時的場租",
+    "\t\\(\\begin{array}{l}=\\frac{\\$(70+52\\times 3)}{5 小時}\\\\ =\\underline{每小時 \\$45.2}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 32,
+   "section": "mcq",
+   "lines": [
+    "32.\t B",
+    "\t子俊跑步 70 分鐘的總距離 = 70 × 60 × 2.7 m = 11 340 m",
+    "\t最後 40 分鐘子俊跑步的距離 = (11 340 − 30 × 60 ×2.3) m",
+    "                               = 7200 m",
+    "\t他最後 40 分鐘的平均速率",
+    "\t\\(\\begin{array}{l}=\\frac{\\text{7200 m}}{40\\times 60\\text{ s}}\\\\ =\\underline{\\text{3 m/s}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 33,
+   "section": "mcq",
+   "lines": [
+    "33.\t A",
+    "\t\\(\\begin{array}{l}\\frac{18x+27y}{x+y}=24\\\\ 18x+27y=24x+24y\\\\ -6x=-3y\\\\ \\frac{x}{y}=\\frac{1}{2}\\end{array}\\)",
+    "\t∴\t\\(x:y=\\underline{1:2}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 34,
+   "section": "mcq",
+   "lines": [
+    "34.\t C",
+    "\t該兩幢大廈的實際距離",
+    "\\(\\begin{array}{l}=4.6\\times 40 000\\text{ cm}\\\\ =184 000\\text{ cm}\\\\ =\\underline{1.84\\text{ km}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 35,
+   "section": "mcq",
+   "lines": [
+    "35.\t C",
+    "\t\\(\\begin{array}{l}\\frac{該道路在地圖上量得的長度}{\\text{該道路的實際長度}}=\\frac{\\text{15 cm}}{\\text{450 m}}\\\\ =\\frac{15\\text{ cm}}{45 000\\text{ cm}}\\\\ =\\frac{1}{\\text{3000}}\\end{array}\\)",
+    "\t∴\t該地圖的比例尺\\(=\\underline{1:3000}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 36,
+   "section": "mcq",
+   "lines": [
+    "36.\t D",
+    "\t∵\t1 日圓 = 0.071 港元",
+    "\t∴\t \\(\\text{1 }\\text{港元}= \\frac{\\text{1}}{\\text{0.071}} \\text{日圓}\\)",
+    "\t∵\t1 英鎊 = 10.11 港元",
+    "\t∴\t \\(\\text{1 }\\text{港元}=\\frac{\\text{1}}{\\text{10.11}}\\)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{\\text{1}}{\\text{0.071}} \\text{日圓}=\\frac{\\text{1}}{\\text{10.11}} \\\\ \\text{1 GBP}=\\frac{\\text{10.11}}{0.071} \\text{日圓}\\end{array}\\)",
+    "\t∴\t\\(\\begin{array}{l}\\text{20 GBP}=2\\text{0}\\times \\frac{10.11}{0.071} \\text{日圓}\\\\ =\\underline{\\text{2848 }\\text{日圓}} (\\text{準確至最接近的日圓})\\end{array}\\)"
+   ],
+   "images": []
+  }
+ ],
+ "warnings": [
+  "embeddings/oleObject39.bin: parse error: unknown record tag 131 at 36",
+  "embeddings/oleObject41.bin: parse error: unknown record tag 131 at 36",
+  "embeddings/oleObject42.bin: parse error: unknown record tag 131 at 36",
+  "embeddings/oleObject43.bin: parse error: unknown record tag 131 at 36",
+  "embeddings/oleObject44.bin: parse error: unknown record tag 131 at 36",
+  "embeddings/oleObject44.bin: parse error: cannot locate equation body after EQN_PREFS",
+  "embeddings/oleObject82.bin: parse error: cannot locate equation body after EQN_PREFS"
+ ],
+ "formula_count": 143
+}

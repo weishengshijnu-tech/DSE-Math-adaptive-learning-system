@@ -22,7 +22,9 @@ const ResultPanel = {
                     {{ t('passOk') }}<template v-if="result.unlocked_next && result.unlocked_next.length"> · {{ t('passUnlocked', { codes: result.unlocked_next.join(', ') }) }}</template>
                 </div>
                 <div v-else-if="result.pass_blocked_reason === 'retry'" class="result-pass-status pass-info">{{ t('passBlockedRetry') }}</div>
-                <div v-else-if="result.pass_blocked_reason === 'too_few_scored'" class="result-pass-status pass-info">{{ t('passBlockedFewScored') }}</div>
+                <div v-else-if="result.pass_blocked_reason === 'too_few_scored'" class="result-pass-status pass-info">{{ t('passBlockedFewScored', passInfo) }}</div>
+                <div v-else-if="result.pass_blocked_reason === 'below_threshold'" class="result-pass-status pass-info">{{ t('passBlockedBelow', passInfo) }}</div>
+                <div v-if="result.passed && result.pass_probability != null" class="result-pass-status pass-info">{{ t('passProgress', passInfo) }}</div>
                 <div v-if="result.scored_total != null && result.scored_total < result.total_questions && result.session_type !== 'retry'" class="result-pass-status pass-info">
                     {{ t('unscoredNote', { n: result.total_questions - result.scored_total }) }}
                 </div>
@@ -142,6 +144,16 @@ const ResultPanel = {
         };
     },
     computed: {
+        // 過關把握：按本章累計的計分作答計算。向下取整，未達標時不會顯示成剛好達標
+        passInfo() {
+            const r = this.result;
+            return {
+                p: Math.floor((r.pass_probability || 0) * 100),
+                need: Math.round((r.pass_required || 0) * 100),
+                n: r.topic_scored_count || 0,
+                min: r.min_scored_for_pass || 0,
+            };
+        },
         dseLevel() {
             const acc = this.result.accuracy || 0;
             for (let i = this.levels.length - 1; i >= 0; i--) {

@@ -1,0 +1,609 @@
+{
+ "topic": "J-01",
+ "questions": [
+  {
+   "num": 1,
+   "source_exam": "香港中學文憑 2020 卷一 第3題",
+   "exam_year": 2020,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "完成下列各題。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "把 745.3482 捨入至二位有效數字。"
+    },
+    {
+     "label": "(b)",
+     "text": "把 745.3482 下捨入至一位小數。"
+    },
+    {
+     "label": "(c)",
+     "text": "把 745.3482 上捨入至最接近的整數。"
+    }
+   ],
+   "reference_answer": "(a) 750 (b) 745.3 (c) 746",
+   "solution": "(a) \\(745.3482=\\underline{750}\\) (準確至二位有效數字)\n(b) \\(745.3482\\approx \\underline{745.3}\\)\n(c) \\(745.3482\\approx \\underline{746}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 2,
+   "source_exam": "香港中學文憑 2020 卷一 第3題",
+   "exam_year": 2020,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "完成下列各題。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "把 192.6829 上捨入至最接近的十位。"
+    },
+    {
+     "label": "(b)",
+     "text": "把 192.6829 捨入至三位有效數字。"
+    },
+    {
+     "label": "(c)",
+     "text": "把 192.6829 下捨入至二位小數。"
+    }
+   ],
+   "reference_answer": "(a) 200 (b) 193 (c) 192.68",
+   "solution": "(a) \\(192.6829\\approx \\underline{200}\\)\n(b) \\(192.6829=\\underline{193}\\) (準確至三位有效數字)\n(c) \\(192.6829\\approx \\underline{192.68}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 3,
+   "source_exam": "香港中學文憑 2020 卷一 第3題",
+   "exam_year": 2020,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "完成下列各題。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "把 5284.0936 下捨入至一位小數。"
+    },
+    {
+     "label": "(b)",
+     "text": "把 5284.0936 上捨入至四位有效數字。"
+    },
+    {
+     "label": "(c)",
+     "text": "把 5284.0936 捨入至最接近的百位。"
+    }
+   ],
+   "reference_answer": "(a) 5284.0 (b) 5285 (c) 5300",
+   "solution": "(a) \\(5284.0936\\approx \\underline{5284.0}\\)\n(b) \\(5284.0936\\approx \\underline{5285}\\)\n(c) \\(5284.0936=\\underline{5300}\\) (準確至最接近的百位)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 4,
+   "source_exam": "香港中學文憑 2020 卷一 第3題",
+   "exam_year": 2020,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "完成下列各題。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "把 0.034 817 捨入至最接近的百分位。"
+    },
+    {
+     "label": "(b)",
+     "text": "把 0.034 817 上捨入至四位小數。"
+    },
+    {
+     "label": "(c)",
+     "text": "把 0.034 817 下捨入至二位有效數字。"
+    }
+   ],
+   "reference_answer": "(a) 0.03 (b) 0.0349 (c) 0.034",
+   "solution": "(a) \\(0.034 817=\\underline{0.03}\\) (準確至最接近的百分位)\n(b) \\(0.034 817\\approx \\underline{0.0349}\\)\n(c) \\(0.034 817\\approx \\underline{0.034}\\)",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 5,
+   "source_exam": "香港中學會考 2010 卷一 第8題",
+   "exam_year": 2010,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "某家庭的每個成員分別擁有 84、98、141、119 和 95 張相片。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "把每人所擁有的相片數目下捨入至最接近的十位，估算他們所擁有的相片總數。"
+    },
+    {
+     "label": "(b)",
+     "text": "已知某相簿最多能存放 500 張相片，問該相簿是否能存放該家庭的所有相片？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 510 (b) 不能存放",
+   "solution": "(a) 他們所擁有的相片總數\n\\(\\begin{array}{l}=84+98+141+119+95\\\\ \\approx 80+90+140+110+90\\\\ =\\underline{510}\\end{array}\\)\n(b) 根據 (a) 的結果，他們所擁有的相片總數最少為 510。\n∵ 510 > 500\n∴ 該相簿不能存放該家庭的所有相片。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 6,
+   "source_exam": "香港中學會考 2010 卷一 第8題",
+   "exam_year": 2010,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "穎雋、樂琳、志瑜和偉樂分別有 \\$27.4、\\$35.1、\\$43.8 和 \\$16.5。",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "把每人所擁有的金額下捨入至最接近的元，估算他們所擁有的總金額。"
+    },
+    {
+     "label": "(b)",
+     "text": "若他們想購買一個售價為 \\$120 的籃球，問他們是否有足夠的金錢購買該籃球？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) \\$121 (b) 有足夠的金錢",
+   "solution": "(a) 他們所擁有的總金額\n\\(\\begin{array}{l}=\\$(27.4+35.1+43.8+16.5)\\\\ \\approx \\$(27+35+43+16)\\\\ =\\underline{\\$121}\\end{array}\\)\n(b) 根據 (a) 的結果，他們所擁有的總金額最少為 \\$121。\n∵ \\$121 > \\$120\n∴ 他們有足夠的金錢購買該籃球。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 7,
+   "source_exam": "香港中學會考 2008 卷一 第7題",
+   "exam_year": 2008,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "家樂想在某文具店購買以下物品：\n\n文具 | 單價 | 數量\n膠水 | \\$10.6 | 2\n橡皮擦 | \\$5.1 | 3\n釘書機 | \\$22.4 | 1",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "把每件物品的單價上捨入至最接近的元，估算家樂須付的總金額。"
+    },
+    {
+     "label": "(b)",
+     "text": "若家樂只有 \\$65，問他是否有足夠的金錢購買所有物品？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) \\$63 (b) 有足夠的金錢",
+   "solution": "(a) 家樂須付的總金額\n\\(\\begin{array}{l}=\\$10.6\\times 2+\\$5.1\\times 3+\\$22.4\\\\ \\approx \\$11\\times 2+\\$6\\times 3+\\$23\\\\ =\\underline{\\$63}\\end{array}\\)\n(b) 根據 (a) 的結果，家樂須付的總金額最多為 \\$63。\n∵ \\$63 < \\$65\n∴ 他有足夠的金錢購買所有物品。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 8,
+   "source_exam": "香港中學會考 2008 卷一 第7題",
+   "exam_year": 2008,
+   "paper": "一",
+   "is_new": false,
+   "figure": null,
+   "kind": "open",
+   "stem": "心如擁有以下一些不同容量的空杯子：\n\n杯子 | 容量 | 數量\nA | 64 mL | 4\nB | 178 mL | 5\nC | 259 mL | 3",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "把每個杯子的容量上捨入至最接近的 10 mL，估算所有杯子的總容量 (以 L 為單位)。"
+    },
+    {
+     "label": "(b)",
+     "text": "心如購買了一瓶 2 L 的果汁，問她是否能用她的杯子盛載所有果汁？試解釋你的答案。"
+    }
+   ],
+   "reference_answer": "(a) 1.96 L (b) 不能",
+   "solution": "(a) 所有杯子的總容量\n\\(\\begin{array}{l}=(64\\times 4+178\\times 5+259\\times 3)\\text{ mL}\\\\ \\approx (70\\times 4+180\\times 5+260\\times 3)\\text{ mL}\\\\ =1960\\text{ mL}\\\\ =\\underline{\\text{1.96 L}}\\end{array}\\)\n(b) 根據 (a) 的結果，所有杯子的總容量最多為 1.96 L。\n∵ 1.96 L < 2 L\n∴ 心如不能用她的杯子盛載所有果汁。",
+   "marks": null,
+   "kind_note": null,
+   "difficulty_level": "demanding",
+   "needs_review": []
+  },
+  {
+   "num": 9,
+   "source_exam": "香港中學會考 2008 卷二 第17題",
+   "exam_year": 2008,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "849 455 =",
+   "options": {
+    "A": "900 000 (準確至一位有效數字)",
+    "B": "849 500 (準確至最接近的百位)",
+    "C": "850 000 (準確至三位有效數字)",
+    "D": "849 450 (準確至最接近的十位)"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 10,
+   "source_exam": "香港中學文憑 2015 卷二 第4題",
+   "exam_year": 2015,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "0.037 294 529 =",
+   "options": {
+    "A": "0.038 (準確至二位有效數字)",
+    "B": "0.0372 (準確至三位小數)",
+    "C": "0.037 29 (準確至四位有效數字)",
+    "D": "0.037 295 (準確至五位小數)"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 11,
+   "source_exam": "香港中學文憑 2017 卷二 第4題",
+   "exam_year": 2017,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "0.005 678 901 2 =",
+   "options": {
+    "A": "0.005 67 (準確至六位小數)",
+    "B": "0.005 678 (準確至六位小數)",
+    "C": "0.005 679 (準確至六位有效數字)",
+    "D": "0.005 678 90 (準確至六位有效數字)"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 12,
+   "source_exam": "香港中學文憑 2017 卷二 第4題",
+   "exam_year": 2017,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "把 \\(\\frac{5\\pi }{6}\\) 化為小數，答案須準確至五位有效數字。",
+   "options": {
+    "A": "2.6179",
+    "B": "2.618",
+    "C": "2.6180",
+    "D": "2.618 00"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 13,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "\\(\\frac{6}{\\pi ^{3}}=\\)",
+   "options": {
+    "A": "0.1 (準確至一位有效數字)",
+    "B": "0.19 (準確至二位有效數字)",
+    "C": "0.193 (準確至三位小數)",
+    "D": "0.1940 (準確至四位小數)"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 14,
+   "source_exam": "香港中學文憑 2024 卷二 第4題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "\\(\\sqrt{132}=\\)",
+   "options": {
+    "A": "11.489 (準確至三位有效數字)",
+    "B": "11.49 (準確至二位小數)",
+    "C": "11.5 (準確至三位小數)",
+    "D": "12 (準確至最接近的整數)"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 15,
+   "source_exam": "香港中學文憑 2024 卷二 第4題",
+   "exam_year": 2024,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "\\(\\sqrt{216.5}=\\)",
+   "options": {
+    "A": "14 (準確至最接近的整數)",
+    "B": "14.7 (準確至三位有效數字)",
+    "C": "14.71 (準確至二位有效數字)",
+    "D": "14.713 (準確至三位小數)"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 16,
+   "source_exam": "香港中學文憑 2021 卷二 第5題",
+   "exam_year": 2021,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 x = 3.82 (準確至二位小數)，求 x 值的範圍。",
+   "options": {
+    "A": "\\(3.81 < x \\le 3.83\\)",
+    "B": "\\(3.81 \\le x < 3.83\\)",
+    "C": "\\(3.815 < x \\le 3.825\\)",
+    "D": "\\(3.815 \\le x < 3.825\\)"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 17,
+   "source_exam": "香港中學文憑 2025 卷二 第6題",
+   "exam_year": 2025,
+   "paper": "二",
+   "is_new": true,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 y = 2.68 (準確至二位小數)，求 y 值的範圍。",
+   "options": {
+    "A": "\\(2.67 < y \\le 2.69\\)",
+    "B": "\\(2.67 \\le y < 2.69\\)",
+    "C": "\\(2.675 < y \\le 2.685\\)",
+    "D": "\\(2.675 \\le y < 2.685\\)"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 18,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 b = 14.95 (準確至二位小數)，求 b 值的範圍。",
+   "options": {
+    "A": "\\(14.94 < b \\le 14.96\\)",
+    "B": "\\(14.94 \\le b < 14.96\\)",
+    "C": "\\(14.945 < b \\le 14.955\\)",
+    "D": "\\(14.945 \\le b < 14.955\\)"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "easy",
+   "needs_review": []
+  },
+  {
+   "num": 19,
+   "source_exam": "香港中學文憑 2023 卷二 第7題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 a = 25.6 (準確至三位有效數字)，求 a 值的範圍。",
+   "options": {
+    "A": "\\(25.5 < a \\le 25.7\\)",
+    "B": "\\(25.5 \\le a < 25.7\\)",
+    "C": "\\(25.55 < a \\le 25.65\\)",
+    "D": "\\(25.55 \\le a < 25.65\\)"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 20,
+   "source_exam": "香港中學文憑 2023 卷二 第7題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 y = 1400 (準確至三位有效數字)，求 y 值的範圍。",
+   "options": {
+    "A": "\\(1350 < y \\le 1450\\)",
+    "B": "\\(1350 \\le y < 1450\\)",
+    "C": "\\(1395 < y \\le 1405\\)",
+    "D": "\\(1395 \\le y < 1405\\)"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 21,
+   "source_exam": "香港中學文憑 2023 卷二 第7題",
+   "exam_year": 2023,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 z = 0.0760 (準確至三位有效數字)，求 z 值的範圍。",
+   "options": {
+    "A": "\\(0.0755 < z \\le 0.0765\\)",
+    "B": "\\(0.0755 \\le z < 0.0765\\)",
+    "C": "\\(0.075 95 < z \\le 0.076 05\\)",
+    "D": "\\(0.075 95 \\le z < 0.076 05\\)"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 22,
+   "source_exam": "香港中學文憑 2022 卷二 第6題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若把 a 上捨入至最接近的十位，則結果為 2830。求 a 值的範圍。",
+   "options": {
+    "A": "\\(2825 < a \\le 2830\\)",
+    "B": "\\(2825 \\le a < 2835\\)",
+    "C": "\\(2820 < a \\le 2830\\)",
+    "D": "\\(2830 \\le a < 2840\\)"
+   },
+   "answer": "C",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 23,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若把 b 上捨入至三位有效數字，則結果為 769。求 b 值的範圍。",
+   "options": {
+    "A": "\\(768 < b \\le 769\\)",
+    "B": "\\(769 \\le b < 770\\)",
+    "C": "\\(768.5 < b \\le 769\\)",
+    "D": "\\(768.5 \\le b < 769.5\\)"
+   },
+   "answer": "A",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 24,
+   "source_exam": "香港中學文憑 2022 卷二 第6題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若把 c 下捨入至最接近的整數，則結果為 57。求 c 值的範圍。",
+   "options": {
+    "A": "\\(56 < c \\le 57\\)",
+    "B": "\\(57 \\le c < 58\\)",
+    "C": "\\(57 < c \\le 57.5\\)",
+    "D": "\\(56.5 \\le c < 57.5\\)"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 25,
+   "source_exam": "香港中學文憑 2022 卷二 第6題",
+   "exam_year": 2022,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若把 d 下捨入至二位有效數字，則結果為 460。求 d 值的範圍。",
+   "options": {
+    "A": "\\(460 < d \\le 465\\)",
+    "B": "\\(455 \\le d < 465\\)",
+    "C": "\\(450 < d \\le 460\\)",
+    "D": "\\(460 \\le d < 470\\)"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 26,
+   "source_exam": "香港中學文憑 2019 卷二 第6題",
+   "exam_year": 2019,
+   "paper": "二",
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 \\(0.034 58 < x < 0.034 62\\)，則下列何者正確？",
+   "options": {
+    "A": "x = 0.034 (準確至二位小數)",
+    "B": "x = 0.034 (準確至二位有效數字)",
+    "C": "x = 0.0346 (準確至三位小數)",
+    "D": "x = 0.0346 (準確至三位有效數字)"
+   },
+   "answer": "D",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  },
+  {
+   "num": 27,
+   "source_exam": null,
+   "exam_year": null,
+   "paper": null,
+   "is_new": false,
+   "figure": null,
+   "kind": "mcq",
+   "stem": "若 \\(0.002 039 < y < 0.002 047\\)，則下列何者正確？",
+   "options": {
+    "A": "y = 0.0020 (準確至二位小數)",
+    "B": "y = 0.0020 (準確至二位有效數字)",
+    "C": "y = 0.002 04 (準確至三位小數)",
+    "D": "y = 0.002 04 (準確至三位有效數字)"
+   },
+   "answer": "B",
+   "solution": null,
+   "difficulty_level": "moderate",
+   "needs_review": []
+  }
+ ]
+}

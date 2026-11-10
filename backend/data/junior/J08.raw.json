@@ -1,0 +1,1869 @@
+{
+ "topic": "J-08",
+ "title": "課題 8\t百分法",
+ "source_files": [
+  "Junior_DSE_08c-2025.docx",
+  "Junior_DSE_Sol_08c-2025.docx"
+ ],
+ "key_points": [
+  "百分增加 / 百分減少",
+  "(a)\t增加的值 = 新值 − 原值 (b)\t百分增加 \\(=\\frac{\\text{增加的值}}{\\text{原值}}\\times 100\\%\\) (c)\t增加的值 = 原值 × 百分增加 (d)\t新值 = 原值 × (1 + 百分增加) | (a)\t減少的值 = 原值 − 新值 (b)\t百分減少 \\(=\\frac{\\text{減少的值}}{\\text{原值}}\\times 100\\%\\) (c)\t減少的值 = 原值 × 百分減少 (d)\t新值 = 原值 × (1 − 百分減少)",
+  "百分變化",
+  "(a)\t百分變化\\(=\\frac{\\text{新值}-\\text{原值}}{\\text{原值}}\\times 100\\%\\) (b)\t新值 = 原值 × (1 + 百分變化)",
+  "盈利 / 虧蝕",
+  "(a)\t盈利 = 售價 − 成本 (b)\t盈利百分率 \\(=\\frac{\\text{盈利}}{\\text{成本}}\\times 100\\%\\) (c)\t盈利 = 成本 × 盈利百分率 (d)\t售價 = 成本 × (1 + 盈利百分率) | (a)\t虧蝕 = 成本 − 售價 (b)\t虧蝕百分率 \\(=\\frac{\\text{虧蝕}}{\\text{成本}}\\times 100\\%\\) (c)\t虧蝕 = 成本 × 虧蝕百分率 (d)\t售價 = 成本 × (1 − 虧蝕百分率)",
+  "折扣",
+  "(a)\t折扣 = 標價 − 售價 (b)\t折扣百分率 \\(=\\frac{\\text{折扣}}{\\text{標價}}\\times 100\\%\\) (c)\t折扣 = 標價 × 折扣百分率 (d)\t售價 = 標價 × (1 − 折扣百分率)",
+  "以固定的率增加 / 減少",
+  "若數值 P 每期均以固定的率 r% 增加，則 n 期後新值 A 為： A = P(1 + r%)n， 其中 (1 + r%) 稱為增長因子。 | 若數值 P 每期均以固定的率 r% 減少，則 n 期後新值 A 為： A = P(1 − r%)n， 其中 (1 − r%) 稱為衰變因子。 注意： 若某產品的原值為 $P，而其價值以 r% 的\t  固定折舊率逐期下降，則在 n 期後它的新值 $A 也可按以上公式計算。",
+  "單利息",
+  "若以 $A 表示本利和、$P 表示本金、$I 表示單利息、r% 表示每期利率及 t 表示期數，則 (a)\tI = P × r% × t (b)\tA = P + I (c)\tA = P × (1 + r% × t)",
+  "複利息",
+  "若以 $A 表示本利和、$P 表示本金、$I 表示複利息、r% 表示每期利率及 n 表示期數，則 (a)\tA = P × (1 + r%)n (b)\tI = A − P (c)\tI = P × [(1 + r%)n − 1]"
+ ],
+ "questions": [
+  {
+   "num": 1,
+   "section": "open",
+   "lines": [
+    "1.\t在某健身中心中，女會員的人數較男會員的人數少 20%。男會員的人數與女會員的",
+    "人數之差為 150。求該健身中心中男會員的人數。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷一 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2020 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "一"
+  },
+  {
+   "num": 2,
+   "section": "open",
+   "lines": [
+    "2.\t在某幼稚園中，男孩的人數較女孩的人數多 40%。男孩的人數與女孩的人數之差為 \t30。求該幼稚園中男孩的人數。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷一 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2016 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2020 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "一"
+  },
+  {
+   "num": 3,
+   "section": "open",
+   "lines": [
+    "3.\t某派對有 240 名賓客且男賓客人數較女賓客人數多 50%。求男賓客人數與女賓客人數\t之差。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2016 卷一 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2016 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2016 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2016,
+   "paper": "一"
+  },
+  {
+   "num": 4,
+   "section": "open",
+   "lines": [
+    "4.\t某學校有 560 名學生且男生人數較女生人數少 25%。求男生人數與女生人數之差。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2016 卷一 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2012 卷一 第4題"
+   ],
+   "source": "香港中學文憑 2016 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2016,
+   "paper": "一"
+  },
+  {
+   "num": 5,
+   "section": "open",
+   "lines": [
+    "5.\t一個蘋果的售價較一個橙高 40%，而一個橙的售價較一個啤梨低 40%。已知一個橙的\t售價為 $4.5。",
+    "\t(a)\t求一個蘋果的售價。",
+    "\t(b)\t哪種水果最貴？試解釋你的答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2012 卷一 第4題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2012 卷一 第4題"
+   ],
+   "source": "香港中學文憑 2012 卷一 第4題",
+   "is_new": false,
+   "exam_year": 2012,
+   "paper": "一"
+  },
+  {
+   "num": 6,
+   "section": "open",
+   "lines": [
+    "6.\t志文的月薪較嘉希低 15%，而嘉希的月薪較心美高 15%。已知嘉希的月薪為 $39 100。",
+    "\t(a)\t求志文的月薪。",
+    "\t(b)\t誰的月薪最低？試解釋你的答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2012 卷一 第4題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2012 卷一 第4題",
+   "is_new": false,
+   "exam_year": 2012,
+   "paper": "一"
+  },
+  {
+   "num": 7,
+   "section": "open",
+   "lines": [
+    "7.\t某手錶以其標價七折售出。該手錶的售價為 $3290。",
+    "\t(a)\t求該手錶的標價。",
+    "\t(b)\t售出該手錶後，盈利百分率為 25%。求該手錶的成本。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷一 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2019 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "一"
+  },
+  {
+   "num": 8,
+   "section": "open",
+   "lines": [
+    "8.\t某背包以其標價八折售出。該背包的售價為 $1800。",
+    "\t(a)\t求該背包的標價。",
+    "\t(b)\t售出該背包後，虧蝕百分率為 10%。求該背包的成本。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷一 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷一 第6題"
+   ],
+   "source": "香港中學文憑 2019 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "一"
+  },
+  {
+   "num": 9,
+   "section": "open",
+   "lines": [
+    "9.\t某耳機的標價為 $650。該耳機現以其標價八折售出。",
+    "\t(a)\t求該耳機的售價。",
+    "\t(b)\t若盈利百分率為 30%，求該耳機的成本。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷一 第6題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷一 第6題"
+   ],
+   "source": "香港中學文憑 2014 卷一 第6題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "一"
+  },
+  {
+   "num": 10,
+   "section": "open",
+   "lines": [
+    "10.\t某計算機的標價為 $220。該計算機現以其標價九折售出。",
+    "\t(a)\t求該計算機的售價。",
+    "\t(b)\t若虧蝕百分率為 40%，求該計算機的成本。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷一 第6題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2015 卷一 第6題"
+   ],
+   "source": "香港中學文憑 2014 卷一 第6題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "一"
+  },
+  {
+   "num": 11,
+   "section": "open",
+   "lines": [
+    "11.\t某筆盒的成本為 $46。現售出該筆盒且盈利百分率為 50%。",
+    "\t(a)\t求該筆盒的售價。",
+    "\t(b)\t若該筆盒以其標價六折售出，求該筆盒的標價。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷一 第6題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2015 卷一 第6題"
+   ],
+   "source": "香港中學文憑 2015 卷一 第6題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "一"
+  },
+  {
+   "num": 12,
+   "section": "open",
+   "lines": [
+    "12.\t某項鍊的成本為 $320。現售出該項鍊且虧蝕百分率為 15%。",
+    "\t(a)\t求該項鍊的售價。",
+    "\t(b)\t若該項鍊以其標價八折售出，求該項鍊的標價。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷一 第6題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2015 卷一 第6題"
+   ],
+   "source": "香港中學文憑 2015 卷一 第6題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "一"
+  },
+  {
+   "num": 13,
+   "section": "open",
+   "lines": [
+    "13.\t某風筒的成本為 $325。若以其標價七五折售出該風筒，則盈利百分率為 20%。求該",
+    "\t風筒的標價。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷一 第6題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2015 卷一 第6題"
+   ],
+   "source": "香港中學文憑 2015 卷一 第6題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "一"
+  },
+  {
+   "num": 14,
+   "section": "open",
+   "lines": [
+    "14.\t某小提琴的成本為 $880。若以其標價八八折售出該小提琴，則盈利百分率為 15%。求該小提琴的標價。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷一 第6題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷一 第7題"
+   ],
+   "source": "香港中學文憑 2015 卷一 第6題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "一"
+  },
+  {
+   "num": 15,
+   "section": "open",
+   "lines": [
+    "15.\t某玩具的標價較其成本高 40%。該玩具以其標價八折售出並獲利 $15。求該玩具的\t標價。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷一 第7題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷一 第7題"
+   ],
+   "source": "香港中學文憑 2018 卷一 第7題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "一"
+  },
+  {
+   "num": 16,
+   "section": "open",
+   "lines": [
+    "16.\t某衣櫃的標價較其成本高 36%。該衣櫃以其標價四五折售出並虧蝕 $776。求該衣櫃的\t標價。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷一 第7題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷一 第6題"
+   ],
+   "source": "香港中學文憑 2018 卷一 第7題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "一"
+  },
+  {
+   "num": 17,
+   "section": "open",
+   "lines": [
+    "17.\t某文具套裝的標價較其成本高 20%。該文具套裝以其標價九折售出並獲利 $12。求該文具套裝的標價。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷一 第6題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷一 第6題"
+   ],
+   "source": "香港中學文憑 2024 卷一 第6題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "一"
+  },
+  {
+   "num": 18,
+   "section": "open",
+   "lines": [
+    "18.\t某背包的標價較其成本高 60%。該背包以其標價五五折售出並虧蝕 $33。求該背包的標價。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷一 第6題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷一 第6題"
+   ],
+   "source": "香港中學文憑 2024 卷一 第6題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "一"
+  },
+  {
+   "num": 19,
+   "section": "open",
+   "lines": [
+    "19.\t某椅子的標價較其成本高 $90。該椅子以其標價八折售出。售出該椅子後，盈利百分率\t為 25%。求該椅子的標價。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷一 第6題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷一 第6題"
+   ],
+   "source": "香港中學文憑 2021 卷一 第6題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "一"
+  },
+  {
+   "num": 20,
+   "section": "open",
+   "lines": [
+    "20.\t某打印機的標價較其成本高 $170。該打印機以其標價七五折售出。售出該打印機後，\t虧蝕百分率為 15%。求該打印機的標價。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷一 第6題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2021 卷一 第6題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "一"
+  },
+  {
+   "num": 21,
+   "section": "open",
+   "lines": [
+    "21.\t某電腦以其標價八折售出。售出該電腦後，盈利為 $400 且盈利百分率為 25%。求該",
+    "電腦的標價。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷一 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2022 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "一"
+  },
+  {
+   "num": 22,
+   "section": "open",
+   "lines": [
+    "22.\t某書以其標價七五折售出。售出該書後，虧蝕為 $5.4 且虧蝕百分率為 18%。求該書的",
+    "標價。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷一 第5題"
+   ],
+   "notes_trailing": [
+    "新題目",
+    "~香港中學文憑 2025 卷一 第7題"
+   ],
+   "source": "香港中學文憑 2022 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "一"
+  },
+  {
+   "num": 23,
+   "section": "open",
+   "lines": [
+    "23.\t某原子筆的售價為 $18。該原子筆以其標價九折售出。該原子筆的標價較其成本高 25%。",
+    "(a)\t求該原子筆的標價。",
+    "(b)\t求該原子筆的成本。",
+    "(c)\t判斷售出該原子筆後會錄得盈利還是虧蝕。試解釋你的答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "新題目",
+    "~香港中學文憑 2025 卷一 第7題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2025 卷一 第7題",
+    "新題目"
+   ],
+   "source": "香港中學文憑 2025 卷一 第7題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "一"
+  },
+  {
+   "num": 24,
+   "section": "open",
+   "lines": [
+    "24.\t某智能電話的售價為 $3240。該智能電話以其標價四五折售出。該智能電話的標價較其成本高 60%。",
+    "(a)\t求該智能電話的標價。",
+    "(b)\t求該智能電話的成本。",
+    "(c)\t判斷售出該智能電話後會錄得盈利還是虧蝕。試解釋你的答案。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "新題目"
+   ],
+   "notes_trailing": [],
+   "source": null,
+   "is_new": true,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 25,
+   "section": "mcq",
+   "lines": [
+    "25.\t某棋藝學會有 798 名會員。若男會員的人數較女會員少 10%，則男會員的人數為",
+    "\tA.\t378。\t\t\t\t\t\t\tB.\t380。",
+    "\tC.\t418。\t\t\t\t\t\t\tD.\t420。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷二 第9題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷二 第9題"
+   ],
+   "source": "香港中學文憑 2014 卷二 第9題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "二"
+  },
+  {
+   "num": 26,
+   "section": "mcq",
+   "lines": [
+    "26.\t某公司有 1320 名員工。若已婚員工的人數較未婚員工多 20%，則未婚員工的人數為",
+    "\tA.\t220。\t\t\t\t\t\t\tB.\t600。",
+    "\tC.\t720。\t\t\t\t\t\t\tD.\t1100。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷二 第9題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2012 卷二 第8題"
+   ],
+   "source": "香港中學文憑 2014 卷二 第9題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "二"
+  },
+  {
+   "num": 27,
+   "section": "mcq",
+   "lines": [
+    "27.\t在某圖書館中，15% 的書籍為小說類。若 40% 的小說類書籍及 80% 的非小說類書籍\t為英文書，則該圖書館的英文書所佔的百分數為",
+    "\tA.\t26%。\t\t\t\t\t\t\tB.\t46%。",
+    "\tC.\t54%。\t\t\t\t\t\t\tD.\t74%。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2012 卷二 第8題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2012 卷二 第8題"
+   ],
+   "source": "香港中學文憑 2012 卷二 第8題",
+   "is_new": false,
+   "exam_year": 2012,
+   "paper": "二"
+  },
+  {
+   "num": 28,
+   "section": "mcq",
+   "lines": [
+    "28.\t在某大學中，35% 的學生為男性。若 70% 的女學生及 40% 的男學生住在宿舍，則該",
+    "大學中住在宿舍的學生所佔的百分數為",
+    "\tA.\t40.5%。\t\t\t\t\t\t\tB.\t49.5%。",
+    "\tC.\t50.5%。\t\t\t\t\t\t\tD.\t59.5%。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2012 卷二 第8題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷二 第9題"
+   ],
+   "source": "香港中學文憑 2012 卷二 第8題",
+   "is_new": false,
+   "exam_year": 2012,
+   "paper": "二"
+  },
+  {
+   "num": 29,
+   "section": "mcq",
+   "lines": [
+    "29.\t在某補習社中，有 45% 學生佩戴眼鏡。已知該補習社中 75% 學生為女生且有 30% \t女生佩戴眼鏡。若該補習社中有 a% 男生佩戴眼鏡，則 a =",
+    "\tA.\t15。\t\t\t\t\t\t\tB.\t35。",
+    "\tC.\t50。\t\t\t\t\t\t\tD.\t90。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷二 第9題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷二 第9題"
+   ],
+   "source": "香港中學文憑 2021 卷二 第9題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二"
+  },
+  {
+   "num": 30,
+   "section": "mcq",
+   "lines": [
+    "30.\t在某城市中，19% 人口為老人。已知該城市中 55% 人口為男性且 28% 男性為老人。\t若該城市中 k% 女性為老人，則 k =",
+    "\tA.\t8。\t\t\t\t\t\t\t\tB.\t12。",
+    "\tC.\t16。\t\t\t\t\t\t\tD.\t20。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷二 第9題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷二 第11題"
+   ],
+   "source": "香港中學文憑 2021 卷二 第9題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "二"
+  },
+  {
+   "num": 31,
+   "section": "mcq",
+   "lines": [
+    "31.\t在某花園中，25% 的花為玫瑰且 m% 的玫瑰為紅色。在非玫瑰的花中，有 20% 為\n紅色的。在該花園中，紅色花的數目與玫瑰的數目相等。求 m。",
+    "\tA.\t20\t\t\t\t\t\t\t\tB.\t40",
+    "\tC.\t60\t\t\t\t\t\t\t\tD.\t80"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2024 卷二 第11題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷二 第11題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2024 卷二 第11題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "二"
+  },
+  {
+   "num": 32,
+   "section": "mcq",
+   "lines": [
+    "32.\t在某公司中，36% 的員工為男性且 a% 的男員工佩戴眼鏡。已知 27% 的女員工佩戴眼鏡。在該公司中，佩戴眼鏡的員工人數與男員工人數相等。求 a。",
+    "\tA.\t30\t\t\t\t\t\t\t\tB.\t48",
+    "\tC.\t52\t\t\t\t\t\t\t\tD.\t70"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2016 卷二 第10題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 33,
+   "section": "mcq",
+   "lines": [
+    "33.\t嘉文較寶怡高 10%，而寶怡較泳恩矮 10%。已知嘉文的身高為 148.5 cm。泳恩的身高\t為",
+    "\tA.\t147 cm。\t\t\t\t\t\t\tB.\t148.5 cm。",
+    "\tC.\t150 cm。\t\t\t\t\t\t\tD.\t180 cm。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2016 卷二 第10題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2016 卷二 第10題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2016 卷二 第10題",
+   "is_new": false,
+   "exam_year": 2016,
+   "paper": "二"
+  },
+  {
+   "num": 34,
+   "section": "mcq",
+   "lines": [
+    "34.\t高速公路 A 較高速公路 B 短 30%，而高速公路 B 較高速公路 C 長 30%。已知高速\t公路 A的長度為 9.1 km。高速公路 C 的長度為",
+    "\tA.\t8.281 km。\t\t\t\t\t\tB.\t9.1 km。",
+    "\tC.\t10 km。\t\t\t\t\t\t\tD.\t16.9 km。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷二 第9題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 35,
+   "section": "mcq",
+   "lines": [
+    "35.\t某汽車的成本較其售價低 a%。售出該汽車後，盈利百分率為 60%。求 a 的值。",
+    "\tA.\t37.5\t\t\t\t\t\t\t\tB.\t45",
+    "\tC.\t65\t\t\t\t\t\t\t\tD.\t62.5"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷二 第9題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷二 第9題"
+   ],
+   "source": "香港中學文憑 2020 卷二 第9題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "二"
+  },
+  {
+   "num": 36,
+   "section": "mcq",
+   "lines": [
+    "36.\t某電腦顯示器的成本較其售價高 k%。售出該電腦顯示器後，虧蝕百分率為 20%。求 k \t的值。",
+    "\tA.\t20\t\t\t\t\t\t\t\tB.\t25",
+    "\tC.\t75\t\t\t\t\t\t\t\tD.\t80"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷二 第9題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013 卷二 第10題"
+   ],
+   "source": "香港中學文憑 2020 卷二 第9題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "二"
+  },
+  {
+   "num": 37,
+   "section": "mcq",
+   "lines": [
+    "37.\t志偉售出兩隻手錶，每隻手錶的售價均為 $4950，其中一隻獲利 10%，而另一隻則",
+    "虧蝕 10%。完成該兩項交易後，志偉",
+    "\tA.\t虧蝕 $55。\t\t\t\t\t\tB.\t虧蝕 $100。",
+    "\tC.\t獲利 $55。\t\t\t\t\t\tD.\t既無獲利，又無虧蝕。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2013 卷二 第10題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013 卷二 第10題"
+   ],
+   "source": "香港中學文憑 2013 卷二 第10題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "二"
+  },
+  {
+   "num": 38,
+   "section": "mcq",
+   "lines": [
+    "38.\t雯心售出兩枚戒指，每枚戒指的售價均為 $8160，其中一枚獲利 20%，而另一枚則",
+    "虧蝕 20%。完成該兩項交易後，雯心",
+    "\tA.\t虧蝕 $680。\t\t\t\t\t\tB.\t虧蝕 $653。",
+    "\tC.\t獲利 $408。\t\t\t\t\t\tD.\t既無獲利，又無虧蝕。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2013 卷二 第10題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷二 第11題"
+   ],
+   "source": "香港中學文憑 2013 卷二 第10題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "二"
+  },
+  {
+   "num": 39,
+   "section": "mcq",
+   "lines": [
+    "39.\t某平底鍋的標價較其成本高 25%。該平底鍋以其標價的八五折售出並獲利 $34。求該平底鍋的成本。",
+    "\tA.\t$510\t\t\t\t\t\t\tB.\t$544",
+    "\tC.\t$646\t\t\t\t\t\t\tD.\t$680"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷二 第11題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷二 第11題"
+   ],
+   "source": "香港中學文憑 2023 卷二 第11題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "二"
+  },
+  {
+   "num": 40,
+   "section": "mcq",
+   "lines": [
+    "40.\t某背包的標價較其成本高 20%。該背包以其標價的六折售出並虧蝕 $203。求該背包的成本。",
+    "\tA.\t$725\t\t\t\t\t\t\tB.\t$870",
+    "\tC.\t$928\t\t\t\t\t\t\tD.\t$1073"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷二 第11題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷二 第15題"
+   ],
+   "source": "香港中學文憑 2023 卷二 第11題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "二"
+  },
+  {
+   "num": 41,
+   "section": "mcq",
+   "lines": [
+    "41.\t某扇形的角減少 20%，而它的半徑卻增加 m%。若該扇形的弧長維持不變，求 m 的\t值。",
+    "\tA.\t20\t\t\t\t\t\t\t\tB.\t25",
+    "\tC.\t80\t\t\t\t\t\t\t\tD.\t125"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷二 第15題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷二 第15題"
+   ],
+   "source": "香港中學文憑 2020 卷二 第15題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "二"
+  },
+  {
+   "num": 42,
+   "section": "mcq",
+   "lines": [
+    "42.\t某扇形的角增加 150%，而它的半徑卻減少 n%。若該扇形的弧長維持不變，求 n 的\t值。",
+    "\tA.\t20\t\t\t\t\t\t\t\tB.\t40",
+    "\tC.\t60\t\t\t\t\t\t\t\tD.\t150"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷二 第15題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷二 第10題"
+   ],
+   "source": "香港中學文憑 2020 卷二 第15題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "二"
+  },
+  {
+   "num": 43,
+   "section": "mcq",
+   "lines": [
+    "43.\t若扇形的角及半徑分別減少 a% 及 50% 使其面積減少 80%，則 a =",
+    "\tA.\t20。\t\t\t\t\t\t\tB.\t40。",
+    "\tC.\t60。\t\t\t\t\t\t\tD.\t80。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷二 第10題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷二 第10題"
+   ],
+   "source": "香港中學文憑 2014 卷二 第10題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "二"
+  },
+  {
+   "num": 44,
+   "section": "mcq",
+   "lines": [
+    "44.\t若扇形的角及半徑分別增加 b% 及 20% 使其面積增加 80%，則 b =",
+    "\tA.\t20。\t\t\t\t\t\t\tB.\t25。",
+    "\tC.\t75。\t\t\t\t\t\t\tD.\t80。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷二 第10題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2015 卷二 第9題"
+   ],
+   "source": "香港中學文憑 2014 卷二 第10題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "二"
+  },
+  {
+   "num": 45,
+   "section": "mcq",
+   "lines": [
+    "45.\t若某城市的罪案數目減少 10% 且隨後增加 20%，求該城市的罪案數目的百分變化。",
+    "\tA.\t−98%\t\t\t\t\t\t\tB.\t−88%",
+    "\tC.\t8%\t\t\t\t\t\t\t\tD.\t10%"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷二 第9題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2015 卷二 第9題"
+   ],
+   "source": "香港中學文憑 2015 卷二 第9題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "二"
+  },
+  {
+   "num": 46,
+   "section": "mcq",
+   "lines": [
+    "46.\t若某手錶的價值增加 80% 且隨後減少 70%，求該手錶的價值的百分變化。",
+    "\tA.\t−46%\t\t\t\t\t\t\tB.\t−44%",
+    "\tC.\t10%\t\t\t\t\t\t\t\tD.\t26%"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷二 第9題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷二 第11題"
+   ],
+   "source": "香港中學文憑 2015 卷二 第9題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "二"
+  },
+  {
+   "num": 47,
+   "section": "mcq",
+   "lines": [
+    "47.\t把 $2000 存入銀行，年利率為 12%，每季計算複利息一次。求 2 年後所得的本利\t和，準確至最接近的元。",
+    "\tA.\t$2480\t\t\t\t\t\t\tB.\t$2509",
+    "\tC.\t$2534\t\t\t\t\t\t\tD.\t$2539"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷二 第11題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷二 第11題"
+   ],
+   "source": "香港中學文憑 2019 卷二 第11題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "二"
+  },
+  {
+   "num": 48,
+   "section": "mcq",
+   "lines": [
+    "48.\t把 $30 000 存入銀行，年利率為 10%，每季計算複利息一次。求 4 年後所得的本利\t和，準確至最接近的元。",
+    "\tA.\t$42 000\t\t\t\t\t\t\tB.\t$43 923",
+    "\tC.\t$44 324\t\t\t\t\t\t\tD.\t$44 535"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷二 第11題"
+   ],
+   "notes_trailing": [
+    "新題目",
+    "~香港中學文憑 2025 卷二 第10題"
+   ],
+   "source": "香港中學文憑 2019 卷二 第11題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "二"
+  },
+  {
+   "num": 49,
+   "section": "mcq",
+   "lines": [
+    "49.\t把 $50 000 存入銀行，年利率為 6%，每半年計算複利息一次。求 3 年後所得的本利和，準確至最接近的元。",
+    "\tA.\t$59 000\t\t\t\t\t\t\tB.\t$59 703",
+    "\tC.\t$59 781\t\t\t\t\t\t\tD.\t$59 834"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "新題目",
+    "~香港中學文憑 2025 卷二 第10題"
+   ],
+   "notes_trailing": [
+    "新題目",
+    "~香港中學文憑 2025 卷二 第10題"
+   ],
+   "source": "香港中學文憑 2025 卷二 第10題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "二"
+  },
+  {
+   "num": 50,
+   "section": "mcq",
+   "lines": [
+    "50.\t把 $33 000 存入銀行，年利率為 7%，每月計算複利息一次。求 6 年後所得的本利和，準確至最接近的元。",
+    "\tA.\t$46 860\t\t\t\t\t\t\tB.\t$49 524",
+    "\tC.\t$50 043\t\t\t\t\t\t\tD.\t$50 163"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "新題目",
+    "~香港中學文憑 2025 卷二 第10題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2017 卷二 第10題"
+   ],
+   "source": "香港中學文憑 2025 卷二 第10題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "二"
+  },
+  {
+   "num": 51,
+   "section": "mcq",
+   "lines": [
+    "51.\t把 $13 000 存入銀行，年利率為 8%，每半年計算複利息一次。求 2 年後所得的",
+    "利息，準確至最接近的元。",
+    "\tA.\t$2080\t\t\t\t\t\t\tB.\t$2163",
+    "\tC.\t$2208\t\t\t\t\t\t\tD.\t$2232"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2017 卷二 第10題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2017 卷二 第10題"
+   ],
+   "source": "香港中學文憑 2017 卷二 第10題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "二"
+  },
+  {
+   "num": 52,
+   "section": "mcq",
+   "lines": [
+    "52.\t把 $96 000 存入銀行，年利率為 5%，每半年計算複利息一次。求 3 年後所得的",
+    "利息，準確至最接近的元。",
+    "\tA.\t$14 400\t\t\t\t\t\t\tB.\t$15 132",
+    "\tC.\t$15 331\t\t\t\t\t\t\tD.\t$15 501"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2017 卷二 第10題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷二 第11題"
+   ],
+   "source": "香港中學文憑 2017 卷二 第10題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "二"
+  },
+  {
+   "num": 53,
+   "section": "mcq",
+   "lines": [
+    "53.\t把 $2500 存入銀行，年利率為 12%，每月計算複利息一次。求 2 年後所得的利息，",
+    "準確至最接近的元。",
+    "\tA.\t$600\t\t\t\t\t\t\tB.\t$636",
+    "\tC.\t$667\t\t\t\t\t\t\tD.\t$674"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷二 第11題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷二 第11題"
+   ],
+   "source": "香港中學文憑 2022 卷二 第11題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二"
+  },
+  {
+   "num": 54,
+   "section": "mcq",
+   "lines": [
+    "54.\t把 $26 000 存入銀行，年利率為 10%，每月計算複利息一次。求 4.5 年後所得的",
+    "利息，準確至最接近的元。",
+    "\tA.\t$13 925\t\t\t\t\t\t\tB.\t$14 335",
+    "\tC.\t$14 551\t\t\t\t\t\t\tD.\t$14 700"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷二 第11題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2022 卷二 第11題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二"
+  }
+ ],
+ "solutions": [
+  {
+   "num": 1,
+   "section": "open",
+   "lines": [
+    "1.\t設男會員的人數為 n，",
+    "則女會員的人數為 n × (1 − 20%)，即 0.8n。",
+    "∴\t\\(\\begin{array}{l}n-0.8n=150\\\\ 0.2n=150\\\\ n=150\\div 0.2\\\\ =750\\end{array}\\)",
+    "∴\t男會員的人數是 750。"
+   ],
+   "images": []
+  },
+  {
+   "num": 2,
+   "section": "open",
+   "lines": [
+    "2.\t設女孩的人數為 n，",
+    "則男孩的人數為 n × (1 + 40%)，即 1.4n。",
+    "∴\t\\(\\begin{array}{l}1.4n-n=30\\\\ 0.4n=30\\\\ n=30\\div 0.4\\\\ =75\\end{array}\\)",
+    "男孩的人數",
+    "\\(\\begin{array}{l}=1.4(75)\\\\ =\\underline{105}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 3,
+   "section": "open",
+   "lines": [
+    "3.\t設女賓客人數為 n，",
+    "則男賓客人數為 n × (1 + 50%)，即 1.5n。",
+    "∴\t\\(\\begin{array}{l}1.5n+n=240\\\\ 2.5n=240\\\\ n=240\\div 2.5\\\\ =96\\end{array}\\)",
+    "男賓客人數與女賓客人數之差",
+    "\\(\\begin{array}{l}=1.5(96)-96\\\\ =144-96\\\\ =\\underline{48}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 4,
+   "section": "open",
+   "lines": [
+    "4.\t設女生人數為 n，",
+    "則男生人數為 n × (1 − 25%)，即 0.75n。",
+    "∴\t\\(\\begin{array}{l}0.75n+n=560\\\\ 1.75n=560\\\\ n=560\\div 1.75\\\\ =320\\end{array}\\)",
+    "男生人數與女生人數之差",
+    "\\(\\begin{array}{l}=320-0.75(320)\\\\ =320-240\\\\ =\\underline{80}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 5,
+   "section": "open",
+   "lines": [
+    "5.\t(a)\t一個蘋果的售價\\(\\begin{array}{l}=\\$4.5\\times (1+40\\%)\\\\ =\\$4.5\\times 1.4\\\\ =\\underline{\\$6.3}\\end{array}\\)",
+    "(b)\t設一個啤梨的售價為 $x。",
+    "\t\t\t\\(\\begin{array}{l}x\\times (1-40\\%)=4.5\\\\ x=4.5\\div (1-40\\%)\\\\ =4.5\\div 0.6\\\\ =7.5\\end{array}\\)",
+    "\t\t∴\t一個啤梨的售價是 $7.5。",
+    "\t    ∴\t啤梨最貴。"
+   ],
+   "images": []
+  },
+  {
+   "num": 6,
+   "section": "open",
+   "lines": [
+    "6.\t(a)\t志文的月薪\\(\\begin{array}{l}=\\$39100\\times (1-15\\%)\\\\ =\\$39100\\times 0.85\\\\ =\\underline{\\$33235}\\end{array}\\)",
+    "(b)\t設心美的月薪為 $x。",
+    "\t\t\t\\(\\begin{array}{l}x\\times (1+15\\%)=39100\\\\ x=39100\\div (1+15\\%)\\\\ =39100\\div 1.15\\\\ =34000\\end{array}\\)",
+    "\t\t∴\t心美的月薪是 $34 000。",
+    "\t    ∴\t志文的月薪最低。"
+   ],
+   "images": []
+  },
+  {
+   "num": 7,
+   "section": "open",
+   "lines": [
+    "7.\t(a)\t設該手錶的標價為 $x。",
+    "\t\t\t\\(\\begin{array}{l}x\\times 70\\%=3290\\\\ x=3290\\div 0.7\\\\ =4700\\end{array}\\)",
+    "\t\t∴\t該手錶的標價是 $4700。",
+    "\t(b)\t設該手錶的成本為 $c。",
+    "\t\t\t\\(\\begin{array}{l}c\\times (1+25\\%)=3290\\\\ c=3290\\div (1+25\\%)\\\\ =3290\\div 1.25\\\\ =2632\\end{array}\\)",
+    "\t    ∴\t該手錶的成本是 $2632。"
+   ],
+   "images": []
+  },
+  {
+   "num": 8,
+   "section": "open",
+   "lines": [
+    "8.\t(a)\t設該背包的標價為 $x。",
+    "\t\t\t\\(\\begin{array}{l}x\\times 80\\%=1800\\\\ x=1800\\div 0.8\\\\ =2250\\end{array}\\)",
+    "\t\t∴\t該背包的標價是 $2250。",
+    "\t(b)\t設該背包的成本為 $c。",
+    "\t\t\t\\(\\begin{array}{l}c\\times (1-10\\%)=1800\\\\ c=1800\\div (1-10\\%)\\\\ =1800\\div 0.9\\\\ =2000\\end{array}\\)",
+    "\t    ∴\t該背包的成本是 $2000。"
+   ],
+   "images": []
+  },
+  {
+   "num": 9,
+   "section": "open",
+   "lines": [
+    "9.\t(a)\t售價\\(\\begin{array}{l}=\\$650\\times 80\\%\\\\ =\\$650\\times 0.8\\\\ =\\underline{\\$520}\\end{array}\\)",
+    "(b)\t設該耳機的成本為 $c。",
+    "\t\t\t\\(\\begin{array}{l}c\\times (1+30\\%)=520\\\\ c=520\\div (1+30\\%)\\\\ =520\\div 1.3\\\\ =400\\end{array}\\)",
+    "\t\t∴\t該耳機的成本是 $400。"
+   ],
+   "images": []
+  },
+  {
+   "num": 10,
+   "section": "open",
+   "lines": [
+    "10.\t(a)\t售價\\(\\begin{array}{l}=\\$220\\times 90\\%\\\\ =\\$220\\times 0.9\\\\ =\\underline{\\$198}\\end{array}\\)",
+    "(b)\t設該計算機的成本為 $c。",
+    "\t\t\t\\(\\begin{array}{l}c\\times (1-40\\%)=198\\\\ c=198\\div (1-40\\%)\\\\ =198\\div 0.6\\\\ =330\\end{array}\\)",
+    "\t\t∴\t該計算機的成本是 $330。"
+   ],
+   "images": []
+  },
+  {
+   "num": 11,
+   "section": "open",
+   "lines": [
+    "11.\t(a)\t售價\\(\\begin{array}{l}=\\$46\\times (1+50\\%)\\\\ =\\$46\\times 1.5\\\\ =\\underline{\\$69}\\end{array}\\)",
+    "(b)\t設該筆盒的標價為 $c。",
+    "\t\t\t\\(\\begin{array}{l}c\\times 60\\%=69\\\\ c=69\\div 0.6\\\\ =115\\end{array}\\)",
+    "\t\t∴\t該筆盒的標價是 $115。"
+   ],
+   "images": []
+  },
+  {
+   "num": 12,
+   "section": "open",
+   "lines": [
+    "12.\t(a)\t售價\\(\\begin{array}{l}=\\$320\\times (1-15\\%)\\\\ =\\$320\\times 0.85\\\\ =\\underline{\\$272}\\end{array}\\)",
+    "(b)\t設該項鍊的標價為 $c。",
+    "\t\t\t\\(\\begin{array}{l}c\\times 80\\%=272\\\\ c=272\\div 0.8\\\\ =340\\end{array}\\)",
+    "\t\t∴\t該項鍊的標價是 $340。"
+   ],
+   "images": []
+  },
+  {
+   "num": 13,
+   "section": "open",
+   "lines": [
+    "13.\t售價\\(\\begin{array}{l}=\\$325\\times (1+20\\%)\\\\ =\\$325\\times 1.2\\\\ =\\$390\\end{array}\\)",
+    "設該風筒的標價為 $c。",
+    "\t\t\\(\\begin{array}{l}c\\times 75\\%=390\\\\ c=390\\div 0.75\\\\ =520\\end{array}\\)",
+    "\t∴\t該風筒的標價是 $520。"
+   ],
+   "images": []
+  },
+  {
+   "num": 14,
+   "section": "open",
+   "lines": [
+    "14.\t售價\\(\\begin{array}{l}=\\$880\\times (1+15\\%)\\\\ =\\$880\\times 1.15\\\\ =\\$1012\\end{array}\\)",
+    "設該小提琴的標價為 $c。",
+    "\t\t\\(\\begin{array}{l}c\\times 88\\%=1012\\\\ c=1012\\div 0.88\\\\ =1150\\end{array}\\)",
+    "\t∴\t該小提琴的標價是 $1150。"
+   ],
+   "images": []
+  },
+  {
+   "num": 15,
+   "section": "open",
+   "lines": [
+    "15.\t設該玩具的成本為 $c。",
+    "標價\\(\\begin{array}{l}=\\$c\\times (1+40\\%)\\\\ =\\$c\\times 1.4\\\\ =\\$1.4c\\end{array}\\)",
+    "售價 = $(c + 15)",
+    "\t\t\\(\\begin{array}{l}1.4c\\times 80\\%=c+15\\\\ 1.4c\\times 0.8=c+15\\\\ 1.12c=c+15\\\\ 0.12c=15\\\\ c=125\\end{array}\\)",
+    "∴\t該玩具的標價\\(\\begin{array}{l}=\\$1.4\\times 125\\\\ =\\underline{\\$175}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 16,
+   "section": "open",
+   "lines": [
+    "16.\t設該衣櫃的成本為 $c。",
+    "標價\\(\\begin{array}{l}=\\$c\\times (1+36\\%)\\\\ =\\$c\\times 1.36\\\\ =\\$1.36c\\end{array}\\)",
+    "售價 = $(c − 776)",
+    "\t\t\\(\\begin{array}{l}1.36c\\times 45\\%=c-776\\\\ 1.36c\\times 0.45=c-776\\\\ 0.612c=c-776\\\\ 776=0.388c\\\\ c=2000\\end{array}\\)",
+    "∴\t該衣櫃的標價\\(\\begin{array}{l}=\\$1.36\\times 2000\\\\ =\\underline{\\$2720}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 17,
+   "section": "open",
+   "lines": [
+    "17.\t設該文具套裝的成本為 $c。",
+    "標價\\(\\begin{array}{l}=\\$c\\times (1+20\\%)\\\\ =\\$c\\times 1.2\\\\ =\\$1.2c\\end{array}\\)",
+    "售價 = $(c + 12)",
+    "\t\\(\\begin{array}{l}1.2c\\times 90\\%=c+12\\\\ 1.2c\\times 0.9=c+12\\\\ 1.08c=c+12\\\\ 0.08c=12\\\\ c=150\\end{array}\\)",
+    "∴\t該文具套裝的標價\\(\\begin{array}{l}=\\$1.2\\times 150\\\\ =\\underline{\\$180}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 18,
+   "section": "open",
+   "lines": [
+    "18.\t設該背包的成本為 $c。",
+    "標價\\(\\begin{array}{l}=\\$c\\times (1+60\\%)\\\\ =\\$c\\times 1.6\\\\ =\\$1.6c\\end{array}\\)",
+    "售價 = $(c − 33)",
+    "\t\\(\\begin{array}{l}1.6c\\times 55\\%=c-33\\\\ 1.6c\\times 0.55=c-33\\\\ 0.88c=c-33\\\\ 33=0.12c\\\\ c=275\\end{array}\\)",
+    "∴\t該背包的標價\\(\\begin{array}{l}=\\$1.6\\times 275\\\\ =\\underline{\\$440}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 19,
+   "section": "open",
+   "lines": [
+    "19.\t設該椅子的標價為 $x。",
+    "成本 = $(x − 90)",
+    "售價\\(\\begin{array}{l}=\\$x\\times 80\\%\\\\ =\\$x\\times 0.8\\\\ =\\$0.8x\\end{array}\\)",
+    "\t\\(\\begin{array}{l}0.8x=(x-90)\\times (1+25\\%)\\\\ 0.8x=(x-90)\\times 1.25\\\\ 0.8x=1.25x-112.5\\\\ 112.5=0.45x\\\\ x=250\\end{array}\\)",
+    "∴\t該椅子的標價是 $250。"
+   ],
+   "images": []
+  },
+  {
+   "num": 20,
+   "section": "open",
+   "lines": [
+    "20.\t設該打印機的標價為 $x。",
+    "成本 = $(x − 170)",
+    "售價\\(\\begin{array}{l}=\\$x\\times 75\\%\\\\ =\\$x\\times 0.75\\\\ =\\$0.75x\\end{array}\\)",
+    "\t\\(\\begin{array}{l}0.75x=(x-170)\\times (1-15\\%)\\\\ 0.75x=(x-170)\\times 0.85\\\\ 0.75x=0.85x-144.5\\\\ 144.5=0.1x\\\\ x=1445\\end{array}\\)",
+    "∴\t該打印機的標價是 $1445。"
+   ],
+   "images": []
+  },
+  {
+   "num": 21,
+   "section": "open",
+   "lines": [
+    "21.\t設該電腦的成本為 $c。",
+    "\\(\\begin{array}{l}c\\times 25\\%=400\\\\ 0.25c=400\\\\ c=1600\\end{array}\\)",
+    "\t∴\t該電腦的成本是 $1600。",
+    "售價\\(\\begin{array}{l}=\\$(1600+400)\\\\ =\\$2000\\end{array}\\)",
+    "設該電腦的標價為 $x。",
+    "\\(\\begin{array}{l}x\\times 80\\%=2000\\\\ x=2000\\div 0.8\\\\ =2500\\end{array}\\)",
+    "\t∴\t該電腦的標價是 $2500。"
+   ],
+   "images": []
+  },
+  {
+   "num": 22,
+   "section": "open",
+   "lines": [
+    "22.\t設該書的成本為 $c。",
+    "\\(\\begin{array}{l}c\\times 18\\%=5.4\\\\ 0.18c=5.4\\\\ c=30\\end{array}\\)",
+    "\t∴\t該書的成本是 $30。",
+    "售價\\(\\begin{array}{l}=\\$(30-5.4)\\\\ =\\$24.6\\end{array}\\)",
+    "設該書的標價為 $x。",
+    "\\(\\begin{array}{l}x\\times 75\\%=24.6\\\\ x=24.6\\div 0.75\\\\ =32.8\\end{array}\\)",
+    "\t∴\t該書的標價是 $32.8。"
+   ],
+   "images": []
+  },
+  {
+   "num": 23,
+   "section": "open",
+   "lines": [
+    "23.\t(a)\t設該原子筆的標價為 $m。",
+    "\t\\(\\begin{array}{l}m\\times 90\\%=18\\\\ 0.9m=18\\\\ m=20\\end{array}\\)",
+    "\t∴\t該原子筆的標價是 $20。",
+    "\t(b)\t設該原子筆的成本為 $c。",
+    "\t\\(\\begin{array}{l}c\\times (1+25\\%)=20\\\\ 1.25c=20\\\\ c=16\\end{array}\\)",
+    "\t∴\t該原子筆的成本是 $16。",
+    "\t(c)\t∵\t該原子筆的售價 > 該原子筆的成本",
+    "\t\t∴\t售出該原子筆後會錄得盈利。"
+   ],
+   "images": []
+  },
+  {
+   "num": 24,
+   "section": "open",
+   "lines": [
+    "24.\t(a)\t設該智能電話的標價為 $m。",
+    "\t\\(\\begin{array}{l}m\\times 45\\%=3240\\\\ 0.45m=3240\\\\ m=7200\\end{array}\\)",
+    "\t∴\t該智能電話的標價是 $7200。",
+    "\t(b)\t設該智能電話的成本為 $c。",
+    "\t\\(\\begin{array}{l}c\\times (1+60\\%)=7200\\\\ 1.6c=7200\\\\ c=4500\\end{array}\\)",
+    "\t∴\t該智能電話的成本是 $4500。",
+    "\t(c)\t∵\t該智能電話的售價 < 該智能電話的成本",
+    "\t\t∴\t售出該智能電話後會錄得虧蝕。"
+   ],
+   "images": []
+  },
+  {
+   "num": 25,
+   "section": "mcq",
+   "lines": [
+    "25.\t A",
+    "\t設女會員的人數為 n，",
+    "則男會員的人數為 n × (1 – 10%)，即 0.9n。",
+    "\t\\(\\begin{array}{l}0.9n+n=798\\\\ 1.9n=798\\\\ n=420\\end{array}\\)",
+    "男會員的人數\\(\\begin{array}{l}=0.9\\times 420\\\\ =\\underline{378}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 26,
+   "section": "mcq",
+   "lines": [
+    "26.\t B",
+    "\t設未婚員工的人數為 n，",
+    "則已婚員工的人數為 n × (1 + 20%)，即 1.2n。",
+    "\t\\(\\begin{array}{l}1.2n+n=1320\\\\ 2.2n=1320\\\\ n=600\\end{array}\\)",
+    "∴\t未婚員工的人數是 600。"
+   ],
+   "images": []
+  },
+  {
+   "num": 27,
+   "section": "mcq",
+   "lines": [
+    "27.\t D",
+    "設該圖書館的書籍總數目為 n。",
+    "英文書數目",
+    "\\(\\begin{array}{l}=n\\times 15\\%\\times 40\\%+n\\times (1-15\\%)\\times 80\\%\\\\ =n\\times 0.15\\times 0.5+n\\times 0.85\\times 0.8\\\\ =0.74n\\end{array}\\)",
+    "所求的百分數\\(\\begin{array}{l}=\\frac{0.74n}{n}\\times 100\\%\\\\ =\\underline{74\\%}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 28,
+   "section": "mcq",
+   "lines": [
+    "28.\t D",
+    "設該大學的學生總人數為 n。",
+    "住在宿舍的學生人數",
+    "\\(\\begin{array}{l}=n\\times 35\\%\\times 40\\%+n\\times (1-35\\%)\\times 70\\%\\\\ =n\\times 0.35\\times 0.4+n\\times 0.65\\times 0.7\\\\ =0.595n\\end{array}\\)",
+    "所求的百分數\\(\\begin{array}{l}=\\frac{0.595n}{n}\\times 100\\%\\\\ =\\underline{59.5\\%}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 29,
+   "section": "mcq",
+   "lines": [
+    "29.\t D",
+    "設該補習社的學生總人數為 n。",
+    "∵\t          佩戴眼鏡的學生人數 = n × 45%",
+    "∴\t\\(\\begin{array}{l}n\\times 75\\%\\times 30\\%+n\\times (1-75\\%)\\times a\\%=0.45n\\\\ 0.75\\times 0.3+0.25\\times a\\%=0.45\\\\ 0.25\\times a\\%=0.225\\\\ a\\%=0.9\\\\ a=\\underline{90}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 30,
+   "section": "mcq",
+   "lines": [
+    "30.\t A",
+    "設該城市的人口為 n。",
+    "∵\t                    老人人口 = n × 19%",
+    "∴\t\\(\\begin{array}{l}n\\times 55\\%\\times 28\\%+n\\times (1-55\\%)\\times k\\%=0.19n\\\\ 0.55\\times 0.28+0.45\\times k\\%=0.19\\\\ 0.45\\times k\\%=0.036\\\\ k\\%=0.08\\\\ k=\\underline{8}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 31,
+   "section": "mcq",
+   "lines": [
+    "31.\t B",
+    "設該花園中花的數目為 n。",
+    "∵\t                紅色花的數目 = 玫瑰的數目",
+    "∴\t\\(\\begin{array}{l}n\\times 25\\%\\times m\\%+n\\times (1-25\\%)\\times 20\\%=n\\times 25\\%\\\\ 0.25\\times m\\%+0.75\\times 0.2=0.25\\\\ 0.25\\times m\\%=0.1\\\\ m\\%=0.4\\\\ m=\\underline{40}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 32,
+   "section": "mcq",
+   "lines": [
+    "32.\t C",
+    "設該公司的員工人數為 n。",
+    "∵\t          佩戴眼鏡的員工人數 = 男員工人數",
+    "∴\t\\(\\begin{array}{l}n\\times 36\\%\\times a\\%+n\\times (1-36\\%)\\times 27\\%=n\\times 36\\%\\\\ 0.36\\times a\\%+0.64\\times 0.27=0.36\\\\ 0.36\\times a\\%=0.1872\\\\ a\\%=0.52\\\\ a=\\underline{52}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 33,
+   "section": "mcq",
+   "lines": [
+    "33.\t C",
+    "設寶怡的身高為 s cm。",
+    "\t\t\\(\\begin{array}{l}s\\times (1+10\\%)=148.5\\\\ s=148.5\\div (1+10\\%)\\\\ =148.5\\div 1.1\\\\ =135\\end{array}\\)",
+    "∴\t寶怡的身高是 135 cm。",
+    "設泳恩的身高為 t cm。",
+    "\t\t\\(\\begin{array}{l}t\\times (1-10\\%)=135\\\\ t=135\\div (1-10\\%)\\\\ =135\\div 0.9\\\\ =150\\end{array}\\)",
+    "∴\t泳恩的身高是 150 cm。"
+   ],
+   "images": []
+  },
+  {
+   "num": 34,
+   "section": "mcq",
+   "lines": [
+    "34.\t C",
+    "設高速公路 B 的長度為 s km。",
+    "\t\t\\(\\begin{array}{l}s\\times (1-30\\%)=9.1\\\\ s=9.1\\div (1-30\\%)\\\\ =9.1\\div 0.7\\\\ =13\\end{array}\\)",
+    "∴\t高速公路 B 的長度是 13 km。",
+    "設高速公路 C 的長度為 t km。",
+    "\t\t\\(\\begin{array}{l}t\\times (1+30\\%)=13\\\\ t=13\\div (1+30\\%)\\\\ =13\\div 1.3\\\\ =10\\end{array}\\)",
+    "∴\t高速公路 C 的長度是 10 km。"
+   ],
+   "images": []
+  },
+  {
+   "num": 35,
+   "section": "mcq",
+   "lines": [
+    "35.\t A",
+    "設該汽車的售價為 $p。",
+    "成本 = $p × (1 − a%)",
+    "\t\\(\\begin{array}{l}p=p\\times (1-a\\%)\\times (1+60\\%)\\\\ 1=(1-a\\%)\\times (1+60\\%)\\\\ 0.625=1-a\\%\\\\ a\\%=0.375\\\\ a=\\underline{37.5}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 36,
+   "section": "mcq",
+   "lines": [
+    "36.\t B",
+    "設該電腦顯示器的售價為 $p。",
+    "成本 = $p × (1 + k%)",
+    "\\(\\begin{array}{l}p=p\\times (1+k\\%)\\times (1-20\\%)\\\\ 1=(1+k\\%)\\times (1-20\\%)\\\\ 1.25=1+k\\%\\\\ k\\%=0.25\\\\ k=\\underline{25}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 37,
+   "section": "mcq",
+   "lines": [
+    "37.\t B",
+    "\t設售出後獲利的手錶的成本為 $a。",
+    "\t\t\\(\\begin{array}{l}a\\times (1+10\\%)=4950\\\\ a=4950\\div (1+10\\%)\\\\ =4950\\div 1.1\\\\ =4500\\end{array}\\)",
+    "∴\t售出後獲利的手錶的成本是 $4500。",
+    "設售出後虧蝕的手錶的成本為 $b。",
+    "\t\t\\(\\begin{array}{l}b\\times (1-10\\%)=4950\\\\ b=4950\\div (1-10\\%)\\\\ =4950\\div 0.9\\\\ =5500\\end{array}\\)",
+    "∴\t售出後虧蝕的手錶的成本是 $5500。",
+    "總成本\\(\\begin{array}{l}=\\$(4500+5500)\\\\ =\\$10000\\end{array}\\)",
+    "總售價\\(\\begin{array}{l}=\\$(4950+4950)\\\\ =\\$9900\\end{array}\\)",
+    "\t\t∵\t總售價 ($9900) < 總成本 ($10 000)",
+    "\t\t∴\t志偉會虧蝕。",
+    "虧蝕\\(\\begin{array}{l}=\\$(10000-9900)\\\\ =\\$100\\end{array}\\)",
+    "\t\t∴\t志偉虧蝕 $100。"
+   ],
+   "images": []
+  },
+  {
+   "num": 38,
+   "section": "mcq",
+   "lines": [
+    "38.\t A",
+    "\t設售出後獲利的戒指的成本為 $a。",
+    "\t\t\\(\\begin{array}{l}a\\times (1+20\\%)=8160\\\\ a=8160\\div (1+20\\%)\\\\ =8160\\div 1.2\\\\ =6800\\end{array}\\)",
+    "∴\t售出後獲利的戒指的成本是 $6800。",
+    "設售出後虧蝕的戒指的成本為 $b。",
+    "\t\t\\(\\begin{array}{l}b\\times (1-20\\%)=8160\\\\ b=8160\\div (1-20\\%)\\\\ =8160\\div 0.8\\\\ =10200\\end{array}\\)",
+    "∴\t售出後虧蝕的戒指的成本是 $10 200。",
+    "總成本\\(\\begin{array}{l}=\\$(6800+10200)\\\\ =\\$17000\\end{array}\\)",
+    "總售價\\(\\begin{array}{l}=\\$(8160+8160)\\\\ =\\$16320\\end{array}\\)",
+    "\t\t∵\t總售價 ($16 320) < 總成本 ($17 000)",
+    "\t\t∴\t雯心會虧蝕。",
+    "虧蝕\\(\\begin{array}{l}=\\$(17000-16320)\\\\ =\\$680\\end{array}\\)",
+    "\t\t∴\t雯心虧蝕 $680。"
+   ],
+   "images": []
+  },
+  {
+   "num": 39,
+   "section": "mcq",
+   "lines": [
+    "39.\t B",
+    "\t設該平底鍋的成本為 $c。",
+    "\t標價\\(\\begin{array}{l}=\\$c\\times (1+25\\%)\\\\ =\\$c\\times 1.25\\\\ =\\$1.25c\\end{array}\\)",
+    "\t售價\\(\\begin{array}{l}=\\$1.25c\\times 85\\%\\\\ =\\$1.25c\\times 0.85\\\\ =\\$1.0625c\\end{array}\\)",
+    "\t\\(\\begin{array}{l}1.0625c=c+34\\\\ 0.0625c=34\\\\ c=544\\end{array}\\)",
+    "\t∴\t該平底鍋的成本是 $544。"
+   ],
+   "images": []
+  },
+  {
+   "num": 40,
+   "section": "mcq",
+   "lines": [
+    "40.\t A",
+    "\t設該背包的成本為 $c。",
+    "\t標價\\(\\begin{array}{l}=\\$c\\times (1+20\\%)\\\\ =\\$c\\times 1.2\\\\ =\\$1.2c\\end{array}\\)",
+    "\t售價\\(\\begin{array}{l}=\\$1.2c\\times 60\\%\\\\ =\\$1.2c\\times 0.6\\\\ =\\$0.72c\\end{array}\\)",
+    "\t\\(\\begin{array}{l}0.72c=c-203\\\\ 203=0.28c\\\\ c=725\\end{array}\\)",
+    "\t∴\t該背包的成本是 $725。"
+   ],
+   "images": []
+  },
+  {
+   "num": 41,
+   "section": "mcq",
+   "lines": [
+    "41.\t B",
+    "\t設該扇形原來的角和半徑分別為 θ 和 r。",
+    "該扇形原來的ֹ弧長\\(=\\frac{\\theta }{360^{\\circ}}\\times 2\\pi r\\)",
+    "該扇形新的弧長\\(\\begin{array}{l}=\\frac{\\theta \\times (1-20\\%)}{360^{\\circ}}\\times 2\\pi \\times [r\\times (1+m\\%)]\\\\ =\\frac{0.8\\theta }{360^{\\circ}}\\times 2\\pi r(1+m\\%)\\end{array}\\)",
+    "∴\t\\(\\begin{array}{l}\\frac{0.8\\theta }{360^{\\circ}}\\times 2\\pi r(1+m\\%)=\\frac{\\theta }{360^{\\circ}}\\times 2\\pi r\\\\ 0.8\\times (1+m\\%)=1\\\\ 1+m\\%=1.25\\\\ m\\%=0.25\\\\ m=\\underline{25}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 42,
+   "section": "mcq",
+   "lines": [
+    "42.\t C",
+    "設該扇形原來的角和半徑分別為 θ 和 r。",
+    "該扇形原來的ֹ弧長\\(=\\frac{\\theta }{360^{\\circ}}\\times 2\\pi r\\)",
+    "該扇形新的弧長\\(\\begin{array}{l}=\\frac{\\theta \\times (1+150\\%)}{360^{\\circ}}\\times 2\\pi \\times [r\\times (1-n\\%)]\\\\ =\\frac{2.5\\theta }{360^{\\circ}}\\times 2\\pi r(1-n\\%)\\end{array}\\)",
+    "∴\t\\(\\begin{array}{l}\\frac{2.5\\theta }{360^{\\circ}}\\times 2\\pi r(1-n\\%)=\\frac{\\theta }{360^{\\circ}}\\times 2\\pi r\\\\ 2.5\\times (1-n\\%)=1\\\\ 1-n\\%=0.4\\\\ n\\%=0.6\\\\ n=\\underline{60}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 43,
+   "section": "mcq",
+   "lines": [
+    "43.\t A",
+    "設該扇形原來的角和半徑分別為 θ 和 r。",
+    "該扇形原來的面積\\(=\\frac{\\theta }{360^{\\circ}}\\times \\pi r^{2}\\)",
+    "該扇形新的面積\\(\\begin{array}{l}=\\frac{\\theta \\times (1-a\\%)}{360^{\\circ}}\\times \\pi \\times [r\\times (1-50\\%)]^{2}\\\\ =\\frac{\\theta (1-a\\%)}{360^{\\circ}}\\times \\pi \\times 0.25r^{2}\\end{array}\\)",
+    "∴\t\\(\\begin{array}{l}\\frac{\\theta (1-a\\%)}{360^{\\circ}}\\times \\pi \\times 0.25r^{2}=\\frac{\\theta }{360^{\\circ}}\\times \\pi r^{2}\\times (1-80\\%)\\\\ (1-a\\%)\\times 0.25=0.2\\\\ 1-a\\%=0.8\\\\ a\\%=0.2\\\\ a=\\underline{20}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 44,
+   "section": "mcq",
+   "lines": [
+    "44.\t B",
+    "設該扇形原來的角和半徑分別為 θ 和 r。",
+    "該扇形原來的面積\\(=\\frac{\\theta }{360^{\\circ}}\\times \\pi r^{2}\\)",
+    "該扇形新的面積\\(\\begin{array}{l}=\\frac{\\theta \\times (1+b\\%)}{360^{\\circ}}\\times \\pi \\times [r\\times (1+20\\%)]^{2}\\\\ =\\frac{\\theta (1+b\\%)}{360^{\\circ}}\\times \\pi \\times 1.44r^{2}\\end{array}\\)",
+    "∴\t\\(\\begin{array}{l}\\frac{\\theta (1+b\\%)}{360^{\\circ}}\\times \\pi \\times 1.44r^{2}=\\frac{\\theta }{360^{\\circ}}\\times \\pi r^{2}\\times (1+80\\%)\\\\ (1+b\\%)\\times 1.44=1.8\\\\ 1+b\\%=1.25\\\\ b\\%=0.25\\\\ b=\\underline{25}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 45,
+   "section": "mcq",
+   "lines": [
+    "45.\t C",
+    "設該城市原來的罪案數目為 n。",
+    "新的罪案數目\\(\\begin{array}{l}=n\\times (1-10\\%)\\times (1+20\\%)\\\\ =n\\times 0.9\\times 1.2\\\\ =1.08n\\end{array}\\)",
+    "百分變化\\(\\begin{array}{l}=\\frac{1.08n-n}{n}\\times 100\\%\\\\ =\\underline{8\\%}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 46,
+   "section": "mcq",
+   "lines": [
+    "46.\t A",
+    "設該手錶原來的價值為 $x。",
+    "新的價值\\(\\begin{array}{l}=\\$x\\times (1+80\\%)\\times (1-70\\%)\\\\ =\\$x\\times 1.8\\times 0.3\\\\ =\\$0.54x\\end{array}\\)",
+    "百分變化\\(\\begin{array}{l}=\\frac{\\$(0.54x-x)}{\\$x}\\times 100\\%\\\\ =\\underline{-46\\%}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 47,
+   "section": "mcq",
+   "lines": [
+    "47.\t C",
+    "在 2 年內，以每季為一期的期數\\(\\begin{array}{l}=2\\times 4\\\\ =8\\end{array}\\)",
+    "每季的利率\\(\\begin{array}{l}=\\frac{12\\%}{4}\\\\ =3\\%\\end{array}\\)",
+    "∴\t本利和\\(\\begin{array}{l}=\\$2\\text{000}\\times (1+3\\%)^{8}\\\\ =\\underline{\\text{\\$2534}} (\\text{準確至最接近的元})\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 48,
+   "section": "mcq",
+   "lines": [
+    "48.\t D",
+    "在 4 年內，以每季為一期的期數\\(\\begin{array}{l}=4\\times 4\\\\ =16\\end{array}\\)",
+    "每季的利率\\(\\begin{array}{l}=\\frac{10\\%}{4}\\\\ =2.5\\%\\end{array}\\)",
+    "∴\t本利和\\(\\begin{array}{l}=\\$30\\text{000}\\times (1+2.5\\%)^{16}\\\\ =\\underline{\\text{\\$44}\\text{535}} (\\text{準確至最接近的元})\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 49,
+   "section": "mcq",
+   "lines": [
+    "49.\t B",
+    "在 3 年內，以半年為一期的期數\\(\\begin{array}{l}=3\\times 2\\\\ =6\\end{array}\\)",
+    "每半年的利率\\(\\begin{array}{l}=\\frac{6\\%}{2}\\\\ =3\\%\\end{array}\\)",
+    "∴\t本利和\\(\\begin{array}{l}=\\$50\\text{000}\\times (1+3\\%)^{6}\\\\ =\\underline{\\text{\\$59}703} (準確至\\text{最接近的元})\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 50,
+   "section": "mcq",
+   "lines": [
+    "50.\t D",
+    "在 6 年內，以每月為一期的期數\\(\\begin{array}{l}=6\\times 12\\\\ =72\\end{array}\\)",
+    "每月的利率\\(=\\frac{7\\%}{12}\\)",
+    "∴\t本利和\\(\\begin{array}{l}=\\$33\\text{000}\\times \\left( 1+\\frac{7\\%}{12} \\right)^{72}\\\\ =\\underline{\\text{\\$50}163} (準確至\\text{最接近的元})\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 51,
+   "section": "mcq",
+   "lines": [
+    "51.\t C",
+    "在 2 年內，以半年為一期的期數\\(\\begin{array}{l}=2\\times 2\\\\ =4\\end{array}\\)",
+    "每半年的利率\\(\\begin{array}{l}=\\frac{8\\%}{2}\\\\ =4\\%\\end{array}\\)",
+    "本利和\\(=\\$13\\text{ 000}\\times (1+4\\%)^{4}\\)",
+    "∴\t複利息",
+    "\t\t\\(\\begin{array}{l}=\\$[13\\text{ 000}\\times (1+4\\%)^{4}-13\\text{ 000}]\\\\ =\\underline{\\$2208} (\\text{準確至最接近的元})\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 52,
+   "section": "mcq",
+   "lines": [
+    "52.\t C",
+    "在 3 年內，以半年為一期的期數\\(\\begin{array}{l}=3\\times 2\\\\ =6\\end{array}\\)",
+    "每半年的利率\\(\\begin{array}{l}=\\frac{5\\%}{2}\\\\ =2.5\\%\\end{array}\\)",
+    "本利和\\(=\\$96\\text{ 000}\\times (1+2.5\\%)^{6}\\)",
+    "∴\t複利息",
+    "\t\t\\(\\begin{array}{l}=\\$[96\\text{ 000}\\times (1+2.5\\%)^{6}-96\\text{ 000}]\\\\ =\\underline{\\$15\\text{ 331}} (\\text{準確至最接近的元})\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 53,
+   "section": "mcq",
+   "lines": [
+    "53.\t D",
+    "在 2 年內，以每月為一期的期數\\(\\begin{array}{l}=2\\times 12\\\\ =24\\end{array}\\)",
+    "每月的利率\\(\\begin{array}{l}=\\frac{12\\%}{12}\\\\ =1\\%\\end{array}\\)",
+    "本利和\\(=\\$25\\text{00}\\times (1+1\\%)^{24}\\)",
+    "∴\t複利息",
+    "\t\t\\(\\begin{array}{l}=\\$[25\\text{00}\\times (1+1\\%)^{24}-25\\text{00}]\\\\ =\\underline{\\$674} (\\text{準確至最接近的元})\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 54,
+   "section": "mcq",
+   "lines": [
+    "54.\t D",
+    "在 4.5 年內，以每月為一期的期數\\(\\begin{array}{l}=4.5\\times 12\\\\ =54\\end{array}\\)",
+    "每月的利率\\(\\begin{array}{l}=\\frac{10\\%}{12}\\\\ =\\frac{5}{6}\\%\\end{array}\\)",
+    "本利和\\(=\\$260\\text{00}\\times \\left( 1+\\frac{5}{6}\\% \\right)^{54}\\)",
+    "∴\t複利息",
+    "\t\t\\(\\begin{array}{l}=\\$\\left[ 260\\text{00}\\times \\left( 1+\\frac{5}{6}\\% \\right)^{54}-260\\text{00} \\right]\\\\ =\\underline{\\$14700} (\\text{準確至最接近的元})\\end{array}\\)"
+   ],
+   "images": []
+  }
+ ],
+ "warnings": [],
+ "formula_count": 136
+}

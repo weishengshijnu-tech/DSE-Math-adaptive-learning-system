@@ -1,0 +1,1352 @@
+{
+ "topic": "J-06",
+ "title": "課題 6\t二元一次方程",
+ "source_files": [
+  "Junior_DSE_06c-2025.docx",
+  "Junior_DSE_Sol_06c-2025.docx"
+ ],
+ "key_points": [
+  "解二元一次方程",
+  "(a)\t代入消元法 例如：解 \\(\\left\\{ \\begin{array}{l}3x-y=4 ......(1)\\\\ -5x+2y=1 ......(2)\\end{array} \\right.\\)。 從 (1) 可得： \\(y=3x-4\\text{ ......(3)}\\) 把 (3) 代入 (2)，可得： \\(\\begin{array}{l}-5x+2(3x-4)=1\\\\ -5x+6x-8=1\\\\ x=9\\end{array}\\) 把 x = 9 代入 (3)，可得： \\(y=3(9)-4=23\\) ∴\t解是 x = 9，y = 23。 | (b)\t加減消元法 例如：解 \\(\\left\\{ \\begin{array}{l}5x-y=-3 ......(1)\\\\ 5x-2y=-1 ......(2)\\end{array} \\right.\\)。 (1) – (2): \\(\\begin{array}{l}5x-y-(5x-2y)=-3-(-1)\\\\ 5x-y-5x+2y=-2\\\\ y=-2\\end{array}\\) 把 y = –2 代入 (1)，可得： \\(\\begin{array}{l}5x-(-2)=-3\\\\ 5x+2=-3\\\\ 5x=-5\\\\ x=-1\\end{array}\\) ∴\t解是 x = –1，y = –2。"
+ ],
+ "questions": [
+  {
+   "num": 1,
+   "section": "open",
+   "lines": [
+    "1.\t振華擁有的貼紙數目是榮光擁有的貼紙數目的 4 倍，而振華和榮光擁有的貼紙數目之和為 150。求振華擁有的貼紙數目。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷一 第2題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 2,
+   "section": "open",
+   "lines": [
+    "2.\t設 a 及 b 為兩數。a 與 b 之和為 126 而 6 與 a 之積為 b。求 a。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷一 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷一 第2題"
+   ],
+   "source": "香港中學文憑 2022 卷一 第2題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "一"
+  },
+  {
+   "num": 3,
+   "section": "open",
+   "lines": [
+    "3.\t設 c 及 d 為兩數。c 與 d 之和為 387 而 8 與 c 之積為 d。求 c。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷一 第2題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2025 卷一 第3題",
+    "新題目"
+   ],
+   "source": "香港中學文憑 2022 卷一 第2題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "一"
+  },
+  {
+   "num": 4,
+   "section": "open",
+   "lines": [
+    "4.\t設 p 及 q 為兩數。3p 與 q 之和為 266 而 p 與 q 的比為 4 : 7。求 p。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "新題目"
+   ],
+   "notes_trailing": [
+    "新題目",
+    "~香港中學文憑 2025 卷一 第3題"
+   ],
+   "source": null,
+   "is_new": true,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 5,
+   "section": "open",
+   "lines": [
+    "5.\t設 x 及 y 為兩數。7x 與 4y 之和為 497 而 x 與 y 的比為 5 : 9。求 y。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "新題目",
+    "~香港中學文憑 2025 卷一 第3題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2012 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2025 卷一 第3題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "一"
+  },
+  {
+   "num": 6,
+   "section": "open",
+   "lines": [
+    "6.\t現有蘋果和橙共 341 個。將蘋果和橙平均放進 11 個籃子中。每個籃子中蘋果較橙多",
+    "\t5 個。求蘋果的總數。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2012 卷一 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2016 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2012 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2012,
+   "paper": "一"
+  },
+  {
+   "num": 7,
+   "section": "open",
+   "lines": [
+    "7.\t某討論區有 308 人加入，其中女性人數較男性人數多 20%。求加入該討論區的女性",
+    "\t人數。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2016 卷一 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2016 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2016,
+   "paper": "一"
+  },
+  {
+   "num": 8,
+   "section": "open",
+   "lines": [
+    "8.\t在某玩具店中，玩具車的數目較洋娃娃的數目多 32%。玩具車的數目與洋娃娃的數目之差為 168。求在該店中玩具車的數目。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷一 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2020 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "一"
+  },
+  {
+   "num": 9,
+   "section": "open",
+   "lines": [
+    "9.\t某主題公園的小童門票的售價較成人門票低 46%。若 1 張成人門票的售價與 2 張小童門票的總售價之差為 $40，求 2 張成人門票和 3 張小童門票的總售價。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷一 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2020 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "一"
+  },
+  {
+   "num": 10,
+   "section": "open",
+   "lines": [
+    "10.\t在某巴士上，女乘客人數較男乘客人數多 12.5%。若 20 名女乘客離開該巴士，則男乘客人數較女乘客人數多 60%。求在該巴士上的男乘客人數。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷一 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2023 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2023 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "一"
+  },
+  {
+   "num": 11,
+   "section": "open",
+   "lines": [
+    "11.\t在某醫院中，兒童病人人數較成年病人人數少 30%。若有 45 名兒童病人被送入該醫院，則成年病人人數較兒童病人人數多 25%。求在該醫院中的成年病人人數。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2023 卷一 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013 卷一 第4題"
+   ],
+   "source": "香港中學文憑 2023 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2023,
+   "paper": "一"
+  },
+  {
+   "num": 12,
+   "section": "open",
+   "lines": [
+    "12.\t7 個檸檬和 2 個梨共售 $49，而 5 個檸檬和 4 個梨共售 $53。求每個檸檬的售價。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2013 卷一 第4題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2010 卷一 第6題"
+   ],
+   "source": "香港中學文憑 2013 卷一 第4題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "一"
+  },
+  {
+   "num": 13,
+   "section": "open",
+   "lines": [
+    "13.\t7 隻湯匙和 6 隻叉的總售價為 $174。5 隻湯匙的售價與 4 隻叉的售價相等。求 1 隻\t湯匙和 3 隻叉的總售價。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學會考 2010 卷一 第6題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013 卷一 第4題"
+   ],
+   "source": "香港中學會考 2010 卷一 第6題",
+   "is_new": false,
+   "exam_year": 2010,
+   "paper": "一"
+  },
+  {
+   "num": 14,
+   "section": "open",
+   "lines": [
+    "14.\t1 袋花生的售價較 3 包薯片的售價低 $1。5 袋花生和 2 包薯片的總售價為 $97。\n求每袋花生的售價。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2013 卷一 第4題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2009 卷一 第6題"
+   ],
+   "source": "香港中學文憑 2013 卷一 第4題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "一"
+  },
+  {
+   "num": 15,
+   "section": "open",
+   "lines": [
+    "15.\t芷柔和麗珊擁有的郵票總數為 68。若芷柔多買 12 枚郵票，她擁有的郵票數目將是\n麗珊擁有的郵票數目的 4 倍。求麗珊擁有的郵票數目。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學會考 2009 卷一 第6題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2015 卷一 第7題"
+   ],
+   "source": "香港中學會考 2009 卷一 第6題",
+   "is_new": false,
+   "exam_year": 2009,
+   "paper": "一"
+  },
+  {
+   "num": 16,
+   "section": "open",
+   "lines": [
+    "16.\t課室 A 的學生人數是課室 B 的學生人數的 6 倍。若課室 A 的其中 15 名學生走到\n課室 B，兩個課室的學生人數便相同。求課室 A 和課室 B 的學生總人數。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷一 第7題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2015 卷一 第7題"
+   ],
+   "source": "香港中學文憑 2015 卷一 第7題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "一"
+  },
+  {
+   "num": 17,
+   "section": "open",
+   "lines": [
+    "17.\t樂鵬擁有的現金券的數目是紫君的 5 倍。若樂鵬將其中 30 張現金券送給紫君，他們將擁有相同數目的現金券。求樂鵬和紫君擁有的現金券的總數。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷一 第7題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2015 卷一 第7題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "一"
+  },
+  {
+   "num": 18,
+   "section": "open",
+   "lines": [
+    "18.\t穎賢擁有的朱古力的數目是超文的 4 倍。若穎賢將其中 22 粒朱古力送給超文，則超文擁有的朱古力的數目將是穎賢的 3 倍。求穎賢和超文擁有的朱古力的總數。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷一 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2021 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2021 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "一"
+  },
+  {
+   "num": 19,
+   "section": "open",
+   "lines": [
+    "19.\t景宏擁有的書的數目是曉怡的 5 倍。若景宏將其中 76 本書送給曉怡，則曉怡擁有的書的數目將是景宏的 4 倍。求景宏和曉怡擁有的書的總數。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2021 卷一 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2016 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2021 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2021,
+   "paper": "一"
+  },
+  {
+   "num": 20,
+   "section": "open",
+   "lines": [
+    "20.\t某電腦店中，一個滑鼠的售價較一個鍵盤的售價低 80%，而 5 個滑鼠和 4 個鍵盤的\n總售價為 $1300。問一個滑鼠的售價與一個鍵盤的售價相差多少？"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2016 卷一 第5題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2011 卷一 第6題"
+   ],
+   "source": "香港中學文憑 2016 卷一 第5題",
+   "is_new": false,
+   "exam_year": 2016,
+   "paper": "一"
+  },
+  {
+   "num": 21,
+   "section": "open",
+   "lines": [
+    "21.\t在一個書架上，小說數目與雜誌數目的比為 4：7。若多將 15 本小說和 6 本雜誌放在該書架上，小說數目與雜誌數目將會相同。求該書架上小說的原來數目。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學會考 2011 卷一 第6題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2015 卷一 第7題"
+   ],
+   "source": "香港中學會考 2011 卷一 第6題",
+   "is_new": false,
+   "exam_year": 2011,
+   "paper": "一"
+  },
+  {
+   "num": 22,
+   "section": "open",
+   "lines": [
+    "22.\t一個球體與一個角錐的重量之比為 5：9。若 6 個球體較 4 個角錐輕 36 g，求一個\n球體與一個角錐的重量的差。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷一 第7題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2017 卷一 第4題"
+   ],
+   "source": "香港中學文憑 2015 卷一 第7題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "一"
+  },
+  {
+   "num": 23,
+   "section": "open",
+   "lines": [
+    "23.\t某小食亭只出售熱狗和薄餅兩款食品。每件熱狗的售價是 $23，每個薄餅的售價是 $36。某天熱狗和薄餅售出的總數是 455，其中售出的熱狗數目是薄餅的 4 倍。求當天該小食亭出售熱狗和薄餅所得的總收入。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2017 卷一 第4題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2017 卷一 第4題"
+   ],
+   "source": "香港中學文憑 2017 卷一 第4題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "一"
+  },
+  {
+   "num": 24,
+   "section": "open",
+   "lines": [
+    "24.\t某收銀機中只有兩種紙幣：$20 紙幣和 $100 紙幣。該收銀機中的紙幣總數為 52，",
+    "\t其中 $20 紙幣的數目是 $100 紙幣的 3 倍。求在該收銀機中的紙幣的總值。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2017 卷一 第4題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 樣本試卷 卷一 第5題"
+   ],
+   "source": "香港中學文憑 2017 卷一 第4題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "一"
+  },
+  {
+   "num": 25,
+   "section": "open",
+   "lines": [
+    "25.\t某比賽中，勝方得 8 分，打和各得 5 分，負方扣 4 分。某隊伍進行 32 場比賽後共得 178 分。若該隊伍在 5 場比賽中落敗，求它勝出的比賽場數。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 樣本試卷 卷一 第5題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 樣本試卷 卷一 第5題",
+   "is_new": false,
+   "exam_year": null,
+   "paper": "一"
+  },
+  {
+   "num": 26,
+   "section": "mcq",
+   "lines": [
+    "26.\t若 \\(a-3b=-10\\) 及 \\(6a+5b=-14\\)，則 \\(a=\\)",
+    "\tA.\t–4。\t\t\t\t\t\t\tB.\t–2。",
+    "\tC.\t2。\t\t\t\t\t\t\t\tD.\t4。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2016 卷二 第5題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷二 第3題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2015 卷二 第3題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "二"
+  },
+  {
+   "num": 27,
+   "section": "mcq",
+   "lines": [
+    "27.\t若 \\(m+4n-7=4m-n=19\\)，則 \\(m=\\)",
+    "\tA.\t–6。\t\t\t\t\t\t\tB.\t–5。",
+    "\tC.\t5。\t\t\t\t\t\t\t\tD.\t6。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學會考 2008 卷二 第8題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 28,
+   "section": "mcq",
+   "lines": [
+    "28.\t若 \\(r-7=s+9=s+2r-1\\)，則 \\(s=\\)",
+    "\tA.\t–11。\t\t\t\t\t\t\tB.\t–5。",
+    "\tC.\t5。\t\t\t\t\t\t\t\tD.\t11。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2019 卷二 第3題"
+   ],
+   "notes_leading": [
+    "~香港中學會考 2008 卷二 第8題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學會考 2008 卷二 第8題",
+   "is_new": false,
+   "exam_year": 2008,
+   "paper": "二"
+  },
+  {
+   "num": 29,
+   "section": "mcq",
+   "lines": [
+    "29.\t若 \\(5x+2y=32=14x-4y\\)，則 \\(y=\\)",
+    "\tA.\t–6。\t\t\t\t\t\t\tB.\t–4。",
+    "\tC.\t4。\t\t\t\t\t\t\t\tD.\t6。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2013 卷一 第4題"
+   ],
+   "notes_leading": [],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2013 卷一 第4題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "一"
+  },
+  {
+   "num": 30,
+   "section": "mcq",
+   "lines": [
+    "30.\t1 瓶提子汁和 4 包餅乾的總售價為 $99，而 5 瓶提子汁和 2 包餅乾的總售價為 $117。求一瓶提子汁的售價。",
+    "\tA.\t$13\t\t\t\t\t\t\t\tB.\t$15",
+    "\tC.\t$19\t\t\t\t\t\t\t\tD.\t$21"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學會考 2010 卷一 第6題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 31,
+   "section": "mcq",
+   "lines": [
+    "31.\t1 個水壺的重量相等於 6 個碗的重量。若 4 個水壺和 9 個碗的總重量為 3762 g，\t則一個水壺的重量為",
+    "\tA.\t114 g。\t\t\t\t\t\t\tB.\t120 g。",
+    "\tC.\t684 g。\t\t\t\t\t\t\tD.\t720 g。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學會考 2010 卷一 第6題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學會考 2010 卷一 第6題",
+   "is_new": false,
+   "exam_year": 2010,
+   "paper": "一"
+  },
+  {
+   "num": 32,
+   "section": "mcq",
+   "lines": [
+    "32.\t4 個蛋糕和 7 杯雪糕的總售價為 $215，而 6 個蛋糕和 5 杯雪糕的總售價為 $273。\n\t求 1 個蛋糕和 1 杯雪糕的總售價。",
+    "\tA.\t$47\t\t\t\t\t\t\t\tB.\t$52",
+    "\tC.\t$55\t\t\t\t\t\t\t\tD.\t$60"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學會考 2011 卷二 第6題"
+   ],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷二 第5題"
+   ],
+   "source": "香港中學會考 2011 卷二 第6題",
+   "is_new": false,
+   "exam_year": 2011,
+   "paper": "二"
+  },
+  {
+   "num": 33,
+   "section": "mcq",
+   "lines": [
+    "33.\t4 個番茄和 9 個馬鈴薯的總售價為 $70。若 8 個番茄和 6 個馬鈴薯的總售價為 $68， 則 7 個番茄和 5 個馬鈴薯的總售價為",
+    "\tA.\t$54。\t\t\t\t\t\t\tB.\t$56。",
+    "\tC.\t$58。\t\t\t\t\t\t\tD.\t$60。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2024 卷二 第5題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷二 第5題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2024 卷二 第5題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "二"
+  },
+  {
+   "num": 34,
+   "section": "mcq",
+   "lines": [
+    "34.\t7 枝白板筆和 5 枝螢光筆的總售價為 $130。若 9 枝白板筆和 3 螢光筆的總售價為 $126，則 3 枝白板筆和 6 螢光筆的總售價為",
+    "\tA.\t$96。\t\t\t\t\t\t\tB.\t$98。",
+    "\tC.\t$100。\t\t\t\t\t\t\tD.\t$102。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 35,
+   "section": "mcq",
+   "lines": [
+    "35.\t在圖中，長方形 ABCD 被分為十一個完全相同的長方形。",
+    "\t求長方形 ABCD 的面積。",
+    "\tA.\t192 cm2",
+    "\tB.\t2112 cm2",
+    "\tC.\t2304 cm2",
+    "\tD.\t3072 cm2"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "A",
+    "B",
+    "D",
+    "C",
+    "44 cm",
+    "~香港中學會考 2008 卷二 第7題"
+   ],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2015 卷二 第5題"
+   ],
+   "source": "香港中學會考 2008 卷二 第7題",
+   "is_new": false,
+   "exam_year": 2008,
+   "paper": "二",
+   "figure": "j06_q35.png"
+  },
+  {
+   "num": 36,
+   "section": "mcq",
+   "lines": [
+    "36.\t若 a 和 b 均為常數，使得 \\(x^{2}+bx+b\\equiv (x-6)(x-a)+8\\)，求 b 的值。",
+    "\tA.\t\\(-\\frac{44}{5}\\)\t\t\t\t\t\t\tB.\t−4",
+    "\tC.\t−2\t\t\t\t\t\t\t\tD.\t2"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷二 第5題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2015 卷二 第5題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "二"
+  },
+  {
+   "num": 37,
+   "section": "mcq",
+   "lines": [
+    "37.\t若 m 和 n 均為常數，使得 \\(3x^{2}+mx+m+n\\equiv (x+n)(3x-4)\\)，求 m 的值。",
+    "\tA.\t\\(-\\frac{5}{2}\\)\t\t\t\t\t\t\t\tB.\t\\(-\\frac{1}{2}\\)",
+    "\tC.\t\\(\\frac{1}{2}\\)\t\t\t\t\t\t\t\tD.\t\\(\\frac{5}{2}\\)"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "~香港中學文憑 2015 卷二 第5題"
+   ],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2015 卷二 第5題"
+   ],
+   "source": "香港中學文憑 2015 卷二 第5題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "二"
+  },
+  {
+   "num": 38,
+   "section": "mcq",
+   "lines": [
+    "38.\t若 h 和 k 均為常數，使得 \\(h(5x^{2}+2)-7x^{2}\\equiv (h+k)x^{2}-8k\\)，求 h 的值。",
+    "\tA.\t\\(-\\frac{28}{17}\\)\t\t\t\t\t\t\tB.\t\\(-\\frac{7}{17}\\)",
+    "\tC.\t\\(\\frac{7}{17}\\)\t\t\t\t\t\t\t\tD.\t\\(\\frac{28}{17}\\)"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷二 第5題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2015 卷二 第5題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "二"
+  }
+ ],
+ "solutions": [
+  {
+   "num": 1,
+   "section": "open",
+   "lines": [
+    "1.\t設振華和榮光擁有的貼紙數目分別為 x 和 y。",
+    "\t\\(\\left\\{ \\begin{array}{c}x=4y\\text{ ......(1)}\\\\ x+y=150\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t把 (1) 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}4y+y=150\\\\ 5y=150\\\\ y=30\\end{array}\\)",
+    "\t把 y = 30 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}x=4(30)\\\\ =120\\end{array}\\)",
+    "\t∴\t振華擁有的貼紙數目是 120。"
+   ],
+   "images": []
+  },
+  {
+   "num": 2,
+   "section": "open",
+   "lines": [
+    "2.\t\\(\\left\\{ \\begin{array}{c}a+b=126\\text{ ......(1)}\\\\ 6a=b \\text{......(2) }\\end{array} \\right.\\)",
+    "\t把 (2) 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}a+6a=126\\\\ 7a=126\\\\ a=\\underline{18}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 3,
+   "section": "open",
+   "lines": [
+    "3.\t\\(\\left\\{ \\begin{array}{c}c+d=387\\text{ ......(1)}\\\\ 8c=d \\text{......(2) }\\end{array} \\right.\\)",
+    "\t把 (2) 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}c+8c=387\\\\ 9c=387\\\\ c=\\underline{43}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 4,
+   "section": "open",
+   "lines": [
+    "4.\t\\(\\left\\{ \\begin{array}{c}3p+q=266\\text{ ......(1)}\\\\ p:q=4:7 \\text{......(2) }\\end{array} \\right.\\)",
+    "\t從 (2) 可得：",
+    "\t\t\\(\\begin{array}{l}\\frac{p}{q}=\\frac{4}{7}\\\\ q=\\frac{7}{4}p\\text{ ......(3)}\\end{array}\\)",
+    "\t把 (3) 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}3p+\\frac{7}{4}p=266\\\\ \\frac{19}{4}p=266\\\\ p=\\underline{56}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 5,
+   "section": "open",
+   "lines": [
+    "5.\t\\(\\left\\{ \\begin{array}{c}7x+4y=497\\text{ ......(1)}\\\\ x:y=5:9 \\text{......(2) }\\end{array} \\right.\\)",
+    "\t從 (2) 可得：",
+    "\t\t\\(\\begin{array}{l}\\frac{x}{y}=\\frac{5}{9}\\\\ x=\\frac{5}{9}y\\text{ ......(3)}\\end{array}\\)",
+    "\t把 (3) 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}7\\left( \\frac{5}{9}y \\right)+4y=497\\\\ \\frac{71}{9}y=497\\\\ y=\\underline{63}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 6,
+   "section": "open",
+   "lines": [
+    "6.\t設蘋果的總數和橙的總數分別為 x 和 y。",
+    "\t\\(\\left\\{ \\begin{array}{c}x+y=341\\text{ ......(1)}\\\\ \\frac{x}{11}=\\frac{y}{11}+5\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t從 (2) 可得：",
+    "\t\t\\(x=y+55\\text{ ......(3)}\\)",
+    "\t把 (3) 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}y+55+y=341\\\\ 2y=286\\\\ y=143\\end{array}\\)",
+    "\t把 y = 143 代入 (3)，可得：",
+    "\t\t\\(\\begin{array}{l}x=143+55\\\\ =198\\end{array}\\)",
+    "\t∴\t蘋果的總數是 198。"
+   ],
+   "images": []
+  },
+  {
+   "num": 7,
+   "section": "open",
+   "lines": [
+    "7.\t設加入該討論區的男性人數和女性人數分別為 x 和 y。",
+    "\t\\(\\left\\{ \\begin{array}{c}x+y=308\\text{ ......(1)}\\\\ y=(1+20\\%)x\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t從 (2) 可得：",
+    "\t\t\\(y=1.2x\\text{ ......(3)}\\)",
+    "\t把 (3) 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}x+1.2x=308\\\\ 2.2x=308\\\\ x=140\\end{array}\\)",
+    "\t把 x = 140 代入 (3)，可得：",
+    "\t\t\\(\\begin{array}{l}y=1.2(140)\\\\ =168\\end{array}\\)",
+    "\t∴\t加入該討論區的女性人數是 168。"
+   ],
+   "images": []
+  },
+  {
+   "num": 8,
+   "section": "open",
+   "lines": [
+    "8.\t設該玩具店中玩具車和洋娃娃的數目分別為 x 和 y。",
+    "\t\\(\\left\\{ \\begin{array}{c}x=(1+32\\%)y\\text{ ......(1)}\\\\ x-y=168\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t從 (1) 可得：",
+    "\t\t\\(x=1.\\text{3}2y\\text{ ......(3)}\\)",
+    "\t把 (3) 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}1.32y-y=168\\\\ 0.32y=168\\\\ y=525\\end{array}\\)",
+    "\t把 y = 525 代入 (3)，可得：",
+    "\t\t\\(\\begin{array}{l}x=1.32(525)\\\\ =693\\end{array}\\)",
+    "\t∴\t該玩具店中玩具車的數目是 693。"
+   ],
+   "images": []
+  },
+  {
+   "num": 9,
+   "section": "open",
+   "lines": [
+    "9.\t設小童門票和成人門票的售價分別為 $x 和 $y。",
+    "\t\\(\\left\\{ \\begin{array}{c}x=(1-46\\%)y\\text{ ......(1)}\\\\ 2x-y=40\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t從 (1) 可得：",
+    "\t\t\\(x=0.54y\\text{ ......(3)}\\)",
+    "\t把 (3) 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}2(0.54y)-y=40\\\\ 0.08y=40\\\\ y=500\\end{array}\\)",
+    "\t把 y = 500 代入 (3)，可得：",
+    "\t\t\\(\\begin{array}{l}x=0.54(500)\\\\ =270\\end{array}\\)",
+    "\t∴\t2 張成人門票和 3 張小童門票的總售價\\(\\begin{array}{l}=\\$[2(500)+3(270)]\\\\ =\\underline{\\$1810}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 10,
+   "section": "open",
+   "lines": [
+    "10.\t設在該巴士上的男乘客人數和女乘客人數分別為 x 和 y。",
+    "\t\\(\\left\\{ \\begin{array}{c}y=x\\times (1+12.5\\%) \\text{......(1)}\\\\ x=(y-20)\\times (1+60\\%)\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t從 (1) 可得：",
+    "\t\t\\(y=1.125x\\text{ ......(3)}\\)",
+    "\t把 (3) 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}x=(1.125x-20)\\times (1+60\\%)\\\\ x=1.8x-32\\\\ 32=0.8x\\\\ x=40\\end{array}\\)",
+    "\t∴\t在該巴士上的男乘客人數是 40。"
+   ],
+   "images": []
+  },
+  {
+   "num": 11,
+   "section": "open",
+   "lines": [
+    "11.\t設在該醫院中的成年病人人數和兒童病人人數分別為 x 和 y。",
+    "\t\\(\\left\\{ \\begin{array}{c}y=x\\times (1-30\\%)\\text{ ......(1)}\\\\ x=(y+45)\\times (1+25\\%)\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t從 (1) 可得：",
+    "\t\t\\(y=0.7x\\text{ ......(3)}\\)",
+    "\t把 (3) 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}x=(0.7x+45)\\times (1+25\\%)\\\\ x=0.875x+56.25\\\\ 0.125x=56.25\\\\ x=450\\end{array}\\)",
+    "\t∴\t在該醫院中的成年病人人數是 450。"
+   ],
+   "images": []
+  },
+  {
+   "num": 12,
+   "section": "open",
+   "lines": [
+    "12.\t設每個檸檬和每個梨的售價分別為 $x 和 $y。",
+    "\t\\(\\left\\{ \\begin{array}{c}7x+2y=49\\text{ ......(1)}\\\\ 5x+4y=53\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t(1) × 2： \\(14x+4y=98\\text{ ......(3)}\\)",
+    "\t(3) – (2)：",
+    "\t\t\\(\\begin{array}{l}(14x+4y)-(5x+4y)=98-53\\\\ 14x+4y-5x-4y=45\\\\ 9x=45\\\\ x=5\\end{array}\\)",
+    "\t∴\t每個檸檬的售價是 $5。"
+   ],
+   "images": []
+  },
+  {
+   "num": 13,
+   "section": "open",
+   "lines": [
+    "13.\t設一隻湯匙和一隻叉的售價分別為 $x 和 $y。",
+    "\t\\(\\left\\{ \\begin{array}{c}7x+\\text{6}y=\\text{174 ......(1)}\\\\ 5x=4y\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t從 (2) 可得：",
+    "\t\t\\(x=\\frac{4y}{5}\\text{ ......(3)}\\)",
+    "\t把 (3) 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}7\\left( \\frac{4y}{5} \\right)+6y=174\\\\ 28y+30y=870\\\\ 58y=870\\\\ y=15\\end{array}\\)",
+    "\t把 y = 15 代入 (3)，可得：",
+    "\t\t\\(\\begin{array}{l}x=\\frac{4(15)}{5}\\\\ =12\\end{array}\\)",
+    "\t1 隻湯匙和 3 隻叉的總售價\\(\\begin{array}{l}=\\$[12+3(15)]\\\\ =\\underline{\\$57}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 14,
+   "section": "open",
+   "lines": [
+    "14.\t設一袋花生和一包薯片的售價分別為 $x 和 $y。",
+    "\t\\(\\left\\{ \\begin{array}{c}x=3y-1\\text{ ......(1)}\\\\ 5x+2y=97\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t把 (1) 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}5(3y-1)+2y=97\\\\ 15y-5+2y=97\\\\ 17y=102\\\\ y=6\\end{array}\\)",
+    "\t把 y = 6 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}x=3(6)-1\\\\ =17\\end{array}\\)",
+    "\t∴\t每袋花生的售價是 $17。"
+   ],
+   "images": []
+  },
+  {
+   "num": 15,
+   "section": "open",
+   "lines": [
+    "15.\t設芷柔和麗珊擁有的郵票數目分別為 x 和 y。",
+    "\t\\(\\left\\{ \\begin{array}{c}x+y=68\\text{ ......(1)}\\\\ x+12=4y\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t(1) – (2)：",
+    "\t\t\\(\\begin{array}{l}(x+y)-(x+12)=68-4y\\\\ x+y-x-12=68-4y\\\\ y-12=68-4y\\\\ 5y=80\\\\ y=16\\end{array}\\)",
+    "\t∴\t麗珊擁有的郵票數目是 16。"
+   ],
+   "images": []
+  },
+  {
+   "num": 16,
+   "section": "open",
+   "lines": [
+    "16.\t設課室 A 和課室 B 內的學生人數分別為 x 和 y。",
+    "\t\\(\\left\\{ \\begin{array}{c}x=6y\\text{ ......(1)}\\\\ x-15=y+15\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t把 (1) 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}6y-15=y+15\\\\ 5y=30\\\\ y=6\\end{array}\\)",
+    "\t把 y = 6 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}x=6(6)\\\\ =36\\end{array}\\)",
+    "\t課室 A 和課室 B 的學生總人數\\(\\begin{array}{l}=36+6\\\\ =\\underline{42}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 17,
+   "section": "open",
+   "lines": [
+    "17.\t設樂鵬和紫君擁有的現金券的數目分別為 x 和 y。",
+    "\t\\(\\left\\{ \\begin{array}{c}x=5y\\text{ ......(1)}\\\\ x-30=y+30\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t把 (1) 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}5y-30=y+30\\\\ 4y=60\\\\ y=15\\end{array}\\)",
+    "\t把 y = 15 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}x=5(15)\\\\ =75\\end{array}\\)",
+    "\t樂鵬和紫君擁有的現金券的總數\\(\\begin{array}{l}=75+15\\\\ =\\underline{90}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 18,
+   "section": "open",
+   "lines": [
+    "18.\t設穎賢和超文擁有的朱古力的數目分別為 x 和 y。",
+    "\t\\(\\left\\{ \\begin{array}{l}x=4y \\text{......(1)}\\\\ 3(x-22)=y+22\\text{ ......(2)}\\end{array} \\right.\\)",
+    "\t把 (1) 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}3(4y-22)=y+22\\\\ 12y-66=y+22\\\\ 11y=88\\\\ y=8\\end{array}\\)",
+    "\t把 y = 8 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}x=4(8)\\\\ =32\\end{array}\\)",
+    "\t穎賢和超文擁有的朱古力的總數\\(\\begin{array}{l}=32+8\\\\ =\\underline{40}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 19,
+   "section": "open",
+   "lines": [
+    "19.\t設景宏和曉怡擁有的書的數目分別為 x 和 y。",
+    "\t\\(\\left\\{ \\begin{array}{l}x=5y\\text{ ......(1)}\\\\ 4(x-76)=y+76\\text{ ......(2)}\\end{array} \\right.\\)",
+    "\t把 (1) 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}4(5y-76)=y+76\\\\ 20y-304=y+76\\\\ 19y=380\\\\ y=20\\end{array}\\)",
+    "\t把 y = 20 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}x=5(20)\\\\ =100\\end{array}\\)",
+    "\t景宏和曉怡擁有的書的總數\\(\\begin{array}{l}=100+20\\\\ =\\underline{120}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 20,
+   "section": "open",
+   "lines": [
+    "20.\t設一個滑鼠和一個鍵盤的售價分別為 $x 和 $y。",
+    "\t\\(\\left\\{ \\begin{array}{c}x=y\\times (1-80\\%)\\text{ ......(1)}\\\\ 5x+4y=1300\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t從 (1) 可得：",
+    "\t\t\\(x=0.2y\\text{ ......(3)}\\)",
+    "\t把 (3) 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}5(0.2y)+4y=1300\\\\ 5y=1300\\\\ y=260\\end{array}\\)",
+    "\t把 y = 260 代入 (3)，可得：",
+    "\t\t\\(\\begin{array}{l}x=0.2(260)\\\\ =52\\end{array}\\)",
+    "\t一個滑鼠的售價與一個鍵盤的售價的差\\(\\begin{array}{l}=\\$(260-52)\\\\ =\\underline{\\$208}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 21,
+   "section": "open",
+   "lines": [
+    "21.\t設該書架上小說和雜誌的原來數目分別為 x 和 y。",
+    "\t\\(\\left\\{ \\begin{array}{c}\\frac{x}{y}=\\frac{\\text{4}}{\\text{7}}\\text{ ......(1)}\\\\ x+\\text{15}=y+6\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t從 (2) 可得：",
+    "\t\t\\(x=y-9\\text{ ......(3)}\\)",
+    "\t把 (3) 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}\\frac{y-9}{y}=\\frac{4}{7}\\\\ 7y-63=4y\\\\ 3y=63\\\\ y=21\\end{array}\\)",
+    "\t把 y = 21 代入 (3)，可得：",
+    "\t\t\\(\\begin{array}{l}x=21-9\\\\ =12\\end{array}\\)",
+    "\t∴\t在該書架上小說的原來數目是 12。"
+   ],
+   "images": []
+  },
+  {
+   "num": 22,
+   "section": "open",
+   "lines": [
+    "22.\t設一個球體和一個角錐的重量分別為 x g 和 y g。",
+    "\t\\(\\left\\{ \\begin{array}{c}\\frac{x}{y}=\\frac{\\text{5}}{\\text{9}}\\text{ ......(1)}\\\\ 6x=4y-36\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t從 (1) 可得：",
+    "\t\t\\(x=\\frac{5y}{9}\\text{ ......(3)}\\)",
+    "\t把 (3) 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}6\\left( \\frac{5y}{9} \\right)=4y-36\\\\ 10y=12y-108\\\\ 108=2y\\\\ y=54\\end{array}\\)",
+    "\t把 y = 54 代入 (3)，可得：",
+    "\t\t\\(\\begin{array}{l}x=\\frac{5(54)}{9}\\\\ =30\\end{array}\\)",
+    "\t一個球體與一個角錐的重量的差\\(\\begin{array}{l}=(54-30)\\text{ g}\\\\ =\\underline{24\\text{ g}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 23,
+   "section": "open",
+   "lines": [
+    "23.\t設售出的熱狗數目和薄餅數目分別為 x 和 y。",
+    "\t\\(\\left\\{ \\begin{array}{c}x+y=455\\text{ ......(1)}\\\\ x=4y\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t把 (2) 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}4y+y=455\\\\ 5y=455\\\\ y=91\\end{array}\\)",
+    "\t把 y = 91 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}x=4(91)\\\\ =364\\end{array}\\)",
+    "\t當天該小食亭出售熱狗和薄餅所得的總收入\\(\\begin{array}{l}=\\$[23(364)+36(91)]\\\\ =\\underline{\\$11 648}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 24,
+   "section": "open",
+   "lines": [
+    "24.\t設 $20 紙幣和 $100 紙幣的數目分別為 x 和 y。",
+    "\t\\(\\left\\{ \\begin{array}{c}x+y=\\text{52 ......(1)}\\\\ x=\\text{3}y\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t把 (2) 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}\\text{3}y+y=5\\text{2}\\\\ \\text{4}y=5\\text{2}\\\\ y=\\text{13}\\end{array}\\)",
+    "\t把 y = 13 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}x=\\text{3}(\\text{13})\\\\ =3\\text{9}\\end{array}\\)",
+    "\t在該收銀機中的紙幣的總值\\(\\begin{array}{l}=\\$[\\text{20}(3\\text{9})+\\text{100}(\\text{13})]\\\\ =\\underline{\\$\\text{20}8\\text{0}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 25,
+   "section": "open",
+   "lines": [
+    "25.\t設該隊伍獲勝和平局的比賽場數分別為 x 和 y。",
+    "\t\\(\\left\\{ \\begin{array}{c}x+y+5=\\text{32 ......(1)}\\\\ 8x+5y-4(5)=178\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t從 (1) 可得：",
+    "\t\t\\(x=27-y\\text{ ......(3)}\\)",
+    "\t把 (3) 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}8(27-y)+5y-20=178\\\\ 216-8y+5y-20=178\\\\ 18=3y\\\\ y=6\\end{array}\\)",
+    "\t把 y = 6 代入 (3)，可得：",
+    "\t\t\\(\\begin{array}{l}x=27-6\\\\ =21\\end{array}\\)",
+    "\t∴\t該隊伍勝出的比賽場數是 21。"
+   ],
+   "images": []
+  },
+  {
+   "num": 26,
+   "section": "mcq",
+   "lines": [
+    "26.\t A",
+    "\t\\(\\left\\{ \\begin{array}{c}a-3b=-10\\text{ ......(1)}\\\\ 6a+5b=-14\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t(1) × 5： \\(5a-15b=-50\\text{ ......(3)}\\)",
+    "\t(2) × 3： \\(18a+15b=-42\\text{ ......(4)}\\)",
+    "\t(3) + (4)：",
+    "\t\t\\(\\begin{array}{l}(5a-15b)+(18a+15b)=-50+(-42)\\\\ 5a-15b+18a+15b=-92\\\\ 23a=-\\text{92}\\\\ a=\\underline{-4}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 27,
+   "section": "mcq",
+   "lines": [
+    "27.\t D",
+    "\t已給定的方程可寫成：",
+    "\t\\(\\left\\{ \\begin{array}{c}m+4n-7=\\text{19 ......(1)}\\\\ 4m-n=19\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t從 (2) 可得：",
+    "\t\t\\(n=4m-19\\text{ ......(3)}\\)",
+    "\t把 (3) 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}m+4(4m-19)-7=19\\\\ m+16m-76-7=19\\\\ 17m=\\text{102}\\\\ m=\\underline{6}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 28,
+   "section": "mcq",
+   "lines": [
+    "28.\t A",
+    "\t已給定的方程可寫成：",
+    "\t\\(\\left\\{ \\begin{array}{c}r-7=s+9\\text{ ......(1)}\\\\ s+9=s+2r-1\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t從 (2) 可得：",
+    "\t\t\\(\\begin{array}{l}9=2r-1\\\\ 10=2r\\\\ r=5\\end{array}\\)",
+    "\t把 r = 5 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}5-7=s+9\\\\ -2=s+9\\\\ s=\\underline{-11}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 29,
+   "section": "mcq",
+   "lines": [
+    "29.\t D",
+    "\t已給定的方程可寫成：",
+    "\t\\(\\left\\{ \\begin{array}{c}5x+2y=\\text{32 ......(1)}\\\\ 14x-4y=32\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t從 (2) 可得：",
+    "\t\t\\(\\text{7}x-2y=16\\text{ ......(3)}\\)",
+    "\t(1) + (3)：",
+    "\t\t\\(\\begin{array}{l}(5x+2y)+(7x-2y)=32+16\\\\ 5x+2y+7x-2y=48\\\\ 12x=\\text{48}\\\\ x=4\\end{array}\\)",
+    "\t把 x = 4 代入 (3)，可得：",
+    "\t\t\\(\\begin{array}{l}7(4)-2y=16\\\\ 12=2y\\\\ y=\\underline{6}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 30,
+   "section": "mcq",
+   "lines": [
+    "30.\t B",
+    "\t設一瓶提子汁和一包餅乾的售價分別為 $x 和 $y。",
+    "\t\\(\\left\\{ \\begin{array}{c}x+4y=\\text{99 ......(1)}\\\\ 5x+2y=117\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t(2) × 2： \\(\\text{10}x+4y=234\\text{ ......(3)}\\)",
+    "\t(3) – (1)：",
+    "\t\t\\(\\begin{array}{l}(10x+4y)-(x+4y)=234-99\\\\ 10x+4y-x-\\text{4}y=\\text{135}\\\\ \\text{9}x=\\text{135}\\\\ x=\\text{15}\\end{array}\\)",
+    "\t∴\t一瓶提子汁的售價是 $15。"
+   ],
+   "images": []
+  },
+  {
+   "num": 31,
+   "section": "mcq",
+   "lines": [
+    "31.\t C",
+    "\t設一個水壺和一個碗的重量分別為 x g 和 y g。",
+    "\t\\(\\left\\{ \\begin{array}{c}x=6y\\text{ ......(1)}\\\\ 4x+9y=3762\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t把 (1) 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}4(\\text{6}y)+\\text{9}y=\\text{3}7\\text{62}\\\\ \\text{33}y=\\text{3}7\\text{62}\\\\ y=\\text{114}\\end{array}\\)",
+    "\t把 y = 114 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}x=\\text{6(114)}\\\\ =\\text{684}\\end{array}\\)",
+    "\t∴\t一個水壺的重量是 684 g。"
+   ],
+   "images": []
+  },
+  {
+   "num": 32,
+   "section": "mcq",
+   "lines": [
+    "32.\t A",
+    "\t設一個蛋糕和一杯雪糕的售價分別為 $x 和 $y。",
+    "\t\\(\\left\\{ \\begin{array}{c}\\text{4}x+\\text{7}y=\\text{215 ......(1)}\\\\ \\text{6}x+5y=273\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t(1) × 6： \\(\\text{24}x+42y=1290\\text{ ......(3)}\\)",
+    "\t(2) × 4： \\(\\text{24}x+20y=1092\\text{ ......(4)}\\)",
+    "\t(3) – (4)：",
+    "\t\t\\(\\begin{array}{l}(24x+42y)-(24x+20y)=12\\text{90}-\\text{10}9\\text{2}\\\\ \\text{24}x+4\\text{2}y-\\text{24}x-\\text{20}y=\\text{198}\\\\ \\text{22}y=\\text{198}\\\\ y=\\text{9}\\end{array}\\)",
+    "\t把 y = 9 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}4x+7(9)=215\\\\ 4x=1\\text{52}\\\\ x=38\\end{array}\\)",
+    "\t1 個蛋糕和 1 杯雪糕的總售價\\(\\begin{array}{l}=\\$(38+9)\\\\ =\\underline{\\$47}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 33,
+   "section": "mcq",
+   "lines": [
+    "33.\t C",
+    "\t設一個番茄和一個馬鈴薯的售價分別為 $x 和 $y。",
+    "\t\\(\\left\\{ \\begin{array}{c}\\text{4}x+9y=\\text{70 ......(1)}\\\\ \\text{8}x+6y=68\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t(1) × 2: \\(8x+18y=140\\text{ ......(3)}\\)",
+    "\t(3) – (4):",
+    "\t\t\\(\\begin{array}{l}(8x+18y)-(8x+6y)=140-68\\\\ 8x+18y-8x-6y=\\text{72}\\\\ \\text{12}y=\\text{72}\\\\ y=\\text{6}\\end{array}\\)",
+    "\t把 y = 6 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}4x+9(6)=70\\\\ 4x=16\\\\ x=4\\end{array}\\)",
+    "\t7 個番茄和 5 個馬鈴薯的總售價\\(\\begin{array}{l}=\\$[7\\text{(4})+5(6)]\\\\ =\\underline{\\$58}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 34,
+   "section": "mcq",
+   "lines": [
+    "34.\t D",
+    "\t設一枝白板筆和一枝螢光筆的總售價分別為 $x 和 $y。",
+    "\t\\(\\left\\{ \\begin{array}{c}7x+\\text{5}y=130\\text{ ......(1)}\\\\ \\text{9}x+3y=126\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t從 (2) 可得：",
+    "\t\t\\(\\begin{array}{l}3x+y=42\\\\ y=42-3x\\text{ ......(3)}\\end{array}\\)",
+    "\t把 (3) 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}7x+5(42-3x)=130\\\\ 7x+210-15x=\\text{130}\\\\ 80=\\text{8}x\\\\ x=10\\end{array}\\)",
+    "\t把 x = 10 代入 (3)，可得：",
+    "\t\t\\(\\begin{array}{l}y=42-3(10)\\\\ =12\\end{array}\\)",
+    "\t3 枝白板筆和 6 枝螢光筆的總售價\\(\\begin{array}{l}=\\$[3\\text{(10})+6(12)]\\\\ =\\underline{\\$102}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 35,
+   "section": "mcq",
+   "lines": [
+    "35.\t B",
+    "\t設每個小長方形的長度和闊度分別為 x cm 和 y cm。",
+    "\t\\(\\left\\{ \\begin{array}{c}2x+y=\\text{44 ......(1)}\\\\ 3x=4y\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t從 (1) 可得：",
+    "\t\t\\(y=44-2x\\text{ ......(3)}\\)",
+    "\t把 (3) 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}3x=4(44-2x)\\\\ 3x=176-8x\\\\ 11x=\\text{176}\\\\ x=16\\end{array}\\)",
+    "\t長方形 ABCD 的面積\\(\\begin{array}{l}=44\\times 3(16)\\text{ cm}^{2}\\\\ =\\underline{2112\\text{ cm}^{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 36,
+   "section": "mcq",
+   "lines": [
+    "36.\t B",
+    "\t\\(\\begin{array}{l}x^{2}+bx+b\\equiv (x-6)(x-a)+8\\\\ x^{2}+bx+b\\equiv x^{2}-6x-ax+6a+8\\\\ x^{2}+bx+b\\equiv x^{2}-(6+a)x+(6a+8)\\end{array}\\)",
+    "\t比較同類項，可得：",
+    "\t\\(\\left\\{ \\begin{array}{c}b=-(6+a)\\text{ ......(1)}\\\\ b=6a+8\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t把 (1) 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}-(6+a)=6a+8\\\\ -6-a=6a+8\\\\ -7a=\\text{14}\\\\ a=-2\\end{array}\\)",
+    "\t把 a = –2 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}b=-[6+(-2)]\\\\ =\\underline{-4}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 37,
+   "section": "mcq",
+   "lines": [
+    "37.\t A",
+    "\t\\(\\begin{array}{l}3x^{2}+mx+m+n\\equiv (x+n)(3x-4)\\\\ 3x^{2}+mx+m+n\\equiv x^{2}+3nx-4x-4n\\\\ 3x^{2}+mx+m+n\\equiv x^{2}+(3n-4)x-4n\\end{array}\\)",
+    "\t比較同類項，可得：",
+    "\t\\(\\left\\{ \\begin{array}{c}m=3n-4\\text{ ......(1)}\\\\ m+n=-4n\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t從 (2) 可得：",
+    "\t\t\\(m=-5n\\text{ ......(3)}\\)",
+    "\t把 (3) 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}-5n=3n-4\\\\ 8n=4\\\\ n=\\frac{1}{2}\\end{array}\\)",
+    "\t把 \\(n=\\frac{1}{2}\\) 代入 (3)，可得：",
+    "\t\t\\(\\begin{array}{l}m=-5\\left( \\frac{1}{2} \\right)\\\\ =\\underline{-\\frac{5}{\\text{2}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 38,
+   "section": "mcq",
+   "lines": [
+    "38.\t D",
+    "\t\\(\\begin{array}{l}h(5x^{2}+2)-7x^{2}\\equiv (h+k)x^{2}-8k\\\\ 5hx^{2}+2h-7x^{2}\\equiv (h+k)x^{2}-8k\\\\ \\text{(5}h-7)x^{2}+\\text{2}h\\equiv (h+k)x^{2}-8k\\end{array}\\)",
+    "\t比較同類項，可得：",
+    "\t\\(\\left\\{ \\begin{array}{c}\\text{5}h-7=h+k\\text{ ......(1)}\\\\ 2h=-8k\\text{ ......(2) }\\end{array} \\right.\\)",
+    "\t從 (2) 可得：",
+    "\t\t\\(h=-4k\\text{ ......(3)}\\)",
+    "\t把 (3) 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}5(-4k)-7=-4k+k\\\\ -20k-7=-3k\\\\ 17k=-7\\\\ k=-\\frac{\\text{7}}{\\text{17}}\\end{array}\\)",
+    "\t把 \\(k=-\\frac{\\text{7}}{\\text{17}}\\) 代入 (3)，可得：",
+    "\t\t\\(\\begin{array}{l}h=-4\\left( -\\frac{7}{17} \\right)\\\\ =\\underline{\\frac{28}{17}}\\end{array}\\)"
+   ],
+   "images": []
+  }
+ ],
+ "warnings": [],
+ "formula_count": 175
+}

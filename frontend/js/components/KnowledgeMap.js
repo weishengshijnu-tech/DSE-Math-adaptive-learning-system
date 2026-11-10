@@ -41,10 +41,16 @@ const KnowledgeMap = {
                 </div>
             </div>
 
-            <div v-for="mod in modules" :key="mod.name" class="module-section">
+            <div v-for="stg in stages" :key="stg.key" class="stage-section" :class="'stage-' + stg.key">
+            <div class="stage-header">
+                <h2 class="stage-title">{{ stageTitle(stg.key) }}</h2>
+                <span class="stage-sub">{{ stageSub(stg.key) }}</span>
+            </div>
+            <div v-for="mod in stg.modules" :key="mod.name" class="module-section">
                 <div class="module-header">
                     <h3 class="module-title">{{ mod.name }}</h3>
                     <div class="module-progress">
+                        <span class="module-bank-label">{{ t('bankProgress', bankCounts(mod.topics)) }}</span>
                         <span class="module-mastery-label">{{ t('mastery') }} {{ moduleMastery(mod.topics) }}%</span>
                         <div class="mastery-bar">
                             <div class="mastery-fill" :class="masteryClass(moduleMastery(mod.topics))"
@@ -66,9 +72,15 @@ const KnowledgeMap = {
                         </div>
                         <div class="topic-name">{{ topicName(topic) }}</div>
                         <div class="topic-name-en">{{ topic.name_en }}</div>
+                        <div v-if="topic.note && lang !== 'en'" class="topic-note">{{ topic.note }}</div>
                         <div class="topic-meta">
                             <span>{{ topic.dse_weight }}</span>
-                            <span>{{ topic.core_points.length }} {{ t('corePoints') }}</span>
+                            <span v-if="topic.core_points.length">{{ topic.core_points.length }} {{ t('corePoints') }}</span>
+                        </div>
+                        <div class="topic-bank">
+                            {{ t('bankProgress', { done: topic.bank_practiced || 0, total: topic.bank_total || 0 }) }}
+                            <div class="bank-bar"><div class="bank-fill"
+                                :style="{ width: bankPct(topic.bank_practiced, topic.bank_total) + '%' }"></div></div>
                         </div>
                         <div class="mastery-bar">
                             <div class="mastery-fill" :class="masteryClass(topic.mastery || 0)"
@@ -81,16 +93,24 @@ const KnowledgeMap = {
                     </div>
                 </div>
             </div>
+            </div>
         </div>
     `,
     computed: {
-        modules() {
-            const groups = {};
+        // 先按學段（初中 / 高中）分，段內再按模塊分
+        stages() {
+            const byStage = { junior: {}, senior: {} };
             for (const t of this.topics) {
-                if (!groups[t.module]) groups[t.module] = [];
-                groups[t.module].push(t);
+                const st = t.stage === 'junior' ? 'junior' : 'senior';
+                if (!byStage[st][t.module]) byStage[st][t.module] = [];
+                byStage[st][t.module].push(t);
             }
-            return Object.entries(groups).map(([name, topics]) => ({ name, topics }));
+            return ['junior', 'senior']
+                .map(key => ({
+                    key,
+                    modules: Object.entries(byStage[key]).map(([name, topics]) => ({ name, topics })),
+                }))
+                .filter(s => s.modules.length);
         },
         effectiveCount() {
             if (this.showCustom && this.customCount > 0) {
@@ -100,8 +120,23 @@ const KnowledgeMap = {
         },
     },
     methods: {
+        stageTitle(key) {
+            return t(key === 'junior' ? 'stageJunior' : 'stageSenior');
+        },
+        stageSub(key) {
+            return t(key === 'junior' ? 'stageJuniorSub' : 'stageSeniorSub');
+        },
         topicName(topic) {
             return this.lang === 'en' ? topic.name_en : topic.name;
+        },
+        bankCounts(topics) {
+            return {
+                done: topics.reduce((s, x) => s + (x.bank_practiced || 0), 0),
+                total: topics.reduce((s, x) => s + (x.bank_total || 0), 0),
+            };
+        },
+        bankPct(done, total) {
+            return total ? Math.min(100, Math.round((done || 0) / total * 100)) : 0;
         },
         moduleMastery(topics) {
             if (!topics.length) return 0;

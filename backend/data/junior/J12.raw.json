@@ -1,0 +1,1761 @@
+{
+ "topic": "J-12",
+ "title": "課題 12\t 求積法 (平面圖形)",
+ "source_files": [
+  "Junior_DSE_12c-2025.docx",
+  "Junior_DSE_Sol_12c-2025.docx"
+ ],
+ "key_points": [
+  "弧的長度及扇形的面積",
+  "(a)\t弧 AB (即[[FORMULA?]]) 的長度\\(=\\frac{\\theta }{360^{\\circ}}\\times 2\\pi r\\) θ O r A B θ O r A B 扇形 OAB 的周界 = \\(\\frac{\\theta }{360^{\\circ}}\\times 2\\pi r\\) + 2r (b)\t扇形 OAB 的面積\\(=\\frac{\\theta }{360^{\\circ}}\\times \\pi r^{2}\\)",
+  "相似三角形",
+  "若我們分別以 \\(l_{1}\\) 和 \\(l_{2}\\) 表示兩個相似三角形的一對對應邊 (或線段) \\(A_{1}\\) \\(A_{2}\\) \\(l_{1}\\) \\(l_{2}\\) \\(A_{1}\\) \\(A_{2}\\) \\(l_{1}\\) \\(l_{2}\\) 的長度，並以\\(A_{1}\\) 和 \\(A_{2}\\) 表示它們的面積，則 \\(\\frac{A_{1}}{A_{2}}=\\left( \\frac{l_{1}}{l_{2}} \\right)^{2}\\)",
+  "高度相等的三角形",
+  "若兩個三角形的高度相等，則它們的面積之比等於它們的底邊長度之比。 例如：在圖中，BCD 是一條直線。 A B C D A B C D 我們可得： \\(\\frac{\\triangle ABC \\text{的面積}}{\\triangle ACD \\text{的面積}}=\\frac{BC}{CD}\\)"
+ ],
+ "questions": [
+  {
+   "num": 1,
+   "section": "open",
+   "lines": [
+    "1.\t在圖中，扇形的面積為 125π cm2。",
+    "\t(a)\t求該扇形的半徑。",
+    "\t(b)\t求該扇形的周界，答案以 π 表示。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "72°"
+   ],
+   "notes_leading": [
+    "~香港中學會考 2004 卷一 第9題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2015 卷一 第9題"
+   ],
+   "source": "香港中學會考 2004 卷一 第9題",
+   "is_new": false,
+   "exam_year": 2004,
+   "paper": "一",
+   "figure": "j12_q01.png"
+  },
+  {
+   "num": 2,
+   "section": "open",
+   "lines": [
+    "2.\t某扇形的半徑和面積分別為 15 cm 和 40π cm2。",
+    "\t(a)\t求該扇形的角。",
+    "\t(b)\t以 π 表示該扇形的周界。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2015 卷一 第9題"
+   ],
+   "notes_trailing": [
+    "~香港中學會考 2003 卷一 第13題"
+   ],
+   "source": "香港中學文憑 2015 卷一 第9題",
+   "is_new": false,
+   "exam_year": 2015,
+   "paper": "一"
+  },
+  {
+   "num": 3,
+   "section": "open",
+   "lines": [
+    "3.\t扇形 OAD 為一金屬薄片。薄片 ABCD 是由扇形 OAD 剪去",
+    "\t扇形 OBC 而成，如圖所示。若 \\(\\overset{\\frown}{⌢}=28\\pi\\)cm，\\(\\overset{\\frown}{⌢}=16\\pi\\)cm",
+    "\t及 OA = 21 cm，",
+    "\t(a)\t求 θ 和 OB 的長度；",
+    "\t(b)\t求 ABCD 的面積，答案以 π 表示。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "θ",
+    "O",
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "notes_leading": [
+    "~香港中學會考 2003 卷一 第13題"
+   ],
+   "notes_trailing": [
+    "x°",
+    "18π cm",
+    "48 cm",
+    "24 cm",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "~香港中學會考 2003 卷一 第13題"
+   ],
+   "source": "香港中學會考 2003 卷一 第13題",
+   "is_new": false,
+   "exam_year": 2003,
+   "paper": "一",
+   "figure": "j12_q03.png"
+  },
+  {
+   "num": 4,
+   "section": "open",
+   "lines": [
+    "4.\t扇形 OSR 為一金屬薄片。薄片 PQRS 是由扇形 OSR 剪去",
+    "\t扇形 OPQ 而成，如圖所示。已知 ∠POQ = x°，PS = QR = 24 cm，",
+    "\tOP = OQ = 48 cm 及 \\(\\overset{\\frown}{⌢}=18\\pi\\)cm。",
+    "\t(a)\t求 x。",
+    "\t(b)\t求 PQRS 的面積，答案以 π 表示。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "x°",
+    "18π cm",
+    "48 cm",
+    "24 cm",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "~香港中學會考 2003 卷一 第13題"
+   ],
+   "notes_trailing": [
+    "O",
+    "D",
+    "E",
+    "F",
+    "G",
+    "~香港中學文憑 2017 卷一 第10題"
+   ],
+   "source": "香港中學會考 2003 卷一 第13題",
+   "is_new": false,
+   "exam_year": 2003,
+   "paper": "一",
+   "figure": "j12_q04.png"
+  },
+  {
+   "num": 5,
+   "section": "open",
+   "lines": [
+    "5.\t在圖中，ODEF 是一個四邊形，使 OD = OE = OF。OE 與",
+    "\tDF 相交於點 G。已知 ∠DOG = ∠FOG。",
+    "\t(a)\t證明 △ODG ≅ △OFG。",
+    "\t(b)\t已知 O 為通過 D、E 和 F 的圓的圓心。若OD = 45 cm",
+    "\t\t及 ∠EDG = 16°，求扇形 ODEF 的面積，答案以 π 表示。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "O",
+    "D",
+    "E",
+    "F",
+    "G",
+    "~香港中學文憑 2017 卷一 第10題"
+   ],
+   "notes_trailing": [
+    "O",
+    "D",
+    "A",
+    "C",
+    "B",
+    "~香港中學文憑 2017 卷一 第10題"
+   ],
+   "source": "香港中學文憑 2017 卷一 第10題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "一",
+   "figure": "j12_q05.png"
+  },
+  {
+   "num": 6,
+   "section": "open",
+   "lines": [
+    "6.\t在圖中，OABC 是一個四邊形，使 OA = OB = OC。OB 與",
+    "\tAC 相交於點 D。已知 OD ⊥ AC。",
+    "\t(a)\t證明 △OAD ≅ △OCD。",
+    "\t(b)\t已知 O 為通過 A、B 和 C 的圓的圓心。若 OA = 24 cm",
+    "\t\t及 ∠BAD = 15°，求扇形 OABC 的面積，答案以 π 表示。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "O",
+    "D",
+    "A",
+    "C",
+    "B",
+    "~香港中學文憑 2017 卷一 第10題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2017 卷一 第10題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "一",
+   "figure": "j12_q06.png"
+  },
+  {
+   "num": 7,
+   "section": "mcq",
+   "lines": [
+    "7.\t在圖中，扇形 OPQ 和扇形 ORS 的圓心均為 O，其中 OP = 20 cm 及 OR = 28 cm。",
+    "\t陰影區域 PQSR 的面積為 48π cm2。下列何者正確？",
+    "\tI.\t扇形 OPQ 的角為 45°。",
+    "\tII.\t扇形 ORS 的面積為 98π cm2。",
+    "\tIII.\t扇形 OPQ 的周界為 5π cm。",
+    "\tA.\t只有 II",
+    "\tB.\t只有 III",
+    "\tC.\t只有 I 及 II",
+    "\tD.\t只有 I 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "~香港中學文憑 2021 卷二 第17題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2016 卷二 第19題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2016 卷二 第19題",
+   "is_new": false,
+   "exam_year": 2016,
+   "paper": "二",
+   "figure": "j12_q07.png"
+  },
+  {
+   "num": 8,
+   "section": "mcq",
+   "lines": [
+    "8.\t扇形 OPQ 的面積為 2π cm2，其中 O 是扇形 OPQ 的圓心。若 ∠POQ = 45°，下列",
+    "\t何者正確？",
+    "\tI.\t∠OPQ = 67.5°",
+    "\tII.\t扇形 OPQ 的半徑是 4 cm。",
+    "\tIII.\t扇形 OPQ 的周界是 π cm。",
+    "\tA.\t只有 I 及 II",
+    "\tB.\t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "\tD.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2025 卷二 第15題",
+    "新題目"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 9,
+   "section": "mcq",
+   "lines": [
+    "9.\t扇形 OAB 的周界為 15π cm，其中 O 是扇形 OAB 的圓心。若扇形 OAB 的半徑為 4π cm，則下列何者正確？",
+    "\tI.\t扇形 OAB 的面積為 14π 2 cm2。",
+    "\tII.\t△OAB 的周界小於 45 cm。",
+    "\tIII.\t扇形 OAB 的角大於 100°。",
+    "\tA.\t只有 I 及 II",
+    "\tB.\t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "\tD.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2025 卷二 第15題",
+    "新題目"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2025 卷二 第15題",
+    "新題目"
+   ],
+   "source": "香港中學文憑 2025 卷二 第15題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "二"
+  },
+  {
+   "num": 10,
+   "section": "mcq",
+   "lines": [
+    "10.\t扇形 OXY 的周界為 6π cm，其中 O 是扇形 OXY 的圓心。若扇形 OXY 的半徑為\n2π cm，則下列何者必為正確？",
+    "\tI.\t扇形 OXY 的面積為 2π 2 cm2。",
+    "\tII.\tXY 的長度小於 6 cm。",
+    "\tIII.\t扇形 OXY 的角大於 57°。",
+    "\tA.\t只有 I 及 II",
+    "\tB.\t只有 I 及 III",
+    "\tC.\t只有 II 及 III",
+    "\tD.\tI、II 及 III"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "新題目"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 樣本試卷 卷二 第18題"
+   ],
+   "source": null,
+   "is_new": true,
+   "exam_year": null,
+   "paper": null
+  },
+  {
+   "num": 11,
+   "section": "mcq",
+   "lines": [
+    "11.\t在圖中，WXYZ 是一個平行四邊形。P 是 XY 上的一點，使 PZ 垂直於 XY。已知",
+    "\tPZ = 15 cm 及 2XP = 3PY。若平行四邊形 WXYZ 的面積為 300 cm2，則平行四邊形 \tWXYZ 的周界為",
+    "\tA.\t68 cm。",
+    "\tB.\t70 cm。",
+    "\tC.\t72 cm。",
+    "\tD.\t74 cm。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "W",
+    "X",
+    "Y",
+    "Z",
+    "P"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 樣本試卷 卷二 第18題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷二 第10題"
+   ],
+   "source": "香港中學文憑 樣本試卷 卷二 第18題",
+   "is_new": false,
+   "exam_year": null,
+   "paper": "二",
+   "figure": "j12_q11.png"
+  },
+  {
+   "num": 12,
+   "section": "mcq",
+   "lines": [
+    "12.\t若某扇形的角減少 20%，而該扇形的半徑增加 x%，使其面積增加 400%，則 x =",
+    "\tA.\t150。\t\t\t\t\t\t\tB.\t250。",
+    "\tC.\t525。\t\t\t\t\t\t\tD.\t625。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷二 第10題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷二 第15題"
+   ],
+   "source": "香港中學文憑 2014 卷二 第10題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "二"
+  },
+  {
+   "num": 13,
+   "section": "mcq",
+   "lines": [
+    "13.\t某扇形的角增加 25%，而該扇形的半徑減少 a%。若該扇形的弧的長度保持不變，求 \ta 的值。",
+    "\tA.\t20\t\t\t\t\t\t\t\tB.\t25",
+    "\tC.\t75\t\t\t\t\t\t\t\tD.\t80"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷二 第15題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷二 第15題"
+   ],
+   "source": "香港中學文憑 2020 卷二 第15題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "二"
+  },
+  {
+   "num": 14,
+   "section": "mcq",
+   "lines": [
+    "14.\t若某扇形的弧長和面積分別為 4π cm 和 18π cm2，則該扇形的角是",
+    "\tA.\t60°。\t\t\t\t\t\t\tB.\t80°。",
+    "\tC.\t120°。\t\t\t\t\t\t\tD.\t140°。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷二 第15題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷二 第15題"
+   ],
+   "source": "香港中學文憑 2024 卷二 第15題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "二"
+  },
+  {
+   "num": 15,
+   "section": "mcq",
+   "lines": [
+    "15.\t若某扇形的面積和弧長分別為 54π cm2 和 9π cm，則該扇形的角是",
+    "\tA.\t105°。\t\t\t\t\t\t\tB.\t120°。",
+    "\tC.\t135°。\t\t\t\t\t\t\tD.\t150°。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷二 第15題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2017 卷二 第16題"
+   ],
+   "source": "香港中學文憑 2024 卷二 第15題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "二"
+  },
+  {
+   "num": 16,
+   "section": "mcq",
+   "lines": [
+    "16.\t在圖中，ABCD 和 BPDQ 都是平行四邊形。P 是 AD 上的一點，使 AP : PD = 9 : 5。 \tAC 分別與 BP 及 DQ 相交於 R 及 S。若 △ABR 的面積為 252 cm2，則四邊形 DPRS\t的面積為",
+    "\tA.\t90 cm2。",
+    "\tB.\t162 cm2。",
+    "\tC.\t180 cm2。",
+    "\tD.\t230 cm2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "Q",
+    "P",
+    "R",
+    "S"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2017 卷二 第16題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2017 卷二 第16題"
+   ],
+   "source": "香港中學文憑 2017 卷二 第16題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "二",
+   "figure": "j12_q16.png"
+  },
+  {
+   "num": 17,
+   "section": "mcq",
+   "lines": [
+    "17.\t在圖中，WXYZ 和 EWFY 都是平行四邊形。E 是 WZ 上的一點，使 WE : EZ = 2 : 11。",
+    "\tXZ 分別與 FW 及 EY 相交於 G 及 H。若 △HYZ 的面積為 286 cm2，則四邊形 EHGW",
+    "\t的面積為",
+    "\tA.\t44 cm2。",
+    "\tB.\t52 cm2。",
+    "\tC.\t96 cm2。",
+    "\tD.\t104 cm2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "Z",
+    "Y",
+    "X",
+    "W",
+    "F",
+    "E",
+    "H",
+    "G"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2017 卷二 第16題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2012 卷二 第17題"
+   ],
+   "source": "香港中學文憑 2017 卷二 第16題",
+   "is_new": false,
+   "exam_year": 2017,
+   "paper": "二",
+   "figure": "j12_q17.png"
+  },
+  {
+   "num": 18,
+   "section": "mcq",
+   "lines": [
+    "18.\t在圖中，PQRS 是一個平行四邊形。T 和 U 分別為 RS 和 PQ 上的點。SP 的延線與 \tTU 的延線相交於 V。已知 VP : PS = 2 : 5 及 RT : TS = 1 : 7。若 △PUV 的面積為",
+    "\t8 cm2，則平行四邊形 PQRS 的面積為",
+    "\tA.\t120 cm2。",
+    "\tB.\t140 cm2。",
+    "\tC.\t160 cm2。",
+    "\tD.\t180 cm2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "Q",
+    "R",
+    "T",
+    "S",
+    "P",
+    "V",
+    "U"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2012 卷二 第17題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2013 卷二 第18題"
+   ],
+   "source": "香港中學文憑 2012 卷二 第17題",
+   "is_new": false,
+   "exam_year": 2012,
+   "paper": "二",
+   "figure": "j12_q18.png"
+  },
+  {
+   "num": 19,
+   "section": "mcq",
+   "lines": [
+    "19.\t在圖中，PQRS 是一個梯形，其中 PS // QR 及 PS : QR = 4 : 7。T 是 QR 的中點。 \tPT 與 QS 相交於 U。若 △QUT 的面積為 98 cm2，則梯形 PQRS 的面積為",
+    "\tA.\t524 cm2。",
+    "\tB.\t576 cm2。",
+    "\tC.\t660 cm2。",
+    "\tD.\t686 cm2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2013 卷二 第18題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷二 第16題"
+   ],
+   "source": "香港中學文憑 2013 卷二 第18題",
+   "is_new": false,
+   "exam_year": 2013,
+   "paper": "二",
+   "figure": "j12_q19.png"
+  },
+  {
+   "num": 20,
+   "section": "mcq",
+   "lines": [
+    "20.\t在圖中，PQRS 是一個平行四邊形。U 是 QR 上的一點，使 QU : UR = 3 : 7。PR 與 \tSU 相交於點 T。若 △RST 的面積為 140 cm2，則四邊形 PQUT 的面積為",
+    "\tA.\t182 cm2。",
+    "\tB.\t210 cm2。",
+    "\tC.\t242 cm2。",
+    "\tD.\t360 cm2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷二 第16題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2018 卷二 第16題"
+   ],
+   "source": "香港中學文憑 2018 卷二 第16題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "二",
+   "figure": "j12_q20.png"
+  },
+  {
+   "num": 21,
+   "section": "mcq",
+   "lines": [
+    "21.\t在圖中，PQRS 是一個平行四邊形。C 是 PS 上的一點，使 PC : CS = 3 : 5。QP 的",
+    "\t延線與 RC 的延線相交於 A，而 QC 的延線與 RS 的延線相交於 B。若 △BCS 的",
+    "\t面積為 125 cm2，則 △APC 的面積為",
+    "\tA.\t9 cm2。",
+    "\tB.\t15 cm2。",
+    "\tC.\t27 cm2。",
+    "\tD.\t45 cm2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "A",
+    "P",
+    "Q",
+    "C",
+    "R",
+    "S",
+    "B"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2018 卷二 第16題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷二 第17題"
+   ],
+   "source": "香港中學文憑 2018 卷二 第16題",
+   "is_new": false,
+   "exam_year": 2018,
+   "paper": "二",
+   "figure": "j12_q21.png"
+  },
+  {
+   "num": 22,
+   "section": "mcq",
+   "lines": [
+    "22.\t在圖中，ADB、AEF 和 BFC 都是直線。已知 DE // BC 及 AD : DB = 5 : 7。若 △ADE \t和 △ACE 的面積分別為 25 cm2 和 75 cm2，則梯形 BCED 的面積為",
+    "\tA.\t200 cm2。",
+    "\tB.\t224 cm2。",
+    "\tC.\t225 cm2。",
+    "\tD.\t248 cm2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "A",
+    "D",
+    "B",
+    "E",
+    "C",
+    "F"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷二 第17題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2014 卷二 第17題"
+   ],
+   "source": "香港中學文憑 2014 卷二 第17題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "二",
+   "figure": "j12_q22.png"
+  },
+  {
+   "num": 23,
+   "section": "mcq",
+   "lines": [
+    "23.\t在圖中，Q 是 PR 上的一點，使 PQ : QR = 5 : 3。已知 PT // QS。若 △QSR 的面積和 \t△RST 的面積分別為 9 cm2 和 27 cm2，則梯形 PQST 的面積為",
+    "\tA.\t81 cm2。",
+    "\tB.\t90 cm2。",
+    "\tC.\t100 cm2。",
+    "\tD.\t136 cm2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2014 卷二 第17題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷二 第17題"
+   ],
+   "source": "香港中學文憑 2014 卷二 第17題",
+   "is_new": false,
+   "exam_year": 2014,
+   "paper": "二",
+   "figure": "j12_q23.png"
+  },
+  {
+   "num": 24,
+   "section": "mcq",
+   "lines": [
+    "24.\t在圖中，A 和 B 均為 OC 上的點，而 D 和 E 均為 OF 上的點，使 OA = 2AB = 2BC \t及 AD // BE // CF。梯形 ABED 的面積與梯形 BCFE 的面積之比為",
+    "\tA.\t1 : 2。",
+    "\tB.\t2 : 3。",
+    "\tC.\t5 : 7。",
+    "\tD.\t9 : 16。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "O",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷二 第17題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷二 第17題"
+   ],
+   "source": "香港中學文憑 2020 卷二 第17題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "二",
+   "figure": "j12_q24.png"
+  },
+  {
+   "num": 25,
+   "section": "mcq",
+   "lines": [
+    "25.\t在圖中，B 和 C 均為 AD 上的點，而 E 和 F 均為 AG 上的點，使 AE = FG 及",
+    "\tBE // CF // DG。已知 △ABE 的面積與梯形 BCFE 的面積之比為 1 : 15。梯形 BCFE",
+    "\t的面積與梯形 CDGF 的面積之比為",
+    "\tA.\t3 : 2。",
+    "\tB.\t4 : 1。",
+    "\tC.\t5 : 3。",
+    "\tD.\t15 : 11。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷二 第17題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷二 第18題"
+   ],
+   "source": "香港中學文憑 2020 卷二 第17題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "二",
+   "figure": "j12_q25.png"
+  },
+  {
+   "num": 26,
+   "section": "mcq",
+   "lines": [
+    "26.\t在圖中，PQRS 是一個平行四邊形。T 是 PS 上的一點，使 PT : TS = 1 : 2。把 RQ\n\t延長至點 U，使 QU = TS。PQ 與 TU 相交於點 V，而 QS 與 RV 相交於點 W。",
+    "\t若 △PTV 的面積為 30 cm2，則 △RSW 的面積為",
+    "\tA.\t60 cm2。",
+    "\tB.\t72 cm2。",
+    "\tC.\t162 cm2。",
+    "\tD.\t270 cm2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "P",
+    "T",
+    "S",
+    "R",
+    "Q",
+    "U",
+    "V",
+    "W"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷二 第18題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2020 卷二 第18題"
+   ],
+   "source": "香港中學文憑 2020 卷二 第18題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "二",
+   "figure": "j12_q26.png"
+  },
+  {
+   "num": 27,
+   "section": "mcq",
+   "lines": [
+    "27.\t在圖中，XAY 和 CWZ 都是直線。已知 WXYZ 是一個平行四邊形。AC 與 WX 相交於\t點 B，而 BZ 與 WY 相交於點 D，使 WD : DY = 6 : 7 及 CW = AY。若 △DYZ 的",
+    "\t面積為 686 cm2，則 △ABX 的面積為",
+    "\tA.\t14 cm2。",
+    "\tB.\t26 cm2。",
+    "\tC.\t52 cm2。",
+    "\tD.\t84 cm2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "C",
+    "W",
+    "Z",
+    "Y",
+    "A",
+    "X",
+    "B",
+    "D"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2020 卷二 第18題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷二 第16題"
+   ],
+   "source": "香港中學文憑 2020 卷二 第18題",
+   "is_new": false,
+   "exam_year": 2020,
+   "paper": "二",
+   "figure": "j12_q27.png"
+  },
+  {
+   "num": 28,
+   "section": "mcq",
+   "lines": [
+    "28.\t在圖中，ABCD 是一個平行四邊形及 CQPR 是一個正方形。已知 BD 分別與 PR 及 \tCQ 相交於點 S 及 T，使 BS : ST : TD = 8 : 4 : 3。若 △DQT 的面積為 9 cm2，則",
+    "\t四邊形 ABSP 的面積為",
+    "\tA.\t96 cm2。",
+    "\tB.\t131 cm2。",
+    "\tC.\t144 cm2。",
+    "\tD.\t256 cm2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "A",
+    "R",
+    "P",
+    "Q",
+    "B",
+    "D",
+    "T",
+    "S",
+    "C"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷二 第16題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2019 卷二 第16題"
+   ],
+   "source": "香港中學文憑 2019 卷二 第16題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "二",
+   "figure": "j12_q28.png"
+  },
+  {
+   "num": 29,
+   "section": "mcq",
+   "lines": [
+    "29.\t在圖中，PQRS 是一個平行四邊形及 QTUV 是一個正方形。已知PT : TU : US = 1 : 3 : 2。",
+    "\tPR 分別與 QT 及 UV 相交於點 M 及 N。若 △PMQ 的面積為 18 cm2，則四邊形 NRSU\n\t的面積為",
+    "\tA.\t36 cm2。",
+    "\tB.\t72 cm2。",
+    "\tC.\t78 cm2。",
+    "\tD.\t108 cm2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "M",
+    "N"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2019 卷二 第16題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷二 第17題"
+   ],
+   "source": "香港中學文憑 2019 卷二 第16題",
+   "is_new": false,
+   "exam_year": 2019,
+   "paper": "二",
+   "figure": "j12_q29.png"
+  },
+  {
+   "num": 30,
+   "section": "mcq",
+   "lines": [
+    "30.\t在圖中，D 和 E 分別是 AC 和 BC 上的點，使 AD : DC = 2 : 5 及 BE : EC = 7 : 4。",
+    "\t若四邊形 ABED 的面積為 57 cm2，則 △CDE 的面積是",
+    "\tA.\t18 cm2。",
+    "\tB.\t20 cm2。",
+    "\tC.\t22 cm2。",
+    "\tD.\t24 cm2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "C",
+    "B",
+    "A",
+    "D",
+    "E"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷二 第17題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2022 卷二 第17題"
+   ],
+   "source": "香港中學文憑 2022 卷二 第17題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二",
+   "figure": "j12_q30.png"
+  },
+  {
+   "num": 31,
+   "section": "mcq",
+   "lines": [
+    "31.\t在圖中，Y 和 Z 分別是 VW 和 VX 上的點，使 VY : YW = 3 : 5 及 VZ : ZX = 2 : 1。",
+    "\t若四邊形 WXZY 的面積為 108 cm2，則 △VWX 的面積是",
+    "\tA.\t126 cm2。",
+    "\tB.\t144 cm2。",
+    "\tC.\t150 cm2。",
+    "\tD.\t162 cm2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z",
+    "~香港中學文憑 2024 卷二 第17題"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2022 卷二 第17題"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2022 卷二 第17題",
+   "is_new": false,
+   "exam_year": 2022,
+   "paper": "二",
+   "figure": "j12_q31.png"
+  },
+  {
+   "num": 32,
+   "section": "mcq",
+   "lines": [
+    "32.\t在圖中，WXYZ 是一個正方形。設 A 為 XY 的中點。B 是 WZ 上的一點，使\nBZ = 5BW。C 是 YX 的延線上的一點，使 BC // ZA。WX 與 BC 相交於點 D，而 AZ 與 DY 相交於點 E。若 △AEY 的面積為 9 cm2，則梯形 BDEZ 的面積是",
+    "\tA.\t35 cm2。",
+    "\tB.\t60 cm2。",
+    "\tC.\t65 cm2。",
+    "\tD.\t70 cm2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "W",
+    "B",
+    "X",
+    "A",
+    "Y",
+    "Z",
+    "D",
+    "C",
+    "E"
+   ],
+   "notes_leading": [],
+   "notes_trailing": [
+    "~香港中學文憑 2024 卷二 第17題"
+   ],
+   "source": null,
+   "is_new": false,
+   "exam_year": null,
+   "paper": null,
+   "figure": "j12_q32.png"
+  },
+  {
+   "num": 33,
+   "section": "mcq",
+   "lines": [
+    "33.\t在圖中，PQRS 是一個正方形。設 T 為 RS 的中點。U 是 PQ 上的一點，使\nPU : UQ = 3 : 7。V 是 RS 的延線上的一點，使 UV // QT。PS 與 UV 相交於點 W，而 QT 與 RW 相交於點 X。若 △RTX 的面積為 25 cm2，則梯形 QUWX 的面積是",
+    "\tA.\t145 cm2。",
+    "\tB.\t251 cm2。",
+    "\tC.\t278 cm2。",
+    "\tD.\t301 cm2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2024 卷二 第17題"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2025 卷二 第17題",
+    "新題目"
+   ],
+   "source": "香港中學文憑 2024 卷二 第17題",
+   "is_new": false,
+   "exam_year": 2024,
+   "paper": "二",
+   "figure": "j12_q33.png"
+  },
+  {
+   "num": 34,
+   "section": "mcq",
+   "lines": [
+    "34.\t在圖中，PQRS 是一個平行四邊形。設 T、U 和 V 分別為 PQ、PS 和 RS 上的點，使 QT = 3PT、SU = 3PU 及 3SV = 5RV。已知 QR 的延線與 TV 的延線相交於點 W。若 △RVW 的面積為 18 cm2，則四邊形 SUTV 的面積是",
+    "\tA.\t33 cm2。",
+    "\tB.\t39 cm2。",
+    "\tC.\t45 cm2。",
+    "\tD.\t52 cm2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2025 卷二 第17題",
+    "新題目"
+   ],
+   "notes_trailing": [
+    "~香港中學文憑 2025 卷二 第17題",
+    "新題目"
+   ],
+   "source": "香港中學文憑 2025 卷二 第17題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "二",
+   "figure": "j12_q34.png"
+  },
+  {
+   "num": 35,
+   "section": "mcq",
+   "lines": [
+    "35.\t在圖中，EFGH 是一個平行四邊形。設 I、J 和 K 分別為 EH、GH 和 FG 上的點，使 EI = 2HI、HJ = 4GJ 及 3FK = 2GK。已知 EF 的延線與 IK 的延線相交於點 M。若 △FKM 的面積為 81 cm2，則四邊形 GJIK 的面積是",
+    "\tA.\t87 cm2。",
+    "\tB.\t90 cm2。",
+    "\tC.\t95 cm2。",
+    "\tD.\t102 cm2。"
+   ],
+   "tables": [],
+   "images": [],
+   "notes_inside": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "J",
+    "I",
+    "K",
+    "M"
+   ],
+   "notes_leading": [
+    "~香港中學文憑 2025 卷二 第17題",
+    "新題目"
+   ],
+   "notes_trailing": [],
+   "source": "香港中學文憑 2025 卷二 第17題",
+   "is_new": true,
+   "exam_year": 2025,
+   "paper": "二",
+   "figure": "j12_q35.png"
+  }
+ ],
+ "solutions": [
+  {
+   "num": 1,
+   "section": "open",
+   "lines": [
+    "1.\t(a)\t設該扇形的半徑為 r cm。",
+    "\t\t\t\\(\\begin{array}{l}\\pi r^{2}\\times \\frac{72^{\\circ}}{360^{\\circ}}=125\\pi \\\\ r^{2}=625\\\\ r=25\\end{array}\\)",
+    "\t\t∴\t該扇形的半徑是 25 cm。",
+    "\t(b)\t扇形的周界\\(\\begin{array}{l}=\\left[ 2\\pi \\times 25\\times \\frac{72^{\\circ}}{360^{\\circ}}+2(25) \\right]\\text{ cm}\\\\ =\\underline{(10\\pi +50)\\text{ cm}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 2,
+   "section": "open",
+   "lines": [
+    "2.\t(a)\t設該扇形的角為 θ。",
+    "\t\t\t\\(\\begin{array}{l}\\pi \\times 15^{2}\\times \\frac{\\theta }{360^{\\circ}}=40\\pi \\\\ \\theta =64^{\\circ}\\end{array}\\)",
+    "\t\t∴\t該扇形的角是 64°。",
+    "\t(b)\t扇形的周界\\(\\begin{array}{l}=\\left[ 2\\pi \\times 15\\times \\frac{64^{\\circ}}{360^{\\circ}}+2(15) \\right]\\text{ cm}\\\\ =\\underline{\\left( \\frac{16\\pi }{3}+30 \\right)\\text{ cm}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 3,
+   "section": "open",
+   "lines": [
+    "3.\t(a)\t\\(\\begin{array}{l}2\\pi \\times 21\\times \\frac{\\theta }{360^{\\circ}}=28\\pi \\\\ \\theta =\\underline{240^{\\circ}}\\end{array}\\)",
+    "\t\t\\(\\begin{array}{l}2\\pi \\times OB\\times \\frac{240^{\\circ}}{360^{\\circ}}=16\\pi \\text{ cm}\\\\ OB=\\underline{12\\text{ cm}}\\end{array}\\)",
+    "另解",
+    "\\(\\begin{array}{l}\\frac{\\theta }{360^{\\circ}}=\\frac{28\\pi }{2\\pi (21)}\\\\ \\theta =\\underline{240^{\\circ}}\\end{array}\\)",
+    "設 OB = x cm。",
+    "\\(\\begin{array}{l}\\frac{240^{\\circ}}{360^{\\circ}}=\\frac{16\\pi }{2\\pi x}\\\\ x=12\\end{array}\\)",
+    "∴\tOB 的長度是 12 cm。",
+    "\t(b)\tABCD 的面積\\(\\begin{array}{l}=扇形 OAD 的面積-扇形 OBC 的面積\\\\ =\\left( \\pi \\times \\text{21}^{2}\\times \\frac{240^{\\circ}}{360^{\\circ}}-\\pi \\times \\text{12}^{2}\\times \\frac{240^{\\circ}}{360^{\\circ}} \\right)\\text{ cm}^{\\text{2}}\\\\ =(294\\pi -96\\pi )\\text{ cm}^{\\text{2}}\\\\ =\\underline{198\\pi \\text{ cm}^{\\text{2}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 4,
+   "section": "open",
+   "lines": [
+    "4.\t(a)\t\\(\\begin{array}{l}2\\pi \\times (48+24)\\times \\frac{x^{\\circ}}{360^{\\circ}}=18\\pi \\\\ x=\\underline{45}\\end{array}\\)",
+    "\t(b)\tPQRS 的面積\\(\\begin{array}{l}=扇形 OSR 的面積-扇形 OPQ 的面積\\\\ =\\left[ \\pi \\times (48+24)^{2}\\times \\frac{45^{\\circ}}{360^{\\circ}}-\\pi \\times \\text{48}^{2}\\times \\frac{45^{\\circ}}{360^{\\circ}} \\right]\\text{ cm}^{\\text{2}}\\\\ =(648\\pi -288\\pi )\\text{ cm}^{\\text{2}}\\\\ =\\underline{360\\pi \\text{ cm}^{\\text{2}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 5,
+   "section": "open",
+   "lines": [
+    "\t5.\t(a)\t在 △ODG 和 △OFG 中，",
+    "\t\t\tOD = OF\t\t\t\t\t  已知",
+    "\t\t\t\\(\\angle DOG=\\angle FOG\\)\t\t\t  已知",
+    "\t\t\tOG = OG\t\t\t\t\t  公共邊",
+    "\t\t\t∴\t△ODG ≅ △OFG\t\t  SAS",
+    "\t(b)\t∵\t△ODG ≅ △OFG",
+    "\t\t∴\t∠DGO = ∠FGO\t\t(全等 △ 的對應角)",
+    "\t\t\\(\\begin{array}{l}\\angle DGO+\\angle FGO=180^{\\circ}\\\\ 2\\angle DGO=180^{\\circ}\\\\ \\angle DGO=90^{\\circ}\\end{array}\\)\t\t(直線上的鄰角)",
+    "\t\t在 △DGE 中，",
+    "\t\t\\(\\begin{array}{l}\\angle DEG+\\angle EDG=\\angle DGO\\\\ \\angle DEG+16^{\\circ}=90^{\\circ}\\\\ \\angle DEG=74^{\\circ}\\end{array}\\)\t(△ 外角)",
+    "\t\t∵\tOD = OE",
+    "\t\t∴\t∠ODE = ∠OED\t(等腰 △ 底角)",
+    "                  = 74°",
+    "\t\t在 △ODE 中，",
+    "\t\t\\(\\begin{array}{l}\\angle DOE+\\angle ODE+\\angle OED=180^{\\circ}\\\\ \\angle DOE+74^{\\circ}+74^{\\circ}=180^{\\circ}\\\\ \\angle DOE=32^{\\circ}\\end{array}\\)\t\t( △ 內角和)",
+    "\t\t∠FOE = ∠DOE",
+    "              = 32°",
+    "\t\t\\(\\begin{array}{l}\\angle DOF=\\angle DOE+\\angle FOE\\\\ =32^{\\circ}+32^{\\circ}\\\\ =64^{\\circ}\\end{array}\\)",
+    "\t\t扇形 ODEF 的面積\\(\\begin{array}{l}=\\pi \\times 45^{2}\\times \\frac{64^{\\circ}}{360^{\\circ}}\\text{ cm}^{\\text{2}}\\\\ =\\underline{360\\pi \\text{ cm}^{\\text{2}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 6,
+   "section": "open",
+   "lines": [
+    "\t6.\t(a)\t在 △OAD 和 △OCD 中，",
+    "\t\t\t\\(\\angle ODA=\\angle ODC=90^{\\circ}\\)\t\t\t 已知",
+    "\t\t\tOA = OC\t\t\t\t\t\t 已知",
+    "\t\t\tOD = OD\t\t\t\t\t\t 公共邊",
+    "\t\t\t∴\t△OAD ≅ △OCD\t\t\t RHS",
+    "\t(b)\t在 △ABD 中，",
+    "\t\t\\(\\begin{array}{l}\\angle ABD+\\angle BAD=\\angle ADO\\\\ \\angle ABD+15^{\\circ}=90^{\\circ}\\\\ \\angle ABD=75^{\\circ}\\end{array}\\)\t(△ 外角)",
+    "\t\t∵\tOB = OA",
+    "\t\t∴\t∠OBA = ∠OAB\t(等腰 △ 底角)",
+    "                  = 75°",
+    "\t\t在 △OAB 中，",
+    "\t\t\\(\\begin{array}{l}\\angle AOB+\\angle OAB+\\angle OBA=180^{\\circ}\\\\ \\angle AOB+75^{\\circ}+75^{\\circ}=180^{\\circ}\\\\ \\angle AOB=30^{\\circ}\\end{array}\\)\t\t( △ 內角和)",
+    "\t\t∵\t△OAD ≅ △OCD",
+    "\t\t∴\t∠BOC = ∠AOB\t(全等 △ 的對應角)",
+    "\t              = 30°",
+    "\t\t\\(\\begin{array}{l}\\angle AOC=\\angle AOB+\\angle BOC\\\\ =30^{\\circ}+30^{\\circ}\\\\ =60^{\\circ}\\end{array}\\)",
+    "\t\t扇形 OABC 的面積\\(\\begin{array}{l}=\\pi \\times 24^{2}\\times \\frac{60^{\\circ}}{360^{\\circ}}\\text{ cm}^{\\text{2}}\\\\ =\\underline{\\text{96}\\pi \\text{ cm}^{\\text{2}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 7,
+   "section": "mcq",
+   "lines": [
+    "7.\t C",
+    "\t對於 I：",
+    "\t設扇形 OPQ 的角為 θ。",
+    "\t∵\t                陰影區域的面積 = 48π cm2",
+    "\t∴\t\\(\\begin{array}{l}\\pi \\times 28^{2}\\times \\frac{\\theta }{360^{\\circ}}-\\pi \\times 20^{2}\\times \\frac{\\theta }{360^{\\circ}}=48\\pi \\\\ \\theta \\times \\left( \\pi \\times 28^{2}\\times \\frac{1}{3\\text{6}0^{\\circ}}-\\pi \\times 20^{2}\\times \\frac{1}{360^{\\circ}} \\right)=48\\pi \\\\ \\theta =45^{\\circ}\\end{array}\\)",
+    "\t∴\t扇形 OPQ 的角是 45°。",
+    "\t∴\tI 是正確的。",
+    "\t對於 II：",
+    "\t扇形 ORS 的面積\\(\\begin{array}{l}=\\pi \\times 28^{2}\\times \\frac{45^{\\circ}}{360^{\\circ}}\\text{ cm}^{\\text{2}}\\\\ =98\\pi \\text{ cm}^{\\text{2}}\\end{array}\\)",
+    "\t∴\tII 是正確的。",
+    "\t對於 III：",
+    "\t扇形 OPQ 的周界\\(\\begin{array}{l}=\\left( 2\\pi \\times 20\\times \\frac{45^{\\circ}}{360^{\\circ}}+20+20 \\right)\\text{ cm}\\\\ =(5\\pi +40)\\text{ cm}\\end{array}\\)",
+    "\t∴\tIII 並不正確。",
+    "\t∴\t答案是 C。"
+   ],
+   "images": []
+  },
+  {
+   "num": 8,
+   "section": "mcq",
+   "lines": [
+    "8.\t A",
+    "\t對於 I：",
+    "\t∵\tOQ = OP\t\t\t(半徑)",
+    "\t∴\t∠OQP = ∠OPQ\t(等腰 △ 底角)",
+    "\t在 △OPQ 中，",
+    "\t\\(\\begin{array}{l}\\angle OPQ+\\angle OQP+\\angle POQ=180^{\\circ}\\\\ 2\\angle OPQ+45^{\\circ}=180^{\\circ}\\\\ 2\\angle OPQ=135^{\\circ}\\\\ \\angle OPQ=67.5^{\\circ}\\end{array}\\)\t\t(△ 內角和)",
+    "\t∴\tI 是正確的。",
+    "\t對於 II：",
+    "\t設扇形 OPQ 的半徑為 r cm。",
+    "\t∵\t扇形 OPQ 的面積 = 2π cm2",
+    "\t∴\t        \\(\\begin{array}{l}\\frac{45^{\\circ}}{360^{\\circ}}\\times \\pi r^{2}=2\\pi \\\\ r^{2}=16\\\\ r=4\\end{array}\\)",
+    "\t∴\t扇形 OPQ 的半徑是 4 cm。",
+    "\t∴\tII 是正確的。",
+    "\t對於 III：",
+    "\t扇形 OPQ 的周界\\(\\begin{array}{l}=\\overset{\\frown}{PQ}+OP+OQ\\\\ =\\left( \\frac{45^{\\circ}}{360^{\\circ}}\\times 2\\pi \\times r+r+r \\right)\\text{ cm}\\\\ =\\left( \\frac{45^{\\circ}}{360^{\\circ}}\\times 2\\pi \\times 4+4+4 \\right)\\text{ cm}\\\\ =(\\pi +8)\\text{ cm}\\end{array}\\)",
+    "\t∴\tIII 並不正確。",
+    "\t∴\t答案是 A。"
+   ],
+   "images": []
+  },
+  {
+   "num": 9,
+   "section": "mcq",
+   "lines": [
+    "9.\t D",
+    "\t對於 III：",
+    "\t設扇形 OAB 的角為 θ。",
+    "\t∵\t  扇形 OAB 的周界 = 15π cm",
+    "\t∴\t \\(\\begin{array}{l}2\\pi (4\\pi )\\times \\frac{\\theta }{360^{\\circ}}+2(4\\pi )=15\\pi \\\\ 8\\pi ^{2}\\times \\frac{\\theta }{360^{\\circ}}=7\\pi \\\\ \\theta =\\frac{315^{\\circ}}{\\pi }\\\\ \\approx 100.2676^{\\circ}\\\\ >100^{\\circ}\\end{array}\\)",
+    "\t∴\tIII 是正確的。",
+    "\t對於 I：",
+    "\t扇形 OAB 的面積\\(\\begin{array}{l}=\\pi (4\\pi )^{2}\\times \\frac{\\frac{315^{\\circ}}{\\pi }}{360^{\\circ}}\\text{ cm}^{2}\\\\ =14\\pi ^{2}\\text{ cm}^{2}\\end{array}\\)",
+    "\t∴\tI 是正確的。",
+    "\t對於 II：",
+    "\t設 C 為 AB 上的一點，使 OC ⊥ AB。",
+    "\t∵\t△OAC ≅ △OBC\t\t(RHS)",
+    "\t∴\tBC = AC\t\t\t\t(全等 △ 的對應邊)",
+    "\t\t\\(\\begin{array}{l}\\angle AOC=\\angle BOC\\\\ =\\frac{1}{2}\\times \\frac{315^{\\circ}}{\\pi }\\\\ =\\frac{315^{\\circ}}{2\\pi }\\end{array}\\)\t\t(全等 △ 的對應角)",
+    "\t在 △OAC 中，",
+    "\t\\(\\begin{array}{l}\\sin \\angle AOC=\\frac{AC}{OA}\\\\ \\sin \\frac{315^{\\circ}}{2\\pi }=\\frac{AC}{4\\pi \\text{ cm}}\\\\ AC=4\\pi \\sin \\frac{315^{\\circ}}{2\\pi }\\text{ cm}\\end{array}\\)",
+    "\t∴\t△OAB 的周界\\(\\begin{array}{l}=OA+OB+AB\\\\ =\\left( 4\\pi +4\\pi +2\\times 4\\pi \\sin \\frac{315^{\\circ}}{2\\pi } \\right)\\text{ cm}\\\\ \\approx 44.4232\\text{ cm}\\\\ <45\\text{ cm}\\end{array}\\)",
+    "\t∴\tII 是正確的。",
+    "\t∴\t答案是 D。"
+   ],
+   "images": []
+  },
+  {
+   "num": 10,
+   "section": "mcq",
+   "lines": [
+    "10.\t B",
+    "\t對於 III：",
+    "\t設扇形 OXY 的角為 θ。",
+    "\t∵\t  扇形 OXY 的周界 = 6π cm",
+    "\t∴\t\\(\\begin{array}{l}2\\pi (2\\pi )\\times \\frac{\\theta }{360^{\\circ}}+2(2\\pi )=6\\pi \\\\ 4\\pi ^{2}\\times \\frac{\\theta }{360^{\\circ}}=2\\pi \\\\ \\theta =\\frac{180^{\\circ}}{\\pi }\\\\ \\approx 57.2958^{\\circ}\\\\ >57^{\\circ}\\end{array}\\)",
+    "\t∴\tIII 是正確的。",
+    "\t對於 I：",
+    "\t扇形 OXY 的面積\\(\\begin{array}{l}=\\pi (2\\pi )^{2}\\times \\frac{\\frac{180^{\\circ}}{\\pi }}{360^{\\circ}}\\text{ cm}^{2}\\\\ =2\\pi ^{2}\\text{ cm}^{2}\\end{array}\\)",
+    "\t∴\tI 是正確的。",
+    "\t對於 II：",
+    "\t設 Z 為 XY 上的一點，使 OZ ⊥ XY。",
+    "\t∵\t△OXZ ≅ △OYZ\t\t(RHS)",
+    "\t∴\tXZ = YZ\t\t\t\t(全等 △ 的對應邊)",
+    "\t\t\\(\\begin{array}{l}\\angle XOZ=\\angle YOZ\\\\ =\\frac{1}{2}\\times \\frac{180^{\\circ}}{\\pi }\\\\ =\\frac{90^{\\circ}}{\\pi }\\end{array}\\)\t\t(全等 △ 的對應角)",
+    "\t在 △OXZ 中，",
+    "\t\\(\\begin{array}{l}\\sin \\angle XOZ=\\frac{XZ}{OX}\\\\ \\sin \\frac{90^{\\circ}}{\\pi }=\\frac{XZ}{2\\pi \\text{ cm}}\\\\ XZ=2\\pi \\sin \\frac{90^{\\circ}}{\\pi }\\text{ cm}\\end{array}\\)",
+    "\t∴\t\\(\\begin{array}{l}XY=2XZ\\\\ =2\\left( 2\\pi \\sin \\frac{90^{\\circ}}{\\pi } \\right)\\text{ cm}\\\\ \\approx 6.0246\\text{ cm}\\\\ >6\\text{ cm}\\end{array}\\)",
+    "\t∴\tII 並不正確。",
+    "\t∴\t答案是 B。"
+   ],
+   "images": []
+  },
+  {
+   "num": 11,
+   "section": "mcq",
+   "lines": [
+    "11.\t D",
+    "\t∵\t2XP = 3PY",
+    "\t∴\t\\(\\frac{XP}{PY}=\\frac{3}{2}\\)",
+    "\t設 XP = 3x cm 及 PY = 2x cm。",
+    "\t∵\t平行四邊形 WXYZ 的面積 = 300 cm2",
+    "\t∴\t\t\t     \\(\\begin{array}{l}(3x+2x)\\times 15=300\\\\ 5x\\times 15=300\\\\ x=4\\end{array}\\)",
+    "\t\\(\\begin{array}{l}PY=2(4)\\text{ cm}\\\\ =8\\text{ cm}\\end{array}\\)",
+    "\t在 △PYZ 中，",
+    "\t\\(\\begin{array}{l}YZ=\\sqrt{PY^{\\text{2}}+PZ^{2}}\\\\ =\\sqrt{8^{2}+15^{2}}\\text{ cm}\\\\ =17\\text{ cm}\\end{array}\\)\t(畢氏定理)",
+    "\tXY = 5x cm = 5(4) cm = 20 cm",
+    "\tWXYZ 的周界\\(\\begin{array}{l}=2(XY+YZ)\\\\ =2(20+17)\\text{ cm}\\\\ =\\underline{74\\text{ cm}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 12,
+   "section": "mcq",
+   "lines": [
+    "12.\t A",
+    "\t設該扇形的角為 θ，而其半徑為 r。",
+    "\t設該扇形原來的面積和新的面積分別為 A1 和 A2。",
+    "\t\\(A_{1}=\\pi r^{2}\\times \\frac{\\theta }{360^{\\circ}}\\)",
+    "\t\\(\\begin{array}{l}A_{2}=\\pi [(1+x\\%)r]^{2}\\times \\frac{(1-20\\%)\\theta }{360^{\\circ}}\\\\ =(1+x\\%)^{2}\\pi r^{2}\\times \\frac{4}{5}\\left( \\frac{\\theta }{360^{\\circ}} \\right)\\\\ =\\frac{4}{5}(1+x\\%)^{2}\\pi r^{2}\\times \\frac{\\theta }{360^{\\circ}}\\end{array}\\)",
+    "\t∵\t\t            \\(A_{2}=(1+400\\%)A_{1}\\)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{\\text{4}}{\\text{5}}(1+x\\%)^{2}\\pi r^{2}\\times \\frac{\\theta }{360^{\\circ}}=5\\pi r^{2}\\times \\frac{\\theta }{360^{\\circ}}\\\\ \\frac{\\text{4}}{\\text{5}}(1+x\\%)^{2}=5\\\\ (1+x\\%)^{2}=\\frac{25}{4}\\\\ 1+x\\%=\\frac{5}{2}\\\\ \\frac{x}{100}=\\frac{3}{2}\\\\ x=\\underline{150}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 13,
+   "section": "mcq",
+   "lines": [
+    "13.\t A",
+    "\t設該扇形的角為 θ，而其半徑為 r。",
+    "\t設該扇形的弧原來的長度和新的長度分別為 l1 和 l2。",
+    "\t\\(l_{1}=2\\pi r\\times \\frac{\\theta }{360^{\\circ}}\\)",
+    "\t\\(\\begin{array}{l}l_{2}=2\\pi (1-a\\%)r\\times \\frac{(1+25\\%)\\theta }{360^{\\circ}}\\\\ =\\text{2}\\pi (1-a\\%)r\\times \\frac{5}{4}\\left( \\frac{\\theta }{360^{\\circ}} \\right)\\\\ =\\frac{5}{4}(1-a\\%)2\\pi r\\times \\frac{\\theta }{360^{\\circ}}\\end{array}\\)",
+    "\t∵\t\t    \\(l_{1}=l_{2}\\)",
+    "\t∴\t\\(\\begin{array}{l}2\\pi r\\times \\frac{\\theta }{360^{\\circ}}=\\frac{5}{4}(1-a\\%)2\\pi r\\times \\frac{\\theta }{360^{\\circ}}\\\\ 1=\\frac{5}{4}(1-a\\%)\\\\ \\frac{4}{5}=1-a\\%\\\\ \\frac{a}{100}=\\frac{1}{5}\\\\ a=\\underline{20}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 14,
+   "section": "mcq",
+   "lines": [
+    "14.\t B",
+    "\t設該扇形的半徑和角分別為 r 和 θ。",
+    "\t\\(\\left\\{ \\begin{array}{l}2\\pi r\\times \\frac{\\theta }{360^{\\circ}}=4\\pi \\text{ ......(1)}\\\\ \\pi r^{2}\\times \\frac{\\theta }{360^{\\circ}}=18\\pi \\text{ ......(2)}\\end{array} \\right.\\)",
+    "\t(2) ÷ (1)：",
+    "\t\t\\(\\begin{array}{l}\\frac{\\pi r^{2}\\times \\frac{\\theta }{360^{\\circ}}}{2\\pi r\\times \\frac{\\theta }{360^{\\circ}}}=\\frac{18\\pi }{4\\pi }\\\\ \\frac{r}{2}=\\frac{9}{2}\\\\ r=9\\end{array}\\)",
+    "\t把 r = 9 代入 (1)，可得：",
+    "\t\t\\(\\begin{array}{l}2\\pi (9)\\times \\frac{\\theta }{360^{\\circ}}=4\\pi \\\\ \\theta =80^{\\circ}\\end{array}\\)",
+    "\t∴\t該扇形的角是 80°。"
+   ],
+   "images": []
+  },
+  {
+   "num": 15,
+   "section": "mcq",
+   "lines": [
+    "15.\t C",
+    "\t設該扇形的半徑和角分別為 r 和 θ。",
+    "\t\\(\\left\\{ \\begin{array}{l}\\pi r^{2}\\times \\frac{\\theta }{360^{\\circ}}=54\\pi \\text{ ......(1)}\\\\ 2\\pi r\\times \\frac{\\theta }{360^{\\circ}}=9\\pi \\text{ ......(2)}\\end{array} \\right.\\)",
+    "\t(1) ÷ (2)：",
+    "\t\t\\(\\begin{array}{l}\\frac{\\pi r^{2}\\times \\frac{\\theta }{360^{\\circ}}}{2\\pi r\\times \\frac{\\theta }{360^{\\circ}}}=\\frac{54\\pi }{9\\pi }\\\\ \\frac{r}{2}=6\\\\ r=12\\end{array}\\)",
+    "\t把 r = 12 代入 (2)，可得：",
+    "\t\t\\(\\begin{array}{l}2\\pi (12)\\times \\frac{\\theta }{360^{\\circ}}=9\\pi \\\\ \\theta =135^{\\circ}\\end{array}\\)",
+    "\t∴\t該扇形的角是 135°。"
+   ],
+   "images": []
+  },
+  {
+   "num": 16,
+   "section": "mcq",
+   "lines": [
+    "16.\t D",
+    "\t∵\t△APR ∼ △CBR\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{PR}{BR}=\\frac{PA}{BC}\\\\ =\\frac{9}{5+9}\\\\ =\\frac{9}{14}\\end{array}\\)\t\t(相似 △ 的對應邊)",
+    "\t\\(\\begin{array}{l}\\frac{\\triangle APR \\text{的面積}}{\\triangle ABR \\text{的面積}}=\\frac{PR}{BR}\\\\ \\frac{\\triangle APR \\text{的面積}}{252\\text{ cm}^{2}}=\\frac{9}{14}\\\\ \\triangle APR \\text{的面積}=162\\text{ cm}^{2}\\end{array}\\)",
+    "\t設四邊形 DPRS 的面積為 x cm2。",
+    "\t∵\t△APR ∼ △ADS\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{\\triangle ADS \\text{的面積}}{\\triangle APR \\text{的面積}}=\\left( \\frac{AD}{AP} \\right)^{2}\\\\ \\frac{162+x}{162}=\\left( \\frac{14}{9} \\right)^{2}\\\\ 162+x=392\\\\ x=230\\end{array}\\)",
+    "\t∴\t四邊形 DPRS 的面積是 230 cm2。"
+   ],
+   "images": []
+  },
+  {
+   "num": 17,
+   "section": "mcq",
+   "lines": [
+    "17.\t C",
+    "\t∵\t△EHZ ∼ △YHX\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{HE}{HY}=\\frac{EZ}{YX}\\\\ =\\frac{11}{2+11}\\\\ =\\frac{11}{13}\\end{array}\\)\t\t(相似 △ 的對應邊)",
+    "\t\\(\\begin{array}{l}\\frac{\\triangle EHZ \\text{的面積}}{\\triangle HYZ \\text{的面積}}=\\frac{HE}{HY}\\\\ \\frac{\\triangle EHZ \\text{的面積}}{286\\text{ cm}^{2}}=\\frac{11}{13}\\\\ \\triangle EHZ \\text{的面積}=242\\text{ cm}^{2}\\end{array}\\)",
+    "\t設四邊形 EHGW 的面積為 x cm2。",
+    "\t∵\t△EHZ ∼ △WGZ\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{\\triangle WGZ \\text{的面積}}{\\triangle EHZ \\text{的面積}}=\\left( \\frac{WZ}{EZ} \\right)^{2}\\\\ \\frac{242+x}{242}=\\left( \\frac{13}{11} \\right)^{2}\\\\ 242+x=338\\\\ x=96\\end{array}\\)",
+    "\t∴\t四邊形 EHGW 的面積是 96 cm2。"
+   ],
+   "images": []
+  },
+  {
+   "num": 18,
+   "section": "mcq",
+   "lines": [
+    "18.\t C",
+    "\t∵\tVP : PS = 2 : 5 及 RT : TS = 1 : 7",
+    "\t∴\t設 VP = 2x cm，PS = 5x cm，",
+    "\t\tRT = y cm 及 TS = 7y cm。",
+    "\t∵\t△VPU ∼ △VST\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{PU}{ST}=\\frac{VP}{VS}\\\\ \\frac{PU}{7y}=\\frac{2}{2+5}\\\\ PU=2y\\end{array}\\)\t\t(相似 △ 的對應邊)",
+    "\t\\(\\begin{array}{l}QU=PQ-PU\\\\ =(7y+y)-2y\\\\ =6y\\end{array}\\)",
+    "\t如圖標明，",
+    "\t設 AU = h cm。",
+    "\t∵\t△BQU ∼ △APU\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{BU}{AU}=\\frac{QU}{PU}\\\\ \\frac{BU}{h\\text{ cm}}=\\frac{6y}{2y}\\\\ BU=3h\\text{ cm}\\end{array}\\)\t(相似 △ 的對應邊)",
+    "\t∵\t△PUV 的面積 = 8 cm2",
+    "\t∴\t        \\(\\begin{array}{l}\\frac{2x\\times h}{2}=8\\\\ xh=8\\end{array}\\)",
+    "\t平行四邊形 PQRS 的面積\\(\\begin{array}{l}=PS\\times AB\\\\ =(5x)\\times (h+3h)\\text{ cm}^{\\text{2}}\\\\ =20xh\\text{ cm}^{\\text{2}}\\\\ =20(8)\\text{ cm}^{\\text{2}}\\\\ =\\underline{160\\text{ cm}^{\\text{2}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 19,
+   "section": "mcq",
+   "lines": [
+    "19.\t C",
+    "\t∵\t\\(PS:QR=\\text{4}:7\\)",
+    "\t∴\t設 PS = 4x cm 及 QR = 7x cm。",
+    "\t則\t\\(\\begin{array}{l}QT=\\frac{1}{2}\\times 7x\\text{ cm}\\\\ =3.5x\\text{ cm}\\end{array}\\)",
+    "\t∵\t△PSU ∼ △TQU\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{SU}{QU}=\\frac{PS}{TQ}\\\\ =\\frac{4x}{3.5x}\\\\ =\\frac{8}{7}\\end{array}\\)\t\t(相似 △ 的對應邊)",
+    "\t如圖標明，",
+    "\t設 BU = h cm。",
+    "\t∵\t△ASU ∼ △BQU\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{AU}{BU}=\\frac{SU}{QU}\\\\ \\frac{AU}{h\\text{ cm}}=\\frac{8}{7}\\\\ AU=\\frac{8}{7}h\\text{ cm}\\end{array}\\)\t(相似 △ 的對應邊)",
+    "\t∵\t△QUT 的面積 = 98 cm2",
+    "\t∴\t       \\(\\begin{array}{l}\\frac{3.5x\\times h}{2}=98\\\\ xh=56\\end{array}\\)",
+    "\t梯形 PQRS 的面積\\(\\begin{array}{l}=\\frac{1}{2}\\times (PS+QR)\\times AB\\\\ =\\frac{1}{2}\\times (4x+7x)\\times \\left( h+\\frac{8}{7}h \\right)\\text{ cm}^{\\text{2}}\\\\ =\\frac{165}{14}xh\\text{ cm}^{\\text{2}}\\\\ =\\frac{165}{14}(56)\\text{ cm}^{\\text{2}}\\\\ =\\underline{660\\text{ cm}^{\\text{2}}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 20,
+   "section": "mcq",
+   "lines": [
+    "20.\t C",
+    "\t∵\t△PTS ∼ △RTU\t\t(AAA)",
+    "\t∴\t\\(\\frac{TU}{TS}=\\frac{RU}{PS}=\\frac{7}{3+7}=\\frac{7}{10}\\)\t(相似 △ 的對應邊)",
+    "\t及\t\\(\\frac{PT}{RT}=\\frac{PS}{RU}=\\frac{10}{7}\\)\t\t(相似 △ 的對應邊)",
+    "\t\\(\\begin{array}{l}\\frac{\\triangle RUT \\text{的面積}}{\\triangle RST \\text{的面積}}=\\frac{TU}{TS}\\\\ \\frac{\\triangle RUT \\text{的面積}}{140\\text{ cm}^{2}}=\\frac{7}{10}\\\\ \\triangle RUT \\text{的面積}=98\\text{ cm}^{2}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\frac{\\triangle PST \\text{的面積}}{\\triangle RST \\text{的面積}}=\\frac{PT}{RT}\\\\ \\frac{\\triangle PST \\text{的面積}}{\\text{140 cm}^{2}}=\\frac{10}{7}\\\\ \\triangle PST \\text{的面積}=200\\text{ cm}^{2}\\end{array}\\)",
+    "\t注意 △PQR 的面積 = △RSP 的面積。",
+    "\t∴\t四邊形 PQUT 的面積\\(\\begin{array}{l}=\\triangle PQR \\text{的面積}- \\triangle RUT \\text{的面積}\\\\ =[(200+140)-98]\\text{ cm}^{2}\\\\ =\\underline{242\\text{ cm}^{2}}\\end{array}\\)."
+   ],
+   "images": []
+  },
+  {
+   "num": 21,
+   "section": "mcq",
+   "lines": [
+    "21.\t C",
+    "\t∵\t△BCS ∼ △BQR\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{BS}{BR}=\\frac{CS}{QR}\\\\ =\\frac{5}{3+5}\\\\ =\\frac{5}{8}\\end{array}\\)\t\t(相似 △ 的對應邊)",
+    "\t\\(\\begin{array}{l}\\frac{\\triangle RSC \\text{的面積}}{\\triangle BCS \\text{的面積}}=\\frac{SR}{BS}\\\\ \\frac{\\triangle RSC \\text{的面積}}{125\\text{ cm}^{2}}=\\frac{8-5}{5}\\\\ \\triangle RSC \\text{的面積}=75\\text{ cm}^{2}\\end{array}\\)",
+    "\t∵\t△APC ∼ △RSC\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{\\triangle APC \\text{的面積}}{\\triangle RSC \\text{的面積}}=\\left( \\frac{PC}{CS} \\right)^{2}\\\\ \\frac{\\triangle APC \\text{的面積}}{75\\text{ cm}^{2}}=\\left( \\frac{3}{5} \\right)^{2}\\\\ \\frac{\\triangle APC \\text{的面積}}{75\\text{ cm}^{2}}=\\frac{9}{25}\\\\ \\triangle APC \\text{的面積}=\\underline{27\\text{ cm}^{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 22,
+   "section": "mcq",
+   "lines": [
+    "22.\t B",
+    "\t設梯形 BDEF 的面積為 x cm2。",
+    "\t∵\t△ADE ∼ △ABF\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{\\triangle ADE \\text{的面積}}{\\triangle ABF \\text{的面積}}=\\left( \\frac{AD}{AB} \\right)^{2}\\\\ \\frac{25}{25+x}=\\left( \\frac{5}{5+7} \\right)^{2}\\\\ 144=25+x\\\\ x=119\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\frac{AE}{AF}=\\frac{AD}{AB}\\\\ =\\frac{5}{5+7}\\\\ =\\frac{5}{12}\\end{array}\\)\t(相似 △ 的對應邊)",
+    "\t\\(\\begin{array}{l}\\frac{\\triangle CEF \\text{的面積}}{\\triangle ACE \\text{的面積}}=\\frac{EF}{AE}\\\\ \\frac{\\triangle CEF \\text{的面積}}{75\\text{ cm}^{2}}=\\frac{12-5}{5}\\\\ \\triangle CEF \\text{的面積}=105\\text{ cm}^{2}\\end{array}\\)",
+    "\t∴\t梯形 BCED 的面積\\(\\begin{array}{l}=\\text{梯形} BDEF \\text{的面積}+ \\triangle CEF \\text{的面積}\\\\ =(119+105)\\text{ cm}^{2}\\\\ =\\underline{224\\text{ cm}^{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 23,
+   "section": "mcq",
+   "lines": [
+    "23.\t C",
+    "\t延長 RS 至 PT 上的一點 U。",
+    "\t設梯形 PQSU 的面積為 x cm2。",
+    "\t∵\t△QSR ∼ △PUR\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{\\triangle QSR \\text{的面積}}{\\triangle PUR \\text{的面積}}=\\left( \\frac{QR}{PR} \\right)^{2}\\\\ \\frac{9}{9+x}=\\left( \\frac{3}{5+3} \\right)^{2}\\\\ 64=9+x\\\\ x=55\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\frac{SR}{UR}=\\frac{QR}{PR}\\\\ =\\frac{3}{5+3}\\\\ =\\frac{3}{8}\\end{array}\\)\t\t(相似 △ 的對應邊)",
+    "\t\\(\\begin{array}{l}\\frac{\\triangle SUT \\text{的面積}}{\\triangle RST \\text{的面積}}=\\frac{US}{SR}\\\\ \\frac{\\triangle SUT \\text{的面積}}{27\\text{ cm}^{2}}=\\frac{8-3}{3}\\\\ \\triangle SUT \\text{的面積}=45\\text{ cm}^{2}\\end{array}\\)",
+    "\t∴\t梯形 PQST 的面積\\(\\begin{array}{l}=\\text{梯形} PQSU \\text{的面積}+ \\triangle SUT \\text{的面積}\\\\ =(55+45)\\text{ cm}^{2}\\\\ =\\underline{100\\text{ cm}^{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 24,
+   "section": "mcq",
+   "lines": [
+    "24.\t C",
+    "\t∵\tOA = 2AB = 2BC",
+    "\t∴\tOA : AB : BC = 2 : 1 : 1",
+    "\t∵\t△OAD ∼ △OBE ∼ △OCF\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\triangle OAD \\text{的面積}: \\triangle OBE \\text{的面積}: \\triangle OCF \\text{的面積}\\\\ =OA^{2}:OB^{2}:OC^{2}\\\\ =2^{2}:(2+1)^{2}:(2+1+1)^{2}\\\\ =4:9:16\\end{array}\\)",
+    "\t設 △OAD 的面積為 4x cm2。",
+    "\t梯形 ABED 的面積\\(=(9x-4x)\\text{ cm}^{\\text{2}}=5x\\text{ cm}^{\\text{2}}\\)",
+    "\t梯形 BCFE 的面積\\(=(16x-9x)\\text{ cm}^{\\text{2}}=7x\\text{ cm}^{\\text{2}}\\)",
+    "\t∴\t所求的比\\(\\begin{array}{l}=5x:7x\\\\ =\\underline{5:7}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 25,
+   "section": "mcq",
+   "lines": [
+    "25.\t C",
+    "\t∵\tAE = FG",
+    "\t∴\tAE : FG = 1 : 1",
+    "\t設 AE : EF = 1 : r。",
+    "\t∵\t△ABE ∼ △ACF ∼ △ADG\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{\\triangle ABE \\text{的面積}}{\\triangle ACF \\text{的面積}}=\\left( \\frac{AE}{AF} \\right)^{2}\\\\ \\frac{1}{1+15}=\\left( \\frac{1}{1+r} \\right)^{2}\\\\ \\frac{1}{4}=\\frac{1}{1+r}\\\\ r=3\\end{array}\\)",
+    "\t∴\tAE : EF = 1 : 3",
+    "\t\\(\\begin{array}{l}\\triangle ABE \\text{的面積}: \\triangle ACF \\text{的面積}: \\triangle ADG \\text{的面積}\\\\ =AE^{2}:AF^{2}:AG^{2}\\\\ =1^{2}:(1+3)^{2}:(1+3+1)^{2}\\\\ =1:16:25\\end{array}\\)",
+    "\t設 △ABE 的面積為 x cm2。",
+    "\t梯形 BCFE 的面積\\(=(16x-x)\\text{ cm}^{\\text{2}}=15x\\text{ cm}^{\\text{2}}\\)",
+    "\t梯形 CDGF 的面積\\(=(25x-16x)\\text{ cm}^{\\text{2}}=9x\\text{ cm}^{\\text{2}}\\)",
+    "\t∴\t所求的比\\(\\begin{array}{l}=15x:9x\\\\ =\\underline{5:3}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 26,
+   "section": "mcq",
+   "lines": [
+    "26.\t B",
+    "\t∵\t△PTV ∼ △QUV\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{\\triangle QUV \\text{的面積}}{\\triangle PTV \\text{的面積}}=\\left( \\frac{UQ}{TP} \\right)^{2}\\\\ \\frac{\\triangle QUV \\text{的面積}}{30\\text{ cm}^{2}}=\\left( \\frac{2}{1} \\right)^{2}\\\\ \\triangle QUV \\text{的面積}=120\\text{ cm}^{2}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}UQ:QR=ST:PS\\\\ =2:(1+2)\\\\ =2:3\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\frac{\\triangle QRV \\text{的面積}}{\\triangle QUV \\text{的面積}}=\\frac{QR}{UQ}\\\\ \\frac{\\triangle QRV \\text{的面積}}{120\\text{ cm}^{2}}=\\frac{3}{2}\\\\ \\triangle QRV \\text{的面積}=180\\text{ cm}^{2}\\end{array}\\)",
+    "\t∵\t△QRW ∼ △URV\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{\\triangle QRW \\text{的面積}}{\\triangle URV \\text{的面積}}=\\left( \\frac{QR}{UR} \\right)^{2}\\\\ \\frac{\\triangle QRW \\text{的面積}}{(120+180)\\text{ cm}^{2}}=\\left( \\frac{3}{2+3} \\right)^{2}\\\\ \\triangle QRW \\text{的面積}=108\\text{ cm}^{2}\\end{array}\\)",
+    "\t△VQW 的面積\\(\\begin{array}{l}=(180-108)\\text{ cm}^{2}\\\\ =72\\text{ cm}^{2}\\end{array}\\)",
+    "\t∵\t△RSW ∼ △VQW\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{\\triangle RSW \\text{的面積}}{\\triangle VQW \\text{的面積}}=\\left( \\frac{3}{2} \\right)^{2}\\\\ \\frac{\\triangle RSW \\text{的面積}}{72\\text{ cm}^{2}}=\\frac{9}{4}\\\\ \\triangle RSW \\text{的面積}=\\underline{162\\text{ cm}^{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 27,
+   "section": "mcq",
+   "lines": [
+    "27.\t B",
+    "\t∵\t△DWB ∼ △DYZ\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{WB}{YZ}=\\frac{WD}{YD}\\\\ =\\frac{6}{7}\\end{array}\\)\t\t(相似 △ 的對應邊)",
+    "\t\\(\\begin{array}{l}\\frac{\\triangle WYZ \\text{的面積}}{\\triangle DYZ \\text{的面積}}=\\frac{WY}{DY}\\\\ \\frac{\\triangle WYZ \\text{的面積}}{686\\text{ cm}^{2}}=\\frac{6+7}{7}\\\\ \\triangle WYZ \\text{的面積}=1274\\text{ cm}^{2}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\triangle YWX \\text{的面積}= \\triangle WYZ \\text{的面積}\\\\ =1274\\text{ cm}^{2}\\end{array}\\)",
+    "\t∵\tCW // AY 及 CW = AY\t\t(已知)",
+    "\t∴\tACWY 是一個平行四邊形。\t(一組對邊相等且 //)",
+    "\t∴\tAB // YW",
+    "\t∴\t△ABX ∼ △YWX\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{\\triangle ABX \\text{的面積}}{\\triangle YWX \\text{的面積}}=\\left( \\frac{BX}{WX} \\right)^{2}\\\\ \\frac{\\triangle ABX \\text{的面積}}{1274\\text{ cm}^{2}}=\\left( \\frac{7-6}{7} \\right)^{2}\\\\ \\triangle ABX \\text{的面積}=\\underline{26\\text{ cm}^{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 28,
+   "section": "mcq",
+   "lines": [
+    "28.\t B",
+    "\t∵\t△DQT ∼ △BCT\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{QT}{CT}=\\frac{DT}{BT}\\\\ =\\frac{3}{8+4}\\\\ =\\frac{1}{4}\\end{array}\\)\t\t(相似 △ 的對應邊)",
+    "\t\\(\\begin{array}{l}\\frac{\\triangle DQT \\text{的面積}}{\\triangle CDT \\text{的面積}}=\\frac{QT}{CT}\\\\ \\frac{9\\text{ cm}^{2}}{\\triangle CDT \\text{的面積}}=\\frac{1}{4}\\\\ \\triangle CDT \\text{的面積}=36\\text{ cm}^{2}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\frac{\\triangle BCT \\text{的面積}}{\\triangle CDT \\text{的面積}}=\\frac{BT}{DT}\\\\ \\frac{\\triangle BCT \\text{的面積}}{36\\text{ cm}^{2}}=\\frac{8+4}{3}\\\\ \\triangle BCT \\text{的面積}=144\\text{ cm}^{2}\\end{array}\\)",
+    "\t∵\t△DQT ∼ △DPS\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{\\triangle DQT \\text{的面積}}{\\triangle DPS \\text{的面積}}=\\left( \\frac{DT}{DS} \\right)^{2}\\\\ \\frac{9\\text{ cm}^{2}}{\\triangle DPS \\text{的面積}}=\\left( \\frac{3}{4+3} \\right)^{2}\\\\ \\triangle DPS \\text{的面積}=49\\text{ cm}^{2}\\end{array}\\)",
+    "\t注意 △ABD 的面積 = △BCD 的面積。",
+    "\t∴\t四邊形 ABSP 的面積\\(\\begin{array}{l}=\\triangle BCD \\text{的面積}- \\triangle DPS \\text{的面積}\\\\ =\\triangle BCT \\text{的面積}+ \\triangle CDT \\text{的面積}- \\triangle DPS \\text{的面積}\\\\ =(144+36-49)\\text{ cm}^{2}\\\\ =\\underline{131\\text{ cm}^{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 29,
+   "section": "mcq",
+   "lines": [
+    "29.\t C",
+    "\t注意 QV = TU 及 QR = PS。",
+    "\t∵\t\\(PT:TU:US=1:3:2\\)",
+    "\t∴\t\\(QV:VR=3:3=1:1\\)",
+    "\t∵\t△PMT ∼ △RMQ\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{MT}{MQ}=\\frac{PT}{RQ}\\\\ =\\frac{1}{1+3+2}\\\\ =\\frac{1}{6}\\end{array}\\)\t(相似 △ 的對應邊)",
+    "\t\\(\\begin{array}{l}\\frac{\\triangle PMT \\text{的面積}}{\\triangle PMQ \\text{的面積}}=\\frac{MT}{MQ}\\\\ \\frac{\\triangle PMT \\text{的面積}}{18\\text{ cm}^{2}}=\\frac{1}{6}\\\\ \\triangle PMT \\text{的面積}=3\\text{ cm}^{2}\\end{array}\\)",
+    "\t∵\t△PMT ∼ △RMQ",
+    "\t∴\t\\(\\begin{array}{l}\\frac{\\triangle PMT \\text{的面積}}{\\triangle RMQ \\text{的面積}}=\\left( \\frac{PT}{RQ} \\right)^{2}\\\\ \\frac{3\\text{ cm}^{2}}{\\triangle RMQ \\text{的面積}}=\\left( \\frac{1}{6} \\right)^{2}\\\\ \\triangle RMQ \\text{的面積}=108\\text{ cm}^{2}\\end{array}\\)",
+    "\t∵\t△PMT ∼ △PNU\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{\\triangle PMT \\text{的面積}}{\\triangle PNU \\text{的面積}}=\\left( \\frac{PT}{PU} \\right)^{2}\\\\ \\frac{3\\text{ cm}^{2}}{\\triangle PNU \\text{的面積}}=\\left( \\frac{1}{1+3} \\right)^{2}\\\\ \\triangle PNU \\text{的面積}=48\\text{ cm}^{2}\\end{array}\\)",
+    "\t注意 △PSR 的面積 = △RQP 的面積。",
+    "\t\t\t\t∴\t四邊形 NRSU 的面積 = △RQP 的面積 – △PNU 的面積",
+    "\t\t\t\t\t\t\t\t= △PMQ 的面積 + △RMQ 的面積 – △PNU 的面積",
+    "\t\t\t\t\t\t\\(\\begin{array}{l}=(18+108-48)\\text{ cm}^{2}\\\\ =\\underline{78\\text{ cm}^{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 30,
+   "section": "mcq",
+   "lines": [
+    "30.\t B",
+    "\t設 AD = 2m、DC = 5m、BE = 7n 及 EC = 4n，其中 m, n ≠ 0。",
+    "\t如圖標明，",
+    "\t∵\t△ADF ∼ △ACG\t\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{AF}{AG}=\\frac{AD}{AC}\\\\ =\\frac{AD}{AD+DC}\\\\ =\\frac{2m}{2m+5m}\\\\ =\\frac{2}{7}\\end{array}\\)\t\t(相似 △ 的對應邊)",
+    "\t∴\tAF : AG = 2 : 7",
+    "\t設 AF = 2h 及 AG = 7h，其中 h ≠ 0。",
+    "\t∵\t           四邊形 ABED 的面積 = 57 cm2",
+    "\t∴\t △ABC 的面積 − △CDE 的面積 = 57 cm2",
+    "\t\t \\(\\begin{array}{l}\\frac{1}{2}\\times BC\\times AG-\\frac{1}{2}\\times CE\\times FG=57\\text{ cm}^{2}\\\\ \\frac{1}{2}\\times (7n+4n)\\times 7h-\\frac{1}{2}\\times 4n\\times (7h-2h)=57\\\\ \\frac{77}{2}nh-10nh=57\\\\ \\frac{57}{2}nh=57\\\\ nh=2\\end{array}\\)",
+    "\t△CDE 的面積\\(\\begin{array}{l}=\\frac{1}{2}\\times CE\\times FG\\\\ =\\frac{1}{2}\\times 4n\\times (7h-2h)\\text{ cm}^{2}\\\\ =10nh\\text{ cm}^{2}\\\\ =10(2)\\text{ cm}^{2}\\\\ =\\underline{20\\text{ cm}^{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 31,
+   "section": "mcq",
+   "lines": [
+    "31.\t B",
+    "\t設 VY = 3m、YW = 5m、VZ = 2n 及 ZX = n，其中 m, n ≠ 0。",
+    "\t如圖標明，",
+    "\t∵\t△WBY ∼ △WAV\t\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{AW}{BW}=\\frac{VW}{YW}\\\\ =\\frac{VY+YW}{YW}\\\\ =\\frac{3m+5m}{5m}\\\\ =\\frac{8}{5}\\end{array}\\)\t\t(相似 △ 的對應邊)",
+    "\t∴\tAW : BW = 8 : 5",
+    "\t設 AW = 8h 及 BW = 5h，其中 h ≠ 0。",
+    "\t∵\t          四邊形 WXZY 的面積 = 108 cm2",
+    "\t∴\t△VWX 的面積 − △VYZ 的面積 = 108 cm2",
+    "\t\t  \\(\\begin{array}{l}\\frac{1}{2}\\times VX\\times AW-\\frac{1}{2}\\times VZ\\times AB=108\\text{ cm}^{2}\\\\ \\frac{1}{2}\\times (2n+n)\\times 8h-\\frac{1}{2}\\times 2n\\times (8h-5h)=108\\\\ 12nh-3nh=108\\\\ 9nh=108\\\\ nh=12\\end{array}\\)",
+    "\t△VWX 的面積\\(\\begin{array}{l}=\\frac{1}{2}\\times VX\\times AW\\\\ =\\frac{1}{2}\\times (2n+n)\\times 8h\\text{ cm}^{2}\\\\ =12nh\\text{ cm}^{2}\\\\ =12(12)\\text{ cm}^{2}\\\\ =\\underline{\\text{144 cm}^{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 32,
+   "section": "mcq",
+   "lines": [
+    "32.\t C",
+    "\t設 BW = k cm，其中 k ≠ 0。",
+    "\t正方形 WXYZ 的邊長\\(\\begin{array}{l}=BW+BZ\\\\ =(k+5k)\\text{ cm}\\\\ =6k\\text{ cm}\\end{array}\\)",
+    "\t∵\tA 是 XY 的中點。",
+    "\t∴\t\\(\\begin{array}{l}AX=AY\\\\ =\\frac{1}{2}\\times 6k\\text{ cm}\\\\ =3k\\text{ cm}\\end{array}\\)",
+    "\t∵\tBZ // CA 及 BC // ZA",
+    "\t∴\tACBZ 是一個平行四邊形。",
+    "\t∴\t\\(\\begin{array}{l}CA=BZ\\\\ CX+3k\\text{ cm}=5k\\text{ cm}\\\\ CX=2k\\text{ cm}\\end{array}\\)\t(平行四邊形對邊)",
+    "\t∵\t△AEY ∼ △CDY\t\t\t\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{\\triangle CDY \\text{的面積}}{\\triangle AEY \\text{的面積}}=\\left( \\frac{CY}{AY} \\right)^{2}\\\\ \\frac{\\triangle CDY \\text{的面積}}{9\\text{ cm}^{2}}=\\left( \\frac{2k+6k}{3k} \\right)^{2}\\\\ \\triangle CDY \\text{的面積}=\\left( \\frac{8}{3} \\right)^{2}\\times 9\\text{ cm}^{2}\\\\ =64\\text{ cm}^{2}\\end{array}\\)\t(相似 △ 的對應邊)",
+    "\t∵\t△BDW ∼ △CDX\t\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{DW}{DX}=\\frac{BW}{CX}\\\\ =\\frac{k}{2k}\\\\ =\\frac{1}{2}\\end{array}\\)\t\t\t(相似 △ 的對應邊)",
+    "\t∴\t\\(\\begin{array}{l}DX=\\frac{2}{1+2}\\times WX\\\\ =\\frac{2}{3}\\times 6k\\text{ cm}\\\\ =4k\\text{ cm}\\end{array}\\)",
+    "\t △CDY 的面積 = 64 cm2",
+    "\t\\(\\begin{array}{l}\\frac{1}{2}\\times CY\\times DX=64\\text{ cm}^{2}\\\\ \\frac{1}{2}\\times (2k+6k)\\times 4k=64\\\\ 16k^{2}=64\\\\ k^{2}=4\\end{array}\\)",
+    "\t梯形 BDEZ 的面積",
+    "\t\\(\\begin{array}{l}=\\text{正方形} WXYZ \\text{的面積}-\\triangle BDW \\text{的面積}-\\triangle DXY \\text{的面積}-\\triangle EYZ \\text{的面積}\\\\ =\\left[ 6k\\times 6k-\\frac{1}{2}\\times (6k-4k)\\times k-\\frac{1}{2}\\times 6k\\times 4k-\\left( \\frac{1}{2}\\times 6k\\times 3k-9 \\right) \\right]\\text{ cm}^{2}\\\\ =(36k^{2}-k^{2}-12k^{2}-9k^{2}+9)\\text{ cm}^{2}\\\\ =(14k^{2}+9)\\text{ cm}^{2}\\\\ =[14(4)+9]\\text{ cm}^{2}\\\\ =\\underline{65\\text{ cm}^{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 33,
+   "section": "mcq",
+   "lines": [
+    "33.\t D",
+    "\t設 PU = 3k cm 及 UQ = 7k cm，其中 k ≠ 0。",
+    "\t正方形 PQRS 的邊長\\(\\begin{array}{l}=PU+UQ\\\\ =(3k+7k)\\text{ cm}\\\\ =10k\\text{ cm}\\end{array}\\)",
+    "\t∵\tT 是 RS 的中點。",
+    "\t∴\t\\(\\begin{array}{l}RT=ST\\\\ =\\frac{1}{2}\\times 10k\\text{ cm}\\\\ =5k\\text{ cm}\\end{array}\\)",
+    "\t∵\tUQ // VT 及 UV // QT",
+    "\t∴\tQUVT 是一個平行四邊形。",
+    "\t∴\t\\(\\begin{array}{l}VT=UQ\\\\ VS+5k\\text{ cm}=7k\\text{ cm}\\\\ VS=2k\\text{ cm}\\end{array}\\)\t(平行四邊形對邊)",
+    "\t∵\t△RVW ∼ △RTX\t\t\t\t\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{\\triangle RVW \\text{的面積}}{\\triangle RTX \\text{的面積}}=\\left( \\frac{RV}{RT} \\right)^{2}\\\\ \\frac{\\triangle RVW \\text{的面積}}{25\\text{ cm}^{2}}=\\left( \\frac{2k+10k}{5k} \\right)^{2}\\\\ \\triangle RVW \\text{的面積}=\\left( \\frac{12}{5} \\right)^{2}\\times 25\\text{ cm}^{2}\\\\ =144\\text{ cm}^{2}\\end{array}\\)\t(相似 △ 的對應邊)",
+    "\t∵\t△PUW ∼ △SVW\t\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{PW}{SW}=\\frac{PU}{SV}\\\\ =\\frac{3k}{2k}\\\\ =\\frac{3}{2}\\end{array}\\)\t\t\t(相似 △ 的對應邊)",
+    "\t∴\t\\(\\begin{array}{l}SW=\\frac{2}{3+2}\\times PS\\\\ =\\frac{2}{5}\\times 10k\\text{ cm}\\\\ =4k\\text{ cm}\\end{array}\\)",
+    "\t  △RVW 的面積 = 144 cm2",
+    "\t\\(\\begin{array}{l}\\frac{1}{2}\\times RV\\times SW=144\\text{ cm}^{2}\\\\ \\frac{1}{2}\\times (2k+10k)\\times 4k=144\\\\ 24k^{2}=144\\\\ k^{2}=6\\end{array}\\)",
+    "\t梯形 QUWX 的面積",
+    "\t\\(\\begin{array}{l}=\\text{正方形} PQRS \\text{的面積}-\\triangle PUW \\text{的面積}-\\triangle RSW \\text{的面積}-\\triangle QRX \\text{的面積}\\\\ =\\left[ 10k\\times 10k-\\frac{1}{2}\\times (10k-4k)\\times 3k-\\frac{1}{2}\\times 10k\\times 4k-\\left( \\frac{1}{2}\\times 10k\\times 5k-25 \\right) \\right]\\text{ cm}^{2}\\\\ =(100k^{2}-9k^{2}-20k^{2}-25k^{2}+25)\\text{ cm}^{2}\\\\ =(46k^{2}+25)\\text{ cm}^{2}\\\\ =[46(6)+25]\\text{ cm}^{2}\\\\ =\\underline{\\text{301 cm}^{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 34,
+   "section": "mcq",
+   "lines": [
+    "34.\t B",
+    "\t連接 QV 和 ST。",
+    "\t   3SV = 5RV",
+    "\tSV : RV = 5 : 3",
+    "\t設 SV = 5k cm 及 RV = 3k cm，其中 k ≠ 0。",
+    "\t\\(\\begin{array}{l}PQ=RS\\\\ =(3k+5k)\\text{ cm}\\\\ =8k\\text{ cm}\\end{array}\\)\t\t(平行四邊形對邊)",
+    "\t∵\tQT = 3PT",
+    "\t∴\t\\(\\begin{array}{l}QT=\\frac{3}{4}PQ\\\\ =\\frac{3}{4}(8k)\\text{ cm}\\\\ =6k\\text{ cm}\\end{array}\\)",
+    "\t∵\t△WQT ∼ △WRV\t\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{WQ}{WR}=\\frac{QT}{RV}\\\\ =\\frac{6k}{3k}\\\\ =2\\end{array}\\)\t\t\t(相似 △ 的對應邊)",
+    "\t∴\tQR = RW",
+    "\t∴\t△RQV 的面積 = △RWV 的面積",
+    "                      = 18 cm2",
+    "\t\\(\\begin{array}{l}\\frac{\\triangle STV \\text{的面積}}{\\triangle RQV \\text{的面積}}=\\frac{SV}{RV}\\\\ \\frac{\\triangle STV \\text{的面積}}{18\\text{ cm}^{2}}=\\frac{5}{3}\\\\ \\triangle STV \\text{的面積}=30\\text{ cm}^{2}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\frac{\\triangle PST \\text{的面積}}{\\triangle RQV \\text{的面積}}=\\frac{PT}{RV}\\\\ \\frac{\\triangle PST \\text{的面積}}{18\\text{ cm}^{2}}=\\frac{8k-6k}{3k}\\\\ \\triangle PST \\text{的面積}=12\\text{ cm}^{2}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\frac{\\triangle STU \\text{的面積}}{\\triangle PST \\text{的面積}}=\\frac{SU}{PS}\\\\ \\frac{\\triangle STU \\text{的面積}}{12\\text{ cm}^{2}}=\\frac{3}{3+1}\\\\ \\triangle STU \\text{的面積}=9\\text{ cm}^{2}\\end{array}\\)",
+    "\t四邊形 SUTV 的面積\\(\\begin{array}{l}=\\triangle STV \\text{的面積}+\\triangle STU \\text{的面積}\\\\ =(30+9)\\text{ cm}^{2}\\\\ =\\underline{39\\text{ cm}^{2}}\\end{array}\\)"
+   ],
+   "images": []
+  },
+  {
+   "num": 35,
+   "section": "mcq",
+   "lines": [
+    "35.\t B",
+    "\t連接 EK 和 GI。",
+    "\t    3FK = 2GK  及       EI = 2HI",
+    "\tFK : GK = 2 : 3  及   EI : HI = 2 : 1",
+    "\t由於 FG = EH (平行四邊形對邊)，因此我們設",
+    "\tFG = EH = 15k cm，其中 k ≠ 0，使FK = 6k cm、",
+    "\tKG = 9k cm、EI = 10k cm 及 HI = 5k cm。",
+    "\t∵\t△EIM ∼ △FKM\t\t(AAA)",
+    "\t∴\t\\(\\begin{array}{l}\\frac{EM}{FM}=\\frac{EI}{FK}\\\\ =\\frac{10k}{6k}\\\\ =\\frac{5}{3}\\end{array}\\)\t\t\t(相似 △ 的對應邊)",
+    "\t\\(\\begin{array}{l}\\frac{\\triangle EFK \\text{的面積}}{\\triangle FKM \\text{的面積}}=\\frac{EF}{FM}\\\\ \\frac{\\triangle EFK \\text{的面積}}{81\\text{ cm}^{2}}=\\frac{5-3}{3}\\\\ \\triangle EFK \\text{的面積}=54\\text{ cm}^{2}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\frac{\\triangle KGI \\text{的面積}}{\\triangle EFK \\text{的面積}}=\\frac{GK}{FK}\\\\ \\frac{\\triangle KGI \\text{的面積}}{54\\text{ cm}^{2}}=\\frac{3}{2}\\\\ \\triangle KGI \\text{的面積}=81\\text{ cm}^{2}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\frac{\\triangle GHI \\text{的面積}}{\\triangle EFK \\text{的面積}}=\\frac{HI}{FK}\\\\ \\frac{\\triangle GHI \\text{的面積}}{54\\text{ cm}^{2}}=\\frac{5k}{6k}\\\\ \\triangle GHI \\text{的面積}=45\\text{ cm}^{2}\\end{array}\\)",
+    "\t\\(\\begin{array}{l}\\frac{\\triangle GIJ \\text{的面積}}{\\triangle GHI \\text{的面積}}=\\frac{GJ}{GH}\\\\ \\frac{\\triangle GIJ \\text{的面積}}{\\text{45 cm}^{2}}=\\frac{1}{1+4}\\\\ \\triangle GIJ \\text{的面積}=9\\text{ cm}^{2}\\end{array}\\)",
+    "\t四邊形 GJIK 的面積\\(\\begin{array}{l}=\\triangle KGI \\text{的面積}+\\triangle GIJ \\text{的面積}\\\\ =(81+9)\\text{ cm}^{2}\\\\ =\\underline{\\text{90 cm}^{2}}\\end{array}\\)"
+   ],
+   "images": []
+  }
+ ],
+ "warnings": [
+  "embeddings/oleObject1.bin: parse error: unknown record tag 39 at 36"
+ ],
+ "formula_count": 183
+}

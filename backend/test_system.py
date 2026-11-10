@@ -1,5 +1,5 @@
 """
-HKDSE 數學自適應刷題系統 — 21 個測試用例
+HKDSE 數學自適應刷題系統 — 測試用例
 
 執行方式:
     cd backend
@@ -167,8 +167,8 @@ def test_01_knowledge_graph_returns_correct_structure():
     assert resp.status_code == 200
     data = resp.get_json()
 
-    # 应有 23 个知识点（2026-11 扩展覆盖 DSE 必修全部课题）
-    assert len(data) == 23, f"期望 23 个知识点，实际 {len(data)}"
+    # 应有 39 个知识点（23 高中 + 16 初中 J-01…J-16）
+    assert len(data) == 39, f"期望 39 个知识点，实际 {len(data)}"
 
     # 每个知识点应有必需字段
     required_fields = {"code", "name", "name_en", "module", "parent_codes",
@@ -335,17 +335,18 @@ def test_06_irt_engine_boundary_values():
     """验证 IRT 引擎的 θ 值被限制在 [-3, +3]。"""
     engine = DSEAdaptiveEngine()
 
-    # 极端情况：θ = 3.0，连续答对不应超过 3.0
-    theta = 3.0
-    for _ in range(10):
-        theta = engine.update_theta(theta, -3.0, True)  # 答对最简单的题
-    assert theta <= 3.0, f"θ 不应超过 3.0，实际: {theta}"
+    # 极端情况：连续答对最难的题，θ 不应超过 3.0
+    est = engine.estimate_theta_eap([True] * 60, [3.0] * 60, guessings=[0.0] * 60)
+    assert 2.5 < est["theta"] <= 3.0, f"θ 不应超过 3.0，实际: {est['theta']}"
 
-    # 极端情况：θ = -3.0，连续答错不应低于 -3.0
-    theta = -3.0
-    for _ in range(10):
-        theta = engine.update_theta(theta, 3.0, False)  # 答错最难的题
-    assert theta >= -3.0, f"θ 不应低于 -3.0，实际: {theta}"
+    # 极端情况：连续答错最简单的题，θ 不应低于 -3.0
+    est = engine.estimate_theta_eap([False] * 60, [-3.0] * 60, guessings=[0.0] * 60)
+    assert -3.0 <= est["theta"] < -2.5, f"θ 不应低于 -3.0，实际: {est['theta']}"
+
+    # 没有作答时就是先验
+    empty = engine.estimate_theta_eap([], [])
+    assert empty["theta"] == 0.0 and empty["se"] == 1.0
+    assert abs(sum(empty["density"]) - 1.0) < 1e-9
 
     # 预期概率应在 (0, 1)
     p = engine.get_expected_score(0.0, 0.0)
@@ -355,42 +356,47 @@ def test_06_irt_engine_boundary_values():
 
 
 # ════════════════════════════════════════════════════════════════════════
-# 测试用例 7: 全对解锁下一知识点 (≥90% 阈值)
+# 测试用例 7: 全对评级 EXCELLENT；过关看本章累积的证据（后验把握）
 # ════════════════════════════════════════════════════════════════════════
 
+_PASSABLE_BANK = ["moderate"] * 4 + ["demanding"] * 4 + ["very_demanding"] * 4
+
+
 def test_07_perfect_score_returns_excellent():
-    """验证全部答对 (100%) 后完成会话，返回 EXCELLENT。"""
+    """全部答对返回 EXCELLENT；5 题证据不够不判过关，再答对 5 题才通过并解锁。"""
     client = get_test_client()
+    _seed_bank("A-01", _PASSABLE_BANK)
 
-    # 创建会话
-    resp = client.post("/api/sessions", json={
-        "student_id": 1, "knowledge_code": "A-01", "count": 5,
-    }, headers=_auth_headers("student"))
-    sid = resp.get_json()["session_id"]
-
-    # 逐题获取并全部答对
+    sid, _ = _start(client, "A-01", 5)
     questions = _play(client, sid)
-
-    # 完成会话
     resp = client.post(f"/api/sessions/{sid}/complete", headers=_auth_headers("student"))
     assert resp.status_code == 200
     result = resp.get_json()
     assert result["action"] == "EXCELLENT"
     assert result["accuracy"] == 100.0
-    assert result["correct_count"] == len(questions)
-    # 正式会话达标 → 本章通过，并解锁前置已满足的子节点（A-02、A-04 只依赖 A-01）
-    assert result["passed"] is True
+    assert result["correct_count"] == len(questions) == 5
+    assert result["passed"] is False and result["pass_blocked_reason"] == "too_few_scored"
+    assert result["topic_scored_count"] == 5 and result["min_scored_for_pass"] == 8
+    assert 0.5 < result["pass_probability"] < 1.0 and result["pass_required"] == 0.8
+    assert "unlocked_next" not in result
+
+    # 证据跨节累积：再答对 5 题 → 本章通过，并解锁前置已满足的子节点（A-02、A-04 只依赖 A-01）
+    sid, _ = _start(client, "A-01", 5)
+    _play(client, sid)
+    result = client.post(f"/api/sessions/{sid}/complete", headers=_auth_headers("student")).get_json()
+    assert result["topic_scored_count"] == 10
+    assert result["passed"] is True and result["pass_probability"] >= 0.8
     assert set(result["unlocked_next"]) == {"A-02", "A-04"}
 
-    print(f"[PASS] 测试7 通过: {result['accuracy']}% 正确率，評級 EXCELLENT")
+    print(f"[PASS] 测试7 通过: 全对評級 EXCELLENT；通過把握 {result['pass_probability']}")
 
 
 # ════════════════════════════════════════════════════════════════════════
-# 测试用例 8: 未达 90% 不解锁
+# 测试用例 8: 正确率低 → NEEDS_PRACTICE，不过关
 # ════════════════════════════════════════════════════════════════════════
 
 def test_08_below_threshold_needs_practice():
-    """验证正确率 < 90% 时返回 NEEDS_PRACTICE。"""
+    """验证正确率低时返回 NEEDS_PRACTICE，且不过关。"""
     client = get_test_client()
 
     # 创建会话
@@ -452,9 +458,9 @@ def test_09_llm_settings_crud():
 
 def test_10_knowledge_graph_dag_integrity():
     """验证知识图谱 DAG 完整性：拓扑排序、依赖检查。"""
-    # 拓扑排序应返回 23 个节点
+    # 拓扑排序应返回 39 个节点
     order = get_unlock_order()
-    assert len(order) == 23, f"拓扑排序应含 23 个节点，实际 {len(order)}"
+    assert len(order) == 39, f"拓扑排序应含 39 个节点，实际 {len(order)}"
     # 新节点的前置：线性规划依赖一次不等式与直线，圆的基本性质依赖三角形
     assert order.index("A-06") < order.index("A-07") and order.index("G-01") < order.index("A-07")
     assert order.index("G-05") < order.index("G-06") and order.index("A-02") < order.index("A-09")
@@ -553,7 +559,9 @@ def test_13_total_questions_matches_served():
     assert len(qs) == 3
     result = client.post(f"/api/sessions/{sid}/complete", headers=_auth_headers("student")).get_json()
     assert result["total_questions"] == 3
-    assert result["accuracy"] == 100.0 and result["passed"] is True
+    # 3 题全对：正确率 100%，但证据不足，不判过关
+    assert result["accuracy"] == 100.0 and result["passed"] is False
+    assert result["pass_blocked_reason"] == "too_few_scored" and result["topic_scored_count"] == 3
 
     # 提前结束：只计已出的题，未出的补位题不算错
     sid, qs = _start(client, "A-03", 3)
@@ -565,7 +573,8 @@ def test_13_total_questions_matches_served():
     _play(client, sid)
     result = client.post(f"/api/sessions/{sid}/complete", headers=_auth_headers("student")).get_json()
     assert result["passed"] is False and result["pass_blocked_reason"] == "too_few_scored"
-    print("[PASS] 测试13 通过: 正确率按实际题数计算")
+    assert result["topic_scored_count"] == 3, "同样的 3 道题反复做，证据不会叠加"
+    print("[PASS] 测试13 通过: 正确率按实际题数计算；重做不叠加证据")
 
 
 def _seed_bank(code, levels, question_type="真題"):
@@ -661,29 +670,42 @@ def test_15_ai_questions_are_unscored_and_queued():
 
 
 # ════════════════════════════════════════════════════════════════════════
-# 测试用例 16: θ 估计无偏，且小步长不会因四舍五入冻结
+# 测试用例 16: θ 的后验估计无偏、能跟踪进步、报告的 SE 可信
 # ════════════════════════════════════════════════════════════════════════
 
 def test_16_theta_update_is_unbiased():
     import random
     engine = DSEAdaptiveEngine()
+    anchors = (-1.3, -0.3, 0.6, 1.6)
     for true in (1.0, -1.0):
         finals = []
         for seed in range(40):
             rng = random.Random(seed)
-            t = 0.0
-            for i in range(300):
-                b = engine.get_next_difficulty(t, 1.0, 0.25)
-                p = engine.get_expected_score(true, b, 1.0, 0.25)
-                t = engine.update_theta(t, b, rng.random() < p, 1.0, 0.25, attempts=i)
-            finals.append(t)
+            bs = [rng.choice(anchors) for _ in range(150)]
+            xs = [rng.random() < engine.get_expected_score(true, b, 1.0, 0.25) for b in bs]
+            finals.append(engine.estimate_theta_eap(xs, bs, guessings=[0.25] * 150)["theta"])
         mean = sum(finals) / len(finals)
         assert abs(mean - true) < 0.15, f"真实 θ={true} 时估计均值 {mean:.3f} 偏差过大"
 
-    # 大量作答后步长有下限，仍能移动
-    t = engine.update_theta(0.0, 0.0, True, 1.0, 0.25, attempts=1000)
-    assert t > 0.0
-    print("[PASS] 测试16 通过: θ 更新无偏")
+    # 能力提高后：近期加权的估计跟得上，不加权的估计被旧作答拖住
+    rng = random.Random(7)
+    bs = [rng.choice(anchors) for _ in range(160)]
+    xs = [rng.random() < engine.get_expected_score(-1.0 if i < 100 else 1.5, b, 1.0, 0.25) for i, b in enumerate(bs)]
+    flat = engine.estimate_theta_eap(xs, bs, guessings=[0.25] * 160)["theta"]
+    recent = engine.estimate_theta_eap(xs, bs, guessings=[0.25] * 160, recency=0.98)["theta"]
+    assert recent > flat + 0.3, (flat, recent)
+
+    # 报告的 SE 要和实际误差相符：|误差| < 1 SE 的比例应接近 68%
+    rng = random.Random(1)
+    inside = 0
+    for _ in range(300):
+        true = rng.gauss(0, 1)
+        bs = [rng.choice(anchors) for _ in range(20)]
+        xs = [rng.random() < engine.get_expected_score(true, b, 1.0, 0.25) for b in bs]
+        est = engine.estimate_theta_eap(xs, bs, guessings=[0.25] * 20)
+        inside += abs(est["theta"] - true) < est["se"]
+    assert 0.60 < inside / 300 < 0.76, inside / 300
+    print("[PASS] 测试16 通过: θ 估计无偏、能跟踪进步、SE 可信")
 
 
 # ════════════════════════════════════════════════════════════════════════
@@ -691,7 +713,9 @@ def test_16_theta_update_is_unbiased():
 # ════════════════════════════════════════════════════════════════════════
 
 def _pass_topic(client, code):
-    sid, _ = _start(client, code, 5)
+    """题库够用时，一节连续答对 10 题即可通过。"""
+    _seed_bank(code, _PASSABLE_BANK)
+    sid, _ = _start(client, code, 10)
     _play(client, sid)
     result = client.post(f"/api/sessions/{sid}/complete", headers=_auth_headers("student")).get_json()
     assert result["passed"] is True, result
@@ -712,7 +736,7 @@ def test_17_unlock_requires_all_parents_passed():
     assert "G-02" in result["unlocked_next"]
     topics = kg()
     assert topics["G-02"]["is_unlocked"] is True and topics["A-02"]["is_passed"] is True
-    assert topics["A-02"]["answered_count"] == 4 and topics["A-02"]["se"] < 1.0
+    assert topics["A-02"]["answered_count"] == 10 and topics["A-02"]["se"] < 1.0
     assert topics["A-04"]["mastery"] == 0.0, "刚解锁、未作答的章节不应显示掌握度"
     dash = client.get("/api/dashboard", headers=_auth_headers("student")).get_json()
     with app.app_context():
@@ -958,8 +982,12 @@ def test_22_import_unified_bank():
         assert en.pair_key == zh.pair_key == "DSE-2015-P2-Q07"
         assert en.knowledge_code == "A-01" and en.question_type == "真題" and en.is_approved
         assert en.exam_year == "2015" and en.question_number == "Q7" and en.student_id == 2
-        assert en.difficulty_level == "demanding" and en.difficulty_b == 0.6
+        # 档位标签不变；b 由全港答对率 41% 换算，比偏难档的锚点 0.6 更难
+        rate_b = round(DSEAdaptiveEngine().b_from_correct_rate(0.41), 2)
+        assert en.difficulty_level == "demanding" and en.difficulty_b == zh.difficulty_b == rate_b
+        assert 1.0 < rate_b < 1.8
         d = json.loads(en.raw_ai_json)
+        assert d["difficulty_b"] == rate_b and d["difficulty"] == "demanding"
         assert d["format"] == "latex" and d["correct_answer"] == "C" and d["hk_correct_rate"] == 41
         assert d["options"] == {"A": "$1$ .", "B": "$2$ .", "C": "$3$ .", "D": "$4$ ."}
         assert d["question"].startswith("Which of the following"), "题号前缀应去掉"
@@ -1170,6 +1198,167 @@ def test_31_wechat_signup_is_closed_by_default():
     print("[PASS] 测试31 通过: 微信登录默认不开放注册")
 
 
+# ════════════════════════════════════════════════════════════════════════
+# 测试用例 33–38: 后验估计、跨知识点先验、答对率换算 b、过关规则
+# ════════════════════════════════════════════════════════════════════════
+
+def test_33_engine_prior_and_rate_conversion():
+    engine = DSEAdaptiveEngine()
+
+    # 过关把握：没有作答时就是先验 N(0,1) 高于 0.3 的概率 ≈ 0.38
+    prior = engine.estimate_theta_eap([], [])
+    assert abs(engine.probability_at_least(prior, 0.3) - 0.382) < 0.01
+    assert abs(engine.probability_at_least(prior, -4.5) - 1.0) < 1e-9
+    strong = engine.estimate_theta_eap([True] * 10, [0.6] * 10, guessings=[0.25] * 10)
+    assert engine.probability_at_least(strong, 0.3) > 0.9
+
+    # 跨知识点先验：没有其他知识点 → N(0,1)；其他知识点强 → 均值为正、更确定，但不照搬
+    assert engine.cross_topic_prior([]) == (0.0, 1.0)
+    assert engine.cross_topic_prior([(0.0, 1.0)]) == (0.0, 1.0), "没测过的知识点不提供信息"
+    one_mean, one_sd = engine.cross_topic_prior([(1.2, 0.5)])
+    three_mean, three_sd = engine.cross_topic_prior([(1.2, 0.5)] * 3)
+    assert 0 < one_mean < three_mean < 1.2 / (1 - 0.25)
+    assert 1.0 > one_sd > three_sd > (1 - 0.6) ** 0.5
+    weak_mean, _ = engine.cross_topic_prior([(-1.2, 0.5)] * 3)
+    assert abs(weak_mean + three_mean) < 1e-9
+
+    # 答对率 → b：答对率越高 b 越小；换算回去就是原答对率；猜对率以下封顶
+    bs = [engine.b_from_correct_rate(r / 100) for r in (90, 75, 55, 35, 28)]
+    assert bs == sorted(bs) and bs[0] < -1.5 and bs[-1] > 2.0
+    for rate in (0.82, 0.64, 0.45, 0.36):
+        b = engine.b_from_correct_rate(rate)
+        assert abs(engine._population_correct_rate(b, 0.25) - rate) < 1e-4
+    assert engine.b_from_correct_rate(0.20) == 3.0 and engine.b_from_correct_rate(0.999) == -3.0
+    # 偏难两档的旧锚点（0.6 / 1.6）低估了难度
+    assert engine.b_from_correct_rate(0.45) > 0.6 + 0.4 and engine.b_from_correct_rate(0.29) > 1.6 + 0.8
+    print("[PASS] 测试33 通过: 过关把握、跨知识点先验、答对率换算 b")
+
+
+def test_34_short_sessions_cannot_farm_a_pass():
+    """只会做浅题的学生：碰巧一节 3 题全对不过关，之后刷多少节也不过关。"""
+    client = get_test_client()
+    seeded = _seed_bank("G-01", ["easy"] * 8 + ["moderate"] * 10 + ["demanding"] * 8 + ["very_demanding"] * 4)
+    reasons = []
+    for session_no in range(6):
+        sid, _ = _start(client, "G-01", 3)
+        while (q := _current(client, sid)) is not None:
+            knows = session_no == 0 or seeded[q["question"]] == "easy"
+            _answer(client, q["id"], _correct_answer(q["id"]) if knows else _wrong_answer(q["id"]))
+        result = client.post(f"/api/sessions/{sid}/complete", headers=_auth_headers("student")).get_json()
+        assert result["passed"] is False, (session_no, result["pass_probability"])
+        reasons.append(result["pass_blocked_reason"])
+        if session_no == 0:
+            assert result["accuracy"] == 100.0, "旧规则下这一节就过关了"
+    assert reasons[:2] == ["too_few_scored"] * 2 and reasons[-1] == "below_threshold", reasons
+    assert result["topic_scored_count"] == 18 and result["pass_probability"] < 0.3
+    with app.app_context():
+        assert StudentKnowledgeState.query.filter_by(student_id=1, knowledge_code="G-01").first().is_passed is False
+    print("[PASS] 测试34 通过: 短会话刷不过关")
+
+
+def test_35_redone_question_keeps_latest_answer_only():
+    client = get_test_client()
+    kg = lambda: {t["code"]: t for t in client.get("/api/knowledge-graph", headers=_auth_headers("student")).get_json()}
+    sid, _ = _start(client, "A-03", 3)   # 预置题库 A-03 只有 3 题
+    _play(client, sid, lambda i, qid: _wrong_answer(qid))
+    client.post(f"/api/sessions/{sid}/complete", headers=_auth_headers("student"))
+    low = _theta("A-03")
+    assert low < 0 and kg()["A-03"]["answered_count"] == 3
+
+    sid, _ = _start(client, "A-03", 3)   # 学会之后重做同样 3 题，全对
+    _play(client, sid)
+    result = client.post(f"/api/sessions/{sid}/complete", headers=_auth_headers("student")).get_json()
+    topic = kg()["A-03"]
+    assert result["topic_scored_count"] == topic["answered_count"] == 3, "重做不增加题数"
+    assert _theta("A-03") > 0 > low, "旧的错误记录被最近一次作答取代"
+    assert topic["se"] < 1.0 and topic["theta"] == round(_theta("A-03"), 2)
+    print("[PASS] 测试35 通过: 同一题只计最近一次作答")
+
+
+def test_36_open_questions_have_no_guessing():
+    import app as app_module
+    client = get_test_client()
+    assert app_module._question_params({"question_kind": "open"}) == (1.0, 0.0)
+    assert app_module._question_params({"question": "mcq"}) == (1.0, 0.25)
+    with app.app_context():
+        for b in (-0.3, 0.02):
+            db.session.add(UserQuestion(
+                student_id=2, knowledge_code="G-01", is_approved=True, question_type="真題",
+                raw_ai_json=json.dumps({
+                    "question": f"open b={b}", "question_kind": "open", "correct_answer": "✓",
+                    "reference_answer": "r", "solution": "s", "difficulty_b": b,
+                }, ensure_ascii=False),
+            ))
+        db.session.commit()
+    # θ=0：自评题没有猜对率，信息最大的难度是 b*=θ=0（选择题才是 θ−0.31）
+    sid, qs = _start(client, "G-01", 2)
+    assert qs[0]["question"] == "open b=0.02" and qs[0]["question_kind"] == "open"
+    r = _answer(client, qs[0]["id"], "✓")
+    # 自评答对没有「猜中」的可能：θ 的升幅按 c=0 计算，比四选一答对更大
+    engine = DSEAdaptiveEngine()
+    expected = engine.estimate_theta_eap([True], [0.02], guessings=[0.0])["theta"]
+    assert abs(_theta("G-01") - expected) < 1e-9 and r["new_theta"] == round(expected, 2)
+    assert expected > engine.estimate_theta_eap([True], [0.02], guessings=[0.25])["theta"] > 0
+    print("[PASS] 测试36 通过: 自评题按 c=0 选题与计分")
+
+
+def test_37_new_topic_starts_from_other_topics():
+    client = get_test_client()
+    for code in ("A-01", "A-02"):
+        _pass_topic(client, code)
+    seeded = _seed_bank("G-01", ["easy"] * 3 + ["moderate"] * 3 + ["demanding"] * 3 + ["very_demanding"] * 3)
+
+    # 另外两章都很强 → 新的一章不从 θ=0 起步，第一题也不再是 moderate
+    sid, qs = _start(client, "G-01", 3)
+    start_theta = _theta("G-01")
+    assert 0.3 < start_theta < min(_theta("A-01"), _theta("A-02"))
+    assert seeded[qs[0]["question"]] in ("demanding", "very_demanding")
+    with app.app_context():
+        g01 = StudentKnowledgeState.query.filter_by(student_id=1, knowledge_code="G-01").first()
+        assert g01.theta_se < 1.0 and g01.own_theta is None and g01.own_se is None
+
+    # 但过关只看本章自己的证据：一题未答，把握就是先验的 0.38
+    result = client.post(f"/api/sessions/{sid}/complete", headers=_auth_headers("student")).get_json()
+    assert result["passed"] is False and result["pass_blocked_reason"] == "too_few_scored"
+    assert result["topic_scored_count"] == 0 and abs(result["pass_probability"] - 0.382) < 0.01
+
+    # 没有其他章节数据的学生仍从 0 起步
+    client = get_test_client()
+    _seed_bank("G-01", ["moderate"] * 3)
+    _start(client, "G-01", 3)
+    assert _theta("G-01") == 0.0
+    print("[PASS] 测试37 通过: 新知识点的先验来自其他知识点，过关仍看本章")
+
+
+def test_38_rescale_b_from_correct_rate():
+    import import_unified_bank as imp
+    import app as app_module
+    client = get_test_client()
+    imp.run(_unified_fixture(), compile_fn=_fake_tikz)   # 全港答对率 41% → demanding
+    rate_b = round(DSEAdaptiveEngine().b_from_correct_rate(0.41), 2)
+    with app.app_context():
+        ids = {uq.language: str(uq.id) for uq in UserQuestion.query.all()}
+        assert all(uq.difficulty_b == rate_b for uq in UserQuestion.query.all())
+        # 重复执行结果不变
+        assert app_module.rescale_b_from_correct_rate() == {"with_rate": 2, "updated": 0, "relabelled": 0}
+
+    # 老师保存其他修改、档位没变：b 保留；老师改了档位：用新档位的锚点，之后也不再被换算覆盖
+    h = _auth_headers("teacher")
+    assert client.put(f"/api/user-questions/{ids['zh-HK']}", json={"difficulty_level": "demanding", "solution": "改過的解"},
+                      headers=h).status_code == 200
+    assert client.put(f"/api/user-questions/{ids['en']}", json={"difficulty_level": "easy"}, headers=h).status_code == 200
+    with app.app_context():
+        assert app_module.rescale_b_from_correct_rate() == {"with_rate": 2, "updated": 0, "relabelled": 1}
+        zh, en = (db.session.get(UserQuestion, uuid.UUID(ids[k])) for k in ("zh-HK", "en"))
+        assert zh.difficulty_b == rate_b and json.loads(zh.raw_ai_json)["solution"] == "改過的解"
+        assert en.difficulty_level == "easy" and en.difficulty_b == -1.3
+
+    # 出题和计分用换算后的 b
+    sid, qs = _start(client, "A-01", 1, lang="zh-HK")
+    assert qs[0]["question_difficulty"] == rate_b
+    print("[PASS] 测试38 通过: 答对率换算 b（幂等、尊重老师改档）")
+
+
 if __name__ == "__main__":
     tests = [
         test_01_knowledge_graph_returns_correct_structure,
@@ -1203,10 +1392,16 @@ if __name__ == "__main__":
         test_29_delete_student_purges_progress,
         test_30_student_passwords_policy_reset_export,
         test_31_wechat_signup_is_closed_by_default,
+        test_33_engine_prior_and_rate_conversion,
+        test_34_short_sessions_cannot_farm_a_pass,
+        test_35_redone_question_keeps_latest_answer_only,
+        test_36_open_questions_have_no_guessing,
+        test_37_new_topic_starts_from_other_topics,
+        test_38_rescale_b_from_correct_rate,
     ]
 
     print("=" * 60)
-    print("  HKDSE 數學自適應刷題系統 — 測試套件 (31 個用例)")
+    print(f"  HKDSE 數學自適應刷題系統 — 測試套件 ({len(tests)} 個用例)")
     print("=" * 60)
     print()
 
@@ -1225,3 +1420,19 @@ if __name__ == "__main__":
     print(f"  結果: {passed} 通過, {failed} 失敗, 共 {len(tests)} 個")
     print("=" * 60)
     sys.exit(0 if failed == 0 else 1)
+
+
+def test_32_knowledge_graph_bank_counts():
+    import import_unified_bank as imp
+    client = get_test_client()
+    imp.run(_unified_fixture(), compile_fn=_fake_tikz)
+    _seed_bank("A-01", ["moderate"])
+    kg = lambda lang: {t["code"]: t for t in client.get(
+        f"/api/knowledge-graph?lang={lang}", headers=_auth_headers("student")).get_json()}
+    a01 = kg("zh-HK")["A-01"]
+    assert (a01["bank_total"], a01["bank_practiced"]) == (2, 0), a01   # 中英一对只算一题
+    sid, _ = _start(client, "A-01", 2, lang="zh-HK")
+    _play(client, sid)
+    a01 = kg("en")["A-01"]
+    assert (a01["bank_total"], a01["bank_practiced"]) == (2, 2), a01   # 做过中文版，英文界面也算已练
+    print("[PASS] 测试32 通过: 知识图谱返回题目总数与已练数")
