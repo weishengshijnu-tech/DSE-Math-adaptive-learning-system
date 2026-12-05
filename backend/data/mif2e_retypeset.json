@@ -1,0 +1,2496 @@
+{
+ "MIF2e-2A-1.1-S1-Q15": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "It is given that \\(\\triangle ABC ∼ \\triangle MON\\). If \\(\\angle C = 75^\\circ\\) and \\(\\angle M = 61^\\circ\\), find\n\n(a) \\(\\angle A\\),\n\n(b) \\(\\angle N\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "已知 \\(\\triangle ABC ∼ \\triangle MON\\)。若 \\(\\angle C = 75^\\circ\\) 及 \\(\\angle M = 61^\\circ\\)，求\n\n(a) \\(\\angle A\\)，\n\n(b) \\(\\angle N\\)。"
+  }
+ },
+ "MIF2e-2A-1.1-S1-Q16": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "It is given that \\(\\triangle ABC ∼ \\triangle PQR\\). If \\(AB = 8\\), \\(BC = 10\\), \\(AC = 13\\) and \\(PQ = 12\\), find\n\n(a) \\(QR\\),\n\n(b) \\(PR\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "已知 \\(\\triangle ABC ∼ \\triangle PQR\\)。若 \\(AB = 8\\)、\\(BC = 10\\)、\\(AC = 13\\) 及 \\(PQ = 12\\)，求\n\n(a) \\(QR\\)，\n\n(b) \\(PR\\)。"
+  }
+ },
+ "MIF2e-2A-1.1-S1-Q17": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "It is given that \\(\\triangle LNM ∼ \\triangle PRQ\\). If \\(\\angle M = 40^\\circ\\), \\(\\angle N = 62^\\circ\\), \\(LM = 11\\), \\(LN = 8\\) and \\(PR = 32\\), find\n\n(a) \\(PQ\\),\n\n(b) \\(\\angle R\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "已知 \\(\\triangle LNM ∼ \\triangle PRQ\\)。若 \\(\\angle M = 40^\\circ\\)、\\(\\angle N = 62^\\circ\\)、\\(LM = 11\\)、\\(LN = 8\\) 及 \\(PR = 32\\)，求\n\n(a) \\(PQ\\)，\n\n(b) \\(\\angle R\\)。"
+  }
+ },
+ "MIF2e-2A-1.1-S1-Q18": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "It is given that \\(\\triangle CAB ∼ \\triangle ZYX\\). If \\(\\angle A = 45^\\circ\\), \\(\\angle B = 102^\\circ\\), \\(AB = 5\\), \\(AC = 9\\) and \\(YZ = 13.5\\), find\n\n(a) \\(XY\\),\n\n(b) \\(\\angle X\\),\n\n(c) \\(\\angle Y\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "已知 \\(\\triangle CAB ∼ \\triangle ZYX\\)。若 \\(\\angle A = 45^\\circ\\)、\\(\\angle B = 102^\\circ\\)、\\(AB = 5\\)、\\(AC = 9\\) 及 \\(YZ = 13.5\\)，求\n\n(a) \\(XY\\)，\n\n(b) \\(\\angle X\\)，\n\n(c) \\(\\angle Y\\)。"
+  }
+ },
+ "MIF2e-2B-9.1-MC-Q24": {
+  "en": {
+   "category": "grid",
+   "options": {
+    "A": "I only",
+    "B": "III only",
+    "C": "I and II only",
+    "D": "II and III only"
+   },
+   "question": "The figure shows the graph of \\(y = 3x + 5\\).\n\nWhich of the following points lie(s) on the graph?\n\nI. \\((-1, 2)\\)\n\nII. \\((0, 5)\\)\n\nIII. \\((1, 6)\\)"
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": {
+    "A": "只有 I",
+    "B": "只有 III",
+    "C": "只有 I 及 II",
+    "D": "只有 II 及 III"
+   },
+   "question": "下圖顯示 \\(y = 3x + 5\\) 的圖像。\n\n下列哪個（些）點在該圖像上？\n\nI. \\((-1, 2)\\)\n\nII. \\((0, 5)\\)\n\nIII. \\((1, 6)\\)"
+  }
+ },
+ "MIF2e-2B-9.1-MC-Q25": {
+  "en": {
+   "category": "text",
+   "options": {
+    "A": "\\((-3, -9)\\)",
+    "B": "\\((-1, 1)\\)",
+    "C": "\\((0, 3)\\)",
+    "D": "\\((2, 11)\\)"
+   },
+   "question": "Which of the following points does not lie on the graph of \\(4x - y + 3 = 0\\)?"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": {
+    "A": "\\((-3, -9)\\)",
+    "B": "\\((-1, 1)\\)",
+    "C": "\\((0, 3)\\)",
+    "D": "\\((2, 11)\\)"
+   },
+   "question": "下列哪點不在 \\(4x - y + 3 = 0\\) 的圖像上？"
+  }
+ },
+ "MIF2e-2B-9.1-MC-Q26": {
+  "en": {
+   "category": "text",
+   "options": {
+    "A": "\\(3x + 8y = -24\\)",
+    "B": "\\(3x - 5y = 30\\)",
+    "C": "\\(3x - 4y = 24\\)",
+    "D": "\\(2x - 3y = 18\\)"
+   },
+   "question": "Which of the following equations has \\((3, -4)\\) as a solution?"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": {
+    "A": "\\(3x + 8y = -24\\)",
+    "B": "\\(3x - 5y = 30\\)",
+    "C": "\\(3x - 4y = 24\\)",
+    "D": "\\(2x - 3y = 18\\)"
+   },
+   "question": "下列哪個方程的其中一個解是 \\((3, -4)\\)？"
+  }
+ },
+ "MIF2e-2B-9.1-S1-Q1": {
+  "en": {
+   "category": "table",
+   "options": null,
+   "question": "In each of the following, complete the table such that the pairs of \\(x\\) and \\(y\\) satisfy the given equation. (1 – 3)\n\n\\(y=x+5\\)\n\n\\begin{tabular}{|c|c|c|c|c|}\\hline \\(x\\) & \\(-1\\) & \\(0\\) & \\(1\\) & \\(2\\) \\\\ \\hline \\(y\\) & & & & \\\\ \\hline\\end{tabular}"
+  },
+  "zh-HK": {
+   "category": "table",
+   "options": null,
+   "question": "完成下列各題的表，使各對 \\(x\\) 值和 \\(y\\) 值滿足所給的方程。(1 – 3)\n\n\\(y=x+5\\)\n\n\\begin{tabular}{|c|c|c|c|c|}\\hline \\(x\\) & \\(-1\\) & \\(0\\) & \\(1\\) & \\(2\\) \\\\ \\hline \\(y\\) & & & & \\\\ \\hline\\end{tabular}"
+  }
+ },
+ "MIF2e-2B-9.1-S1-Q10": {
+  "en": {
+   "category": "grid",
+   "options": null,
+   "question": "The figure shows the graph of \\(3x-2y-4=0\\).\n\nFrom the graph on the right, determine whether each of the following is a solution of the equation \\(3x-2y-4=0\\).\n\n(a) \\((0,\\,-1)\\)\n\n(b) \\((2,\\,1)\\)\n\n(c) \\((-1,\\,-2)\\)"
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": null,
+   "question": "右圖顯示 \\(3x-2y-4=0\\) 的圖像。\n\n參看右圖，判斷下列各序偶是否方程 \\(3x-2y-4=0\\) 的解。\n\n(a) \\((0,\\,-1)\\)\n\n(b) \\((2,\\,1)\\)\n\n(c) \\((-1,\\,-2)\\)"
+  }
+ },
+ "MIF2e-2B-9.1-S1-Q11": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Determine whether the graph of \\(y = 3x + 4\\) passes through each of the following points.\n\n(a) \\(A(0, 4)\\)\n\n(b) \\(B(-1, 1)\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "判斷 \\(y = 3x + 4\\) 的圖像是否通過下列各點。\n\n(a) \\(A(0, 4)\\)\n\n(b) \\(B(-1, 1)\\)"
+  }
+ },
+ "MIF2e-2B-9.1-S1-Q12": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Determine whether the graph of \\(6x - y - 1 = 0\\) passes through each of the following points.\n\n(a) \\(A(1, -2)\\)\n\n(b) \\(B(-1, -7)\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "判斷 \\(6x - y - 1 = 0\\) 的圖像是否通過下列各點。\n\n(a) \\(A(1, -2)\\)\n\n(b) \\(B(-1, -7)\\)"
+  }
+ },
+ "MIF2e-2B-9.1-S1-Q13": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Determine whether each of the following points lies on the graph of \\(x + 4y = 3\\).\n\n(a) \\(A(3, 0)\\)\n\n(b) \\(B(-6, 2)\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "判斷下列各點是否在 \\(x + 4y = 3\\) 的圖像上。\n\n(a) \\(A(3, 0)\\)\n\n(b) \\(B(-6, 2)\\)"
+  }
+ },
+ "MIF2e-2B-9.1-S1-Q14": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Determine whether each of the following points lies on the graph of \\(5x - 3y + 8 = 0\\).\n\n(a) \\(A(-1, 1)\\)\n\n(b) \\(B(-3, -4)\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "判斷下列各點是否在 \\(5x - 3y + 8 = 0\\) 的圖像上。\n\n(a) \\(A(-1, 1)\\)\n\n(b) \\(B(-3, -4)\\)"
+  }
+ },
+ "MIF2e-2B-9.1-S1-Q15": {
+  "en": {
+   "category": "grid",
+   "options": null,
+   "question": "(a) Complete the table below such that the ordered pair \\((x, y)\\) is a solution of \\(y = x + 4\\).\n\n\\begin{tabular}{|c|c|c|c|}\\hline \\(x\\) & \\(-2\\) & \\(-1\\) & \\(0\\) \\\\ \\hline \\(y\\) & & & \\\\ \\hline\\end{tabular}\n\n(b) Draw the graph of \\(y = x + 4\\) on the rectangular coordinate plane below."
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": null,
+   "question": "(a) 完成下表，使序偶 \\((x, y)\\) 是 \\(y = x + 4\\) 的解。\n\n\\begin{tabular}{|c|c|c|c|}\\hline \\(x\\) & \\(-2\\) & \\(-1\\) & \\(0\\) \\\\ \\hline \\(y\\) & & & \\\\ \\hline\\end{tabular}\n\n(b) 在下方的直角坐標平面上繪畫 \\(y = x + 4\\) 的圖像。"
+  }
+ },
+ "MIF2e-2B-9.1-S1-Q16": {
+  "en": {
+   "category": "grid",
+   "options": null,
+   "question": "(a) Complete the table below such that the ordered pair \\((x, y)\\) is a solution of \\(y = 2x - 1\\).\n\n\\begin{tabular}{|c|c|c|c|}\\hline \\(x\\) & \\(-2\\) & & \\(1\\) \\\\ \\hline \\(y\\) & & \\(-1\\) & \\\\ \\hline\\end{tabular}\n\n(b) Draw the graph of \\(y = 2x - 1\\) on the rectangular coordinate plane below."
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": null,
+   "question": "(a) 完成下表，使序偶 \\((x, y)\\) 是 \\(y = 2x - 1\\) 的解。\n\n\\begin{tabular}{|c|c|c|c|}\\hline \\(x\\) & \\(-2\\) & & \\(1\\) \\\\ \\hline \\(y\\) & & \\(-1\\) & \\\\ \\hline\\end{tabular}\n\n(b) 在下方的直角坐標平面上繪畫 \\(y = 2x - 1\\) 的圖像。"
+  }
+ },
+ "MIF2e-2B-9.1-S1-Q17": {
+  "en": {
+   "category": "table",
+   "options": null,
+   "question": "(a) Complete the table below such that the ordered pair \\((x, y)\\) is a solution of \\(y = 1 - x\\).\n\n\\begin{tabular}{|c|c|c|c|}\\hline \\(x\\) & \\(-2\\) & \\(0\\) & \\(2\\) \\\\ \\hline \\(y\\) & & & \\\\ \\hline\\end{tabular}\n\n(b) Using the table in (a), draw the graph of \\(y = 1 - x\\).\n\n[Suggested scale for both axes: \\(10\\) divisions (\\(1\\) cm) \\(=\\) \\(1\\) unit]"
+  },
+  "zh-HK": {
+   "category": "table",
+   "options": null,
+   "question": "(a) 完成下表，使序偶 \\((x, y)\\) 是 \\(y = 1 - x\\) 的解。\n\n\\begin{tabular}{|c|c|c|c|}\\hline \\(x\\) & \\(-2\\) & \\(0\\) & \\(2\\) \\\\ \\hline \\(y\\) & & & \\\\ \\hline\\end{tabular}\n\n(b) 利用 (a) 的表，繪畫方程 \\(y = 1 - x\\) 的圖像。\n\n〔兩軸的建議標度：\\(10\\) 小格 (\\(1\\) cm) \\(=\\) \\(1\\) 單位〕"
+  }
+ },
+ "MIF2e-2B-9.1-S1-Q18": {
+  "en": {
+   "category": "table",
+   "options": null,
+   "question": "(a) Complete the table below such that the ordered pair \\((x, y)\\) is a solution of \\(y = 2 + 3x\\).\n\n\\begin{tabular}{|c|c|c|c|}\\hline \\(x\\) & \\(-2\\) & & \\(0\\) \\\\ \\hline \\(y\\) & & \\(-1\\) & \\\\ \\hline\\end{tabular}\n\n(b) Using the table in (a), draw the graph of \\(y = 2 + 3x\\).\n\n[Suggested scale for both axes: \\(10\\) divisions (\\(1\\) cm) \\(=\\) \\(1\\) unit]"
+  },
+  "zh-HK": {
+   "category": "table",
+   "options": null,
+   "question": "(a) 完成下表，使序偶 \\((x, y)\\) 是 \\(y = 2 + 3x\\) 的解。\n\n\\begin{tabular}{|c|c|c|c|}\\hline \\(x\\) & \\(-2\\) & & \\(0\\) \\\\ \\hline \\(y\\) & & \\(-1\\) & \\\\ \\hline\\end{tabular}\n\n(b) 利用 (a) 的表，繪畫方程 \\(y = 2 + 3x\\) 的圖像。\n\n〔兩軸的建議標度：\\(10\\) 小格 (\\(1\\) cm) \\(=\\) \\(1\\) 單位〕"
+  }
+ },
+ "MIF2e-2B-9.1-S1-Q19": {
+  "en": {
+   "category": "table",
+   "options": null,
+   "question": "(a) Complete the table below such that the ordered pair \\((x, y)\\) is a solution of \\(y = \\frac{x}{2} - 4\\).\n\n\\begin{tabular}{|c|c|c|c|}\\hline \\(x\\) & & \\(0\\) & \\\\ \\hline \\(y\\) & \\(-7\\) & & \\(-1\\) \\\\ \\hline\\end{tabular}\n\n(b) Using the table in (a), draw the graph of \\(y = \\frac{x}{2} - 4\\).\n\n[Suggested scale for both axes: \\(10\\) divisions (\\(1\\) cm) \\(=\\) \\(2\\) units]"
+  },
+  "zh-HK": {
+   "category": "table",
+   "options": null,
+   "question": "(a) 完成下表，使序偶 \\((x, y)\\) 是 \\(y = \\frac{x}{2} - 4\\) 的解。\n\n\\begin{tabular}{|c|c|c|c|}\\hline \\(x\\) & & \\(0\\) & \\\\ \\hline \\(y\\) & \\(-7\\) & & \\(-1\\) \\\\ \\hline\\end{tabular}\n\n(b) 利用 (a) 的表，繪畫方程 \\(y = \\frac{x}{2} - 4\\) 的圖像。\n\n〔兩軸的建議標度：\\(10\\) 小格 (\\(1\\) cm) \\(=\\) \\(2\\) 單位〕"
+  }
+ },
+ "MIF2e-2B-9.1-S1-Q2": {
+  "en": {
+   "category": "table",
+   "options": null,
+   "question": "In each of the following, complete the table such that the pairs of \\(x\\) and \\(y\\) satisfy the given equation. (1 – 3)\n\n\\(y=1-3x\\)\n\n\\begin{tabular}{|c|c|c|c|c|}\\hline \\(x\\) & \\(-2\\) & \\(0\\) & \\(2\\) & \\(4\\) \\\\ \\hline \\(y\\) & & & & \\\\ \\hline\\end{tabular}"
+  },
+  "zh-HK": {
+   "category": "table",
+   "options": null,
+   "question": "完成下列各題的表，使各對 \\(x\\) 值和 \\(y\\) 值滿足所給的方程。(1 – 3)\n\n\\(y=1-3x\\)\n\n\\begin{tabular}{|c|c|c|c|c|}\\hline \\(x\\) & \\(-2\\) & \\(0\\) & \\(2\\) & \\(4\\) \\\\ \\hline \\(y\\) & & & & \\\\ \\hline\\end{tabular}"
+  }
+ },
+ "MIF2e-2B-9.1-S1-Q3": {
+  "en": {
+   "category": "table",
+   "options": null,
+   "question": "In each of the following, complete the table such that the pairs of \\(x\\) and \\(y\\) satisfy the given equation. (1 – 3)\n\n\\(y=\\frac{x+7}{2}\\)\n\n\\begin{tabular}{|c|c|c|c|c|}\\hline \\(x\\) & \\(-5\\) & \\(-1\\) & \\(3\\) & \\(7\\) \\\\ \\hline \\(y\\) & & & & \\\\ \\hline\\end{tabular}"
+  },
+  "zh-HK": {
+   "category": "table",
+   "options": null,
+   "question": "完成下列各題的表，使各對 \\(x\\) 值和 \\(y\\) 值滿足所給的方程。(1 – 3)\n\n\\(y=\\frac{x+7}{2}\\)\n\n\\begin{tabular}{|c|c|c|c|c|}\\hline \\(x\\) & \\(-5\\) & \\(-1\\) & \\(3\\) & \\(7\\) \\\\ \\hline \\(y\\) & & & & \\\\ \\hline\\end{tabular}"
+  }
+ },
+ "MIF2e-2B-9.1-S1-Q4": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "In each of the following, check whether the given pair of \\(x\\) and \\(y\\) is a solution of the equation \\(y=2x+8\\).\n\n(a) \\(x=0\\) and \\(y=-4\\)\n\n(b) \\(x=-4\\) and \\(y=0\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "下列各題中，檢驗所給的一對 \\(x\\) 值和 \\(y\\) 值是否方程 \\(y=2x+8\\) 的解。\n\n(a) \\(x=0\\) 和 \\(y=-4\\)\n\n(b) \\(x=-4\\) 和 \\(y=0\\)"
+  }
+ },
+ "MIF2e-2B-9.1-S1-Q5": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "In each of the following, check whether the given pair of \\(x\\) and \\(y\\) is a solution of the equation \\(x=\\frac{5-y}{4}\\).\n\n(a) \\(x=1\\) and \\(y=1\\)\n\n(b) \\(x=-2\\) and \\(y=-3\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "下列各題中，檢驗所給的一對 \\(x\\) 值和 \\(y\\) 值是否方程 \\(x=\\frac{5-y}{4}\\) 的解。\n\n(a) \\(x=1\\) 和 \\(y=1\\)\n\n(b) \\(x=-2\\) 和 \\(y=-3\\)"
+  }
+ },
+ "MIF2e-2B-9.1-S1-Q6": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "In each of the following, check whether the given pair of \\(x\\) and \\(y\\) is a solution of the equation \\(3x+y=-1\\).\n\n(a) \\(x=2\\) and \\(y=-5\\)\n\n(b) \\(x=-1\\) and \\(y=2\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "下列各題中，檢驗所給的一對 \\(x\\) 值和 \\(y\\) 值是否方程 \\(3x+y=-1\\) 的解。\n\n(a) \\(x=2\\) 和 \\(y=-5\\)\n\n(b) \\(x=-1\\) 和 \\(y=2\\)"
+  }
+ },
+ "MIF2e-2B-9.1-S1-Q7": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "In each of the following, check whether the given pair of \\(x\\) and \\(y\\) is a solution of the equation \\(2x-3y-6=0\\).\n\n(a) \\(x=4\\) and \\(y=3\\)\n\n(b) \\(x=-3\\) and \\(y=-4\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "下列各題中，檢驗所給的一對 \\(x\\) 值和 \\(y\\) 值是否方程 \\(2x-3y-6=0\\) 的解。\n\n(a) \\(x=4\\) 和 \\(y=3\\)\n\n(b) \\(x=-3\\) 和 \\(y=-4\\)"
+  }
+ },
+ "MIF2e-2B-9.1-S1-Q8": {
+  "en": {
+   "category": "grid",
+   "options": null,
+   "question": "The figure shows the graph of \\(y=x+2\\).\n\nFrom the graph on the right, determine whether each of the following is a solution of the equation \\(y=x+2\\).\n\n(a) \\((0,\\,2)\\)\n\n(b) \\((2,\\,3)\\)\n\n(c) \\((-1,\\,1)\\)"
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": null,
+   "question": "右圖顯示 \\(y=x+2\\) 的圖像。\n\n參看右圖，判斷下列各序偶是否方程 \\(y=x+2\\) 的解。\n\n(a) \\((0,\\,2)\\)\n\n(b) \\((2,\\,3)\\)\n\n(c) \\((-1,\\,1)\\)"
+  }
+ },
+ "MIF2e-2B-9.1-S1-Q9": {
+  "en": {
+   "category": "grid",
+   "options": null,
+   "question": "The figure shows the graph of \\(2x+3y=2\\).\n\nFrom the graph on the right, determine whether each of the following is a solution of the equation \\(2x+3y=2\\).\n\n(a) \\((1,\\,0)\\)\n\n(b) \\((2,\\,-1)\\)\n\n(c) \\((-2,\\,2)\\)"
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": null,
+   "question": "右圖顯示 \\(2x+3y=2\\) 的圖像。\n\n參看右圖，判斷下列各序偶是否方程 \\(2x+3y=2\\) 的解。\n\n(a) \\((1,\\,0)\\)\n\n(b) \\((2,\\,-1)\\)\n\n(c) \\((-2,\\,2)\\)"
+  }
+ },
+ "MIF2e-2B-9.1-S2-Q1": {
+  "en": {
+   "category": "table",
+   "options": null,
+   "question": "In each of the following, complete the table such that the pairs of \\(x\\) and \\(y\\) satisfy the given equation. (1 – 3)\n\nConsider the equation \\(x + 2y = 3\\).\n\n(a) Make \\(y\\) the subject of the given equation \\(x + 2y = 3\\).\n\n(b) Complete the following table such that the ordered pair \\((x, y)\\) is a solution of \\(x + 2y = 3\\).\n\n\\begin{tabular}{|c|c|c|c|}\\hline \\(x\\) & \\(-1\\) & \\(1\\) & \\(3\\) \\\\ \\hline \\(y\\) & & & \\\\ \\hline\\end{tabular}\n\n(c) Using the table in (b), draw the graph of \\(x + 2y = 3\\).\n\n[Suggested scale for both axes: \\(10\\) divisions (\\(1\\) cm) \\(=\\) \\(1\\) unit]"
+  },
+  "zh-HK": {
+   "category": "table",
+   "options": null,
+   "question": "完成下列各題的表，使各對 \\(x\\) 值和 \\(y\\) 值滿足所給的方程。(1 – 3)\n\n考慮方程 \\(x + 2y = 3\\)。\n\n(a) 令 \\(y\\) 成為所給方程 \\(x + 2y = 3\\) 的主項。\n\n(b) 完成下表，使序偶 \\((x, y)\\) 是 \\(x + 2y = 3\\) 的解。\n\n\\begin{tabular}{|c|c|c|c|}\\hline \\(x\\) & \\(-1\\) & \\(1\\) & \\(3\\) \\\\ \\hline \\(y\\) & & & \\\\ \\hline\\end{tabular}\n\n(c) 利用 (b) 的表，繪畫方程 \\(x + 2y = 3\\) 的圖像。\n\n〔兩軸的建議標度：\\(10\\) 小格 (\\(1\\) cm) \\(=\\) \\(1\\) 單位〕"
+  }
+ },
+ "MIF2e-2B-9.1-S2-Q12": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "If \\(A(-2, a)\\) lies on the graph of \\(y=-3x-5\\), find the value of \\(a\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "若點 \\(A(-2, a)\\) 在方程 \\(y=-3x-5\\) 的圖像上，求 \\(a\\) 的值。"
+  }
+ },
+ "MIF2e-2B-9.1-S2-Q13": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "If \\(B(b, 6)\\) lies on the graph of \\(4x-y=10\\), find the value of \\(b\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "若點 \\(B(b, 6)\\) 在方程 \\(4x-y=10\\) 的圖像上，求 \\(b\\) 的值。"
+  }
+ },
+ "MIF2e-2B-9.1-S2-Q14": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "If the graph of \\(x+ky-9=0\\) passes through \\((4, 1)\\), find the value of \\(k\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "若 \\(x+ky-9=0\\) 的圖像通過 \\((4, 1)\\)，求 \\(k\\) 的值。"
+  }
+ },
+ "MIF2e-2B-9.1-S2-Q15": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "It is given that the graph of \\(px-3y=8\\) passes through \\((-1, -2)\\), where \\(p\\) is a constant.\n\n(a) Find the value of \\(p\\).\n\n(b) If \\(Q(q, 4)\\) and \\(R(5, r)\\) lie on the graph of \\(px-3y=8\\), find the values of \\(q\\) and \\(r\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "已知 \\(px-3y=8\\) 的圖像通過 \\((-1, -2)\\)，其中 \\(p\\) 是一個常數。\n\n(a) 求 \\(p\\) 的值。\n\n(b) 若 \\(Q(q, 4)\\) 和 \\(R(5, r)\\) 都在 \\(px-3y=8\\) 的圖像上，求 \\(q\\) 和 \\(r\\) 的值。"
+  }
+ },
+ "MIF2e-2B-9.1-S2-Q16": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "It is given that \\(A(0, 3)\\) and \\(B(6, 0)\\) lie on the graph of \\(y=mx+c\\), where \\(m\\) and \\(c\\) are constants.\n\n(a) Find the values of \\(m\\) and \\(c\\).\n\n(b) Determine whether the graph passes through the point \\((-8, 7)\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "已知 \\(A(0, 3)\\) 和 \\(B(6, 0)\\) 都在 \\(y=mx+c\\) 的圖像上，其中 \\(m\\) 和 \\(c\\) 都是常數。\n\n(a) 求 \\(m\\) 和 \\(c\\) 的值。\n\n(b) 判斷該圖像是否通過 \\((-8, 7)\\)。"
+  }
+ },
+ "MIF2e-2B-9.1-S2-Q17": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Consider the equation \\(ax+by=5\\), where \\(a\\) and \\(b\\) are non-zero constants. If the graph of \\(ax+by=5\\) passes through \\((4, 3)\\), give two possible sets of values of \\(a\\) and \\(b\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "考慮方程 \\(ax+by=5\\)，其中 \\(a\\) 和 \\(b\\) 都是非零常數。若 \\(ax+by=5\\) 的圖像通過 \\((4, 3)\\)，寫出 \\(a\\) 和 \\(b\\) 的兩組可能值。"
+  }
+ },
+ "MIF2e-2B-9.1-S2-Q2": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "In each of the following, draw the graph of the given equation. (2 – 3)\n\n[Suggested scale for both axes: \\(10\\) divisions (\\(1\\) cm) \\(=\\) \\(1\\) unit]\n\n\\(2x + y = -4\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "繪畫下列各方程的圖像。(2 – 3)\n\n〔兩軸的建議標度：\\(10\\) 小格 (\\(1\\) cm) \\(=\\) \\(1\\) 單位〕\n\n\\(2x + y = -4\\)"
+  }
+ },
+ "MIF2e-2B-9.1-S2-Q3": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "In each of the following, draw the graph of the given equation. (2 – 3)\n\n[Suggested scale for both axes: \\(10\\) divisions (\\(1\\) cm) \\(=\\) \\(1\\) unit]\n\n\\(-x - 3y + 5 = 0\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "繪畫下列各方程的圖像。(2 – 3)\n\n〔兩軸的建議標度：\\(10\\) 小格 (\\(1\\) cm) \\(=\\) \\(1\\) 單位〕\n\n\\(-x - 3y + 5 = 0\\)"
+  }
+ },
+ "MIF2e-2B-9.1-S2-Q4": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "In each of the following, draw the graph of the given equation. (4 – 5)\n\n[Suggested scale for \\(x\\)-axis: \\(10\\) divisions (\\(1\\) cm) \\(=\\) \\(2\\) units\n\nSuggested scale for \\(y\\)-axis: \\(10\\) divisions (\\(1\\) cm) \\(=\\) \\(1\\) unit]\n\n\\(2x - 3y + 1 = 0\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "繪畫下列各方程的圖像。(4 – 5)\n\n〔\\(x\\) 軸的建議標度：\\(10\\) 小格 (\\(1\\) cm) \\(=\\) \\(2\\) 單位\n\n\\(y\\) 軸的建議標度：\\(10\\) 小格 (\\(1\\) cm) \\(=\\) \\(1\\) 單位〕\n\n\\(2x - 3y + 1 = 0\\)"
+  }
+ },
+ "MIF2e-2B-9.1-S2-Q5": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "In each of the following, draw the graph of the given equation. (4 – 5)\n\n[Suggested scale for \\(x\\)-axis: 10 divisions (1 cm) = 2 units Suggested scale for \\(y\\)-axis: 10 divisions (1 cm) = 1 unit]\n\n\\[\\frac{x}{4}+\\frac{y}{2}=1\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "繪畫下列各方程的圖像。(4 – 5)\n\n〔\\(x\\) 軸的建議標度：10 小格 (1 cm) = 2 單位 \\(y\\) 軸的建議標度：10 小格 (1 cm) = 1 單位〕\n\n\\[\\frac{x}{4}+\\frac{y}{2}=1\\]"
+  }
+ },
+ "MIF2e-2B-9.1-S2-Q6": {
+  "en": {
+   "category": "grid",
+   "options": null,
+   "question": "The figure shows the graph of \\(x+3y=6\\). Find the unknown in each of the following cases.\n\n(a) The point \\(A(a, 3)\\) lies on the graph.\n\n(b) The point \\(B(0, b)\\) lies on the graph."
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": null,
+   "question": "右圖顯示 \\(x+3y=6\\) 的圖像。求下列各情況中的未知數。\n\n(a) 點 \\(A(a, 3)\\) 在該圖像上。\n\n(b) 點 \\(B(0, b)\\) 在該圖像上。"
+  }
+ },
+ "MIF2e-2B-9.1-TM-Q22": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Consider the equation \\(ax + by = c\\), where \\(a\\), \\(b\\) and \\(c\\) are non-zero constants. The graph of the equation cuts the \\(x\\)-axis and the \\(y\\)-axis at \\((4, 0)\\) and \\((0, 6)\\) respectively. Find \\(a : b : c\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "考慮方程 \\(ax + by = c\\)，其中 \\(a\\)、\\(b\\) 和 \\(c\\) 都是非零常數。該方程的圖像分別與 \\(x\\) 軸和 \\(y\\) 軸相交於 \\((4, 0)\\) 和 \\((0, 6)\\)。求 \\(a : b : c\\)。"
+  }
+ },
+ "MIF2e-2B-9.2-MC-Q15": {
+  "en": {
+   "category": "grid",
+   "options": {
+    "A": "\\((1, -1)\\)",
+    "B": "\\((2, 1)\\)",
+    "C": "\\((3, 3)\\)",
+    "D": "\\((4, 2)\\)"
+   },
+   "question": "The figure below shows the graphs of \\(x=2y\\), \\(y=x-2\\) and \\(y=2x-3\\).\n\nSolve \\(\\left\\{\\begin{array}{l}y=2x-3\\\\x=2y\\end{array}\\right.\\) graphically."
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": {
+    "A": "\\((1, -1)\\)",
+    "B": "\\((2, 1)\\)",
+    "C": "\\((3, 3)\\)",
+    "D": "\\((4, 2)\\)"
+   },
+   "question": "下圖顯示 \\(x=2y\\)、\\(y=x-2\\) 和 \\(y=2x-3\\) 三個圖像。\n\n利用圖解法解 \\(\\left\\{\\begin{array}{l}y=2x-3\\\\x=2y\\end{array}\\right.\\)。"
+  }
+ },
+ "MIF2e-2B-9.2-MC-Q16": {
+  "en": {
+   "category": "grid",
+   "options": {
+    "A": "The approximate solution is \\((-1.1, 1.4)\\).",
+    "B": "The approximate solution is \\((1.4, -1.1)\\).",
+    "C": "The exact solution is \\((-1.1, 1.4)\\).",
+    "D": "The exact solution is \\((1.4, -1.1)\\)."
+   },
+   "question": "The figure below shows the graphs of \\(y=-3x-2\\) and \\(x-2y+4=0\\).\n\nSolve the simultaneous equations \\(\\left\\{\\begin{array}{l}y=-3x-2\\\\x-2y+4=0\\end{array}\\right.\\) graphically."
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": {
+    "A": "近似解是 \\((-1.1, 1.4)\\)。",
+    "B": "近似解是 \\((1.4, -1.1)\\)。",
+    "C": "準確解是 \\((-1.1, 1.4)\\)。",
+    "D": "準確解是 \\((1.4, -1.1)\\)。"
+   },
+   "question": "下圖顯示 \\(y=-3x-2\\) 和 \\(x-2y+4=0\\) 兩個圖像。\n\n利用圖解法解聯立方程 \\(\\left\\{\\begin{array}{l}y=-3x-2\\\\x-2y+4=0\\end{array}\\right.\\)。"
+  }
+ },
+ "MIF2e-2B-9.2-S1-Q1": {
+  "en": {
+   "category": "grid",
+   "options": null,
+   "question": "In each of the following, write down the solution of the simultaneous equations according to the given figure. (1 – 6)\n\n\\[\\begin{cases} y = x - 1 \\\\ y = 3 - x \\end{cases}\\]"
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": null,
+   "question": "下列各題中，根據所給圖像寫出聯立方程的解。(1 – 6)\n\n\\[\\begin{cases} y = x - 1 \\\\ y = 3 - x \\end{cases}\\]"
+  }
+ },
+ "MIF2e-2B-9.2-S1-Q10": {
+  "en": {
+   "category": "grid",
+   "options": null,
+   "question": "In each of the following, write down the solution of the simultaneous equations according to the given graph.\n\n(Give the answer correct to 1 decimal place.) (7 – 12)\n\n\\[\\left\\{\\begin{array}{l}x-4y-7=0\\\\4x-3y=-8\\end{array}\\right.\\]"
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": null,
+   "question": "下列各題中，根據所給圖像寫出聯立方程的解。（答案須準確至一位小數。）(7 – 12)\n\n\\[\\left\\{\\begin{array}{l}x-4y-7=0\\\\4x-3y=-8\\end{array}\\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.2-S1-Q11": {
+  "en": {
+   "category": "grid",
+   "options": null,
+   "question": "In each of the following, write down the solution of the simultaneous equations according to the given graph.\n\n(Give the answer correct to 1 decimal place.) (7 – 12)\n\n\\[\\left\\{\\begin{array}{l}x-3y=-5\\\\5x-2y-5=0\\end{array}\\right.\\]"
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": null,
+   "question": "下列各題中，根據所給圖像寫出聯立方程的解。（答案須準確至一位小數。）(7 – 12)\n\n\\[\\left\\{\\begin{array}{l}x-3y=-5\\\\5x-2y-5=0\\end{array}\\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.2-S1-Q12": {
+  "en": {
+   "category": "grid",
+   "options": null,
+   "question": "In each of the following, write down the solution of the simultaneous equations according to the given graph.\n\n(Give the answer correct to 1 decimal place.) (7 – 12)\n\n\\[\\left\\{\\begin{array}{l}x+5y-11=0\\\\6x+5y-7=0\\end{array}\\right.\\]"
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": null,
+   "question": "下列各題中，根據所給圖像寫出聯立方程的解。（答案須準確至一位小數。）(7 – 12)\n\n\\[\\left\\{\\begin{array}{l}x+5y-11=0\\\\6x+5y-7=0\\end{array}\\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.2-S1-Q2": {
+  "en": {
+   "category": "grid",
+   "options": null,
+   "question": "In each of the following, write down the solution of the simultaneous equations according to the given figure. (1 – 6)\n\n\\[\\begin{cases} y = x + 1 \\\\ y = \\dfrac{x}{2} + 1 \\end{cases}\\]"
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": null,
+   "question": "下列各題中，根據所給圖像寫出聯立方程的解。(1 – 6)\n\n\\[\\begin{cases} y = x + 1 \\\\ y = \\dfrac{x}{2} + 1 \\end{cases}\\]"
+  }
+ },
+ "MIF2e-2B-9.2-S1-Q3": {
+  "en": {
+   "category": "grid",
+   "options": null,
+   "question": "In each of the following, write down the solution of the simultaneous equations according to the given figure. (1 – 6)\n\n\\[\\left\\{\\begin{array}{l}x-3y=7\\\\3x-y=5\\end{array}\\right.\\]"
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": null,
+   "question": "下列各題中，根據所給圖像寫出聯立方程的解。(1 – 6)\n\n\\[\\left\\{\\begin{array}{l}x-3y=7\\\\3x-y=5\\end{array}\\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.2-S1-Q4": {
+  "en": {
+   "category": "grid",
+   "options": null,
+   "question": "In each of the following, write down the solution of the simultaneous equations according to the given figure. (1 – 6)\n\n\\[\\left\\{\\begin{array}{l}3x+y=9\\\\2x-y=1\\end{array}\\right.\\]"
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": null,
+   "question": "下列各題中，根據所給圖像寫出聯立方程的解。(1 – 6)\n\n\\[\\left\\{\\begin{array}{l}3x+y=9\\\\2x-y=1\\end{array}\\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.2-S1-Q7": {
+  "en": {
+   "category": "grid",
+   "options": null,
+   "question": "In each of the following, write down the solution of the simultaneous equations according to the given graph.\n\n(Give the answer correct to 1 decimal place.) (7 – 12)\n\n\\[\\left\\{\\begin{array}{l}y=-\\dfrac{1}{3}x\\\\y=4x-6\\end{array}\\right.\\]"
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": null,
+   "question": "下列各題中，根據所給圖像寫出聯立方程的解。（答案須準確至一位小數。）(7 – 12)\n\n\\[\\left\\{\\begin{array}{l}y=-\\dfrac{1}{3}x\\\\y=4x-6\\end{array}\\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.2-S1-Q8": {
+  "en": {
+   "category": "grid",
+   "options": null,
+   "question": "In each of the following, write down the solution of the simultaneous equations according to the given graph.\n\n(Give the answer correct to 1 decimal place.) (7 – 12)\n\n\\[\\left\\{\\begin{array}{l}y=9-3x\\\\x-2y=-1\\end{array}\\right.\\]"
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": null,
+   "question": "下列各題中，根據所給圖像寫出聯立方程的解。（答案須準確至一位小數。）(7 – 12)\n\n\\[\\left\\{\\begin{array}{l}y=9-3x\\\\x-2y=-1\\end{array}\\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.2-S1-Q9": {
+  "en": {
+   "category": "grid",
+   "options": null,
+   "question": "In each of the following, write down the solution of the simultaneous equations according to the given graph.\n\n(Give the answer correct to 1 decimal place.) (7 – 12)\n\n\\[\\left\\{\\begin{array}{l}x-2y=-3\\\\x+4y=1\\end{array}\\right.\\]"
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": null,
+   "question": "下列各題中，根據所給圖像寫出聯立方程的解。（答案須準確至一位小數。）(7 – 12)\n\n\\[\\left\\{\\begin{array}{l}x-2y=-3\\\\x+4y=1\\end{array}\\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.2-S2-Q1": {
+  "en": {
+   "category": "grid",
+   "options": null,
+   "question": "The figure shows the graph of \\(y=x-3\\).\n\n(a) Draw the graph of \\(x+2y=0\\) on the same rectangular coordinate plane.\n\n(b) Hence, solve \\(\\left\\{\\begin{array}{l}y=x-3\\\\x+2y=0\\end{array}\\right.\\) graphically."
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": null,
+   "question": "右圖顯示 \\(y=x-3\\) 的圖像。\n\n(a) 在同一直角坐標平面上繪畫 \\(x+2y=0\\) 的圖像。\n\n(b) 由此，利用圖解法解 \\(\\left\\{\\begin{array}{l}y=x-3\\\\x+2y=0\\end{array}\\right.\\)。"
+  }
+ },
+ "MIF2e-2B-9.2-S2-Q10": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the graphical method. (Give the answers correct to \\(1\\) decimal place if necessary.) (7 – 10) [Suggested scale for both axes: \\(10\\) divisions (\\(1\\) cm) \\(=\\) \\(1\\) unit]\n\n\\[\\left\\{\\begin{array}{l}3x-2y=2\\\\3x-4y-3=0\\end{array}\\right.\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用圖解法解下列各聯立方程。（如有需要，取答案準確至一位小數。）(7 – 10)〔兩軸的建議標度：\\(10\\) 小格 (\\(1\\) cm) \\(=\\) \\(1\\) 單位〕\n\n\\[\\left\\{\\begin{array}{l}3x-2y=2\\\\3x-4y-3=0\\end{array}\\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.2-S2-Q2": {
+  "en": {
+   "category": "grid",
+   "options": null,
+   "question": "The figure shows the graph of \\(x-2y=2\\).\n\n(a) Draw the graph of \\(2x-y+2=0\\) on the same rectangular coordinate plane.\n\n(b) Hence, solve \\(\\left\\{\\begin{array}{l}x-2y=2\\\\2x-y+2=0\\end{array}\\right.\\) graphically."
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": null,
+   "question": "右圖顯示 \\(x-2y=2\\) 的圖像。\n\n(a) 在同一直角坐標平面上繪畫 \\(2x-y+2=0\\) 的圖像。\n\n(b) 由此，利用圖解法解 \\(\\left\\{\\begin{array}{l}x-2y=2\\\\2x-y+2=0\\end{array}\\right.\\)。"
+  }
+ },
+ "MIF2e-2B-9.2-S2-Q3": {
+  "en": {
+   "category": "grid",
+   "options": null,
+   "question": "The figure shows the graph of \\(y=-x+1\\).\n\nSolve the simultaneous equations \\(\\left\\{\\begin{array}{l}y=-x+1\\\\2x+3y=6\\end{array}\\right.\\) by drawing a suitable straight line on the same rectangular coordinate plane."
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": null,
+   "question": "右圖顯示 \\(y=-x+1\\) 的圖像。\n\n在同一直角坐標平面上繪畫適當的直線，並解聯立方程 \\(\\left\\{\\begin{array}{l}y=-x+1\\\\2x+3y=6\\end{array}\\right.\\)。"
+  }
+ },
+ "MIF2e-2B-9.2-S2-Q4": {
+  "en": {
+   "category": "grid",
+   "options": null,
+   "question": "The figure shows the graph of \\(3x+y=-6\\). Solve the simultaneous equations \\(\\left\\{\\begin{array}{l}3x+y=-6\\\\x-2y=-4\\end{array}\\right.\\) by drawing a suitable straight line on the same rectangular coordinate plane. (Give the answer correct to \\(1\\) decimal place.)"
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": null,
+   "question": "右圖顯示 \\(3x+y=-6\\) 的圖像。在同一直角坐標平面上繪畫適當的直線，並解聯立方程 \\(\\left\\{\\begin{array}{l}3x+y=-6\\\\x-2y=-4\\end{array}\\right.\\)。（答案須準確至一位小數。）"
+  }
+ },
+ "MIF2e-2B-9.2-S2-Q5": {
+  "en": {
+   "category": "grid",
+   "options": null,
+   "question": "Solve the simultaneous equations \\(\\left\\{\\begin{array}{l}y=3x-5\\\\2x-5y=1\\end{array}\\right.\\) by the graphical method. (Give the answer correct to \\(1\\) decimal place.)"
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": null,
+   "question": "利用圖解法解聯立方程 \\(\\left\\{\\begin{array}{l}y=3x-5\\\\2x-5y=1\\end{array}\\right.\\)。（答案須準確至一位小數。）"
+  }
+ },
+ "MIF2e-2B-9.2-S2-Q6": {
+  "en": {
+   "category": "grid",
+   "options": null,
+   "question": "Solve the simultaneous equations \\(\\left\\{\\begin{array}{l}x-4y=11\\\\3x+2y=4\\end{array}\\right.\\) by the graphical method. (Give the answer correct to \\(1\\) decimal place.)"
+  },
+  "zh-HK": {
+   "category": "grid",
+   "options": null,
+   "question": "利用圖解法解聯立方程 \\(\\left\\{\\begin{array}{l}x-4y=11\\\\3x+2y=4\\end{array}\\right.\\)。（答案須準確至一位小數。）"
+  }
+ },
+ "MIF2e-2B-9.2-S2-Q7": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the graphical method. (Give the answers correct to \\(1\\) decimal place if necessary.) (7 – 10) [Suggested scale for both axes: \\(10\\) divisions (\\(1\\) cm) \\(=\\) \\(1\\) unit]\n\n\\[\\left\\{\\begin{array}{l}x=2y-4\\\\y=2x+1\\end{array}\\right.\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用圖解法解下列各聯立方程。（如有需要，取答案準確至一位小數。）(7 – 10)〔兩軸的建議標度：\\(10\\) 小格 (\\(1\\) cm) \\(=\\) \\(1\\) 單位〕\n\n\\[\\left\\{\\begin{array}{l}x=2y-4\\\\y=2x+1\\end{array}\\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.2-S2-Q8": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the graphical method. (Give the answers correct to \\(1\\) decimal place if necessary.) (7 – 10) [Suggested scale for both axes: \\(10\\) divisions (\\(1\\) cm) \\(=\\) \\(1\\) unit]\n\n\\[\\left\\{\\begin{array}{l}y=x+4\\\\4x+3y=7\\end{array}\\right.\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用圖解法解下列各聯立方程。（如有需要，取答案準確至一位小數。）(7 – 10)〔兩軸的建議標度：\\(10\\) 小格 (\\(1\\) cm) \\(=\\) \\(1\\) 單位〕\n\n\\[\\left\\{\\begin{array}{l}y=x+4\\\\4x+3y=7\\end{array}\\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.2-S2-Q9": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the graphical method. (Give the answers correct to \\(1\\) decimal place if necessary.) (7 – 10) [Suggested scale for both axes: \\(10\\) divisions (\\(1\\) cm) \\(=\\) \\(1\\) unit]\n\n\\[\\left\\{\\begin{array}{l}2x+3y=1\\\\y-3x=5\\end{array}\\right.\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用圖解法解下列各聯立方程。（如有需要，取答案準確至一位小數。）(7 – 10)〔兩軸的建議標度：\\(10\\) 小格 (\\(1\\) cm) \\(=\\) \\(1\\) 單位〕\n\n\\[\\left\\{\\begin{array}{l}2x+3y=1\\\\y-3x=5\\end{array}\\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.2-TM-Q13": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "(a) Solve the simultaneous equations \\(\\left\\{\\begin{array}{l}3x-2y+8=0\\\\2x-3y+7=0\\end{array}\\right.\\) graphically. [Suggested scale for both axes: \\(10\\) divisions (\\(1\\) cm) \\(=\\) \\(1\\) unit]\n\n(b) Using the result of (a), solve \\(\\left\\{\\begin{array}{l}3(2p+1)-2(3q-2)+8=0\\\\2(2p+1)-3(3q-2)+7=0\\end{array}\\right.\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "(a) 利用圖解法解聯立方程 \\(\\left\\{\\begin{array}{l}3x-2y+8=0\\\\2x-3y+7=0\\end{array}\\right.\\)。〔兩軸的建議標度：\\(10\\) 小格 (\\(1\\) cm) \\(=\\) \\(1\\) 單位〕\n\n(b) 利用 (a) 的結果，解 \\(\\left\\{\\begin{array}{l}3(2p+1)-2(3q-2)+8=0\\\\2(2p+1)-3(3q-2)+7=0\\end{array}\\right.\\)。"
+  }
+ },
+ "MIF2e-2B-9.2-TM-Q14": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "The graphs of two linear equations \\(x-2y=3\\) and \\(3x+y=r\\) intersect at a point \\((p, q)\\) in quadrant III, where \\(p\\), \\(q\\) and \\(r\\) are constants. Give two possible sets of values of \\(p\\), \\(q\\) and \\(r\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "兩個線性方程 \\(x-2y=3\\) 的圖像與 \\(3x+y=r\\) 的圖像相交於象限 III 內的一點 \\((p, q)\\)，其中 \\(p\\)、\\(q\\) 和 \\(r\\) 都是常數。寫出 \\(p\\)、\\(q\\) 和 \\(r\\) 的兩組可能值。"
+  }
+ },
+ "MIF2e-2B-9.3-MC-Q51": {
+  "en": {
+   "category": "text",
+   "options": {
+    "A": "\\(-2\\).",
+    "B": "\\(-1\\).",
+    "C": "\\(2\\).",
+    "D": "\\(4\\)."
+   },
+   "question": "If \\(\\begin{cases}x-3y=8\\\\5x+3y=4\\end{cases}\\), then \\(x=\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": {
+    "A": "\\(-2\\)。",
+    "B": "\\(-1\\)。",
+    "C": "\\(2\\)。",
+    "D": "\\(4\\)。"
+   },
+   "question": "若 \\(\\begin{cases}x-3y=8\\\\5x+3y=4\\end{cases}\\)，則 \\(x=\\)"
+  }
+ },
+ "MIF2e-2B-9.3-MC-Q52": {
+  "en": {
+   "category": "text",
+   "options": {
+    "A": "\\(-4\\).",
+    "B": "\\(-1\\).",
+    "C": "\\(1\\).",
+    "D": "\\(3\\)."
+   },
+   "question": "If \\(\\begin{cases}2x+5y=7\\\\3x+2y=-6\\end{cases}\\), then \\(y=\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": {
+    "A": "\\(-4\\)。",
+    "B": "\\(-1\\)。",
+    "C": "\\(1\\)。",
+    "D": "\\(3\\)。"
+   },
+   "question": "若 \\(\\begin{cases}2x+5y=7\\\\3x+2y=-6\\end{cases}\\)，則 \\(y=\\)"
+  }
+ },
+ "MIF2e-2B-9.3-MC-Q53": {
+  "en": {
+   "category": "text",
+   "options": {
+    "A": "\\(x=-2\\) and \\(y=9\\)",
+    "B": "\\(x=-4\\) and \\(y=12\\)",
+    "C": "\\(x=2\\) and \\(y=3\\)",
+    "D": "\\(x=4\\) and \\(y=0\\)"
+   },
+   "question": "If \\(\\begin{cases}\\frac{x}{4}+\\frac{y}{6}=1\\\\2x+\\frac{y}{3}+4=0\\end{cases}\\), find the values of \\(x\\) and \\(y\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": {
+    "A": "\\(x=-2\\) 和 \\(y=9\\)",
+    "B": "\\(x=-4\\) 和 \\(y=12\\)",
+    "C": "\\(x=2\\) 和 \\(y=3\\)",
+    "D": "\\(x=4\\) 和 \\(y=0\\)"
+   },
+   "question": "若 \\(\\begin{cases}\\frac{x}{4}+\\frac{y}{6}=1\\\\2x+\\frac{y}{3}+4=0\\end{cases}\\)，求 \\(x\\) 和 \\(y\\) 的值。"
+  }
+ },
+ "MIF2e-2B-9.3-MC-Q54": {
+  "en": {
+   "category": "text",
+   "options": {
+    "A": "\\(1\\)",
+    "B": "\\(0\\)",
+    "C": "\\(-1\\)",
+    "D": "\\(-2\\)"
+   },
+   "question": "If \\(7a-6b=3a-8b-2=25\\), find the value of \\(a+b\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": {
+    "A": "\\(1\\)",
+    "B": "\\(0\\)",
+    "C": "\\(-1\\)",
+    "D": "\\(-2\\)"
+   },
+   "question": "若 \\(7a-6b=3a-8b-2=25\\)，求 \\(a+b\\) 的值。"
+  }
+ },
+ "MIF2e-2B-9.3-MC-Q55": {
+  "en": {
+   "category": "text",
+   "options": {
+    "A": "\\(-6\\)",
+    "B": "\\(2\\)",
+    "C": "\\(8\\)",
+    "D": "\\(14\\)"
+   },
+   "question": "If \\(x+2y=y+2=9x+8y\\), find the value of \\(y-x\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": {
+    "A": "\\(-6\\)",
+    "B": "\\(2\\)",
+    "C": "\\(8\\)",
+    "D": "\\(14\\)"
+   },
+   "question": "若 \\(x+2y=y+2=9x+8y\\)，求 \\(y-x\\) 的值。"
+  }
+ },
+ "MIF2e-2B-9.3-MC-Q56": {
+  "en": {
+   "category": "text",
+   "options": {
+    "A": "\\(\\begin{cases}3x-3y=2\\\\x=y+\\frac{2}{3}\\end{cases}\\)",
+    "B": "\\(\\begin{cases}y=\\frac{2}{3}x-2\\\\4x-6y=-13\\end{cases}\\)",
+    "C": "\\(\\begin{cases}y=2x-5\\\\8x-3y-20=0\\end{cases}\\)",
+    "D": "\\(\\begin{cases}x+y=3\\\\2x-3y=7\\end{cases}\\)"
+   },
+   "question": "Which of the following simultaneous equations has no solutions?"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": {
+    "A": "\\(\\begin{cases}3x-3y=2\\\\x=y+\\frac{2}{3}\\end{cases}\\)",
+    "B": "\\(\\begin{cases}y=\\frac{2}{3}x-2\\\\4x-6y=-13\\end{cases}\\)",
+    "C": "\\(\\begin{cases}y=2x-5\\\\8x-3y-20=0\\end{cases}\\)",
+    "D": "\\(\\begin{cases}x+y=3\\\\2x-3y=7\\end{cases}\\)"
+   },
+   "question": "下列哪個聯立方程沒有解？"
+  }
+ },
+ "MIF2e-2B-9.3-MC-Q57": {
+  "en": {
+   "category": "text",
+   "options": {
+    "A": "\\(a=-3\\) and \\(b=-1\\)",
+    "B": "\\(a=-2\\) and \\(b=6\\)",
+    "C": "\\(a=1\\) and \\(b=2\\)",
+    "D": "\\(a=4\\) and \\(b=-2\\)"
+   },
+   "question": "If the solution of the simultaneous equations \\(\\begin{cases}ax+by=5\\\\bx-ay+10=0\\end{cases}\\) is \\((-3,4)\\), where \\(a\\) and \\(b\\) are constants, find the values of \\(a\\) and \\(b\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": {
+    "A": "\\(a=-3\\) 和 \\(b=-1\\)",
+    "B": "\\(a=-2\\) 和 \\(b=6\\)",
+    "C": "\\(a=1\\) 和 \\(b=2\\)",
+    "D": "\\(a=4\\) 和 \\(b=-2\\)"
+   },
+   "question": "若聯立方程 \\(\\begin{cases}ax+by=5\\\\bx-ay+10=0\\end{cases}\\) 的解是 \\((-3,4)\\)，\n\n其中 \\(a\\) 和 \\(b\\) 都是常數，求 \\(a\\) 和 \\(b\\) 的值。"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q1": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (1 – 6)\n\n\\[\\left\\{ \\begin{array}{l}y=3-4x \\\\ y=4-3x\\end{array} \\right.\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(1 – 6)\n\n\\[\\left\\{ \\begin{array}{l}y=3-4x \\\\ y=4-3x\\end{array} \\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q10": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (7 – 16)\n\n\\[\\left\\{ \\begin{array}{l}5x+y=-9 \\\\ 4x-y=0\\end{array} \\right.\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(7 – 16)\n\n\\[\\left\\{ \\begin{array}{l}5x+y=-9 \\\\ 4x-y=0\\end{array} \\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q11": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (7 – 16)\n\n\\[\\left\\{ \\begin{array}{l}x-y=5 \\\\ 4x-3y=14\\end{array} \\right.\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(7 – 16)\n\n\\[\\left\\{ \\begin{array}{l}x-y=5 \\\\ 4x-3y=14\\end{array} \\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q12": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (7 – 16)\n\n\\[\\left\\{ \\begin{array}{l}4x+y=3 \\\\ x-2y=12\\end{array} \\right.\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(7 – 16)\n\n\\[\\left\\{ \\begin{array}{l}4x+y=3 \\\\ x-2y=12\\end{array} \\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q13": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (7 – 16)\n\n\\(\\left\\{ \\begin{array}{l}5x+6y=2\\\\ -2x+y=6\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(7 – 16)\n\n\\(\\left\\{ \\begin{array}{l}5x+6y=2\\\\ -2x+y=6\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q14": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (7 – 16)\n\n\\(\\left\\{ \\begin{array}{l}-x+4y=7\\\\ 2x+3y=8\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(7 – 16)\n\n\\(\\left\\{ \\begin{array}{l}-x+4y=7\\\\ 2x+3y=8\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q15": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (7 – 16)\n\n\\(\\left\\{ \\begin{array}{l}x-2y=5\\\\ 2x+3y-10=0\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(7 – 16)\n\n\\(\\left\\{ \\begin{array}{l}x-2y=5\\\\ 2x+3y-10=0\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q16": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (7 – 16)\n\n\\(\\left\\{ \\begin{array}{l}3x-y-3=0\\\\ 7x-3y-15=0\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(7 – 16)\n\n\\(\\left\\{ \\begin{array}{l}3x-y-3=0\\\\ 7x-3y-15=0\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q17": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of elimination. (17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}x+y=2\\\\ x-y=4\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用加減消元法解下列各聯立方程。(17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}x+y=2\\\\ x-y=4\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q18": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of elimination. (17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}x+y=-1\\\\ -x+y=-1\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用加減消元法解下列各聯立方程。(17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}x+y=-1\\\\ -x+y=-1\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q19": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of elimination. (17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}x-2y=-1\\\\ x+2y=11\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用加減消元法解下列各聯立方程。(17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}x-2y=-1\\\\ x+2y=11\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q2": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (1 – 6)\n\n\\[\\left\\{ \\begin{array}{l}y=-x \\\\ 4x+3y=1\\end{array} \\right.\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(1 – 6)\n\n\\[\\left\\{ \\begin{array}{l}y=-x \\\\ 4x+3y=1\\end{array} \\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q20": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of elimination. (17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}5x+y=4\\\\ 5x-y=16\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用加減消元法解下列各聯立方程。(17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}5x+y=4\\\\ 5x-y=16\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q21": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of elimination. (17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}x-y=5\\\\ x-2y=8\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用加減消元法解下列各聯立方程。(17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}x-y=5\\\\ x-2y=8\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q22": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of elimination. (17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}x-6y=8\\\\ -x+y=2\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用加減消元法解下列各聯立方程。(17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}x-6y=8\\\\ -x+y=2\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q23": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of elimination. (17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}2x+3y=2\\\\ 2x+y=10\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用加減消元法解下列各聯立方程。(17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}2x+3y=2\\\\ 2x+y=10\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q24": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of elimination. (17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}x+2y=9\\\\ 3x-2y=-5\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用加減消元法解下列各聯立方程。(17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}x+2y=9\\\\ 3x-2y=-5\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q25": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of elimination. (17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}x-3y=-1\\\\ 4x+3y=-4\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用加減消元法解下列各聯立方程。(17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}x-3y=-1\\\\ 4x+3y=-4\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q26": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of elimination. (17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}5x-4y=22\\\\ x-4y=14\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用加減消元法解下列各聯立方程。(17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}5x-4y=22\\\\ x-4y=14\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q27": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of elimination. (17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}-5x+2y-18=0\\\\ 5x+4y+24=0\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用加減消元法解下列各聯立方程。(17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}-5x+2y-18=0\\\\ 5x+4y+24=0\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q28": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of elimination. (17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}x-3y+11=0\\\\ 2x-3y+16=0\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用加減消元法解下列各聯立方程。(17 – 28)\n\n\\(\\left\\{ \\begin{array}{l}x-3y+11=0\\\\ 2x-3y+16=0\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q3": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (1 – 6)\n\n\\[\\left\\{ \\begin{array}{l}y=4x-7 \\\\ x+y=3\\end{array} \\right.\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(1 – 6)\n\n\\[\\left\\{ \\begin{array}{l}y=4x-7 \\\\ x+y=3\\end{array} \\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q4": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (1 – 6)\n\n\\[\\left\\{ \\begin{array}{l}x=1-y \\\\ 2x+3y=6\\end{array} \\right.\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(1 – 6)\n\n\\[\\left\\{ \\begin{array}{l}x=1-y \\\\ 2x+3y=6\\end{array} \\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q5": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (1 – 6)\n\n\\[\\left\\{ \\begin{array}{l}x=y+2 \\\\ 5x-2y=-5\\end{array} \\right.\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(1 – 6)\n\n\\[\\left\\{ \\begin{array}{l}x=y+2 \\\\ 5x-2y=-5\\end{array} \\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q6": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (1 – 6)\n\n\\[\\left\\{ \\begin{array}{l}4x-3y+15=0 \\\\ y=3+2x\\end{array} \\right.\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(1 – 6)\n\n\\[\\left\\{ \\begin{array}{l}4x-3y+15=0 \\\\ y=3+2x\\end{array} \\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q7": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (7 – 16)\n\n\\[\\left\\{ \\begin{array}{l}x-y=0 \\\\ 2x+y=9\\end{array} \\right.\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(7 – 16)\n\n\\[\\left\\{ \\begin{array}{l}x-y=0 \\\\ 2x+y=9\\end{array} \\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q8": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (7 – 16)\n\n\\[\\left\\{ \\begin{array}{l}x+y=2 \\\\ x+2y=4\\end{array} \\right.\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(7 – 16)\n\n\\[\\left\\{ \\begin{array}{l}x+y=2 \\\\ x+2y=4\\end{array} \\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S1-Q9": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (7 – 16)\n\n\\[\\left\\{ \\begin{array}{l}x-3y=-6 \\\\ x+4y=1\\end{array} \\right.\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(7 – 16)\n\n\\[\\left\\{ \\begin{array}{l}x-3y=-6 \\\\ x+4y=1\\end{array} \\right.\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q1": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (1 – 10)\n\n\\(\\left\\{ \\begin{array}{l}2x+3y=-1\\\\ 3x+2y=1\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(1 – 10)\n\n\\(\\left\\{ \\begin{array}{l}2x+3y=-1\\\\ 3x+2y=1\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q10": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (1 – 10)\n\n\\(7x-2y=4x-3y+14=-2\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(1 – 10)\n\n\\(7x-2y=4x-3y+14=-2\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q11": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of elimination. (11 – 20)\n\n\\[\\begin{cases}x+7y=5\\\\3x+5y=-1\\end{cases}\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用加減消元法解下列各聯立方程。(11 – 20)\n\n\\[\\begin{cases}x+7y=5\\\\3x+5y=-1\\end{cases}\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q12": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of elimination. (11 – 20)\n\n\\[\\begin{cases}2x+y=8\\\\3x-2y=5\\end{cases}\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用加減消元法解下列各聯立方程。(11 – 20)\n\n\\[\\begin{cases}2x+y=8\\\\3x-2y=5\\end{cases}\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q13": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of elimination. (11 – 20)\n\n\\[\\begin{cases}5x-4y=12\\\\6x-y=3\\end{cases}\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用加減消元法解下列各聯立方程。(11 – 20)\n\n\\[\\begin{cases}5x-4y=12\\\\6x-y=3\\end{cases}\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q14": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of elimination. (11 – 20)\n\n\\[\\begin{cases}-3x+8y=12\\\\5x-4y=8\\end{cases}\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用加減消元法解下列各聯立方程。(11 – 20)\n\n\\[\\begin{cases}-3x+8y=12\\\\5x-4y=8\\end{cases}\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q15": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of elimination. (11 – 20)\n\n\\[\\begin{cases}3x+2y=-2\\\\7x-3y=3\\end{cases}\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用加減消元法解下列各聯立方程。(11 – 20)\n\n\\[\\begin{cases}3x+2y=-2\\\\7x-3y=3\\end{cases}\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q16": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of elimination. (11 – 20)\n\n\\[\\begin{cases}5x-2y=-8\\\\4x-5y=-3\\end{cases}\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用加減消元法解下列各聯立方程。(11 – 20)\n\n\\[\\begin{cases}5x-2y=-8\\\\4x-5y=-3\\end{cases}\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q17": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of elimination. (11 – 20)\n\n\\[\\begin{cases}3x+8y-23=0\\\\4x+7y=16\\end{cases}\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用加減消元法解下列各聯立方程。(11 – 20)\n\n\\[\\begin{cases}3x+8y-23=0\\\\4x+7y=16\\end{cases}\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q18": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of elimination. (11 – 20)\n\n\\[\\begin{cases}6x-5y-8=0\\\\-8x+7y+4=0\\end{cases}\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用加減消元法解下列各聯立方程。(11 – 20)\n\n\\[\\begin{cases}6x-5y-8=0\\\\-8x+7y+4=0\\end{cases}\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q19": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of elimination. (11 – 20)\n\n\\[3x+4y=2x+3y=4\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用加減消元法解下列各聯立方程。(11 – 20)\n\n\\[3x+4y=2x+3y=4\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q2": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (1 – 10)\n\n\\(\\left\\{ \\begin{array}{l}3x+4y=2\\\\ 4x-3y=-14\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(1 – 10)\n\n\\(\\left\\{ \\begin{array}{l}3x+4y=2\\\\ 4x-3y=-14\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q20": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of elimination. (11 – 20)\n\n\\[7x-5y-24=4x+3y+1=7\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用加減消元法解下列各聯立方程。(11 – 20)\n\n\\[7x-5y-24=4x+3y+1=7\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q21": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by an algebraic method. (21 – 36)\n\n\\[\\begin{cases}2x+4y=0\\\\x+8y=-6\\end{cases}\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代數方法解下列各聯立方程。(21 – 36)\n\n\\[\\begin{cases}2x+4y=0\\\\x+8y=-6\\end{cases}\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q22": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by an algebraic method. (21 – 36)\n\n\\[\\begin{cases}6x-y=3\\\\2x+3y=11\\end{cases}\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代數方法解下列各聯立方程。(21 – 36)\n\n\\[\\begin{cases}6x-y=3\\\\2x+3y=11\\end{cases}\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q23": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by an algebraic method. (21 – 36)\n\n\\[\\begin{cases}4x+3y=5\\\\5x-6y=-23\\end{cases}\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代數方法解下列各聯立方程。(21 – 36)\n\n\\[\\begin{cases}4x+3y=5\\\\5x-6y=-23\\end{cases}\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q24": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by an algebraic method. (21 – 36)\n\n\\(\\left\\{ \\begin{array}{l}8x-5y=-13\\\\ -2x+7y=9\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代數方法解下列各聯立方程。(21 – 36)\n\n\\(\\left\\{ \\begin{array}{l}8x-5y=-13\\\\ -2x+7y=9\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q25": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by an algebraic method. (21 – 36)\n\n\\(\\left\\{ \\begin{array}{l}7x+5y=3\\\\ 3x+4y+8=0\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代數方法解下列各聯立方程。(21 – 36)\n\n\\(\\left\\{ \\begin{array}{l}7x+5y=3\\\\ 3x+4y+8=0\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q26": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by an algebraic method. (21 – 36)\n\n\\(\\left\\{ \\begin{array}{l}3x-2y=-1\\\\ 5x-3y-3=0\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代數方法解下列各聯立方程。(21 – 36)\n\n\\(\\left\\{ \\begin{array}{l}3x-2y=-1\\\\ 5x-3y-3=0\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q27": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by an algebraic method. (21 – 36)\n\n\\(\\left\\{ \\begin{array}{l}6x-4y-12=0\\\\ 4x+9y+27=0\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代數方法解下列各聯立方程。(21 – 36)\n\n\\(\\left\\{ \\begin{array}{l}6x-4y-12=0\\\\ 4x+9y+27=0\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q28": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by an algebraic method. (21 – 36)\n\n\\(\\left\\{ \\begin{array}{l}5x-8y+4=0\\\\ 7x-12y-4=0\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代數方法解下列各聯立方程。(21 – 36)\n\n\\(\\left\\{ \\begin{array}{l}5x-8y+4=0\\\\ 7x-12y-4=0\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q29": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by an algebraic method. (21 – 36)\n\n\\(\\left\\{ \\begin{array}{l}x-2y+3=0\\\\ 3(x+1)=4y+2\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代數方法解下列各聯立方程。(21 – 36)\n\n\\(\\left\\{ \\begin{array}{l}x-2y+3=0\\\\ 3(x+1)=4y+2\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q3": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (1 – 10)\n\n\\(\\left\\{ \\begin{array}{l}5x-2y=4\\\\ 7x+4y=-8\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(1 – 10)\n\n\\(\\left\\{ \\begin{array}{l}5x-2y=4\\\\ 7x+4y=-8\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q30": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by an algebraic method. (21 – 36)\n\n\\(\\left\\{ \\begin{array}{l}x-2(y-3)=8\\\\ 5x+9y-10=0\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代數方法解下列各聯立方程。(21 – 36)\n\n\\(\\left\\{ \\begin{array}{l}x-2(y-3)=8\\\\ 5x+9y-10=0\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q31": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by an algebraic method. (21 – 36)\n\n\\(\\left\\{ \\begin{array}{l}0.4x-1.2y=2.4\\\\ 7x-15y=0\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代數方法解下列各聯立方程。(21 – 36)\n\n\\(\\left\\{ \\begin{array}{l}0.4x-1.2y=2.4\\\\ 7x-15y=0\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q32": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by an algebraic method. (21 – 36)\n\n\\(\\left\\{ \\begin{array}{l}0.3x+0.1y=1.9\\\\ 3x-4y=29\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代數方法解下列各聯立方程。(21 – 36)\n\n\\(\\left\\{ \\begin{array}{l}0.3x+0.1y=1.9\\\\ 3x-4y=29\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q33": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by an algebraic method. (21 – 36)\n\n\\(\\left\\{ \\begin{array}{l}\\frac{3x}{2}-\\frac{y}{4}=-6\\\\ 6x+5y=12\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代數方法解下列各聯立方程。(21 – 36)\n\n\\(\\left\\{ \\begin{array}{l}\\frac{3x}{2}-\\frac{y}{4}=-6\\\\ 6x+5y=12\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q34": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by an algebraic method. (21 – 36)\n\n\\(\\left\\{ \\begin{array}{l}2x-\\frac{2y}{3}=4\\\\ \\frac{x}{4}+\\frac{y}{3}=-2\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代數方法解下列各聯立方程。(21 – 36)\n\n\\(\\left\\{ \\begin{array}{l}2x-\\frac{2y}{3}=4\\\\ \\frac{x}{4}+\\frac{y}{3}=-2\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q35": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by an algebraic method. (21 – 36)\n\n\\(5x+3y=2x+5y-12=-1\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代數方法解下列各聯立方程。(21 – 36)\n\n\\(5x+3y=2x+5y-12=-1\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q36": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by an algebraic method. (21 – 36)\n\n\\(8x-9y=2(x-3y)+9=7\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代數方法解下列各聯立方程。(21 – 36)\n\n\\(8x-9y=2(x-3y)+9=7\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q37": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Determine whether the following simultaneous equations have only one solution, infinitely many solutions or no solutions. (\\textbf{37 – 44})\n\n\\[\\begin{cases}2x-y=8\\\\4x+y=4\\end{cases}\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "判斷下列各聯立方程只有一個解、有無限多個解還是沒有解。(\\textbf{37 – 44})\n\n\\[\\begin{cases}2x-y=8\\\\4x+y=4\\end{cases}\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q38": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Determine whether the following simultaneous equations have only one solution, infinitely many solutions or no solutions. (\\textbf{37 – 44})\n\n\\[\\begin{cases}3x-2y=-6\\\\9x-6y=-18\\end{cases}\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "判斷下列各聯立方程只有一個解、有無限多個解還是沒有解。(\\textbf{37 – 44})\n\n\\[\\begin{cases}3x-2y=-6\\\\9x-6y=-18\\end{cases}\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q39": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Determine whether the following simultaneous equations have only one solution, infinitely many solutions or no solutions. (\\textbf{37 – 44})\n\n\\[\\begin{cases}x-4y=5\\\\2x-8y=12\\end{cases}\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "判斷下列各聯立方程只有一個解、有無限多個解還是沒有解。(\\textbf{37 – 44})\n\n\\[\\begin{cases}x-4y=5\\\\2x-8y=12\\end{cases}\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q4": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (1 – 10)\n\n\\(\\left\\{ \\begin{array}{l}8x-7y=9\\\\ 3x-8y=-2\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(1 – 10)\n\n\\(\\left\\{ \\begin{array}{l}8x-7y=9\\\\ 3x-8y=-2\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q40": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Determine whether the following simultaneous equations have only one solution, infinitely many solutions or no solutions. (\\textbf{37 – 44})\n\n\\[\\begin{cases}3x+4y=10\\\\3x-y=5\\end{cases}\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "判斷下列各聯立方程只有一個解、有無限多個解還是沒有解。(\\textbf{37 – 44})\n\n\\[\\begin{cases}3x+4y=10\\\\3x-y=5\\end{cases}\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q41": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Determine whether the following simultaneous equations have only one solution, infinitely many solutions or no solutions. (\\textbf{37 – 44})\n\n\\[\\begin{cases}2x+3y-7=0\\\\6x+9y=21\\end{cases}\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "判斷下列各聯立方程只有一個解、有無限多個解還是沒有解。(\\textbf{37 – 44})\n\n\\[\\begin{cases}2x+3y-7=0\\\\6x+9y=21\\end{cases}\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q42": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Determine whether the following simultaneous equations have only one solution, infinitely many solutions or no solutions. (\\textbf{37 – 44})\n\n\\[\\begin{cases}-4x+y=-2\\\\8x-2y-5=0\\end{cases}\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "判斷下列各聯立方程只有一個解、有無限多個解還是沒有解。(\\textbf{37 – 44})\n\n\\[\\begin{cases}-4x+y=-2\\\\8x-2y-5=0\\end{cases}\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q43": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Determine whether the following simultaneous equations have only one solution, infinitely many solutions or no solutions. (\\textbf{37 – 44})\n\n\\[\\begin{cases}5x+4y+3=0\\\\3x+y-15=0\\end{cases}\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "判斷下列各聯立方程只有一個解、有無限多個解還是沒有解。(\\textbf{37 – 44})\n\n\\[\\begin{cases}5x+4y+3=0\\\\3x+y-15=0\\end{cases}\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q44": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Determine whether the following simultaneous equations have only one solution, infinitely many solutions or no solutions. (\\textbf{37 – 44})\n\n\\[\\begin{cases}6x-3y-12=0\\\\2x-y-4=0\\end{cases}\\]"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "判斷下列各聯立方程只有一個解、有無限多個解還是沒有解。(\\textbf{37 – 44})\n\n\\[\\begin{cases}6x-3y-12=0\\\\2x-y-4=0\\end{cases}\\]"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q5": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (1 – 10)\n\n\\(\\left\\{ \\begin{array}{l}-5x+4y+1=0\\\\ 4x-9y=24\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(1 – 10)\n\n\\(\\left\\{ \\begin{array}{l}-5x+4y+1=0\\\\ 4x-9y=24\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q6": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (1 – 10)\n\n\\(\\left\\{ \\begin{array}{l}-2x-3y=14\\\\ 7x-5y+18=0\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(1 – 10)\n\n\\(\\left\\{ \\begin{array}{l}-2x-3y=14\\\\ 7x-5y+18=0\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q7": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (1 – 10)\n\n\\(\\left\\{ \\begin{array}{l}\\frac{y}{3}=2x-3\\\\ 3x+5y=-12\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(1 – 10)\n\n\\(\\left\\{ \\begin{array}{l}\\frac{y}{3}=2x-3\\\\ 3x+5y=-12\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q8": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (1 – 10)\n\n\\(\\left\\{ \\begin{array}{l}\\frac{x}{5}+3y=-1\\\\ 8x-11y=-40\\end{array} \\right.\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(1 – 10)\n\n\\(\\left\\{ \\begin{array}{l}\\frac{x}{5}+3y=-1\\\\ 8x-11y=-40\\end{array} \\right.\\)"
+  }
+ },
+ "MIF2e-2B-9.3-S2-Q9": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Solve each of the following simultaneous equations by the method of substitution. (1 – 10)\n\n\\(2x+5y=3x+7y=3\\)"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "利用代入消元法解下列各聯立方程。(1 – 10)\n\n\\(2x+5y=3x+7y=3\\)"
+  }
+ },
+ "MIF2e-2B-9.3-TM-Q46": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "It is given that \\((2,-1)\\) is the solution of the simultaneous equations \\(\\begin{cases}mx+ny=7\\\\nx+my=1\\end{cases}\\), where \\(m\\) and \\(n\\) are constants.\n\n(a) Show that \\(\\begin{cases}2m-n=7\\\\-m+2n=1\\end{cases}\\).\n\n(b) Hence, find the values of \\(m\\) and \\(n\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "已知 \\((2,-1)\\) 是聯立方程 \\(\\begin{cases}mx+ny=7\\\\nx+my=1\\end{cases}\\) 的解，其中 \\(m\\) 和 \\(n\\) 都是常數。\n\n(a) 證明 \\(\\begin{cases}2m-n=7\\\\-m+2n=1\\end{cases}\\)。\n\n(b) 由此，求 \\(m\\) 和 \\(n\\) 的值。"
+  }
+ },
+ "MIF2e-2B-9.3-TM-Q47": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "The solution of the simultaneous equations \\(\\begin{cases}ax+by=2\\\\ax-cy=1\\end{cases}\\) is \\((-3,1)\\), where \\(a\\), \\(b\\) and \\(c\\) are constants. Find two possible sets of values of \\(a\\), \\(b\\) and \\(c\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "聯立方程 \\(\\begin{cases}ax+by=2\\\\ax-cy=1\\end{cases}\\) 的解是 \\((-3,1)\\)，其中 \\(a\\)、\\(b\\) 和 \\(c\\) 都是常數。求 \\(a\\)、\\(b\\) 和 \\(c\\) 的兩組可能值。"
+  }
+ },
+ "MIF2e-2B-9.3-TM-Q48": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "It is given that \\(\\begin{cases}x=3y-8\\\\y=3x+2k\\end{cases}\\), where \\(k\\) is a constant. Find \\(x-y\\) in terms of \\(k\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "已知 \\(\\begin{cases}x=3y-8\\\\y=3x+2k\\end{cases}\\)，其中 \\(k\\) 是一個常數。以 \\(k\\) 表示 \\(x-y\\)。"
+  }
+ },
+ "MIF2e-2B-9.3-TM-Q49": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "(a) Solve \\(\\begin{cases}x+6y=5\\\\3x-2y=5\\end{cases}\\).\n\n(b) Using the result of (a), solve \\(\\dfrac{1}{p}+\\dfrac{6}{q}=\\dfrac{3}{p}-\\dfrac{2}{q}=5\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "(a) 解 \\(\\begin{cases}x+6y=5\\\\3x-2y=5\\end{cases}\\)。\n\n(b) 利用 (a) 的結果，解 \\(\\dfrac{1}{p}+\\dfrac{6}{q}=\\dfrac{3}{p}-\\dfrac{2}{q}=5\\)。"
+  }
+ },
+ "MIF2e-2B-9.3-TM-Q50": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "(a) Solve \\(\\begin{cases}6x+5y+8=0\\\\5x+3y+2=0\\end{cases}\\).\n\n(b) Using the result of (a), solve \\(\\begin{cases}6(a-b)+5(a+b)+8=0\\\\5(a-b)+3(a+b)+2=0\\end{cases}\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "(a) 解 \\(\\begin{cases}6x+5y+8=0\\\\5x+3y+2=0\\end{cases}\\)。\n\n(b) 利用 (a) 的結果，解 \\(\\begin{cases}6(a-b)+5(a+b)+8=0\\\\5(a-b)+3(a+b)+2=0\\end{cases}\\)。"
+  }
+ },
+ "MIF2e-2B-9.4-MC-Q29": {
+  "en": {
+   "category": "text",
+   "options": {
+    "A": "\\(\\left\\{ \\begin{array}{l}a-b=6\\\\ b=3a+2\\end{array} \\right.\\)",
+    "B": "\\(\\left\\{ \\begin{array}{l}a-b=6\\\\ b=3a-2\\end{array} \\right.\\)",
+    "C": "\\(\\left\\{ \\begin{array}{l}b-a=6\\\\ b=3a+2\\end{array} \\right.\\)",
+    "D": "\\(\\left\\{ \\begin{array}{l}b-a=6\\\\ b=3a-2\\end{array} \\right.\\)"
+   },
+   "question": "The difference of two numbers \\(a\\) and \\(b\\) is 6. If \\(b\\) is greater than three times of \\(a\\) by 2, which of the following simultaneous equations show the relation of \\(a\\) and \\(b\\)?"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": {
+    "A": "\\(\\left\\{ \\begin{array}{l}a-b=6\\\\ b=3a+2\\end{array} \\right.\\)",
+    "B": "\\(\\left\\{ \\begin{array}{l}a-b=6\\\\ b=3a-2\\end{array} \\right.\\)",
+    "C": "\\(\\left\\{ \\begin{array}{l}b-a=6\\\\ b=3a+2\\end{array} \\right.\\)",
+    "D": "\\(\\left\\{ \\begin{array}{l}b-a=6\\\\ b=3a-2\\end{array} \\right.\\)"
+   },
+   "question": "兩個數 \\(a\\) 與 \\(b\\) 之差為 6。若 \\(b\\) 較 \\(a\\) 的三倍大 2，則下列哪組聯立方程可用來表示 \\(a\\) 與 \\(b\\) 之間的關係？"
+  }
+ },
+ "MIF2e-2B-9.4-MC-Q30": {
+  "en": {
+   "category": "text",
+   "options": {
+    "A": "7",
+    "B": "14",
+    "C": "17",
+    "D": "20"
+   },
+   "question": "If the sum of two numbers is 24 and their difference is 10, find the larger number."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": {
+    "A": "7",
+    "B": "14",
+    "C": "17",
+    "D": "20"
+   },
+   "question": "若兩數之和為 24，且它們之差為 10，求較大的數。"
+  }
+ },
+ "MIF2e-2B-9.4-MC-Q31": {
+  "en": {
+   "category": "text",
+   "options": {
+    "A": "\\(400\\)",
+    "B": "\\(600\\)",
+    "C": "\\(900\\)",
+    "D": "\\(1200\\)"
+   },
+   "question": "The ticket fares for an adult and a child to an exhibition are \\(\\$20\\) and \\(\\$10\\) respectively. If there were \\(1500\\) visitors to the exhibition on a certain day and the income on tickets on that day was \\(\\$24\\,000\\), find the number of children visiting the exhibition on that day."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": {
+    "A": "\\(400\\)",
+    "B": "\\(600\\)",
+    "C": "\\(900\\)",
+    "D": "\\(1200\\)"
+   },
+   "question": "某展覽的成人門票和小童門票的費用分別為 \\(\\$20\\) 和 \\(\\$10\\)。若某天有 \\(1500\\) 名遊客參觀該展覽，而該天的門票收入為 \\(\\$24\\,000\\)，求該天參觀該展覽的小童人數。"
+  }
+ },
+ "MIF2e-2B-9.4-MC-Q32": {
+  "en": {
+   "category": "text",
+   "options": {
+    "A": "\\(7\\)",
+    "B": "\\(9\\)",
+    "C": "\\(12\\)",
+    "D": "\\(15\\)"
+   },
+   "question": "David buys \\(4\\) boxes of paper clips and \\(3\\) staplers from a stationery store for \\(\\$64\\). John buys \\(2\\) boxes of paper clips and \\(5\\) staplers for \\(\\$74\\) from the same store. Find the price of a box of paper clips."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": {
+    "A": "\\(7\\)",
+    "B": "\\(9\\)",
+    "C": "\\(12\\)",
+    "D": "\\(15\\)"
+   },
+   "question": "\\underline{浩軒}在某文具店用了 \\(\\$64\\) 購買 \\(4\\) 盒迴紋針和 \\(3\\) 部釘書機。\\underline{天宏}在同一間店用了 \\(\\$74\\) 購買 \\(2\\) 盒迴紋針和 \\(5\\) 部釘書機。求一盒迴紋針的售價。"
+  }
+ },
+ "MIF2e-2B-9.4-MC-Q33": {
+  "en": {
+   "category": "text",
+   "options": {
+    "A": "\\(6\\)",
+    "B": "\\(18\\)",
+    "C": "\\(21\\)",
+    "D": "\\(33\\)"
+   },
+   "question": "Daisy is \\(12\\) years older than Carmen. In \\(2009\\), Daisy’s age was three times Carmen’s age. Find the age of Daisy in \\(2024\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": {
+    "A": "\\(6\\) 歲",
+    "B": "\\(18\\) 歲",
+    "C": "\\(21\\) 歲",
+    "D": "\\(33\\) 歲"
+   },
+   "question": "\\underline{潔鈴}較\\underline{嘉碧}年長 \\(12\\) 歲。在 \\(2009\\) 年，\\underline{潔鈴}的年齡是\\underline{嘉碧}的三倍。求\\underline{潔鈴}在 \\(2024\\) 年的年齡。"
+  }
+ },
+ "MIF2e-2B-9.4-MC-Q34": {
+  "en": {
+   "category": "text",
+   "options": {
+    "A": "\\(23\\)",
+    "B": "\\(32\\)",
+    "C": "\\(46\\)",
+    "D": "\\(64\\)"
+   },
+   "question": "The tens digit of a two-digit number is \\(2\\) less than twice its units digit. If twice of the tens digit is equal to three times the units digit, find the two-digit number."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": {
+    "A": "\\(23\\)",
+    "B": "\\(32\\)",
+    "C": "\\(46\\)",
+    "D": "\\(64\\)"
+   },
+   "question": "一個兩位數的十位數較它的個位數的兩倍小 \\(2\\)。若十位數的兩倍等於個位數的三倍，求該兩位數。"
+  }
+ },
+ "MIF2e-2B-9.4-MC-Q35": {
+  "en": {
+   "category": "text",
+   "options": {
+    "A": "\\(\\$810\\)",
+    "B": "\\(\\$900\\)",
+    "C": "\\(\\$990\\)",
+    "D": "\\(\\$1000\\)"
+   },
+   "question": "In a shop, the total price of a coffee machine and \\(2\\) bags of coffee beans is \\(\\$1060\\). If the coffee machine is sold at a discount of \\(10\\%\\) and the bags of coffee beans are sold at a discount of \\(15\\%\\), then a customer can save \\(\\$114\\) for buying these items. Find the original price of the coffee machine."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": {
+    "A": "\\(\\$810\\)",
+    "B": "\\(\\$900\\)",
+    "C": "\\(\\$990\\)",
+    "D": "\\(\\$1000\\)"
+   },
+   "question": "某商店中，一部咖啡機和 \\(2\\) 袋咖啡豆的總售價為 \\(\\$1060\\)。若該咖啡機以 \\(10\\%\\) 的折扣百分率出售，而該 \\(2\\) 袋咖啡豆以 \\(15\\%\\) 的折扣百分率出售，則同時購買這些貨品的顧客可節省 \\(\\$114\\)。求該咖啡機原來的售價。"
+  }
+ },
+ "MIF2e-2B-9.4-S1-Q1": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "There are two numbers \\(p\\) and \\(q\\). If \\(p\\) is twice of \\(q\\) and \\(p\\) is greater than \\(q\\) by 4,\n\n(a) set up simultaneous equations in \\(p\\) and \\(q\\),\n\n(b) find the two numbers \\(p\\) and \\(q\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "現有兩個數 \\(p\\) 和 \\(q\\)。若 \\(p\\) 是 \\(q\\) 的兩倍，且 \\(p\\) 較 \\(q\\) 大 4，\n\n(a) 建立一個連繫 \\(p\\) 和 \\(q\\) 的聯立方程，\n\n(b) 求該兩個數 \\(p\\) 和 \\(q\\)。"
+  }
+ },
+ "MIF2e-2B-9.4-S1-Q10": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Hazel has \\(x\\) chocolates and Nancy has \\(y\\) chocolates. The number of chocolates Hazel has is 3 times the number that Nancy has. If Hazel gives 5 of her chocolates to Nancy, then they will have the same number of chocolates. Find \\(x\\) and \\(y\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "\\underline{嘉瑤}有 \\(x\\) 顆巧克力，而\\underline{芷琳}有 \\(y\\) 顆巧克力。\\underline{嘉瑤}有的巧克力數目是\\underline{芷琳}的三倍。若\\underline{嘉瑤}給予\\underline{芷琳} 5 顆巧克力，則她們有的巧克力數目相同。求 \\(x\\) 和 \\(y\\)。"
+  }
+ },
+ "MIF2e-2B-9.4-S1-Q11": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "The present ages of Brian and Gary are \\(x\\) years old and \\(y\\) years old respectively. Brian is 8 years older than Gary. Three years ago, Brian’s age was twice Gary’s age. Find \\(x\\) and \\(y\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "\\underline{卓華}和\\underline{浩然}現時的年齡分別為 \\(x\\) 歲和 \\(y\\) 歲。\\underline{卓華}較\\underline{浩然}年長 8 歲。三年前，\\underline{卓華}的年齡是\\underline{浩然}的兩倍。求 \\(x\\) 和 \\(y\\)。"
+  }
+ },
+ "MIF2e-2B-9.4-S1-Q12": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "The present ages of Vivian and her mother are \\(x\\) years old and \\(y\\) years old respectively. The difference between their ages is 30. Two years later, Vivian’s age will be \\(\\frac{1}{3}\\) of her mother’s age. Find \\(x\\) and \\(y\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "\\underline{穎心}和她的母親現時的年齡分別為 \\(x\\) 歲和 \\(y\\) 歲。她們的年齡相差 30 歲。兩年後，\\underline{穎心}的年齡將會是她的母親的 \\(\\frac{1}{3}\\)。求 \\(x\\) 和 \\(y\\)。"
+  }
+ },
+ "MIF2e-2B-9.4-S1-Q2": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Jack weighs \\(x\\) kg and Chris weighs \\(y\\) kg. Their total weight is 145 kg. If Jack’s weight is 15 kg heavier than that of Chris,\n\n(a) set up simultaneous equations in \\(x\\) and \\(y\\),\n\n(b) find \\(x\\) and \\(y\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "\\underline{梓軒}重 \\(x\\) kg，而\\underline{逸朗}重 \\(y\\) kg。他們的總體重為 145 kg。若\\underline{梓軒}較\\underline{逸朗}重 15 kg，\n\n(a) 建立一個連繫 \\(x\\) 和 \\(y\\) 的聯立方程，\n\n(b) 求 \\(x\\) 和 \\(y\\)。"
+  }
+ },
+ "MIF2e-2B-9.4-S1-Q3": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "There are two numbers \\(x\\) and \\(y\\). If the sum of \\(x\\) and \\(y\\) is 27 and \\(x\\) is greater than three times of \\(y\\) by 11, find the two numbers \\(x\\) and \\(y\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "現有兩個數 \\(x\\) 和 \\(y\\)。若 \\(x\\) 與 \\(y\\) 之和為 27，且 \\(x\\) 較 \\(y\\) 的三倍大 11，求該兩個數 \\(x\\) 和 \\(y\\)。"
+  }
+ },
+ "MIF2e-2B-9.4-S1-Q4": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "The heights of Jessica and Winnie are \\(x\\) cm and \\(y\\) cm respectively. Jessica’s height is \\(\\frac{5}{4}\\) of Winnie’s height. If Jessica is 35 cm taller than Winnie, find \\(x\\) and \\(y\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "\\underline{子瑜}和\\underline{晞悠}的身高分別為 \\(x\\) cm 和 \\(y\\) cm。\\underline{子瑜}的身高是\\underline{晞悠}的 \\(\\frac{5}{4}\\)。若\\underline{子瑜}較\\underline{晞悠}高 35 cm，求 \\(x\\) 和 \\(y\\)。"
+  }
+ },
+ "MIF2e-2B-9.4-S1-Q5": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "There are \\(x\\) pairs of trousers and \\(y\\) dresses in a drawer. The number of pairs of trousers is \\(\\frac{2}{3}\\) of the number of dresses. If the number of pairs of trousers is 3 less than the number of dresses, find \\(x\\) and \\(y\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "某抽屜內有 \\(x\\) 條褲子和 \\(y\\) 條裙子。褲子的數目是裙子的 \\(\\frac{2}{3}\\)。若褲子的數目較裙子的少 3，求 \\(x\\) 和 \\(y\\)。"
+  }
+ },
+ "MIF2e-2B-9.4-S1-Q6": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "There are \\(x\\) boys and \\(y\\) girls in a tutorial class. The number of boys is 6 more than the number of girls. If there are 24 students in the tutorial class in total, find \\(x\\) and \\(y\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "某補習班有 \\(x\\) 名男生和 \\(y\\) 名女生。男生人數較女生人數多 6。若該補習班共有 24 名學生，求 \\(x\\) 和 \\(y\\)。"
+  }
+ },
+ "MIF2e-2B-9.4-S1-Q7": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "In a grocery store, the price of a clock is \\$\\(x\\) and the price of a mirror is \\$\\(y\\). The price of a clock is equal to the total price of 2 mirrors. Kobe buys a clock and a mirror for \\$87 in the store. Find \\(x\\) and \\(y\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "某雜貨店中，一個時鐘的售價為 \\$\\(x\\)，而一面鏡子的售價為 \\$\\(y\\)。已知一個時鐘的售價相等於兩面鏡子的總售價。\\underline{啟明}在該店用了 \\$87 購買一個時鐘和一面鏡子。求 \\(x\\) 和 \\(y\\)。"
+  }
+ },
+ "MIF2e-2B-9.4-S1-Q8": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "In a supermarket, the price of a bottle of lemon tea is \\$\\(x\\) and the price of a bottle of oolong tea is \\$\\(y\\). The total price of 3 bottles of lemon tea is equal to the total price of 2 bottles of oolong tea. The total price of 3 bottles of lemon tea and 4 bottles of oolong tea is \\$72. Find \\(x\\) and \\(y\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "某超級市場中，一瓶檸檬茶的售價為 \\$\\(x\\)，而一瓶烏龍茶的售價為 \\$\\(y\\)。已知 3 瓶檸檬茶的總售價相等於 2 瓶烏龍茶的總售價，而 3 瓶檸檬茶和 4 瓶烏龍茶的總售價為 \\$72。求 \\(x\\) 和 \\(y\\)。"
+  }
+ },
+ "MIF2e-2B-9.4-S1-Q9": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Flora has \\(x\\) stickers and Anson has \\(y\\) stickers. The total number of stickers they have is 26. If Flora gets 10 more stickers, then the number of stickers she has will be twice the number that Anson has. Find \\(x\\) and \\(y\\)."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "\\underline{凱晴}有 \\(x\\) 張貼紙，而\\underline{俊賢}有 \\(y\\) 張貼紙。他們有的貼紙總數是 26。若\\underline{凱晴}多得 10 張貼紙，則她有的貼紙數目將會是\\underline{俊賢}的兩倍。求 \\(x\\) 和 \\(y\\)。"
+  }
+ },
+ "MIF2e-2B-9.4-S2-Q1": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "There are two numbers. The larger number is three times the smaller number. If the larger number is less than four times the smaller number by 6, find the larger number."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "現有兩個數。較大的數是較小的數的三倍。若較大的數比較小的數的四倍少 6，求較大的數。"
+  }
+ },
+ "MIF2e-2B-9.4-S2-Q10": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "In a football league, 3 points are awarded for each win, 1 point for a draw and 0 point for a loss. A football team of the league plays 40 matches and loses 12 matches. If the team obtains a total of 50 points, find the number of matches that the team wins."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "某足球聯賽中，對於每場比賽，勝出可得 3 分，賽和可得 1 分而落敗則得 0 分。某足球隊在該聯賽中參加了 40 場比賽並有 12 場落敗。若該隊的總得分為 50 分，求該隊勝出的場數。"
+  }
+ },
+ "MIF2e-2B-9.4-S2-Q11": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "A group of children share 120 marbles. If each boy gets 5 marbles and each girl gets 7 marbles, then 4 marbles will be left. If each child gets 6 marbles, then no marbles will be left. How many boys and girls are there in the group respectively?"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "一組小孩攤分 120 顆彈珠。若每名男生分得 5 顆彈珠而每名女生分得 7 顆彈珠，則剩餘 4 顆彈珠。若每名小孩分得 6 顆彈珠，則沒有彈珠剩下。該組中分別有多少名男生和女生？"
+  }
+ },
+ "MIF2e-2B-9.4-S2-Q12": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "There are some sandwiches and hamburgers on a table. The number of sandwiches is 16 more than the number of hamburgers. If a sandwich and 3 hamburgers are eaten, then the number of sandwiches will be three times the number of hamburgers. Find the original number of sandwiches on the table."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "一餐桌上放有一些三明治和漢堡包。三明治的數目較漢堡包的數目多 16。若吃掉了其中的一份三明治和 3 個漢堡包，則三明治的數目將會是漢堡包的三倍。求該餐桌上原有的三明治數目。"
+  }
+ },
+ "MIF2e-2B-9.4-S2-Q13": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "The sum of the present ages of Anthony and his father is 62. Seven years ago, the age of Anthony’s father is five times the age of Anthony. Find the present ages of Anthony and his father."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "\\underline{子亮}和他的父親現時的年齡之和是 62。七年前，\\underline{子亮}的父親的年齡是\\underline{子亮}的五倍。求\\underline{子亮}和他的父親現時的年齡。"
+  }
+ },
+ "MIF2e-2B-9.4-S2-Q14": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Six years ago, Calvin’s age was three times Harry’s age. Four years later from now, Calvin’s age will be twice Harry’s age. Find the present ages of Calvin and Harry."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "六年前，\\underline{思賢}的年齡是\\underline{智健}的三倍。由現時起計四年後，\\underline{思賢}的年齡將會是\\underline{智健}的兩倍。求\\underline{思賢}和\\underline{智健}現時的年齡。"
+  }
+ },
+ "MIF2e-2B-9.4-S2-Q15": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Amy and Ben share a sum of money. Amy’s share is \\(\\frac{2}{3}\\) of Ben’s share. If Amy gives \\$22 to Ben, then her share will be \\(\\frac{1}{2}\\) of Ben’s share. Find the original amount of money that each of them shares."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "\\underline{恩喬}和\\underline{偉康}攤分一筆款項。\\underline{恩喬}分得的款項是\\underline{偉康}分得的 \\(\\frac{2}{3}\\)。若\\underline{恩喬}給予\\underline{偉康} \\$22，則她分得的款項是\\underline{偉康}分得的 \\(\\frac{1}{2}\\)。求他們各人原來分得的款項。"
+  }
+ },
+ "MIF2e-2B-9.4-S2-Q16": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Tina and Linda share a box of chocolates. If Tina gives 3 of her chocolates to Linda, then they will have the same number of chocolates. If Tina takes 3 chocolates from Linda, then the number of chocolates that Tina has will be three times the number of chocolates that Linda has. How many chocolates are there in the box?"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "\\underline{慧英}和\\underline{芷澄}攤分一盒巧克力。若\\underline{慧英}給予\\underline{芷澄} 3 顆巧克力，則她們有的巧克力數目相同。若\\underline{慧英}取去\\underline{芷澄} 3 顆巧克力，則\\underline{慧英}有的巧克力數目是\\underline{芷澄}的三倍。該盒中原有多少顆巧克力？"
+  }
+ },
+ "MIF2e-2B-9.4-S2-Q17": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "A wire of length 2 m is cut into two parts. One part is bent to form a regular pentagon and the other part is bent to form a regular octagon. If the length of a side of the regular pentagon is 1 cm longer than that of the regular octagon, find the length of a side of the regular octagon."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "把一條長度為 2 m 的鐵線剪成兩段。把其中一段屈曲成一個正五邊形及把另一段屈曲成一個正八邊形。若正五邊形的邊長較正八邊形的邊長多 1 cm，求正八邊形的邊長。"
+  }
+ },
+ "MIF2e-2B-9.4-S2-Q18": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "The numerator of a fraction is 3 less than the denominator. If the numerator and the denominator are both decreased by 5, then the new fraction formed in its simplest form will be \\(\\frac{2}{3}\\).\n\nLet \\(x\\) and \\(y\\) be the numerator and the denominator of the original fraction respectively.\n\n(a) Show that \\(\\left\\{ \\begin{array}{l}y=x+3\\\\ 3x-2y=5\\end{array} \\right.\\).\n\n(b) Find the original fraction."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "一個分數的分子較分母小 3。若分子和分母同時減少 5，則所得的最簡分數會是 \\(\\frac{2}{3}\\)。\n\n設原來分數的分子和分母分別為 \\(x\\) 和 \\(y\\)。\n\n(a) 證明 \\(\\left\\{ \\begin{array}{l}y=x+3\\\\ 3x-2y=5\\end{array} \\right.\\)。\n\n(b) 求原來的分數。"
+  }
+ },
+ "MIF2e-2B-9.4-S2-Q19": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "The sum of the digits of a two-digit number is 12. If the two digits of the number are reversed, then the new number formed will be larger than the original number by 36.\n\nLet \\(x\\) be the tens digit and \\(y\\) be the units digit of the original number.\n\n(a) Show that \\(\\left\\{ \\begin{array}{l}x+y=12\\\\ 9y-9x=36\\end{array} \\right.\\).\n\n(b) Find the original number."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "一個兩位數的兩個數字之和為 12。若把該兩個數字的位置互調，則所得的新數較原來的數大 36。\n\n設原來的數的十位數為 \\(x\\) 及個位數為 \\(y\\)。\n\n(a) 證明 \\(\\left\\{ \\begin{array}{l}x+y=12\\\\ 9y-9x=36\\end{array} \\right.\\)。\n\n(b) 求原來的數。"
+  }
+ },
+ "MIF2e-2B-9.4-S2-Q2": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "The sum of two numbers is 23. If 1 is added to the larger number, then the result is equal to two times the smaller one. Find these two numbers."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "某兩個數之和為 23。若把較大的數加上 1，則所得的結果等於較小的數的兩倍。求該兩個數。"
+  }
+ },
+ "MIF2e-2B-9.4-S2-Q21": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "The perimeter of a rectangle is 66 cm. If the width of the rectangle is less than \\(\\frac{4}{5}\\) of the length by 3 cm, find the area of the rectangle."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "某長方形的周界是 66 cm。若該長方形的闊度較長度的 \\(\\frac{4}{5}\\) 少 3 cm，求該長方形的面積。"
+  }
+ },
+ "MIF2e-2B-9.4-S2-Q3": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Carmen and Linda share 70 candies. If Carmen gets 4 more candies than Linda gets, then how many candies does Linda get?"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "\\underline{子琪}和\\underline{悅怡}攤分 70 顆糖果。若\\underline{子琪}較\\underline{悅怡}多分得 4 顆糖果，則\\underline{悅怡}分得多少顆糖果？"
+  }
+ },
+ "MIF2e-2B-9.4-S2-Q4": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Amy has a \\$50 note and a \\$20 note. She exchanges all the money for some \\$2 coins and \\$5 coins. If the number of \\$2 coins she gets is 7 more than that of \\$5 coins, then how many \\$5 coins does she get?"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "\\underline{詠嵐}有一張 \\$50 紙幣和一張 \\$20 紙幣。她把所有錢兌換成一些 \\$2 硬幣和 \\$5 硬幣。若她兌換得的 \\$2 硬幣數目較 \\$5 硬幣數目多 7，則她兌換得多少枚 \\$5 硬幣？"
+  }
+ },
+ "MIF2e-2B-9.4-S2-Q5": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "In a pond, there are some ducks and some tortoises. They have 40 heads and 124 feet in total. How many ducks and tortoises are there in the pond?"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "某池塘中有一些鴨和烏龜。牠們共有 40 個頭和 124 隻腳。該池塘中有多少隻鴨和烏龜？"
+  }
+ },
+ "MIF2e-2B-9.4-S2-Q6": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "In a stationery store, the total price of 3 pencils and 5 rulers is \\$49, while the total price of 6 pencils and 3 rulers is \\$42. Find the prices of a pencil and a ruler."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "某文具店中，3 支鉛筆和 5 把直尺的總售價為 \\$49，而 6 支鉛筆和 3 把直尺的總售價為 \\$42。分別求一支鉛筆和一把直尺的售價。"
+  }
+ },
+ "MIF2e-2B-9.4-S2-Q7": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "In a flower shop, the price of a carnation is \\$4 less than twice that of a rose. Marco buys a dozen roses and 5 carnations for \\$200 in the shop. Find the prices of a rose and a carnation."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "某花店中，一朵康乃馨的售價較一朵玫瑰的售價的兩倍少 \\$4。\\underline{柏霖}在該店用了 \\$200 購買一打玫瑰和 5 朵康乃馨。分別求一朵玫瑰和一朵康乃馨的售價。"
+  }
+ },
+ "MIF2e-2B-9.4-S2-Q8": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "In a supermarket, the total price of 4 apples is equal to the total price of 3 oranges. Ivy buys 6 apples and 8 oranges for \\$75 in the supermarket. By how much is the price of an orange more than that of an apple?"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "某超級市場中，4 個蘋果的總售價相等於 3 個橙的總售價。\\underline{倩婷}在該超級市場用了 \\$75 購買 6 個蘋果和 8 個橙。一個橙比一個蘋果貴多少？"
+  }
+ },
+ "MIF2e-2B-9.4-S2-Q9": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "There are 45 multiple choice questions in a Mathematics test. 2 marks are awarded for each correct answer and 1 mark is deducted for each wrong answer. Ryan answers all the questions in the test and he obtains 45 marks. How many questions does he answer correctly?"
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "某數學測驗有 45 條多項選擇題。答對一條得 2 分而答錯一條扣 1 分。\\underline{耀揚}回答了該測驗的所有題目並取得 45 分。他答對了多少條題目？"
+  }
+ },
+ "MIF2e-2B-9.4-TM-Q22": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "In a shop, the price of a pencil is \\$2.5 and the price of a rubber is \\$3.5. Ricky buys some pencils and some rubbers for \\$19.5 in the shop. Is it possible that the total number of pencils and rubbers bought is 8? Explain your answer."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "某商店中，一支鉛筆的售價為 \\$2.5，而一塊橡皮擦的售價為 \\$3.5。\\underline{銘行}在該店用了 \\$19.5 購買一些鉛筆和橡皮擦。所購買的鉛筆和橡皮擦的總數可能是 8 嗎？試解釋你的答案。"
+  }
+ },
+ "MIF2e-2B-9.4-TM-Q24": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "In a farm, the ratio of the number of chickens to the number of cows is 5 : 2. If 60 chickens are added to the farm, then the number of chickens will be three times the number of cows. Find the original number of chickens in the farm."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "某農場中，雞與牛的數目之比為 5 : 2。若額外把 60 隻雞放進該農場中，則雞的數目將會是牛的三倍。求該農場中原有的雞的數目。"
+  }
+ },
+ "MIF2e-2B-9.4-TM-Q25": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Rice \\(A\\) and rice \\(B\\) cost \\$12/kg and \\$10.8/kg respectively. They are mixed such that the total weight of the mixture is 30 kg and the price of the mixture is \\$11/kg. Find the weights of rice \\(A\\) and rice \\(B\\) in the mixture."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "白米 \\(A\\) 和白米 \\(B\\) 的成本分別為 \\$12/kg 和 \\$10.8/kg。混合該兩種白米，使混合所得的米的總重量為 30 kg 及售價為 \\$11/kg。分別求混合所得的米中白米 \\(A\\) 和白米 \\(B\\) 的重量。"
+  }
+ },
+ "MIF2e-2B-9.4-TM-Q26": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "There are a total of 1725 Chinese books and English books in a library. The number of Chinese books is 30\\% more than the number of English books. Find the number of Chinese books in the library."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "某圖書館共有 1725 本中文書和英文書。中文書的數目較英文書多 30\\%。求該圖書館內中文書的數目。"
+  }
+ },
+ "MIF2e-2B-9.4-TM-Q27": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Mika buys 4 cheese tarts and 6 cakes for \\$180. If the price of a cheese tart is increased by 10\\% and the price of a cake is increased by 5\\%, then Mika has to pay \\$12 more for buying the same number of cheese tarts and cakes. Find the original prices of a cheese tart and a cake."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "\\underline{婉珊}用了 \\$180 購買 4 件芝士餡餅和 6 件蛋糕。若一件芝士餡餅的售價上升 10\\%，而一件蛋糕的售價上升 5\\%，則\\underline{婉珊}需多付 \\$12 購買相同數目的芝士餡餅和蛋糕。分別求一件芝士餡餅和一件蛋糕的原來售價。"
+  }
+ },
+ "MIF2e-2B-9.4-TM-Q28": {
+  "en": {
+   "category": "text",
+   "options": null,
+   "question": "Nancy bought 8 necklaces and 5 bracelets for \\$2750. She sold all the necklaces at a profit of 20\\% and sold all the bracelets at a loss of 10\\%. If the total profit Nancy made is \\$325, find the cost price of a necklace."
+  },
+  "zh-HK": {
+   "category": "text",
+   "options": null,
+   "question": "\\underline{可萱}用了 \\$2750 購買 8 條頸鍊和 5 隻手鐲。她以 20\\% 的盈利百分率售出所有頸鍊及以 10\\% 的虧蝕百分率售出所有手鐲。若\\underline{可萱}賺得的總盈利為 \\$325，求一條頸鍊的成本。"
+  }
+ }
+}

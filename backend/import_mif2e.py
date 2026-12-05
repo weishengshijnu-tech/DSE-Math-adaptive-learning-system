@@ -12,6 +12,10 @@ A solution that draws a graph is cropped instead from Word's PDF of the _sol.doc
     python import_mif2e.py --pdf-dir <_word_pdf> --src <folder of the .doc files> --work-dir <cache>
     (add --apply to write the configured database)
 
+--retypeset data/mif2e_retypeset.json swaps the cropped question for its LaTeX transcription where one
+was made (tools/mif2e_retypeset.py); a "grid" question keeps its coordinate grid as a picture below the
+text. The crop stays in the row's files, so importing again without the flag restores it.
+
 Extraction needs olefile (MathType) and the database write needs the app's packages; when they live in
 different environments, extract first, then run again with --from-records --apply in the app's one.
 """
@@ -30,6 +34,7 @@ from consolidation_catalog import MODULE
 from import_consolidation import MAC_SOFFICE, apply_bank, save_image
 from tools.consolidation_extract import render_clips
 from tools.mif2e_pdf import locate_best
+from tools.mif2e_retypeset import grid_crop
 from tools.mif2e_solutions import rule_masks, solution_clips
 
 # File prefix → (knowledge code, book, chapter, sections)
@@ -122,6 +127,8 @@ def extract(stem, code, book, section, pdf_dir, docx_dir, assets):
                 continue
             name, question = save_image(assets, f"{key}/{language}/question", image)
             files = [name]
+            grid, _ = grid_crop(doc, item)
+            grid_file, grid_markup = save_image(assets, f"{key}/{language}/grid", grid) if grid else (None, None)
             if drawn:
                 solution_name, solution = save_image(assets, f"{key}/{language}/solution", drawn)
                 files.append(solution_name)
@@ -135,6 +142,8 @@ def extract(stem, code, book, section, pdf_dir, docx_dir, assets):
                 "chapter": code,
                 "files": files,
                 "solution_file": solution_name,
+                "grid_file": grid_file,
+                "grid_markup": grid_markup,
                 "data": {
                     "question": question,
                     "options": dict.fromkeys("ABCD", "") if item.level == "mcq" else {},
@@ -153,6 +162,26 @@ def extract(stem, code, book, section, pdf_dir, docx_dir, assets):
     return records, reports
 
 
+def use_retypeset(records, retypeset):
+    """Question text from the transcriptions; returns how many rows changed."""
+    used = 0
+    for record in records:
+        entry = retypeset.get(record["key"], {}).get(record["language"])
+        if not entry:
+            continue
+        question = entry["question"]
+        if entry["category"] == "grid":
+            if not record.get("grid_markup"):
+                raise SystemExit(f"{record['key']} {record['language']}: no grid crop; extract again")
+            question += "\n\n" + record["grid_markup"]
+            record["files"] = record["files"][:1] + [record["grid_file"]] + record["files"][1:]
+        record["data"]["question"] = question
+        if record["data"]["question_kind"] == "mcq":
+            record["data"]["options"] = {letter: entry["options"][letter] for letter in "ABCD"}
+        used += 1
+    return used
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--pdf-dir", type=Path,
@@ -162,6 +191,7 @@ def main():
     parser.add_argument("--soffice", default=MAC_SOFFICE if MAC_SOFFICE.is_file() else "soffice")
     parser.add_argument("--apply", action="store_true", help="Write the configured question bank")
     parser.add_argument("--from-records", action="store_true", help="Use the records of the last extraction")
+    parser.add_argument("--retypeset", type=Path, help="Transcribed questions (data/mif2e_retypeset.json)")
     args = parser.parse_args()
     work_dir = args.work_dir.resolve()
     assets = work_dir / "media"
@@ -183,6 +213,9 @@ def main():
         saved.write_text(json.dumps(records, ensure_ascii=False), encoding="utf-8")
     if not records:
         parser.error("no questions extracted")
+    if args.retypeset:
+        used = use_retypeset(records, json.loads(args.retypeset.read_text(encoding="utf-8")))
+        print(f"Retypeset {used} questions from {args.retypeset}")
     if args.apply:
         created, updated = apply_bank(records, assets)
         print(f"Created {created}; updated {updated} ({MODULE})")

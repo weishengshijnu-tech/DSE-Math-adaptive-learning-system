@@ -323,6 +323,10 @@ def locate(doc):
             for piece in pieces:
                 starts_here = any(y0 - 1 <= g.y0 < nxt_y - 2 for g in piece)
                 starts_there = any(g.y0 > nxt_y + 10 and g.height > 2 for g in piece)
+                top, low = min(g.y0 for g in piece), max(g.y1 for g in piece)
+                if starts_here and top > nxt_y - 6 and (top + low) / 2 > nxt_y:
+                    # A label box a hair above the next number, mostly below it, is the next question's.
+                    starts_here = False
                 if starts_here and starts_there:
                     mine += [g for g in piece if (g.y0 + g.y1) / 2 < nxt_y - 2]
                     theirs_art += [g for g in piece if (g.y0 + g.y1) / 2 >= nxt_y - 2]
@@ -435,7 +439,8 @@ def locate_best(tall, normal):
         if runs_off_page(normal, b):
             return False
         x, y = drawn(tall, a), drawn(normal, b)
-        return y - x > 20 and x < y / 2
+        # A small figure can vanish whole (2B09_04c 9.4 Q13's trapezoid: 0 drawings against 8).
+        return (y - x > 20 and x < y / 2) or (x == 0 and y >= 3)
 
     return [(normal, b) if (runs_off_page(tall, a) and not runs_off_page(normal, b)) or lost(a, b) else (tall, a)
             for a, b in zip(first, second)]
