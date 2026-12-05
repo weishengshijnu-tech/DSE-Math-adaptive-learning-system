@@ -322,6 +322,8 @@ button.user-chip:hover { background: #cfe0ff; }
 .topic-note { font-size: .75rem; color: #b45309; margin: 2px 0 4px; }
 .open-ref { margin: 12px 0; padding: 12px; border: 1px dashed #9ca3af; border-radius: 8px; background: rgba(13,148,136,.06); }
 .open-ref h4 { margin: 0 0 6px; }
+.open-ref .open-final { font-weight: 600; }
+.open-ref .open-sol-title { margin-top: 14px; padding-top: 10px; border-top: 1px solid #d1d5db; }
 .open-hint { color: #6b7280; font-size: .9rem; margin: 8px 0; }
 .open-grade { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
 .open-grade .btn { flex: 1; min-width: 140px; }

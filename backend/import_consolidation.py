@@ -209,9 +209,15 @@ def apply_bank(records, asset_dir):
     with app.app_context():
         owner = _pending_review_owner_id() or 1
         existing = {(q.pair_key, q.language): q for q in UserQuestion.query.filter_by(source_label=MODULE)}
+        # Final answers of open questions (tools/final_answers.py), shown before the worked solution.
+        answers_file = Path(__file__).resolve().parent / "data" / "final_answers_360.json"
+        answers = json.loads(answers_file.read_text(encoding="utf-8")) if answers_file.exists() else {}
         for record in records:
             data = record["data"]
             key, lang = record["key"], record["language"]
+            answer = answers.get(key, {}).get(lang)
+            if answer and data.get("question_kind") == "open":
+                data = {**data, "reference_answer": answer}
             fields = {
                 "raw_ai_json": json.dumps(data, ensure_ascii=False),
                 "image_filenames": json.dumps(record["files"]),

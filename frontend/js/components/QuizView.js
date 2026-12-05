@@ -82,9 +82,14 @@ const QuizView = {
                     <div v-if="!feedback && !showRef[currentIndex]" class="open-hint">{{ t('openHint') }}</div>
                     <button v-if="!feedback && !showRef[currentIndex]" class="btn btn-outline btn-lg" @click="revealRef">{{ t('openShowAnswer') }}</button>
                     <div v-if="showRef[currentIndex] || feedback" class="open-ref">
-                        <h4>{{ t('openRefAnswer') }}</h4>
-                        <div class="solution-text" ref="refText" v-html="sanitize(currentQuestion.reference_answer, currentQuestion.format)"></div>
-                        <div v-if="currentQuestion.solution" class="solution-text" ref="openSolText" v-html="formatSolution(currentQuestion.solution, currentQuestion.format)"></div>
+                        <template v-if="currentQuestion.reference_answer">
+                            <h4>{{ t('openRefAnswer') }}</h4>
+                            <div class="solution-text open-final" ref="refText" v-html="sanitize(currentQuestion.reference_answer, currentQuestion.format)"></div>
+                        </template>
+                        <template v-if="currentQuestion.solution">
+                            <h4 class="open-sol-title">{{ t('openSolution') }}</h4>
+                            <div class="solution-text" ref="openSolText" v-html="formatSolution(currentQuestion.solution, currentQuestion.format)"></div>
+                        </template>
                     </div>
                     <div v-if="showRef[currentIndex] && !feedback" class="open-grade">
                         <div class="open-hint" style="width:100%">{{ t('openSelfGradePrompt') }}</div>
