@@ -314,6 +314,11 @@ button.user-chip:hover { background: #cfe0ff; }
 .stage-title { margin: 0; font-size: 1.35rem; }
 .stage-sub { color: #6b7280; font-size: .9rem; }
 .stage-junior .stage-header { border-bottom-color: #0d9488; }
+.stage-consolidation .module-section { margin-bottom: 12px; }
+.stage-consolidation summary.module-header { cursor: pointer; margin-bottom: 0; padding: 10px 0; }
+.stage-consolidation details[open] > summary { margin-bottom: 12px; }
+.stage-consolidation summary .module-title::after { content: ' ▸'; }
+.stage-consolidation details[open] > summary .module-title::after { content: ' ▾'; }
 .topic-note { font-size: .75rem; color: #b45309; margin: 2px 0 4px; }
 .open-ref { margin: 12px 0; padding: 12px; border: 1px dashed #9ca3af; border-radius: 8px; background: rgba(13,148,136,.06); }
 .open-ref h4 { margin: 0 0 6px; }

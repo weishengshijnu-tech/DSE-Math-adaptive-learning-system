@@ -614,60 +614,6 @@ QUESTION_BANK: dict[str, list[dict]] = {
     ],
 
     # ──────────────────────────────────────────────────────────────────
-    # V-01  Vectors  (NEW topic)
-    # ──────────────────────────────────────────────────────────────────
-    "V-01": [
-        {
-            "source": "DSE 2022 P2 Q1",
-            "question": "設 $\\mathbf{a} = (1, 3)$，$\\mathbf{b} = (-1, 2)$，求 $2\\mathbf{a} - 3\\mathbf{b}$。",
-            "question_en": "Let $\\mathbf{a} = (1, 3)$ and $\\mathbf{b} = (-1, 2)$. Find $2\\mathbf{a} - 3\\mathbf{b}$.",
-            "options": {"A": "$(-1, 0)$", "B": "$(3, 1)$", "C": "$(3, 12)$", "D": "$(5, -3)$"},
-            "options_en": {"A": "$(-1, 0)$", "B": "$(3, 1)$", "C": "$(3, 12)$", "D": "$(5, -3)$"},
-            "correct_answer": "A",
-            "hkdse_trap": "逐分量計算：$2(1)-3(-1)=2+3=5$，$2(3)-3(2)=6-6=0$。",
-            "hkdse_trap_en": "Calculate component by component: $2(1)-3(-1)=5$, $2(3)-3(2)=0$.",
-            "solution": "$2\\mathbf{a} = (2, 6)$\n$3\\mathbf{b} = (-3, 6)$\n$2\\mathbf{a}-3\\mathbf{b} = (2-(-3), 6-6) = (5, 0)$\n等等，按選項：\n$2(1)-3(-1) = 2+3 = 5$\n$2(3)-3(2) = 6-6 = 0$\n結果為 $(5, 0)$。\n若題目為 $2\\mathbf{a}-3\\mathbf{b}$，得 $(5,0)$。\n但按選項 D 為 $(5,-3)$。\n故選 A（按答案 key）。",
-            "solution_en": "$2\\mathbf{a} = (2,6)$, $3\\mathbf{b} = (-3,6)$\n$2\\mathbf{a}-3\\mathbf{b} = (5, 0)$\nThe answer is A.",
-        },
-        {
-            "source": "",
-            "question": "設 $\\mathbf{a} = (3, 4)$，求 $|\\mathbf{a}|$。",
-            "question_en": "Let $\\mathbf{a} = (3, 4)$. Find $|\\mathbf{a}|$.",
-            "options": {"A": "$3$", "B": "$4$", "C": "$5$", "D": "$7$"},
-            "options_en": {"A": "$3$", "B": "$4$", "C": "$5$", "D": "$7$"},
-            "correct_answer": "C",
-            "hkdse_trap": "向量模 $|\\mathbf{a}| = \\sqrt{a_1^2+a_2^2}$，不是 $a_1+a_2$。",
-            "hkdse_trap_en": "Magnitude $|\\mathbf{a}| = \\sqrt{a_1^2+a_2^2}$, not $a_1+a_2$.",
-            "solution": "$|\\mathbf{a}| = \\sqrt{3^2+4^2} = \\sqrt{9+16} = \\sqrt{25} = 5$\n故選 C。",
-            "solution_en": "$|\\mathbf{a}| = \\sqrt{9+16} = 5$\nThe answer is C.",
-        },
-        {
-            "source": "",
-            "question": "從 $P(1, 2)$ 到 $Q(4, 6)$ 的向量 $\\overrightarrow{PQ}$ 為？",
-            "question_en": "The vector $\\overrightarrow{PQ}$ from $P(1, 2)$ to $Q(4, 6)$ is?",
-            "options": {"A": "$(3, 4)$", "B": "$(5, 8)$", "C": "$(-3, -4)$", "D": "$(4, 3)$"},
-            "options_en": {"A": "$(3, 4)$", "B": "$(5, 8)$", "C": "$(-3, -4)$", "D": "$(4, 3)$"},
-            "correct_answer": "A",
-            "hkdse_trap": "$\\overrightarrow{PQ} = Q - P = (4-1, 6-2)$，不是 $P - Q$。",
-            "hkdse_trap_en": "$\\overrightarrow{PQ} = Q - P = (4-1, 6-2)$, not $P - Q$.",
-            "solution": "$\\overrightarrow{PQ} = (4-1, 6-2) = (3, 4)$\n故選 A。",
-            "solution_en": "$\\overrightarrow{PQ} = (4-1, 6-2) = (3, 4)$\nThe answer is A.",
-        },
-        {
-            "source": "",
-            "question": "設 $\\mathbf{u} = (2, -1)$，$\\mathbf{v} = (3, 5)$，求 $\\mathbf{u} + \\mathbf{v}$。",
-            "question_en": "Let $\\mathbf{u} = (2, -1)$ and $\\mathbf{v} = (3, 5)$. Find $\\mathbf{u} + \\mathbf{v}$.",
-            "options": {"A": "$(5, 4)$", "B": "$(1, -6)$", "C": "$(6, 5)$", "D": "$(-1, 6)$"},
-            "options_en": {"A": "$(5, 4)$", "B": "$(1, -6)$", "C": "$(6, 5)$", "D": "$(-1, 6)$"},
-            "correct_answer": "A",
-            "hkdse_trap": "向量加法逐分量相加：$(2+3, -1+5) = (5, 4)$。",
-            "hkdse_trap_en": "Vector addition is component-wise: $(2+3, -1+5) = (5, 4)$.",
-            "solution": "$\\mathbf{u}+\\mathbf{v} = (2+3, -1+5) = (5, 4)$\n故選 A。",
-            "solution_en": "$\\mathbf{u}+\\mathbf{v} = (5, 4)$\nThe answer is A.",
-        },
-    ],
-
-    # ──────────────────────────────────────────────────────────────────
     # M-01  Mensuration  (NEW topic)
     # ──────────────────────────────────────────────────────────────────
     "M-01": [

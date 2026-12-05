@@ -44,11 +44,8 @@ const QuestionBank = {
                         @keyup.enter="loadQuestions" />
                     <select class="form-input" v-model="filters.knowledge_code" @change="loadQuestions">
                         <option value="">{{ t('filterKnowledgeCode') }}</option>
-                        <optgroup label="初中 S1–S3">
-                            <option v-for="t in topics.filter(x => (x.stage === 'junior') === true)" :key="t.code" :value="t.code">{{ t.code }} - {{ t.name }}</option>
-                        </optgroup>
-                        <optgroup label="高中 S4–S6">
-                            <option v-for="t in topics.filter(x => (x.stage === 'junior') === false)" :key="t.code" :value="t.code">{{ t.code }} - {{ t.name }}</option>
+                        <optgroup v-for="group in groupedTopics" :key="group.stage" :label="t(group.title)">
+                            <option v-for="tp in group.topics" :key="tp.code" :value="tp.code">{{ tp.code }} - {{ lang === 'en' ? tp.name_en : tp.name }}</option>
                         </optgroup>
                     </select>
                     <input class="form-input" v-model="filters.exam_year" :placeholder="t('filterExamYear')"
@@ -111,7 +108,7 @@ const QuestionBank = {
                         <tbody>
                             <tr v-for="q in questions" :key="q.id" :class="{ 'qb-row-selected': selectedIds.has(q.id) }">
                                 <td><input type="checkbox" :checked="selectedIds.has(q.id)" @change="toggleSelect(q.id)" /></td>
-                                <td class="qb-preview" @click="editQuestion(q)">{{ truncate(q.question, 60) }}<span v-if="langBadge(q)" class="qb-lang-badge">{{ langBadge(q) }}</span></td>
+                                <td class="qb-preview" @click="editQuestion(q)">{{ truncate(q.source || q.question, 60) }}<span v-if="langBadge(q)" class="qb-lang-badge">{{ langBadge(q) }}</span></td>
                                 <td><span class="qb-code">{{ q.knowledge_code }}</span></td>
                                 <td>{{ q.exam_year || '-' }}</td>
                                 <td><span :class="['qb-type-tag', typeClass(q.question_type)]">{{ q.question_type || 'AI題' }}</span></td>
@@ -394,11 +391,8 @@ const QuestionBank = {
                             <div class="form-group" style="flex:1;">
                                 <label>{{ t('knowledgeCode') }}</label>
                                 <select class="form-input" v-model="editForm.knowledge_code">
-                                    <optgroup label="初中 S1–S3">
-                                        <option v-for="t in topics.filter(x => (x.stage === 'junior') === true)" :key="t.code" :value="t.code">{{ t.code }} - {{ t.name }}</option>
-                                    </optgroup>
-                                    <optgroup label="高中 S4–S6">
-                                        <option v-for="t in topics.filter(x => (x.stage === 'junior') === false)" :key="t.code" :value="t.code">{{ t.code }} - {{ t.name }}</option>
+                                    <optgroup v-for="group in groupedTopics" :key="group.stage" :label="t(group.title)">
+                                        <option v-for="tp in group.topics" :key="tp.code" :value="tp.code">{{ tp.code }} - {{ lang === 'en' ? tp.name_en : tp.name }}</option>
                                     </optgroup>
                                 </select>
                             </div>
@@ -535,6 +529,9 @@ const QuestionBank = {
         };
     },
     computed: {
+        groupedTopics() {
+            return topicGroups(this.topics);
+        },
         totalPages() {
             return Math.max(1, Math.ceil(this.total / this.perPage));
         },

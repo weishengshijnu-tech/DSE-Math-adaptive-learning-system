@@ -40,9 +40,10 @@ const LatexDraft = {
 
         // 3. Images
         s = s.replace(/\\includegraphics(?:\[([^\]]*)\])?\{([^{}]+)\}/g, (_, opts, name) => {
-            const widthPct = Math.round(this._imgWidth(opts || '') * 100);
+            const pixels = (opts || '').match(/^width\s*=\s*(\d+)px$/);
+            const width = pixels ? `min(100%, ${Number(pixels[1])}px)` : `${Math.round(this._imgWidth(opts || '') * 100)}%`;
             const src = '/api/images/' + encodeURIComponent(name.trim());
-            return stash(`<img class="draft-img" style="width:${widthPct}%" src="${src}">`);
+            return stash(`<img class="draft-img" style="width:${width}" src="${src}">`);
         });
 
         s = this._esc(s);

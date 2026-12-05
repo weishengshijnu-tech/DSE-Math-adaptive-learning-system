@@ -41,6 +41,7 @@ PARSE_CACHE_VERSION = 3  # bump for four-level difficulty
 from llm_service import LLMService
 from question_bank import get_questions as get_bank_questions
 from knowledge_graph import KNOWLEDGE_GRAPH, get_topic_by_code
+from consolidation_catalog import CHAPTERS as CONSOLIDATION_CHAPTERS, MODULE as CONSOLIDATION_MODULE
 
 # DSE官方四档难度 → IRT b 锚 (2:3:3:2)
 DIFFICULTY_TO_B = {
@@ -1067,7 +1068,8 @@ def _effective_b(uq):
 def _bank_question_dict(uq):
     """Session payload for an approved UserQuestion, with its effective (calibrated or anchor) b."""
     q = json.loads(uq.raw_ai_json)
-    q['source'] = f"{uq.exam_year or ''} {q.get('question_number', '')}".strip()
+    if uq.source_label != CONSOLIDATION_MODULE:
+        q['source'] = f"{uq.exam_year or ''} {q.get('question_number', '')}".strip()
     q['question_type'] = uq.question_type
     q['times_wrong'] = uq.times_wrong
     q['user_question_id'] = str(uq.id)
@@ -1489,13 +1491,19 @@ def create_session():
     student_id = g.user.id
     knowledge_code = data["knowledge_code"]
     topic = get_topic_by_code(knowledge_code)
-    if topic is None:
+    if topic is None or topic.get("hidden"):
         return jsonify({"error": "知識點不存在"}), 400
     try:
         count = max(1, min(100, int(data.get("count", 5))))
     except (TypeError, ValueError):
         count = 5
     lang = _session_lang(data.get("lang", "zh-HK"))
+    textbook = topic.get("stage") == "consolidation"
+    approved_count = _lang_bank_query(knowledge_code, lang).count()
+    if textbook:
+        count = min(count, approved_count)
+        if not count:
+            return jsonify({"error": "此語言暫無題目", "code": "no_questions"}), 400
 
     # Get student state (create if not exists). Practice is open on every topic;
     # "unlocked" only means all prerequisites have been passed.
@@ -1548,7 +1556,6 @@ def create_session():
     # ── Question selection: reviewed bank (adaptive, one at a time) → static bank → AI (unreviewed) ──
     # Step 1: teacher-approved questions (真題/模擬題/reviewed AI) take the first slots; each one is
     # picked after the previous answer, nearest to b* of the updated θ (_serve_next_bank_question)
-    approved_count = _lang_bank_query(knowledge_code, lang).count()
     bank_slots = min(count, approved_count)
     questions = []       # fillers after the bank slots, stored up front
 
@@ -2053,6 +2060,7 @@ def _mock_candidates(lang):
         uq for uq in UserQuestion.query.filter(
             UserQuestion.is_approved.is_(True),
             UserQuestion.knowledge_code.isnot(None),
+            UserQuestion.knowledge_code.not_in([chapter["code"] for chapter in CONSOLIDATION_CHAPTERS]),
             or_(UserQuestion.language.is_(None), UserQuestion.language == _session_lang(lang)),
         ).all()
         if not _is_open_question(json.loads(uq.raw_ai_json))
@@ -4118,6 +4126,7 @@ def list_user_questions():
             "exam_year": q.exam_year or "",
             "question_number": q.question_number or "",
             "source_label": q.source_label or "",
+            "source": qdata.get("source", "") if q.source_label == CONSOLIDATION_MODULE else "",
             "question_type": q.question_type or "AI題",
             "difficulty_level": diff_lvl,
             "difficulty_b": diff_b,

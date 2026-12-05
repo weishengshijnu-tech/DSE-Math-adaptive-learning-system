@@ -44,6 +44,7 @@ backend/db_rescue/
 
 # ── 初中题册转出的 PDF 与页面截图（由 import_junior_docs.py 重新生成，体积大）──
 backend/data/junior/pdf/
+backend/data/consolidation_review/
 
 # ── 本地工具配置 ──
 .claude/launch.json

@@ -167,8 +167,14 @@ def test_01_knowledge_graph_returns_correct_structure():
     assert resp.status_code == 200
     data = resp.get_json()
 
-    # 应有 39 个知识点（23 高中 + 16 初中 J-01…J-16）
-    assert len(data) == 39, f"期望 39 个知识点，实际 {len(data)}"
+    # 22 高中知识点（V-01 已隐藏）、16 个初中专项和 35 个教材章节。
+    assert len(data) == 73
+    assert "V-01" not in {topic["code"] for topic in data}
+    consolidation = [topic for topic in data if topic["stage"] == "consolidation"]
+    assert len(consolidation) == 35
+    assert list(dict.fromkeys(topic["volume"] for topic in consolidation)) == [
+        "1A", "1B", "2A", "2B", "3A", "3B",
+    ]
 
     # 每个知识点应有必需字段
     required_fields = {"code", "name", "name_en", "module", "parent_codes",
@@ -458,9 +464,9 @@ def test_09_llm_settings_crud():
 
 def test_10_knowledge_graph_dag_integrity():
     """验证知识图谱 DAG 完整性：拓扑排序、依赖检查。"""
-    # 拓扑排序应返回 39 个节点
+    # 拓扑排序应涵盖所有已登记的节点
     order = get_unlock_order()
-    assert len(order) == 39, f"拓扑排序应含 39 个节点，实际 {len(order)}"
+    assert set(order) == {topic["code"] for topic in KNOWLEDGE_GRAPH}
     # 新节点的前置：线性规划依赖一次不等式与直线，圆的基本性质依赖三角形
     assert order.index("A-06") < order.index("A-07") and order.index("G-01") < order.index("A-07")
     assert order.index("G-05") < order.index("G-06") and order.index("A-02") < order.index("A-09")
@@ -637,17 +643,17 @@ def test_15_ai_questions_are_unscored_and_queued():
     original = app_module.LLMService.generate_questions
     app_module.LLMService.generate_questions = fake_generate
     try:
-        sid, _ = _start(client, "V-01", 6)   # 预置题库 4 题 + AI 2 题（建会话时生成）
+        sid, _ = _start(client, "M-01", 6)   # 预置题库 4 题 + AI 2 题（建会话时生成）
     finally:
         app_module.LLMService.generate_questions = original
 
     qs = []
     while (q := _current(client, sid)) is not None:
-        theta0 = _theta("V-01")
+        theta0 = _theta("M-01")
         if q["question"].startswith("AI "):
             r = _answer(client, q["id"], "B")
             assert r["is_correct"] is True and r["scored"] is False
-            assert _theta("V-01") == theta0
+            assert _theta("M-01") == theta0
         else:
             _answer(client, q["id"], _correct_answer(q["id"]))
         qs.append(q)
@@ -658,14 +664,14 @@ def test_15_ai_questions_are_unscored_and_queued():
     assert all(q["scored"] is True for q in qs if q not in ai)
 
     with app.app_context():
-        pending = UserQuestion.query.filter_by(knowledge_code="V-01", is_approved=False).all()
+        pending = UserQuestion.query.filter_by(knowledge_code="M-01", is_approved=False).all()
         assert len(pending) == 2
         assert all(p.student_id == 2 for p in pending), "待审题应归属教师，才会出现在题库管理"
         assert all("unreviewed" not in p.raw_ai_json for p in pending)
 
     teacher_list = client.get("/api/user-questions?is_approved=false", headers=_auth_headers("teacher")).get_json()
     assert teacher_list["total"] == 2
-    assert {i["knowledge_code"] for i in teacher_list["items"]} == {"V-01"}
+    assert {i["knowledge_code"] for i in teacher_list["items"]} == {"M-01"}
     print("[PASS] 测试15 通过: AI 题不计分且进入待审队列")
 
 

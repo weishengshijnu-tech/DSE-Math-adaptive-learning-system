@@ -84,11 +84,11 @@ const KnowledgeMap = {
             <div v-for="stg in stages" :key="stg.key" class="stage-section" :class="'stage-' + stg.key">
             <div class="stage-header">
                 <h2 class="stage-title">{{ stageTitle(stg.key) }}</h2>
-                <span class="stage-sub">{{ stageSub(stg.key) }}</span>
+                <span v-if="stg.key !== 'consolidation'" class="stage-sub">{{ stageSub(stg.key) }}</span>
             </div>
-            <div v-for="mod in stg.modules" :key="mod.name" class="module-section">
-                <div class="module-header">
-                    <h3 class="module-title">{{ mod.name }}</h3>
+            <component v-for="mod in stg.modules" :key="mod.name" :is="stg.key === 'consolidation' ? 'details' : 'div'" class="module-section">
+                <component :is="stg.key === 'consolidation' ? 'summary' : 'div'" class="module-header">
+                    <h3 class="module-title">{{ stg.key === 'consolidation' ? t('consolidationVolume', { volume: mod.name }) : mod.name }}</h3>
                     <div class="module-progress">
                         <span class="module-bank-label">{{ t('bankProgress', bankCounts(mod.topics)) }}</span>
                         <span class="module-mastery-label">{{ t('mastery') }} {{ moduleMastery(mod.topics) }}%</span>
@@ -97,7 +97,7 @@ const KnowledgeMap = {
                                 :style="{ width: moduleMastery(mod.topics) + '%' }"></div>
                         </div>
                     </div>
-                </div>
+                </component>
                 <div class="topic-grid">
                     <div
                         v-for="topic in mod.topics"
@@ -105,13 +105,13 @@ const KnowledgeMap = {
                         class="topic-card"
                     >
                         <div class="card-top">
-                            <span class="topic-code">{{ topic.code }}</span>
+                            <span class="topic-code">{{ topic.chapter ? t('consolidationChapter', { n: topic.chapter }) : topic.code }}</span>
                             <span v-if="topic.is_passed" class="topic-badge badge-passed">{{ t('badgePassed') }}</span>
                             <span v-else-if="topic.is_unlocked" class="topic-badge badge-open">{{ t('badgeOpen') }}</span>
                             <span v-else class="topic-badge badge-prereq">{{ t('badgePrereq', { codes: (topic.missing_prereqs || []).join(', ') }) }}</span>
                         </div>
                         <div class="topic-name">{{ topicName(topic) }}</div>
-                        <div class="topic-name-en">{{ topic.name_en }}</div>
+                        <div v-if="lang !== 'en'" class="topic-name-en">{{ topic.name_en }}</div>
                         <div v-if="topic.note && lang !== 'en'" class="topic-note">{{ topic.note }}</div>
                         <div class="topic-meta">
                             <span>{{ topic.dse_weight }}</span>
@@ -139,31 +139,31 @@ const KnowledgeMap = {
                                 :style="{ width: passPct(topic) + '%' }"></div></div>
                             <div class="pass-progress-label">{{ passText(topic) }}</div>
                         </div>
-                        <button class="btn btn-primary btn-lg" style="width:100%" @click="$emit('start-quiz', topic.code, effectiveCount, pace)">
-                            {{ t(pace === 'easy' ? 'startWarmup' : 'startQuiz') }} ({{ effectiveCount }})
+                        <button class="btn btn-primary btn-lg" style="width:100%" :disabled="practiceCount(topic) === 0" @click="$emit('start-quiz', topic.code, practiceCount(topic), pace)">
+                            {{ practiceCount(topic) ? t(pace === 'easy' ? 'startWarmup' : 'startQuiz') + ' (' + practiceCount(topic) + ')' : t('consolidationEmpty') }}
                         </button>
                         <button v-if="topic.review_due" class="btn btn-outline topic-review-btn" @click="$emit('start-quiz', topic.code, topic.review_due, 'review')">
                             {{ t('reviewWrongBtn', { n: topic.review_due }) }}
                         </button>
                     </div>
                 </div>
-            </div>
+            </component>
             </div>
         </div>
     `,
     computed: {
-        // 先按學段（初中 / 高中）分，段內再按模塊分
+        // 教材練習按原書分冊，其餘題目保留學段和模塊。
         stages() {
-            const byStage = { junior: {}, senior: {} };
+            const byStage = { junior: {}, consolidation: {}, senior: {} };
             for (const t of this.topics) {
-                const st = t.stage === 'junior' ? 'junior' : 'senior';
-                if (!byStage[st][t.module]) byStage[st][t.module] = [];
-                byStage[st][t.module].push(t);
+                const groups = byStage[t.stage] || byStage.senior;
+                const group = t.volume || t.module;
+                (groups[group] ||= []).push(t);
             }
-            return ['junior', 'senior']
-                .map(key => ({
+            return Object.entries(byStage)
+                .map(([key, groups]) => ({
                     key,
-                    modules: Object.entries(byStage[key]).map(([name, topics]) => ({ name, topics })),
+                    modules: Object.entries(groups).map(([name, topics]) => ({ name, topics })),
                 }))
                 .filter(s => s.modules.length);
         },
@@ -213,13 +213,18 @@ const KnowledgeMap = {
             return t('passNeed', { p, n: topic.answers_to_pass });
         },
         stageTitle(key) {
-            return t(key === 'junior' ? 'stageJunior' : 'stageSenior');
+            return t(STAGE_TITLES[key]);
         },
         stageSub(key) {
             return t(key === 'junior' ? 'stageJuniorSub' : 'stageSeniorSub');
         },
         topicName(topic) {
             return this.lang === 'en' ? topic.name_en : topic.name;
+        },
+        practiceCount(topic) {
+            return topic.stage === 'consolidation'
+                ? Math.min(this.effectiveCount, topic.bank_total || 0)
+                : this.effectiveCount;
         },
         bankCounts(topics) {
             return {

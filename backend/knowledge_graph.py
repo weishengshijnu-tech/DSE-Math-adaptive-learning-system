@@ -4,6 +4,7 @@ DSE Math Knowledge Graph – Directed Acyclic Graph (DAG).
 Provides the full topic hierarchy used by the adaptive engine.
 """
 
+from consolidation_catalog import CHAPTERS
 
 KNOWLEDGE_GRAPH = [
     {
@@ -113,15 +114,6 @@ KNOWLEDGE_GRAPH = [
         "parent_codes": ["S-01"],
         "core_points": ["古典概率", "互斥事件", "獨立事件", "條件概率"],
         "dse_weight": "6%-8%",
-    },
-    {
-        "code": "V-01",
-        "name": "向量",
-        "name_en": "Vectors",
-        "module": "Shape & Space",
-        "parent_codes": [],
-        "core_points": ["向量加減法", "標量乘法", "向量的模", "單位向量"],
-        "dse_weight": "4%-6%",
     },
     {
         "code": "M-01",
@@ -253,8 +245,26 @@ for _code, _name, _en, _module, _note in _JUNIOR_TOPICS:
         "note": _note,
     })
 
+KNOWLEDGE_GRAPH.extend(CHAPTERS)
+
+# Retired topics: kept so old sessions and answers still resolve by code, but left out of
+# KNOWLEDGE_GRAPH (the student map, AI classification prompts, unlock order).
+# V-01: vectors belong to the M2 extension, not the DSE Compulsory Part, and the bank has none.
+HIDDEN_TOPICS = [
+    {
+        "code": "V-01",
+        "name": "向量",
+        "name_en": "Vectors",
+        "module": "Shape & Space",
+        "parent_codes": [],
+        "core_points": ["向量加減法", "標量乘法", "向量的模", "單位向量"],
+        "dse_weight": "",
+        "hidden": True,
+    },
+]
+
 # ── lookup index ────────────────────────────────────────────────────────
-_CODE_INDEX = {t["code"]: t for t in KNOWLEDGE_GRAPH}
+_CODE_INDEX = {t["code"]: t for t in KNOWLEDGE_GRAPH + HIDDEN_TOPICS}
 
 
 # ── public helpers ──────────────────────────────────────────────────────

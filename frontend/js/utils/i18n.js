@@ -29,6 +29,10 @@ const I18N = {
         mapSubtitle: '選擇任意知識點開始練習，系統將根據答題表現自適應調整難度。',
         stageJunior: '初中（中一至中三）',
         stageJuniorSub: 'HKDSE 類型題目專項訓練 · 課題 1–16',
+        stageConsolidation: '初中 360 強化練習',
+        consolidationVolume: '{volume} 冊',
+        consolidationChapter: '第 {n} 章',
+        consolidationEmpty: '此語言暫無題目',
         stageSenior: '高中（中四至中六）',
         stageSeniorSub: 'DSE 數學必修部分',
         openShowAnswer: '顯示參考答案',
@@ -437,6 +441,10 @@ const I18N = {
         mapSubtitle: 'Choose any topic to start practising. The system adapts difficulty based on your performance.',
         stageJunior: 'Junior Secondary (S1–S3)',
         stageJuniorSub: 'HKDSE-type topical practice · Topics 1–16',
+        stageConsolidation: 'Junior Secondary 360 Consolidation Exercises',
+        consolidationVolume: 'Book {volume}',
+        consolidationChapter: 'Chapter {n}',
+        consolidationEmpty: 'No questions in this language yet',
         stageSenior: 'Senior Secondary (S4–S6)',
         stageSeniorSub: 'DSE Mathematics Compulsory Part',
         openShowAnswer: 'Show reference answer',
@@ -813,6 +821,20 @@ const I18N = {
         titleDashboard: 'Dashboard',
     },
 };
+
+const STAGE_TITLES = {
+    junior: 'stageJunior',
+    consolidation: 'stageConsolidation',
+    senior: 'stageSenior',
+};
+
+function topicGroups(topics) {
+    return Object.entries(STAGE_TITLES).map(([stage, title]) => ({
+        stage,
+        title,
+        topics: topics.filter(topic => (topic.stage || 'senior') === stage),
+    })).filter(group => group.topics.length);
+}
 
 /** Simple template interpolation: t('key', { cur: 1, total: 5 }) */
 function t(key, params) {

@@ -288,11 +288,8 @@ const UploadPanel = {
                                                 <label class="qe-label">{{ t('knowledgeCode') }}</label>
                                                 <select class="qe-select" v-model="q.editForm.knowledge_code">
                                                     <option value="">{{ t('knowledgeCode') }}...</option>
-                                                    <optgroup label="初中 S1–S3">
-                                                        <option v-for="tp in topics.filter(x => (x.stage === 'junior') === true)" :key="tp.code" :value="tp.code">{{ tp.code }} - {{ tp.name }}</option>
-                                                    </optgroup>
-                                                    <optgroup label="高中 S4–S6">
-                                                        <option v-for="tp in topics.filter(x => (x.stage === 'junior') === false)" :key="tp.code" :value="tp.code">{{ tp.code }} - {{ tp.name }}</option>
+                                                    <optgroup v-for="group in groupedTopics" :key="group.stage" :label="t(group.title)">
+                                                        <option v-for="tp in group.topics" :key="tp.code" :value="tp.code">{{ tp.code }} - {{ lang === 'en' ? tp.name_en : tp.name }}</option>
                                                     </optgroup>
                                                 </select>
                                             </div>
@@ -456,11 +453,8 @@ const UploadPanel = {
                                 <label class="qe-label">{{ t('knowledgeCode') }}</label>
                                 <select class="qe-select" v-model="parsedQuestions[fullscreenEditIdx].editForm.knowledge_code">
                                     <option value="">{{ t('knowledgeCode') }}...</option>
-                                    <optgroup label="初中 S1–S3">
-                                        <option v-for="tp in topics.filter(x => (x.stage === 'junior') === true)" :key="tp.code" :value="tp.code">{{ tp.code }} - {{ tp.name }}</option>
-                                    </optgroup>
-                                    <optgroup label="高中 S4–S6">
-                                        <option v-for="tp in topics.filter(x => (x.stage === 'junior') === false)" :key="tp.code" :value="tp.code">{{ tp.code }} - {{ tp.name }}</option>
+                                    <optgroup v-for="group in groupedTopics" :key="group.stage" :label="t(group.title)">
+                                        <option v-for="tp in group.topics" :key="tp.code" :value="tp.code">{{ tp.code }} - {{ lang === 'en' ? tp.name_en : tp.name }}</option>
                                     </optgroup>
                                 </select>
                             </div>
@@ -544,6 +538,9 @@ const UploadPanel = {
         };
     },
     computed: {
+        groupedTopics() {
+            return topicGroups(this.topics);
+        },
         hasMdFiles() {
             return this.previews.some(p => p.name && p.name.endsWith('.md'));
         },
