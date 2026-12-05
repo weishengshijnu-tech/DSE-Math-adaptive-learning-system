@@ -48,6 +48,8 @@ class Config:
 
     # Accounts / login security
     AUTH_TOKEN_TTL_HOURS = int(os.getenv("AUTH_TOKEN_TTL_HOURS", "168"))  # login session lifetime (7 days)
+    # Local testing only: sign this account in without a password (see /api/auth/dev-login). Never set it on a server.
+    DEV_AUTO_LOGIN = os.getenv("DEV_AUTO_LOGIN", "").strip()
     LOGIN_MAX_FAILURES = int(os.getenv("LOGIN_MAX_FAILURES", "5"))       # consecutive failures before lock
     LOGIN_LOCK_MINUTES = int(os.getenv("LOGIN_LOCK_MINUTES", "15"))
     PASSWORD_MIN_LENGTH = 8

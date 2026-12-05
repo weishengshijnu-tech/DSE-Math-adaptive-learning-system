@@ -1410,6 +1410,7 @@ if __name__ == "__main__":
         test_42_exhausted_bank_is_flagged,
         test_43_mock_paper,
         test_44_position_and_weak_points,
+        test_45_dev_login_is_local_and_opt_in,
     ]
 
     print("=" * 60)
@@ -1637,3 +1638,26 @@ def test_44_position_and_weak_points():
     pos = dash["position"]
     assert pos["percentile_low"] <= pos["percentile"] <= pos["percentile_high"]
     print("[PASS] 测试44 通过: 全港位置估计与弱点汇总")
+
+
+def test_45_dev_login_is_local_and_opt_in():
+    """Password-free test sign-in: off unless DEV_AUTO_LOGIN is set, and never through a proxy."""
+    client = get_test_client()
+    original = Config.DEV_AUTO_LOGIN
+    try:
+        Config.DEV_AUTO_LOGIN = ""
+        assert client.post("/api/auth/dev-login").status_code == 404
+        Config.DEV_AUTO_LOGIN = "test_teacher"
+        r = client.post("/api/auth/dev-login")
+        assert r.status_code == 200 and r.get_json()["user"]["username"] == "test_teacher"
+        token = r.get_json()["token"]
+        assert client.get("/api/auth/profile", headers={"Authorization": f"Bearer {token}"}).status_code == 200
+        forwarded = client.post("/api/auth/dev-login", headers={"X-Forwarded-For": "203.0.113.5"})
+        assert forwarded.status_code == 404
+        remote = client.post("/api/auth/dev-login", environ_base={"REMOTE_ADDR": "192.168.1.20"})
+        assert remote.status_code == 404
+        Config.DEV_AUTO_LOGIN = "no_such_user"
+        assert client.post("/api/auth/dev-login").status_code == 404
+    finally:
+        Config.DEV_AUTO_LOGIN = original
+    print("[PASS] 测试45 通过: 免密测试登录仅限本机且需显式开启")

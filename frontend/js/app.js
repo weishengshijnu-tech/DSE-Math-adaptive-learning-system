@@ -211,6 +211,14 @@ const App = {
                     API.setToken(null);
                 }
             }
+            try {
+                const data = await API.devLogin();
+                API.setToken(data.token);
+                onLogin(data.user);
+                return;
+            } catch (e) {
+                // Normal case: no test sign-in on this server
+            }
             // Not logged in
             loading.value = false;
             currentUser.value = null;

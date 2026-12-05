@@ -524,6 +524,18 @@ def auth_login():
     return jsonify({"token": token, "user": _user_payload(user)})
 
 
+@app.route("/api/auth/dev-login", methods=["POST"])
+def auth_dev_login():
+    """Password-free sign-in for local testing: only with DEV_AUTO_LOGIN set and only from this machine."""
+    username = Config.DEV_AUTO_LOGIN
+    # A reverse proxy forwards from loopback too; a forwarded request is never local.
+    local = request.remote_addr in ("127.0.0.1", "::1") and not request.headers.get("X-Forwarded-For")
+    user = User.query.filter_by(username=username, is_active=True).first() if username and local else None
+    if user is None:
+        return jsonify({"error": "Not found"}), 404
+    return jsonify({"token": _generate_token(user.id), "user": _user_payload(user)})
+
+
 @app.route("/api/auth/logout", methods=["POST"])
 def auth_logout():
     if g.get("token_hash"):

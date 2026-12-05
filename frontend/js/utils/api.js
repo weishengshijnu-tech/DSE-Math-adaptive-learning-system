@@ -83,6 +83,11 @@ const API = {
         });
     },
 
+    // Local testing only: the server answers 404 unless DEV_AUTO_LOGIN is set.
+    devLogin() {
+        return this._fetch('/auth/dev-login', { method: 'POST' });
+    },
+
     getProfile() {
         return this._fetch('/auth/profile');
     },
