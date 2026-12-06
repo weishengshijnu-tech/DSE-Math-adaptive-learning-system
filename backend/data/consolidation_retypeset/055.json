@@ -1,0 +1,122 @@
+{
+ "C2B-10-S1-Q39": {
+  "zh-HK": {
+   "replaces": "consolidation-41cee2219491a5201ba10c0e.webp",
+   "question": "圖中，\\(E\\) 是 \\(CD\\) 上的一點，使 \\(\\angle DBE = \\angle CBE\\)。已知 \\(AB \\parallel DC\\)、\\(\\angle BDC = \\angle BCD\\)、\\(AB = 18\\ \\mathrm{cm}\\)、\\(AE = 30\\ \\mathrm{cm}\\) 和 \\(BC = 26\\ \\mathrm{cm}\\)。求 \\(CD\\)。\n\n\\includegraphics[width=124px]{consolidation-d3512a10c70ff9f27666d231.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d3512a10c70ff9f27666d231.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-3a770a92438164ec3602bd1f.webp",
+   "question": "求 \\(x\\) 的值。\n\n\\includegraphics[width=129px]{consolidation-0f559828b82a6fbb3728d841.webp}\n\n\\(BCD\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-0f559828b82a6fbb3728d841.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q40": {
+  "zh-HK": {
+   "replaces": "consolidation-9863b175d29be61fec0fd9a0.webp",
+   "question": "圖中，\\(E\\) 是 \\(AD\\) 上的一點。\\(BD\\) 與 \\(CE\\) 相交於 \\(F\\) 點。已知 \\(AB = AD\\) 和 \\(BF = CF = DF = DE\\)。若 \\(\\angle BAD = 76^\\circ\\)，證明 \\(BC \\perp CD\\)。\n\n\\includegraphics[width=130px]{consolidation-0cf25a15575ac7c6cf9ed9f6.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0cf25a15575ac7c6cf9ed9f6.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q41": {
+  "zh-HK": {
+   "replaces": "consolidation-2c0449f8b97538b89b04dcae.webp",
+   "question": "圖中，\\(AD\\) 與 \\(BC\\) 相交於 \\(E\\) 點。已知 \\(AD = CD\\)、\\(AB = AC\\) 和 \\(\\angle BAD = \\angle BCD\\)。證明 \\(\\triangle AEC\\) 是一個等腰三角形。\n\n\\includegraphics[width=155px]{consolidation-7f10e01be58a044bf53a3338.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7f10e01be58a044bf53a3338.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q42": {
+  "zh-HK": {
+   "replaces": "consolidation-1399b47f5b41efa81389ed32.webp",
+   "question": "圖中，\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。已知 \\(BD\\) 平分 \\(\\angle ABC\\)、\\(AB = AC\\) 和 \\(BC = CD\\)。\n\n\\includegraphics[width=135px]{consolidation-576f8776a0a0e91b45991542.webp}\n\n(a) 證明 \\(AB \\parallel DC\\)。\n\n(b) 若 \\(\\angle ACD = 44^\\circ\\)，求 \\(\\angle AED\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-576f8776a0a0e91b45991542.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q43": {
+  "zh-HK": {
+   "replaces": "consolidation-1043a3337c3fb327f0793cf6.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形，而 \\(\\triangle ECF\\) 是一個等邊三角形。\\(C\\) 是 \\(BF\\) 的中點。\\(BE\\) 與 \\(CD\\) 相交於 \\(G\\) 點。證明 \\(\\triangle EGC\\) 是一個等腰三角形。\n\n\\includegraphics[width=163px]{consolidation-142ecca0c7bdd68df9541969.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-142ecca0c7bdd68df9541969.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q44": {
+  "zh-HK": {
+   "replaces": "consolidation-91fbc1ae85b0e7e543e0163a.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形，而 \\(\\triangle AEF\\) 是一個等邊三角形。\\(G\\) 是 \\(EF\\) 的中點。已知 \\(AD = AF\\)。求 \\(\\angle GEB\\)。\n\n\\includegraphics[width=148px]{consolidation-e7b3d13cc77112791e5e6f90.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e7b3d13cc77112791e5e6f90.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q45": {
+  "zh-HK": {
+   "replaces": "consolidation-d05eb5c801513b10b2a50a6f.webp",
+   "question": "圖中，\\(\\triangle ABC\\) 和 \\(\\triangle CDE\\) 是兩個大小相同的等邊三角形。\\(AC\\) 與 \\(BE\\) 相交於 \\(F\\) 點。若 \\(\\angle BCD = 168^\\circ\\)，求 \\(\\angle AFB\\)。\n\n\\includegraphics[width=150px]{consolidation-a812e4d1c9027cbc802833bc.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a812e4d1c9027cbc802833bc.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q46": {
+  "zh-HK": {
+   "replaces": "consolidation-83db5c64eaacc427bd1633e4.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形，而 \\(\\triangle CEF\\) 是一個等邊三角形。\\(BF\\) 分別與 \\(CD\\) 和 \\(DE\\) 相交於 \\(G\\) 點和 \\(I\\) 點。\\(CF\\) 與 \\(DE\\) 相交於 \\(H\\) 點。已知 \\(BC = CE\\) 和 \\(\\angle DCF = 36^\\circ\\)。求 \\(\\angle DIF\\)。\n\n\\includegraphics[width=151px]{consolidation-aaabc068c160c4198ae9b9d0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-aaabc068c160c4198ae9b9d0.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q47": {
+  "zh-HK": {
+   "replaces": "consolidation-f365c1a18a554c520ccfd6e0.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形。\\(E\\) 是 \\(BD\\) 上的一點，使 \\(BC = BE\\)。\\(F\\) 是 \\(AB\\) 上的一點，使 \\(AE = EF\\)。\n\n\\includegraphics[width=136px]{consolidation-18055b1fcc8f1f3854443046.webp}\n\n(a) 梓睿宣稱 \\(\\triangle ABE \\sim \\triangle AEF\\)。你是否同意？試解釋你的答案。\n\n(b) 綰盈宣稱 \\(\\triangle AED \\cong \\triangle EFB\\)。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-18055b1fcc8f1f3854443046.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q48": {
+  "zh-HK": {
+   "replaces": "consolidation-e25c3334259f5d0bb567a71e.webp",
+   "question": "圖中，\\(\\triangle AED\\) 和 \\(\\triangle BCF\\) 是兩個等邊三角形。\\(CEFD\\) 是一條直線。\\(AE\\) 與 \\(BF\\) 相交於 \\(G\\) 點。\n\n\\includegraphics[width=146px]{consolidation-f6985714e3b32c17931abc0f.webp}\n\n(a) (i) 詠詩宣稱 \\(\\triangle GEF\\) 是一個等邊三角形。你是否同意？試解釋你的答案。\n\n(ii) 浩賢宣稱圖中有兩對平行線。你是否同意？試解釋你的答案。\n\n(b) 若 \\(\\angle CBE = \\angle BAE\\)，證明 \\(\\triangle ABE\\) 是一個等腰三角形。",
+   "options": null,
+   "figures": [
+    "consolidation-f6985714e3b32c17931abc0f.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q49": {
+  "zh-HK": {
+   "replaces": "consolidation-3a699ecb801eed20cbfc1fe6.webp",
+   "question": "圖中，\\(AE\\) 與 \\(DF\\) 相交於 \\(G\\) 點，使 \\(AE \\perp DF\\)。\\(B\\) 和 \\(C\\) 是 \\(DF\\) 上的點。已知 \\(\\triangle ABC\\) 和 \\(\\triangle DEF\\) 是兩個等腰三角形，其中 \\(AB = AC\\)、\\(DE = EF\\) 和 \\(\\angle BAC = \\angle DEF\\)。證明 \\(\\triangle AGC \\sim \\triangle EGF\\)。\n\n\\includegraphics[width=165px]{consolidation-2d8002cc42fc12dae1df00e7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2d8002cc42fc12dae1df00e7.webp"
+   ]
+  }
+ }
+}

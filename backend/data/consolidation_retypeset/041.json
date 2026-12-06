@@ -1,0 +1,200 @@
+{
+ "C2A-07-S3-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-f4f364cac1fdc54a4fbb67bb.webp",
+   "question": "以下棒形圖顯示五名學生 \\(A\\) 至 \\(E\\) 在兩次測驗中的得分：\n\n\\includegraphics[width=598px]{consolidation-9f748cf9bb2e4bf8c5f7c281.webp}\n\n某老師宣稱學生 \\(B\\) 在兩次測驗中的總得分最高。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-9f748cf9bb2e4bf8c5f7c281.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-fba86c573d1a8fc6e5832fbe.webp",
+   "question": "The following bar charts show the scores of students \\(A\\) to \\(E\\) in two tests.\n\n\\includegraphics[width=602px]{consolidation-189f0df85060277c83a24d6d.webp}\n\nA teacher claims that the total score obtained by student \\(B\\) in the two tests is the highest. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-189f0df85060277c83a24d6d.webp"
+   ]
+  }
+ },
+ "C2A-07-S3-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-4f6eee50c8e9e7ae1cec2a3c.webp",
+   "question": "以下棒形圖顯示兩個問卷調查中兩組受訪者最喜愛的國家的分佈：\n\n\\includegraphics[width=598px]{consolidation-8063ec0c939549c5e0640702.webp}\n\n\\underline{梓晴}宣稱在兩個問卷調查中，較多受訪者選擇國家 \\(A\\) 為他們最喜愛的國家。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-8063ec0c939549c5e0640702.webp"
+   ]
+  }
+ },
+ "C2A-07-S3-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-0c8b3f2dd0517b515c3fa36f.webp",
+   "question": "以下折線圖分別顯示由 \\(2016\\) 至 \\(2020\\) 年及由 \\(1940\\) 至 \\(2020\\) 年的每年平均氣溫：\n\n\\includegraphics[width=612px]{consolidation-11c4d0e6f856ed54e5370b7c.webp}\n\n(a) 描述由 \\(2016\\) 至 \\(2020\\) 年的每年平均氣溫的趨勢。\n\n(b) 描述由 \\(1940\\) 至 \\(2020\\) 年的每年平均氣溫的趨勢。\n\n(c) \\underline{悼姿}宣稱全球暖化是假的，但\\underline{倩晴}則宣稱全球暖化是真的。你同意誰的宣稱？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-11c4d0e6f856ed54e5370b7c.webp"
+   ]
+  }
+ },
+ "C2A-07-S3-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-83dd13f70131ad3aced2855d.webp",
+   "question": "哪一種統計圖可顯示一個量在一段時間內的變化？",
+   "options": {
+    "A": "棒形圖",
+    "B": "圓形圖",
+    "C": "折線圖",
+    "D": "頻數多邊形"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-1c39612abe7666b86c059621.webp",
+   "question": "Which statistical chart below can show the change of a quantity over a period of time?",
+   "options": {
+    "A": "A bar chart",
+    "B": "A pie chart",
+    "C": "A broken line graph",
+    "D": "A frequency polygon"
+   },
+   "figures": []
+  }
+ },
+ "C2A-07-S3-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-09fb8951b04c81f723610393.webp",
+   "question": "哪一種統計圖可顯示連續數據的百分位數？",
+   "options": {
+    "A": "直方圖",
+    "B": "圓形圖",
+    "C": "頻數曲線",
+    "D": "累積頻數曲線"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-f5f1b0440d0fbed6e63772c8.webp",
+   "question": "Which statistical chart below can show the percentile of continuous data?",
+   "options": {
+    "A": "A histogram",
+    "B": "A pie chart",
+    "C": "A frequency curve",
+    "D": "A cumulative frequency curve"
+   },
+   "figures": []
+  }
+ },
+ "C2A-07-S3-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-fb87fa65ee70b80c19e620ae.webp",
+   "question": "以下折線圖顯示某水果店三月份至七月份期間售出的啤梨數量：\n\n\\includegraphics[width=368px]{consolidation-6a99000e7b651c3360bf03d6.webp}\n\n根據上圖，下列何者必為正確？",
+   "options": {
+    "A": "每月售出的啤梨數量差異很大。",
+    "B": "該店在八月份售出的啤梨數量將會增加。",
+    "C": "該店在三月份至七月份期間售出的啤梨總數最多為 \\(500\\) 個。",
+    "D": "以上皆不是"
+   },
+   "figures": [
+    "consolidation-6a99000e7b651c3360bf03d6.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2ff68bde77dfb6ed7c4cd6fe.webp",
+   "question": "The following broken line graph shows the numbers of pears sold in a fruit store from March to July.\n\n\\includegraphics[width=396px]{consolidation-40cc85795ca7d40549f82af2.webp}\n\nAccording to the above graph, which of the following must be true?",
+   "options": {
+    "A": "The number of pears sold deviated greatly from month to month.",
+    "B": "The number of pears sold in August would increase.",
+    "C": "The total number of pears sold from March to July was at most \\(500\\).",
+    "D": "None of the above"
+   },
+   "figures": [
+    "consolidation-40cc85795ca7d40549f82af2.webp"
+   ]
+  }
+ },
+ "C2A-07-S3-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-24a3070c0c01413f58358a3c.webp",
+   "question": "以下數據是一組青少年的國籍：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|}\\hline 日本 & 印度 & 美國 & 韓國 & 韓國 & 印度 & 韓國 \\\\ \\hline 美國 & 日本 & 日本 & 日本 & 美國 & 韓國 & 印度 \\\\ \\hline 印度 & 日本 & 印度 & 韓國 & 日本 & 日本 & 美國 \\\\ \\hline\\end{tabular}\n\n哪一種統計圖適合用來表達以上數據？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-544ebe73128a6e58307a9a67.webp",
+   "question": "The following data show the nationalities of a group of teenagers.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|}\\hline Japanese & Indian & American & Korean & Korean & Indian & Korean \\\\ \\hline American & Japanese & Japanese & Japanese & American & Korean & Indian \\\\ \\hline Indian & Japanese & Indian & Korean & Japanese & Japanese & American \\\\ \\hline\\end{tabular}\n\nWhich statistical chart is suitable to present the above data? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S3-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-559cf719ccbdc88583286ab0.webp",
+   "question": "以下數據是某書店中不同書籍的售價（準確至最接近的元）：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|}\\hline \\(68\\) & \\(72\\) & \\(105\\) & \\(285\\) & \\(232\\) & \\(175\\) & \\(110\\) \\\\ \\hline \\(88\\) & \\(90\\) & \\(85\\) & \\(76\\) & \\(154\\) & \\(132\\) & \\(166\\) \\\\ \\hline \\(181\\) & \\(104\\) & \\(269\\) & \\(220\\) & \\(200\\) & \\(157\\) & \\(98\\) \\\\ \\hline\\end{tabular}\n\n哪一種統計圖適合用來表達以上數據？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-c32fe4a3da73e5f1f7b9ec51.webp",
+   "question": "The following data show the prices (correct to the nearest dollar) of different books in a bookstore.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|}\\hline \\(68\\) & \\(72\\) & \\(105\\) & \\(285\\) & \\(232\\) & \\(175\\) & \\(110\\) \\\\ \\hline \\(88\\) & \\(90\\) & \\(85\\) & \\(76\\) & \\(154\\) & \\(132\\) & \\(166\\) \\\\ \\hline \\(181\\) & \\(104\\) & \\(269\\) & \\(220\\) & \\(200\\) & \\(157\\) & \\(98\\) \\\\ \\hline\\end{tabular}\n\nWhich statistical chart is suitable to present the above data? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S3-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-5aa39933c1238ede0e56242c.webp",
+   "question": "棒形圖還是直方圖更適合用來顯示一組學生的體重的分佈？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-47935940f3a481a36208cb1e.webp",
+   "question": "If we want to show the distribution of the weights of a group of students, which statistical chart, bar chart or histogram, is more suitable? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S3-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-164202dd0718e6450db3943f.webp",
+   "question": "頻數多邊形還是累積頻數多邊形更適合用來顯示學生在某次測驗的及格百分數？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-6048c3a196eb12b297dbec5c.webp",
+   "question": "If we want to show the percentage of students who passed a test, which statistical chart, frequency polygon or cumulative frequency polygon, is more suitable? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S3-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-c82e2d479d9df10396e90138.webp",
+   "question": "下表顯示某愛護動物組織中不同品種的狗隻在上星期被領養的數目：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|}\\hline \\textbf{狗隻品種} & 哥基 & 柴犬 & 八哥 & 哈士奇 & 貴婦狗 & 秋田犬 \\\\ \\hline \\textbf{頻數} & \\(7\\) & \\(6\\) & \\(4\\) & \\(3\\) & \\(6\\) & \\(4\\) \\\\ \\hline\\end{tabular}\n\n(a) 製作一個合適的統計圖來顯示每種被領養的狗隻的頻數。\n\n(b) 製作一個合適的統計圖來顯示每種被領養的狗隻的比例。\n\n(c) 累積頻數曲線是否適合用來表達以上數據？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-1faa2251fe99d9a4cb7afb2f.webp",
+   "question": "The following table shows the numbers of different types of dogs adopted in an animal-caring organization last week.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|}\\hline \\textbf{Type of dogs} & Corgi & Shiba Inu & Pug & Husky & Poodle & Akita \\\\ \\hline \\textbf{Frequency} & \\(7\\) & \\(6\\) & \\(4\\) & \\(3\\) & \\(6\\) & \\(4\\) \\\\ \\hline\\end{tabular}\n\n(a) Draw an appropriate statistical chart to show the frequency of each type of dogs adopted.\n\n(b) Draw an appropriate statistical chart to show the proportion of each type of dogs adopted.\n\n(c) Is it appropriate to use a cumulative frequency curve to present the above data? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S3-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-917ab861a1429326fe437a9b.webp",
+   "question": "下表顯示某商店昨日售出不同類型的產品的數量：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|}\\hline \\textbf{產品} & 電腦 & 智能電話 & 風扇 & 雪櫃 & 平板電腦 & 耳機 \\\\ \\hline \\textbf{頻數} & \\(13\\) & \\(22\\) & \\(8\\) & \\(7\\) & \\(12\\) & \\(18\\) \\\\ \\hline\\end{tabular}\n\n(a) 製作一個合適的統計圖來顯示售出每種產品的頻數。\n\n(b) 製作一個合適的統計圖來顯示售出每種產品的比例。\n\n(c) 頻數曲線是否適合用來表達以上數據？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-ae8d76ac79324dec3edd33bb.webp",
+   "question": "The following table shows the numbers of different types of products sold in a shop yesterday.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|}\\hline \\textbf{Type of Product} & Computer & Smartphone & Fan & Refrigerator & Tablet & Headset \\\\ \\hline \\textbf{Frequency} & \\(13\\) & \\(22\\) & \\(8\\) & \\(7\\) & \\(12\\) & \\(18\\) \\\\ \\hline\\end{tabular}\n\n(a) Draw an appropriate statistical chart to show the frequency of each type of products sold.\n\n(b) Draw an appropriate statistical chart to show the proportion of each type of products sold.\n\n(c) Is it appropriate to use a frequency curve to present the above data? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ }
+}

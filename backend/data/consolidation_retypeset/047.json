@@ -1,0 +1,148 @@
+{
+ "C2B-09-S2-Q48": {
+  "en": {
+   "replaces": "consolidation-a1fcdc1e45716ace1d28d000.webp",
+   "question": "In the figure, \\(\\triangle PQR\\) is a right-angled triangle. \\(U\\), \\(S\\) and \\(T\\) are points lying on \\(PQ\\), \\(PR\\) and \\(QR\\) respectively such that \\(UQTS\\) is a square.\n\n\\includegraphics[width=192px]{consolidation-1368fe8b4dead4b14fd3400d.webp}\n\nIf \\(PQ = 28\\mathrm{ cm}\\) and \\(QR = 45\\mathrm{ cm}\\), find the lengths of\n\n(a) \\(QT\\),\n\n(b) \\(SR\\).",
+   "options": null,
+   "figures": [
+    "consolidation-1368fe8b4dead4b14fd3400d.webp"
+   ]
+  }
+ },
+ "C2B-09-S2-Q49": {
+  "en": {
+   "replaces": "consolidation-623fd1b55022bcfcde91568a.webp",
+   "question": "In the figure, \\(AB\\), \\(CD\\) and \\(EF\\) are three vertical poles on a horizontal ground. Two wires \\(AED\\) and \\(BEC\\) are used to secure the poles. It is given that \\(AED\\), \\(BEC\\) and \\(BFD\\) are straight lines, \\(AB = 15\\mathrm{ m}\\), \\(CD = 10\\mathrm{ m}\\) and \\(BD = 20\\mathrm{ m}\\).\n\n\\includegraphics[width=226px]{consolidation-24d8718b58e227f189bee01c.webp}\n\n(a) Find the height of the pole \\(EF\\).\n\n(b) Which part of the wires, \\(AE\\) or \\(BE\\), is longer? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-24d8718b58e227f189bee01c.webp"
+   ]
+  }
+ },
+ "C2B-09-S2-Q5": {
+  "en": {
+   "replaces": "consolidation-c5f92321d57593e399f4c037.webp",
+   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=154px]{consolidation-f1d4f82919e6934ef4b757a9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f1d4f82919e6934ef4b757a9.webp"
+   ]
+  }
+ },
+ "C2B-09-S2-Q50": {
+  "en": {
+   "replaces": "consolidation-d4f379ccac3311795880e3e1.webp",
+   "question": "It is given that the length of one of the sides of a right-angled triangle is \\(65\\mathrm{ cm}\\). Which of the following are the possible lengths of the remaining sides?\n\nI. \\(25\\mathrm{ cm}\\) and \\(50\\mathrm{ cm}\\)\n\nII. \\(56\\mathrm{ cm}\\) and \\(33\\mathrm{ cm}\\)\n\nIII. \\(72\\mathrm{ cm}\\) and \\(97\\mathrm{ cm}\\)",
+   "options": {
+    "A": "I only",
+    "B": "II only",
+    "C": "I and III only",
+    "D": "II and III only"
+   },
+   "figures": []
+  }
+ },
+ "C2B-09-S2-Q51": {
+  "en": {
+   "replaces": "consolidation-411bffac3c26232420f18016.webp",
+   "question": "It is given that \\(\\triangle ABC\\) is a right-angled triangle where \\(\\angle ABC = 90^\\circ\\). Which of the following must be true?\n\nI. \\(AC\\) is the longest side of \\(\\triangle ABC\\).\n\nII. \\(AB + BC = AC\\)\n\nIII. \\(AB^2 + BC^2 = AC^2\\)",
+   "options": {
+    "A": "I only",
+    "B": "III only",
+    "C": "I and II only",
+    "D": "I and III only"
+   },
+   "figures": []
+  }
+ },
+ "C2B-09-S2-Q52": {
+  "en": {
+   "replaces": "consolidation-e8c2f5613571d9c772cc6cc8.webp",
+   "question": "In the figure, the length of the line segment joining \\(A\\) and \\(I\\) is\n\n\\includegraphics[width=225px]{consolidation-9269f9bf85800d88e3488300.webp}",
+   "options": {
+    "A": "\\(12\\)",
+    "B": "\\(15\\)",
+    "C": "\\(17\\)",
+    "D": "\\(19\\)"
+   },
+   "figures": [
+    "consolidation-9269f9bf85800d88e3488300.webp"
+   ]
+  }
+ },
+ "C2B-09-S2-Q53": {
+  "en": {
+   "replaces": "consolidation-da8334f4cf65e6c5d712790e.webp",
+   "question": "In the figure, \\(\\triangle ABC\\) is a right-angled triangle where \\(\\angle ABC = 90^\\circ\\). \\(D\\) is the mid-point of \\(BC\\).\n\n\\includegraphics[width=137px]{consolidation-dfe54f72283c22b0fc170049.webp}\n\nIf \\(AB : BC = 3 : 4\\), then \\(AD^2 : AC^2 =\\)",
+   "options": {
+    "A": "\\(3 : 4\\)",
+    "B": "\\(7 : 10\\)",
+    "C": "\\(9 : 16\\)",
+    "D": "\\(13 : 25\\)"
+   },
+   "figures": [
+    "consolidation-dfe54f72283c22b0fc170049.webp"
+   ]
+  }
+ },
+ "C2B-09-S2-Q54": {
+  "en": {
+   "replaces": "consolidation-7c7305eb2ef8a6562813c262.webp",
+   "question": "In the figure, \\(D\\) is a point lying on \\(AC\\) such that \\(BD\\) is perpendicular to \\(AC\\).\n\n\\includegraphics[width=223px]{consolidation-7d43fb97fa12dc907ce88a6f.webp}\n\nIt is given that \\(AC = 56\\mathrm{ cm}\\) and \\(BD = 30\\mathrm{ cm}\\). If the area of \\(\\triangle ABD\\) is greater than the area of \\(\\triangle BCD\\) by \\(360\\mathrm{ cm}^2\\), then the perimeter of \\(\\triangle ABC\\) is",
+   "options": {
+    "A": "\\(120\\mathrm{ cm}\\)",
+    "B": "\\(140\\mathrm{ cm}\\)",
+    "C": "\\(160\\mathrm{ cm}\\)",
+    "D": "\\(180\\mathrm{ cm}\\)"
+   },
+   "figures": [
+    "consolidation-7d43fb97fa12dc907ce88a6f.webp"
+   ]
+  }
+ },
+ "C2B-09-S2-Q55": {
+  "en": {
+   "replaces": "consolidation-632e4354ea32e3a6a9b8269d.webp",
+   "question": "In the figure, \\(F\\) is a point lying on \\(AC\\) and \\(E\\) is a point lying on \\(DF\\).\n\n\\includegraphics[width=200px]{consolidation-9c2df4dfa6abe4014b6ad088.webp}\n\nIf \\(DE = 68\\mathrm{ cm}\\) and \\(DF = 180\\mathrm{ cm}\\), then the area of \\(\\triangle ABC\\) is",
+   "options": {
+    "A": "\\(1040\\mathrm{ cm}^2\\)",
+    "B": "\\(5440\\mathrm{ cm}^2\\)",
+    "C": "\\(6240\\mathrm{ cm}^2\\)",
+    "D": "\\(14\\,400\\mathrm{ cm}^2\\)"
+   },
+   "figures": [
+    "consolidation-9c2df4dfa6abe4014b6ad088.webp"
+   ]
+  }
+ },
+ "C2B-09-S2-Q6": {
+  "en": {
+   "replaces": "consolidation-c1663da48045466d9e2c117c.webp",
+   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=163px]{consolidation-3d9326d4a344b34b9429bafd.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3d9326d4a344b34b9429bafd.webp"
+   ]
+  }
+ },
+ "C2B-09-S2-Q7": {
+  "en": {
+   "replaces": "consolidation-01099b7a04631c9e4ebb5720.webp",
+   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=112px]{consolidation-ce4a09cded682f0293f0629f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ce4a09cded682f0293f0629f.webp"
+   ]
+  }
+ },
+ "C2B-09-S2-Q8": {
+  "en": {
+   "replaces": "consolidation-f110b0ab2ebd18e42bb59d92.webp",
+   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=164px]{consolidation-0cfbe8c297448ec37601573e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0cfbe8c297448ec37601573e.webp"
+   ]
+  }
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "C1B-11-S2-Q12": {
+  "en": {
+   "replaces": "consolidation-90897d416ce8f5b9df485962.webp",
+   "question": "In the figure, \\(E\\) and \\(F\\) are points lying on \\(BD\\) such that \\(BE = EF = FD\\). It is given that \\(AF \\parallel EC\\) and \\(AB \\parallel DC\\). Prove that \\(\\triangle ABF \\cong \\triangle CDE\\).\n\n\\includegraphics[width=176px]{consolidation-6a3303da6f83980da940f2b1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6a3303da6f83980da940f2b1.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q13": {
+  "en": {
+   "replaces": "consolidation-dbd4642c6ffa0c6398bb8b6d.webp",
+   "question": "In the figure, \\(D\\) and \\(E\\) are points lying on \\(AB\\) and \\(BC\\) respectively. It is given that \\(BD = BE\\) and \\(AB = BC\\). Prove that \\(\\triangle ABE \\cong \\triangle CBD\\).\n\n\\includegraphics[width=141px]{consolidation-76f29785468078724ec4edcd.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-76f29785468078724ec4edcd.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-0c157e490e2730dbabc26d27.webp",
+   "question": "圖中，\\(\\triangle ABE\\) 和 \\(\\triangle CDF\\) 都是直角三角形，其中 \\(\\angle AEB = \\angle CFD = 90^\\circ\\)。\\(AE\\) 和 \\(DF\\) 相交於 \\(G\\) 點，而 \\(BE\\) 和 \\(CF\\) 相交於 \\(H\\) 點。若 \\(AB = CD\\) 和 \\(AE = CF\\)，證明 \\(\\triangle ABE \\cong \\triangle CDF\\)。\n\n\\includegraphics[width=106px]{consolidation-302aa47026552aa54f3d075a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-302aa47026552aa54f3d075a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-90a98303aff3e5fe3c406245.webp",
+   "question": "In the figure, \\(\\triangle ABE\\) and \\(\\triangle CDF\\) are right-angled triangles with \\(\\angle AEB = \\angle CFD = 90^\\circ\\). \\(AE\\) and \\(DF\\) intersect at point \\(G\\) while \\(BE\\) and \\(CF\\) intersect at point \\(H\\). If \\(AB = CD\\) and \\(AE = CF\\), prove that \\(\\triangle ABE \\cong \\triangle CDF\\).\n\n\\includegraphics[width=107px]{consolidation-44898166560a8e79527d0ed6.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-44898166560a8e79527d0ed6.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-2d4971b1b2a1b3b326686223.webp",
+   "question": "圖中，\\(BC\\) 分別與 \\(AD\\) 和 \\(DE\\) 相交於 \\(G\\) 點和 \\(F\\) 點。\\(AC\\) 和 \\(DE\\) 相交於 \\(H\\) 點。已知 \\(AG = AH\\)、\\(GD = HC\\)、\\(\\angle BAG = \\angle EAH\\) 和 \\(\\angle GDF = \\angle HCF\\)。證明 \\(\\triangle ABC \\cong \\triangle AED\\)。\n\n\\includegraphics[width=147px]{consolidation-47f5425c3b79a9aae54d4778.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-47f5425c3b79a9aae54d4778.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-4a599b8c0a7e206b6a6edd75.webp",
+   "question": "In the figure, \\(BC\\) cuts \\(AD\\) and \\(DE\\) at points \\(G\\) and \\(F\\) respectively. \\(AC\\) and \\(DE\\) intersect at point \\(H\\). It is given that \\(AG = AH\\), \\(GD = HC\\), \\(\\angle BAG = \\angle EAH\\) and \\(\\angle GDF = \\angle HCF\\). Prove that \\(\\triangle ABC \\cong \\triangle AED\\).\n\n\\includegraphics[width=137px]{consolidation-55c1a1e5599ca425e9ef3bac.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-55c1a1e5599ca425e9ef3bac.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-437c9e459d39827527aa5654.webp",
+   "question": "圖中，\\(D\\) 和 \\(E\\) 是 \\(AC\\) 上的點，使 \\(BD\\) 和 \\(BE\\) 把 \\(\\angle ABC\\) 分成三等份。已知 \\(\\angle BDC = \\angle BEA\\) 和 \\(BD = BE\\)。\n\n\\includegraphics[width=169px]{consolidation-90e01f5f9b846494f4d29ea4.webp}\n\n(a) 證明 \\(\\triangle ABE \\cong \\triangle CBD\\)。\n\n(b) 證明 \\(\\triangle ABD \\cong \\triangle CBE\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-90e01f5f9b846494f4d29ea4.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-4acd8248954c35a5a8d8e9c5.webp",
+   "question": "In the figure, \\(D\\) and \\(E\\) are points lying on \\(AC\\) such that \\(BD\\) and \\(BE\\) divide \\(\\angle ABC\\) into three equal parts. It is given that \\(\\angle BDC = \\angle BEA\\) and \\(BD = BE\\).\n\n\\includegraphics[width=167px]{consolidation-8ec73b4cee16e98cab86743a.webp}\n\n(a) Prove that \\(\\triangle ABE \\cong \\triangle CBD\\).\n\n(b) Prove that \\(\\triangle ABD \\cong \\triangle CBE\\).",
+   "options": null,
+   "figures": [
+    "consolidation-8ec73b4cee16e98cab86743a.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-ff55eba98095701b40eed079.webp",
+   "question": "圖中，\\(BC\\) 分別與 \\(DE\\) 和 \\(DF\\) 相交於 \\(G\\) 點和 \\(H\\) 點。已知 \\(AB \\parallel DE\\)、\\(AC \\parallel DF\\)、\\(BC \\parallel EF\\) 和 \\(BC = EF\\)。巧琳宣稱 \\(\\triangle ABC \\cong \\triangle DEF\\)。你是否同意？試解釋你的答案。\n\n\\includegraphics[width=130px]{consolidation-639b35947deae795af88ddb7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-639b35947deae795af88ddb7.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-11a89bbfac377b516a7417d7.webp",
+   "question": "In the figure, \\(BC\\) cuts \\(DE\\) and \\(DF\\) at points \\(G\\) and \\(H\\) respectively. It is given that \\(AB \\parallel DE\\), \\(AC \\parallel DF\\), \\(BC \\parallel EF\\) and \\(BC = EF\\). Carol claims that \\(\\triangle ABC \\cong \\triangle DEF\\). Do you agree? Explain your answer.\n\n\\includegraphics[width=134px]{consolidation-cdfe8d39186534d5cf75193c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-cdfe8d39186534d5cf75193c.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q18": {
+  "en": {
+   "replaces": "consolidation-d0697fc39f0637f78d00a048.webp",
+   "question": "In the figure, \\(M\\) is the mid-point of \\(AC\\). \\(BM\\) is produced to point \\(D\\) such that \\(CD \\perp BD\\). \\(E\\) is a point lying on \\(BD\\) such that \\(AE \\perp BD\\). Daisy claims that \\(\\triangle AEM \\cong \\triangle CDM\\). Do you agree? Explain your answer.\n\n\\includegraphics[width=172px]{consolidation-f95d6b707b9351af600777bd.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f95d6b707b9351af600777bd.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q19": {
+  "en": {
+   "replaces": "consolidation-0fa2fb5732faea4bd35b5199.webp",
+   "question": "In the figure, \\(E\\) is a point lying on \\(BC\\). \\(AE\\) is produced to point \\(D\\) such that \\(AE = DE\\). \\(F\\) and \\(G\\) are points lying on \\(BC\\) and \\(AB\\) respectively such that \\(DF \\perp BC\\) and \\(EG \\perp AB\\). It is given that \\(AC \\parallel GE\\) and \\(\\angle CAE = \\angle EDF\\). Prove that \\(\\triangle DEF \\cong \\triangle EAG\\).\n\n\\includegraphics[width=152px]{consolidation-ac137c21ad063ba1f77b65c3.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ac137c21ad063ba1f77b65c3.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-ce7589983ed17be65af46c92.webp",
+   "question": "以下各題中，證明兩個三角形是全等的。\n\n(a)\n\n\\includegraphics[width=248px]{consolidation-ecb88a82790a3b07b30769da.webp}\n\n(b)\n\n\\includegraphics[width=276px]{consolidation-d60aa0f17b7808d222c2611c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ecb88a82790a3b07b30769da.webp",
+    "consolidation-d60aa0f17b7808d222c2611c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0cc4bc837b6adba2538a21aa.webp",
+   "question": "In each of the following, prove that the two triangles are congruent.\n\n(a)\n\n\\includegraphics[width=248px]{consolidation-baebb5d3f738c2bae6218d39.webp}\n\n(b)\n\n\\includegraphics[width=280px]{consolidation-e5ab0a0faa05209161d3c31a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-baebb5d3f738c2bae6218d39.webp",
+    "consolidation-e5ab0a0faa05209161d3c31a.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-7cda7b7bc3b086d66df4dd29.webp",
+   "question": "圖中，兩支高度相等的垂直旗杆 \\(AB\\) 和 \\(CD\\) 豎立在水平地面 \\(BD\\) 上。兩條直的鐵線 \\(AD\\) 和 \\(BC\\) 用作連接該兩支旗杆。證明 \\(\\triangle ABD \\cong \\triangle CDB\\)。\n\n\\includegraphics[width=140px]{consolidation-eda002261c978dcb41937853.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-eda002261c978dcb41937853.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c5e2bda51f2724c58c03fe68.webp",
+   "question": "In the figure, two vertical flagpoles \\(AB\\) and \\(CD\\) with equal height are erected on a horizontal ground \\(BD\\). Two straight wires \\(AD\\) and \\(BC\\) are used to connect the two flagpoles. Prove that \\(\\triangle ABD \\cong \\triangle CDB\\).\n\n\\includegraphics[width=141px]{consolidation-72f147455b40b2f21d2562fc.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-72f147455b40b2f21d2562fc.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-5073bf1819fdbe924bf988dc.webp",
+   "question": "已知 \\(ABCD\\) 是一個平行四邊形，而 \\(AC\\) 是它的對角線。證明 \\(\\triangle ABC \\cong \\triangle CDA\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-f24037704551f28c02ab5289.webp",
+   "question": "It is given that \\(ABCD\\) is a parallelogram and \\(AC\\) is its diagonal. Prove that \\(\\triangle ABC \\cong \\triangle CDA\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-11-S2-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-c19afb05b44ce69382c32fff.webp",
+   "question": "已知 \\(ABCD\\) 是一個長方形。\\(E\\) 是 \\(BC\\) 的中點。證明 \\(\\triangle ABE \\cong \\triangle DCE\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-fb5e7aca3a75579c49ab62c9.webp",
+   "question": "It is given that \\(ABCD\\) is a rectangle. \\(E\\) is the mid-point of \\(BC\\). Prove that \\(\\triangle ABE \\cong \\triangle DCE\\).",
+   "options": null,
+   "figures": []
+  }
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "C2A-07-S3-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-aaaa35f72fc5707233ffa04c.webp",
+   "question": "以下圓形圖顯示 \\(2A\\) 班和 \\(2B\\) 班學生最喜愛飲品的分佈：\n\n\\includegraphics[width=472px]{consolidation-f7557b25d76eaacdbdbfc155.webp}\n\n(a) \\underline{詠詩}宣稱 \\(2A\\) 班選擇汽水為最喜愛飲品的學生人數比 \\(2B\\) 班的多。你是否同意？試解釋你的答案。\n\n(b) \\underline{俊傑}宣稱相對於其他飲品而言，兩班中選擇茶為最喜愛飲品的學生總人數最少。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-f7557b25d76eaacdbdbfc155.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-926ac6721e4d760952952cec.webp",
+   "question": "The following pie charts show the distribution of favourite drinks of the students in classes \\(2A\\) and \\(2B\\).\n\n\\includegraphics[width=490px]{consolidation-474cd35d3d8c969eaca452b6.webp}\n\n(a) Daisy claims that the number of students in Class \\(2A\\) choosing soft drink as their favourite drinks is more than that in Class \\(2B\\). Do you agree? Explain your answer.\n\n(b) Tim claims that the total number of students in the two classes choosing tea as their favourite drinks is the least as compared to the other drinks. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-474cd35d3d8c969eaca452b6.webp"
+   ]
+  }
+ },
+ "C2A-07-S3-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-f1efe354211770a4749f57c8.webp",
+   "question": "以下棒形圖顯示兩名候選人 \\(A\\) 和 \\(B\\) 在某次選舉中的得票數目：\n\n\\includegraphics[width=378px]{consolidation-634d1368feff55216d15c9be.webp}\n\n(a) 候選人 \\(A\\) 的長方棒與候選人 \\(B\\) 的長方棒的高度之比是多少？\n\n(b) 候選人 \\(A\\) 與候選人 \\(B\\) 的得票數目之比是多少？\n\n(c) 你認為此圖表是否會誤導讀者？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-634d1368feff55216d15c9be.webp"
+   ]
+  }
+ },
+ "C2B-09-S1-Q25": {
+  "en": {
+   "replaces": "consolidation-29fc8c55fc24ead94c360e63.webp",
+   "question": "The length of a side of a square is \\(3x\\) cm. If the area of the square is \\(81\\) cm\\(^2\\), find \\(x\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-09-S1-Q26": {
+  "en": {
+   "replaces": "consolidation-d27a636a763228c7f61d40fb.webp",
+   "question": "The length and the width of a rectangle are \\(7x\\) cm and \\(x\\) cm respectively. If the area of the rectangle is \\(343\\) cm\\(^2\\), find \\(x\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-09-S1-Q27": {
+  "en": {
+   "replaces": "consolidation-dbd9484d07138090d3fe536b.webp",
+   "question": "The figure shows a trapezium. If the area of the trapezium is \\(144\\) cm\\(^2\\), find \\(x\\).\n\n\\includegraphics[width=167px]{consolidation-f2ed28fa16a0499a705ff714.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f2ed28fa16a0499a705ff714.webp"
+   ]
+  }
+ },
+ "C2B-09-S1-Q28": {
+  "en": {
+   "replaces": "consolidation-3dc6843c121a4a402725be64.webp",
+   "question": "A rectangle is made up of two identical squares each of side \\(x\\) cm. It is given that the area of the rectangle is \\(69\\) cm\\(^2\\), find \\(x\\). (Give the answer correct to 2 decimal places.)",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-09-S1-Q35": {
+  "en": {
+   "replaces": "consolidation-46940499b0a6c28e5fb238db.webp",
+   "question": "The perimeter of a square is \\(8x\\) cm. If the area of the square is \\(36\\) cm\\(^2\\), find \\(x\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-09-S1-Q36": {
+  "en": {
+   "replaces": "consolidation-e19a52874f73b7e662487c7a.webp",
+   "question": "In the figure, a small square of side \\(x\\) cm is cut from a large square of side \\(2x\\) cm. It is given that the area of the remaining part is \\(147\\) cm\\(^2\\).\n\n\\includegraphics[width=107px]{consolidation-f1364d090d885605fdc019b7.webp}\n\n(a) Find \\(x\\).\n\n(b) Find the perimeter of the remaining part.",
+   "options": null,
+   "figures": [
+    "consolidation-f1364d090d885605fdc019b7.webp"
+   ]
+  }
+ },
+ "C2B-09-S1-Q37": {
+  "en": {
+   "replaces": "consolidation-96b45782fa7028c85b87bd03.webp",
+   "question": "The area and the diameter of a circle are \\(640\\) cm\\(^2\\) and \\(3d\\) cm respectively. Find \\(d\\). (Give the answer correct to 3 significant figures.)",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-09-S1-Q38": {
+  "en": {
+   "replaces": "consolidation-f87890441dde8c3f9d5e6497.webp",
+   "question": "The length, the width and the height of a cuboid are \\(3x\\) cm, \\(x\\) cm and \\(\\frac{8}{9}x\\) cm respectively. If the volume of the cuboid is \\(576\\) cm\\(^3\\), find \\(x\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-09-S1-Q39": {
+  "en": {
+   "replaces": "consolidation-d5b42f3ede791cd12cb7971f.webp",
+   "question": "There is a cubic container with no lid. It is given that the total inner surface area of the container is \\(180\\) cm\\(^2\\). Tim claims that the cubic container can contain \\(200\\) cm\\(^3\\) of water. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-09-S1-Q40": {
+  "en": {
+   "replaces": "consolidation-e6f3d9874b86b7138078ceea.webp",
+   "question": "The length and the width of a rectangle are \\((7x + 1)\\) cm and \\((7x - 1)\\) cm respectively. It is given that the area of the rectangle is \\(195\\) cm\\(^2\\). Molly claims that \\(x\\) can be \\(2\\) or \\(-2\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ }
+}

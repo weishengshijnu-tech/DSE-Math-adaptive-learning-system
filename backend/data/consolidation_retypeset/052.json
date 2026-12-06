@@ -1,0 +1,134 @@
+{
+ "C2B-09-S4-Q62": {
+  "en": {
+   "replaces": "consolidation-a7c3c78b33ab8e68fc7c7aa1.webp",
+   "question": "Which of the following is true?",
+   "options": {
+    "A": "\\(\\sqrt{8} = 4\\sqrt{2}\\)",
+    "B": "\\(-\\sqrt{486} = -18\\sqrt{6}\\)",
+    "C": "\\(-\\sqrt{112} = -4\\sqrt{7}\\)",
+    "D": "\\(\\sqrt{56} = 6\\sqrt{7}\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2B-09-S4-Q63": {
+  "en": {
+   "replaces": "consolidation-309293306afd5713c5a7a238.webp",
+   "question": "\\(\\dfrac{\\sqrt{147}}{3} - \\sqrt{\\dfrac{108}{49}} =\\)",
+   "options": {
+    "A": "\\(\\dfrac{\\sqrt{3}}{7}\\)",
+    "B": "\\(\\dfrac{43\\sqrt{3}}{7}\\)",
+    "C": "\\(\\dfrac{10\\sqrt{3}}{21}\\)",
+    "D": "\\(\\dfrac{31\\sqrt{3}}{21}\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2B-09-S4-Q64": {
+  "en": {
+   "replaces": "consolidation-aa167fcb06383a9ba35281d8.webp",
+   "question": "\\(\\dfrac{\\sqrt{112}}{3} + \\dfrac{14}{\\sqrt{63}} =\\)",
+   "options": {
+    "A": "\\(7\\sqrt{2}\\)",
+    "B": "\\(\\dfrac{7\\sqrt{2}}{3}\\)",
+    "C": "\\(2\\sqrt{7}\\)",
+    "D": "\\(\\dfrac{2\\sqrt{7}}{21}\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2B-09-S4-Q65": {
+  "en": {
+   "replaces": "consolidation-2f64ae11ca145a413ad1afd5.webp",
+   "question": "It is given that \\(a\\) and \\(b\\) are two positive numbers. Which of the following must be true?",
+   "options": {
+    "A": "\\(\\sqrt{a + b} = \\sqrt{a} + \\sqrt{b}\\)",
+    "B": "\\(\\sqrt{a} - \\sqrt{b} = (\\sqrt{a} + \\sqrt{b})(\\sqrt{a} - \\sqrt{b})\\)",
+    "C": "\\(\\dfrac{\\sqrt{a}}{\\sqrt{b}} = \\dfrac{a}{b}\\)",
+    "D": "\\(\\sqrt{\\dfrac{a}{b}} = \\dfrac{\\sqrt{ab}}{b}\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2B-10-S1-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-6ba79bc0199b0234b7dd7c08.webp",
+   "question": "以下各題中，求未知量。\\textbf{(\\(1 - 15\\))}\n\n\\includegraphics[width=121px]{consolidation-c5ed43b5a043683446b9efed.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c5ed43b5a043683446b9efed.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-014f9dec7785a491a30a95ca.webp",
+   "question": "以下各題中，求未知量。\\textbf{(\\(1 - 15\\))}\n\n\\includegraphics[width=175px]{consolidation-304da5fc7e47c2ddf42b2879.webp}\n\n\\(BDC\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-304da5fc7e47c2ddf42b2879.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-c8227a30596863aea1700704.webp",
+   "question": "以下各題中，求未知量。\\textbf{(\\(1 - 15\\))}\n\n\\includegraphics[width=150px]{consolidation-b37afa8ac3ff4859f45b3e77.webp}\n\n\\(ACD\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-b37afa8ac3ff4859f45b3e77.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-f8b4e633a9881f81b99b16ce.webp",
+   "question": "以下各題中，求未知量。\\textbf{(\\(1 - 15\\))}\n\n\\includegraphics[width=105px]{consolidation-0f09b5a34a0ef967cde5cce7.webp}\n\n\\(BDC\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-0f09b5a34a0ef967cde5cce7.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-d88b9f07a0aa90d38a8d9517.webp",
+   "question": "以下各題中，求未知量。\\textbf{(\\(1 - 15\\))}\n\n\\includegraphics[width=98px]{consolidation-4c62216f6ee21d20e10bd962.webp}\n\n\\(ADC\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-4c62216f6ee21d20e10bd962.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-f70e25a1b15f74ff05e16260.webp",
+   "question": "以下各題中，求未知量。\\textbf{(\\(1 - 15\\))}\n\n\\includegraphics[width=168px]{consolidation-2467fe94ed665cc240b4768a.webp}\n\n\\(BDC\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-2467fe94ed665cc240b4768a.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-c9ee24a4f547ab4f6211db5c.webp",
+   "question": "以下各題中，求未知量。\\textbf{(\\(1 - 15\\))}\n\n\\includegraphics[width=105px]{consolidation-a7ebdc6a73601dad733c53c4.webp}\n\n\\(ADB\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-a7ebdc6a73601dad733c53c4.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-4b8f6c7947ac9037f86c40e7.webp",
+   "question": "以下各題中，證明 \\(\\triangle ABC\\) 是一個等腰三角形。\\textbf{(\\(16 - 24\\))}\n\n\\includegraphics[width=164px]{consolidation-17d16b9248d32a5971f73b50.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-17d16b9248d32a5971f73b50.webp"
+   ]
+  }
+ }
+}

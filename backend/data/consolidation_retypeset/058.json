@@ -1,0 +1,102 @@
+{
+ "C2B-10-S2-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-bba4df6c9584f287c75c467f.webp",
+   "question": "求一個十五邊形的內角之和。",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-740281591c5703aa8439f7ac.webp",
+   "question": "求一個凹九邊形的內角之和。",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-0baed98575409fc53baaa49b.webp",
+   "question": "求一個正十邊形每個內角的大小。",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-4f71714e864f84110f569dc4.webp",
+   "question": "求一個正十八邊形每個外角的大小。",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-b8f1c6f4499e869a92f4c2f8.webp",
+   "question": "若一個正 \\(n\\) 邊形的每個內角都是 \\(157.5^\\circ\\)，求 \\(n\\)。",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-10d30bf965b17a8bc376f3ed.webp",
+   "question": "若一個正 \\(n\\) 邊形的每個外角都是 \\(18^\\circ\\)，求 \\(n\\)。",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-2293b1a275d832363817982f.webp",
+   "question": "在一個正多邊形中，每個內角的大小是每個外角的 \\(6.5\\) 倍。該正多邊形有多少條邊？",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-366c567aecad1e78953adc54.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=112px]{consolidation-305eacccbccc8e92abda46e0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-305eacccbccc8e92abda46e0.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-978e0b32e85fac6321ce6959.webp",
+   "question": "在一個正多邊形中，每個外角的大小是每個內角的 \\(\\frac{1}{11}\\)。該正多邊形有多少條邊？",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-7b0e78d468dce1a20bdfeef5.webp",
+   "question": "在一個正多邊形中，每個內角比每個外角大 \\(144^\\circ\\)。該正多邊形有多少條邊？",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-1b7dba198a28ce85b6d2c167.webp",
+   "question": "在一個正多邊形中，每個外角比每個內角小 \\(160^\\circ\\)。該正多邊形有多少條邊？",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-61d85038d4c7363d2a4864c4.webp",
+   "question": "求圖中的反角 \\(ABC\\)。\n\n\\includegraphics[width=161px]{consolidation-beeba2ec5ec417668d3e42e3.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-beeba2ec5ec417668d3e42e3.webp"
+   ]
+  }
+ }
+}

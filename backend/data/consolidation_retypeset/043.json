@@ -1,0 +1,136 @@
+{
+ "C2B-09-S1-Q41": {
+  "en": {
+   "replaces": "consolidation-6eed43e9ca749b158176ec4d.webp",
+   "question": "In the figure, \\(ABCD\\) is a square of side \\(4x\\) cm. \\(E\\), \\(F\\), \\(G\\) and \\(H\\) are the mid-points of \\(AD\\), \\(AB\\), \\(BC\\) and \\(CD\\) respectively and \\(EFGH\\) is a square. It is given that the area of \\(EFGH\\) is \\(200\\) cm\\(^2\\). Find \\(x\\).\n\n\\includegraphics[width=137px]{consolidation-605771d94dc4e7eb4e15140e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-605771d94dc4e7eb4e15140e.webp"
+   ]
+  }
+ },
+ "C2B-09-S1-Q42": {
+  "en": {
+   "replaces": "consolidation-1d872f8d830eb67e3929e3da.webp",
+   "question": "Teresa cuts out \\(4\\) identical squares of side \\(x\\) cm from the corners of a piece of paper of length \\(50\\) cm and width \\(40\\) cm. She then folds the net to form an open rectangular box. It is given that the total outer surface area of the box is \\(1600\\) cm\\(^2\\).\n\n\\includegraphics[width=189px]{consolidation-8f6d1cd6b47f88861b96465b.webp}\n\n(a)\n\n(i) Find \\(x\\).\n\n(ii) Hence, find the capacity of the box in cm\\(^3\\).\n\n(b) Teresa claims that if she cuts out \\(4\\) identical squares of side \\(\\frac{x}{2}\\) cm from the corners of the same piece of paper instead, the capacity of the box would be less than that in (a)(ii). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-8f6d1cd6b47f88861b96465b.webp"
+   ]
+  }
+ },
+ "C2B-09-S1-Q43": {
+  "en": {
+   "replaces": "consolidation-95e630e70a18cf01f25fffb7.webp",
+   "question": "Which of the following is \\textbf{NOT} true?",
+   "options": {
+    "A": "\\(\\sqrt{9^2} = 9\\)",
+    "B": "\\(\\sqrt{(-9)^2} = 9\\)",
+    "C": "\\(-\\sqrt{9^2} = -9\\)",
+    "D": "\\(\\sqrt{-9^2} = -9\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2B-09-S1-Q44": {
+  "en": {
+   "replaces": "consolidation-a46e8cdaf98c5229afcd6042.webp",
+   "question": "The cube root of \\(-512\\) is",
+   "options": {
+    "A": "\\(16\\)",
+    "B": "\\(8\\)",
+    "C": "\\(-8\\)",
+    "D": "\\(-2\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2B-09-S1-Q47": {
+  "en": {
+   "replaces": "consolidation-6307fcec4e7ea8de995d46a8.webp",
+   "question": "Which of the following is/are the square root(s) of \\(9\\)?\n\nI. \\(3\\)\n\nII. \\(-3\\)\n\nIII. \\(81\\)",
+   "options": {
+    "A": "I only",
+    "B": "II only",
+    "C": "III only",
+    "D": "I and II only"
+   },
+   "figures": []
+  }
+ },
+ "C2B-09-S1-Q48": {
+  "en": {
+   "replaces": "consolidation-4d561c05e0b610657ab455f3.webp",
+   "question": "In the figure, the area of the triangle is \\(480\\). Find \\(x\\).\n\n\\includegraphics[width=152px]{consolidation-7d0eea77fc4f4f726de76365.webp}",
+   "options": {
+    "A": "\\(4\\)",
+    "B": "\\(4\\) or \\(-4\\)",
+    "C": "\\(8\\)",
+    "D": "\\(8\\) or \\(-8\\)"
+   },
+   "figures": [
+    "consolidation-7d0eea77fc4f4f726de76365.webp"
+   ]
+  }
+ },
+ "C2B-09-S2-Q1": {
+  "en": {
+   "replaces": "consolidation-99d6a08f0f072056ad20ce4f.webp",
+   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=115px]{consolidation-348d9c48081ab84cfc560d34.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-348d9c48081ab84cfc560d34.webp"
+   ]
+  }
+ },
+ "C2B-09-S2-Q10": {
+  "en": {
+   "replaces": "consolidation-fdb4f3ce9f9b0a853f9995c1.webp",
+   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=230px]{consolidation-f4f8571f6685b415e205fa7f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f4f8571f6685b415e205fa7f.webp"
+   ]
+  }
+ },
+ "C2B-09-S2-Q11": {
+  "en": {
+   "replaces": "consolidation-7a9244233f025359e5431b9c.webp",
+   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=134px]{consolidation-8dcee629e97c93b4be01ceba.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8dcee629e97c93b4be01ceba.webp"
+   ]
+  }
+ },
+ "C2B-09-S2-Q12": {
+  "en": {
+   "replaces": "consolidation-9fe56303aa24c4609a831005.webp",
+   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=154px]{consolidation-ccba9c714809af4db3e7e42b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ccba9c714809af4db3e7e42b.webp"
+   ]
+  }
+ },
+ "C2B-09-S2-Q13": {
+  "en": {
+   "replaces": "consolidation-31b696f143ec966b477fa7ec.webp",
+   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=182px]{consolidation-34e967e54d877de982f920c2.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-34e967e54d877de982f920c2.webp"
+   ]
+  }
+ },
+ "C2B-09-S2-Q14": {
+  "en": {
+   "replaces": "consolidation-7ed2b08c9e45c1acf97deceb.webp",
+   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=210px]{consolidation-ff23fd0e33122794eea66a9d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ff23fd0e33122794eea66a9d.webp"
+   ]
+  }
+ }
+}

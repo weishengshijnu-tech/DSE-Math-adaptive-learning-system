@@ -1,0 +1,145 @@
+{
+ "C2B-10-S1-Q60": {
+  "zh-HK": {
+   "replaces": "consolidation-d1357803fcde5d64787f25ed.webp",
+   "question": "圖中，\\(\\triangle ABC\\) 和 \\(\\triangle ACD\\) 是兩個等腰三角形，其中 \\(AB = BC\\) 和 \\(AD = CD\\)。若 \\(\\angle ABC = 100^\\circ\\) 和 \\(\\angle ADC = 70^\\circ\\)，則 \\(\\angle BAD =\\)\n\n\\includegraphics[width=145px]{consolidation-6d1b21fdffa0a2a910b0d560.webp}",
+   "options": {
+    "A": "\\(80^\\circ\\)。",
+    "B": "\\(85^\\circ\\)。",
+    "C": "\\(90^\\circ\\)。",
+    "D": "\\(95^\\circ\\)。"
+   },
+   "figures": [
+    "consolidation-6d1b21fdffa0a2a910b0d560.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q61": {
+  "zh-HK": {
+   "replaces": "consolidation-3d2c099214f4473d3ceab132.webp",
+   "question": "圖中，\\(C\\) 是 \\(BE\\) 上的一點，使 \\(AC = AD\\) 和 \\(AB = BC\\)。若 \\(AD \\parallel BE\\) 和 \\(\\angle ABC = 56^\\circ\\)，則 \\(x =\\)\n\n\\includegraphics[width=154px]{consolidation-4807daf8eee63f268d3949c2.webp}",
+   "options": {
+    "A": "\\(56^\\circ\\)。",
+    "B": "\\(59^\\circ\\)。",
+    "C": "\\(61^\\circ\\)。",
+    "D": "\\(62^\\circ\\)。"
+   },
+   "figures": [
+    "consolidation-4807daf8eee63f268d3949c2.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q62": {
+  "zh-HK": {
+   "replaces": "consolidation-2a4d5d220f94bc13bfbbbbe5.webp",
+   "question": "圖中，\\(\\triangle ABE\\) 是一個等邊三角形，而 \\(BCDE\\) 是一個正方形。\\(BE\\) 分別與 \\(AC\\) 和 \\(AD\\) 相交於 \\(F\\) 點和 \\(G\\) 點。\\(x =\\)\n\n\\includegraphics[width=93px]{consolidation-e46455dcb475257de920c8b6.webp}",
+   "options": {
+    "A": "\\(15^\\circ\\)。",
+    "B": "\\(20^\\circ\\)。",
+    "C": "\\(30^\\circ\\)。",
+    "D": "\\(40^\\circ\\)。"
+   },
+   "figures": [
+    "consolidation-e46455dcb475257de920c8b6.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q63": {
+  "zh-HK": {
+   "replaces": "consolidation-14f04646b908433361f78bff.webp",
+   "question": "一個邊長為 \\(10\\ \\mathrm{cm}\\) 的等邊三角形，其面積是",
+   "options": {
+    "A": "\\(25\\sqrt{2}\\ \\mathrm{cm}^2\\)。",
+    "B": "\\(25\\sqrt{3}\\ \\mathrm{cm}^2\\)。",
+    "C": "\\(50\\sqrt{2}\\ \\mathrm{cm}^2\\)。",
+    "D": "\\(50\\sqrt{3}\\ \\mathrm{cm}^2\\)。"
+   },
+   "figures": []
+  }
+ },
+ "C2B-10-S1-Q64": {
+  "zh-HK": {
+   "replaces": "consolidation-c1d7578455c9d7f03a2a245f.webp",
+   "question": "圖中，\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。已知 \\(AB \\parallel DC\\)、\\(AB = AD\\) 和 \\(BC = CD\\)。下列何者必定正確？\n\n\\includegraphics[width=154px]{consolidation-e0b8c6646f856d8352119735.webp}\n\n\\(I.\\ \\triangle ABD \\cong \\triangle CBD\\)\n\n\\(II.\\ AD \\parallel BC\\)\n\n\\(III.\\ AC \\perp BD\\)",
+   "options": {
+    "A": "只有 \\(I\\) 及 \\(II\\)",
+    "B": "只有 \\(I\\) 及 \\(III\\)",
+    "C": "只有 \\(II\\) 及 \\(III\\)",
+    "D": "\\(I\\)、\\(II\\) 及 \\(III\\)"
+   },
+   "figures": [
+    "consolidation-e0b8c6646f856d8352119735.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-38969e7dc49030d7ccbc9297.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=154px]{consolidation-2b9779331f0021ba3a666854.webp}\n\n\\(ADC\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-2b9779331f0021ba3a666854.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-82baf63c4efff54759c20066.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=158px]{consolidation-16e0b99b764bbeb70e00fd56.webp}\n\n\\(BDC\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-16e0b99b764bbeb70e00fd56.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-dddb6b84ed4168bc0bd5f73c.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=94px]{consolidation-8650fb04c2b367172c2bb85b.webp}\n\n\\(ADC\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-8650fb04c2b367172c2bb85b.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-600ccdcdc94e3936dbd91296.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=107px]{consolidation-292be303adc47343f95c2b4a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-292be303adc47343f95c2b4a.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-b13a6f9c9670288a43d76485.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=133px]{consolidation-debd456417aa98b338d276e6.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-debd456417aa98b338d276e6.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-9868c76a464b08b5fde5a244.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=159px]{consolidation-9791dd3c0d29a2c443d17158.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9791dd3c0d29a2c443d17158.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-00a90ee13ea7fc0aae8ae178.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=172px]{consolidation-03f40356209261ce844c45c4.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-03f40356209261ce844c45c4.webp"
+   ]
+  }
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "C2B-09-S3-Q2": {
+  "en": {
+   "replaces": "consolidation-1e4cdb34fc22d9c589728cc1.webp",
+   "question": "Determine whether each of the following triangles is a right-angled triangle. If it is, state which angle is a right angle.\n\n\\includegraphics[width=172px]{consolidation-02b7e5ce938d7304de96c4ad.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-02b7e5ce938d7304de96c4ad.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q20": {
+  "en": {
+   "replaces": "consolidation-03a2d459b9bcdd52c1d4bc74.webp",
+   "question": "The figure shows a right triangular prism \\(ABCDEF\\) of height \\(15\\mathrm{ cm}\\). The lengths of the three sides of its base \\(\\triangle ABC\\) are \\(26\\mathrm{ cm}\\), \\(24\\mathrm{ cm}\\) and \\(10\\mathrm{ cm}\\) respectively.\n\n\\includegraphics[width=170px]{consolidation-9b1dd4a8f0e277eb0b72dd4b.webp}\n\n(a) Prove that \\(\\triangle ABC\\) is a right-angled triangle.\n\n(b) Hence, find the\n\n(i) volume of the prism,\n\n(ii) total surface area of the prism.",
+   "options": null,
+   "figures": [
+    "consolidation-9b1dd4a8f0e277eb0b72dd4b.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q21": {
+  "en": {
+   "replaces": "consolidation-94d67ce36228ea339df13a9b.webp",
+   "question": "The figure shows a quadrilateral \\(ABCD\\) where \\(AB = 3.6\\mathrm{ cm}\\), \\(BC = 8.4\\mathrm{ cm}\\), \\(CD = 1.3\\mathrm{ cm}\\) and \\(DA = 7.7\\mathrm{ cm}\\).\n\n\\includegraphics[width=216px]{consolidation-fbf33faddf0de51e4fced41f.webp}\n\n(a) Find the length of \\(BD\\).\n\n(b) Prove that \\(\\triangle BCD\\) is a right-angled triangle.\n\n(c) Find the area of quadrilateral \\(ABCD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-fbf33faddf0de51e4fced41f.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q22": {
+  "en": {
+   "replaces": "consolidation-f979c64a82e07cebd8b4d996.webp",
+   "question": "The figure shows \\(\\triangle ABD\\) where \\(AB = 25\\mathrm{ cm}\\). \\(C\\) is a point lying on \\(BD\\) such that \\(BC = 7\\mathrm{ cm}\\), \\(CD = 10\\mathrm{ cm}\\) and \\(AC = 24\\mathrm{ cm}\\).\n\n\\includegraphics[width=164px]{consolidation-7c4946947cb9daaa83ec6016.webp}\n\n(a) Prove that \\(AC \\perp BD\\).\n\n(b) (i) Find the length of \\(AD\\).\n\n(ii) Find the area of \\(\\triangle ABD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-7c4946947cb9daaa83ec6016.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q23": {
+  "en": {
+   "replaces": "consolidation-be640370bb0f5df7143f9514.webp",
+   "question": "The figure shows \\(\\triangle ABD\\) where \\(AD = 4\\mathrm{ cm}\\). \\(C\\) is a point lying on \\(BD\\) such that \\(AC = 4.1\\mathrm{ cm}\\) and \\(CD = 0.9\\mathrm{ cm}\\).\n\n\\includegraphics[width=190px]{consolidation-debae8c9392195c722f2d576.webp}\n\n(a) Prove that \\(\\triangle ACD\\) is a right-angled triangle.\n\n(b) If \\(BD : BC = 14 : 11\\), find\n\n(i) the length of \\(BC\\),\n\n(ii) the length of \\(AB\\),\n\n(iii) the area of \\(\\triangle ABC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-debae8c9392195c722f2d576.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q24": {
+  "en": {
+   "replaces": "consolidation-fcffa51eec882ac3b3c98537.webp",
+   "question": "The figure shows \\(\\triangle ABD\\) where \\(AB = 4.5\\mathrm{ cm}\\). \\(C\\) is a point lying on \\(BD\\) such that \\(BC = 2.8\\mathrm{ cm}\\) and \\(AC = 5.3\\mathrm{ cm}\\).\n\n\\includegraphics[width=219px]{consolidation-8d9dd1141b064284c277606c.webp}\n\n(a) Prove that \\(\\triangle ABD\\) is a right-angled triangle.\n\n(b) Eric claims that if the area of \\(\\triangle ABD\\) is \\(12.6\\mathrm{ cm}^2\\), then \\(C\\) is the mid-point of \\(BD\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-8d9dd1141b064284c277606c.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q25": {
+  "en": {
+   "replaces": "consolidation-9751f94a393cd0ff4a967a43.webp",
+   "question": "The figure shows a trapezium \\(ABDE\\) with \\(AB \\parallel ED\\), \\(AB = 6\\mathrm{ cm}\\) and \\(DE = 12\\mathrm{ cm}\\). \\(C\\) is a point lying on \\(BD\\) such that \\(BC = 8\\mathrm{ cm}\\) and \\(CD = 9\\mathrm{ cm}\\).\n\n\\includegraphics[width=202px]{consolidation-941dfde7cdb0a430bd6a07a6.webp}\n\n(a) Find the length of \\(AE\\). (Leave the answer in surd form.)\n\n(b) Prove that \\(\\triangle ACE\\) is a right-angled triangle.",
+   "options": null,
+   "figures": [
+    "consolidation-941dfde7cdb0a430bd6a07a6.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q26": {
+  "en": {
+   "replaces": "consolidation-9aae7d5f065b64b72eb8e508.webp",
+   "question": "The figure shows a quadrilateral \\(ABDE\\). It is given that \\(AB = 9.6\\mathrm{ cm}\\), \\(BD = 11.2\\mathrm{ cm}\\), \\(ED = 3\\mathrm{ cm}\\) and \\(AE = 13\\mathrm{ cm}\\). \\(C\\) is a point lying on \\(BD\\) such that \\(CE \\perp AC\\), \\(BC = 7.2\\mathrm{ cm}\\) and \\(AC = 12\\mathrm{ cm}\\).\n\n\\includegraphics[width=153px]{consolidation-80b26387365df9d7d242ea85.webp}\n\n(a) Prove that \\(\\triangle ABC\\) is a right-angled triangle.\n\n(b) Is \\(AB\\) parallel to \\(ED\\)? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-80b26387365df9d7d242ea85.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q27": {
+  "en": {
+   "replaces": "consolidation-201cb69239356751dab88d35.webp",
+   "question": "The figure shows \\(\\triangle ABD\\) where \\(BD = 18\\mathrm{ cm}\\) and \\(AD = 24\\mathrm{ cm}\\). \\(E\\) is the mid-point of \\(AD\\). \\(C\\) is a point lying on \\(BD\\) such that \\(BC = 2\\mathrm{ cm}\\). It is given that \\(CE = 20\\mathrm{ cm}\\).\n\n\\includegraphics[width=160px]{consolidation-113d6c4c236dd1c472907536.webp}\n\n(a) Prove that \\(\\triangle CED\\) is a right-angled triangle.\n\n(b) Find the area of quadrilateral \\(ABCE\\).",
+   "options": null,
+   "figures": [
+    "consolidation-113d6c4c236dd1c472907536.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q28": {
+  "en": {
+   "replaces": "consolidation-163e59e4175d45cddb5aef6b.webp",
+   "question": "The figure shows \\(\\triangle ABC\\) where \\(AB = 26\\mathrm{ cm}\\). \\(D\\) is a point lying on \\(AC\\) such that \\(AD = 10\\mathrm{ cm}\\) and \\(BD = 24\\mathrm{ cm}\\).\n\n\\includegraphics[width=190px]{consolidation-88ee8dbffd9eb6489ef39e0e.webp}\n\n(a) Prove that \\(\\triangle ADB ∼ \\triangle ABC\\).\n\n(b) Find the area of \\(\\triangle ABC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-88ee8dbffd9eb6489ef39e0e.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q29": {
+  "en": {
+   "replaces": "consolidation-362167373a170f951071af16.webp",
+   "question": "The figure shows \\(\\triangle ACD\\) where \\(AD = 3\\mathrm{ cm}\\).\n\n\\includegraphics[width=231px]{consolidation-8934c00a95e713267e585ef9.webp}\n\n\\(B\\) is a point lying on \\(AC\\) such that \\(AB = 1.8\\mathrm{ cm}\\) and \\(BD = 2.4\\mathrm{ cm}\\). It is given that \\(\\triangle ADB ∼ \\triangle ACD\\). Find the area of \\(\\triangle BCD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-8934c00a95e713267e585ef9.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q3": {
+  "en": {
+   "replaces": "consolidation-46d4f14a4d61d9877f45e614.webp",
+   "question": "Determine whether each of the following triangles is a right-angled triangle. If it is, state which angle is a right angle.\n\n\\includegraphics[width=178px]{consolidation-0aa4025d1ab841f8cf3146b9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0aa4025d1ab841f8cf3146b9.webp"
+   ]
+  }
+ }
+}

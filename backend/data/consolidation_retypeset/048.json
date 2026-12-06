@@ -1,0 +1,110 @@
+{
+ "C2B-09-S2-Q9": {
+  "en": {
+   "replaces": "consolidation-899e795280dc7459f81153e2.webp",
+   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=182px]{consolidation-dc317b8af39fe2fe6aaf5190.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-dc317b8af39fe2fe6aaf5190.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q1": {
+  "en": {
+   "replaces": "consolidation-f97bc085dd3118e8503dd599.webp",
+   "question": "Determine whether each of the following triangles is a right-angled triangle. If it is, state which angle is a right angle.\n\n\\includegraphics[width=211px]{consolidation-09ad45066330f68c22b3bd7d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-09ad45066330f68c22b3bd7d.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q10": {
+  "en": {
+   "replaces": "consolidation-38ea6a27b455b926174c9c83.webp",
+   "question": "In each of the following, the lengths of the three sides of \\(\\triangle ABC\\) are given. Determine whether \\(\\triangle ABC\\) is a right-angled triangle.\n\n\\(AB = 7\\), \\(BC = 23\\), \\(AC = 24\\)",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-09-S3-Q11": {
+  "en": {
+   "replaces": "consolidation-5e9bdb1e6336c164b95d9ca8.webp",
+   "question": "In each of the following, the lengths of the three sides of \\(\\triangle ABC\\) are given. Determine whether \\(\\triangle ABC\\) is a right-angled triangle.\n\n\\(AB = 15\\), \\(BC = 113\\), \\(AC = 112\\)",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-09-S3-Q12": {
+  "en": {
+   "replaces": "consolidation-56b3a1a103156487abdbe5aa.webp",
+   "question": "In each of the following, the lengths of the three sides of \\(\\triangle ABC\\) are given. Determine whether \\(\\triangle ABC\\) is a right-angled triangle.\n\n\\(AB = 15\\), \\(BC = 16\\), \\(AC = \\sqrt{31}\\)",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-09-S3-Q13": {
+  "en": {
+   "replaces": "consolidation-7f6bc66144ecf32ba2f6ae8d.webp",
+   "question": "In each of the following, the lengths of the three sides of \\(\\triangle ABC\\) are given. Determine whether \\(\\triangle ABC\\) is a right-angled triangle.\n\n\\(AB = \\sqrt{117}\\), \\(BC = 22\\), \\(AC = 18\\)",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-09-S3-Q14": {
+  "en": {
+   "replaces": "consolidation-9806a9f32c0bb271ba71b7c6.webp",
+   "question": "The figure shows a triangle \\(PQR\\).\n\n\\includegraphics[width=188px]{consolidation-d195634f04522b32e66e8901.webp}\n\n(a) Prove that \\(\\triangle PQR\\) is a right-angled triangle.\n\n(b) Find the area of \\(\\triangle PQR\\).",
+   "options": null,
+   "figures": [
+    "consolidation-d195634f04522b32e66e8901.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q15": {
+  "en": {
+   "replaces": "consolidation-0923aa90fdd0e0ebcd5a4b99.webp",
+   "question": "In \\(\\triangle XYZ\\), \\(XY = 12\\mathrm{ cm}\\), \\(YZ = 37\\mathrm{ cm}\\) and \\(XZ = 35\\mathrm{ cm}\\).\n\n(a) Prove that \\(\\triangle XYZ\\) is a right-angled triangle.\n\n(b) Find the area of \\(\\triangle XYZ\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-09-S3-Q16": {
+  "en": {
+   "replaces": "consolidation-286b916641143ce406198d99.webp",
+   "question": "In \\(\\triangle ABC\\), \\(AB = 9a\\), \\(BC = 15a\\) and \\(AC = 12a\\).\n\n(a) Prove that \\(\\triangle ABC\\) is a right-angled triangle.\n\n(b) Express the area of \\(\\triangle ABC\\) in terms of \\(a\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-09-S3-Q17": {
+  "en": {
+   "replaces": "consolidation-f9b65c657b3ed9c0c77336de.webp",
+   "question": "Three workmen are standing at three points \\(A\\), \\(B\\) and \\(C\\) on a horizontal ground respectively and the distances between them are shown in the figure.\n\n\\includegraphics[width=215px]{consolidation-d8ee2842c4371838aca19c35.webp}\n\n(a) Prove that \\(\\triangle ABC\\) is a right-angled triangle.\n\n(b) Find the area of \\(\\triangle ABC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-d8ee2842c4371838aca19c35.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q18": {
+  "en": {
+   "replaces": "consolidation-a02103c78090cb312aa23e13.webp",
+   "question": "Kelly jogs 58 seconds from \\(A\\) to \\(B\\) in a straight line, then jogs 42 seconds from \\(B\\) to \\(C\\) and then jogs 40 seconds back to \\(A\\) from \\(C\\). It is given that her average jogging speed is \\(2.4\\mathrm{ m/s}\\), and \\(A\\), \\(B\\) and \\(C\\) lie on a horizontal ground.\n\n\\includegraphics[width=204px]{consolidation-7627514466a0768b857d7e65.webp}\n\n(a) Find the total distance that Kelly jogs.\n\n(b) Prove that \\(\\triangle ABC\\) is a right-angled triangle.\n\n(c) Find the area of \\(\\triangle ABC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-7627514466a0768b857d7e65.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q19": {
+  "en": {
+   "replaces": "consolidation-206455df5e9ef3d684430959.webp",
+   "question": "A tortoise crawls \\(1.5\\) hours from \\(P\\) to \\(Q\\) in a straight line, then crawls \\(2.5\\) hours from \\(Q\\) to \\(R\\). It is given that the average speed of the tortoise is \\(178\\mathrm{ m/h}\\), the distance between \\(P\\) and \\(R\\) is \\(356\\mathrm{ m}\\) and \\(P\\), \\(Q\\) and \\(R\\) lie on a horizontal ground.\n\n\\includegraphics[width=225px]{consolidation-e004646ddd464bb62032c4f4.webp}\n\n(a) If the tortoise crawls from \\(P\\) to \\(R\\) directly in a straight line, how far is the distance saved?\n\n(b) Prove that \\(\\triangle PQR\\) is a right-angled triangle.\n\n(c) Find the area of \\(\\triangle PQR\\).",
+   "options": null,
+   "figures": [
+    "consolidation-e004646ddd464bb62032c4f4.webp"
+   ]
+  }
+ }
+}

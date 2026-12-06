@@ -1,0 +1,122 @@
+{
+ "C2B-10-S1-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-a30da60a87e509bb144723d9.webp",
+   "question": "求 \\(x\\) 的值。\n\n\\includegraphics[width=195px]{consolidation-d6530324c605ec1f043fa6fe.webp}\n\n\\(BCE\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-d6530324c605ec1f043fa6fe.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-0b35f7702a1f127013767ebc.webp",
+   "question": "求 \\(x\\) 的值。\n\n\\includegraphics[width=131px]{consolidation-3f42fdf3be456289734efc96.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3f42fdf3be456289734efc96.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-e38b0d6b45ebe26c47fdd781.webp",
+   "question": "求 \\(x\\) 的值。\n\n\\includegraphics[width=133px]{consolidation-e12d99ea8f65aa5d5f70345c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e12d99ea8f65aa5d5f70345c.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-4981af407c2e9b86ea27c350.webp",
+   "question": "求 \\(x\\) 的值。\n\n\\includegraphics[width=132px]{consolidation-c99e3522f5d6dbfbda5b1387.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c99e3522f5d6dbfbda5b1387.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-1ac5c82bef64d4de1e6e0e84.webp",
+   "question": "求 \\(x\\) 和 \\(y\\) 的值。\n\n\\includegraphics[width=172px]{consolidation-0ef8613ed15f7c9ff5370c7d.webp}\n\n\\(\\triangle ABC\\) 是一個等邊三角形。\n\n\\(AEC\\) 和 \\(BED\\) 都是直線。",
+   "options": null,
+   "figures": [
+    "consolidation-0ef8613ed15f7c9ff5370c7d.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q32": {
+  "zh-HK": {
+   "replaces": "consolidation-7f992a87636756fa2757f7eb.webp",
+   "question": "求 \\(x\\) 和 \\(y\\) 的值。\n\n\\includegraphics[width=178px]{consolidation-175dafda302b33692581c5e6.webp}\n\n\\(BED\\) 和 \\(FAEC\\) 都是直線。",
+   "options": null,
+   "figures": [
+    "consolidation-175dafda302b33692581c5e6.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-2fb2226dd14b2fe8735a2de8.webp",
+   "question": "求 \\(x\\) 和 \\(y\\) 的值。\n\n\\includegraphics[width=161px]{consolidation-972667942ff7bc14491f9321.webp}\n\n\\(BDEC\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-972667942ff7bc14491f9321.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q34": {
+  "zh-HK": {
+   "replaces": "consolidation-8fc20018c4216615fe2d10b7.webp",
+   "question": "圖中，\\(AD\\) 與 \\(BC\\) 相交於 \\(E\\) 點，使 \\(AB = AE\\) 和 \\(CD = DE\\)。證明 \\(AB \\parallel CD\\)。\n\n\\includegraphics[width=167px]{consolidation-2936c075a305276d55a4c4df.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2936c075a305276d55a4c4df.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q35": {
+  "zh-HK": {
+   "replaces": "consolidation-a632f9441aac7c6dfcb8ccd0.webp",
+   "question": "圖中，\\(D\\) 和 \\(E\\) 分別是 \\(AB\\) 和 \\(AC\\) 上的點，使 \\(AC = AD\\) 和 \\(\\angle ABE = 20^\\circ\\)。\\(BE\\) 與 \\(CD\\) 相交於 \\(F\\) 點。若 \\(\\angle ACD = 48^\\circ\\)，求 \\(\\angle BFC\\)。\n\n\\includegraphics[width=179px]{consolidation-f151fb559525c302d3bcdde3.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f151fb559525c302d3bcdde3.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q36": {
+  "zh-HK": {
+   "replaces": "consolidation-c0d39185dd9a4ac79da66652.webp",
+   "question": "圖中，\\(E\\) 是 \\(CD\\) 上的點，使 \\(AC = AE\\)。\\(AE\\) 與 \\(BC\\) 相交於 \\(F\\) 點。已知 \\(AB = AC\\) 和 \\(BC = CD\\)。若 \\(\\angle BCD = 42^\\circ\\) 和 \\(\\angle ABD = 106^\\circ\\)，求 \\(\\angle AFC\\)。\n\n\\includegraphics[width=152px]{consolidation-865086dc66596043dab06406.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-865086dc66596043dab06406.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-188f682f0d259f2e2aaa62d8.webp",
+   "question": "圖中，\\(\\triangle ABC\\) 是一個等腰三角形，其中 \\(AB = AC\\)。\\(D\\) 和 \\(E\\) 分別是 \\(AC\\) 和 \\(BC\\) 上的點，使 \\(AD = BD\\) 和 \\(BE = DE\\)。若 \\(\\angle BAC = 40^\\circ\\)，求 \\(\\angle DEC\\)。\n\n\\includegraphics[width=131px]{consolidation-a3d0386df65052eb06cf13aa.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a3d0386df65052eb06cf13aa.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q38": {
+  "zh-HK": {
+   "replaces": "consolidation-34592bd15b68845ab3405c61.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形。\\(BD\\) 與 \\(CE\\) 相交於 \\(F\\) 點，使 \\(\\angle BCE = 54^\\circ\\)。若 \\(AD = CE\\)，求 \\(\\angle EDB\\)。\n\n\\includegraphics[width=138px]{consolidation-c15112f9a6eb62b6a11d2976.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c15112f9a6eb62b6a11d2976.webp"
+   ]
+  }
+ }
+}

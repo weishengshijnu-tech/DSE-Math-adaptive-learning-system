@@ -1,0 +1,127 @@
+{
+ "C2B-10-S1-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-5e1d1ba062ccdc8b064ec691.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=170px]{consolidation-b94bfa0e77c6eb67fd3b5061.webp}\n\n\\(DBC\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-b94bfa0e77c6eb67fd3b5061.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q50": {
+  "zh-HK": {
+   "replaces": "consolidation-8de0529d98bf908a4ed11b53.webp",
+   "question": "\\(\\triangle ABC\\) 是一個等腰三角形，其中 \\(AB = BC = 13\\ \\mathrm{cm}\\) 和 \\(AC = 10\\ \\mathrm{cm}\\)。求 \\(\\triangle ABC\\) 的面積。",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-10-S1-Q51": {
+  "zh-HK": {
+   "replaces": "consolidation-2e195e7212a90fed3dc7e611.webp",
+   "question": "\\(\\triangle PQR\\) 是一個等腰三角形，其中 \\(PR = QR = 17\\ \\mathrm{cm}\\) 和 \\(PQ = 16\\ \\mathrm{cm}\\)。求 \\(\\triangle PQR\\) 的面積。",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-10-S1-Q52": {
+  "zh-HK": {
+   "replaces": "consolidation-ad0bcd326e17827053500822.webp",
+   "question": "\\(\\triangle CDE\\) 三條邊的長度是 \\(15\\ \\mathrm{cm}\\)、\\(15\\ \\mathrm{cm}\\) 和 \\(18\\ \\mathrm{cm}\\)。\\(\\triangle FGH\\) 三條邊的長度是 \\(15\\ \\mathrm{cm}\\)、\\(15\\ \\mathrm{cm}\\) 和 \\(24\\ \\mathrm{cm}\\)。哪個三角形的面積較大？\\(\\triangle CDE\\) 還是 \\(\\triangle FGH\\)？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-10-S1-Q53": {
+  "zh-HK": {
+   "replaces": "consolidation-c3e6945d3880fb137523fece.webp",
+   "question": "圖中，\\(\\triangle ABC\\) 和 \\(\\triangle CDE\\) 都是等邊三角形。\\(BCD\\) 是一條直線。\\(AD\\) 與 \\(BE\\) 相交於 \\(F\\) 點。\n\n\\includegraphics[width=162px]{consolidation-e4408f7fb395d3bdae173731.webp}\n\n(a) 線段 \\(AD\\) 還是 \\(BE\\) 較長？試解釋你的答案。\n\n(b) 求 \\(\\angle AFE\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-e4408f7fb395d3bdae173731.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q54": {
+  "zh-HK": {
+   "replaces": "consolidation-f12c37c76421767846dce967.webp",
+   "question": "圖中，\\(D\\) 是 \\(AC\\) 上的一點，使 \\(BD\\) 平分 \\(\\angle ABC\\)。\\(E\\) 是 \\(BC\\) 上的一點，使 \\(AE = BE\\)。\\(AE\\) 與 \\(BD\\) 相交於 \\(F\\) 點。已知 \\(AB = AC\\)。\n\n\\includegraphics[width=169px]{consolidation-c1c969614bcb95ff8fd0bf65.webp}\n\n(a) 證明 \\(\\triangle ABC \\sim \\triangle EAB\\)。\n\n(b) 證明 \\(\\triangle AFD\\) 是一個等腰三角形。",
+   "options": null,
+   "figures": [
+    "consolidation-c1c969614bcb95ff8fd0bf65.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q55": {
+  "zh-HK": {
+   "replaces": "consolidation-37f0a812e8edc45b85c4631a.webp",
+   "question": "已知 \\(\\triangle ABC\\) 是一個等腰三角形，其中 \\(AB = AC\\)。\\(D\\) 和 \\(E\\) 分別是 \\(AB\\) 和 \\(AC\\) 上的點，使 \\(BE\\) 與 \\(CD\\) 相交於 \\(F\\) 點。若 \\(BC = BE\\)、\\(AD = CD\\) 和 \\(\\angle BAC = 40^\\circ\\)，求 \\(\\angle DFE\\)。",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-10-S1-Q56": {
+  "zh-HK": {
+   "replaces": "consolidation-ddc0b88b33b6837fb2f0e8a5.webp",
+   "question": "已知 \\(\\triangle ABC\\) 是一個等腰三角形，其中 \\(AC = BC\\)。\\(D\\) 是 \\(BC\\) 上的點，使 \\(AB = AD = CD\\)，求 \\(\\angle ADB\\)。",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-10-S1-Q57": {
+  "zh-HK": {
+   "replaces": "consolidation-f76b863e69a42096114255bc.webp",
+   "question": "圖中，\\(x =\\)\n\n\\includegraphics[width=102px]{consolidation-03362f1d9da151e1af41663f.webp}",
+   "options": {
+    "A": "\\(58^\\circ\\)。",
+    "B": "\\(59^\\circ\\)。",
+    "C": "\\(61^\\circ\\)。",
+    "D": "\\(62^\\circ\\)。"
+   },
+   "figures": [
+    "consolidation-03362f1d9da151e1af41663f.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q58": {
+  "zh-HK": {
+   "replaces": "consolidation-432fc5f9c1a7216dfb784b26.webp",
+   "question": "圖中，\\(D\\) 是 \\(BC\\) 上的一點。\\(BC =\\)\n\n\\includegraphics[width=112px]{consolidation-ca67eebe7e94a540e4f4d75a.webp}",
+   "options": {
+    "A": "\\(5\\)。",
+    "B": "\\(9\\)。",
+    "C": "\\(10\\)。",
+    "D": "\\(18\\)。"
+   },
+   "figures": [
+    "consolidation-ca67eebe7e94a540e4f4d75a.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q59": {
+  "zh-HK": {
+   "replaces": "consolidation-3e1044c51310a886f4d75896.webp",
+   "question": "圖中，\\(\\triangle ABC\\) 是一個等邊三角形。\\(D\\) 和 \\(E\\) 是 \\(BC\\) 上的點，使 \\(\\angle BAD = \\angle DAE = \\angle EAC\\)。\\(x =\\)\n\n\\includegraphics[width=131px]{consolidation-02ae8d780251be35aa73f7bb.webp}",
+   "options": {
+    "A": "\\(60^\\circ\\)。",
+    "B": "\\(70^\\circ\\)。",
+    "C": "\\(75^\\circ\\)。",
+    "D": "\\(80^\\circ\\)。"
+   },
+   "figures": [
+    "consolidation-02ae8d780251be35aa73f7bb.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-270158e961b80935b39d0555.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=121px]{consolidation-034bab3859d923f6b2feffbd.webp}\n\n\\(DBC\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-034bab3859d923f6b2feffbd.webp"
+   ]
+  }
+ }
+}

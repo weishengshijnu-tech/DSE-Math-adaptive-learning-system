@@ -1,0 +1,152 @@
+{
+ "C1B-12-S2-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-de7df712ca78b2bdd34def91.webp",
+   "question": "以下背靠背幹葉圖顯示某遊戲在更新前及更新後玩家給予的評分。評分越高表示玩家的滿意度越高。\n\n\\textbf{玩家給予某遊戲的評分}\n\n\\begin{tabular}{r|c|l}更新前葉 (\\(0.1\\) 分) & 幹 (\\(1\\) 分) & 更新後葉 (\\(0.1\\) 分) \\\\ \\hline \\(a\\ 4\\) & \\(4\\) & \\(b\\) \\\\ \\(9\\ 8\\ b\\ 5\\ 3\\) & \\(5\\) & \\(3\\ 4\\ 6\\) \\\\ \\(8\\ 7\\ 6\\ 6\\ 4\\ 2\\ 1\\ 0\\) & \\(6\\) & \\(0\\ 2\\ 2\\ 3\\ 5\\ a\\) \\\\ \\(a\\ b\\ 6\\ 2\\) & \\(7\\) & \\(1\\ b\\ 7\\ 8\\ 9\\ 9\\) \\\\ \\(9\\) & \\(8\\) & \\(a\\ 8\\ 8\\ 9\\) \\end{tabular}\n\n(a) 列出 \\(a\\) 和 \\(b\\) 的所有可能組合。\n\n(b) 求遊戲更新後最高評分與最低評分之差的最小可取值。\n\n(c) 求以下情況中給予高於 \\(7.5\\) 分評分的玩家所佔的百分數。\n\n(i) 遊戲更新前\n\n(ii) 遊戲更新後\n\n(d) 遊戲製作者宣稱該遊戲的更新普遍提升了玩家的滿意度。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-12-S2-Q34": {
+  "zh-HK": {
+   "replaces": "consolidation-25e7d2a73a19c10a0844f424.webp",
+   "question": "以下幹葉圖顯示某委員會中委員的年齡：\n\n\\textbf{某委員會中委員的年齡}\n\n\\begin{tabular}{r|l}幹 (\\(10\\) 歲) & 葉 (\\(1\\) 歲) \\\\ \\hline \\(2\\) & \\(a\\ b\\) \\\\ \\(b\\) & \\(0\\ 4\\ 5\\ 8\\) \\\\ \\(4\\) & \\(2\\ 6\\ 6\\) \\\\ \\(5\\) & \\(c\\) \\end{tabular}\n\n已知該委員會中最年長與最年輕的委員的年齡之差是 \\(28\\) 歲。\n\n(a) 列出 \\(a\\) 和 \\(c\\) 的所有可能組合。\n\n(b) 求年齡大於 \\(40\\) 歲的委員佔整體的百分數。",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-12-S2-Q35": {
+  "zh-HK": {
+   "replaces": "consolidation-38d718331ce7a2cda68892ca.webp",
+   "question": "以下背靠背幹葉圖顯示某合唱團中團員的年齡：\n\n\\textbf{合唱團中團員的年齡}\n\n\\begin{tabular}{r|c|l}男團員葉 (\\(1\\) 歲) & 幹 (\\(10\\) 歲) & 女團員葉 (\\(1\\) 歲) \\\\ \\hline \\(8\\ 8\\) & \\(1\\) & \\(8\\ 9\\) \\\\ \\(8\\ 4\\ 1\\ 0\\) & \\(2\\) & \\(0\\ 5\\ 5\\ 7\\ 8\\) \\\\ \\(4\\ 2\\ 2\\) & \\(3\\) & \\(4\\ 6\\) \\\\ \\(5\\) & \\(4\\) & \\(1\\) \\end{tabular}\n\n現在選出一名男團員與一名女團員進行合唱。有多少種組合可使選出的兩名團員的年齡之差是 \\(20\\) 歲或以上？",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-12-S2-Q36": {
+  "zh-HK": {
+   "replaces": "consolidation-d1ed38983b7af5fccf4d3561.webp",
+   "question": "以下棒形圖顯示在某社交網站中 \\(6\\) 段影片的點擊播放次數。下列何者必為正確？\n\n\\includegraphics[width=318px]{consolidation-90ff4a94a0b503f3172caa82.webp}\n\n\\(\\mathrm{I}\\). 影片 \\(D\\) 的點擊播放次數是影片 \\(E\\) 的兩倍。\n\n\\(\\mathrm{II}\\). 影片 \\(F\\) 的點擊播放次數較影片 \\(A\\) 的多。\n\n\\(\\mathrm{III}\\). 多於一半的影片的點擊播放次數多於 \\(40\\,000\\) 次。",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-90ff4a94a0b503f3172caa82.webp"
+   ]
+  }
+ },
+ "C1B-12-S2-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-21bae230d8e6aa188d82113b.webp",
+   "question": "以下圓形圖顯示數學科考試中學生獲得的等級分佈。已知 \\(40\\) 名學生獲得 \\(A\\) 級。下列何者必為正確？\n\n\\includegraphics[width=251px]{consolidation-3fcbce83fbda506125115653.webp}\n\n\\(\\mathrm{I}\\). 有 \\(480\\) 名學生進行該考試。\n\n\\(\\mathrm{II}\\). \\(80\\) 名學生獲得 \\(D\\) 級。\n\n\\(\\mathrm{III}\\). 多於 \\(90\\%\\) 的學生獲得不低於 \\(D\\) 級的成績。",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-3fcbce83fbda506125115653.webp"
+   ]
+  }
+ },
+ "C1B-12-S2-Q38": {
+  "zh-HK": {
+   "replaces": "consolidation-b12878c30e75f86035cdd6c9.webp",
+   "question": "以下折線圖顯示某股票在過去 \\(5\\) 天的收市價。下列何者必為正確？\n\n\\includegraphics[width=315px]{consolidation-a9ef56bce5de9ba7f7feb76c.webp}\n\n\\(\\mathrm{I}\\). 該股票收市價的升幅在星期三最高。\n\n\\(\\mathrm{II}\\). 該股票收市價的百分減少在星期五最高。\n\n\\(\\mathrm{III}\\). 該股票收市價在星期一至星期五期間的整體百分變化是 \\(-50\\%\\)。",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-a9ef56bce5de9ba7f7feb76c.webp"
+   ]
+  }
+ },
+ "C1B-12-S2-Q39": {
+  "zh-HK": {
+   "replaces": "consolidation-0011f52dac2169b763b83e11.webp",
+   "question": "汽車 \\(A\\) 和汽車 \\(B\\) 於下午 \\(1\\) 時在一條直路上的同一點開始行駛。以下統計圖顯示該兩輛汽車在下午 \\(1\\) 時至下午 \\(5\\) 時期間所行駛的距離。下列何者必為正確？\n\n\\includegraphics[width=346px]{consolidation-4b29c0874c982128661f0766.webp}\n\n\\(\\mathrm{I}\\). 汽車 \\(B\\) 在下午 \\(1\\) 時至下午 \\(3\\) 時期間的平均速率是 \\(75\\ \\text{km/h}\\)。\n\n\\(\\mathrm{II}\\). 汽車 \\(B\\) 在下午 \\(3\\) 時至下午 \\(5\\) 時期間停留不動。\n\n\\(\\mathrm{III}\\). 汽車 \\(A\\) 與汽車 \\(B\\) 在下午 \\(4\\) 時相遇。",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-4b29c0874c982128661f0766.webp"
+   ]
+  }
+ },
+ "C1B-12-S2-Q40": {
+  "zh-HK": {
+   "replaces": "consolidation-81fccbc485da969fe52a40d5.webp",
+   "question": "以下背靠背幹葉圖顯示某些 \\(1A\\) 班和 \\(1B\\) 班學生上星期所花費的零用錢：\n\n\\textbf{上星期學生所花費的零用錢}\n\n\\begin{tabular}{r|c|l}\\(1A\\) 班葉 (\\$\\(10\\)) & 幹 (\\$\\(100\\)) & \\(1B\\) 班葉 (\\$\\(10\\)) \\\\ \\hline \\(4\\ 2\\ 1\\) & \\(4\\) & \\(8\\) \\\\ \\(8\\ 6\\ 5\\ 4\\ 0\\) & \\(5\\) & \\(3\\ 4\\ 8\\ 9\\) \\\\ \\(2\\ 1\\) & \\(6\\) & \\(3\\ 4\\ 5\\) \\\\  & \\(7\\) & \\(0\\ 8\\) \\end{tabular}\n\n上星期花了至少 \\$550 零用錢的學生佔以上學生的百分之幾？",
+   "options": {
+    "A": "\\(40\\%\\)",
+    "B": "\\(50\\%\\)",
+    "C": "\\(60\\%\\)",
+    "D": "\\(70\\%\\)"
+   },
+   "figures": []
+  }
+ },
+ "C1B-12-S2-Q41": {
+  "zh-HK": {
+   "replaces": "consolidation-03512e4e22f7fb98bdd2114b.webp",
+   "question": "以下幹葉圖顯示 \\(20\\) 名受訪者在某月用於交通上的時數分佈：\n\n\\textbf{\\(20\\) 名受訪者在某月用於交通上的時數}\n\n\\begin{tabular}{r|l}幹 (\\(10\\) 小時) & 葉 (\\(1\\) 小時) \\\\ \\hline \\(2\\) & \\(a\\ 1\\ 9\\) \\\\ \\(3\\) & \\(3\\ b\\ 4\\ 6\\ 7\\ 9\\ 9\\) \\\\ \\(4\\) & \\(0\\ a\\ a\\ b\\ 4\\) \\\\ \\(5\\) & \\(4\\ 5\\ 7\\ 8\\ 8\\) \\end{tabular}\n\n該月用於交通上的時數多於 \\(42\\) 小時的受訪者佔整體的百分之幾？",
+   "options": {
+    "A": "\\(30\\%\\)",
+    "B": "\\(35\\%\\)",
+    "C": "\\(40\\%\\)",
+    "D": "\\(45\\%\\)"
+   },
+   "figures": []
+  }
+ },
+ "C1B-12-S2-Q42": {
+  "zh-HK": {
+   "replaces": "consolidation-d78e8d1bd0db66fc054653da.webp",
+   "question": "以下背靠背幹葉圖顯示一個關於網上購物的調查中，受訪者在某月花費於網上購物的金額：\n\n\\textbf{受訪者在某月花費於網上購物的金額}\n\n\\begin{tabular}{r|c|l}男受訪者葉 (\\$\\(100\\)) & 幹 (\\$\\(1000\\)) & 女受訪者葉 (\\$\\(100\\)) \\\\ \\hline \\(3\\ 2\\ 0\\) & \\(1\\) & \\(8\\) \\\\ \\(9\\ 7\\ 6\\ 5\\ 5\\) & \\(2\\) & \\(2\\ 3\\ 8\\) \\\\ \\(1\\ 0\\) & \\(3\\) & \\(0\\ 1\\ 5\\ 9\\) \\\\  & \\(4\\) & \\(5\\ 9\\) \\end{tabular}\n\n下列何者必為正確？\n\n\\(\\mathrm{I}\\). 女受訪者在網上購物的花費一般較男受訪者的多。\n\n\\(\\mathrm{II}\\). \\(60\\%\\) 的女受訪者於該月在網上最少花費了 \\$3000 購物。\n\n\\(\\mathrm{III}\\). \\(60\\%\\) 的受訪者於該月在網上花費了多於 \\$2500 購物。",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": []
+  }
+ },
+ "C1B-12-S2-Q43": {
+  "zh-HK": {
+   "replaces": "consolidation-1fcda1c1a8894e9bd03ece09.webp",
+   "question": "以下棒形圖顯示某組學生最喜愛的科目。\n\n\\includegraphics[width=287px]{consolidation-ae9fb3f824f931fdadaa85c6.webp}\n\n以下哪個圓形圖可表示該組學生最喜愛的科目的分佈？",
+   "options": {
+    "A": "\\includegraphics[width=158px]{consolidation-b9ff42f0efe413dac89cd23c.webp}",
+    "B": "\\includegraphics[width=158px]{consolidation-2fe92c14aff8cdf6471ba8f8.webp}",
+    "C": "\\includegraphics[width=158px]{consolidation-667a5ba09f9cb340cb98ceb9.webp}",
+    "D": "\\includegraphics[width=158px]{consolidation-1e5783f5b200a84f24183929.webp}"
+   },
+   "figures": [
+    "consolidation-ae9fb3f824f931fdadaa85c6.webp",
+    "consolidation-b9ff42f0efe413dac89cd23c.webp",
+    "consolidation-2fe92c14aff8cdf6471ba8f8.webp",
+    "consolidation-667a5ba09f9cb340cb98ceb9.webp",
+    "consolidation-1e5783f5b200a84f24183929.webp"
+   ]
+  }
+ },
+ "C1B-12-S2-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-90ed758c4ee3ef59d540ee57.webp",
+   "question": "以下幹葉圖顯示某組人的體重：\n\n\\textbf{某組人的體重}\n\n\\begin{tabular}{r|l}幹 (\\(10\\) kg) & 葉 (\\(1\\) kg) \\\\ \\hline \\(4\\) & \\(0\\ 3\\ 5\\) \\\\ \\(5\\) & \\(2\\ 6\\ 6\\ 7\\ 9\\) \\\\ \\(6\\) & \\(1\\ 1\\ 3\\ 6\\ 8\\ 7\\) \\\\ \\(7\\) & \\(0\\ 0\\ 4\\ 7\\ 8\\ 8\\) \\\\ \\(8\\) & \\(2\\ 3\\) \\end{tabular}\n\n(a) 該組有多少人的體重低於 \\(60\\) kg？\n\n(b) 求最重與最輕的人的體重之差。",
+   "options": null,
+   "figures": []
+  }
+ }
+}

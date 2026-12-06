@@ -1,0 +1,122 @@
+{
+ "C2B-10-S2-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-89fe3e5b49f0fa221f2ee168.webp",
+   "question": "求圖中的 \\(\\angle AED\\)。\n\n\\includegraphics[width=144px]{consolidation-3b3313ecba8c87142e29bf5c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3b3313ecba8c87142e29bf5c.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-c2c25507fe83957e4fa29053.webp",
+   "question": "圖中，\\(DE = EF\\)。求 \\(a\\) 和 \\(b\\)。\n\n\\includegraphics[width=135px]{consolidation-db7c5d0cf61abaac91d092b9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-db7c5d0cf61abaac91d092b9.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-6cd608befb2a51aa08ccc1fe.webp",
+   "question": "圖中，\\(F\\) 是 \\(AE\\) 上的一點，使 \\(DE = EF\\)。求 \\(x\\) 和 \\(y\\)。\n\n\\includegraphics[width=133px]{consolidation-e57d129b8e4300d11e64dba8.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e57d129b8e4300d11e64dba8.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-0dbc00658f76858d89636829.webp",
+   "question": "圖中，\\(AE \\parallel CD\\)。求 \\(m\\) 和 \\(n\\)。\n\n\\includegraphics[width=161px]{consolidation-d3642bb5c57d9d1e93d5d1f8.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d3642bb5c57d9d1e93d5d1f8.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-9ebbf6e95df02b8d5ebaa24f.webp",
+   "question": "圖中，\\(BAG\\)、\\(CBH\\)、\\(ICFDJ\\) 和 \\(AEK\\) 都是直線。已知 \\(DE = DF\\) 和 \\(AE = EF\\)。求 \\(x\\)。\n\n\\includegraphics[width=175px]{consolidation-2bb77582287d2cd822895705.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2bb77582287d2cd822895705.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-94884f296452ab19ea51a6ab.webp",
+   "question": "圖中，\\(ABCDE\\) 是一個正五邊形。證明 \\(BE \\parallel CD\\)。\n\n\\includegraphics[width=114px]{consolidation-0d35997ec9d4f0c83b25f806.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0d35997ec9d4f0c83b25f806.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-24e650290573e85e5930d26c.webp",
+   "question": "以下各題中，求未知量。\n\n\\includegraphics[width=126px]{consolidation-e59a9cb58d278d45af54c011.webp}\n\n求 \\(x\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-e59a9cb58d278d45af54c011.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-9a6ab00637e616526b71a1f0.webp",
+   "question": "圖中，\\(ABCDE\\) 是一個正五邊形。證明 \\(\\triangle BCE\\) 是一個等腰三角形。\n\n\\includegraphics[width=112px]{consolidation-a223e31b9fbbc80b69f91057.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a223e31b9fbbc80b69f91057.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-58478b6fede525f557fc9bb7.webp",
+   "question": "圖中，\\(ABCDEF\\) 是一個正六邊形。證明 \\(BF \\parallel CE\\)。\n\n\\includegraphics[width=122px]{consolidation-fa64dcb5cf738c8d1af90d64.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-fa64dcb5cf738c8d1af90d64.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q32": {
+  "zh-HK": {
+   "replaces": "consolidation-904d1c804b053e809fe2a7bf.webp",
+   "question": "圖中，\\(ABCDEF\\) 是一個正六邊形。\\underline{子朗}宣稱 \\(\\triangle BDF\\) 是一個等邊三角形。你是否同意？試解釋你的答案。\n\n\\includegraphics[width=112px]{consolidation-d2e77ba5135a4a4f9bc175c6.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d2e77ba5135a4a4f9bc175c6.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-55a21097c0cc37f2e1269737.webp",
+   "question": "圖中，\\(ABCDE\\) 是一個正五邊形，而 \\(CDGF\\) 是一個正方形。\\(AC\\) 與 \\(FG\\) 相交於 \\(H\\) 點。證明 \\(CF\\) 平分 \\(\\angle BCA\\)。\n\n\\includegraphics[width=113px]{consolidation-9cac50d4df41513caa41c8ba.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9cac50d4df41513caa41c8ba.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q34": {
+  "zh-HK": {
+   "replaces": "consolidation-3fe8f251274f3e567eed9d5c.webp",
+   "question": "圖中，\\(ABCDEF\\) 是一個正六邊形，而 \\(AHIFG\\) 是一個正五邊形。求 \\(\\angle BAH\\)。\n\n\\includegraphics[width=119px]{consolidation-b837f72e6cdbce72634467d7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b837f72e6cdbce72634467d7.webp"
+   ]
+  }
+ }
+}

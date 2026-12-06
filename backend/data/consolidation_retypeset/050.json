@@ -1,0 +1,134 @@
+{
+ "C2B-09-S3-Q30": {
+  "en": {
+   "replaces": "consolidation-70e7b0a43e9d17498ef9e2f6.webp",
+   "question": "The figure shows \\(\\triangle ABC\\) where \\(AB = 82 \\mathrm{ cm}\\) and \\(AC = 36 \\mathrm{ cm}\\). \\(D\\) is the mid-point of \\(AC\\) and \\(BD = 80 \\mathrm{ cm}\\).\n\n\\includegraphics[width=192px]{consolidation-793abf72a00be92a87fb1017.webp}\n\n(a) Prove that \\(\\triangle ABC\\) is an isosceles triangle.\n\n(b) Find\n\n(i) the perimeter of \\(\\triangle ABC\\),\n\n(ii) the area of \\(\\triangle ABC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-793abf72a00be92a87fb1017.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q31": {
+  "en": {
+   "replaces": "consolidation-47087d5cf58086dd2013b9b5.webp",
+   "question": "The figure shows a parallelogram \\(ABCD\\) where \\(AD = 60 \\mathrm{ cm}\\), \\(CD = 109 \\mathrm{ cm}\\) and \\(BD = 91 \\mathrm{ cm}\\).\n\n\\includegraphics[width=196px]{consolidation-9f69176dfaf6d4a914ec75fb.webp}\n\n(a) Prove that \\(\\triangle ABD\\) is a right-angled triangle.\n\n(b) Find the area of parallelogram \\(ABCD\\).\n\n(c) Find the length of \\(AC\\).\n\n(Give the answer correct to 1 decimal place.)",
+   "options": null,
+   "figures": [
+    "consolidation-9f69176dfaf6d4a914ec75fb.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q32": {
+  "en": {
+   "replaces": "consolidation-f7ccf58d2fb5766c03dabef9.webp",
+   "question": "Calvin and Spencer drive their cars and leave point \\(A\\) at \\(1{:}00 \\mathrm{ pm}\\) together. Calvin drives from \\(A\\) to \\(B\\) along a straight road at an average speed of \\(60 \\mathrm{ km/h}\\) while Spencer drives from \\(A\\) to \\(C\\) along a straight road at an average speed of \\(45 \\mathrm{ km/h}\\). After \\(1.5\\) hours, Calvin and Spencer are \\(112.5 \\mathrm{ km}\\) apart.\n\n(a) Are roads \\(AB\\) and \\(AC\\) perpendicular to each other? Explain your answer.\n\n(b) If Calvin and Spencer leave \\(B\\) and \\(C\\) respectively at \\(2{:}30 \\mathrm{ pm}\\) and drive towards each other along a straight road \\(BC\\) at their own average speed, when will they meet?\n\n(Give the answer correct to the nearest minute.)",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-09-S3-Q33": {
+  "en": {
+   "replaces": "consolidation-db9fbe14c14de1f7f85f9552.webp",
+   "question": "Dennis and Hugo ride bicycles together. They leave point \\(P\\) at the same time. Dennis rides at an average speed of \\(6 \\mathrm{ m/s}\\) for \\(55\\) seconds from \\(P\\) to \\(Q\\) in a straight line while Hugo rides at an average speed of \\(6.1 \\mathrm{ m/s}\\) for \\(55\\) seconds from \\(P\\) to \\(R\\) in a straight line. Then they ride towards each other directly at their own speed and they meet after \\(5\\) seconds.\n\n\\includegraphics[width=265px]{consolidation-6f6f478a9c8c7115c32f26fc.webp}\n\n(a) Find the length of \\(QR\\).\n\n(b) Prove that \\(\\triangle PQR\\) is a right-angled triangle.",
+   "options": null,
+   "figures": [
+    "consolidation-6f6f478a9c8c7115c32f26fc.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q34": {
+  "en": {
+   "replaces": "consolidation-5ac8ce83c63a3aa35df81458.webp",
+   "question": "The figure shows a quadrilateral \\(PQRS\\) which is the base of a right prism. It is given that the height of the prism is \\(15 \\mathrm{ cm}\\). Find the volume of the prism.\n\n\\includegraphics[width=234px]{consolidation-085e853caddead93f31314cb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-085e853caddead93f31314cb.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q35": {
+  "en": {
+   "replaces": "consolidation-596ae11dfeea608349286777.webp",
+   "question": "\\(A\\), \\(B\\), \\(C\\), \\(D\\) and \\(E\\) are five points on a plane.\n\n\\includegraphics[width=238px]{consolidation-79d70afcb95acd274e740ac1.webp}\n\n(a) Find the perimeter of pentagon \\(ABCDE\\).\n\n(b) Find the area of pentagon \\(ABCDE\\).",
+   "options": null,
+   "figures": [
+    "consolidation-79d70afcb95acd274e740ac1.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q36": {
+  "en": {
+   "replaces": "consolidation-2043149799b4f61c79aad777.webp",
+   "question": "The figure shows a triangular park \\(PQR\\) where \\(PQ = 117 \\mathrm{ m}\\), \\(QR = 240 \\mathrm{ m}\\) and \\(RP = 267 \\mathrm{ m}\\). \\(M\\) is the mid-point of \\(PQ\\).\n\n\\includegraphics[width=206px]{consolidation-11ebae6fa02303521e8f8331.webp}\n\n(a) Find the length of \\(MR\\).\n\n(b) \\(S\\) is a point lying on \\(PR\\) such that \\(MS \\perp PR\\). Find the length of \\(MS\\).\n\n(Give the answers correct to 3 significant figures.)",
+   "options": null,
+   "figures": [
+    "consolidation-11ebae6fa02303521e8f8331.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q37": {
+  "en": {
+   "replaces": "consolidation-ebe987066b05326ccaea7a2c.webp",
+   "question": "The lengths of the three sides of \\(\\triangle ABC\\) are \\(m^2 - n^2\\), \\(2mn\\) and \\(m^2 + n^2\\) respectively, where \\(m\\) and \\(n\\) are positive integers and \\(m > n\\).\n\n(a) Prove that \\(\\triangle ABC\\) is a right-angled triangle.\n\n(b) Suppose that the lengths of the three sides of \\(\\triangle PQR\\) are \\(6x\\), \\(x^2 - 9\\) and \\(x^2 + 9\\) respectively, where \\(x\\) is an integer greater than \\(3\\).\n\n(i) Is \\(\\triangle PQR\\) a right-angled triangle? Explain your answer.\n\n(ii) Flora claims that the area of \\(\\triangle PQR\\) can never be less than \\(90\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-09-S3-Q38": {
+  "en": {
+   "replaces": "consolidation-693bb8543e5094a94bdc40d8.webp",
+   "question": "Which of the following is \\textbf{NOT} a right-angled triangle?",
+   "options": {
+    "A": "\\includegraphics[width=102px]{consolidation-07719fdd33d7a6fe06e723b9.webp}",
+    "B": "\\includegraphics[width=136px]{consolidation-f9cccc8b21fe04a83d7eac4a.webp}",
+    "C": "\\includegraphics[width=108px]{consolidation-96b55a02f2b0e93c74c10b0d.webp}",
+    "D": "\\includegraphics[width=161px]{consolidation-777982161d16bd419f607031.webp}"
+   },
+   "figures": [
+    "consolidation-07719fdd33d7a6fe06e723b9.webp",
+    "consolidation-f9cccc8b21fe04a83d7eac4a.webp",
+    "consolidation-96b55a02f2b0e93c74c10b0d.webp",
+    "consolidation-777982161d16bd419f607031.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q39": {
+  "en": {
+   "replaces": "consolidation-53f830afaa3d973e1d1dbea6.webp",
+   "question": "In \\(\\triangle ABC\\), \\(AB = 8\\), \\(BC = 17\\) and \\(AC = 15\\). Which of the following must be true?\n\nI. \\(\\angle A = 90^\\circ\\)\n\nII. \\(\\angle A = \\angle B + \\angle C\\)\n\nIII. The area of \\(\\triangle ABC\\) is \\(60\\).",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": []
+  }
+ },
+ "C2B-09-S3-Q4": {
+  "en": {
+   "replaces": "consolidation-f4c04262613734ac981e417c.webp",
+   "question": "Determine whether each of the following triangles is a right-angled triangle. If it is, state which angle is a right angle. \\textbf{(\\(1 - 9\\))}\n\n\\includegraphics[width=192px]{consolidation-71d8b3946892e86113ce12fa.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-71d8b3946892e86113ce12fa.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q40": {
+  "en": {
+   "replaces": "consolidation-d96de2687de80d60f0472ada.webp",
+   "question": "In the figure, \\(ABC\\) is a straight line. If \\(BC = 14 \\mathrm{ cm}\\), \\(BD = 48 \\mathrm{ cm}\\), \\(CD = 50 \\mathrm{ cm}\\) and \\(AD = 73 \\mathrm{ cm}\\), then \\(AB =\\)\n\n\\includegraphics[width=138px]{consolidation-93865f3595c717f6c68dc9ca.webp}",
+   "options": {
+    "A": "\\(50 \\mathrm{ cm}\\)",
+    "B": "\\(53 \\mathrm{ cm}\\)",
+    "C": "\\(55 \\mathrm{ cm}\\)",
+    "D": "\\(59 \\mathrm{ cm}\\)"
+   },
+   "figures": [
+    "consolidation-93865f3595c717f6c68dc9ca.webp"
+   ]
+  }
+ }
+}

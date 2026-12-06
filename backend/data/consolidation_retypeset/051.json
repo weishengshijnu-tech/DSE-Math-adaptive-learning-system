@@ -1,0 +1,124 @@
+{
+ "C2B-09-S3-Q41": {
+  "en": {
+   "replaces": "consolidation-81bdd459b505af7df2d10b3a.webp",
+   "question": "The figure shows a quadrilateral \\(ABCD\\). If \\(AB = 89 \\mathrm{ cm}\\), \\(BC = 15 \\mathrm{ cm}\\), \\(CD = 36 \\mathrm{ cm}\\), \\(AD = 80 \\mathrm{ cm}\\) and \\(\\angle ADB = 90^\\circ\\), find the area of quadrilateral \\(ABCD\\).\n\n\\includegraphics[width=156px]{consolidation-d2e9aa542e3d63fcfad75621.webp}",
+   "options": {
+    "A": "\\(1302 \\mathrm{ cm}^2\\)",
+    "B": "\\(1830 \\mathrm{ cm}^2\\)",
+    "C": "\\(2604 \\mathrm{ cm}^2\\)",
+    "D": "\\(3660 \\mathrm{ cm}^2\\)"
+   },
+   "figures": [
+    "consolidation-d2e9aa542e3d63fcfad75621.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q42": {
+  "en": {
+   "replaces": "consolidation-285c786c5080bb09a60a8cc5.webp",
+   "question": "The figure shows a trapezium \\(ABCD\\) with \\(AD \\parallel BC\\). If \\(AB = 105 \\mathrm{ cm}\\), \\(BC = 43 \\mathrm{ cm}\\), \\(CD = 88 \\mathrm{ cm}\\) and \\(AD = 180 \\mathrm{ cm}\\), find the area of trapezium \\(ABCD\\).\n\n\\includegraphics[width=265px]{consolidation-860f29fff95807a0d4054f94.webp}",
+   "options": {
+    "A": "\\(5723\\frac{2}{3} \\mathrm{ cm}^2\\)",
+    "B": "\\(8404 \\mathrm{ cm}^2\\)",
+    "C": "\\(9031\\frac{1}{2} \\mathrm{ cm}^2\\)",
+    "D": "It cannot be determined."
+   },
+   "figures": [
+    "consolidation-860f29fff95807a0d4054f94.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q5": {
+  "en": {
+   "replaces": "consolidation-3bf528538d4f159a87610bf7.webp",
+   "question": "Determine whether each of the following triangles is a right-angled triangle. If it is, state which angle is a right angle. \\textbf{(\\(1 - 9\\))}\n\n\\includegraphics[width=189px]{consolidation-d2225d125d36cea780a9f359.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d2225d125d36cea780a9f359.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q6": {
+  "en": {
+   "replaces": "consolidation-a4adc202dbf787e1d0eda1e3.webp",
+   "question": "Determine whether each of the following triangles is a right-angled triangle. If it is, state which angle is a right angle. \\textbf{(\\(1 - 9\\))}\n\n\\includegraphics[width=186px]{consolidation-e723b4e84a45d2ddbe6be2bf.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e723b4e84a45d2ddbe6be2bf.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q7": {
+  "en": {
+   "replaces": "consolidation-25ea772a76442142dbc0b71c.webp",
+   "question": "Determine whether each of the following triangles is a right-angled triangle. If it is, state which angle is a right angle. \\textbf{(\\(1 - 9\\))}\n\n\\includegraphics[width=178px]{consolidation-eda32abc110edc57058f0a83.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-eda32abc110edc57058f0a83.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q8": {
+  "en": {
+   "replaces": "consolidation-446fdcb4216f2664b40adfd5.webp",
+   "question": "Determine whether each of the following triangles is a right-angled triangle. If it is, state which angle is a right angle. \\textbf{(\\(1 - 9\\))}\n\n\\includegraphics[width=178px]{consolidation-a141001035882b62ddee32fe.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a141001035882b62ddee32fe.webp"
+   ]
+  }
+ },
+ "C2B-09-S3-Q9": {
+  "en": {
+   "replaces": "consolidation-2d9b294d9669385d3cb01164.webp",
+   "question": "Determine whether each of the following triangles is a right-angled triangle. If it is, state which angle is a right angle. \\textbf{(\\(1 - 9\\))}\n\n\\includegraphics[width=172px]{consolidation-258db3fa48c02a1f98ff4bb7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-258db3fa48c02a1f98ff4bb7.webp"
+   ]
+  }
+ },
+ "C2B-09-S4-Q57": {
+  "en": {
+   "replaces": "consolidation-0b697eff30e6e62838b5a9f7.webp",
+   "question": "(a) Rationalize the denominator of \\(\\dfrac{16}{3\\sqrt{2}}\\).\n\n(b) Hence, simplify \\(\\dfrac{16}{3\\sqrt{2}} - \\sqrt{32} + \\dfrac{\\sqrt{98}}{2}\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-09-S4-Q58": {
+  "en": {
+   "replaces": "consolidation-b58a9a4ea5814bb7b6ef7d9a.webp",
+   "question": "(a) Simplify \\((1 + \\sqrt{2})(1 - \\sqrt{2})\\).\n\n(b) Hence, rationalize the denominator of \\(\\dfrac{1}{1 - \\sqrt{2}}\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-09-S4-Q59": {
+  "en": {
+   "replaces": "consolidation-d5ae9973c789ff065dd1fde6.webp",
+   "question": "It is given that \\(x = \\sqrt{8} \\times \\sqrt{10} \\times \\sqrt{y}\\), where \\(y\\) is a rational number. Find one possible value of \\(y\\) for each of the following conditions.\n\n(a) \\(x\\) is an integer.\n\n(b) \\(x\\) is a proper fraction.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-09-S4-Q60": {
+  "en": {
+   "replaces": "consolidation-fc737fcfdbb8fa80214cd009.webp",
+   "question": "It is given that \\((\\sqrt{a} + \\sqrt{b})^2 = 9 + 6\\sqrt{2}\\), where \\(a\\) and \\(b\\) are positive integers and \\(a > b > 0\\). Find the values of \\(a\\) and \\(b\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-09-S4-Q61": {
+  "en": {
+   "replaces": "consolidation-35c52de4c271b3f5ed8845c0.webp",
+   "question": "The figure shows a trapezium where \\(AB = \\dfrac{(\\sqrt{x} + \\sqrt{y})^2}{54}\\), \\(BC = \\sqrt{y}\\), \\(AD = \\sqrt{x}\\) and \\(CD = 4\\). It is given that the area of the trapezium \\(ABCD\\) is \\(\\sqrt{108}\\).\n\n\\includegraphics[width=262px]{consolidation-879ba4dfdf5a63bb18068d1c.webp}\n\n(a) Prove that\n\n(i) \\(\\sqrt{x} + \\sqrt{y} = \\sqrt{108}\\),\n\n(ii) \\(\\sqrt{x} - \\sqrt{y} = \\sqrt{12}\\).\n\n(b) Is it possible to find the values of \\(x\\) and \\(y\\)? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-879ba4dfdf5a63bb18068d1c.webp"
+   ]
+  }
+ }
+}

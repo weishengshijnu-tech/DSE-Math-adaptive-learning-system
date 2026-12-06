@@ -1,0 +1,162 @@
+{
+ "C1B-12-S2-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-914590dda6a45c5a23cd828b.webp",
+   "question": "以下幹葉圖顯示某些國家今年的通脹率：\n\n\\includegraphics[width=224px]{consolidation-9effe0ec0a73aa52e5c7daff.webp}\n\n(a) 多少個國家今年的通脹率高於 \\(3\\%\\)？\n\n(b) 多少個國家今年的通脹率低於 \\(1.5\\%\\)？",
+   "options": null,
+   "figures": [
+    "consolidation-9effe0ec0a73aa52e5c7daff.webp"
+   ]
+  }
+ },
+ "C1B-12-S2-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-b7fd970990461a8584be2c24.webp",
+   "question": "以下統計圖顯示去年五月份至九月份期間某店的盈利與平均氣溫：\n\n\\includegraphics[width=508px]{consolidation-6a77ddfdef8e61f839302443.webp}\n\n(a) 哪月份該店的盈利最高？該月份的盈利是多少？\n\n(b) 哪月份的平均氣溫最高？該月份的平均氣溫是多少？\n\n(c) 試提出一類該店主要售賣的貨品，並解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-6a77ddfdef8e61f839302443.webp"
+   ]
+  }
+ },
+ "C2A-07-S1-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-2cd705127115977118e40732.webp",
+   "question": "下表顯示一組人士的身高：\n\n\\begin{tabular}{|c|c|c|c|c|c|}\\hline\n身高（\\(\\mathrm{cm}\\)） & 下組限（\\(\\mathrm{cm}\\)） & 上組限（\\(\\mathrm{cm}\\)） & 組界（\\(\\mathrm{cm}\\)） & 組中點（\\(\\mathrm{cm}\\)） & 頻數 \\\\ \\hline\n\\(141-150\\) &  &  &  &  & \\(4\\) \\\\ \\hline\n\\(151-160\\) & \\(151\\) & \\(160\\) &  &  & \\(6\\) \\\\ \\hline\n\\(161-170\\) &  &  &  &  & \\(16\\) \\\\ \\hline\n\\(171-180\\) &  &  &  &  & \\(14\\) \\\\ \\hline\n\\(181-190\\) &  &  &  &  & \\(3\\) \\\\ \\hline\n\\end{tabular}\n\n(a) 完成以上頻數分佈表。\n\n(b) 數據 \\(170.5\\ \\mathrm{cm}\\) 屬於哪個組區間？\n\n(c) 哪個組區間的頻數最高？",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-c59c8f77d7de50bc7686ca2d.webp",
+   "question": "The following table shows the distribution of the heights of a group of people.\n\n\\begin{tabular}{|c|c|c|c|c|c|}\\hline\nHeight (\\(\\mathrm{cm}\\)) & Lower class limit (\\(\\mathrm{cm}\\)) & Upper class limit (\\(\\mathrm{cm}\\)) & Class boundaries (\\(\\mathrm{cm}\\)) & Class mark (\\(\\mathrm{cm}\\)) & Frequency \\\\ \\hline\n\\(141-150\\) &  &  &  &  & \\(4\\) \\\\ \\hline\n\\(151-160\\) & \\(151\\) & \\(160\\) &  &  & \\(6\\) \\\\ \\hline\n\\(161-170\\) &  &  &  &  & \\(16\\) \\\\ \\hline\n\\(171-180\\) &  &  &  &  & \\(14\\) \\\\ \\hline\n\\(181-190\\) &  &  &  &  & \\(3\\) \\\\ \\hline\n\\end{tabular}\n\n(a) Complete the above frequency distribution table.\n\n(b) Which class interval does the datum \\(170.5\\ \\mathrm{cm}\\) belong to?\n\n(c) Which class interval has the highest frequency?",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S1-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-c979ad7070d5e190509f493e.webp",
+   "question": "以下數據是某道路上汽車的平均速率（準確至最接近的 \\(\\mathrm{km/h}\\)）：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|}\\hline\n\\(32\\) & \\(63\\) & \\(45\\) & \\(40\\) & \\(62\\) & \\(65\\) & \\(68\\) & \\(52\\) & \\(69\\) \\\\ \\hline\n\\(59\\) & \\(52\\) & \\(53\\) & \\(37\\) & \\(62\\) & \\(62\\) & \\(46\\) & \\(46\\) & \\(41\\) \\\\ \\hline\n\\end{tabular}\n\n(a) 製作一個包括組界和組中點的頻數分佈表。以 \\(31-40\\ \\mathrm{km/h}\\) 為第一個組區間、\\(41-50\\ \\mathrm{km/h}\\) 為第二個組區間，如此類推。\n\n(b) 製作一個直方圖來表達以上數據。\n\n(c) 哪組的頻數最高？寫出該組的組中點。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-5d0dd660c198c401a13f1676.webp",
+   "question": "The following data show the average speeds (correct to the nearest \\(\\mathrm{km/h}\\)) of the vehicles on a road.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|}\\hline\n\\(32\\) & \\(63\\) & \\(45\\) & \\(40\\) & \\(62\\) & \\(65\\) & \\(68\\) & \\(52\\) & \\(69\\) \\\\ \\hline\n\\(59\\) & \\(52\\) & \\(53\\) & \\(37\\) & \\(62\\) & \\(62\\) & \\(46\\) & \\(46\\) & \\(41\\) \\\\ \\hline\n\\end{tabular}\n\n(a) Using \\(31-40\\ \\mathrm{km/h}\\), \\(41-50\\ \\mathrm{km/h}\\), etc. as the class intervals, construct a frequency distribution table including class boundaries and class marks.\n\n(b) Draw a histogram to present the data.\n\n(c) Which class has the highest frequency? State the class mark.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S1-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-ccc37388968b744af6b6f7cc.webp",
+   "question": "以下數據是學生解答一條數學題所需的時間（準確至最接近的秒）：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline\n\\(30\\) & \\(32\\) & \\(45\\) & \\(43\\) & \\(38\\) & \\(41\\) & \\(52\\) & \\(48\\) \\\\ \\hline\n\\(31\\) & \\(42\\) & \\(53\\) & \\(37\\) & \\(28\\) & \\(33\\) & \\(50\\) & \\(54\\) \\\\ \\hline\n\\end{tabular}\n\n(a) 製作一個包括組界和組中點的頻數分佈表。以 \\(26-30\\) 秒為第一個組區間、\\(31-35\\) 秒為第二個組區間，如此類推。\n\n(b) 製作一個頻數多邊形來表達以上數據。\n\n(c) 哪一組的頻數最高？寫出該組的組中點。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-10247dbff81225c84c441d71.webp",
+   "question": "The following data show the times (correct to the nearest \\(\\mathrm{s}\\)) required for students to solve a Math problem.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline\n\\(30\\) & \\(32\\) & \\(45\\) & \\(43\\) & \\(38\\) & \\(41\\) & \\(52\\) & \\(48\\) \\\\ \\hline\n\\(31\\) & \\(42\\) & \\(53\\) & \\(37\\) & \\(28\\) & \\(33\\) & \\(50\\) & \\(54\\) \\\\ \\hline\n\\end{tabular}\n\n(a) Using \\(26-30\\ \\mathrm{s}\\), \\(31-35\\ \\mathrm{s}\\), etc. as the class intervals, construct a frequency distribution table including class boundaries and class marks.\n\n(b) Draw a frequency polygon to present the data.\n\n(c) Which class has the highest frequency? State the class mark.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S1-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-e7a3fb4b3999545a417ad86a.webp",
+   "question": "以下頻數分佈表顯示某公司員工的月薪分佈：\n\n\\begin{tabular}{|c|c|}\\hline\n月薪（\\$） & 頻數 \\\\ \\hline\n\\(10\\,001-15\\,000\\) & \\(30\\) \\\\ \\hline\n\\(15\\,001-20\\,000\\) & \\(70\\) \\\\ \\hline\n\\(20\\,001-25\\,000\\) & \\(90\\) \\\\ \\hline\n\\(25\\,001-30\\,000\\) & \\(40\\) \\\\ \\hline\n\\end{tabular}\n\n(a) 製作一個頻數多邊形來表達以上數據。\n\n(b) 用鐘形還是 M 形來形容該頻數多邊形的形狀較貼切？",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-2222e0f8021d1d1b7b2a69bd.webp",
+   "question": "The following frequency distribution table shows the distribution of the monthly salaries of the staff members in a company.\n\n\\begin{tabular}{|c|c|}\\hline\nMonthly salary (\\$) & Frequency \\\\ \\hline\n\\(10\\,001-15\\,000\\) & \\(30\\) \\\\ \\hline\n\\(15\\,001-20\\,000\\) & \\(70\\) \\\\ \\hline\n\\(20\\,001-25\\,000\\) & \\(90\\) \\\\ \\hline\n\\(25\\,001-30\\,000\\) & \\(40\\) \\\\ \\hline\n\\end{tabular}\n\n(a) Draw a frequency polygon to present the above data.\n\n(b) Which description about the shape of the frequency polygon, bell-shape or M-shape, is more suitable?",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S1-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-85a36fd1045838c966f8ae99.webp",
+   "question": "以下頻數分佈表顯示某商店中一些紀念品的售價分佈：\n\n\\begin{tabular}{|c|c|}\\hline\n售價（\\$） & 頻數 \\\\ \\hline\n\\(301-400\\) & \\(3\\) \\\\ \\hline\n\\(401-500\\) & \\(8\\) \\\\ \\hline\n\\(501-600\\) & \\(2\\) \\\\ \\hline\n\\(601-700\\) & \\(7\\) \\\\ \\hline\n\\(701-800\\) & \\(4\\) \\\\ \\hline\n\\end{tabular}\n\n(a) 製作一個頻數多邊形來表達以上數據。\n\n(b) 用鐘形還是 M 形來形容該頻數多邊形的形狀較貼切？",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-16774a0c422eea2268fc7348.webp",
+   "question": "The following frequency distribution table shows the distribution of the prices of some souvenirs in a shop.\n\n\\begin{tabular}{|c|c|}\\hline\nPrice (\\$) & Frequency \\\\ \\hline\n\\(301-400\\) & \\(3\\) \\\\ \\hline\n\\(401-500\\) & \\(8\\) \\\\ \\hline\n\\(501-600\\) & \\(2\\) \\\\ \\hline\n\\(601-700\\) & \\(7\\) \\\\ \\hline\n\\(701-800\\) & \\(4\\) \\\\ \\hline\n\\end{tabular}\n\n(a) Draw a frequency polygon to present the above data.\n\n(b) Which description about the shape of the frequency polygon, bell-shape or M-shape, is more suitable?",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S1-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-66fa7a1ccae1040b48de4154.webp",
+   "question": "以下數據是 \\(16\\) 人以鍵盤打 \\(70\\) 字所需的時間（準確至最接近的秒）：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline\n\\(53\\) & \\(60\\) & \\(78\\) & \\(66\\) & \\(72\\) & \\(75\\) & \\(77\\) & \\(74\\) \\\\ \\hline\n\\(75\\) & \\(68\\) & \\(64\\) & \\(72\\) & \\(71\\) & \\(70\\) & \\(61\\) & \\(66\\) \\\\ \\hline\n\\end{tabular}\n\n(a) 製作一個包括組界和組中點的頻數分佈表。以 \\(51-55\\) 秒為第一個組區間、\\(56-60\\) 秒為第二個組區間，如此類推。\n\n(b) 哪個組區間的頻數最高？\n\n(c) 需要至少 \\(70.5\\) 秒打 \\(70\\) 字的人佔整體的百分之幾？",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-95563e6434dac5914265f252.webp",
+   "question": "The following data show the times (correct to the nearest \\(\\mathrm{s}\\)) required for \\(16\\) people to type \\(70\\) words.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline\n\\(53\\) & \\(60\\) & \\(78\\) & \\(66\\) & \\(72\\) & \\(75\\) & \\(77\\) & \\(74\\) \\\\ \\hline\n\\(75\\) & \\(68\\) & \\(64\\) & \\(72\\) & \\(71\\) & \\(70\\) & \\(61\\) & \\(66\\) \\\\ \\hline\n\\end{tabular}\n\n(a) Using \\(51-55\\ \\mathrm{s}\\), \\(56-60\\ \\mathrm{s}\\), etc. as the class intervals, construct a frequency distribution table including class boundaries and class marks.\n\n(b) Which class interval has the highest frequency?\n\n(c) What percentage of the people type \\(70\\) words in at least \\(70.5\\ \\mathrm{s}\\)?",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S1-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-e34e9e6da34eb9ad2be3d738.webp",
+   "question": "以下數據是某商店中 \\(20\\) 款台式飲品的售價（以 \\(\\$\\) 為單位）：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}\\hline\n\\(22\\) & \\(25\\) & \\(18\\) & \\(19\\) & \\(27\\) & \\(32\\) & \\(33\\) & \\(22\\) & \\(20\\) & \\(16\\) \\\\ \\hline\n\\(18\\) & \\(34\\) & \\(29\\) & \\(28\\) & \\(31\\) & \\(27\\) & \\(33\\) & \\(27\\) & \\(28\\) & \\(27\\) \\\\ \\hline\n\\end{tabular}\n\n(a) 製作一個包括組界和組中點的頻數分佈表。以 \\(\\$15-\\$19\\) 為第一個組區間、\\(\\$20-\\$24\\) 為第二個組區間，如此類推。\n\n(b) 哪個組區間的頻數最高？\n\n(c) 售價在 \\(\\$29.5\\) 或以上的台式飲品佔整體的百分之幾？",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-0ca1c25dd2ab56929d934e0f.webp",
+   "question": "The following data show the prices (in \\(\\$\\)) of \\(20\\) types of Taiwanese drinks in a shop.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}\\hline\n\\(22\\) & \\(25\\) & \\(18\\) & \\(19\\) & \\(27\\) & \\(32\\) & \\(33\\) & \\(22\\) & \\(20\\) & \\(16\\) \\\\ \\hline\n\\(18\\) & \\(34\\) & \\(29\\) & \\(28\\) & \\(31\\) & \\(27\\) & \\(33\\) & \\(27\\) & \\(28\\) & \\(27\\) \\\\ \\hline\n\\end{tabular}\n\n(a) Using \\(\\$15-\\$19\\), \\(\\$20-\\$24\\), etc. as the class intervals, construct a frequency distribution table including class boundaries and class marks.\n\n(b) Which class interval has the highest frequency?\n\n(c) What percentage of the Taiwanese drinks are sold at a price of \\(\\$29.5\\) or above?",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S1-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-0c3f250e6ea5633a9c50b438.webp",
+   "question": "以下數據是學生在某英文科考試中的得分（以分為單位）：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}\\hline\n\\(74\\) & \\(81\\) & \\(90\\) & \\(56\\) & \\(81\\) & \\(71\\) & \\(64\\) & \\(78\\) & \\(74\\) & \\(62\\) \\\\ \\hline\n\\(92\\) & \\(82\\) & \\(53\\) & \\(54\\) & \\(94\\) & \\(84\\) & \\(78\\) & \\(92\\) & \\(82\\) & \\(65\\) \\\\ \\hline\n\\(95\\) & \\(51\\) & \\(69\\) & \\(90\\) & \\(56\\) & \\(54\\) & \\(81\\) & \\(90\\) & \\(55\\) & \\(58\\) \\\\ \\hline\n\\end{tabular}\n\n(a) 製作一個包括組界和組中點的頻數分佈表。以 \\(51-60\\) 分為第一個組區間、\\(61-70\\) 分為第二個組區間，如此類推。\n\n(b) 哪個組區間的頻數最高？寫出該組的組界和組中點。\n\n(c) 得分低於 \\(70.5\\) 分的學生佔整體的百分之幾？",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-428b3e825c5134e70e90668e.webp",
+   "question": "The following data show the scores (in marks) of students in an English examination.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}\\hline\n\\(74\\) & \\(81\\) & \\(90\\) & \\(56\\) & \\(81\\) & \\(71\\) & \\(64\\) & \\(78\\) & \\(74\\) & \\(62\\) \\\\ \\hline\n\\(92\\) & \\(82\\) & \\(53\\) & \\(54\\) & \\(94\\) & \\(84\\) & \\(78\\) & \\(92\\) & \\(82\\) & \\(65\\) \\\\ \\hline\n\\(95\\) & \\(51\\) & \\(69\\) & \\(90\\) & \\(56\\) & \\(54\\) & \\(81\\) & \\(90\\) & \\(55\\) & \\(58\\) \\\\ \\hline\n\\end{tabular}\n\n(a) Using \\(51-60\\ \\mathrm{marks}\\), \\(61-70\\ \\mathrm{marks}\\), etc. as the class intervals, construct a frequency distribution table including class boundaries and class marks.\n\n(b) Which class interval has the highest frequency? State the class boundaries and the class mark.\n\n(c) What percentage of the students got lower than \\(70.5\\ \\mathrm{marks}\\)?",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S1-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-8d6c382a2c2b5f1ab2756785.webp",
+   "question": "以下數據是 \\(16\\) 款漢堡包每 \\(100\\ \\mathrm{g}\\) 所含的卡路里（準確至最接近的 \\(\\mathrm{kcal}\\)）：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline\n\\(295\\) & \\(305\\) & \\(315\\) & \\(298\\) & \\(278\\) & \\(309\\) & \\(318\\) & \\(275\\) \\\\ \\hline\n\\(296\\) & \\(304\\) & \\(276\\) & \\(283\\) & \\(288\\) & \\(303\\) & \\(320\\) & \\(310\\) \\\\ \\hline\n\\end{tabular}\n\n(a) 製作一個包括組界和組中點的頻數分佈表。以 \\(271-280\\ \\mathrm{kcal}\\) 為第一個組區間、\\(281-290\\ \\mathrm{kcal}\\) 為第二個組區間，如此類推。\n\n(b) 哪個組區間的頻數最高？寫出該組的組界和組中點。\n\n(c) 最後一組的組界和組中點是多少？\n\n(d) 每 \\(100\\ \\mathrm{g}\\) 所含的卡路里至少是 \\(300.5\\ \\mathrm{kcal}\\) 的漢堡包佔整體的百分之幾？",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-0323298b41c0c8322b6f3f84.webp",
+   "question": "The following data show the calories (correct to the nearest \\(\\mathrm{kcal}\\)) per \\(100\\ \\mathrm{g}\\) of \\(16\\) types of hamburgers.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline\n\\(295\\) & \\(305\\) & \\(315\\) & \\(298\\) & \\(278\\) & \\(309\\) & \\(318\\) & \\(275\\) \\\\ \\hline\n\\(296\\) & \\(304\\) & \\(276\\) & \\(283\\) & \\(288\\) & \\(303\\) & \\(320\\) & \\(310\\) \\\\ \\hline\n\\end{tabular}\n\n(a) Using \\(271-280\\ \\mathrm{kcal}\\), \\(281-290\\ \\mathrm{kcal}\\), etc. as the class intervals, construct a frequency distribution table including class boundaries and class marks.\n\n(b) Which class interval has the highest frequency? State the class boundaries and the class mark.\n\n(c) What are the class boundaries and the class mark of the last class?\n\n(d) What percentage of the hamburgers have at least \\(300.5\\ \\mathrm{kcal}\\) calories per \\(100\\ \\mathrm{g}\\)?",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S1-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-6ccd27434cd00025f5c1128f.webp",
+   "question": "以下數據是 \\underline{香港} 過去 \\(28\\) 天的相對濕度（準確至最接近的 \\(\\%\\)）：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|}\\hline\n\\(80\\) & \\(72\\) & \\(70\\) & \\(65\\) & \\(79\\) & \\(56\\) & \\(45\\) \\\\ \\hline\n\\(76\\) & \\(81\\) & \\(80\\) & \\(48\\) & \\(58\\) & \\(72\\) & \\(46\\) \\\\ \\hline\n\\(65\\) & \\(82\\) & \\(64\\) & \\(81\\) & \\(66\\) & \\(60\\) & \\(66\\) \\\\ \\hline\n\\(68\\) & \\(63\\) & \\(70\\) & \\(44\\) & \\(59\\) & \\(63\\) & \\(87\\) \\\\ \\hline\n\\end{tabular}\n\n(a) 製作一個包括組界和組中點的頻數分佈表。以 \\(40\\%-49\\%\\) 為第一個組區間、\\(50\\%-59\\%\\) 為第二個組區間，如此類推。\n\n(b) 哪個組區間的頻數最高？寫出該組的組界和組中點。\n\n(c) 最後一組的組界和組中點是多少？\n\n(d) 相對濕度低於 \\(59.5\\%\\) 的日子佔百分之幾？",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-1b3c3a52439790dfcde9a751.webp",
+   "question": "The following data show the relative humidity (correct to the nearest \\(\\%\\)) of Hong Kong in the past \\(28\\) days.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|}\\hline\n\\(80\\) & \\(72\\) & \\(70\\) & \\(65\\) & \\(79\\) & \\(56\\) & \\(45\\) \\\\ \\hline\n\\(76\\) & \\(81\\) & \\(80\\) & \\(48\\) & \\(58\\) & \\(72\\) & \\(46\\) \\\\ \\hline\n\\(65\\) & \\(82\\) & \\(64\\) & \\(81\\) & \\(66\\) & \\(60\\) & \\(66\\) \\\\ \\hline\n\\(68\\) & \\(63\\) & \\(70\\) & \\(44\\) & \\(59\\) & \\(63\\) & \\(87\\) \\\\ \\hline\n\\end{tabular}\n\n(a) Using \\(40\\%-49\\%\\), \\(50\\%-59\\%\\), etc. as the class intervals, construct a frequency distribution table including class boundaries and class marks.\n\n(b) Which class interval has the highest frequency? State the class boundaries and the class mark.\n\n(c) What are the class boundaries and the class mark of the last class?\n\n(d) What percentage of the days had a relative humidity below \\(59.5\\%\\)?",
+   "options": null,
+   "figures": []
+  }
+ }
+}

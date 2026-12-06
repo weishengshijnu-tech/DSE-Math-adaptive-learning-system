@@ -1,0 +1,122 @@
+{
+ "C2B-10-S1-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-2ba43e61382eb1e8991d97ec.webp",
+   "question": "證明 \\(\\triangle ABC\\) 是一個等腰三角形。\n\n\\includegraphics[width=144px]{consolidation-5493af0f7e61db106650e506.webp}\n\n\\(ACD\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-5493af0f7e61db106650e506.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-432beb1b6eeb687f742726ea.webp",
+   "question": "證明 \\(\\triangle ABC\\) 是一個等腰三角形。\n\n\\includegraphics[width=172px]{consolidation-5081b4d00bcef383d2082097.webp}\n\n\\(DCE\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-5081b4d00bcef383d2082097.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-520cddb9137b887d501ed47f.webp",
+   "question": "證明 \\(\\triangle ABC\\) 是一個等腰三角形。\n\n\\includegraphics[width=130px]{consolidation-568916ab80d5ff993e8c06ea.webp}\n\n\\(DBCE\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-568916ab80d5ff993e8c06ea.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-fa9450f0db61c4fa93951377.webp",
+   "question": "求 \\(x\\) 的值。\n\n\\includegraphics[width=96px]{consolidation-e4d15a1e932ee38eb81564dc.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e4d15a1e932ee38eb81564dc.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-8b85c95eab94cd13ccf3c0a9.webp",
+   "question": "證明 \\(\\triangle ABC\\) 是一個等腰三角形。\n\n\\includegraphics[width=164px]{consolidation-ad7efa8871828585318ae207.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ad7efa8871828585318ae207.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-2d6a60125854affb57ca348c.webp",
+   "question": "證明 \\(\\triangle ABC\\) 是一個等腰三角形。\n\n\\includegraphics[width=130px]{consolidation-636d4bdb5748b99137145bcd.webp}\n\n\\(ADB\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-636d4bdb5748b99137145bcd.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-f90ea4cef02f11fb085aed11.webp",
+   "question": "證明 \\(\\triangle ABC\\) 是一個等腰三角形。\n\n\\includegraphics[width=158px]{consolidation-43feaf31a7ab29588abf0f93.webp}\n\n\\(ADC\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-43feaf31a7ab29588abf0f93.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-fa4f1198bc1802d6d4fac775.webp",
+   "question": "證明 \\(\\triangle ABC\\) 是一個等腰三角形。\n\n\\includegraphics[width=122px]{consolidation-61695807f9d8b91c7b191c19.webp}\n\n\\(BAE\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-61695807f9d8b91c7b191c19.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-6d137a1ba9e54ba713fd387b.webp",
+   "question": "證明 \\(\\triangle ABC\\) 是一個等腰三角形。\n\n\\includegraphics[width=105px]{consolidation-3ac56af7e2bd1339e2009890.webp}\n\n\\(ADB\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-3ac56af7e2bd1339e2009890.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-cf912bbffe6b3497386a5665.webp",
+   "question": "求 \\(x\\) 的值。\n\n\\includegraphics[width=158px]{consolidation-b3a781e950d61f5c1057b746.webp}\n\n\\(ACD\\) 和 \\(BCE\\) 都是直線。",
+   "options": null,
+   "figures": [
+    "consolidation-b3a781e950d61f5c1057b746.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-842b82a6901baab643b58d0a.webp",
+   "question": "求 \\(x\\) 的值。\n\n\\includegraphics[width=156px]{consolidation-c3564d6da3af1b6ac82d86ec.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c3564d6da3af1b6ac82d86ec.webp"
+   ]
+  }
+ },
+ "C2B-10-S1-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-f9c92e7fa93a4e38a32644ce.webp",
+   "question": "求 \\(x\\) 的值。\n\n\\includegraphics[width=178px]{consolidation-e51b8444e7654d70fb9c965b.webp}\n\n\\(EBDC\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-e51b8444e7654d70fb9c965b.webp"
+   ]
+  }
+ }
+}
