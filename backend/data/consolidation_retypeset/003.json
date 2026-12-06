@@ -1,0 +1,170 @@
+{
+ "C1A-04-S3-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-176ea7596adcdd26a1254385.webp",
+   "question": "某商店中，一條領帶的售價是一件襯衫的一半。以琛以 \\(\\$360\\) 購買一條領帶和一件襯衫。求一條領帶和一件襯衫的售價。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-5db9576cc7b6dd6c6184f3f6.webp",
+   "question": "In a shop, the price of a tie is half that of a shirt. Hugo pays \\(\\$360\\) to buy a tie and a shirt. Find the prices of a tie and a shirt respectively.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-8f5afaaf7520b1afd5d9ae98.webp",
+   "question": "一張餐桌的售價是一張椅子的 \\(6\\) 倍。李先生以 \\(\\$4500\\) 購買一張餐桌和四張椅子。求一張餐桌和一張椅子的售價。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-9610e46e2b850334e725201d.webp",
+   "question": "The price of a dining table is \\(6\\) times that of a chair. Mr Lee pays a total of \\(\\$4500\\) to buy a table and \\(4\\) chairs. Find the prices of a table and a chair respectively.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-9a0cda996ca79d76ffd50f35.webp",
+   "question": "子蕎有一條鐵線。她把鐵線屈曲成一個正方形，然後再把鐵線屈曲成一個等邊三角形。她發現正方形的邊長比等邊三角形的邊長短 \\(5\\ \\text{cm}\\)。求該鐵線的長度。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-ccd7ac672ee5e99866ff3eb6.webp",
+   "question": "Cara has a piece of wire. She bent the wire into a square and then bent it into an equilateral triangle. She found out that the length of a side of the square is \\(5\\ \\text{cm}\\) shorter than that of the equilateral triangle. Find the length of the piece of wire.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-369863ddd1ff419624eac7eb.webp",
+   "question": "某長方形的長比它的闊的兩倍長 \\(3\\ \\text{cm}\\)。若該長方形的周界是 \\(54\\ \\text{cm}\\)，求它的長。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-36c6c99b0d5b6d6e90f9b775.webp",
+   "question": "The length of a rectangle is \\(3\\ \\text{cm}\\) longer than twice its breadth. If the perimeter of the rectangle is \\(54\\ \\text{cm}\\), find the length of the rectangle.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-423340fab7f8b7a9159eb8ab.webp",
+   "question": "伍太太以 \\(\\$112\\) 買了共 \\(20\\) 個蘋果和橙。若一個蘋果和一個橙的售價分別是 \\(\\$6\\) 和 \\(\\$5\\)，伍太太分別買了多少個蘋果和橙？",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-fc206b60d83551cefd657504.webp",
+   "question": "Mrs Ng bought \\(20\\) apples and oranges in total for \\(\\$112\\). If the prices of an apple and an orange are \\(\\$6\\) and \\(\\$5\\) respectively, find the numbers of apples and oranges that Mrs Ng bought respectively.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-c33f3442f5fff90ef2e24aea.webp",
+   "question": "某文具店中，\\(5\\) 枝原子筆的售價與 \\(4\\) 塊膠擦的售價相同。若一枝原子筆和一塊膠擦的總售價是 \\(\\$36\\)，求一枝原子筆和一塊膠擦的售價。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-45cc50dd2e3f1fd87163e00f.webp",
+   "question": "In a stationery shop, the total price of \\(5\\) pens is the same as that of \\(4\\) erasers. If the total price of a pen and an eraser is \\(\\$36\\), find the prices of a pen and an eraser respectively.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-6cf66f54c5f1ad4f21e1bdf8.webp",
+   "question": "把 \\(1\\ \\text{L}\\) 牛奶分給天浩和子豪。若天浩從他所分得的牛奶中，把 \\(50\\ \\text{mL}\\) 給予子豪，則他們會有相同體積的牛奶。求子豪原來所分得的牛奶的體積。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-655225b719a32e49128bdeb7.webp",
+   "question": "Martin and Oscar share \\(1\\ \\text{L}\\) of milk. If Martin gives \\(50\\ \\text{mL}\\) of his share to Oscar, they will have the same volume of milk. Find the original volume of milk that Oscar gets.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-ebfbca9633500d7a46c1a7ad.webp",
+   "question": "測驗中有 \\(15\\) 條題目。每答對一題可得 \\(2\\) 分，答錯或不作答則每題扣 \\(1\\) 分。已知綽盈在測驗中得到 \\(12\\) 分。綽盈答對了多少題？",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-da029c928d2bd7b945c0a8b2.webp",
+   "question": "There are \\(15\\) questions in a quiz. \\(2\\) marks will be awarded for each correct answer and \\(1\\) mark will be deducted for each wrong or blank answer. It is given that Rita got \\(12\\) marks in the quiz. Find the number of correct answers that Rita got.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-5b8b2fa3e38ddebc3ee186f9.webp",
+   "question": "兩個連續奇數之和是 \\(52\\)。求該兩個數。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-cf5d46f8f4ba318570eb3ada.webp",
+   "question": "The sum of two consecutive odd numbers is \\(52\\). Find the two numbers.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-1367a417be2999d258c91832.webp",
+   "question": "測驗中有 \\(12\\) 條題目。每答對一題可得 \\(5\\) 分，答錯或不作答則每題扣 \\(2\\) 分。已知凱謙在測驗中得到 \\(32\\) 分。\n\n(a) 凱謙在測驗中答對了多少題？\n\n(b) 倩晴的分數比凱謙低 \\(14\\) 分。倩晴在測驗中答對了多少題？",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-61023a51d3654edb64c9b5cf.webp",
+   "question": "There are \\(12\\) questions in a test. \\(5\\) marks will be awarded for each correct answer and \\(2\\) marks will be deducted for each wrong or blank answer. It is given that Kelvin got \\(32\\) marks in the test.\n\n(a) Find the number of correct answers that Kelvin got in the test.\n\n(b) Sharon got \\(14\\) marks less than Kelvin. Find the number of correct answers that she got in the test.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-639e5bdb456bcecf4dccd8ed.webp",
+   "question": "把一筆款項平均分給一些小孩，每個小孩可分得 \\(\\$20\\)。若均分該筆款項的小孩人數減少 \\(5\\) 人，則每個小孩可分得 \\(\\$40\\)。該筆款項是多少？",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-690bd591f9c3def8105ac778.webp",
+   "question": "Some children share an amount of money equally and each of them gets \\(\\$20\\). If the number of children sharing the same amount of money is reduced by \\(5\\), each child will get \\(\\$40\\). Find the amount of money.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-ef91bcd6c012104f08a4c58c.webp",
+   "question": "三個連續偶數之和是 \\(306\\)。求該三個數。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-61abc9d3e726a314900a13f0.webp",
+   "question": "The sum of three consecutive even numbers is \\(306\\). Find the three numbers.",
+   "options": null,
+   "figures": []
+  }
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "C1A-04-S3-Q56": {
+  "zh-HK": {
+   "replaces": "consolidation-8d8c798fa7ae06af71b0bac1.webp",
+   "question": "在一個兩位數中，它的數字之和是 \\(9\\)。若把兩個數字的位置互換，新的數是原來的數的 \\(\\frac{9}{2}\\)。求原來的兩位數。",
+   "options": {
+    "A": "\\(18\\)",
+    "B": "\\(27\\)",
+    "C": "\\(72\\)",
+    "D": "\\(81\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-9d12e9b82833b85bdbc3491e.webp",
+   "question": "The sum of the digits in a 2-digit number is \\(9\\). If the two digits are interchanged, the new number formed is \\(\\frac{9}{2}\\) of the original number. Find the original 2-digit number.",
+   "options": {
+    "A": "\\(18\\)",
+    "B": "\\(27\\)",
+    "C": "\\(72\\)",
+    "D": "\\(81\\)"
+   },
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q57": {
+  "zh-HK": {
+   "replaces": "consolidation-d8b1cd01ea89e50cceaf358e.webp",
+   "question": "在一個兩位數中，它的數字之和是 \\(10\\)。若把兩個數字的位置互換，新的數比原來的數大 \\(54\\)。求新的兩位數。",
+   "options": {
+    "A": "\\(28\\)",
+    "B": "\\(46\\)",
+    "C": "\\(64\\)",
+    "D": "\\(82\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-d0dfdad71bd1f18374b8a668.webp",
+   "question": "The sum of the digits in a 2-digit number is \\(10\\). If the two digits are interchanged, the new number formed is \\(54\\) greater than the original number. Find the new 2-digit number formed.",
+   "options": {
+    "A": "\\(28\\)",
+    "B": "\\(46\\)",
+    "C": "\\(64\\)",
+    "D": "\\(82\\)"
+   },
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q58": {
+  "zh-HK": {
+   "replaces": "consolidation-43b525e0e4b702acb3dd528c.webp",
+   "question": "把一筆款項分給子豪和業希。已知業希分得該筆款項的 \\(\\frac{3}{5}\\)。若業希比子豪多得 \\(\\$300\\)，求子豪分得的款項。",
+   "options": {
+    "A": "\\(\\$600\\)",
+    "B": "\\(\\$900\\)",
+    "C": "\\(\\$1200\\)",
+    "D": "\\(\\$1500\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-3b7aaeb6b709edbbd239fbfc.webp",
+   "question": "Oscar and Roy share an amount of money. It is given that Roy’s share is \\(\\frac{3}{5}\\) of the total amount they share. If Roy got \\(\\$300\\) more than Oscar, find the amount of Oscar’s share.",
+   "options": {
+    "A": "\\(\\$600\\)",
+    "B": "\\(\\$900\\)",
+    "C": "\\(\\$1200\\)",
+    "D": "\\(\\$1500\\)"
+   },
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-2cd9bd58d8ac7a13ca900778.webp",
+   "question": "把一條長 \\(80\\ \\text{cm}\\) 的鐵線剪成兩段。第一段比第二段短 \\(8\\ \\text{cm}\\)。求第二段鐵線的長度。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-5180d27fffd8b440ec201bbd.webp",
+   "question": "A piece of wire of \\(80\\ \\text{cm}\\) is cut into two parts. The first part is \\(8\\ \\text{cm}\\) shorter than the second part. Find the length of the second part.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-7ae7eb9d14472c2a4e25f030.webp",
+   "question": "某補習班上，女生的人數是男生的兩倍。若該補習班有 \\(57\\) 個學生，求男生和女生的人數。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-6cfb400cdab519d15d16b36a.webp",
+   "question": "In a tutorial class, the number of girls is twice the number of boys. If there are \\(57\\) students in the tutorial class, find the numbers of boys and girls in the tutorial class respectively.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-76c62a97ad2dfb5b926b1cd9.webp",
+   "question": "袋中共有 \\(80\\) 顆紅色彈珠和藍色彈珠。若紅色彈珠的數目是藍色彈珠的三分之二，求袋中紅色彈珠和藍色彈珠的數目。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-359d95110dda7751530ddf2a.webp",
+   "question": "There are a total of \\(80\\) red marbles and blue marbles in a bag. If the number of red marbles is two-thirds the number of blue marbles, find the numbers of red marbles and blue marbles in the bag respectively.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-9559a2b36751aac36c02f23c.webp",
+   "question": "包裹 \\(A\\) 和包裹 \\(B\\) 的總重量是 \\(16\\ \\text{kg}\\)。若包裹 \\(A\\) 的重量是包裹 \\(B\\) 的三倍，求包裹 \\(A\\) 的重量。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-bdf3cfdef79cfddff247835b.webp",
+   "question": "There are two parcels \\(A\\) and \\(B\\). Their total weight is \\(16\\ \\text{kg}\\). If the weight of parcel \\(A\\) is three times the weight of parcel \\(B\\), find the weight of parcel \\(A\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-08-S1-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-f0ea85f99d08f2480c725a40.webp",
+   "question": "在 \\(\\triangle ABC\\) 中，\\(\\angle A = 70^\\circ\\) 和 \\(\\angle B = 80^\\circ\\)。求 \\(\\angle C\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-13e2908e9141e4f3eee1582a.webp",
+   "question": "In \\(\\triangle ABC\\), \\(\\angle A = 70^\\circ\\) and \\(\\angle B = 80^\\circ\\). Find \\(\\angle C\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-08-S1-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-581a25954343eb7bae35157d.webp",
+   "question": "在 \\(\\triangle PQR\\) 中，\\(\\angle P = \\angle Q = 65^\\circ\\)。求 \\(\\angle R\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-ab7eb9998824ab3d16823059.webp",
+   "question": "In \\(\\triangle PQR\\), \\(\\angle P = \\angle Q = 65^\\circ\\). Find \\(\\angle R\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-08-S1-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-a83e37f465f578ac24fb9b22.webp",
+   "question": "已知 \\(p\\) 和 \\(q\\) 互為餘角。若 \\(p\\) 是 \\(q\\) 的一半，求 \\(p\\) 和 \\(q\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-5a1604fc708d8960cad9a5bd.webp",
+   "question": "It is given that \\(p\\) and \\(q\\) are complementary angles. If \\(p\\) is half of \\(q\\), find \\(p\\) and \\(q\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-08-S1-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-2e4923aa3f78e8fa0f951ea1.webp",
+   "question": "已知 \\(x\\) 和 \\(y\\) 互為餘角。若 \\(x\\) 較 \\(y\\) 小 \\(18^\\circ\\)，求 \\(x\\) 和 \\(y\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-1b6e895e446d937d0c8259f3.webp",
+   "question": "It is given that \\(x\\) and \\(y\\) are complementary angles. If \\(x\\) is \\(18^\\circ\\) less than \\(y\\), find \\(x\\) and \\(y\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-08-S1-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-809865c31520a1788c19d9c6.webp",
+   "question": "已知 \\(a\\) 和 \\(b\\) 互為補角。若 \\(a\\) 和 \\(b\\) 的大小相同，求 \\(a\\) 和 \\(b\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-5d3480a5ff551fafcf1305c9.webp",
+   "question": "It is given that \\(a\\) and \\(b\\) are supplementary angles. If \\(a\\) and \\(b\\) are of the same size, find \\(a\\) and \\(b\\).",
+   "options": null,
+   "figures": []
+  }
+ }
+}

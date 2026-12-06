@@ -1,0 +1,170 @@
+{
+ "C1A-04-S3-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-ba3ceb0bfd053727767a5fd7.webp",
+   "question": "兩個連續奇數的平均數是 \\(88\\)。求較大的數。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-f96b48216d43351542807a55.webp",
+   "question": "The average of two consecutive odd numbers is \\(88\\). Find the larger number.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-f8b9a0ea1a8da3650ff6ef25.webp",
+   "question": "兩個數之差是 \\(74\\)，它們的平均數是 \\(75\\)。求該兩個數。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-62cbbd9b1c55d75d27052fb0.webp",
+   "question": "The difference of two numbers is \\(74\\) and their average is \\(75\\). Find the two numbers.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-1aa26fca52df028e48e88502.webp",
+   "question": "四個連續偶數的平均數是 \\(29\\)。求該四個數。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-69cf2ca0e35ef503a69b63c6.webp",
+   "question": "The average of four consecutive even numbers is \\(29\\). Find the four numbers.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-f2c419f94e57349c307caa73.webp",
+   "question": "某單位今年的月租比去年月租的三倍少 \\(\\$32\\,000\\)。若今年的月租比去年的多 \\(\\$4000\\)，求\n\n(a) 去年的月租；\n\n(b) 今年的月租。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-de2d8dacbc8010302aa8accf.webp",
+   "question": "The monthly rent of a flat this year is \\(\\$32\\,000\\) less than three times the monthly rent of last year. If the monthly rent this year is \\(\\$4000\\) more than that of last year, find the monthly rent\n\n(a) last year,\n\n(b) this year.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-dc1b4b8910b224f363c49b83.webp",
+   "question": "一包米的售價比一瓶花生油的貴 \\(\\$25\\)。若 \\(2\\) 包米的售價與 \\(3\\) 瓶花生油的售價相同，求一包米和一瓶花生油的售價。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-0e54492a0e5ef474c60f3922.webp",
+   "question": "The price of a bag of rice is \\(\\$25\\) more expensive than a bottle of peanut oil. If the price of \\(2\\) bags of rice is the same as that of \\(3\\) bottles of peanut oil, find the prices of a bag of rice and a bottle of peanut oil respectively.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-aa004d4115233a640e368200.webp",
+   "question": "一件外套的售價比一頂帽子的售價的三倍貴 \\(\\$40\\)。若兩件外套和一頂帽子的總售價是 \\(\\$1200\\)，求一件外套和一頂帽子的售價。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-c465c61bfb624fc139acb8af.webp",
+   "question": "The price of a coat is \\(\\$40\\) more expensive than three times the price of a hat. If the total price of \\(2\\) coats and \\(1\\) hat is \\(\\$1200\\), find the prices of a coat and a hat respectively.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-82abd1b4c3eccac09289a140.webp",
+   "question": "今年，某主題公園在七月份的遊客人數比六月份的多 \\(4500\\) 人，而八月份的遊客人數比七月份的多 \\(3000\\) 人。若這三個月份的平均遊客人數是 \\(11\\,500\\) 人，求該主題公園八月份的遊客人數。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-c3195943f7af9168afb97548.webp",
+   "question": "The number of visitors to a theme park in July this year was \\(4500\\) more than that in June and the number of visitors in August was \\(3000\\) more than that in July. If the average number of visitors to the theme park in these three months was \\(11\\,500\\), find the number of visitors to the theme park in August.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-3c697cd2ae5d95111bff56fd.webp",
+   "question": "兩個數之和是 \\(116\\)，差是 \\(18\\)。求較大的數。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-664b2bfd63100d947ffb6811.webp",
+   "question": "The sum of two numbers is \\(116\\) and their difference is \\(18\\). Find the larger number.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-363c988331d3bfb6b083b70a.webp",
+   "question": "盒子內共有 \\(40\\) 枚 \\(\\$2\\) 和 \\(\\$5\\) 硬幣。\\(\\$5\\) 硬幣的總值比 \\(\\$2\\) 硬幣的多 \\(\\$74\\)。盒子內分別有 \\(\\$2\\) 硬幣和 \\(\\$5\\) 硬幣多少枚？",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-477b72a9a882ec84347ea39c.webp",
+   "question": "There is a total of \\(40\\) coins in a box, they are either \\(\\$2\\) coins or \\(\\$5\\) coins. The total value of the \\(\\$5\\) coins is \\(\\$74\\) more than that of the \\(\\$2\\) coins. Find the numbers of \\(\\$2\\) coins and \\(\\$5\\) coins in the box respectively.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-e9bddcb85283cb3a31191e1d.webp",
+   "question": "洪銘有一些 \\(\\$20\\) 紙幣和 \\(\\$50\\) 紙幣。\\(\\$20\\) 紙幣的數目比 \\(\\$50\\) 紙幣的數目的兩倍少 \\(4\\) 張。若這些紙幣的總值是 \\(\\$640\\)，洪銘分別有 \\(\\$20\\) 紙幣和 \\(\\$50\\) 紙幣多少張？",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-ab7847a9b65bf029714f1ba5.webp",
+   "question": "Tony has some \\(\\$20\\) banknotes and \\(\\$50\\) banknotes. The number of \\(\\$20\\) banknotes is \\(4\\) less than twice the number of \\(\\$50\\) banknotes. If the total value of these banknotes is \\(\\$640\\), find the numbers of \\(\\$20\\) banknotes and \\(\\$50\\) banknotes that Tony has respectively.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q32": {
+  "zh-HK": {
+   "replaces": "consolidation-22a145e265c0733b6d7e24cf.webp",
+   "question": "思穎有的款項原本剛好足夠在超級市場購買 \\(12\\) 排朱古力。現在，朱古力以優惠價出售，每排的售價比原來的便宜 \\(\\$5\\)。思穎現在可用相同的款項多購買 \\(8\\) 排朱古力。求她有的款項。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-c90c565c43601b5d34734503.webp",
+   "question": "Molly has just enough money to buy \\(12\\) bars of chocolate in a supermarket originally. The bars of chocolate are on sale now and each bar of chocolate is \\(\\$5\\) cheaper. Molly can now buy \\(8\\) more bars of chocolate with the same amount of money. Find the amount of money that she has.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-936b3543b9c6ba385be7b9e1.webp",
+   "question": "把一些彈珠平均分給一班小孩。每個小孩分得 \\(15\\) 顆彈珠，剩餘 \\(10\\) 顆彈珠。若小孩的人數減少 \\(4\\) 人，每個小孩可多得 \\(5\\) 顆彈珠，且沒有彈珠剩餘。求他們所分的彈珠的總數目。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-1015a72438208b30a16ee608.webp",
+   "question": "A group of children share some marbles equally. Each of them gets \\(15\\) marbles and \\(10\\) marbles are left. If the number of children in the group is decreased by \\(4\\), each child will get \\(5\\) more marbles and no marbles are left. Find the total number of marbles that they share.",
+   "options": null,
+   "figures": []
+  }
+ }
+}

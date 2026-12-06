@@ -106,6 +106,7 @@ from tools.consolidation_source_preservation import (
     source_preservation_review,
 )
 from tools.consolidation_trig_check import check_trigonometry, trig_proof
+from tools.consolidation_retypeset import METHOD as RETYPESET_METHOD
 from tools.mtef_to_latex import _UNICODE_TO_LATEX
 
 KEY = re.compile(r'-S(\d+)-Q(\d+)$')
@@ -399,10 +400,10 @@ def review_source(job):
             if previous_review and content_digest(old) != previous_review['fields_sha256']:
                 item['status'] = 'teacher_edit_pending'
                 continue
-            if (
-                previous_review
-                and needs_source_preservation(stem, old)
-                and previous_review.get('method') != SOURCE_METHOD
+            if previous_review and (
+                (needs_source_preservation(stem, old) and previous_review.get('method') != SOURCE_METHOD)
+                # Questions retypeset from their source render (tools/consolidation_retypeset.py).
+                or previous_review.get('method') == RETYPESET_METHOD
             ):
                 preserved_files = list(dict.fromkeys(
                     asset_names(old.get('question', ''))

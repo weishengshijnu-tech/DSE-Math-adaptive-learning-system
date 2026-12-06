@@ -49,3 +49,6 @@ backend/data/consolidation_review/
 # ── 本地工具配置 ──
 .claude/launch.json
 .wbapp_*.genie
+
+# ── 长任务工作目录（可重建）──
+backend/.work/

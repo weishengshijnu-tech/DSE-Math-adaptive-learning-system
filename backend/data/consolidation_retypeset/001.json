@@ -1,0 +1,224 @@
+{
+ "C1A-04-S1-Q53": {
+  "zh-HK": {
+   "replaces": "consolidation-31bb3a58819ac2024f312672.webp",
+   "question": "以下是俊達解某個方程的步驟。\n\n\\begin{tabular}{|r|}\\hline \\(3 + \\frac{x-4}{2} = 11\\) \\\\ \\(3 + x - 4 = 22\\) \\\\ \\(x - 1 = 22\\) \\\\ \\(x = 23\\) \\\\ \\hline\\end{tabular}\n\n他的步驟是否正確？若不正確，替他改正並求出正確的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-958afe4516ed3537e821ef57.webp",
+   "question": "The following shows the steps Dennis used in solving an equation.\n\n\\begin{tabular}{|r|}\\hline \\(3 + \\frac{x-4}{2} = 11\\) \\\\ \\(3 + x - 4 = 22\\) \\\\ \\(x - 1 = 22\\) \\\\ \\(x = 23\\) \\\\ \\hline\\end{tabular}\n\nIs his answer correct? If no, correct his steps and give the right answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S1-Q54": {
+  "en": {
+   "replaces": "consolidation-532bff48b3924e999d365c07.webp",
+   "question": "Solve each of the following equations.\n\n\\(0.375x - 3 = \\frac{x}{2} + 1 - (1 - 25\\%)x\\)",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S1-Q55": {
+  "zh-HK": {
+   "replaces": "consolidation-a8ba9ad6942db54873401bef.webp",
+   "question": "解以下各方程。\n\n\\(-\\frac{(50\\% + 0.625)y + 15}{3} = 2y\\)",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-dc0462f3505a046e0a76f696.webp",
+   "question": "Solve each of the following equations.\n\n\\(-\\frac{(50\\% + 0.625)y + 15}{3} = 2y\\)",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S1-Q56": {
+  "zh-HK": {
+   "replaces": "consolidation-19a525be0bbb614685da5f49.webp",
+   "question": "考慮以下以 \\(x\\) 為未知數的方程。在 \\(\\square\\)、\\(\\triangle\\) 和 \\(\\bigcirc\\) 的位置寫上合適的數，使 \\(x = 5\\) 是該方程的解。\n\n\\[\\square x + \\triangle = \\bigcirc\\]",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-c745a13c924225282a52f1ea.webp",
+   "question": "Consider the following equation in \\(x\\). Write suitable numbers in \\(\\square\\), \\(\\triangle\\) and \\(\\bigcirc\\) such that \\(x = 5\\) is the solution of the equation.\n\n\\[\\square x + \\triangle = \\bigcirc\\]",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S1-Q57": {
+  "zh-HK": {
+   "replaces": "consolidation-8214821704d10737c7260ec5.webp",
+   "question": "以下的加法中，\\(X\\) 是 1 至 9（包括 1 和 9）內的整數。建立一個以 \\(X\\) 為未知數的方程，並求出 \\(X\\) 的值。\n\n\\[XXX + 94 = 9X2\\]",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-64558342a6dc04c07271d413.webp",
+   "question": "In the following addition, \\(X\\) is an integer from 1 to 9 inclusive. Set up an equation in \\(X\\) and solve for \\(X\\).\n\n\\[XXX + 94 = 9X2\\]",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S1-Q58": {
+  "zh-HK": {
+   "replaces": "consolidation-bdfdae9545055cfd47a7ba83.webp",
+   "question": "\\(2x + 8 = 6\\) 的解是",
+   "options": {
+    "A": "\\(x = -2\\)。",
+    "B": "\\(x = -1\\)。",
+    "C": "\\(x = 2\\)。",
+    "D": "\\(x = 7\\)。"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-5f637dfd05b7fbdbc5d51522.webp",
+   "question": "The solution of \\(2x + 8 = 6\\) is",
+   "options": {
+    "A": "\\(x = -2\\).",
+    "B": "\\(x = -1\\).",
+    "C": "\\(x = 2\\).",
+    "D": "\\(x = 7\\)."
+   },
+   "figures": []
+  }
+ },
+ "C1A-04-S1-Q59": {
+  "zh-HK": {
+   "replaces": "consolidation-44a8c60e53b8d102b50e8b94.webp",
+   "question": "\\(-\\frac{2a}{3} + 5 = -1\\) 的解是",
+   "options": {
+    "A": "\\(a = -9\\)。",
+    "B": "\\(a = -6\\)。",
+    "C": "\\(a = 6\\)。",
+    "D": "\\(a = 9\\)。"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-5163ce14cee87b2ea0f722fb.webp",
+   "question": "The solution of \\(-\\frac{2a}{3} + 5 = -1\\) is",
+   "options": {
+    "A": "\\(a = -9\\).",
+    "B": "\\(a = -6\\).",
+    "C": "\\(a = 6\\).",
+    "D": "\\(a = 9\\)."
+   },
+   "figures": []
+  }
+ },
+ "C1A-04-S1-Q60": {
+  "zh-HK": {
+   "replaces": "consolidation-764eab6b943e02379a6c53b4.webp",
+   "question": "\\(4p - 11 = -2p + 7\\) 的解是",
+   "options": {
+    "A": "\\(p = -3\\)。",
+    "B": "\\(p = -2\\)。",
+    "C": "\\(p = 3\\)。",
+    "D": "\\(p = 9\\)。"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-45669100d14316de2b3e8cf4.webp",
+   "question": "The solution of \\(4p - 11 = -2p + 7\\) is",
+   "options": {
+    "A": "\\(p = -3\\).",
+    "B": "\\(p = -2\\).",
+    "C": "\\(p = 3\\).",
+    "D": "\\(p = 9\\)."
+   },
+   "figures": []
+  }
+ },
+ "C1A-04-S1-Q61": {
+  "zh-HK": {
+   "replaces": "consolidation-de138dafebc93350384bfbe2.webp",
+   "question": "以下哪個方程的解是 \\(x = -2\\)？",
+   "options": {
+    "A": "\\(3x - 5 = -2x - 15\\)",
+    "B": "\\(-8 + 2x = 3x + 6\\)",
+    "C": "\\(4x - 3 = -2x - 9\\)",
+    "D": "\\(1 + 2x = -5 + x\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-f8c02c0e4315e8604a931e92.webp",
+   "question": "Which of the following equations has \\(x = -2\\) as its solution?",
+   "options": {
+    "A": "\\(3x - 5 = -2x - 15\\)",
+    "B": "\\(-8 + 2x = 3x + 6\\)",
+    "C": "\\(4x - 3 = -2x - 9\\)",
+    "D": "\\(1 + 2x = -5 + x\\)"
+   },
+   "figures": []
+  }
+ },
+ "C1A-04-S1-Q62": {
+  "zh-HK": {
+   "replaces": "consolidation-4477db6200a8df7c9241b1fe.webp",
+   "question": "以下哪個方程的解與 \\(3x - 15 = -x + 17\\) 的解相同？",
+   "options": {
+    "A": "\\(2x - 5 = 4x + 11\\)",
+    "B": "\\(-3x + 2 = -x + 6\\)",
+    "C": "\\(-\\frac{3x}{2} - 1 = x + 1\\)",
+    "D": "\\(\\frac{3x}{4} - 2 = -\\frac{x}{2} + 8\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-148f5fcc32e85c940c5360e6.webp",
+   "question": "Which of the following equations has the same solution as \\(3x - 15 = -x + 17\\)?",
+   "options": {
+    "A": "\\(2x - 5 = 4x + 11\\)",
+    "B": "\\(-3x + 2 = -x + 6\\)",
+    "C": "\\(-\\frac{3x}{2} - 1 = x + 1\\)",
+    "D": "\\(\\frac{3x}{4} - 2 = -\\frac{x}{2} + 8\\)"
+   },
+   "figures": []
+  }
+ },
+ "C1A-04-S1-Q63": {
+  "zh-HK": {
+   "replaces": "consolidation-b524eb53d3bf310352e3663e.webp",
+   "question": "以下哪些方程擁有相同的解？\n\nI. \\(\\frac{-2x - 1}{5} = -1\\)\n\nII. \\(\\frac{8 - x}{3} + 4 = 6\\)\n\nIII. \\(6 - \\frac{4 - 5x}{3} = 8\\)",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-7a247661c24298f1fd5a044d.webp",
+   "question": "Which of the following equations have the same solution?\n\nI. \\(\\frac{-2x - 1}{5} = -1\\)\n\nII. \\(\\frac{8 - x}{3} + 4 = 6\\)\n\nIII. \\(6 - \\frac{4 - 5x}{3} = 8\\)",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+    "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+    "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+    "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+   },
+   "figures": []
+  }
+ },
+ "C1A-04-S2-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-f6e70cdea15aad3467840e87.webp",
+   "question": "解以下各方程。\n\n\\(6[5(m + 4) - 7m] - 3(2m + 9) = 7m + 18\\)",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-c5546eaa3152ed71de0d191b.webp",
+   "question": "Solve each of the following equations.\n\n\\(6[5(m + 4) - 7m] - 3(2m + 9) = 7m + 18\\)",
+   "options": null,
+   "figures": []
+  }
+ }
+}
