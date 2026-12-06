@@ -900,7 +900,7 @@
   "en": "\\$\\(\\frac{q}{p-12}\\)"
  },
  "C1A-03-S1-Q52": {
-  "en": "Yes, I agree. \\(A_{\\mathrm{parallelogram}}=xh\\) and \\(A_{\\mathrm{triangle}}=\\frac{x(2h)}{2}=xh\\)."
+  "en": "Yes, I agree. \\(A_{\\mathrm{parallelogram}}=xh\\ \\mathrm{cm^2}\\) and \\(A_{\\mathrm{triangle}}=\\frac{x(2h)}{2}=xh\\ \\mathrm{cm^2}\\), so the areas are the same."
  },
  "C1A-03-S1-Q53": {
   "en": "(a) \\(\\frac{60}{n}\\ \\mathrm{m}^2\\)\n\n(b) \\(\\frac{nx}{60}\\)"
@@ -2054,10 +2054,10 @@
   "en": "No, the estimation is not reasonable (estimate: \\(16-8-2-4=2\\))."
  },
  "C1A-05-S2-Q32": {
-  "en": "(a)(i) \\(221\\text{ kg}\\)\n\n(a)(ii) \\(224\\text{ kg}\\)\n\n(a)(iii) \\(218\\text{ kg}\\)\n\n(b) \\(218\\text{ kg}\\) or \\(224\\text{ kg}\\)"
+  "en": "(a)(i) \\(221\\ \\mathrm{kg}\\)\n\n(a)(ii) \\(224\\ \\mathrm{kg}\\)\n\n(a)(iii) \\(218\\ \\mathrm{kg}\\)\n\n(b) Rounding up (\\(224\\ \\mathrm{kg}\\)) or rounding down (\\(218\\ \\mathrm{kg}\\))."
  },
  "C1A-05-S2-Q33": {
-  "en": "(a)(i) \\(\\$170\\)\n\n(a)(ii) \\(\\$190\\)\n\n(a)(iii) \\(\\$130\\)\n\n(b)(i) \\(\\$130\\) or \\(\\$190\\)\n\n(b)(ii) \\(3\\) stamps, from the actual total"
+  "en": "(a)(i) \\(\\$170\\)\n\n(a)(ii) \\(\\$190\\)\n\n(a)(iii) \\(\\$130\\)\n\n(b)(i) Rounding up (\\(\\$190\\)) or rounding down (\\(\\$130\\)).\n\n(b)(ii) Rounding up (\\(\\$190\\), at most \\(3\\) stamps) or rounding down (\\(\\$130\\), at least \\(2\\) stamps)."
  },
  "C1A-05-S2-Q34": {
   "en": "Yes, the coaches can accommodate all the students (estimate: \\(35+40+35+30<3\\times 50\\))."
@@ -2413,8 +2413,8 @@
   "zh-HK": "(a) 是\n\n(b) 是\n\n(c) 否\n\n(d) 是\n\n(e) 是\n\n(f) 否"
  },
  "C1A-06-S2-Q10": {
-  "en": "Coefficients: \\(-4\\), \\(5\\), \\(-8\\), \\(10\\), \\(-2\\), \\(0\\). Degrees: \\(4\\), \\(5\\), \\(6\\), \\(7\\), \\(4\\), \\(0\\). Degree of the polynomial: \\(7\\).",
-  "zh-HK": "係數依次為 \\(-4\\)、\\(5\\)、\\(-8\\)、\\(10\\)、\\(-2\\)、\\(0\\)；次數依次為 \\(4\\)、\\(5\\)、\\(6\\)、\\(7\\)、\\(4\\)、\\(0\\)；多項式的次數是 \\(7\\)。"
+  "en": "Coefficients: \\(-4\\), \\(5\\), \\(-8\\), \\(10\\), \\(-2\\), \\(-11\\). Degrees: \\(4\\), \\(5\\), \\(6\\), \\(7\\), \\(4\\), \\(0\\). Degree of the polynomial: \\(7\\).",
+  "zh-HK": "係數依次為 \\(-4\\)、\\(5\\)、\\(-8\\)、\\(10\\)、\\(-2\\)、\\(-11\\)；次數依次為 \\(4\\)、\\(5\\)、\\(6\\)、\\(7\\)、\\(4\\)、\\(0\\)；多項式的次數是 \\(7\\)。"
  },
  "C1A-06-S2-Q11": {
   "en": "Coefficients: \\(1\\), \\(-2\\), \\(-2\\), \\(1\\), \\(-4\\), \\(-1\\). Degrees: \\(5\\), \\(5\\), \\(6\\), \\(8\\), \\(6\\), \\(7\\). Degree of the polynomial: \\(8\\).",
@@ -9474,44 +9474,44 @@
   "zh-HK": "(a) 下組限：\\(141, 151, 161, 171, 181\\)；上組限：\\(150, 160, 170, 180, 190\\)；組界：\\(140.5 - 150.5\\)、\\(150.5 - 160.5\\)、\\(160.5 - 170.5\\)、\\(170.5 - 180.5\\)、\\(180.5 - 190.5\\)；組中點：\\(145.5, 155.5, 165.5, 175.5, 185.5\\)\n\n(b) 組區間 \\(171 - 180\\) cm\n\n(c) 組區間 \\(161 - 170\\) cm"
  },
  "C2A-07-S1-Q10": {
-  "en": "(a) Class boundaries: \\(30.5 - 40.5\\), \\(40.5 - 50.5\\), \\(50.5 - 60.5\\), \\(60.5 - 70.5\\); class marks: \\(35.5, 45.5, 55.5, 65.5\\); frequencies: \\(3, 4, 4, 7\\)\n\n(b) (See the figure in the solution.)\n\n(c) The class interval \\(61 - 70\\) km/h; its class mark is \\(65.5\\) km/h",
-  "zh-HK": "(a) 組界：\\(30.5 - 40.5\\)、\\(40.5 - 50.5\\)、\\(50.5 - 60.5\\)、\\(60.5 - 70.5\\)；組中點：\\(35.5, 45.5, 55.5, 65.5\\)；頻數：\\(3, 4, 4, 7\\)\n\n(b) （見解析中的圖）\n\n(c) 組區間 \\(61 - 70\\) km/h；組中點是 \\(65.5\\) km/h"
+  "en": "(a) Class boundaries: \\( 30.5-40.5 \\), \\( 40.5-50.5 \\), \\( 50.5-60.5 \\), \\( 60.5-70.5 \\); class marks: \\( 35.5 \\), \\( 45.5 \\), \\( 55.5 \\), \\( 65.5 \\); frequencies: \\( 3 \\), \\( 4 \\), \\( 4 \\), \\( 7 \\)\n(b) (See the figure in the solution.)\n(c) The class interval \\( 61-70\\ \\mathrm{km/h} \\); its class mark is \\( 65.5\\ \\mathrm{km/h} \\)",
+  "zh-HK": "(a) 組界：\\( 30.5-40.5 \\)、\\( 40.5-50.5 \\)、\\( 50.5-60.5 \\)、\\( 60.5-70.5 \\)；組中點：\\( 35.5 \\)、\\( 45.5 \\)、\\( 55.5 \\)、\\( 65.5 \\)；頻數：\\( 3 \\)、\\( 4 \\)、\\( 4 \\)、\\( 7 \\)\n(b) （見解析中的圖）\n(c) 組區間 \\( 61-70\\ \\mathrm{km/h} \\)；組中點：\\( 65.5\\ \\mathrm{km/h} \\)"
  },
  "C2A-07-S1-Q11": {
-  "en": "(a) Class boundaries: \\(25.5 - 30.5\\), \\(30.5 - 35.5\\), \\(35.5 - 40.5\\), \\(40.5 - 45.5\\), \\(45.5 - 50.5\\), \\(50.5 - 55.5\\); class marks: \\(28, 33, 38, 43, 48, 53\\); frequencies: \\(2, 3, 2, 4, 2, 3\\)\n\n(b) (See the figure in the solution.)\n\n(c) The class interval \\(41 - 45\\) s; its class mark is \\(43\\) s",
-  "zh-HK": "(a) 組界：\\(25.5 - 30.5\\)、\\(30.5 - 35.5\\)、\\(35.5 - 40.5\\)、\\(40.5 - 45.5\\)、\\(45.5 - 50.5\\)、\\(50.5 - 55.5\\)；組中點：\\(28, 33, 38, 43, 48, 53\\)；頻數：\\(2, 3, 2, 4, 2, 3\\)\n\n(b) （見解析中的圖）\n\n(c) 組區間 \\(41 - 45\\) 秒；組中點是 \\(43\\) 秒"
+  "en": "(a) Class boundaries: \\( 25.5-30.5 \\), \\( 30.5-35.5 \\), \\( 35.5-40.5 \\), \\( 40.5-45.5 \\), \\( 45.5-50.5 \\), \\( 50.5-55.5 \\); class marks: \\( 28 \\), \\( 33 \\), \\( 38 \\), \\( 43 \\), \\( 48 \\), \\( 53 \\); frequencies: \\( 2 \\), \\( 3 \\), \\( 2 \\), \\( 4 \\), \\( 2 \\), \\( 3 \\)\n(b) (See the figure in the solution.)\n(c) The class interval \\( 41-45\\ \\mathrm{s} \\); its class mark is \\( 43\\ \\mathrm{s} \\)",
+  "zh-HK": "(a) 組界：\\( 25.5-30.5 \\)、\\( 30.5-35.5 \\)、\\( 35.5-40.5 \\)、\\( 40.5-45.5 \\)、\\( 45.5-50.5 \\)、\\( 50.5-55.5 \\)；組中點：\\( 28 \\)、\\( 33 \\)、\\( 38 \\)、\\( 43 \\)、\\( 48 \\)、\\( 53 \\)；頻數：\\( 2 \\)、\\( 3 \\)、\\( 2 \\)、\\( 4 \\)、\\( 2 \\)、\\( 3 \\)\n(b) （見解析中的圖）\n(c) 組區間 \\( 41-45 \\) 秒；組中點是 \\( 43 \\) 秒"
  },
  "C2A-07-S1-Q12": {
-  "en": "(a) (See the figure in the solution.)\n\n(b) Bell-shape",
-  "zh-HK": "(a) （見解析中的圖）\n\n(b) 鐘形"
+  "en": "(a) (See the figure in the solution.)\n(b) The shape of the frequency polygon is bell-shape.",
+  "zh-HK": "(a) （見解析中的圖）\n(b) 該頻數多邊形的形狀是鐘形。"
  },
  "C2A-07-S1-Q13": {
-  "en": "(a) (See the figure in the solution.)\n\n(b) M-shape",
-  "zh-HK": "(a) （見解析中的圖）\n\n(b) M 形"
+  "en": "(a) (See the figure in the solution.)\n(b) The shape of the frequency polygon is M-shape.",
+  "zh-HK": "(a) （見解析中的圖）\n(b) 該頻數多邊形的形狀是 M 形。"
  },
  "C2A-07-S1-Q14": {
-  "en": "(a) Class boundaries: \\(50.5 - 55.5\\), \\(55.5 - 60.5\\), \\(60.5 - 65.5\\), \\(65.5 - 70.5\\), \\(70.5 - 75.5\\), \\(75.5 - 80.5\\); class marks: \\(53, 58, 63, 68, 73, 78\\)\n\n(b) The class interval \\(71 - 75\\) s\n\n(c) \\(50\\%\\)",
-  "zh-HK": "(a) 組界：\\(50.5 - 55.5\\)、\\(55.5 - 60.5\\)、\\(60.5 - 65.5\\)、\\(65.5 - 70.5\\)、\\(70.5 - 75.5\\)、\\(75.5 - 80.5\\)；組中點：\\(53, 58, 63, 68, 73, 78\\)\n\n(b) 組區間 \\(71 - 75\\) 秒\n\n(c) \\(50\\%\\)"
+  "en": "(a) Class boundaries: \\( 50.5-55.5 \\), \\( 55.5-60.5 \\), \\( 60.5-65.5 \\), \\( 65.5-70.5 \\), \\( 70.5-75.5 \\), \\( 75.5-80.5 \\); class marks: \\( 53 \\), \\( 58 \\), \\( 63 \\), \\( 68 \\), \\( 73 \\), \\( 78 \\); frequencies: \\( 1 \\), \\( 1 \\), \\( 2 \\), \\( 4 \\), \\( 6 \\), \\( 2 \\)\n(b) The class interval \\( 71-75\\ \\mathrm{s} \\)\n(c) \\( 50\\% \\)",
+  "zh-HK": "(a) 組界：\\( 50.5-55.5 \\)、\\( 55.5-60.5 \\)、\\( 60.5-65.5 \\)、\\( 65.5-70.5 \\)、\\( 70.5-75.5 \\)、\\( 75.5-80.5 \\)；組中點：\\( 53 \\)、\\( 58 \\)、\\( 63 \\)、\\( 68 \\)、\\( 73 \\)、\\( 78 \\)；頻數：\\( 1 \\)、\\( 1 \\)、\\( 2 \\)、\\( 4 \\)、\\( 6 \\)、\\( 2 \\)\n(b) 組區間 \\( 71-75 \\) 秒\n(c) \\( 50\\% \\)"
  },
  "C2A-07-S1-Q15": {
-  "en": "(a) Class boundaries: \\(14.5 - 19.5\\), \\(19.5 - 24.5\\), \\(24.5 - 29.5\\), \\(29.5 - 34.5\\); class marks: \\(17, 22, 27, 32\\); frequencies: \\(4, 3, 8, 5\\)\n\n(b) The class interval \\(\\$25 - \\$29\\)\n\n(c) \\(25\\%\\)",
-  "zh-HK": "(a) 組界：\\(14.5 - 19.5\\)、\\(19.5 - 24.5\\)、\\(24.5 - 29.5\\)、\\(29.5 - 34.5\\)；組中點：\\(17, 22, 27, 32\\)；頻數：\\(4, 3, 8, 5\\)\n\n(b) 組區間 \\(\\$25 - \\$29\\)\n\n(c) \\(25\\%\\)"
+  "en": "(a) Class boundaries: \\( 14.5-19.5 \\), \\( 19.5-24.5 \\), \\( 24.5-29.5 \\), \\( 29.5-34.5 \\); class marks: \\( 17 \\), \\( 22 \\), \\( 27 \\), \\( 32 \\); frequencies: \\( 4 \\), \\( 3 \\), \\( 8 \\), \\( 5 \\)\n(b) The class interval \\( \\$25-\\$29 \\)\n(c) \\( 25\\% \\)",
+  "zh-HK": "(a) 組界：\\( 14.5-19.5 \\)、\\( 19.5-24.5 \\)、\\( 24.5-29.5 \\)、\\( 29.5-34.5 \\)；組中點：\\( 17 \\)、\\( 22 \\)、\\( 27 \\)、\\( 32 \\)；頻數：\\( 4 \\)、\\( 3 \\)、\\( 8 \\)、\\( 5 \\)\n(b) 組區間 \\( \\$25-\\$29 \\)\n(c) \\( 25\\% \\)"
  },
  "C2A-07-S1-Q16": {
-  "en": "(a) Class boundaries: \\(50.5 - 60.5\\), \\(60.5 - 70.5\\), \\(70.5 - 80.5\\), \\(80.5 - 90.5\\), \\(90.5 - 100.5\\); class marks: \\(55.5, 65.5, 75.5, 85.5, 95.5\\); frequencies: \\(8, 4, 5, 9, 4\\)\n\n(b) The class interval \\(81 - 90\\) marks; its class boundaries are \\(80.5\\) marks and \\(90.5\\) marks; its class mark is \\(85.5\\) marks\n\n(c) \\(40\\%\\)",
-  "zh-HK": "(a) 組界：\\(50.5 - 60.5\\)、\\(60.5 - 70.5\\)、\\(70.5 - 80.5\\)、\\(80.5 - 90.5\\)、\\(90.5 - 100.5\\)；組中點：\\(55.5, 65.5, 75.5, 85.5, 95.5\\)；頻數：\\(8, 4, 5, 9, 4\\)\n\n(b) 組區間 \\(81 - 90\\) 分；組界是 \\(80.5\\) 分和 \\(90.5\\) 分；組中點是 \\(85.5\\) 分\n\n(c) \\(40\\%\\)"
+  "en": "(a) Class boundaries: \\( 50.5-60.5 \\), \\( 60.5-70.5 \\), \\( 70.5-80.5 \\), \\( 80.5-90.5 \\), \\( 90.5-100.5 \\); class marks: \\( 55.5 \\), \\( 65.5 \\), \\( 75.5 \\), \\( 85.5 \\), \\( 95.5 \\); frequencies: \\( 8 \\), \\( 4 \\), \\( 5 \\), \\( 9 \\), \\( 4 \\)\n(b) The class interval \\( 81-90 \\) marks; its class boundaries are \\( 80.5 \\) marks and \\( 90.5 \\) marks; its class mark is \\( 85.5 \\) marks\n(c) \\( 40\\% \\)",
+  "zh-HK": "(a) 組界：\\( 50.5-60.5 \\)、\\( 60.5-70.5 \\)、\\( 70.5-80.5 \\)、\\( 80.5-90.5 \\)、\\( 90.5-100.5 \\)；組中點：\\( 55.5 \\)、\\( 65.5 \\)、\\( 75.5 \\)、\\( 85.5 \\)、\\( 95.5 \\)；頻數：\\( 8 \\)、\\( 4 \\)、\\( 5 \\)、\\( 9 \\)、\\( 4 \\)\n(b) 組區間 \\( 81-90 \\) 分；組界是 \\( 80.5 \\) 分和 \\( 90.5 \\) 分；組中點是 \\( 85.5 \\) 分\n(c) \\( 40\\% \\)"
  },
  "C2A-07-S1-Q17": {
-  "en": "(a) Class boundaries: \\(270.5 - 280.5\\), \\(280.5 - 290.5\\), \\(290.5 - 300.5\\), \\(300.5 - 310.5\\), \\(310.5 - 320.5\\); class marks: \\(275.5, 285.5, 295.5, 305.5, 315.5\\); frequencies: \\(3, 2, 3, 5, 3\\)\n\n(b) The class interval \\(301 - 310\\) kcal; its class boundaries are \\(300.5\\) kcal and \\(310.5\\) kcal; its class mark is \\(305.5\\) kcal\n\n(c) The last class is \\(311 - 320\\) kcal; its class boundaries are \\(310.5\\) kcal and \\(320.5\\) kcal; its class mark is \\(315.5\\) kcal\n\n(d) \\(50\\%\\)",
-  "zh-HK": "(a) 組界：\\(270.5 - 280.5\\)、\\(280.5 - 290.5\\)、\\(290.5 - 300.5\\)、\\(300.5 - 310.5\\)、\\(310.5 - 320.5\\)；組中點：\\(275.5, 285.5, 295.5, 305.5, 315.5\\)；頻數：\\(3, 2, 3, 5, 3\\)\n\n(b) 組區間 \\(301 - 310\\) kcal；組界是 \\(300.5\\) kcal 和 \\(310.5\\) kcal；組中點是 \\(305.5\\) kcal\n\n(c) 最後一組是 \\(311 - 320\\) kcal；組界是 \\(310.5\\) kcal 和 \\(320.5\\) kcal；組中點是 \\(315.5\\) kcal\n\n(d) \\(50\\%\\)"
+  "en": "(a) Class boundaries: \\( 270.5-280.5 \\), \\( 280.5-290.5 \\), \\( 290.5-300.5 \\), \\( 300.5-310.5 \\), \\( 310.5-320.5 \\); class marks: \\( 275.5 \\), \\( 285.5 \\), \\( 295.5 \\), \\( 305.5 \\), \\( 315.5 \\); frequencies: \\( 3 \\), \\( 2 \\), \\( 3 \\), \\( 5 \\), \\( 3 \\)\n(b) The class interval \\( 301-310\\ \\mathrm{kcal} \\); its class boundaries are \\( 300.5\\ \\mathrm{kcal} \\) and \\( 310.5\\ \\mathrm{kcal} \\); its class mark is \\( 305.5\\ \\mathrm{kcal} \\)\n(c) The last class is \\( 311-320\\ \\mathrm{kcal} \\); its class boundaries are \\( 310.5\\ \\mathrm{kcal} \\) and \\( 320.5\\ \\mathrm{kcal} \\); its class mark is \\( 315.5\\ \\mathrm{kcal} \\)\n(d) \\( 50\\% \\)",
+  "zh-HK": "(a) 組界：\\( 270.5-280.5 \\)、\\( 280.5-290.5 \\)、\\( 290.5-300.5 \\)、\\( 300.5-310.5 \\)、\\( 310.5-320.5 \\)；組中點：\\( 275.5 \\)、\\( 285.5 \\)、\\( 295.5 \\)、\\( 305.5 \\)、\\( 315.5 \\)；頻數：\\( 3 \\)、\\( 2 \\)、\\( 3 \\)、\\( 5 \\)、\\( 3 \\)\n(b) 組區間 \\( 301-310\\ \\mathrm{kcal} \\)；組界是 \\( 300.5\\ \\mathrm{kcal} \\) 和 \\( 310.5\\ \\mathrm{kcal} \\)；組中點是 \\( 305.5\\ \\mathrm{kcal} \\)\n(c) 最後一組是 \\( 311-320\\ \\mathrm{kcal} \\)；組界是 \\( 310.5\\ \\mathrm{kcal} \\) 和 \\( 320.5\\ \\mathrm{kcal} \\)；組中點是 \\( 315.5\\ \\mathrm{kcal} \\)\n(d) \\( 50\\% \\)"
  },
  "C2A-07-S1-Q18": {
-  "en": "(a) Class boundaries: \\(39.5 - 49.5\\), \\(49.5 - 59.5\\), \\(59.5 - 69.5\\), \\(69.5 - 79.5\\), \\(79.5 - 89.5\\); class marks: \\(44.5, 54.5, 64.5, 74.5, 84.5\\); frequencies: \\(4, 3, 9, 6, 6\\)\n\n(b) The class interval \\(60\\%-69\\%\\); its class boundaries are \\(59.5\\%\\) and \\(69.5\\%\\); its class mark is \\(64.5\\%\\)\n\n(c) The last class is \\(80\\%-89\\%\\); its class boundaries are \\(79.5\\%\\) and \\(89.5\\%\\); its class mark is \\(84.5\\%\\)\n\n(d) \\(25\\%\\)",
-  "zh-HK": "(a) 組界：\\(39.5 - 49.5\\)、\\(49.5 - 59.5\\)、\\(59.5 - 69.5\\)、\\(69.5 - 79.5\\)、\\(79.5 - 89.5\\)；組中點：\\(44.5, 54.5, 64.5, 74.5, 84.5\\)；頻數：\\(4, 3, 9, 6, 6\\)\n\n(b) 組區間 \\(60\\%-69\\%\\)；組界是 \\(59.5\\%\\) 和 \\(69.5\\%\\)；組中點是 \\(64.5\\%\\)\n\n(c) 最後一組是 \\(80\\%-89\\%\\)；組界是 \\(79.5\\%\\) 和 \\(89.5\\%\\)；組中點是 \\(84.5\\%\\)\n\n(d) \\(25\\%\\)"
+  "en": "(a) Class boundaries: \\( 39.5-49.5 \\), \\( 49.5-59.5 \\), \\( 59.5-69.5 \\), \\( 69.5-79.5 \\), \\( 79.5-89.5 \\); class marks: \\( 44.5 \\), \\( 54.5 \\), \\( 64.5 \\), \\( 74.5 \\), \\( 84.5 \\); frequencies: \\( 4 \\), \\( 3 \\), \\( 9 \\), \\( 6 \\), \\( 6 \\)\n(b) The class interval \\( 60\\%-69\\% \\); its class boundaries are \\( 59.5\\% \\) and \\( 69.5\\% \\); its class mark is \\( 64.5\\% \\)\n(c) The last class is \\( 80\\%-89\\% \\); its class boundaries are \\( 79.5\\% \\) and \\( 89.5\\% \\); its class mark is \\( 84.5\\% \\)\n(d) \\( 25\\% \\)",
+  "zh-HK": "(a) 組界：\\( 39.5-49.5 \\)、\\( 49.5-59.5 \\)、\\( 59.5-69.5 \\)、\\( 69.5-79.5 \\)、\\( 79.5-89.5 \\)；組中點：\\( 44.5 \\)、\\( 54.5 \\)、\\( 64.5 \\)、\\( 74.5 \\)、\\( 84.5 \\)；頻數：\\( 4 \\)、\\( 3 \\)、\\( 9 \\)、\\( 6 \\)、\\( 6 \\)\n(b) 組區間 \\( 60\\%-69\\% \\)；組界是 \\( 59.5\\% \\) 和 \\( 69.5\\% \\)；組中點是 \\( 64.5\\% \\)\n(c) 最後一組是 \\( 80\\%-89\\% \\)；組界是 \\( 79.5\\% \\) 和 \\( 89.5\\% \\)；組中點是 \\( 84.5\\% \\)\n(d) \\( 25\\% \\)"
  },
  "C2A-07-S1-Q19": {
-  "en": "(a) \\(28\\)\n\n(b) Agree",
-  "zh-HK": "(a) \\(28\\) 人\n\n(b) 同意"
+  "en": "(a) \\( 28 \\)\n(b) The claim is agreed (\\( \\frac{8+2}{28}\\times100\\%\\approx35.7\\%>30\\% \\)).",
+  "zh-HK": "(a) \\( 28 \\) 人\n(b) 同意該宣稱（\\( \\frac{8+2}{28}\\times100\\%\\approx35.7\\%>30\\% \\)）"
  },
  "C2A-07-S1-Q2": {
   "en": "(a) Lower class limits: \\(11, 21, 31, 41\\); upper class limits: \\(20, 30, 40, 50\\); class boundaries: \\(10.5 - 20.5\\), \\(20.5 - 30.5\\), \\(30.5 - 40.5\\), \\(40.5 - 50.5\\); class marks: \\(15.5, 25.5, 35.5, 45.5\\)\n\n(b) The class interval \\(31 - 40\\) min\n\n(c) The class interval \\(11 - 20\\) min",
@@ -9538,8 +9538,8 @@
   "zh-HK": "(a) 組界：\\(19.5 - 24.5\\)、\\(24.5 - 29.5\\)、\\(29.5 - 34.5\\)、\\(34.5 - 39.5\\)、\\(39.5 - 44.5\\)；組中點：\\(22, 27, 32, 37, 42\\)；頻數：\\(12, 14, 6, 16, 10\\)\n\n(b) M 形"
  },
  "C2A-07-S1-Q25": {
-  "en": "(a) Class boundaries: \\(139.5 - 149.5\\), \\(149.5 - 159.5\\), \\(159.5 - 169.5\\), \\(169.5 - 179.5\\), \\(179.5 - 189.5\\); frequencies: \\(2, 12, 18, 14, 4\\)\n\n(b) \\(36\\%\\)\n\n(c) Disagree (the upper boundary of the last class is \\(189.5\\) cm, so all the students are shorter than \\(189.5\\) cm)",
-  "zh-HK": "(a) 組界：\\(139.5 - 149.5\\)、\\(149.5 - 159.5\\)、\\(159.5 - 169.5\\)、\\(169.5 - 179.5\\)、\\(179.5 - 189.5\\)；頻數：\\(2, 12, 18, 14, 4\\)\n\n(b) \\(36\\%\\)\n\n(c) 不同意（最後一組的上組界是 \\(189.5\\) cm，該組全部學生的身高都少於 \\(189.5\\) cm）"
+  "en": "(a) Class boundaries: \\( 139.5-149.5 \\), \\( 149.5-159.5 \\), \\( 159.5-169.5 \\), \\( 169.5-179.5 \\), \\( 179.5-189.5 \\); class marks: \\( 144.5 \\), \\( 154.5 \\), \\( 164.5 \\), \\( 174.5 \\), \\( 184.5 \\); frequencies: \\( 2 \\), \\( 12 \\), \\( 18 \\), \\( 14 \\), \\( 4 \\)\n(b) \\( 36\\% \\)\n(c) Disagree (the upper boundary of the last class is \\( 189.5\\ \\mathrm{cm} \\), so all the students in the group are shorter than \\( 189.5\\ \\mathrm{cm} \\))",
+  "zh-HK": "(a) 組界：\\( 139.5-149.5 \\)、\\( 149.5-159.5 \\)、\\( 159.5-169.5 \\)、\\( 169.5-179.5 \\)、\\( 179.5-189.5 \\)；組中點：\\( 144.5 \\)、\\( 154.5 \\)、\\( 164.5 \\)、\\( 174.5 \\)、\\( 184.5 \\)；頻數：\\( 2 \\)、\\( 12 \\)、\\( 18 \\)、\\( 14 \\)、\\( 4 \\)\n(b) \\( 36\\% \\)\n(c) 不同意（最後一組的上組界是 \\( 189.5\\ \\mathrm{cm} \\)，該組全部學生的身高都少於 \\( 189.5\\ \\mathrm{cm} \\)）"
  },
  "C2A-07-S1-Q26": {
   "en": "Team \\(B\\) had a better overall performance in the past \\(10\\) games.",
@@ -9550,8 +9550,8 @@
   "zh-HK": "參賽者 \\(B\\) 在首 \\(10\\) 個回合中的表現較佳。"
  },
  "C2A-07-S1-Q28": {
-  "en": "(a)(i) (See the figure in the solution.)\n\n(a)(ii) (See the figure in the solution.)\n\n(b) A histogram",
-  "zh-HK": "(a)(i) （見解析中的圖）\n\n(a)(ii) （見解析中的圖）\n\n(b) 直方圖"
+  "en": "(a)(i) Stem-and-leaf diagram (stem: \\$10\\,000, leaf: \\$1000): stem \\( 2 \\): \\( 3\\ 5\\ 8 \\); stem \\( 3 \\): \\( 1\\ 3\\ 3\\ 6 \\); stem \\( 4 \\): \\( 0\\ 0\\ 4\\ 5\\ 6\\ 9 \\); stem \\( 5 \\): \\( 0\\ 1\\ 5\\ 7 \\); stem \\( 6 \\): \\( 4\\ 7\\ 8 \\)\n(a)(ii) Histogram: class boundaries \\( 24.5 \\), \\( 34.5 \\), \\( 44.5 \\), \\( 54.5 \\), \\( 64.5 \\) (in \\$1000) onwards, frequencies: \\( 3 \\), \\( 4 \\), \\( 6 \\), \\( 4 \\), \\( 3 \\)\n(b) A histogram (data set \\( B \\))",
+  "zh-HK": "(a)(i) 莖葉圖（莖：\\$10\\,000，葉：\\$1000）：莖 \\( 2 \\)：\\( 3\\ 5\\ 8 \\)；莖 \\( 3 \\)：\\( 1\\ 3\\ 3\\ 6 \\)；莖 \\( 4 \\)：\\( 0\\ 0\\ 4\\ 5\\ 6\\ 9 \\)；莖 \\( 5 \\)：\\( 0\\ 1\\ 5\\ 7 \\)；莖 \\( 6 \\)：\\( 4\\ 7\\ 8 \\)\n(a)(ii) 直方圖：組界 \\( 24.5 \\)、\\( 34.5 \\)、\\( 44.5 \\)、\\( 54.5 \\)、\\( 64.5 \\)（千元）起，頻數：\\( 3 \\)、\\( 4 \\)、\\( 6 \\)、\\( 4 \\)、\\( 3 \\)\n(b) 直方圖"
  },
  "C2A-07-S1-Q29": {
   "en": "(a) \\(4\\)\n\n(b) \\(50\\%\\)\n\n(c) Bell-shape",
@@ -9630,7 +9630,7 @@
   "zh-HK": "(a) \\(16\\) 個\n\n(b) 中位數 \\(175.5\\) cm；下四分位數 \\(160.5\\) cm；上四分位數 \\(195.5\\) cm\n\n(c) \\(200.5\\) cm"
  },
  "C2A-07-S2-Q18": {
-  "en": "(a) \\(\\$54.5\\)",
+  "en": "(a) \\( \\$54.5 \\)\n(b) \\( \\$79.5 \\)",
   "zh-HK": "(a) \\(\\$54.5\\)\n\n(b) \\(\\$79.5\\)"
  },
  "C2A-07-S2-Q19": {
@@ -9702,8 +9702,8 @@
   "zh-HK": "選擇國家 \\(A\\) 的受訪者的總人數 \\(= 152\\) 人；選擇國家 \\(D\\) 的受訪者的總人數 \\(= 450\\) 人。不同意該宣稱。"
  },
  "C2A-07-S3-Q13": {
-  "en": "(a) The annual average temperatures decreased from \\(2016\\) to \\(2020\\).\n\n(b) The annual average temperatures increased from \\(1940\\) to \\(2020\\).\n\n(c) Agree with Sharon (or other reasonable answers).",
-  "zh-HK": "(a) 由 \\(2016\\) 至 \\(2020\\) 年的每年平均氣溫下跌。\n\n(b) 由 \\(1940\\) 至 \\(2020\\) 年的每年平均氣溫上升。\n\n(c) 同意倩晴的宣稱（或其他合理答案）。"
+  "en": "(a) The annual average temperatures decreased from \\( 2016 \\) to \\( 2020 \\).\n(b) The annual average temperatures increased from \\( 1940 \\) to \\( 2020 \\).\n(c) Agree with Sharon (or other reasonable answers). Global warming is a problem of climate change which is a long-term effect; we should see the annual average temperatures of the past several decades, not the past several years.",
+  "zh-HK": "(a) 由 \\( 2016 \\) 至 \\( 2020 \\) 年的每年平均氣溫下跌。\n(b) 由 \\( 1940 \\) 至 \\( 2020 \\) 年的每年平均氣溫上升。\n(c) 同意倩晴的宣稱（或其他合理答案）。全球暖化是氣候在一段長時間中的變化，我們應觀察過去幾十年的每年平均氣溫，而不只是過去幾年的。"
  },
  "C2A-07-S3-Q2": {
   "en": "A pie chart or a bar chart (or other reasonable answers)",
@@ -14406,9 +14406,69 @@
   "en": "\\(12\\pi\\text{ cm}^3\\)",
   "zh-HK": "\\(12\\pi\\text{ cm}^3\\)"
  },
+ "C3B-07-S2-Q20": {
+  "en": "\\(3924\\pi \\,\\mathrm{cm}^3\\)",
+  "zh-HK": "\\(3924\\pi \\,\\mathrm{cm}^3\\)"
+ },
+ "C3B-07-S2-Q21": {
+  "en": "(a) \\(9 \\,\\mathrm{cm}\\)\n\n(b) \\(253 \\,\\mathrm{cm}^3\\) (cor. to 3 sig. fig.)",
+  "zh-HK": "(a) \\(9 \\,\\mathrm{cm}\\)\n\n(b) \\(253 \\,\\mathrm{cm}^3\\)（準確至三位有效數字）"
+ },
+ "C3B-07-S2-Q22": {
+  "en": "\\(0.286 \\,\\mathrm{m}^3\\) (cor. to 3 sig. fig.)",
+  "zh-HK": "\\(0.286 \\,\\mathrm{m}^3\\)（準確至三位有效數字）"
+ },
+ "C3B-07-S2-Q23": {
+  "en": "(a) \\(7.2 \\,\\mathrm{m}\\)\n\n(b) \\(353 \\,\\mathrm{m}^3\\)",
+  "zh-HK": "(a) \\(7.2 \\,\\mathrm{m}\\)\n\n(b) \\(353 \\,\\mathrm{m}^3\\)"
+ },
+ "C3B-07-S2-Q24": {
+  "en": "(a) \\(16.9 \\,\\mathrm{cm}\\)\n\n(b) \\(346.8\\pi \\,\\mathrm{cm}^2\\)",
+  "zh-HK": "(a) \\(16.9 \\,\\mathrm{cm}\\)\n\n(b) \\(346.8\\pi \\,\\mathrm{cm}^2\\)"
+ },
+ "C3B-07-S2-Q25": {
+  "en": "\\(302 \\,\\mathrm{cm}^2\\) (cor. to 3 sig. fig.)",
+  "zh-HK": "\\(302 \\,\\mathrm{cm}^2\\)（準確至三位有效數字）"
+ },
+ "C3B-07-S2-Q26": {
+  "en": "\\(3510 \\,\\mathrm{cm}^3\\) (cor. to 3 sig. fig.)",
+  "zh-HK": "\\(3510 \\,\\mathrm{cm}^3\\)（準確至三位有效數字）"
+ },
+ "C3B-07-S2-Q27": {
+  "en": "\\(557 \\,\\mathrm{cm}^3\\) (cor. to 3 sig. fig.)",
+  "zh-HK": "\\(557 \\,\\mathrm{cm}^3\\)（準確至三位有效數字）"
+ },
+ "C3B-07-S2-Q28": {
+  "en": "(a) \\(VC = 30 \\,\\mathrm{cm}\\)\n\n(b) \\(3440 \\,\\mathrm{cm}^2\\) (cor. to 3 sig. fig.)",
+  "zh-HK": "(a) \\(VC = 30 \\,\\mathrm{cm}\\)\n\n(b) \\(3440 \\,\\mathrm{cm}^2\\)（準確至三位有效數字）"
+ },
+ "C3B-07-S2-Q29": {
+  "en": "(a) \\(160\\pi \\,\\mathrm{m}^2\\)\n\n(b) \\(144^\\circ\\)",
+  "zh-HK": "(a) \\(160\\pi \\,\\mathrm{m}^2\\)\n\n(b) \\(144^\\circ\\)"
+ },
  "C3B-07-S2-Q3": {
   "en": "\\(320\\pi\\text{ cm}^3\\)",
   "zh-HK": "\\(320\\pi\\text{ cm}^3\\)"
+ },
+ "C3B-07-S2-Q30": {
+  "en": "(a) \\(102\\pi \\,\\mathrm{cm}^2\\)\n\n(b) \\(8.5 \\,\\mathrm{cm}\\)\n\n(c) Yes, the capacity is about \\(640.881 \\,\\mathrm{cm}^3\\), which is greater than \\(600 \\,\\mathrm{cm}^3\\).",
+  "zh-HK": "(a) \\(102\\pi \\,\\mathrm{cm}^2\\)\n\n(b) \\(8.5 \\,\\mathrm{cm}\\)\n\n(c) 是，容量約為 \\(640.881\\,\\mathrm{cm}^3\\)，大於 \\(600 \\,\\mathrm{cm}^3\\)"
+ },
+ "C3B-07-S2-Q31": {
+  "en": "(a) \\(4.5 \\,\\mathrm{m}\\)\n\n(b) \\(+6.67\\%\\) (cor. to 3 sig. fig.)",
+  "zh-HK": "(a) \\(4.5 \\,\\mathrm{m}\\)\n\n(b) \\(+6.67\\%\\)（準確至三位有效數字）"
+ },
+ "C3B-07-S2-Q32": {
+  "en": "(a) \\(16 \\,\\mathrm{cm}\\)\n\n(b) \\(-10.8\\%\\) (cor. to 3 sig. fig.)",
+  "zh-HK": "(a) \\(16 \\,\\mathrm{cm}\\)\n\n(b) \\(-10.8\\%\\)（準確至三位有效數字）"
+ },
+ "C3B-07-S2-Q33": {
+  "en": "\\(1.53 \\,\\mathrm{cm}\\) (cor. to 3 sig. fig.)",
+  "zh-HK": "\\(1.53 \\,\\mathrm{cm}\\)（準確至三位有效數字）"
+ },
+ "C3B-07-S2-Q34": {
+  "en": "(a) \\(829 \\,\\mathrm{cm}^2\\) (cor. to 3 sig. fig.)\n\n(b) Capacity \\(\\left(576\\pi + \\dfrac{64\\sqrt{161}\\pi}{3}\\right) \\,\\mathrm{cm}^3\\); time taken \\(53.2\\) min (cor. to 3 sig. fig.)",
+  "zh-HK": "(a) \\(829 \\,\\mathrm{cm}^2\\)（準確至三位有效數字）\n\n(b) 容量 \\(\\left(576\\pi + \\dfrac{64\\sqrt{161}\\pi}{3}\\right) \\,\\mathrm{cm}^3\\)；所需時間 \\(53.2\\) 分鐘（準確至三位有效數字）"
  },
  "C3B-07-S2-Q35": {
   "en": "The height of each circular cone is \\(9.6\\text{ cm}\\).",
@@ -14587,8 +14647,8 @@
   "zh-HK": "(a) 半球形的半徑 \\(= 10.6\\text{ cm}\\)（準確至三位有效數字）\n\n(b) 餘下立體的體積 \\(= 1700\\text{ cm}^3\\)（準確至三位有效數字）\n\n(c) 餘下立體的總表面面積 \\(= 1220\\text{ cm}^2\\)（準確至三位有效數字）"
  },
  "C3B-07-S3-Q39": {
-  "en": "The claim is agreed (depth of the melted ice cream \\(h \\approx 2.068\\text{ cm} > 2\\text{ cm}\\)).",
-  "zh-HK": "同意該宣稱（融化了的雪糕的深度 \\(h \\approx 2.068\\text{ cm} > 2\\text{ cm}\\)）"
+  "en": "The claim is agreed. \\( h=6\\sqrt[3]{\\frac{449}{12}}-18\\approx 2.068\\,101\\,182 > 2 \\)",
+  "zh-HK": "同意該宣稱（\\( h=6\\sqrt[3]{\\frac{449}{12}}-18\\approx 2.068\\,101\\,182 > 2 \\)）"
  },
  "C3B-07-S3-Q4": {
   "en": "Volume \\(= \\dfrac{343\\pi}{12}\\text{ m}^3\\)\n\nTotal surface area \\(= 36.75\\pi\\text{ m}^2\\)",
@@ -14710,6 +14770,34 @@
   "en": "(a) \\(343 : 1000\\)\n\n(b) \\(501.8\\ \\mathrm{cm}^3\\) of water should be added.",
   "zh-HK": "(a) \\(343 : 1000\\)\n\n(b) 需要加 \\(501.8\\ \\mathrm{cm}^3\\) 的水。"
  },
+ "C3B-07-S4-Q31": {
+  "en": "(a) \\(AF:FK:KV = 1:2:4\\)\n\n(b) \\(25.4\\,\\mathrm{cm}^3\\)\n\n(c) No, frustums \\(ABCDEFGH\\) and \\(EFGHIJKL\\) are not similar.",
+  "zh-HK": "(a) \\(AF:FK:KV = 1:2:4\\)\n\n(b) \\(25.4\\,\\mathrm{cm}^3\\)\n\n(c) 不是，平截頭體 \\(ABCDEFGH\\) 與 \\(EFGHIJKL\\) 不是相似立體圖形。"
+ },
+ "C3B-07-S4-Q32": {
+  "en": "Yes, the water will overflow. (Volume of the sphere \\(\\approx 523.598\\,775\\,6\\,\\mathrm{cm}^3\\) is greater than the remaining capacity \\(\\approx 443.440\\,233\\,2\\,\\mathrm{cm}^3\\).)",
+  "zh-HK": "會，水會溢出。（球形體積 \\(\\approx 523.598\\,775\\,6\\,\\mathrm{cm}^3\\) 大於器皿餘下的容量 \\(\\approx 443.440\\,233\\,2\\,\\mathrm{cm}^3\\)。）"
+ },
+ "C3B-07-S4-Q33": {
+  "en": "(a) \\(432\\pi\\,\\mathrm{cm}^3\\)\n\n(b) \\(720\\pi\\,\\mathrm{cm}^2\\)",
+  "zh-HK": "(a) \\(432\\pi\\,\\mathrm{cm}^3\\)\n\n(b) \\(720\\pi\\,\\mathrm{cm}^2\\)"
+ },
+ "C3B-07-S4-Q34": {
+  "en": "(a) \\(9.6\\,\\mathrm{cm}\\)\n\n(b) Disagree; the smaller and larger cones are not similar.",
+  "zh-HK": "(a) \\(9.6\\,\\mathrm{cm}\\)\n\n(b) 不同意，較小的圓錐與較大的圓錐不是相似立體圖形。"
+ },
+ "C3B-07-S4-Q35": {
+  "en": "\\(1638\\pi\\,\\mathrm{cm}^3\\)",
+  "zh-HK": "\\(1638\\pi\\,\\mathrm{cm}^3\\)"
+ },
+ "C3B-07-S4-Q36": {
+  "en": "(a) \\(n = \\sqrt[3]{2} - 1\\)\n\n(b) Disagree; the curved surface area of the original cone is \\(\\approx 139.6\\,\\mathrm{cm}^2\\), which is less than \\(140\\,\\mathrm{cm}^2\\).",
+  "zh-HK": "(a) \\(n = \\sqrt[3]{2} - 1\\)\n\n(b) 不同意，原來的圓錐的曲面面積 \\(\\approx 139.6\\,\\mathrm{cm}^2\\)，小於 \\(140\\,\\mathrm{cm}^2\\)。"
+ },
+ "C3B-07-S4-Q37": {
+  "en": "(a) \\(2\\,\\mathrm{cm}^2\\)\n\n(b) \\(22\\,\\mathrm{cm}^2\\)",
+  "zh-HK": "(a) \\(2\\,\\mathrm{cm}^2\\)\n\n(b) \\(22\\,\\mathrm{cm}^2\\)"
+ },
  "C3B-07-S4-Q4": {
   "en": "\\(24\\ \\mathrm{cm}^3\\)",
   "zh-HK": "\\(24\\ \\mathrm{cm}^3\\)"
@@ -14733,6 +14821,10 @@
  "C3B-07-S4-Q9": {
   "en": "(a) (Proof: see the solution.)\n\n(b) \\(ST = 6\\ \\mathrm{cm}\\)",
   "zh-HK": "(a) （證明題，見解析）\n\n(b) \\(ST = 6\\ \\mathrm{cm}\\)"
+ },
+ "C3B-08-S1-Q1": {
+  "en": "\\(AC = 6.22\\,\\mathrm{m}\\) (cor. to 3 sig. fig.)",
+  "zh-HK": "\\(AC = 6.22\\,\\mathrm{m}\\)（準確至三位有效數字）"
  },
  "C3B-08-S1-Q10": {
   "en": "The distance between houses \\(B\\) and \\(C\\) is \\(58.5\\text{ m}\\).",
@@ -14774,6 +14866,10 @@
   "en": "The area of quadrilateral \\(PQRS\\) is \\(30.4\\text{ cm}^2\\).",
   "zh-HK": "四邊形 \\(PQRS\\) 的面積是 \\(30.4\\text{ cm}^2\\)。"
  },
+ "C3B-08-S1-Q2": {
+  "en": "\\(\\theta = 70.5^\\circ\\) (cor. to 3 sig. fig.)",
+  "zh-HK": "\\(\\theta = 70.5^\\circ\\)（準確至三位有效數字）"
+ },
  "C3B-08-S1-Q20": {
   "en": "Yes, the claim is agreed. The time required to reach point \\(C\\) is less than \\(36\\) minutes (about \\(35.47\\) minutes).",
   "zh-HK": "是，同意該宣稱。到達檢查點 \\(C\\) 所需的時間少於 \\(36\\) 分鐘（約 \\(35.47\\) 分鐘）。"
@@ -14781,6 +14877,30 @@
  "C3B-08-S1-Q21": {
   "en": "(a) The distance between \\(A\\) and \\(C\\) is \\(67.1\\text{ cm}\\).\n\n(b)(i) The distance between \\(A\\) and \\(C_1\\) is \\(71.6\\text{ cm}\\).\n\n(b)(ii) The distance between \\(B\\) and \\(C_2\\) is \\(49.9\\text{ cm}\\).",
   "zh-HK": "(a) \\(A\\) 與 \\(C\\) 之間的距離是 \\(67.1\\text{ cm}\\)。\n\n(b)(i) \\(A\\) 與 \\(C_1\\) 之間的距離是 \\(71.6\\text{ cm}\\)。\n\n(b)(ii) \\(B\\) 與 \\(C_2\\) 之間的距離是 \\(49.9\\text{ cm}\\)。"
+ },
+ "C3B-08-S1-Q3": {
+  "en": "\\(3.32\\,\\mathrm{m}\\) (cor. to 3 sig. fig.)",
+  "zh-HK": "\\(3.32\\,\\mathrm{m}\\)（準確至三位有效數字）"
+ },
+ "C3B-08-S1-Q4": {
+  "en": "\\(221\\,\\mathrm{cm}\\) (cor. to 3 sig. fig.)",
+  "zh-HK": "\\(221\\,\\mathrm{cm}\\)（準確至三位有效數字）"
+ },
+ "C3B-08-S1-Q5": {
+  "en": "\\(24.3\\,\\mathrm{m}\\) (cor. to 3 sig. fig.)",
+  "zh-HK": "\\(24.3\\,\\mathrm{m}\\)（準確至三位有效數字）"
+ },
+ "C3B-08-S1-Q6": {
+  "en": "\\(PQ = 17.0\\,\\mathrm{cm}\\) (cor. to 3 sig. fig.)",
+  "zh-HK": "\\(PQ = 17.0\\,\\mathrm{cm}\\)（準確至三位有效數字）"
+ },
+ "C3B-08-S1-Q7": {
+  "en": "\\(62.2\\,\\mathrm{cm}\\) (cor. to 3 sig. fig.)",
+  "zh-HK": "\\(62.2\\,\\mathrm{cm}\\)（準確至三位有效數字）"
+ },
+ "C3B-08-S1-Q8": {
+  "en": "\\(127\\,\\mathrm{cm}\\) (cor. to 3 sig. fig.)",
+  "zh-HK": "\\(127\\,\\mathrm{cm}\\)（準確至三位有效數字）"
  },
  "C3B-08-S1-Q9": {
   "en": "No, the claim is incorrect. \\(\\angle ABC \\approx 23.6^\\circ > 20^\\circ\\), so a 50 cm straight plank cannot be used to bridge the ground and the stair.",
@@ -15158,13 +15278,109 @@
   "en": "No, the claim is disagreed: \\(AB = \\sqrt{116}\\) units, \\(BC = AC = \\sqrt{145}\\) units, so the sides are not all equal and \\(\\triangle ABC\\) is not an equilateral triangle.",
   "zh-HK": "不同意該宣稱：\\(AB = \\sqrt{116}\\) 單位，\\(BC = AC = \\sqrt{145}\\) 單位，三條邊的長度不全部相等，\\(\\triangle ABC\\) 不是等邊三角形。"
  },
+ "C3B-09-S1-Q13": {
+  "en": "Perimeter of parallelogram \\(OPQR = 44\\) units",
+  "zh-HK": "平行四邊形 \\(OPQR\\) 的周界 \\(= 44\\) 單位"
+ },
+ "C3B-09-S1-Q14": {
+  "en": "Disagree. The area of \\(ABCD\\) is \\(501\\) sq. units (cor. to 3 sig. fig.), which is less than \\(560\\) sq. units.",
+  "zh-HK": "不同意。\\(ABCD\\) 的面積 \\(\\approx 501\\) 平方單位（準確至三位有效數字），小於 \\(560\\) 平方單位。"
+ },
+ "C3B-09-S1-Q15": {
+  "en": "(Proof: see the solution.)",
+  "zh-HK": "（證明題，見解析）"
+ },
+ "C3B-09-S1-Q16": {
+  "en": "\\(MN = 53k\\) units",
+  "zh-HK": "\\(MN = 53k\\) 單位"
+ },
+ "C3B-09-S1-Q17": {
+  "en": "\\(RS = 65k\\) units",
+  "zh-HK": "\\(RS = 65k\\) 單位"
+ },
+ "C3B-09-S1-Q18": {
+  "en": "\\(k = \\pm 0.5\\)",
+  "zh-HK": "\\(k = \\pm 0.5\\)"
+ },
+ "C3B-09-S1-Q19": {
+  "en": "\\(k = \\pm\\sqrt{2}\\)",
+  "zh-HK": "\\(k = \\pm\\sqrt{2}\\)"
+ },
  "C3B-09-S1-Q2": {
   "en": "\\(29\\) units",
   "zh-HK": "\\(29\\)單位"
  },
+ "C3B-09-S1-Q20": {
+  "en": "\\(k = \\pm 2\\)",
+  "zh-HK": "\\(k = \\pm 2\\)"
+ },
+ "C3B-09-S1-Q21": {
+  "en": "The possible coordinates of \\(A\\) are \\((-9, -6)\\) or \\((33, -6)\\).",
+  "zh-HK": "\\(A\\) 點的坐標的可能值是 \\((-9, -6)\\) 或 \\((33, -6)\\)。"
+ },
+ "C3B-09-S1-Q22": {
+  "en": "The possible coordinates of \\(M\\) are \\((-9, 10)\\) or \\((-9, -20)\\).",
+  "zh-HK": "\\(M\\) 點的坐標的可能值是 \\((-9, 10)\\) 或 \\((-9, -20)\\)。"
+ },
+ "C3B-09-S1-Q23": {
+  "en": "(a) \\(QR\\) is the longest side (\\(PQ = 5\\), \\(QR = 11\\), \\(PR = \\sqrt{80}\\)).\n\n(b) No, \\(PQ^2 + PR^2 = 105 \\neq 121 = QR^2\\), so \\(\\triangle PQR\\) is not a right-angled triangle.",
+  "zh-HK": "(a) \\(QR\\) 最長（\\(PQ = 5\\)，\\(QR = 11\\)，\\(PR = \\sqrt{80}\\)）\n\n(b) 不是，\\(PQ^2 + PR^2 = 105 \\neq 121 = QR^2\\)，\\(\\triangle PQR\\) 不是直角三角形。"
+ },
+ "C3B-09-S1-Q24": {
+  "en": "(a) The coordinates of \\(W\\) are \\((65, 0)\\).\n\n(b) \\(u = -72\\)",
+  "zh-HK": "(a) \\(W\\) 的坐標是 \\((65, 0)\\)\n\n(b) \\(u = -72\\)"
+ },
+ "C3B-09-S1-Q25": {
+  "en": "The coordinates of \\(A\\) are \\((-13, 0)\\); the coordinates of \\(C\\) are \\((-5, 12)\\).",
+  "zh-HK": "\\(A\\) 的坐標是 \\((-13, 0)\\)；\\(C\\) 的坐標是 \\((-5, 12)\\)。"
+ },
+ "C3B-09-S1-Q26": {
+  "en": "(a) The coordinates of \\(N\\) are \\((85, 0)\\); the coordinates of \\(M\\) are \\((93, -36)\\).\n\n(b) \\(3060\\) sq. units",
+  "zh-HK": "(a) \\(N\\) 的坐標是 \\((85, 0)\\)；\\(M\\) 的坐標是 \\((93, -36)\\)\n\n(b) \\(3060\\) 平方單位"
+ },
+ "C3B-09-S1-Q27": {
+  "en": "(a) The coordinates of \\(B\\) are \\((-13, 0)\\).\n\n(b) \\(32.5\\) sq. units",
+  "zh-HK": "(a) \\(B\\) 的坐標是 \\((-13, 0)\\)\n\n(b) \\(32.5\\) 平方單位"
+ },
+ "C3B-09-S1-Q28": {
+  "en": "The area of HIJK is \\(90\\) sq. units.",
+  "zh-HK": "HIJK 的面積為 \\(90\\) 平方單位。"
+ },
+ "C3B-09-S1-Q29": {
+  "en": "The area of ABCD is \\(30\\) sq. units.",
+  "zh-HK": "ABCD 的面積為 \\(30\\) 平方單位。"
+ },
  "C3B-09-S1-Q3": {
   "en": "\\(38.1\\) units",
   "zh-HK": "\\(38.1\\)單位"
+ },
+ "C3B-09-S1-Q30": {
+  "en": "(a) The coordinates of U are \\((5, 1)\\).\n\n(b)(i) The area of \\(\\triangle TUV\\) is \\(4.8\\) sq. units.\n\n(b)(ii) \\(PU = 1.23\\) units \\(< 1.5\\) units, so the claim is agreed.",
+  "zh-HK": "(a) U 的坐標是 \\((5, 1)\\)。\n\n(b)(i) △TUV 的面積為 \\(4.8\\) 平方單位。\n\n(b)(ii) \\(PU = 1.23\\) 單位 \\(< 1.5\\) 單位，故同意該宣稱。"
+ },
+ "C3B-09-S1-Q31": {
+  "en": "(a) C lies outside the circle.\n\n(b) D lies on the circle.\n\n(c) E lies on the circle.\n\n(d) F lies inside the circle.",
+  "zh-HK": "(a) C 位於圓外。\n\n(b) D 位於圓上。\n\n(c) E 位於圓上。\n\n(d) F 位於圓內。"
+ },
+ "C3B-09-S1-Q32": {
+  "en": "(a) The coordinates of A′ are \\((-7, 1)\\) and of B′ are \\((3, -5)\\).\n\n(b) The perimeter of quadrilateral AA′B′B is \\(36.9\\) units \\(> 36\\) units, so the claim is agreed.",
+  "zh-HK": "(a) A′ 的坐標為 \\((-7, 1)\\)，B′ 的坐標為 \\((3, -5)\\)。\n\n(b) 四邊形 AA′B′B 的周界 \\(= 36.9\\) 單位 \\(> 36\\) 單位，故同意該宣稱。"
+ },
+ "C3B-09-S1-Q33": {
+  "en": "(a) The coordinates of P′ are \\((-5, 18)\\) and of Q′ are \\((6, -4)\\); \\(P'Q' = \\sqrt{605}\\) units (or \\(11\\sqrt{5}\\) units).\n\n(b) \\(\\cos \\angle PP'Q' = \\dfrac{2}{\\sqrt{5}}\\)",
+  "zh-HK": "(a) P′ 的坐標為 \\((-5, 18)\\)，Q′ 的坐標為 \\((6, -4)\\)，\\(P'Q' = \\sqrt{605}\\) 單位（或 \\(11\\sqrt{5}\\) 單位）。\n\n(b) \\(\\cos \\angle PP'Q' = \\dfrac{2}{\\sqrt{5}}\\)"
+ },
+ "C3B-09-S1-Q34": {
+  "en": "The claim is agreed: AC is the longest side of \\(\\triangle ABC\\), so the altitude from vertex B is the shortest altitude.",
+  "zh-HK": "同意該宣稱：AC 是 △ABC 中最長的邊，故從頂點 B 的高線是 △ABC 的最短的高線。"
+ },
+ "C3B-09-S1-Q35": {
+  "en": "Possible coordinates of Q include \\((-4, 0)\\) (then \\(QI+QJ+QK = 13.1\\) units \\(< 17\\) units) or \\((-3, 1)\\) (then \\(QI+QJ+QK = 13.5\\) units \\(< 17\\) units) (or other reasonable answers).",
+  "zh-HK": "Q 的坐標的可取值例如 \\((-4, 0)\\)（此時 \\(QI+QJ+QK = 13.1\\) 單位 \\(< 17\\) 單位）或 \\((-3, 1)\\)（此時 \\(QI+QJ+QK = 13.5\\) 單位 \\(< 17\\) 單位）（或其他合理答案）。"
+ },
+ "C3B-09-S1-Q36": {
+  "en": "(a) \\(CE = 17\\) units.\n\n(b) \\(\\triangle CDE\\) is not a right-angled triangle, so E cannot be the orthocentre of \\(\\triangle CDE\\); the claim is incorrect.",
+  "zh-HK": "(a) \\(CE = 17\\) 單位。\n\n(b) \\(\\triangle CDE\\) 不是直角三角形，E 不可能是 △CDE 的垂心，該宣稱不正確。"
  },
  "C3B-09-S1-Q4": {
   "en": "\\(7.5\\) units",
@@ -15189,6 +15405,10 @@
  "C3B-09-S1-Q9": {
   "en": "\\(AB = 9.22\\) units (correct to 3 significant figures)",
   "zh-HK": "\\(AB = 9.22\\) 單位（準確至三位有效數字）"
+ },
+ "C3B-09-S2-Q1": {
+  "en": "(a) \\(1\\)\n\n(b) \\(0\\)\n\n(c) \\(-\\dfrac{2}{3}\\)\n\n(d) \\(-2\\)\n\n(e) \\(\\dfrac{6}{7}\\)\n\n(f) \\(-1\\)",
+  "zh-HK": "(a) \\(1\\)\n\n(b) \\(0\\)\n\n(c) \\(-\\dfrac{2}{3}\\)\n\n(d) \\(-2\\)\n\n(e) \\(\\dfrac{6}{7}\\)\n\n(f) \\(-1\\)"
  },
  "C3B-09-S2-Q10": {
   "en": "\\(x\\)-intercept \\(=20\\)\n\n\\(y\\)-intercept \\(=10\\)",
@@ -15230,6 +15450,10 @@
   "en": "The coordinates of \\(P\\) are \\((-20, 0)\\) and of \\(Q\\) are \\((0, 25)\\).\n\nArea of \\(\\triangle OPQ=250\\) sq. units",
   "zh-HK": "\\(P\\) 的坐標是 \\((-20, 0)\\)，\\(Q\\) 的坐標是 \\((0, 25)\\)\n\n\\(\\triangle OPQ\\) 的面積 \\(=250\\) 平方單位"
  },
+ "C3B-09-S2-Q2": {
+  "en": "(a) \\(3\\)\n\n(b) \\(-\\dfrac{7}{5}\\)\n\n(c) \\(\\dfrac{1}{2}\\)\n\n(d) \\(-4\\)",
+  "zh-HK": "(a) \\(3\\)\n\n(b) \\(-\\dfrac{7}{5}\\)\n\n(c) \\(\\dfrac{1}{2}\\)\n\n(d) \\(-4\\)"
+ },
  "C3B-09-S2-Q20": {
   "en": "(a) \\(a=7\\)\n\n(b) Slope of \\(AC=\\dfrac{5}{4}\\)",
   "zh-HK": "(a) \\(a=7\\)\n\n(b) \\(AC\\) 的斜率 \\(=\\dfrac{5}{4}\\)"
@@ -15237,6 +15461,66 @@
  "C3B-09-S2-Q21": {
   "en": "(a) \\(q=-6\\)\n\n(b) Slope of \\(QR=\\dfrac{1}{2}\\)",
   "zh-HK": "(a) \\(q=-6\\)\n\n(b) \\(QR\\) 的斜率 \\(=\\dfrac{1}{2}\\)"
+ },
+ "C3B-09-S2-Q22": {
+  "en": "\\(f = -1\\)",
+  "zh-HK": "\\(f = -1\\)"
+ },
+ "C3B-09-S2-Q23": {
+  "en": "The \\(x\\)-intercept is \\(4\\) and the \\(y\\)-intercept is \\(3\\).",
+  "zh-HK": "x 軸截距是 \\(4\\)，y 軸截距是 \\(3\\)。"
+ },
+ "C3B-09-S2-Q24": {
+  "en": "No, the point \\((-11, 9)\\) does not lie on the straight line with \\(x\\)-intercept 9 and \\(y\\)-intercept 4 (slope \\(-\\dfrac{9}{20} \\neq -\\dfrac{4}{9}\\)).",
+  "zh-HK": "否，點 \\((-11, 9)\\) 不是位於 x 軸截距為 9 和 y 軸截距為 4 的直線上（斜率 \\(-\\dfrac{9}{20} \\neq -\\dfrac{4}{9}\\)）。"
+ },
+ "C3B-09-S2-Q25": {
+  "en": "(a) The slope of L is \\(-\\dfrac{4}{3}\\) and the \\(x\\)-intercept is \\(\\dfrac{9}{2}\\).\n\n(b) Yes, the point \\((-3, 10)\\) lies on L.",
+  "zh-HK": "(a) L 的斜率為 \\(-\\dfrac{4}{3}\\)，x 軸截距是 \\(\\dfrac{9}{2}\\)。\n\n(b) 是，點 \\((-3, 10)\\) 位於 L 上。"
+ },
+ "C3B-09-S2-Q26": {
+  "en": "(a) \\(k = 0\\)\n\n(b) The claim is correct: the \\(x\\)-intercepts of both \\(L_1\\) and \\(L_2\\) are \\(4\\).",
+  "zh-HK": "(a) \\(k = 0\\)\n\n(b) 該宣稱正確：L₁ 和 L₂ 的 x 軸截距都是 \\(4\\)。"
+ },
+ "C3B-09-S2-Q27": {
+  "en": "(a) The coordinates of E are \\((-2, 0)\\).\n\n(b) The slope of CE is \\(\\dfrac{15}{8}\\).",
+  "zh-HK": "(a) E 的坐標是 \\((-2, 0)\\)。\n\n(b) CE 的斜率為 \\(\\dfrac{15}{8}\\)。"
+ },
+ "C3B-09-S2-Q28": {
+  "en": "The coordinates of J are \\(\\left(-\\dfrac{1}{2}, 0\\right)\\), the coordinates of K are \\(\\left(-\\dfrac{15}{2}, 0\\right)\\), and the area of \\(\\triangle IJK\\) is \\(49\\) sq. units.",
+  "zh-HK": "J 的坐標是 \\(\\left(-\\dfrac{1}{2}, 0\\right)\\)，K 的坐標是 \\(\\left(-\\dfrac{15}{2}, 0\\right)\\)，△IJK 的面積為 \\(49\\) 平方單位。"
+ },
+ "C3B-09-S2-Q29": {
+  "en": "The coordinates of G are \\((0, 1)\\), the coordinates of H are \\((0, 6)\\), and the slope of \\(L_2\\) is \\(-\\dfrac{3}{4}\\).",
+  "zh-HK": "G 的坐標是 \\((0, 1)\\)，H 的坐標是 \\((0, 6)\\)，L₂ 的斜率為 \\(-\\dfrac{3}{4}\\)。"
+ },
+ "C3B-09-S2-Q3": {
+  "en": "(a) \\(-1\\)\n\n(b) \\(2\\)\n\n(c) \\(-\\dfrac{1}{3}\\)\n\n(d) The coordinates of Q are \\((0, 15)\\) and the slope of PQ is \\(\\dfrac{5}{12}\\).",
+  "zh-HK": "(a) \\(-1\\)\n\n(b) \\(2\\)\n\n(c) \\(-\\dfrac{1}{3}\\)\n\n(d) Q 的坐標為 \\((0, 15)\\)，PQ 的斜率為 \\(\\dfrac{5}{12}\\)"
+ },
+ "C3B-09-S2-Q30": {
+  "en": "(a) The coordinates of B are \\((-5, 1)\\).\n\n(b) The claim is disagreed: the coordinates of D are \\((3, 1)\\), and the slope of \\(AB = \\dfrac{3}{4} \\neq\\) the slope of \\(CD = 2\\).",
+  "zh-HK": "(a) B 的坐標是 \\((-5, 1)\\)。\n\n(b) 不同意該宣稱：D 的坐標是 \\((3, 1)\\)，AB 的斜率 \\(\\dfrac{3}{4}\\) \\(\\neq\\) CD 的斜率 \\(2\\)。"
+ },
+ "C3B-09-S2-Q31": {
+  "en": "(a) The coordinates of D are \\((0, 4)\\).\n\n(b) \\(DC^2 + DB^2 = BC^2 = 200\\) sq. units, so \\(\\triangle BDC\\) is a right-angled triangle with right angle at D, and BD is an altitude of \\(\\triangle ABC\\).\n\n(c) The area of \\(\\triangle ABC\\) is \\(75\\) sq. units.",
+  "zh-HK": "(a) D 的坐標是 \\((0, 4)\\)。\n\n(b) \\(DC^2 + DB^2 = BC^2 = 200\\) 平方單位，故 △BDC 是以 D 為直角的直角三角形，BD 是 △ABC 的高線。\n\n(c) △ABC 的面積為 \\(75\\) 平方單位。"
+ },
+ "C3B-09-S2-Q32": {
+  "en": "(a) The coordinates of C are \\((1, 0)\\).\n\n(b) The coordinates of D are \\((-3, 0)\\) and the slope of AD is \\(\\dfrac{5}{6}\\).",
+  "zh-HK": "(a) C 的坐標是 \\((1, 0)\\)。\n\n(b) D 的坐標是 \\((-3, 0)\\)，AD 的斜率為 \\(\\dfrac{5}{6}\\)。"
+ },
+ "C3B-09-S2-Q4": {
+  "en": "\\(b = -7\\)",
+  "zh-HK": "\\(b = -7\\)"
+ },
+ "C3B-09-S2-Q5": {
+  "en": "\\(p = 5\\)",
+  "zh-HK": "\\(p = 5\\)"
+ },
+ "C3B-09-S2-Q6": {
+  "en": "The \\(y\\)-intercept of L is \\(-6\\).",
+  "zh-HK": "L 的 y 軸截距是 \\(-6\\)。"
  },
  "C3B-09-S2-Q7": {
   "en": "The \\(x\\)-intercept of \\(L\\) is \\(13\\).",
@@ -15249,6 +15533,54 @@
  "C3B-09-S2-Q9": {
   "en": "\\(x\\)-intercept \\(=15\\)\n\n\\(y\\)-intercept \\(=-12\\)",
   "zh-HK": "\\(x\\) 軸截距 \\(=15\\)\n\n\\(y\\) 軸截距 \\(=-12\\)"
+ },
+ "C3B-09-S3-Q1": {
+  "en": "(a) \\(\\dfrac{5}{3}\\)\n\n(b) \\(-4\\)",
+  "zh-HK": "(a) \\(\\dfrac{5}{3}\\)\n\n(b) \\(-4\\)"
+ },
+ "C3B-09-S3-Q10": {
+  "en": "\\(v = 13\\)",
+  "zh-HK": "\\(v = 13\\)"
+ },
+ "C3B-09-S3-Q11": {
+  "en": "\\(k = 4\\)",
+  "zh-HK": "\\(k = 4\\)"
+ },
+ "C3B-09-S3-Q12": {
+  "en": "\\(b = -12\\)",
+  "zh-HK": "\\(b = -12\\)"
+ },
+ "C3B-09-S3-Q13": {
+  "en": "\\(n = 9\\)",
+  "zh-HK": "\\(n = 9\\)"
+ },
+ "C3B-09-S3-Q14": {
+  "en": "\\(a = -7\\)",
+  "zh-HK": "\\(a = -7\\)"
+ },
+ "C3B-09-S3-Q15": {
+  "en": "(a) \\(d = -2\\)\n\n(b) \\(d = -12\\)",
+  "zh-HK": "(a) \\(d = -2\\)\n\n(b) \\(d = -12\\)"
+ },
+ "C3B-09-S3-Q16": {
+  "en": "(a) \\(k = 2\\)\n\n(b) \\(k = 28\\)",
+  "zh-HK": "(a) \\(k = 2\\)\n\n(b) \\(k = 28\\)"
+ },
+ "C3B-09-S3-Q17": {
+  "en": "The slope of PQ is \\(\\dfrac{1}{3}\\) and the slope of PR is \\(-3\\); their product is \\(-1\\), so PQ and PR are perpendicular and \\(\\triangle ABC\\) is a right-angled triangle.",
+  "zh-HK": "PQ 的斜率為 \\(\\dfrac{1}{3}\\)，PR 的斜率為 \\(-3\\)，兩斜率之積為 \\(-1\\)，故 PQ 和 PR 互相垂直，△ABC 是一個直角三角形。"
+ },
+ "C3B-09-S3-Q18": {
+  "en": "The claim is agreed: \\(BC \\parallel AD\\) (both slopes \\(-\\dfrac{1}{4}\\)) while AB and CD are not parallel, so ABCD is a trapezium.",
+  "zh-HK": "同意該宣稱：BC \\(\\parallel\\) AD（斜率均為 \\(-\\dfrac{1}{4}\\)），而 AB 與 CD 並不互相平行，故 ABCD 是一個梯形。"
+ },
+ "C3B-09-S3-Q19": {
+  "en": "(a) The slope of \\(L_2\\) is \\(-\\dfrac{1}{2}\\).\n\n(b) The \\(x\\)-intercept of \\(L_2\\) is \\(6\\) and the \\(y\\)-intercept is \\(3\\).",
+  "zh-HK": "(a) L₂ 的斜率為 \\(-\\dfrac{1}{2}\\)。\n\n(b) L₂ 的 x 軸截距是 \\(6\\)，y 軸截距是 \\(3\\)。"
+ },
+ "C3B-09-S3-Q2": {
+  "en": "(a) \\(-3\\)\n\n(b) \\(\\dfrac{6}{5}\\)",
+  "zh-HK": "(a) \\(-3\\)\n\n(b) \\(\\dfrac{6}{5}\\)"
  },
  "C3B-09-S3-Q20": {
   "en": "\\(x\\)-intercept: \\(-3\\)\n\n\\(y\\)-intercept: \\(\\dfrac{7}{2}\\)",
@@ -15290,6 +15622,10 @@
   "en": "(a) The coordinates of \\(N\\) are \\((0, 8)\\).\n\n(b) (Proof: see the solution.)",
   "zh-HK": "(a) \\(N\\) 的坐標是 \\((0, 8)\\)。\n\n(b) （證明題，見解析）"
  },
+ "C3B-09-S3-Q3": {
+  "en": "(a) \\(AB \\parallel CD\\)\n\n(b) \\(AB \\parallel CD\\)\n\n(c) \\(AB \\parallel CD\\)\n\n(d) \\(AB \\parallel CD\\)",
+  "zh-HK": "(a) \\(AB \\parallel CD\\)\n\n(b) \\(AB \\parallel CD\\)\n\n(c) \\(AB \\parallel CD\\)\n\n(d) \\(AB \\parallel CD\\)"
+ },
  "C3B-09-S3-Q30": {
   "en": "(a) \\(e = -2\\), \\(f = -7\\)\n\n(b) \\(50\\) sq. units",
   "zh-HK": "(a) \\(e = -2\\)，\\(f = -7\\)\n\n(b) \\(50\\) 平方單位"
@@ -15325,6 +15661,30 @@
  "C3B-09-S3-Q38": {
   "en": "(a) The coordinates of \\(B\\) are \\((30, 15)\\).\n\n(b) No. The orthocentre of \\(\\triangle OAB\\) lies inside the triangle, so it is not an obtuse-angled triangle.",
   "zh-HK": "(a) \\(B\\) 的坐標是 \\((30, 15)\\)。\n\n(b) 不是。\\(\\triangle OAB\\) 的垂心位於該三角形內，所以它不是鈍角三角形。"
+ },
+ "C3B-09-S3-Q4": {
+  "en": "(a) \\(PQ \\perp RS\\)\n\n(b) \\(PQ \\perp RS\\)\n\n(c) \\(PQ \\perp RS\\)\n\n(d) \\(PQ \\perp RS\\)",
+  "zh-HK": "(a) \\(PQ \\perp RS\\)\n\n(b) \\(PQ \\perp RS\\)\n\n(c) \\(PQ \\perp RS\\)\n\n(d) \\(PQ \\perp RS\\)"
+ },
+ "C3B-09-S3-Q5": {
+  "en": "(a) \\(L_5\\) and \\(L_6\\) are not parallel to each other (slopes \\(-3\\) and \\(-5\\)).\n\n(b) \\(L_5\\) and \\(L_6\\) are parallel to each other (both slopes \\(\\dfrac{1}{7}\\)).",
+  "zh-HK": "(a) L₅ 和 L₆ 並不互相平行（斜率分別為 \\(-3\\) 和 \\(-5\\)）。\n\n(b) L₅ 和 L₆ 互相平行（斜率均為 \\(\\dfrac{1}{7}\\)）。"
+ },
+ "C3B-09-S3-Q6": {
+  "en": "(a) \\(L_7\\) and \\(L_8\\) are perpendicular to each other.\n\n(b) \\(L_7\\) and \\(L_8\\) are not perpendicular to each other.",
+  "zh-HK": "(a) L₇ 和 L₈ 互相垂直。\n\n(b) L₇ 和 L₈ 並不互相垂直。"
+ },
+ "C3B-09-S3-Q7": {
+  "en": "(a) The coordinates of C are \\((4, 0)\\).\n\n(b) The coordinates of C are \\(\\left(0, -\\dfrac{3}{2}\\right)\\).",
+  "zh-HK": "(a) C 的坐標是 \\((4, 0)\\)。\n\n(b) C 的坐標是 \\(\\left(0, -\\dfrac{3}{2}\\right)\\)。"
+ },
+ "C3B-09-S3-Q8": {
+  "en": "(a) The coordinates of S are \\((0, 6)\\).\n\n(b) The coordinates of S are \\(\\left(0, -\\dfrac{15}{2}\\right)\\).",
+  "zh-HK": "(a) S 的坐標是 \\((0, 6)\\)。\n\n(b) S 的坐標是 \\(\\left(0, -\\dfrac{15}{2}\\right)\\)。"
+ },
+ "C3B-09-S3-Q9": {
+  "en": "\\(f = 6\\)",
+  "zh-HK": "\\(f = 6\\)"
  },
  "C3B-09-S4-Q1": {
   "en": "The coordinates of \\(M\\) are \\((2, 1)\\).",
@@ -15426,9 +15786,153 @@
   "en": "The coordinates of \\(P\\) are \\((-6, -10)\\).",
   "zh-HK": "\\(P\\) 的坐標是 \\((-6, -10)\\)。"
  },
+ "C3B-09-S5-Q10": {
+  "en": "(a) \\((-10, 3)\\)\n\n(b) \\((4, -8)\\)\n\n(c) \\((-21, 2)\\)\n\n(d) \\((69, -94)\\)",
+  "zh-HK": "(a) \\((-10, 3)\\)\n\n(b) \\((4, -8)\\)\n\n(c) \\((-21, 2)\\)\n\n(d) \\((69, -94)\\)"
+ },
+ "C3B-09-S5-Q11": {
+  "en": "The coordinates of \\(B\\) are \\((-15, -6)\\); the coordinates of \\(P\\) are \\((-12, 1)\\).",
+  "zh-HK": "\\(B\\) 的坐標是 \\((-15, -6)\\)；\\(P\\) 的坐標是 \\((-12, 1)\\)。"
+ },
+ "C3B-09-S5-Q12": {
+  "en": "The coordinates of \\(Q\\) are \\((-11, 6)\\).",
+  "zh-HK": "\\(Q\\) 的坐標是 \\((-11, 6)\\)。"
+ },
+ "C3B-09-S5-Q13": {
+  "en": "(a) \\(CP : PD = 3 : 7\\)\n\n(b) The coordinates of \\(P\\) are \\((0, -2)\\).",
+  "zh-HK": "(a) \\(CP : PD = 3 : 7\\)\n\n(b) \\(P\\) 的坐標是 \\((0, -2)\\)"
+ },
+ "C3B-09-S5-Q14": {
+  "en": "(a) \\(AT : TB = 4 : 5\\)\n\n(b) \\(t = -2\\)",
+  "zh-HK": "(a) \\(AT : TB = 4 : 5\\)\n\n(b) \\(t = -2\\)"
+ },
+ "C3B-09-S5-Q15": {
+  "en": "(a) \\(QP : PR = 8 : 3\\)\n\n(b) The coordinates of \\(P\\) are \\((7, 0)\\).",
+  "zh-HK": "(a) \\(QP : PR = 8 : 3\\)\n\n(b) \\(P\\) 的坐標是 \\((7, 0)\\)"
+ },
+ "C3B-09-S5-Q16": {
+  "en": "(a) \\(CE : ED = 3 : 2\\)\n\n(b) The coordinates of \\(D\\) are \\((12, 0)\\).",
+  "zh-HK": "(a) \\(CE : ED = 3 : 2\\)\n\n(b) \\(D\\) 的坐標是 \\((12, 0)\\)"
+ },
+ "C3B-09-S5-Q17": {
+  "en": "(a) \\(AP : PB = 4 : 3\\)\n\n(b) The coordinates of \\(P\\) are \\((0, -3)\\); the coordinates of \\(B\\) are \\((6, 0)\\).",
+  "zh-HK": "(a) \\(AP : PB = 4 : 3\\)\n\n(b) \\(P\\) 的坐標是 \\((0, -3)\\)，\\(B\\) 的坐標是 \\((6, 0)\\)"
+ },
+ "C3B-09-S5-Q18": {
+  "en": "(a) The coordinates of \\(P\\) are \\((13, 1)\\); the coordinates of \\(Q\\) are \\((15, -4)\\).\n\n(b) (Proof: see the solution.)",
+  "zh-HK": "(a) \\(P\\) 的坐標是 \\((13, 1)\\)；\\(Q\\) 的坐標是 \\((15, -4)\\)\n\n(b) （證明題，見解析）"
+ },
+ "C3B-09-S5-Q19": {
+  "en": "The coordinates of \\(B\\) are \\((10, -3)\\); the coordinates of \\(C\\) are \\((2, 3)\\).",
+  "zh-HK": "\\(B\\) 的坐標是 \\((10, -3)\\)；\\(C\\) 的坐標是 \\((2, 3)\\)。"
+ },
  "C3B-09-S5-Q2": {
   "en": "The coordinates of \\(P\\) are \\((2, -3)\\).",
   "zh-HK": "\\(P\\) 的坐標是 \\((2, -3)\\)。"
+ },
+ "C3B-09-S5-Q20": {
+  "en": "The coordinates of \\(P\\) are \\((-16, -7)\\); the coordinates of \\(R\\) are \\((12, 0)\\).",
+  "zh-HK": "\\(P\\) 的坐標是 \\((-16, -7)\\)；\\(R\\) 的坐標是 \\((12, 0)\\)。"
+ },
+ "C3B-09-S5-Q21": {
+  "en": "(a) The coordinates of \\(M\\) are \\((-2, 0)\\) and the coordinates of \\(R\\) are \\((0, -6)\\).\n\n(b) \\(QS : SM = 2 : 3\\)\n\n(c) The coordinates of \\(S\\) are \\(\\left(-\\dfrac{4}{5}, 6\\right)\\).",
+  "zh-HK": "(a) \\(M\\) 的坐標是 \\((-2, 0)\\)，\\(R\\) 的坐標是 \\((0, -6)\\)\n\n(b) \\(QS : SM = 2 : 3\\)\n\n(c) \\(S\\) 的坐標是 \\(\\left(-\\dfrac{4}{5}, 6\\right)\\)"
+ },
+ "C3B-09-S5-Q22": {
+  "en": "(a) The coordinates of \\(M\\) are \\((0, 10)\\) and the coordinates of \\(N\\) are \\((20, 0)\\).\n\n(b) \\(AM : MN : NB = 3 : 5 : 7\\)",
+  "zh-HK": "(a) \\(M\\) 的坐標是 \\((0, 10)\\)，\\(N\\) 的坐標是 \\((20, 0)\\)\n\n(b) \\(AM : MN : NB = 3 : 5 : 7\\)"
+ },
+ "C3B-09-S5-Q23": {
+  "en": "(a) The coordinates of \\(K\\) are \\((3, -4)\\).\n\n(b) (Proof: see the solution.)\n\n(c)(i) (Proof: see the solution.)\n\n(c)(ii) \\(AE : EC = 3 : 4\\)",
+  "zh-HK": "(a) \\(K\\) 的坐標是 \\((3, -4)\\)\n\n(b) （證明題，見解析）\n\n(c)(i) （證明題，見解析）\n\n(c)(ii) \\(AE : EC = 3 : 4\\)"
+ },
+ "C3B-09-S5-Q24": {
+  "en": "The coordinates of \\(B\\) are \\((-11, 4)\\).",
+  "zh-HK": "\\(B\\) 的坐標是 \\((-11, 4)\\)。"
+ },
+ "C3B-09-S5-Q25": {
+  "en": "(a)(i) The coordinates of \\(D\\) are \\((2a, a)\\).\n\n(a)(ii) \\(OE : ED = 1 : 2\\)\n\n(b) The area of \\(ABCD\\) is \\(72\\) sq. units.",
+  "zh-HK": "(a)(i) \\(D\\) 的坐標是 \\((2a, a)\\)\n\n(a)(ii) \\(OE : ED = 1 : 2\\)\n\n(b) \\(ABCD\\) 的面積為 \\(72\\) 平方單位"
+ },
+ "C3B-09-S5-Q26": {
+  "en": "The coordinates of \\(Q\\) are \\((-3, 7)\\); the coordinates of \\(R\\) are \\(\\left(\\dfrac{11}{2}, 0\\right)\\).",
+  "zh-HK": "\\(Q\\) 的坐標是 \\((-3, 7)\\)；\\(R\\) 的坐標是 \\(\\left(\\dfrac{11}{2}, 0\\right)\\)。"
+ },
+ "C3B-09-S5-Q3": {
+  "en": "The coordinates of \\(P\\) are \\((-2, 0)\\).",
+  "zh-HK": "\\(P\\) 的坐標是 \\((-2, 0)\\)。"
+ },
+ "C3B-09-S5-Q4": {
+  "en": "The coordinates of \\(P\\) are \\((-5, 12)\\).",
+  "zh-HK": "\\(P\\) 的坐標是 \\((-5, 12)\\)。"
+ },
+ "C3B-09-S5-Q5": {
+  "en": "(a) \\((4, 18)\\)\n\n(b) \\((3, -29)\\)\n\n(c) \\((1, -2)\\)\n\n(d) \\((18, -6)\\)",
+  "zh-HK": "(a) \\((4, 18)\\)\n\n(b) \\((3, -29)\\)\n\n(c) \\((1, -2)\\)\n\n(d) \\((18, -6)\\)"
+ },
+ "C3B-09-S5-Q6": {
+  "en": "The coordinates of \\(B\\) are \\((-3, 1)\\).",
+  "zh-HK": "\\(B\\) 的坐標是 \\((-3, 1)\\)。"
+ },
+ "C3B-09-S5-Q7": {
+  "en": "The coordinates of \\(B\\) are \\((-9, 9)\\).",
+  "zh-HK": "\\(B\\) 的坐標是 \\((-9, 9)\\)。"
+ },
+ "C3B-09-S5-Q8": {
+  "en": "The coordinates of \\(B\\) are \\((-5, -3)\\).",
+  "zh-HK": "\\(B\\) 的坐標是 \\((-5, -3)\\)。"
+ },
+ "C3B-09-S5-Q9": {
+  "en": "The coordinates of \\(B\\) are \\((0, -32)\\).",
+  "zh-HK": "\\(B\\) 的坐標是 \\((0, -32)\\)。"
+ },
+ "C3B-09-S6-Q1": {
+  "en": "(Proof: see the solution.)",
+  "zh-HK": "（證明題，見解析）"
+ },
+ "C3B-09-S6-Q10": {
+  "en": "(Proof: see the solution.)",
+  "zh-HK": "（證明題，見解析）"
+ },
+ "C3B-09-S6-Q11": {
+  "en": "(Proof: see the solution.)",
+  "zh-HK": "（證明題，見解析）"
+ },
+ "C3B-09-S6-Q12": {
+  "en": "(Proof: see the solution.)",
+  "zh-HK": "（證明題，見解析）"
+ },
+ "C3B-09-S6-Q2": {
+  "en": "(a) The coordinates of \\(Q\\) are \\((a+b, c)\\).\n\n(b) (Proof: see the solution.)",
+  "zh-HK": "(a) \\(Q\\) 的坐標是 \\((a+b, c)\\)\n\n(b) （證明題，見解析）"
+ },
+ "C3B-09-S6-Q3": {
+  "en": "(Proof: see the solution.)",
+  "zh-HK": "（證明題，見解析）"
+ },
+ "C3B-09-S6-Q4": {
+  "en": "(Proof: see the solution.)",
+  "zh-HK": "（證明題，見解析）"
+ },
+ "C3B-09-S6-Q5": {
+  "en": "(Proof: see the solution.)",
+  "zh-HK": "（證明題，見解析）"
+ },
+ "C3B-09-S6-Q6": {
+  "en": "(Proof: see the solution.)",
+  "zh-HK": "（證明題，見解析）"
+ },
+ "C3B-09-S6-Q7": {
+  "en": "(a) (Proof: see the solution.)\n\n(b) Yes, the \\(x\\)-axis is the angle bisector of \\(\\angle AOB\\) (\\(\\angle AOD = \\angle BOD = 45^\\circ\\)).",
+  "zh-HK": "(a) （證明題，見解析）\n\n(b) 是，\\(x\\) 軸是 \\(\\angle AOB\\) 的角平分線（\\(\\angle AOD = \\angle BOD = 45^\\circ\\)）。"
+ },
+ "C3B-09-S6-Q8": {
+  "en": "(Proof: see the solution.)",
+  "zh-HK": "（證明題，見解析）"
+ },
+ "C3B-09-S6-Q9": {
+  "en": "(Proof: see the solution.)",
+  "zh-HK": "（證明題，見解析）"
  },
  "C3B-10-S1-Q1": {
   "en": "(a) \\(10\\)\n\n(b) \\(5\\)",
@@ -16530,6 +17034,26 @@
   "en": "(a) Yes\n\n(b) No",
   "zh-HK": "(a) 是\n\n(b) 不是"
  },
+ "MIF2e-2B-9.1-S1-Q15": {
+  "en": "(a) When \\(x = -2, -1, 0\\), \\(y = 2, 3, 4\\).\n\n(b) (See the figure in the solution.)",
+  "zh-HK": "(a) \\(x = -2, -1, 0\\) 時，\\(y = 2, 3, 4\\)。\n\n(b) （見解析中的圖）"
+ },
+ "MIF2e-2B-9.1-S1-Q16": {
+  "en": "(a) Missing entries: when \\(x = -2\\), \\(y = -5\\); when \\(y = -1\\), \\(x = 0\\); when \\(x = 1\\), \\(y = 1\\).\n\n(b) (See the figure in the solution.)",
+  "zh-HK": "(a) 表中空格：\\(x = -2\\) 時 \\(y = -5\\)；\\(y = -1\\) 時 \\(x = 0\\)；\\(x = 1\\) 時 \\(y = 1\\)。\n\n(b) （見解析中的圖）"
+ },
+ "MIF2e-2B-9.1-S1-Q17": {
+  "en": "(a) When \\(x = -2, 0, 2\\), \\(y = 3, 1, -1\\).\n\n(b) (See the figure in the solution.)",
+  "zh-HK": "(a) \\(x = -2, 0, 2\\) 時，\\(y = 3, 1, -1\\)。\n\n(b) （見解析中的圖）"
+ },
+ "MIF2e-2B-9.1-S1-Q18": {
+  "en": "(a) Missing entries: when \\(x = -2\\), \\(y = -4\\); when \\(y = -1\\), \\(x = -1\\); when \\(x = 0\\), \\(y = 2\\).\n\n(b) (See the figure in the solution.)",
+  "zh-HK": "(a) 表中空格：\\(x = -2\\) 時 \\(y = -4\\)；\\(y = -1\\) 時 \\(x = -1\\)；\\(x = 0\\) 時 \\(y = 2\\)。\n\n(b) （見解析中的圖）"
+ },
+ "MIF2e-2B-9.1-S1-Q19": {
+  "en": "(a) Missing entries: when \\(y = -7\\), \\(x = -6\\); when \\(x = 0\\), \\(y = -4\\); when \\(y = -1\\), \\(x = 6\\).\n\n(b) (See the figure in the solution.)",
+  "zh-HK": "(a) 表中空格：\\(y = -7\\) 時 \\(x = -6\\)；\\(x = 0\\) 時 \\(y = -4\\)；\\(y = -1\\) 時 \\(x = 6\\)。\n\n(b) （見解析中的圖）"
+ },
  "MIF2e-2B-9.1-S1-Q2": {
   "en": "The values of \\(y\\) are: \\(7, 1, -5, -11\\)",
   "zh-HK": "\\(y\\) 值依次為：\\(7, 1, -5, -11\\)"
@@ -16561,6 +17085,10 @@
  "MIF2e-2B-9.1-S1-Q9": {
   "en": "(a) Yes\n\n(b) No\n\n(c) Yes",
   "zh-HK": "(a) 是\n\n(b) 不是\n\n(c) 是"
+ },
+ "MIF2e-2B-9.1-S2-Q1": {
+  "en": "(a) \\(y = -\\frac{1}{2}x + \\frac{3}{2}\\)\n\n(b) When \\(x = -1, 1, 3\\), \\(y = 2, 1, 0\\).\n\n(c) (See the figure in the solution.)",
+  "zh-HK": "(a) \\(y = -\\frac{1}{2}x + \\frac{3}{2}\\)\n\n(b) \\(x = -1, 1, 3\\) 時，\\(y = 2, 1, 0\\)。\n\n(c) （見解析中的圖）"
  },
  "MIF2e-2B-9.1-S2-Q10": {
   "en": "(a) \\(k=2\\)\n\n(b) Yes, the graph meets the y-axis at \\((0,\\,4)\\)",
@@ -16594,9 +17122,29 @@
   "en": "For example: \\(a=2\\), \\(b=-1\\); or \\(a=-1\\), \\(b=3\\). (Any two valid sets.)",
   "zh-HK": "例如：\\(a=2\\)，\\(b=-1\\)；或\\(a=-1\\)，\\(b=3\\)。（任何兩組合理答案）"
  },
+ "MIF2e-2B-9.1-S2-Q2": {
+  "en": "(See the figure in the solution.)",
+  "zh-HK": "（見解析中的圖）"
+ },
+ "MIF2e-2B-9.1-S2-Q3": {
+  "en": "(See the figure in the solution.)",
+  "zh-HK": "（見解析中的圖）"
+ },
+ "MIF2e-2B-9.1-S2-Q4": {
+  "en": "(See the figure in the solution.)",
+  "zh-HK": "（見解析中的圖）"
+ },
+ "MIF2e-2B-9.1-S2-Q5": {
+  "en": "(See the figure in the solution.)",
+  "zh-HK": "（見解析中的圖）"
+ },
  "MIF2e-2B-9.1-S2-Q6": {
   "en": "(a) \\(a=-3\\)\n\n(b) \\(b=2\\)",
   "zh-HK": "(a) \\(a=-3\\)\n\n(b) \\(b=2\\)"
+ },
+ "MIF2e-2B-9.1-S2-Q7": {
+  "en": "(a) No, the graph does not cut the \\(x\\)-axis at \\((-1, 0)\\) (the point \\((-1, 0)\\) is not on the graph).\n\n(b)(i) \\(c = 2\\)\n\n(b)(ii) \\(d = -1\\)",
+  "zh-HK": "(a) 不會，該圖像與 \\(x\\) 軸不相交於 \\((-1, 0)\\)（點 \\((-1, 0)\\) 不在圖像上）。\n\n(b)(i) \\(c = 2\\)\n\n(b)(ii) \\(d = -1\\)"
  },
  "MIF2e-2B-9.1-S2-Q8": {
   "en": "(a) x-coordinate of A: \\(-2\\)\n\n(b) Coordinates of B: \\((6,\\,0)\\)",
@@ -16621,6 +17169,10 @@
  "MIF2e-2B-9.1-TM-Q21": {
   "en": "(a) \\(p=-3\\)\n\n(b) \\(Q(0,\\,-5)\\)\n\n(c) \\(12\\) square units",
   "zh-HK": "(a) \\(p=-3\\)\n\n(b) \\(Q(0,\\,-5)\\)\n\n(c) \\(12\\)平方單位"
+ },
+ "MIF2e-2B-9.1-TM-Q22": {
+  "en": "\\(a : b : c = 3 : 2 : 12\\)",
+  "zh-HK": "\\(a : b : c = 3 : 2 : 12\\)"
  },
  "MIF2e-2B-9.2-S1-Q1": {
   "en": "Solution of the simultaneous equations: \\((2,\\,1)\\)",
@@ -16658,6 +17210,10 @@
   "en": "Solution of the simultaneous equations: \\((-4,\\,-6)\\)",
   "zh-HK": "聯立方程的解：\\((-4,\\,-6)\\)"
  },
+ "MIF2e-2B-9.2-S1-Q7": {
+  "en": "\\(x = 1.4\\), \\(y = -0.5\\)",
+  "zh-HK": "\\(x = 1.4\\)，\\(y = -0.5\\)"
+ },
  "MIF2e-2B-9.2-S1-Q8": {
   "en": "Solution of the simultaneous equations: \\((2.4,\\,1.7)\\)",
   "zh-HK": "聯立方程的解：\\((2.4,\\,1.7)\\)"
@@ -16666,6 +17222,46 @@
   "en": "Solution of the simultaneous equations: \\((-1.7,\\,0.7)\\)",
   "zh-HK": "聯立方程的解：\\((-1.7,\\,0.7)\\)"
  },
+ "MIF2e-2B-9.2-S2-Q1": {
+  "en": "(a) (See the figure in the solution.)\n\n(b) \\(x = 2\\), \\(y = -1\\)",
+  "zh-HK": "(a) （見解析中的圖）\n\n(b) \\(x = 2\\)，\\(y = -1\\)"
+ },
+ "MIF2e-2B-9.2-S2-Q10": {
+  "en": "\\(x = 0.3\\), \\(y = -0.5\\)",
+  "zh-HK": "\\(x = 0.3\\)，\\(y = -0.5\\)"
+ },
+ "MIF2e-2B-9.2-S2-Q2": {
+  "en": "(a) (See the figure in the solution.)\n\n(b) \\(x = -2\\), \\(y = -2\\)",
+  "zh-HK": "(a) （見解析中的圖）\n\n(b) \\(x = -2\\)，\\(y = -2\\)"
+ },
+ "MIF2e-2B-9.2-S2-Q3": {
+  "en": "\\(x = -3\\), \\(y = 4\\)",
+  "zh-HK": "\\(x = -3\\)，\\(y = 4\\)"
+ },
+ "MIF2e-2B-9.2-S2-Q4": {
+  "en": "\\(x = -2.3\\), \\(y = 0.9\\)",
+  "zh-HK": "\\(x = -2.3\\)，\\(y = 0.9\\)"
+ },
+ "MIF2e-2B-9.2-S2-Q5": {
+  "en": "\\(x = 1.8\\), \\(y = 0.5\\)",
+  "zh-HK": "\\(x = 1.8\\)，\\(y = 0.5\\)"
+ },
+ "MIF2e-2B-9.2-S2-Q6": {
+  "en": "\\(x = 2.7\\), \\(y = -2.1\\)",
+  "zh-HK": "\\(x = 2.7\\)，\\(y = -2.1\\)"
+ },
+ "MIF2e-2B-9.2-S2-Q7": {
+  "en": "\\(x = 0.7\\), \\(y = 2.3\\)",
+  "zh-HK": "\\(x = 0.7\\)，\\(y = 2.3\\)"
+ },
+ "MIF2e-2B-9.2-S2-Q8": {
+  "en": "\\(x = -0.7\\), \\(y = 3.3\\)",
+  "zh-HK": "\\(x = -0.7\\)，\\(y = 3.3\\)"
+ },
+ "MIF2e-2B-9.2-S2-Q9": {
+  "en": "\\(x = -1.3\\), \\(y = 1.2\\)",
+  "zh-HK": "\\(x = -1.3\\)，\\(y = 1.2\\)"
+ },
  "MIF2e-2B-9.2-TM-Q11": {
   "en": "(a) \\(A(0,\\,-4)\\)\n\n(b) \\(k=-4\\)",
   "zh-HK": "(a) \\(A(0,\\,-4)\\)\n\n(b) \\(k=-4\\)"
@@ -16673,6 +17269,10 @@
  "MIF2e-2B-9.2-TM-Q12": {
   "en": "(a) \\(a=4\\), \\(k=6\\)\n\n(b) \\(24\\) square units",
   "zh-HK": "(a) \\(a=4\\)，\\(k=6\\)\n\n(b) \\(24\\)平方單位"
+ },
+ "MIF2e-2B-9.2-TM-Q13": {
+  "en": "(a) \\(x = -2\\), \\(y = 1\\)\n\n(b) \\(p = -\\frac{3}{2}\\), \\(q = 1\\)",
+  "zh-HK": "(a) \\(x = -2\\)，\\(y = 1\\)\n\n(b) \\(p = -\\frac{3}{2}\\)，\\(q = 1\\)"
  },
  "MIF2e-2B-9.2-TM-Q14": {
   "en": "For example: \\(p=-1\\), \\(q=-2\\), \\(r=-5\\); or \\(p=-3\\), \\(q=-3\\), \\(r=-12\\). (Any two valid sets.)",
