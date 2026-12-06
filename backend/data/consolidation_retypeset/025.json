@@ -1,0 +1,204 @@
+{
+ "C1B-11-S2-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-8b0e4ab0e2ccdfea2e928085.webp",
+   "question": "以下各題中，判斷哪兩個三角形是全等的，並說明理由。\n\n(a)\n\n\\includegraphics[width=514px]{consolidation-aa33b482e82c1323951cb0f4.webp}\n\n(b)\n\n\\includegraphics[width=560px]{consolidation-2613a19a49940833544605c2.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-aa33b482e82c1323951cb0f4.webp",
+    "consolidation-2613a19a49940833544605c2.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-13334c902d31c5e0191cfb06.webp",
+   "question": "In each of the following, determine which two triangles are congruent and give reason.\n\n(a)\n\n\\includegraphics[width=514px]{consolidation-06269f2ff5699c02e2127b46.webp}\n\n(b)\n\n\\includegraphics[width=560px]{consolidation-48ffe7c71bbfa9cf05e67aa0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-06269f2ff5699c02e2127b46.webp",
+    "consolidation-48ffe7c71bbfa9cf05e67aa0.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-0da1a8f1c453e4353e6efd5c.webp",
+   "question": "圖中，證明 \\(\\triangle ABC \\cong \\triangle CDA\\)。\n\n\\includegraphics[width=144px]{consolidation-d3fb2a6ef6a48b8d56aebe1c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d3fb2a6ef6a48b8d56aebe1c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-26767629378b25d05f258ecd.webp",
+   "question": "In the figure, prove that \\(\\triangle ABC \\cong \\triangle CDA\\).\n\n\\includegraphics[width=144px]{consolidation-21c34416c7d0ddea4e8921d7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-21c34416c7d0ddea4e8921d7.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-35fca2699294d2b141e34757.webp",
+   "question": "圖中，\\(AC\\) 和 \\(BD\\) 相交於 \\(E\\) 點。若 \\(AD = BC\\)，證明 \\(\\triangle ADE \\cong \\triangle BCE\\)。\n\n\\includegraphics[width=144px]{consolidation-70e24ea36c0d4ba307770882.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-70e24ea36c0d4ba307770882.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-71f888f4801c6afc74d80ac3.webp",
+   "question": "In the figure, \\(AC\\) and \\(BD\\) intersect at point \\(E\\). If \\(AD = BC\\), prove that \\(\\triangle ADE \\cong \\triangle BCE\\).\n\n\\includegraphics[width=144px]{consolidation-42725e1640a4a5540a0c049e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-42725e1640a4a5540a0c049e.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q7": {
+  "en": {
+   "replaces": "consolidation-323bfdf87e0c9262465965ea.webp",
+   "question": "In the figure, \\(\\angle BAD = \\angle BCD\\) and \\(\\angle ADB = \\angle CDB\\). Prove that \\(\\triangle ABD \\cong \\triangle CBD\\).\n\n\\includegraphics[width=140px]{consolidation-6a635dab8883e8e11be12b7d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6a635dab8883e8e11be12b7d.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-3ebeeff1c7261798037c6469.webp",
+   "question": "圖中，\\(E\\) 和 \\(F\\) 是 \\(BD\\) 上的點。已知 \\(AD = BC\\)。寫出一對全等三角形及其證明。\n\n\\includegraphics[width=172px]{consolidation-b775f1376378c83d96ae123e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b775f1376378c83d96ae123e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3351d9a65d2a12a2e3bb8edd.webp",
+   "question": "In the figure, \\(E\\) and \\(F\\) are points lying on \\(BD\\). It is given that \\(AD = BC\\). Write down a pair of congruent triangles and give the proof.\n\n\\includegraphics[width=168px]{consolidation-d52a100d6fb752c7b6f7ce5a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d52a100d6fb752c7b6f7ce5a.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-5dfe5bcb6548ac49cd1fdc3a.webp",
+   "question": "圖中，寫出一對全等三角形及其證明。\n\n\\includegraphics[width=77px]{consolidation-fe04b3f7edd74fdc19439aed.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-fe04b3f7edd74fdc19439aed.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ca9c87f2e7d0736de10a0463.webp",
+   "question": "In the figure, write down a pair of congruent triangles and give the proof.\n\n\\includegraphics[width=77px]{consolidation-71578b265853e7f921ce4d2e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-71578b265853e7f921ce4d2e.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-43eb0ba258d5b29fe9e592de.webp",
+   "question": "圖中，\\(E\\) 和 \\(F\\) 是 \\(BC\\) 上的點。\\(AF\\) 和 \\(DE\\) 相交於 \\(G\\) 點。已知 \\(\\triangle ABF \\cong \\triangle DCE\\)。\n\n\\includegraphics[width=168px]{consolidation-a6291c9525dd0572f075ef93.webp}\n\n(a) 證明 \\(BE = FC\\)。\n\n(b) 若 \\(\\angle EFG = 49^\\circ\\)，求 \\(\\angle AGD\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-a6291c9525dd0572f075ef93.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ebe72c21fbb2bd5323b721fc.webp",
+   "question": "In the figure, \\(E\\) and \\(F\\) are points lying on \\(BC\\). \\(AF\\) and \\(DE\\) intersect at point \\(G\\). It is given that \\(\\triangle ABF \\cong \\triangle DCE\\).\n\n\\includegraphics[width=169px]{consolidation-fb65543401248c73a31cb9a4.webp}\n\n(a) Prove that \\(BE = FC\\).\n\n(b) If \\(\\angle EFG = 49^\\circ\\), find \\(\\angle AGD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-fb65543401248c73a31cb9a4.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-1846c0c701e3ddc0d35e065c.webp",
+   "question": "圖中，\\(D\\) 是 \\(AC\\) 上的一點，使 \\(AD = CD = 8\\) cm。已知 \\(AB = BC = 17\\) cm 和 \\(BD = 15\\) cm。\n\n\\includegraphics[width=147px]{consolidation-cd904b619618056fe9a3bef5.webp}\n\n(a) 證明 \\(\\triangle ABD \\cong \\triangle CBD\\)。\n\n(b) 由此，求 \\(\\triangle ABC\\) 的面積。",
+   "options": null,
+   "figures": [
+    "consolidation-cd904b619618056fe9a3bef5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b90a24d9bb11423779be7c7a.webp",
+   "question": "In the figure, \\(D\\) is a point lying on \\(AC\\) such that \\(AD = CD = 8\\) cm. It is given that \\(AB = BC = 17\\) cm and \\(BD = 15\\) cm.\n\n\\includegraphics[width=144px]{consolidation-ac2d2c3b7a075e06b23b41a5.webp}\n\n(a) Prove that \\(\\triangle ABD \\cong \\triangle CBD\\).\n\n(b) Hence, find the area of \\(\\triangle ABC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-ac2d2c3b7a075e06b23b41a5.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q11": {
+  "en": {
+   "replaces": "consolidation-87fd1e8fe0161e13411d84df.webp",
+   "question": "In the figure, \\(ABCDE\\) is a regular pentagon. Prove that \\(\\triangle ACD\\) is an isosceles triangle.\n\n\\includegraphics[width=130px]{consolidation-e56bcf49db487650cf0c84fd.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e56bcf49db487650cf0c84fd.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-fd1f8dc9d93e3bbc9e9aee83.webp",
+   "question": "圖中，\\(D\\)、\\(E\\) 和 \\(F\\) 分別是 \\(AB\\)、\\(AC\\) 和 \\(BC\\) 上的點。\\(AF\\) 和 \\(DE\\) 相交於 \\(G\\) 點。已知 \\(AB = AC\\) 和 \\(\\angle AGE = \\angle GFC = 90^\\circ\\)。\n\n\\includegraphics[width=126px]{consolidation-dfe66f543fc08d1a55b818d8.webp}\n\n(a) 證明 \\(\\triangle ABF \\cong \\triangle ACF\\)。\n\n(b) 證明 \\(\\triangle ADG \\cong \\triangle AEG\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-dfe66f543fc08d1a55b818d8.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d55f2c7433eee0a5d0ba6817.webp",
+   "question": "In the figure, \\(D\\), \\(E\\) and \\(F\\) are points lying on \\(AB\\), \\(AC\\) and \\(BC\\) respectively. \\(AF\\) and \\(DE\\) intersect at point \\(G\\). It is given that \\(AB = AC\\) and \\(\\angle AGE = \\angle GFC = 90^\\circ\\).\n\n\\includegraphics[width=124px]{consolidation-4f4fe40a9bbf33cc7f8b5081.webp}\n\n(a) Prove that \\(\\triangle ABF \\cong \\triangle ACF\\).\n\n(b) Prove that \\(\\triangle ADG \\cong \\triangle AEG\\).",
+   "options": null,
+   "figures": [
+    "consolidation-4f4fe40a9bbf33cc7f8b5081.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-426abfd61e1c7e4907eaf371.webp",
+   "question": "圖中，\\(AC\\) 和 \\(BD\\) 相交於 \\(E\\) 點。已知 \\(\\triangle ABC \\cong \\triangle ADC\\)。\n\n\\includegraphics[width=108px]{consolidation-c71e1dca68cfd720c6e8a3a9.webp}\n\n(a) 證明 \\(\\triangle ABE \\cong \\triangle ADE\\)。\n\n(b) 寫出另一對全等三角形及其證明。",
+   "options": null,
+   "figures": [
+    "consolidation-c71e1dca68cfd720c6e8a3a9.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-91256ca1ab762003fe5830d7.webp",
+   "question": "In the figure, \\(AC\\) and \\(BD\\) intersect at point \\(E\\). It is given that \\(\\triangle ABC \\cong \\triangle ADC\\).\n\n\\includegraphics[width=113px]{consolidation-33d1dfe6c21ed5979948554b.webp}\n\n(a) Prove that \\(\\triangle ABE \\cong \\triangle ADE\\).\n\n(b) Write down another pair of congruent triangles and give the proof.",
+   "options": null,
+   "figures": [
+    "consolidation-33d1dfe6c21ed5979948554b.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-bb656b94613a3021fd02c0f5.webp",
+   "question": "圖中，\\(D\\)、\\(E\\) 和 \\(F\\) 分別是 \\(BC\\)、\\(AB\\) 和 \\(AC\\) 上的點。\\(G\\) 是 \\(AD\\) 上的一點，使 \\(\\angle AEG = \\angle AFG = 90^\\circ\\)。已知 \\(AD\\) 平分 \\(\\angle BAC\\) 和 \\(BE = CF\\)。\n\n\\includegraphics[width=122px]{consolidation-dc35bb4fcf0bdc74fb848402.webp}\n\n(a) 證明 \\(\\triangle AGE \\cong \\triangle AGF\\)。\n\n(b) 子蕎宣稱 \\(\\angle BDG = 90^\\circ\\)。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-dc35bb4fcf0bdc74fb848402.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9a247b630753609c3bb1199c.webp",
+   "question": "In the figure, \\(D\\), \\(E\\) and \\(F\\) are points lying on \\(BC\\), \\(AB\\) and \\(AC\\) respectively. \\(G\\) is a point lying on \\(AD\\) such that \\(\\angle AEG = \\angle AFG = 90^\\circ\\). It is given that \\(AD\\) bisects \\(\\angle BAC\\) and \\(BE = CF\\).\n\n\\includegraphics[width=122px]{consolidation-7d24fdb32866c83d6e788bb9.webp}\n\n(a) Prove that \\(\\triangle AGE \\cong \\triangle AGF\\).\n\n(b) Cara claims that \\(\\angle BDG = 90^\\circ\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-7d24fdb32866c83d6e788bb9.webp"
+   ]
+  }
+ }
+}

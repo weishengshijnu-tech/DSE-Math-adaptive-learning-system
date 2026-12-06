@@ -1,0 +1,186 @@
+{
+ "C1B-08-S3-Q34": {
+  "zh-HK": {
+   "replaces": "consolidation-cb69f1cee3e29e9257a48527.webp",
+   "question": "以下各題中，求未知量。\n\n\\includegraphics[width=216px]{consolidation-ca1ee2bb131b36a37e44fc90.webp}\n\n\\(ABC\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-ca1ee2bb131b36a37e44fc90.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7be697f6ce4cf739c5e6eba8.webp",
+   "question": "In each of the following, find the unknown(s).\n\n\\includegraphics[width=217px]{consolidation-8ece08d8af38bf93badaae8b.webp}\n\n\\(ABC\\) is a straight line.",
+   "options": null,
+   "figures": [
+    "consolidation-8ece08d8af38bf93badaae8b.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q35": {
+  "zh-HK": {
+   "replaces": "consolidation-6eee56985e2a6a0b1ba13d35.webp",
+   "question": "以下各題中，求未知量。\n\n\\includegraphics[width=228px]{consolidation-cc55b0030e8804b2c3d1c776.webp}\n\n\\(ABCD\\)、\\(EFGH\\)、\\(IBF\\) 和 \\(CGJ\\) 都是直線。",
+   "options": null,
+   "figures": [
+    "consolidation-cc55b0030e8804b2c3d1c776.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1621daf7ec900aa53aaaa94c.webp",
+   "question": "In each of the following, find the unknown(s).\n\n\\includegraphics[width=217px]{consolidation-5acd66161d47b10366794706.webp}\n\n\\(ABCD\\), \\(EFGH\\), \\(IBF\\) and \\(CGJ\\) are straight lines.",
+   "options": null,
+   "figures": [
+    "consolidation-5acd66161d47b10366794706.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q36": {
+  "zh-HK": {
+   "replaces": "consolidation-806e803843e1c1d473040475.webp",
+   "question": "以下各題中，求未知量。\n\n\\includegraphics[width=230px]{consolidation-c4718092dfe677599881deb3.webp}\n\n\\(CBA\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-c4718092dfe677599881deb3.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-16d398748878725d7a35b788.webp",
+   "question": "In each of the following, find the unknown(s).\n\n\\includegraphics[width=231px]{consolidation-30491bcac2f23d7e2ef66ef2.webp}\n\n\\(CBA\\) is a straight line.",
+   "options": null,
+   "figures": [
+    "consolidation-30491bcac2f23d7e2ef66ef2.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-37b160fceb5f2cb9d95037c8.webp",
+   "question": "圖中，\\(CA \\parallel EG\\)，\\(B\\)、\\(D\\) 和 \\(F\\) 分別是 \\(CA\\)、\\(CE\\) 和 \\(EG\\) 上的點，使 \\(\\angle ABD = 144^\\circ\\)、\\(\\angle CDB = 40^\\circ\\) 和 \\(\\angle EFD = 24^\\circ\\)。求\n\n\\includegraphics[width=181px]{consolidation-f0de52af48231b929152b181.webp}\n\n(a) \\(\\angle BDF\\)；\n\n(b) \\(\\angle CEF\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-f0de52af48231b929152b181.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9c1c0d98c4ead53c04ee288c.webp",
+   "question": "In the figure, \\(CA \\parallel EG\\), \\(B\\), \\(D\\) and \\(F\\) are points lying on \\(CA\\), \\(CE\\) and \\(EG\\) respectively such that \\(\\angle ABD = 144^\\circ\\), \\(\\angle CDB = 40^\\circ\\) and \\(\\angle EFD = 24^\\circ\\). Find\n\n\\includegraphics[width=181px]{consolidation-058bda12535fe26c0602444c.webp}\n\n(a) \\(\\angle BDF\\),\n\n(b) \\(\\angle CEF\\).",
+   "options": null,
+   "figures": [
+    "consolidation-058bda12535fe26c0602444c.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q38": {
+  "zh-HK": {
+   "replaces": "consolidation-2c5f960e654afa694ccd999b.webp",
+   "question": "圖中，\\(BA \\parallel FG \\parallel DE\\)、\\(DC \\parallel EF\\)、\\(\\angle ABC = 45^\\circ\\) 和反角 \\(BCD = 264^\\circ\\)，求 \\(\\angle EFG\\)。\n\n\\includegraphics[width=228px]{consolidation-5de5fb31764457628e0af663.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5de5fb31764457628e0af663.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q39": {
+  "zh-HK": {
+   "replaces": "consolidation-3451853e7efd4cc9438a3884.webp",
+   "question": "圖中，\\(ACF\\)、\\(BCD\\) 和 \\(EFG\\) 都是直線。\\(BD \\parallel EG\\)、\\(\\angle CAB = 2x\\)、\\(\\angle ABC = 4x\\) 和 \\(\\angle CFG = 3x + 60^\\circ\\)。求 \\(\\angle ACB\\)。\n\n\\includegraphics[width=183px]{consolidation-dc9daf9e810c901102d6b998.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-dc9daf9e810c901102d6b998.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-5bad3e56e9f2ec103ca3ebe7.webp",
+   "question": "以下各題中，求未知量。\n\n\\includegraphics[width=195px]{consolidation-9428a51c6be45192163e93c9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9428a51c6be45192163e93c9.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-99de50a4d29fdcf6d7d3fb74.webp",
+   "question": "In each of the following, find the unknown(s).\n\n\\includegraphics[width=164px]{consolidation-fa95cd55ece1f07eb2629903.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-fa95cd55ece1f07eb2629903.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q40": {
+  "zh-HK": {
+   "replaces": "consolidation-8be4ff16629f7bd619934554.webp",
+   "question": "圖中，\\(EDCB\\) 是一條直線。\\(AB \\parallel EF\\)、\\(DA \\parallel FC\\)、\\(\\angle ABC = 24^\\circ\\) 和 \\(\\angle ADE = 66^\\circ\\)。求 \\(\\angle CFE\\)。\n\n\\includegraphics[width=241px]{consolidation-d1f154bb7550db95a35fe6c3.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d1f154bb7550db95a35fe6c3.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-eeb958cab91f14d88f8bc509.webp",
+   "question": "In the figure, \\(EDCB\\) is a straight line. \\(AB \\parallel EF\\), \\(DA \\parallel FC\\), \\(\\angle ABC = 24^\\circ\\) and \\(\\angle ADE = 66^\\circ\\). Find \\(\\angle CFE\\).\n\n\\includegraphics[width=241px]{consolidation-2862cd82daff637bce67241c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2862cd82daff637bce67241c.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q41": {
+  "zh-HK": {
+   "replaces": "consolidation-de36413b930febf1ab3efa0d.webp",
+   "question": "圖中，\\(ABC\\) 和 \\(FGH\\) 都是直線。\\(AC \\parallel DE \\parallel FH\\)、\\(EB\\) 平分 \\(\\angle ABG\\)、\\(\\angle DEG = 150^\\circ\\) 和 \\(\\angle BGH = 108^\\circ\\)。求 \\(\\angle BEG\\)。\n\n\\includegraphics[width=223px]{consolidation-5b4070a198216cc8e01e5e2b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5b4070a198216cc8e01e5e2b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-736ed854f7787269013162f6.webp",
+   "question": "In the figure, \\(ABC\\) and \\(FGH\\) are straight lines. \\(AC \\parallel DE \\parallel FH\\), \\(EB\\) bisects \\(\\angle ABG\\), \\(\\angle DEG = 150^\\circ\\) and \\(\\angle BGH = 108^\\circ\\). Find \\(\\angle BEG\\).\n\n\\includegraphics[width=223px]{consolidation-918be7e6f88f3b4a4ca8d883.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-918be7e6f88f3b4a4ca8d883.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q42": {
+  "zh-HK": {
+   "replaces": "consolidation-1e50cb024cc89997352bee4c.webp",
+   "question": "圖中，\\(AB \\parallel DC\\)。已知 \\(EB\\) 平分 \\(\\angle ABC\\) 而 \\(EC\\) 平分 \\(\\angle BCD\\)。求 \\(\\angle BEC\\)。\n\n\\includegraphics[width=153px]{consolidation-58ac2cef11e7c69bd34c3cde.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-58ac2cef11e7c69bd34c3cde.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-746ddd0582d7f8cb501faad4.webp",
+   "question": "In the figure, \\(AB \\parallel DC\\). It is given that \\(EB\\) bisects \\(\\angle ABC\\) and \\(EC\\) bisects \\(\\angle BCD\\). Find \\(\\angle BEC\\).\n\n\\includegraphics[width=153px]{consolidation-02908146f7b17ee6bde28042.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-02908146f7b17ee6bde28042.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q43": {
+  "zh-HK": {
+   "replaces": "consolidation-ab939f3f691e3b01bc6b1689.webp",
+   "question": "圖中，\\(BA \\parallel EF\\)、\\(\\angle ABC = 110^\\circ\\)、\\(\\angle CDE = 130^\\circ\\) 和 \\(\\angle DEF = 50^\\circ\\)。求 \\(\\angle BCD\\)。\n\n\\includegraphics[width=206px]{consolidation-681944bc1e36697c580ac684.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-681944bc1e36697c580ac684.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q44": {
+  "zh-HK": {
+   "replaces": "consolidation-9e694bf715c7bd5a3be5bf75.webp",
+   "question": "圖中，\\(BFED\\) 是一條直線。\\(BA \\parallel CE\\)、\\(CB \\parallel FA\\)、\\(\\angle ABD = 51^\\circ\\)、\\(\\angle AFD = 144^\\circ\\) 和 \\(\\angle BDC = 37^\\circ\\)。求\n\n\\includegraphics[width=239px]{consolidation-308fb4203fe3908548670407.webp}\n\n(a) \\(\\angle BCE\\)；\n\n(b) \\(\\angle ECD\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-308fb4203fe3908548670407.webp"
+   ]
+  }
+ }
+}

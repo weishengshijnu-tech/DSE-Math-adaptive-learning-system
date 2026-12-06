@@ -1,0 +1,202 @@
+{
+ "C1B-08-S3-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-3ae326357609b49c704967d9.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=195px]{consolidation-f3994ddb2c44a54d12546f43.webp}\n\n\\(BCD\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-f3994ddb2c44a54d12546f43.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f78d5602427f59e6bdcfc834.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=196px]{consolidation-e1b82ee8835b99e131680584.webp}\n\n\\(BCD\\) is a straight line.",
+   "options": null,
+   "figures": [
+    "consolidation-e1b82ee8835b99e131680584.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-164b9116703a3d1fc639e519.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=154px]{consolidation-4712d0251839480e37463076.webp}\n\n\\(BCE\\) 是條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-4712d0251839480e37463076.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-fa2b33fc94a0638bfbee26cd.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=154px]{consolidation-e85d12ff67d08e01187724ac.webp}\n\n\\(BCE\\) is a straight line.",
+   "options": null,
+   "figures": [
+    "consolidation-e85d12ff67d08e01187724ac.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-d968f03410564f8ebb780bff.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=178px]{consolidation-79f6e2af0e0980e899d11204.webp}\n\n\\(ADC\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-79f6e2af0e0980e899d11204.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-86d923533295c806949dea90.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=178px]{consolidation-89179e4553a5858d5b1af055.webp}\n\n\\(ADC\\) is a straight line.",
+   "options": null,
+   "figures": [
+    "consolidation-89179e4553a5858d5b1af055.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-7501e39e64e1ffe8a7c57f27.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=248px]{consolidation-7b2c1909af8c008d9a241fd5.webp}\n\n\\(ABC\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-7b2c1909af8c008d9a241fd5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-bf31a09e4634bae3b2b5fcce.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=259px]{consolidation-ba47ef45787205b2853c3341.webp}\n\n\\(ABC\\) is a straight line.",
+   "options": null,
+   "figures": [
+    "consolidation-ba47ef45787205b2853c3341.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-4376d53b1a195e9df54610c7.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=172px]{consolidation-83ed2c686636894790a8e791.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-83ed2c686636894790a8e791.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8a1ef4a229fc365bcf7953ac.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=172px]{consolidation-85cae7f99c3f3e30afef8010.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-85cae7f99c3f3e30afef8010.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-019c8c0102df7c03bc09864b.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=180px]{consolidation-39c5b113c08dbda4c4f7d137.webp}\n\n\\(ABC\\) 和 \\(FED\\) 都是直線。",
+   "options": null,
+   "figures": [
+    "consolidation-39c5b113c08dbda4c4f7d137.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-375ccdbd7402021bb60d2607.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=186px]{consolidation-afa490887bd8335b6c9b2a01.webp}\n\n\\(ABC\\) and \\(FED\\) are straight lines.",
+   "options": null,
+   "figures": [
+    "consolidation-afa490887bd8335b6c9b2a01.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-74d22ca90205529c5550f772.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=161px]{consolidation-12f21feaa71f1678dc9dfacb.webp}\n\n\\(ABCD\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-12f21feaa71f1678dc9dfacb.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f52c9d39fa7393c10fc1abb6.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=161px]{consolidation-ade555c8eea6612af3fc466d.webp}\n\n\\(ABCD\\) is a straight line.",
+   "options": null,
+   "figures": [
+    "consolidation-ade555c8eea6612af3fc466d.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-fb17baa0b03268bf258de2b5.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=190px]{consolidation-0760b481b3343b6b8185eb79.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0760b481b3343b6b8185eb79.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-013c2f7d8cac61d6d96a16dc.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=192px]{consolidation-b681da48cd07a12d0e28a5f7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b681da48cd07a12d0e28a5f7.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2428d0ce4dc2929116ca2f2c.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=200px]{consolidation-9bdd38957a144e6b82358683.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9bdd38957a144e6b82358683.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-e52bf3690649fbdc822fb5f0.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=182px]{consolidation-6d2b9425c0bbc345ba13fa54.webp}\n\n\\(BFA\\) 和 \\(BCD\\) 都是直線。",
+   "options": null,
+   "figures": [
+    "consolidation-6d2b9425c0bbc345ba13fa54.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-b7b84033f452a706072c92d7.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=161px]{consolidation-d22fd582a6ad1dd16c6c57b1.webp}\n\n\\(ABC\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-d22fd582a6ad1dd16c6c57b1.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-375c88538884f39b919c487c.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=161px]{consolidation-db28bc7bc61470b864ea0174.webp}\n\n\\(ABC\\) is a straight line.",
+   "options": null,
+   "figures": [
+    "consolidation-db28bc7bc61470b864ea0174.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-cee926c2fe4342243c3de1f2.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=231px]{consolidation-1e7009aef53ea40642ea064b.webp}\n\n\\(ACE\\) 和 \\(BCD\\) 都是直線。",
+   "options": null,
+   "figures": [
+    "consolidation-1e7009aef53ea40642ea064b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8039a06e0cb3ac1b157539df.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=231px]{consolidation-017bff8561ee4183be229ebe.webp}\n\n\\(ACE\\) and \\(BCD\\) are straight lines.",
+   "options": null,
+   "figures": [
+    "consolidation-017bff8561ee4183be229ebe.webp"
+   ]
+  }
+ }
+}

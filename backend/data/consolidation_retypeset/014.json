@@ -1,0 +1,218 @@
+{
+ "C1B-08-S3-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-1f41528bd44b2753006d0620.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=172px]{consolidation-572f198a2aaabbe7840b3a51.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-572f198a2aaabbe7840b3a51.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-fbc269dc4c32dfb750d59f03.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=168px]{consolidation-a7a0168cca0d14fa97c5e143.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a7a0168cca0d14fa97c5e143.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-fc96046bda72a60c17815183.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=136px]{consolidation-5b1838b963d5119012504cfc.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5b1838b963d5119012504cfc.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-21b1ba92e8bce63363b2fef4.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=140px]{consolidation-25cc5e6be913fca2bb59ada1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-25cc5e6be913fca2bb59ada1.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-b65734125499b05002b80c2b.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=182px]{consolidation-0cdde156ca8b01502ef44ad4.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0cdde156ca8b01502ef44ad4.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-101f70be3f9c80d71665b066.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=178px]{consolidation-68b56ae6d467885f49846d4a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-68b56ae6d467885f49846d4a.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-e4439b95fc0468b9a166233d.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=196px]{consolidation-0738be792e24d4e8d98cc615.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0738be792e24d4e8d98cc615.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0e8155d114792825549e1bc4.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=196px]{consolidation-94b57ba2a31ac7c6cf0df31e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-94b57ba2a31ac7c6cf0df31e.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-4ffd234da524a96ef9fd775d.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=168px]{consolidation-2df735a7ec5cfe74dfb61659.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2df735a7ec5cfe74dfb61659.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7e4f93fcfc2446ce4d312004.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=168px]{consolidation-6cef9217119b9e6cbce9ae0c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6cef9217119b9e6cbce9ae0c.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-292c6e955f2d41a030cfcd12.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=175px]{consolidation-f7389fc7a491b545d8038c64.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f7389fc7a491b545d8038c64.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f77ae2124e0c34f7eb1fe0bd.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=175px]{consolidation-49eaf4a31b9653d6c93a9f52.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-49eaf4a31b9653d6c93a9f52.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-b31674278bb4967d0c92c1e8.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=168px]{consolidation-f69a340b1e375297a6505d68.webp}\n\n\\(ABC\\) 和 \\(DEF\\) 都是直線。",
+   "options": null,
+   "figures": [
+    "consolidation-f69a340b1e375297a6505d68.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ebe0816eeac7dd283ae55751.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=172px]{consolidation-5e02bb5e474c46d9c76f6516.webp}\n\n\\(ABC\\) and \\(DEF\\) are straight lines.",
+   "options": null,
+   "figures": [
+    "consolidation-5e02bb5e474c46d9c76f6516.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-70178379b7e063c8184c4008.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=175px]{consolidation-8be25cd5b78cc14f60dd34d7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8be25cd5b78cc14f60dd34d7.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f6562a4bc35de03663e68c7b.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=178px]{consolidation-8e130d9aa58aab237896b0d1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8e130d9aa58aab237896b0d1.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-964c2089972e98ea1d82ec4a.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=164px]{consolidation-ac038ec73eabdca72ec76e13.webp}\n\n\\(CDE\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-ac038ec73eabdca72ec76e13.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-44f31949b6d41efe8da55545.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=164px]{consolidation-e91c5ac487bbf0f5199b4d96.webp}\n\n\\(CDE\\) is a straight line.",
+   "options": null,
+   "figures": [
+    "consolidation-e91c5ac487bbf0f5199b4d96.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-4886ac96f0d8f9cf4f22c9bf.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=197px]{consolidation-249f5943e12d3df106065978.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-249f5943e12d3df106065978.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-83e3c1339a397c8aa5508df9.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=204px]{consolidation-59b7148a981cec89660f8218.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-59b7148a981cec89660f8218.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q32": {
+  "zh-HK": {
+   "replaces": "consolidation-1a9f45f48d5c23d4f71be9ce.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=203px]{consolidation-5f5e77ff5857f8366b22db92.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5f5e77ff5857f8366b22db92.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-09f87dd9166b99b4e90eb4ff.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=200px]{consolidation-2acbde4c188b277d3855e457.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2acbde4c188b277d3855e457.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-7a2a047e69bf612b4cbc25cc.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=196px]{consolidation-9e192c33b8abd762171cdb12.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9e192c33b8abd762171cdb12.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9b9bb415c720036d9b2222f0.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=196px]{consolidation-2d33646f38bcb0af5d600adf.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2d33646f38bcb0af5d600adf.webp"
+   ]
+  }
+ }
+}

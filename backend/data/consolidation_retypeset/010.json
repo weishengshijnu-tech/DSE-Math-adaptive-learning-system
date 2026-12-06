@@ -1,0 +1,210 @@
+{
+ "C1B-08-S2-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-d58c1571a1205d51537a5f52.webp",
+   "question": "\\includegraphics[width=168px]{consolidation-84cac67cbc4276fd83da2d17.webp}\n\n\\(AOB\\)、\\(COD\\) 和 \\(EOF\\) 都是直線。求未知量。",
+   "options": null,
+   "figures": [
+    "consolidation-84cac67cbc4276fd83da2d17.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-98a908156e4f482df07d0956.webp",
+   "question": "\\includegraphics[width=161px]{consolidation-8150e9e1617c953aa8e3edbf.webp}\n\n\\(AOB\\), \\(COD\\) and \\(EOF\\) are straight lines. Find the unknown(s).",
+   "options": null,
+   "figures": [
+    "consolidation-8150e9e1617c953aa8e3edbf.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-47211449a665cb4a4bfd45b7.webp",
+   "question": "\\includegraphics[width=140px]{consolidation-2adf2b4a235140b4f96c7fb2.webp}\n\n\\(AOB\\) 和 \\(COD\\) 都是直線。求未知量。",
+   "options": null,
+   "figures": [
+    "consolidation-2adf2b4a235140b4f96c7fb2.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5087f21b25ba410b6503305a.webp",
+   "question": "\\includegraphics[width=140px]{consolidation-c4658ecc4ec6cd698123d3dd.webp}\n\n\\(AOB\\) and \\(COD\\) are straight lines. Find the unknown(s).",
+   "options": null,
+   "figures": [
+    "consolidation-c4658ecc4ec6cd698123d3dd.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-add9feaf943bda3874f3073f.webp",
+   "question": "\\includegraphics[width=200px]{consolidation-6413a995e083e217d6d1273a.webp}\n\n\\(DCE\\) 是一條直線。求未知量。",
+   "options": null,
+   "figures": [
+    "consolidation-6413a995e083e217d6d1273a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ea6f61613d836b10372fe0f9.webp",
+   "question": "\\includegraphics[width=206px]{consolidation-9b4e5813b2599c35bde57fd2.webp}\n\n\\(DCE\\) is a straight line. Find the unknown(s).",
+   "options": null,
+   "figures": [
+    "consolidation-9b4e5813b2599c35bde57fd2.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-5693548d771e455ed22a80eb.webp",
+   "question": "\\includegraphics[width=210px]{consolidation-44af9227bf621420d111e1bf.webp}\n\n\\(DCE\\) 是一條直線。求未知量。",
+   "options": null,
+   "figures": [
+    "consolidation-44af9227bf621420d111e1bf.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5ece2da957b7c090e6375ba9.webp",
+   "question": "\\includegraphics[width=206px]{consolidation-4c55736f2f52e54aaa91e29a.webp}\n\n\\(DCE\\) is a straight line. Find the unknown(s).",
+   "options": null,
+   "figures": [
+    "consolidation-4c55736f2f52e54aaa91e29a.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-eed973032aba9d16cdc7bc94.webp",
+   "question": "\\includegraphics[width=203px]{consolidation-95a96032bbbe82307fba8b82.webp}\n\n\\(DCE\\) 是一條直線。求未知量。",
+   "options": null,
+   "figures": [
+    "consolidation-95a96032bbbe82307fba8b82.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-04a9c14694bc73916561a112.webp",
+   "question": "\\includegraphics[width=203px]{consolidation-657319f72470f7c39e8febb1.webp}\n\n\\(DCE\\) is a straight line. Find the unknown(s).",
+   "options": null,
+   "figures": [
+    "consolidation-657319f72470f7c39e8febb1.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-2df7d188ab6ed108764c405f.webp",
+   "question": "\\includegraphics[width=195px]{consolidation-d62dbe5d6ec3d3431e3a4198.webp}\n\n\\(ACF\\) 和 \\(DCE\\) 都是直線。求未知量。",
+   "options": null,
+   "figures": [
+    "consolidation-d62dbe5d6ec3d3431e3a4198.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-2b93d30c1258851457bdc745.webp",
+   "question": "\\includegraphics[width=192px]{consolidation-33ad94b2db9c9f1472b37d60.webp}\n\n\\(ABC\\)、\\(EDC\\) 和 \\(FBDG\\) 都是直線。求未知量。",
+   "options": null,
+   "figures": [
+    "consolidation-33ad94b2db9c9f1472b37d60.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1be6f28e41de01133cd64eb9.webp",
+   "question": "\\includegraphics[width=200px]{consolidation-498514e13b2f9529d16b3dd9.webp}\n\n\\(ABC\\), \\(EDC\\) and \\(FBDG\\) are straight lines. Find the unknown(s).",
+   "options": null,
+   "figures": [
+    "consolidation-498514e13b2f9529d16b3dd9.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-d4a289f8eb9145b1b3079f29.webp",
+   "question": "\\includegraphics[width=175px]{consolidation-a37d95d9bc9a04bbf23d5206.webp}\n\n\\(ACE\\) 和 \\(BCD\\) 都是直線。求未知量。",
+   "options": null,
+   "figures": [
+    "consolidation-a37d95d9bc9a04bbf23d5206.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a320739ea7dfa7fcf88852b8.webp",
+   "question": "\\includegraphics[width=178px]{consolidation-1fba5aa0482221260bfc0484.webp}\n\n\\(ACE\\) and \\(BCD\\) are straight lines. Find the unknown(s).",
+   "options": null,
+   "figures": [
+    "consolidation-1fba5aa0482221260bfc0484.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-a83f8a4186e3ae087ae5c9e5.webp",
+   "question": "\\includegraphics[width=189px]{consolidation-271fd905f0ff3f7ef0e01937.webp}\n\n\\(ABCD\\)、\\(EFCG\\) 和 \\(HBFI\\) 都是直線。求未知量。",
+   "options": null,
+   "figures": [
+    "consolidation-271fd905f0ff3f7ef0e01937.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a9f9a31a45be4bf9ccc261c7.webp",
+   "question": "\\includegraphics[width=161px]{consolidation-ab40d104dbaae339cbcd403a.webp}\n\n\\(ABCD\\), \\(EFCG\\) and \\(HBFI\\) are straight lines. Find the unknown(s).",
+   "options": null,
+   "figures": [
+    "consolidation-ab40d104dbaae339cbcd403a.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-812aa59c484420bef4fd91bc.webp",
+   "question": "\\includegraphics[width=206px]{consolidation-f98e284b0426cd09863581e8.webp}\n\n\\(ABC\\)、\\(DBE\\) 和 \\(FECG\\) 都是直線。求未知量。",
+   "options": null,
+   "figures": [
+    "consolidation-f98e284b0426cd09863581e8.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-aefe55ae07e00b13e69ad7bc.webp",
+   "question": "\\includegraphics[width=206px]{consolidation-8046405aa8c6867bdde9c9cf.webp}\n\n\\(ABC\\), \\(DBE\\) and \\(FECG\\) are straight lines. Find the unknown(s).",
+   "options": null,
+   "figures": [
+    "consolidation-8046405aa8c6867bdde9c9cf.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-6a3baa1cd3a594c03310c55c.webp",
+   "question": "圖中，\\(AB\\) 與 \\(CD\\) 相交於 \\(O\\) 點。\n\n\\includegraphics[width=164px]{consolidation-f911de589ce06fe73be41a51.webp}\n\n(a) 求 \\(x\\)。\n\n(b) \\(\\angle AOD\\) 和 \\(\\angle EOA\\) 是否互餘？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-f911de589ce06fe73be41a51.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1d5daaf311a3b3e279663bde.webp",
+   "question": "In the figure, \\(AB\\) and \\(CD\\) intersect at point \\(O\\).\n\n\\includegraphics[width=164px]{consolidation-ec39814e50f34c2cae25b9fd.webp}\n\n(a) Find \\(x\\).\n\n(b) Are \\(\\angle AOD\\) and \\(\\angle EOA\\) complementary angles? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-ec39814e50f34c2cae25b9fd.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-68afeebe907810e9a94eae7b.webp",
+   "question": "圖中，\\(ABCD\\)、\\(EBF\\) 和 \\(ECG\\) 都是直線。\n\n\\includegraphics[width=227px]{consolidation-23c0e5842ee3fd07c0e9da9c.webp}\n\n(a) 求 \\(a\\) 和 \\(b\\)。\n\n(b) \\(\\angle FBC = \\angle GCB\\) 是否成立？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-23c0e5842ee3fd07c0e9da9c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-249be21bcd2b75153b2f0b11.webp",
+   "question": "In the figure, \\(ABCD\\), \\(EBF\\) and \\(ECG\\) are straight lines.\n\n\\includegraphics[width=231px]{consolidation-6a02bb392c7484308bbe70c7.webp}\n\n(a) Find \\(a\\) and \\(b\\).\n\n(b) Is \\(\\angle FBC = \\angle GCB\\)? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-6a02bb392c7484308bbe70c7.webp"
+   ]
+  }
+ }
+}

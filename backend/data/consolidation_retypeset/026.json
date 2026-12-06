@@ -1,0 +1,190 @@
+{
+ "C1B-11-S3-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-748612632f06dfee2ff241ae.webp",
+   "question": "圖中，\\(AB\\) 和 \\(CD\\) 是水平地面上兩支高度相等的垂直燈柱。四條直的鐵線 \\(AE\\)、\\(AD\\)、\\(CB\\) 和 \\(CF\\) 把兩支燈柱固定在地上。已知 \\(DE = BF\\)。\n\n\\includegraphics[width=152px]{consolidation-8099491794f2a10d196d7f80.webp}\n\n(a) 證明鐵線 \\(AD\\) 與 \\(CB\\) 的長度相等。\n\n(b) 證明鐵線 \\(AE\\) 與 \\(CF\\) 的長度相等。",
+   "options": null,
+   "figures": [
+    "consolidation-8099491794f2a10d196d7f80.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3ee02315336da0bbb956109c.webp",
+   "question": "In the figure, \\(AB\\) and \\(CD\\) are two vertical lampposts with equal height on a horizontal ground. Four straight wires \\(AE\\), \\(AD\\), \\(CB\\) and \\(CF\\) are used to secure the lampposts to the ground. It is given that \\(DE = BF\\).\n\n\\includegraphics[width=150px]{consolidation-f21b18345ff629951b0ffc32.webp}\n\n(a) Prove that the lengths of the wires \\(AD\\) and \\(CB\\) are the same.\n\n(b) Prove that the lengths of the wires \\(AE\\) and \\(CF\\) are the same.",
+   "options": null,
+   "figures": [
+    "consolidation-f21b18345ff629951b0ffc32.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-25d20b8581a9ed1d5fe71dab.webp",
+   "question": "圖中，\\(E\\) 和 \\(F\\) 是 \\(BD\\) 上的點，使 \\(AE /\\!/ FC\\)。已知 \\(\\triangle ABD \\cong \\triangle CDB\\)。\n\n\\includegraphics[width=154px]{consolidation-9b9e91d26dd888b605fc37ed.webp}\n\n(a) 證明 \\(\\triangle ADE \\cong \\triangle CBF\\)。\n\n(b) 寫出另一對全等三角形及其證明。",
+   "options": null,
+   "figures": [
+    "consolidation-9b9e91d26dd888b605fc37ed.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q17": {
+  "en": {
+   "replaces": "consolidation-24a72cf246709699b70654b6.webp",
+   "question": "In the figure, \\(AC\\) and \\(BD\\) intersect at point \\(G\\) such that \\(\\triangle ADG \\cong \\triangle CBG\\). It is given that \\(EA /\\!/ CF\\) and \\(ED /\\!/ BF\\).\n\n\\includegraphics[width=144px]{consolidation-970de738e0ef47bcf8e6f599.webp}\n\n(a) Prove that \\(AD /\\!/ BC\\).\n\n(b) Prove that \\(\\triangle ADE \\cong \\triangle CBF\\).",
+   "options": null,
+   "figures": [
+    "consolidation-970de738e0ef47bcf8e6f599.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-a77b36e6d11bc7ced7df4453.webp",
+   "question": "圖中，\\(AG\\) 和 \\(BE\\) 相交於 \\(F\\) 點。\\(CE\\) 和 \\(DG\\) 相交於 \\(H\\) 點。已知 \\(AB /\\!/ EG /\\!/ DC\\)、\\(EH = FG\\)、\\(AG = EC\\) 和 \\(\\angle EFG = \\angle EHG = 90^\\circ\\)。\n\n\\includegraphics[width=189px]{consolidation-f56d64601ffca86ff48f2caa.webp}\n\n(a) 證明 \\(\\triangle EFG \\cong \\triangle GHE\\)。\n\n(b) 證明 \\(\\triangle ABF \\cong \\triangle CDH\\)。\n\n(c) 求 \\(\\angle FGH\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-f56d64601ffca86ff48f2caa.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-cae289dfce7db607650060a6.webp",
+   "question": "In the figure, \\(AG\\) and \\(BE\\) intersect at point \\(F\\). \\(CE\\) and \\(DG\\) intersect at point \\(H\\). It is given that \\(AB /\\!/ EG /\\!/ DC\\), \\(EH = FG\\), \\(AG = EC\\) and \\(\\angle EFG = \\angle EHG = 90^\\circ\\).\n\n\\includegraphics[width=191px]{consolidation-525ba373af64a6ae71550a9d.webp}\n\n(a) Prove that \\(\\triangle EFG \\cong \\triangle GHE\\).\n\n(b) Prove that \\(\\triangle ABF \\cong \\triangle CDH\\).\n\n(c) Find \\(\\angle FGH\\).",
+   "options": null,
+   "figures": [
+    "consolidation-525ba373af64a6ae71550a9d.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-f881a3690f1fe3a0e50e5f58.webp",
+   "question": "圖中，\\(ABCD\\) 是一個長方形。\\(E\\) 和 \\(F\\) 是 \\(AD\\) 上的點。\\(BF\\) 和 \\(CE\\) 相交於 \\(G\\) 點。已知 \\(\\triangle BEF \\cong \\triangle CFE\\)。\n\n\\includegraphics[width=125px]{consolidation-40ef72b71ec5705b801ae29c.webp}\n\n(a) 證明 \\(\\triangle BEG \\cong \\triangle CFG\\)。\n\n(b) 證明 \\(AE = FD\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-40ef72b71ec5705b801ae29c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5cc703224b40f9174f5ceac3.webp",
+   "question": "In the figure, \\(ABCD\\) is a rectangle. \\(E\\) and \\(F\\) are points lying on \\(AD\\). \\(BF\\) and \\(CE\\) intersect at point \\(G\\). It is given that \\(\\triangle BEF \\cong \\triangle CFE\\).\n\n\\includegraphics[width=125px]{consolidation-b94bba2d6f14e90a8c74905d.webp}\n\n(a) Prove that \\(\\triangle BEG \\cong \\triangle CFG\\).\n\n(b) Prove that \\(AE = FD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-b94bba2d6f14e90a8c74905d.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-964b0c0d3671ae94d6332b0d.webp",
+   "question": "圖中，\\(ABCD\\) 是一個長方形。把 \\(CB\\) 延長至 \\(E\\) 點，使 \\(\\triangle AEB \\cong \\triangle DBC\\)。\n\n\\includegraphics[width=164px]{consolidation-b9aa7fc0a81558f11df8c579.webp}\n\n(a) 證明 \\(\\triangle AEB \\cong \\triangle BDA\\)。\n\n(b) 若 \\(\\angle AEB = 50^\\circ\\)，求 \\(\\angle DBE\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-b9aa7fc0a81558f11df8c579.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8a00dc9778f9477e25692e70.webp",
+   "question": "In the figure, \\(ABCD\\) is a rectangle. \\(CB\\) is produced to point \\(E\\) such that \\(\\triangle AEB \\cong \\triangle DBC\\).\n\n\\includegraphics[width=164px]{consolidation-1d10183a8c4b0803fa5d14da.webp}\n\n(a) Prove that \\(\\triangle AEB \\cong \\triangle BDA\\).\n\n(b) If \\(\\angle AEB = 50^\\circ\\), find \\(\\angle DBE\\).",
+   "options": null,
+   "figures": [
+    "consolidation-1d10183a8c4b0803fa5d14da.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-136f439825134aa12f6bdb44.webp",
+   "question": "圖中，\\(BE\\) 分別與 \\(AC\\)、\\(DC\\) 和 \\(DF\\) 相交於 \\(P\\) 點、\\(Q\\) 點和 \\(R\\) 點。已知 \\(\\triangle ABC \\cong \\triangle FED\\) 和 \\(\\angle ABC = \\angle BCD = \\angle CDE = 90^\\circ\\)。\n\n\\includegraphics[width=105px]{consolidation-18d4f144f75bb4d14c2c3737.webp}\n\n(a) 證明 \\(\\triangle BCQ \\cong \\triangle EDQ\\)。\n\n(b) 證明 \\(\\triangle CPQ \\cong \\triangle DRQ\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-18d4f144f75bb4d14c2c3737.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a4ea037d64871433a6164aab.webp",
+   "question": "In the figure, \\(BE\\) cuts \\(AC\\), \\(DC\\) and \\(DF\\) at points \\(P\\), \\(Q\\) and \\(R\\) respectively. It is given that \\(\\triangle ABC \\cong \\triangle FED\\) and \\(\\angle ABC = \\angle BCD = \\angle CDE = 90^\\circ\\).\n\n\\includegraphics[width=106px]{consolidation-c77cd59d71a9cc3247d8ce99.webp}\n\n(a) Prove that \\(\\triangle BCQ \\cong \\triangle EDQ\\).\n\n(b) Prove that \\(\\triangle CPQ \\cong \\triangle DRQ\\).",
+   "options": null,
+   "figures": [
+    "consolidation-c77cd59d71a9cc3247d8ce99.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-601daa6de28a15e466db51a5.webp",
+   "question": "圖中，\\(\\triangle ABC\\) 是一個直角三角形，其中 \\(\\angle ABC = 90^\\circ\\)。\\(F\\) 是 \\(AC\\) 上的一點。把 \\(FB\\) 和 \\(AC\\) 分別延長至 \\(D\\) 點和 \\(E\\) 點。已知 \\(\\triangle ABC \\cong \\triangle DFE\\)。\n\n\\includegraphics[width=133px]{consolidation-7a9b8a8d2089dc93b8449b47.webp}\n\n(a) 證明 \\(BC /\\!/ DE\\)。\n\n(b) 若 \\(DE = 10\\)、\\(AB = 8\\) 和 \\(EF = 6\\)，求 \\(BD\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-7a9b8a8d2089dc93b8449b47.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c1b2a43c082a557b95fcd652.webp",
+   "question": "In the figure, \\(\\triangle ABC\\) is a right-angled triangle with \\(\\angle ABC = 90^\\circ\\). \\(F\\) is a point lying on \\(AC\\). \\(FB\\) and \\(AC\\) are produced to points \\(D\\) and \\(E\\) respectively. It is given that \\(\\triangle ABC \\cong \\triangle DFE\\).\n\n\\includegraphics[width=130px]{consolidation-319d97f80d5eba3153c82763.webp}\n\n(a) Prove that \\(BC /\\!/ DE\\).\n\n(b) If \\(DE = 10\\), \\(AB = 8\\) and \\(EF = 6\\), find \\(BD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-319d97f80d5eba3153c82763.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-7a0aa9525af5164422f2690c.webp",
+   "question": "圖中，\\(ABCD\\) 和 \\(DEFG\\) 是兩個大小相同的長方形。\\(ADG\\) 和 \\(DCE\\) 都是直線。若 \\(BD = 20\\) cm，求 \\(\\triangle BDF\\) 的面積。\n\n\\includegraphics[width=133px]{consolidation-1b5076f9db4586866ac562f2.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1b5076f9db4586866ac562f2.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b51f1661e111c689a5f10180.webp",
+   "question": "In the figure, \\(ABCD\\) and \\(DEFG\\) are two identical rectangles. \\(ADG\\) and \\(DCE\\) are straight lines. If \\(BD = 20\\) cm, find the area of \\(\\triangle BDF\\).\n\n\\includegraphics[width=130px]{consolidation-f05c33419e607ea085c313bd.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f05c33419e607ea085c313bd.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q23": {
+  "en": {
+   "replaces": "consolidation-2ca42598f46539138aae7b76.webp",
+   "question": "In the figure, \\(D\\) and \\(E\\) are points lying on \\(AC\\). \\(BD\\), \\(BF\\) and \\(BE\\) divide \\(\\angle ABC\\) into four equal parts. It is given that \\(\\triangle BDF \\cong \\triangle BEF\\) and \\(AB = BC\\).\n\n\\includegraphics[width=140px]{consolidation-f1a7708b1d7b0653d5bef387.webp}\n\n(a) Prove that \\(\\triangle BAE \\cong \\triangle BCD\\).\n\n(b) Michelle claims that \\(AD = CE\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-f1a7708b1d7b0653d5bef387.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-4b7fee6769ec54db3b7c15f9.webp",
+   "question": "圖中，\\(ABCD\\) 是一個長方形。\\(E\\) 和 \\(F\\) 是 \\(BC\\) 上的點，使 \\(EFGH\\) 是一個長方形。\\(AF\\)、\\(DE\\) 和 \\(HG\\) 相交於 \\(M\\) 點。已知 \\(BE = CF\\)。\n\n\\includegraphics[width=140px]{consolidation-68f66c36e6c55d70fda7ea8f.webp}\n\n(a) 證明 \\(\\triangle ABF \\cong \\triangle DCE\\)。\n\n(b) 家瑤宣稱 \\(M\\) 是 \\(HG\\) 的中點。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-68f66c36e6c55d70fda7ea8f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-dd4f38fb39a16aa1fcd22c88.webp",
+   "question": "In the figure, \\(ABCD\\) is a rectangle. \\(E\\) and \\(F\\) are points lying on \\(BC\\) such that \\(EFGH\\) is a rectangle. \\(AF\\), \\(DE\\) and \\(HG\\) intersect at point \\(M\\). It is given that \\(BE = CF\\).\n\n\\includegraphics[width=144px]{consolidation-258f878f0f88650efa24daab.webp}\n\n(a) Prove that \\(\\triangle ABF \\cong \\triangle DCE\\).\n\n(b) Doris claims that \\(M\\) is the mid-point of \\(HG\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-258f878f0f88650efa24daab.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-2402db8dec7ccf4939d02de4.webp",
+   "question": "在直角坐標平面上，\\(A\\)、\\(B\\)、\\(C\\) 和 \\(D\\) 四點的坐標分別是 \\((0, 4)\\)、\\((3, 0)\\)、\\((3, -4)\\) 和 \\((6, -4)\\)，\\(ABD\\) 是一條直線。設 \\(O\\) 為原點。\n\n(a) 證明 \\(\\triangle AOB \\cong \\triangle BCD\\)。\n\n(b) 已知 \\(AB = 5\\) 單位，求 \\(AD\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-d7b7e770a2d1f277d470af24.webp",
+   "question": "In a rectangle coordinates plane, the coordinates of \\(A\\), \\(B\\), \\(C\\) and \\(D\\) are \\((0, 4)\\), \\((3, 0)\\), \\((3, -4)\\) and \\((6, -4)\\) respectively. \\(ABD\\) is a straight line. Let \\(O\\) be the origin.\n\n(a) Prove that \\(\\triangle AOB \\cong \\triangle BCD\\).\n\n(b) It is given that \\(AB = 5\\) units, find \\(AD\\).",
+   "options": null,
+   "figures": []
+  }
+ }
+}

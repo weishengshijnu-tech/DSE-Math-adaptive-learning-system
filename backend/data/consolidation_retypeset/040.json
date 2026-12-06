@@ -1,0 +1,221 @@
+{
+ "C2A-07-S2-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-616b204730bba711bbac3787.webp",
+   "question": "以下頻數多邊形顯示學生在某次小測中的得分的分佈：\n\n\\includegraphics[width=354px]{consolidation-dd19e3940cda7244c8165cbe.webp}\n\n下列哪一個累積頻數曲線最能表達以上數據？",
+   "options": {
+    "A": "\\includegraphics[width=200px]{consolidation-c6e5c08f620dd3693e5febe5.webp}",
+    "B": "\\includegraphics[width=202px]{consolidation-ec65070c8d2a065b85c1a53f.webp}",
+    "C": "\\includegraphics[width=200px]{consolidation-915f9e09b8785c6bf9e24ced.webp}",
+    "D": "\\includegraphics[width=202px]{consolidation-c89a142479359f2f93f9ba07.webp}"
+   },
+   "figures": [
+    "consolidation-dd19e3940cda7244c8165cbe.webp",
+    "consolidation-c6e5c08f620dd3693e5febe5.webp",
+    "consolidation-ec65070c8d2a065b85c1a53f.webp",
+    "consolidation-915f9e09b8785c6bf9e24ced.webp",
+    "consolidation-c89a142479359f2f93f9ba07.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a80aee3ad23015ac229f863f.webp",
+   "question": "The following frequency polygon shows the distribution of the scores of students in a quiz.\n\n\\includegraphics[width=346px]{consolidation-9283a182ba32cc2c9b454140.webp}\n\nWhich of the following cumulative frequency curves best represents the above data?",
+   "options": {
+    "A": "\\includegraphics[width=227px]{consolidation-393a125820c6ff10ee706716.webp}",
+    "B": "\\includegraphics[width=226px]{consolidation-63f0c4b349d3d82b5efaf60a.webp}",
+    "C": "\\includegraphics[width=227px]{consolidation-c6af49002dae8ae89a7e60f6.webp}",
+    "D": "\\includegraphics[width=226px]{consolidation-0d5a89ccc5fe22a87596ff12.webp}"
+   },
+   "figures": [
+    "consolidation-9283a182ba32cc2c9b454140.webp",
+    "consolidation-393a125820c6ff10ee706716.webp",
+    "consolidation-63f0c4b349d3d82b5efaf60a.webp",
+    "consolidation-c6af49002dae8ae89a7e60f6.webp",
+    "consolidation-0d5a89ccc5fe22a87596ff12.webp"
+   ]
+  }
+ },
+ "C2A-07-S2-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-6be1ecb97301f19290378bd1.webp",
+   "question": "以下頻數分佈表顯示 \\(27\\) 名學生的身高的分佈。製作對應的累積頻數表。\n\n\\begin{tabular}{|c|c|}\\hline 身高 (cm) & 頻數 \\\\ \\hline \\(151 - 155\\) & \\(4\\) \\\\ \\hline \\(156 - 160\\) & \\(6\\) \\\\ \\hline \\(161 - 165\\) & \\(9\\) \\\\ \\hline \\(166 - 170\\) & \\(5\\) \\\\ \\hline \\(171 - 175\\) & \\(3\\) \\\\ \\hline\\end{tabular}",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-1d62eca2bc55238cc688681e.webp",
+   "question": "The following frequency distribution table shows the distribution of the heights of \\(27\\) students. Construct the corresponding cumulative frequency table.\n\n\\begin{tabular}{|c|c|}\\hline Height (cm) & Frequency \\\\ \\hline \\(151 - 155\\) & \\(4\\) \\\\ \\hline \\(156 - 160\\) & \\(6\\) \\\\ \\hline \\(161 - 165\\) & \\(9\\) \\\\ \\hline \\(166 - 170\\) & \\(5\\) \\\\ \\hline \\(171 - 175\\) & \\(3\\) \\\\ \\hline\\end{tabular}",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S2-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-07568832f271fe56bcb1523d.webp",
+   "question": "以下頻數多邊形顯示某款鍵盤在不同商店中的售價的分佈：\n\n\\includegraphics[width=354px]{consolidation-b2ded6adaea1389fe70cc535.webp}\n\n下列哪一個累積頻數曲線最能表達以上數據？",
+   "options": {
+    "A": "\\includegraphics[width=200px]{consolidation-a41fd315ed171cbfa8355bf6.webp}",
+    "B": "\\includegraphics[width=202px]{consolidation-f5f4ae2d3c30b3e7f498f4a8.webp}",
+    "C": "\\includegraphics[width=200px]{consolidation-465ee08b88779e2ca1b959db.webp}",
+    "D": "\\includegraphics[width=202px]{consolidation-25b6d24043dc2068825653cf.webp}"
+   },
+   "figures": [
+    "consolidation-b2ded6adaea1389fe70cc535.webp",
+    "consolidation-a41fd315ed171cbfa8355bf6.webp",
+    "consolidation-f5f4ae2d3c30b3e7f498f4a8.webp",
+    "consolidation-465ee08b88779e2ca1b959db.webp",
+    "consolidation-25b6d24043dc2068825653cf.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e0f6caf31de9006da8e53a78.webp",
+   "question": "The following frequency polygon shows the distribution of the prices of a keyboard in different shops.\n\n\\includegraphics[width=346px]{consolidation-8dcaa6fe24a7d744e802beff.webp}\n\nWhich of the following cumulative frequency curves best represents the above data?",
+   "options": {
+    "A": "\\includegraphics[width=227px]{consolidation-6ecf77d7f785180e1738a4be.webp}",
+    "B": "\\includegraphics[width=252px]{consolidation-178d1363041cb69fdec3a76c.webp}",
+    "C": "\\includegraphics[width=227px]{consolidation-08f25cf14f33b58297525fc4.webp}",
+    "D": "\\includegraphics[width=252px]{consolidation-7db9ab7194c664cf79f2f130.webp}"
+   },
+   "figures": [
+    "consolidation-8dcaa6fe24a7d744e802beff.webp",
+    "consolidation-6ecf77d7f785180e1738a4be.webp",
+    "consolidation-178d1363041cb69fdec3a76c.webp",
+    "consolidation-08f25cf14f33b58297525fc4.webp",
+    "consolidation-7db9ab7194c664cf79f2f130.webp"
+   ]
+  }
+ },
+ "C2A-07-S2-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-2ee38c13d021f1ec4de1b62b.webp",
+   "question": "根據以下累積頻數曲線，下列何者正確？\n\n\\includegraphics[width=318px]{consolidation-cddf3e7c363986693dee9f16.webp}\n\nI. \\(A\\) 組的中位數大於 \\(B\\) 組的中位數。\n\nII. \\(A\\) 組的第 \\(10\\) 個百分位數大於 \\(B\\) 組的第 \\(10\\) 個百分位數。\n\nIII. \\(A\\) 組和 \\(B\\) 組的總頻數相等。",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "figures": [
+    "consolidation-cddf3e7c363986693dee9f16.webp"
+   ]
+  }
+ },
+ "C2A-07-S2-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-40a446158f17309299fe9796.webp",
+   "question": "以下頻數分佈表顯示 \\(26\\) 個雕像的重量（準確至最接近的 \\(\\mathrm{kg}\\)）的分佈。製作對應的累積頻數表。\n\n\\begin{tabular}{|c|c|}\\hline 重量 (kg) & 頻數 \\\\ \\hline \\(41 - 50\\) & \\(4\\) \\\\ \\hline \\(51 - 60\\) & \\(8\\) \\\\ \\hline \\(61 - 70\\) & \\(7\\) \\\\ \\hline \\(71 - 80\\) & \\(4\\) \\\\ \\hline \\(81 - 90\\) & \\(3\\) \\\\ \\hline\\end{tabular}",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-ef48824f48ff091b5e985d06.webp",
+   "question": "The following frequency distribution table shows the distribution of the weights (correct to the nearest kg) of \\(26\\) statues. Construct the corresponding cumulative frequency table.\n\n\\begin{tabular}{|c|c|}\\hline Weight (kg) & Frequency \\\\ \\hline \\(41 - 50\\) & \\(4\\) \\\\ \\hline \\(51 - 60\\) & \\(8\\) \\\\ \\hline \\(61 - 70\\) & \\(7\\) \\\\ \\hline \\(71 - 80\\) & \\(4\\) \\\\ \\hline \\(81 - 90\\) & \\(3\\) \\\\ \\hline\\end{tabular}",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S2-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-9f25cf1850ae65a3e4c0a7d0.webp",
+   "question": "以下數據是 \\(27\\) 名僱員的時薪（以 \\$ 為單位）：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|}\\hline \\(80\\) & \\(59\\) & \\(53\\) & \\(69\\) & \\(72\\) & \\(75\\) & \\(61\\) & \\(61\\) & \\(86\\) \\\\ \\hline \\(80\\) & \\(85\\) & \\(73\\) & \\(70\\) & \\(70\\) & \\(64\\) & \\(44\\) & \\(90\\) & \\(48\\) \\\\ \\hline \\(63\\) & \\(79\\) & \\(51\\) & \\(51\\) & \\(81\\) & \\(81\\) & \\(80\\) & \\(41\\) & \\(89\\) \\\\ \\hline\\end{tabular}\n\n(a) 完成以下累積頻數表。\n\n\\begin{tabular}{|c|c|}\\hline 時薪 (\\$) & 頻數 \\\\ \\hline \\(41 - 50\\) &  \\\\ \\hline \\(51 - 60\\) &  \\\\ \\hline \\(61 - 70\\) &  \\\\ \\hline \\(71 - 80\\) &  \\\\ \\hline \\(81 - 90\\) &  \\\\ \\hline\\end{tabular}\n\n\\begin{tabular}{|c|c|}\\hline 時薪少於 (\\$) & 累積頻數 \\\\ \\hline \\(40.5\\) & \\(0\\) \\\\ \\hline \\(50.5\\) &  \\\\ \\hline \\(60.5\\) &  \\\\ \\hline \\(70.5\\) &  \\\\ \\hline \\(80.5\\) &  \\\\ \\hline \\(90.5\\) &  \\\\ \\hline\\end{tabular}\n\n(b) 製作一個累積頻數多邊形來表達以上數據。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-e0b346f6069a4e07a75f4244.webp",
+   "question": "The following data show the hourly wages (in \\$) of \\(27\\) employees.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|}\\hline \\(80\\) & \\(59\\) & \\(53\\) & \\(69\\) & \\(72\\) & \\(75\\) & \\(61\\) & \\(61\\) & \\(86\\) \\\\ \\hline \\(80\\) & \\(85\\) & \\(73\\) & \\(70\\) & \\(70\\) & \\(64\\) & \\(44\\) & \\(90\\) & \\(48\\) \\\\ \\hline \\(63\\) & \\(79\\) & \\(51\\) & \\(51\\) & \\(81\\) & \\(81\\) & \\(80\\) & \\(41\\) & \\(89\\) \\\\ \\hline\\end{tabular}\n\n(a) Complete the following tables.\n\n\\begin{tabular}{|c|c|}\\hline Hourly wage (\\$) & Frequency \\\\ \\hline \\(41 - 50\\) &  \\\\ \\hline \\(51 - 60\\) &  \\\\ \\hline \\(61 - 70\\) &  \\\\ \\hline \\(71 - 80\\) &  \\\\ \\hline \\(81 - 90\\) &  \\\\ \\hline\\end{tabular}\n\n\\begin{tabular}{|c|c|}\\hline Hourly wage less than (\\$) & Cumulative frequency \\\\ \\hline \\(40.5\\) & \\(0\\) \\\\ \\hline \\(50.5\\) &  \\\\ \\hline \\(60.5\\) &  \\\\ \\hline \\(70.5\\) &  \\\\ \\hline \\(80.5\\) &  \\\\ \\hline \\(90.5\\) &  \\\\ \\hline\\end{tabular}\n\n(b) Draw a cumulative frequency polygon to present the data.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S2-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-bd26e1e82efa627805af131c.webp",
+   "question": "以下數據是 \\(20\\) 間餐廳的午市套餐的售價（以 \\$ 為單位）：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}\\hline \\(53\\) & \\(43\\) & \\(56\\) & \\(32\\) & \\(48\\) & \\(48\\) & \\(53\\) & \\(42\\) & \\(51\\) & \\(42\\) \\\\ \\hline \\(50\\) & \\(34\\) & \\(33\\) & \\(53\\) & \\(47\\) & \\(40\\) & \\(46\\) & \\(47\\) & \\(60\\) & \\(43\\) \\\\ \\hline\\end{tabular}\n\n(a) 完成以下累積頻數表。\n\n\\begin{tabular}{|c|c|}\\hline 售價 (\\$) & 頻數 \\\\ \\hline \\(31 - 35\\) &  \\\\ \\hline \\(36 - 40\\) &  \\\\ \\hline \\(41 - 45\\) &  \\\\ \\hline \\(46 - 50\\) &  \\\\ \\hline \\(51 - 55\\) &  \\\\ \\hline \\(56 - 60\\) &  \\\\ \\hline\\end{tabular}\n\n\\begin{tabular}{|c|c|}\\hline 售價少於 (\\$) & 累積頻數 \\\\ \\hline \\(30.5\\) & \\(0\\) \\\\ \\hline \\(35.5\\) &  \\\\ \\hline \\(40.5\\) &  \\\\ \\hline \\(45.5\\) &  \\\\ \\hline \\(50.5\\) &  \\\\ \\hline \\(55.5\\) &  \\\\ \\hline \\(60.5\\) &  \\\\ \\hline\\end{tabular}\n\n(b) 製作一個累積頻數多邊形來表達以上數據。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-4245011f4db5539e2ab028e3.webp",
+   "question": "The following data show the prices (in \\$) of a lunch set in \\(20\\) restaurants.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}\\hline \\(53\\) & \\(43\\) & \\(56\\) & \\(32\\) & \\(48\\) & \\(48\\) & \\(53\\) & \\(42\\) & \\(51\\) & \\(42\\) \\\\ \\hline \\(50\\) & \\(34\\) & \\(33\\) & \\(53\\) & \\(47\\) & \\(40\\) & \\(46\\) & \\(47\\) & \\(60\\) & \\(43\\) \\\\ \\hline\\end{tabular}\n\n(a) Complete the following tables.\n\n\\begin{tabular}{|c|c|}\\hline Price (\\$) & Frequency \\\\ \\hline \\(31 - 35\\) &  \\\\ \\hline \\(36 - 40\\) &  \\\\ \\hline \\(41 - 45\\) &  \\\\ \\hline \\(46 - 50\\) &  \\\\ \\hline \\(51 - 55\\) &  \\\\ \\hline \\(56 - 60\\) &  \\\\ \\hline\\end{tabular}\n\n\\begin{tabular}{|c|c|}\\hline Price less than (\\$) & Cumulative frequency \\\\ \\hline \\(30.5\\) & \\(0\\) \\\\ \\hline \\(35.5\\) &  \\\\ \\hline \\(40.5\\) &  \\\\ \\hline \\(45.5\\) &  \\\\ \\hline \\(50.5\\) &  \\\\ \\hline \\(55.5\\) &  \\\\ \\hline \\(60.5\\) &  \\\\ \\hline\\end{tabular}\n\n(b) Draw a cumulative frequency polygon to present the data.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S2-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-55d44cef67e1ed38de3a8abc.webp",
+   "question": "以下數據是 \\(18\\) 名學生解答某謎題所需的時間（準確至最接近的秒）：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|}\\hline \\(22\\) & \\(24\\) & \\(19\\) & \\(17\\) & \\(32\\) & \\(22\\) & \\(18\\) & \\(23\\) & \\(28\\) \\\\ \\hline \\(29\\) & \\(28\\) & \\(39\\) & \\(24\\) & \\(33\\) & \\(16\\) & \\(37\\) & \\(33\\) & \\(40\\) \\\\ \\hline\\end{tabular}\n\n(a) 完成以下累積頻數表。\n\n\\begin{tabular}{|c|c|}\\hline 時間少於 (秒) & 累積頻數 \\\\ \\hline \\(15.5\\) &  \\\\ \\hline \\(20.5\\) &  \\\\ \\hline \\(25.5\\) &  \\\\ \\hline \\(30.5\\) &  \\\\ \\hline \\(35.5\\) &  \\\\ \\hline \\(40.5\\) &  \\\\ \\hline\\end{tabular}\n\n(b) 製作一個累積頻數多邊形來表達以上數據。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-60cd25bc3bc67ec8cb93b5a9.webp",
+   "question": "The following data show the times (correct to the nearest s) taken by \\(18\\) students to solve a riddle.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|}\\hline \\(22\\) & \\(24\\) & \\(19\\) & \\(17\\) & \\(32\\) & \\(22\\) & \\(18\\) & \\(23\\) & \\(28\\) \\\\ \\hline \\(29\\) & \\(28\\) & \\(39\\) & \\(24\\) & \\(33\\) & \\(16\\) & \\(37\\) & \\(33\\) & \\(40\\) \\\\ \\hline\\end{tabular}\n\n(a) Complete the following cumulative frequency table.\n\n\\begin{tabular}{|c|c|}\\hline Time less than (s) & Cumulative frequency \\\\ \\hline \\(15.5\\) &  \\\\ \\hline \\(20.5\\) &  \\\\ \\hline \\(25.5\\) &  \\\\ \\hline \\(30.5\\) &  \\\\ \\hline \\(35.5\\) &  \\\\ \\hline \\(40.5\\) &  \\\\ \\hline\\end{tabular}\n\n(b) Draw a cumulative frequency polygon to present the data.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S2-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-0f9d4a3bc43c6c1c09f0e2ac.webp",
+   "question": "以下數據是 \\(24\\) 個富士蘋果的重量（準確至最接近的 g）：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline \\(275\\) & \\(220\\) & \\(237\\) & \\(206\\) & \\(269\\) & \\(238\\) & \\(242\\) & \\(201\\) \\\\ \\hline \\(216\\) & \\(233\\) & \\(241\\) & \\(245\\) & \\(241\\) & \\(201\\) & \\(246\\) & \\(265\\) \\\\ \\hline \\(215\\) & \\(222\\) & \\(273\\) & \\(271\\) & \\(280\\) & \\(245\\) & \\(256\\) & \\(228\\) \\\\ \\hline\\end{tabular}\n\n(a) 完成以下累積頻數表。\n\n\\begin{tabular}{|c|c|}\\hline 重量少於 (g) & 累積頻數 \\\\ \\hline \\(200.5\\) & \\(0\\) \\\\ \\hline \\(220.5\\) &  \\\\ \\hline \\(240.5\\) &  \\\\ \\hline \\(260.5\\) &  \\\\ \\hline \\(280.5\\) &  \\\\ \\hline\\end{tabular}\n\n(b) 製作一個累積頻數多邊形來表達以上數據。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-c288e116fa3bdcc5d1591d99.webp",
+   "question": "The following data show the weights (correct to the nearest g) of \\(24\\) Fuji apples.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline \\(275\\) & \\(220\\) & \\(237\\) & \\(206\\) & \\(269\\) & \\(238\\) & \\(242\\) & \\(201\\) \\\\ \\hline \\(216\\) & \\(233\\) & \\(241\\) & \\(245\\) & \\(241\\) & \\(201\\) & \\(246\\) & \\(265\\) \\\\ \\hline \\(215\\) & \\(222\\) & \\(273\\) & \\(271\\) & \\(280\\) & \\(245\\) & \\(256\\) & \\(228\\) \\\\ \\hline\\end{tabular}\n\n(a) Complete the following cumulative frequency table.\n\n\\begin{tabular}{|c|c|}\\hline Weight less than (g) & Cumulative frequency \\\\ \\hline \\(200.5\\) & \\(0\\) \\\\ \\hline \\(220.5\\) &  \\\\ \\hline \\(240.5\\) &  \\\\ \\hline \\(260.5\\) &  \\\\ \\hline \\(280.5\\) &  \\\\ \\hline\\end{tabular}\n\n(b) Draw a cumulative frequency polygon to present the data.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S2-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-0ee4144dbb50c10d90f8287f.webp",
+   "question": "以下數據是某花園中 \\(32\\) 棵植物的高度（準確至最接近的 cm）：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline \\(97\\) & \\(101\\) & \\(100\\) & \\(68\\) & \\(61\\) & \\(86\\) & \\(84\\) & \\(98\\) \\\\ \\hline \\(74\\) & \\(104\\) & \\(105\\) & \\(106\\) & \\(76\\) & \\(82\\) & \\(112\\) & \\(68\\) \\\\ \\hline \\(87\\) & \\(102\\) & \\(87\\) & \\(91\\) & \\(116\\) & \\(76\\) & \\(80\\) & \\(83\\) \\\\ \\hline \\(102\\) & \\(104\\) & \\(97\\) & \\(64\\) & \\(87\\) & \\(62\\) & \\(103\\) & \\(70\\) \\\\ \\hline\\end{tabular}\n\n製作一個合適的累積頻數多邊形來表達以上數據。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-b2ed30e07dbd259564901c36.webp",
+   "question": "The following data show the heights (correct to the nearest cm) of \\(32\\) plants in a garden.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline \\(97\\) & \\(101\\) & \\(100\\) & \\(68\\) & \\(61\\) & \\(86\\) & \\(84\\) & \\(98\\) \\\\ \\hline \\(74\\) & \\(104\\) & \\(105\\) & \\(106\\) & \\(76\\) & \\(82\\) & \\(112\\) & \\(68\\) \\\\ \\hline \\(87\\) & \\(102\\) & \\(87\\) & \\(91\\) & \\(116\\) & \\(76\\) & \\(80\\) & \\(83\\) \\\\ \\hline \\(102\\) & \\(104\\) & \\(97\\) & \\(64\\) & \\(87\\) & \\(62\\) & \\(103\\) & \\(70\\) \\\\ \\hline\\end{tabular}\n\nDraw a suitable cumulative frequency polygon to present the above data.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S3-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-7388aa2354da8c82ae32d60d.webp",
+   "question": "諾賢搜集了一些關於某巴士站的乘客數據。對於下列各項，建議一種合適的統計圖來表達他所搜集的數據，並解釋你的答案。\n\n(a) 顯示不同年齡組別的乘客比例\n\n(b) 顯示所有乘客在該巴士站的候車時間的分佈",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-a778bdccd49675212317c0bb.webp",
+   "question": "Angus collected some data about the passengers at a bus stop. In each of the following, suggest a suitable type of statistical chart that he should use in presenting the data and explain your answer.\n\n(a) To show the proportion of passengers in different age groups\n\n(b) To show the distribution of waiting times of all passengers at the bus stop",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S3-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-dffe9f2e7d17d488b28d2c25.webp",
+   "question": "以下折線圖顯示兩只股票 \\(A\\) 和 \\(B\\) 過去 \\(5\\) 日的收市價：\n\n\\includegraphics[width=276px]{consolidation-9dd4d17e9be7ee3825744e79.webp}\n\n\\includegraphics[width=275px]{consolidation-77c9624812154508a9a73494.webp}\n\n俊達宣稱兩只股票 \\(A\\) 和 \\(B\\) 過去 \\(5\\) 日收市價的整體百分變化相同。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-9dd4d17e9be7ee3825744e79.webp",
+    "consolidation-77c9624812154508a9a73494.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-342d6bfb4a53c808a40bda7a.webp",
+   "question": "The following broken line graphs show the closing prices of stocks \\(A\\) and \\(B\\) in the past \\(5\\) days.\n\n\\includegraphics[width=284px]{consolidation-dca74066ca7343b993fd2336.webp}\n\n\\includegraphics[width=298px]{consolidation-a6dd1ed2f280fc70c54aa495.webp}\n\nDennis claims that the overall percentage changes in the closing prices of stocks \\(A\\) and \\(B\\) in the past \\(5\\) days are the same. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-dca74066ca7343b993fd2336.webp",
+    "consolidation-a6dd1ed2f280fc70c54aa495.webp"
+   ]
+  }
+ }
+}

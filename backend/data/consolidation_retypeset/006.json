@@ -1,0 +1,244 @@
+{
+ "C1A-04-S3-Q45": {
+  "zh-HK": {
+   "replaces": "consolidation-9831884f994b673b4a8b6409.webp",
+   "question": "把一筆款項分給\\underline{佩詩}和\\underline{若霖}。若\\underline{佩詩}把 \\(\\$200\\) 給予\\underline{若霖}，她們的款項便會相等。若\\underline{若霖}把 \\(\\$200\\) 給予\\underline{佩詩}，\\underline{若霖}有的款項會是\\underline{佩詩}的 \\(\\dfrac{2}{3}\\)。起初該筆款項是多少？",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-d1c7c6159c97c558d4515cb5.webp",
+   "question": "Elsa and Kelly share an amount of money. If Elsa gives Kelly \\(\\$200\\), they will have the same amount of money. If Kelly gives Elsa \\(\\$200\\), Kelly's amount will become \\(\\dfrac{2}{3}\\) of Elsa's amount. Find the total amount of money that they share.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q46": {
+  "zh-HK": {
+   "replaces": "consolidation-b0b6d5703ab4ed24a215a850.webp",
+   "question": "汽車 \\(A\\) 和汽車 \\(B\\) 在一條直路上相隔一段距離。若兩輛汽車相向而行，它們會在 45 分鐘後相遇。已知汽車 \\(A\\) 的速率是 \\(55\\ \\mathrm{km/h}\\)。若兩輛汽車的速率同時減少 \\(10\\ \\mathrm{km/h}\\)，它們需要多 9 分鐘才會相遇。求兩輛汽車原來的距離。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-6ee77d402acce2b300a39799.webp",
+   "question": "Car \\(A\\) and car \\(B\\) are some distance apart on a straight road. They drive towards each other and will meet in 45 minutes. It is given that the speed of car \\(A\\) is \\(55\\ \\mathrm{km/h}\\). If the speeds of both cars are reduced by \\(10\\ \\mathrm{km/h}\\), it takes 9 more minutes for the cars to meet. Find the original distance between the two cars.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q47": {
+  "zh-HK": {
+   "replaces": "consolidation-48737ccde5689be33ba4d68e.webp",
+   "question": "汽車 \\(A\\) 和汽車 \\(B\\) 在同一條直路上行駛。若兩輛汽車相向而行，則它們會在 6 分鐘後相遇。若它們向同一個方向行駛，汽車 \\(A\\) 會在 \\(\\dfrac{1}{2}\\) 小時後趕上汽車 \\(B\\)。已知汽車 \\(A\\) 的速率比汽車 \\(B\\) 的快 \\(20\\ \\mathrm{km/h}\\)，而在整段行程中，兩輛汽車都以固定速率行駛。求兩輛汽車的速率。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-5e4bc3cec416ec750a3fa453.webp",
+   "question": "Car \\(A\\) and car \\(B\\) drive on the same straight road. If they drive towards each other, they will meet in 6 minutes. If they drive in the same direction, car \\(A\\) will catch up with car \\(B\\) in \\(\\dfrac{1}{2}\\) hours. It is given that the speed of car \\(A\\) is \\(20\\ \\mathrm{km/h}\\) faster than that of car \\(B\\) and the two cars drive at constant speed in the whole journey. Find the speeds of the two cars.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q48": {
+  "zh-HK": {
+   "replaces": "consolidation-2e30b81729fa3a6b6b106c00.webp",
+   "question": "以下圖案由箭咀組成，並依照一定規律排列。\n\n\\includegraphics[width=374px]{consolidation-3adb89101e3f22a1561e9ba7.webp}\n\n(a) 以 \\(n\\) 表示第 \\(n\\) 個圖案的箭咀數目。\n\n(b) 考慮第 \\(n\\) 個和第 \\((n+1)\\) 個圖案。已知 15 乘以它們其中一個圖案的箭咀數目比 12 乘以另一個圖案的箭咀數目多 165 個。求 \\(n\\) 的所有可取值。",
+   "options": null,
+   "figures": [
+    "consolidation-3adb89101e3f22a1561e9ba7.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a4d2ac765bccd641ed8724a4.webp",
+   "question": "The following figures are formed by arrows and they follow a certain pattern.\n\n\\includegraphics[width=374px]{consolidation-798bae3c07c90b7d9d817f28.webp}\n\n(a) Find the number of arrows in the \\(n\\)th figure in terms of \\(n\\).\n\n(b) Consider the \\(n\\)th and the \\((n+1)\\)th figures. It is given that 15 times the number of arrows in one of them is greater than 12 times the number of arrows in the other by 165. Find all the possible values of \\(n\\).",
+   "options": null,
+   "figures": [
+    "consolidation-798bae3c07c90b7d9d817f28.webp"
+   ]
+  }
+ },
+ "C1A-04-S3-Q49": {
+  "zh-HK": {
+   "replaces": "consolidation-9bddedb283ac6a2399cf12af.webp",
+   "question": "在一個幻方中，我們把整數 \\(1, 2, 3, \\ldots, 9\\) 填在方格內，使每列、每欄和每條對角線上的數字之和都相等。以下是一個幻方的例子。\n\n\\includegraphics[width=343px]{consolidation-ed40241ac4112c3f65b41dec.webp}\n\n(a) \\underline{俊軒}宣稱在任何一個幻方中，每列的數字之和都必定是 15。你是否同意？試解釋你的答案。\n\n(b) 數字 1、3、4、5 和 6 能否如下圖所示般排列並組成一個幻方？試解釋你的答案。\n\n\\includegraphics[width=100px]{consolidation-62b08daffdd33e679a2a6008.webp}\n\n(c) 有沒有一個 \\(m\\) 的值能使 \\(\\dfrac{m+1}{2}\\)、\\(\\dfrac{2m-1}{3}\\) 和 \\(\\dfrac{m-7}{6}\\) 是幻方其中一欄的整數？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-ed40241ac4112c3f65b41dec.webp",
+    "consolidation-62b08daffdd33e679a2a6008.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-02d4adc458c44b38c08c9a74.webp",
+   "question": "In a magic square, the integers \\(1, 2, 3, \\ldots, 9\\) are written in a square grid such that the sum of the numbers in each row, each column and each diagonal are the same. One possible magic square is shown below.\n\n\\includegraphics[width=343px]{consolidation-8293ab0648dd4c72e5e38aa0.webp}\n\n(a) Jason claims that the sum of the numbers in each row of any magic square must be 15. Do you agree? Explain your answer.\n\n(b) Is there a magic square with the given arrangement of 1, 3, 4, 5 and 6 as shown below? Explain your answer.\n\n\\includegraphics[width=100px]{consolidation-6d16c2010ae215b1d5643757.webp}\n\n(c) Is there a value of \\(m\\) such that \\(\\dfrac{m+1}{2}\\), \\(\\dfrac{2m-1}{3}\\) and \\(\\dfrac{m-7}{6}\\) are integers in one column of a magic square? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-8293ab0648dd4c72e5e38aa0.webp",
+    "consolidation-6d16c2010ae215b1d5643757.webp"
+   ]
+  }
+ },
+ "C1A-04-S3-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-ce72b259810b99698782c86f.webp",
+   "question": "某班有 40 個學生。若戴眼鏡的學生比不戴眼鏡的學生少 6 人，求不戴眼鏡學生的人數。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-a456af65965de06019c89398.webp",
+   "question": "There are 40 students in a class. If the number of students wearing glasses is 6 less than those not wearing glasses, find the number of students not wearing glasses.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q50": {
+  "zh-HK": {
+   "replaces": "consolidation-1a16e49b9cc9aeccd4d37a5e.webp",
+   "question": "盒子內有 36 個球，其中 \\(n\\) 個是紅色球。安淇再把 4 個紅色球放進盒子內，現時盒子內四分之一的球是紅色的。求現時盒子內紅色球的數目。",
+   "options": {
+    "A": "5 個",
+    "B": "6 個",
+    "C": "9 個",
+    "D": "10 個"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-23e55a2b6715af5e0652ea36.webp",
+   "question": "There are 36 balls in a box and \\(n\\) balls are red in colour. Agnes puts 4 more red balls in the box and now one-fourth of the balls in the box are red in colour. Find the number of red balls in the box now.",
+   "options": {
+    "A": "5",
+    "B": "6",
+    "C": "9",
+    "D": "10"
+   },
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q51": {
+  "zh-HK": {
+   "replaces": "consolidation-9512dae8c6553391e0aa9d83.webp",
+   "question": "某文具店中，一枝原子筆比一把間尺便宜 \\(\\$7\\)。若三枝原子筆和兩把間尺的總售價是 \\(\\$54\\)，求一枝原子筆和一把間尺的總售價。",
+   "options": {
+    "A": "\\(\\$8\\)",
+    "B": "\\(\\$14\\)",
+    "C": "\\(\\$15\\)",
+    "D": "\\(\\$23\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-e7694f7d9c5bd6ab3071c228.webp",
+   "question": "In a stationery shop, a pen is \\(\\$7\\) cheaper than a ruler. If the total price of 3 pens and 2 rulers is \\(\\$54\\), find the total price of 1 pen and 1 ruler.",
+   "options": {
+    "A": "\\(\\$8\\)",
+    "B": "\\(\\$14\\)",
+    "C": "\\(\\$15\\)",
+    "D": "\\(\\$23\\)"
+   },
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q52": {
+  "zh-HK": {
+   "replaces": "consolidation-58562b2b3536d56e179acfe0.webp",
+   "question": "某長方形的長比它的闊的四倍少 \\(5\\ \\mathrm{cm}\\)。若該長方形的周界是 \\(60\\ \\mathrm{cm}\\)，求該長方形的面積。",
+   "options": {
+    "A": "\\(7\\ \\mathrm{cm}^2\\)",
+    "B": "\\(49\\ \\mathrm{cm}^2\\)",
+    "C": "\\(161\\ \\mathrm{cm}^2\\)",
+    "D": "\\(529\\ \\mathrm{cm}^2\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-997a31fb94c135196d47da08.webp",
+   "question": "The length of a rectangle is \\(5\\ \\mathrm{cm}\\) less than 4 times its breadth. If the perimeter of the rectangle is \\(60\\ \\mathrm{cm}\\), find the area of the rectangle.",
+   "options": {
+    "A": "\\(7\\ \\mathrm{cm}^2\\)",
+    "B": "\\(49\\ \\mathrm{cm}^2\\)",
+    "C": "\\(161\\ \\mathrm{cm}^2\\)",
+    "D": "\\(529\\ \\mathrm{cm}^2\\)"
+   },
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q53": {
+  "zh-HK": {
+   "replaces": "consolidation-f10e117f8473f466d89710af.webp",
+   "question": "\\underline{柏言}有一條鐵線。他把鐵線屈曲成一個等邊三角形，然後把該鐵線再屈曲成一個正方形。他發現三角形的邊長比正方形的長 \\(5\\ \\mathrm{cm}\\)。求該正方形的面積。",
+   "options": {
+    "A": "\\(15\\ \\mathrm{cm}^2\\)",
+    "B": "\\(20\\ \\mathrm{cm}^2\\)",
+    "C": "\\(60\\ \\mathrm{cm}^2\\)",
+    "D": "\\(225\\ \\mathrm{cm}^2\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-8defcc159af1c0bd83d0b559.webp",
+   "question": "Ivan has a piece of wire. He bends the wire into an equilateral triangle and then bent the same piece of wire into a square. He found out that the length of a side of the triangle is \\(5\\ \\mathrm{cm}\\) longer than that of the square. Find the area of the square.",
+   "options": {
+    "A": "\\(15\\ \\mathrm{cm}^2\\)",
+    "B": "\\(20\\ \\mathrm{cm}^2\\)",
+    "C": "\\(60\\ \\mathrm{cm}^2\\)",
+    "D": "\\(225\\ \\mathrm{cm}^2\\)"
+   },
+   "figures": []
+  }
+ },
+ "C1A-04-S3-Q54": {
+  "zh-HK": {
+   "replaces": "consolidation-33dbc4582139936af5838e94.webp",
+   "question": "圖中所示為一個梯形。已知它的高是 \\(12\\ \\mathrm{cm}\\)，而面積是 \\(156\\ \\mathrm{cm}^2\\)。求該梯形的周界。\n\n\\includegraphics[width=225px]{consolidation-06fa1f2a5990df90ad94bdff.webp}",
+   "options": {
+    "A": "\\(5\\ \\mathrm{cm}\\)",
+    "B": "\\(18\\ \\mathrm{cm}\\)",
+    "C": "\\(52\\ \\mathrm{cm}\\)",
+    "D": "\\(60\\ \\mathrm{cm}\\)"
+   },
+   "figures": [
+    "consolidation-06fa1f2a5990df90ad94bdff.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-15808fb0b26c8b9d466faeb4.webp",
+   "question": "The figure shows a trapezium. It is given that its height is \\(12\\ \\mathrm{cm}\\) and its area is \\(156\\ \\mathrm{cm}^2\\). Find the perimeter of the trapezium.\n\n\\includegraphics[width=225px]{consolidation-8c782a3e08b5bc346424dff2.webp}",
+   "options": {
+    "A": "\\(5\\ \\mathrm{cm}\\)",
+    "B": "\\(18\\ \\mathrm{cm}\\)",
+    "C": "\\(52\\ \\mathrm{cm}\\)",
+    "D": "\\(60\\ \\mathrm{cm}\\)"
+   },
+   "figures": [
+    "consolidation-8c782a3e08b5bc346424dff2.webp"
+   ]
+  }
+ },
+ "C1A-04-S3-Q55": {
+  "zh-HK": {
+   "replaces": "consolidation-01044ae17d45cd46bfecdf57.webp",
+   "question": "兩個數之和是 134，差是 22。求較大的數。",
+   "options": {
+    "A": "56",
+    "B": "78",
+    "C": "88",
+    "D": "112"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-c1ddc626ff6bf4fa9093bbe0.webp",
+   "question": "The sum of two numbers is 134 and the difference of the two numbers is 22. Find the larger number.",
+   "options": {
+    "A": "56",
+    "B": "78",
+    "C": "88",
+    "D": "112"
+   },
+   "figures": []
+  }
+ }
+}

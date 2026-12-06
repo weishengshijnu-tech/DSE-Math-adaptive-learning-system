@@ -1,0 +1,194 @@
+{
+ "C1B-11-S1-Q13": {
+  "en": {
+   "replaces": "consolidation-1d8f2ffd8e62434b9633d590.webp",
+   "question": "In the figure, \\(\\triangle ABD \\cong \\triangle CDB\\). Find \\(a\\) and \\(b\\).\n\n\\includegraphics[width=178px]{consolidation-2155a31c97c202544d1688b0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2155a31c97c202544d1688b0.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-3c03db4ad1beb3b354aa8dcc.webp",
+   "question": "圖中，\\(\\triangle ABC \\cong \\triangle ADC\\)。求 \\(a\\) 和 \\(b\\)。\n\n\\includegraphics[width=128px]{consolidation-146ec9d77ec39684e95497e0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-146ec9d77ec39684e95497e0.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-cf33bcfbb36c0015169f9ada.webp",
+   "question": "In the figure, \\(\\triangle ABC \\cong \\triangle ADC\\). Find \\(a\\) and \\(b\\).\n\n\\includegraphics[width=128px]{consolidation-3a466323f91a7a74aa7cb54c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3a466323f91a7a74aa7cb54c.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-18916d7de7fbd41d06bb00ea.webp",
+   "question": "圖中，\\(\\triangle ABC \\cong \\triangle DCB\\)。求 \\(x\\) 和 \\(y\\)。\n\n\\includegraphics[width=137px]{consolidation-6b210f6dc0b7c633c9e81b45.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6b210f6dc0b7c633c9e81b45.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e9fab9d6327fcb4f863e1e7d.webp",
+   "question": "In the figure, \\(\\triangle ABC \\cong \\triangle DCB\\). Find \\(x\\) and \\(y\\).\n\n\\includegraphics[width=148px]{consolidation-ccbcf7bc026efd3208876da1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ccbcf7bc026efd3208876da1.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-818086f3361b70adcad45e73.webp",
+   "question": "圖中，\\(\\triangle ABD \\cong \\triangle CBD\\)。求四邊形 \\(ABCD\\) 的周界。\n\n\\includegraphics[width=152px]{consolidation-afedec12e5e78a84510d9dd8.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-afedec12e5e78a84510d9dd8.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-00792969f887d41f499c6719.webp",
+   "question": "In the figure, \\(\\triangle ABD \\cong \\triangle CBD\\). Find the perimeter of quadrilateral \\(ABCD\\).\n\n\\includegraphics[width=152px]{consolidation-e7a4d91956f0e4a62c851ccd.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e7a4d91956f0e4a62c851ccd.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-895ca74bb4bec148d05f5b5f.webp",
+   "question": "圖中，\\(ABCD\\) 是一個長方形。\\(E\\) 是 \\(AD\\) 的中點，使 \\(\\triangle ABE \\cong \\triangle DCE\\)。求長方形 \\(ABCD\\) 的面積。\n\n\\includegraphics[width=213px]{consolidation-845ae9d5319d3771595787a0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-845ae9d5319d3771595787a0.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1ac2fce8583aca89b58b47b4.webp",
+   "question": "In the figure, \\(ABCD\\) is a rectangle. \\(E\\) is the mid-point of \\(AD\\) such that \\(\\triangle ABE \\cong \\triangle DCE\\). Find the area of rectangle \\(ABCD\\).\n\n\\includegraphics[width=213px]{consolidation-522b48c3cb5266563b21c7cf.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-522b48c3cb5266563b21c7cf.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-251727d5ab6b289561ddc738.webp",
+   "question": "已知 \\(\\triangle ABC \\cong \\triangle PQR\\)。若 \\(\\angle BAC = 48^\\circ\\) 和 \\(\\angle PRQ = 77^\\circ\\)，求 \\(\\angle ACB\\) 和 \\(\\angle PQR\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-2d5aa06468fa5a6c7d7be304.webp",
+   "question": "It is given that \\(\\triangle ABC \\cong \\triangle PQR\\). If \\(\\angle BAC = 48^\\circ\\) and \\(\\angle PRQ = 77^\\circ\\), find \\(\\angle ACB\\) and \\(\\angle PQR\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-11-S1-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-af979988a3a714ab87056326.webp",
+   "question": "已知 \\(\\triangle LMN \\cong \\triangle RST\\)。若 \\(LN = RS = 7\\ \\mathrm{cm}\\) 和 \\(MN = 6\\ \\mathrm{cm}\\)，求 \\(RT\\) 和 \\(ST\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-00e284d58888847a738df0ab.webp",
+   "question": "It is given that \\(\\triangle LMN \\cong \\triangle RST\\). If \\(LN = RS = 7\\ \\mathrm{cm}\\) and \\(MN = 6\\ \\mathrm{cm}\\), find \\(RT\\) and \\(ST\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-11-S1-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-5806dddee5ec8a7a48a3e45a.webp",
+   "question": "\\(\\triangle ABC \\cong \\triangle DEF\\)。求 \\(x\\)、\\(y\\) 和 \\(z\\)。\n\n\\includegraphics[width=203px]{consolidation-0076d7487563615fa12075dd.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0076d7487563615fa12075dd.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8eaa2f832f4c3338abbe135a.webp",
+   "question": "\\(\\triangle ABC \\cong \\triangle DEF\\). Find \\(x\\), \\(y\\) and \\(z\\).\n\n\\includegraphics[width=203px]{consolidation-79c031a23d37d5acd1a459aa.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-79c031a23d37d5acd1a459aa.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q20": {
+  "en": {
+   "replaces": "consolidation-77eaac1cc4c5b47f544eab4e.webp",
+   "question": "In the figure, \\(E\\) is a point lying on \\(BC\\) such that \\(\\triangle ABE \\cong \\triangle BCD\\). If \\(AB = 12\\ \\mathrm{cm}\\) and \\(DC = 5\\ \\mathrm{cm}\\), find \\(EC\\).\n\n\\includegraphics[width=140px]{consolidation-8a916fc022c4d6987782ac4f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8a916fc022c4d6987782ac4f.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-3ebd0476678571ee74bcd1fd.webp",
+   "question": "圖中，\\(C\\) 和 \\(E\\) 是 \\(BF\\) 上的點，使 \\(\\triangle ABC \\cong \\triangle DEF\\)。\\(AC\\) 和 \\(DE\\) 相交於 \\(G\\) 點。若 \\(\\angle GDF = 48^\\circ\\) 和 \\(\\angle GCE = 42^\\circ\\)，求\n\n\\includegraphics[width=148px]{consolidation-c18d534b9f07239ccba9b58d.webp}\n\n(a) \\(\\angle ABE\\)；\n\n(b) \\(\\angle DGC\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-c18d534b9f07239ccba9b58d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-fec8210282891f7ccd13a4be.webp",
+   "question": "In the figure, \\(C\\) and \\(E\\) are points lying on \\(BF\\) such that \\(\\triangle ABC \\cong \\triangle DEF\\). \\(AC\\) and \\(DE\\) intersect at point \\(G\\). If \\(\\angle GDF = 48^\\circ\\) and \\(\\angle GCE = 42^\\circ\\), find\n\n\\includegraphics[width=148px]{consolidation-431744d635ca30f82f3a3113.webp}\n\n(a) \\(\\angle ABE\\),\n\n(b) \\(\\angle DGC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-431744d635ca30f82f3a3113.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-407082a6646fa3a749d4552a.webp",
+   "question": "圖中，\\(AC\\) 和 \\(BD\\) 相交於 \\(E\\) 點，使 \\(\\triangle ABC \\cong \\triangle BDA\\)。已知 \\(AB = 6\\) 和 \\(\\angle ABC = \\angle ACB = 72^\\circ\\)。求\n\n\\includegraphics[width=135px]{consolidation-b846a8580ac55927a059f294.webp}\n\n(a) \\(AC\\)；\n\n(b) \\(\\angle AED\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-b846a8580ac55927a059f294.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e1829eaadd258352fb09adcc.webp",
+   "question": "In the figure, \\(AC\\) and \\(BD\\) intersect at point \\(E\\) such that \\(\\triangle ABC \\cong \\triangle BDA\\). It is given that \\(AB = 6\\) and \\(\\angle ABC = \\angle ACB = 72^\\circ\\). Find\n\n\\includegraphics[width=135px]{consolidation-9640226ed85a8b22c153964c.webp}\n\n(a) \\(AC\\),\n\n(b) \\(\\angle AED\\).",
+   "options": null,
+   "figures": [
+    "consolidation-9640226ed85a8b22c153964c.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-1c2eb63019daee0c344e80d3.webp",
+   "question": "圖中，\\(BC\\) 分別與 \\(AD\\) 和 \\(AE\\) 相交於 \\(F\\) 點和 \\(G\\) 點，使 \\(\\triangle ABF \\cong \\triangle ACG\\)。\\(AF\\) 和 \\(AG\\) 把 \\(\\angle BAC\\) 分成三等份。已知 \\(BC \\parallel DE\\)。若 \\(\\angle ABF = 33^\\circ\\)，求 \\(\\angle FDE\\)。\n\n\\includegraphics[width=150px]{consolidation-3a80bd13d76f93b221e427b0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3a80bd13d76f93b221e427b0.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-cd79da0204eb6292d27a6dc9.webp",
+   "question": "In the figure, \\(BC\\) cuts \\(AD\\) and \\(AE\\) at points \\(F\\) and \\(G\\) respectively such that \\(\\triangle ABF \\cong \\triangle ACG\\). \\(AF\\) and \\(AG\\) divide \\(\\angle BAC\\) into three equal parts. It is given that \\(BC \\parallel DE\\). If \\(\\angle ABF = 33^\\circ\\), find \\(\\angle FDE\\).\n\n\\includegraphics[width=150px]{consolidation-ae246658a3191daf6dbd3f5a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ae246658a3191daf6dbd3f5a.webp"
+   ]
+  }
+ }
+}

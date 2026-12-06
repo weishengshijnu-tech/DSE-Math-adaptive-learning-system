@@ -1,0 +1,252 @@
+{
+ "C1B-11-S3-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-d6600c7d1f6ab2c77df73c46.webp",
+   "question": "已知 \\(\\triangle ABC\\) 是一個等腰三角形，其中 \\(AB = BC\\)。\\(D\\) 和 \\(E\\) 是 \\(AC\\) 上的點，使 \\(\\triangle ABE \\cong \\triangle CBD\\)。若 \\(AD > AE\\)，證明 \\(\\triangle ABD \\cong \\triangle CBE\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-8aa4ff31071240e214d4c956.webp",
+   "question": "It is given that \\(\\triangle ABC\\) is an isosceles triangle with \\(AB = BC\\). \\(D\\) and \\(E\\) are points lying on \\(AC\\) such that \\(\\triangle ABE \\cong \\triangle CBD\\). If \\(AD > AE\\), prove that \\(\\triangle ABD \\cong \\triangle CBE\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-11-S3-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-67c5bc5242e27c16fdfaf73c.webp",
+   "question": "已知 \\(\\triangle ABC\\) 是一個直角三角形，其中 \\(\\angle ABC = 90^\\circ\\)。把 \\(CB\\) 延長至 \\(D\\) 點。\\(E\\) 是 \\(AC\\) 上的一點，使 \\(DE \\perp AC\\)。\\(AB\\) 與 \\(DE\\) 相交於 \\(F\\) 點。若 \\(\\triangle AEF \\cong \\triangle DBF\\)，證明\n\n(a) \\(\\triangle ADE \\cong \\triangle DAB\\)；\n\n(b) \\(\\triangle ABC \\cong \\triangle DEC\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-867def029ea35e21fe501e9e.webp",
+   "question": "It is given that \\(\\triangle ABC\\) is a right-angled triangle with \\(\\angle ABC = 90^\\circ\\). \\(CB\\) is produced to point \\(D\\). \\(E\\) is a point lying on \\(AC\\) such that \\(DE \\perp AC\\). \\(AB\\) and \\(DE\\) intersect at point \\(F\\). If \\(\\triangle AEF \\cong \\triangle DBF\\), prove that\n\n(a) \\(\\triangle ADE \\cong \\triangle DAB\\),\n\n(b) \\(\\triangle ABC \\cong \\triangle DEC\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-11-S3-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-4ee7c0731da40ca07ea8674f.webp",
+   "question": "兩輛汽車 \\(P\\) 和 \\(Q\\) 在一條直路上，同一時間從 \\(A\\) 點向相反方向行駛。一段時間後，兩輛汽車向右轉 \\(90^\\circ\\)，再沿直線行駛。已知整段行程中，兩輛汽車的平均速率相等。文欣宣稱在任何時間，\\(A\\) 點與汽車 \\(P\\) 之間的距離相等於 \\(A\\) 點與汽車 \\(Q\\) 之間的距離。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-de5e191e08f0df353d72fe7a.webp",
+   "question": "Two cars \\(P\\) and \\(Q\\) travel in opposite directions on a straight road from point \\(A\\) at the same time. After certain time, both cars turn right by \\(90^\\circ\\) and keep travelling in straight. It is given that the average speeds of two cars are the same for the whole journey. Elaine claims that the distance between point \\(A\\) and car \\(P\\) equals the distance between point \\(A\\) and car \\(Q\\) at any time. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-11-S3-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-7e8e648459980a6fc7ea898b.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形和 \\(\\triangle ABE \\cong \\triangle BCF \\cong \\triangle CDG \\cong \\triangle DAH\\)。\n\n\\includegraphics[width=133px]{consolidation-28132bacac4046bb6be94032.webp}\n\n(a) 泳芯宣稱 \\(EFGH\\) 是一個正方形。你是否同意？試解釋你的答案。\n\n(b) 設 \\(AE = a\\)、\\(BE = b\\) 和 \\(AB = c\\)。考慮右圖的面積，證明 \\(a^2 + b^2 = c^2\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-28132bacac4046bb6be94032.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ea4ec31523de55beaba7c76c.webp",
+   "question": "In the figure, \\(ABCD\\) is a square and \\(\\triangle ABE \\cong \\triangle BCF \\cong \\triangle CDG \\cong \\triangle DAH\\).\n\n\\includegraphics[width=136px]{consolidation-9c888a46e7eb19a16a53df45.webp}\n\n(a) Karen claims that \\(EFGH\\) is a square. Do you agree? Explain your answer.\n\n(b) Let \\(AE = a\\), \\(BE = b\\) and \\(AB = c\\). By considering the area of the figure, prove that \\(a^2 + b^2 = c^2\\).",
+   "options": null,
+   "figures": [
+    "consolidation-9c888a46e7eb19a16a53df45.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-f4225356372ed006c43bbca8.webp",
+   "question": "圖中，\\(AC\\) 和 \\(BD\\) 相交於 \\(E\\) 點。已知 \\(AD \\parallel BC\\) 和 \\(AB \\parallel DC\\)。\n\n\\includegraphics[width=163px]{consolidation-427dc987a9672b2a2b4c4744.webp}\n\n(a) 證明 \\(\\triangle ABC \\cong \\triangle CDA\\)。\n\n(b) 由此，證明 \\(\\triangle AED \\cong \\triangle CEB\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-427dc987a9672b2a2b4c4744.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9e4f13e3556c9cf9ae0ea47f.webp",
+   "question": "In the figure, \\(AC\\) and \\(BD\\) intersect at point \\(E\\). It is given that \\(AD \\parallel BC\\) and \\(AB \\parallel DC\\).\n\n\\includegraphics[width=164px]{consolidation-09becbdc655ebb8cd09f7a1e.webp}\n\n(a) Prove that \\(\\triangle ABC \\cong \\triangle CDA\\).\n\n(b) Hence, prove that \\(\\triangle AED \\cong \\triangle CEB\\).",
+   "options": null,
+   "figures": [
+    "consolidation-09becbdc655ebb8cd09f7a1e.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-a346c09235ebe9d3462540b9.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形。\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點，使 \\(AC \\perp BD\\)。\\(F\\) 是 \\(BD\\) 上的一點。\\(G\\) 是 \\(CF\\) 上的一點，使 \\(BG \\perp CF\\)。\\(BG\\) 和 \\(AC\\) 相交於 \\(H\\) 點。\n\n\\includegraphics[width=124px]{consolidation-e7bbf5f0b85e031ccd971007.webp}\n\n(a) 證明 \\(\\triangle BCE \\cong \\triangle DCE\\)。\n\n(b) 由此，求 \\(\\angle CDF\\)。\n\n(c) 證明 \\(\\triangle BCH \\cong \\triangle CDF\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-e7bbf5f0b85e031ccd971007.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-408b3b90837d9971e032bdea.webp",
+   "question": "In the figure, \\(ABCD\\) is a square. \\(AC\\) and \\(BD\\) intersect at point \\(E\\) such that \\(AC \\perp BD\\). \\(F\\) is a point lying on \\(BD\\). \\(G\\) is a point lying on \\(CF\\) such that \\(BG \\perp CF\\). \\(BG\\) and \\(AC\\) intersect at point \\(H\\).\n\n\\includegraphics[width=130px]{consolidation-28834ece83fc4f2ea64e0856.webp}\n\n(a) Prove that \\(\\triangle BCE \\cong \\triangle DCE\\).\n\n(b) Hence, find \\(\\angle CDF\\).\n\n(c) Prove that \\(\\triangle BCH \\cong \\triangle CDF\\).",
+   "options": null,
+   "figures": [
+    "consolidation-28834ece83fc4f2ea64e0856.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-63adad5f33f1172bfc97670f.webp",
+   "question": "在直角坐標平面上，\\(O\\) 是原點。\\(A\\) 點和 \\(B\\) 點的坐標分別是 \\((2, 5)\\) 和 \\((12, 5)\\)。把 \\(A\\) 和 \\(B\\) 分別沿 \\(x\\) 軸反射至 \\(C\\) 點和 \\(D\\) 點。\n\n(a) 證明 \\(\\triangle OAB \\cong \\triangle OCD\\)。\n\n(b) 連接 \\(AD\\) 和 \\(BC\\)。子豪宣稱 \\(\\triangle OAD \\cong \\triangle OCB\\)。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-953c7bb2ae61399d98a38506.webp",
+   "question": "In a rectangular coordinate plane, \\(O\\) is the origin. The coordinates of points \\(A\\) and \\(B\\) are \\((2, 5)\\) and \\((12, 5)\\) respectively. \\(A\\) and \\(B\\) are reflected with respect to the \\(x\\)-axis to points \\(C\\) and \\(D\\) respectively.\n\n(a) Prove that \\(\\triangle OAB \\cong \\triangle OCD\\).\n\n(b) Join \\(AD\\) and \\(BC\\). Oscar claims that \\(\\triangle OAD \\cong \\triangle OCB\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-11-S3-Q32": {
+  "zh-HK": {
+   "replaces": "consolidation-0c9ce80a106cdb5fd1907263.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 和 \\(F\\) 分別是 \\(BC\\) 和 \\(CD\\) 上的點，使 \\(\\triangle ABE \\cong \\triangle ADF\\)。若 \\(\\angle EAF = 28^\\circ\\) 和 \\(\\angle AEB = 76^\\circ\\)，則 \\(\\angle ECF =\\)\n\n\\includegraphics[width=177px]{consolidation-4aadb2e43f3e097c79e90844.webp}",
+   "options": {
+    "A": "\\(104^\\circ\\)",
+    "B": "\\(124^\\circ\\)",
+    "C": "\\(132^\\circ\\)",
+    "D": "\\(152^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-4aadb2e43f3e097c79e90844.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9f2e3947aed652cd4c5a76e5.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(E\\) and \\(F\\) are points lying on \\(BC\\) and \\(CD\\) respectively such that \\(\\triangle ABE \\cong \\triangle ADF\\). If \\(\\angle EAF = 28^\\circ\\) and \\(\\angle AEB = 76^\\circ\\), then \\(\\angle ECF =\\)\n\n\\includegraphics[width=181px]{consolidation-4a1590d416caddc27a566794.webp}",
+   "options": {
+    "A": "\\(104^\\circ\\)",
+    "B": "\\(124^\\circ\\)",
+    "C": "\\(132^\\circ\\)",
+    "D": "\\(152^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-4a1590d416caddc27a566794.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-f76cf6daed1d56b014064767.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形。\\(E\\) 和 \\(F\\) 分別是 \\(BC\\) 和 \\(CD\\) 上的點，使 \\(\\triangle ABE \\cong \\triangle BCF\\)。\\(AE\\) 和 \\(BF\\) 相交於 \\(G\\) 點。若 \\(\\angle AFD = 72^\\circ\\) 和 \\(\\angle FAG = 38^\\circ\\)，則 \\(\\angle CFG =\\)\n\n\\includegraphics[width=131px]{consolidation-64a21995551155b5515aedea.webp}",
+   "options": {
+    "A": "\\(52^\\circ\\)",
+    "B": "\\(56^\\circ\\)",
+    "C": "\\(70^\\circ\\)",
+    "D": "\\(76^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-64a21995551155b5515aedea.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d32db144b6322862fbecb3e9.webp",
+   "question": "In the figure, \\(ABCD\\) is a square. \\(E\\) and \\(F\\) are points lying on \\(BC\\) and \\(CD\\) respectively such that \\(\\triangle ABE \\cong \\triangle BCF\\). \\(AE\\) and \\(BF\\) intersect at point \\(G\\). If \\(\\angle AFD = 72^\\circ\\) and \\(\\angle FAG = 38^\\circ\\), then \\(\\angle CFG =\\)\n\n\\includegraphics[width=130px]{consolidation-0dddf542de77558848bd9e33.webp}",
+   "options": {
+    "A": "\\(52^\\circ\\)",
+    "B": "\\(56^\\circ\\)",
+    "C": "\\(70^\\circ\\)",
+    "D": "\\(76^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-0dddf542de77558848bd9e33.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q34": {
+  "zh-HK": {
+   "replaces": "consolidation-28d74403724d2e90ed3edd4b.webp",
+   "question": "圖中，\\(D\\)、\\(E\\) 和 \\(F\\) 分別是 \\(AB\\)、\\(BC\\) 和 \\(AC\\) 上的點。\\(AE\\)、\\(BF\\) 和 \\(CD\\) 相交於 \\(G\\) 點。已知 \\(AB = BC\\)、\\(AB \\perp BC\\) 和 \\(BF \\perp AC\\)。圖中有多少對全等三角形？\n\n\\includegraphics[width=147px]{consolidation-0d40a1ef558881d52372ba60.webp}",
+   "options": {
+    "A": "\\(4\\) 對",
+    "B": "\\(5\\) 對",
+    "C": "\\(6\\) 對",
+    "D": "\\(7\\) 對"
+   },
+   "figures": [
+    "consolidation-0d40a1ef558881d52372ba60.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-768d6ab579f1c65b349ab0fb.webp",
+   "question": "In the figure, \\(D\\), \\(E\\) and \\(F\\) are points lying on \\(AB\\), \\(BC\\) and \\(AC\\) respectively. \\(AE\\), \\(BF\\) and \\(CD\\) intersect at point \\(G\\). It is given that \\(AB = BC\\), \\(AB \\perp BC\\) and \\(BF \\perp AC\\). How many pairs of congruent triangles are in the figure?\n\n\\includegraphics[width=144px]{consolidation-0a5af0dd45b64c02ec0f9fea.webp}",
+   "options": {
+    "A": "\\(4\\)",
+    "B": "\\(5\\)",
+    "C": "\\(6\\)",
+    "D": "\\(7\\)"
+   },
+   "figures": [
+    "consolidation-0a5af0dd45b64c02ec0f9fea.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q35": {
+  "zh-HK": {
+   "replaces": "consolidation-8e1c73f82988d5729066f8a0.webp",
+   "question": "圖中，\\(ABCD\\) 是一個長方形。\\(E\\) 和 \\(F\\) 分別是 \\(AD\\) 和 \\(BC\\) 上的點，使 \\(\\angle BAF = \\angle DCE\\)。圖中有多少對全等三角形？\n\n\\includegraphics[width=147px]{consolidation-539f4ad9acf0bfcc77bd0d04.webp}",
+   "options": {
+    "A": "\\(4\\) 對",
+    "B": "\\(5\\) 對",
+    "C": "\\(6\\) 對",
+    "D": "\\(7\\) 對"
+   },
+   "figures": [
+    "consolidation-539f4ad9acf0bfcc77bd0d04.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a1ce101d4bdafff18f87b714.webp",
+   "question": "In the figure, \\(ABCD\\) is a rectangle. \\(E\\) and \\(F\\) are points lying on \\(AD\\) and \\(BC\\) respectively such that \\(\\angle BAF = \\angle DCE\\). How many pairs of congruent triangles are in the figure?\n\n\\includegraphics[width=150px]{consolidation-d52569bffae16bc875904708.webp}",
+   "options": {
+    "A": "\\(4\\)",
+    "B": "\\(5\\)",
+    "C": "\\(6\\)",
+    "D": "\\(7\\)"
+   },
+   "figures": [
+    "consolidation-d52569bffae16bc875904708.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q36": {
+  "zh-HK": {
+   "replaces": "consolidation-b016506d438a0cf8f6ebd894.webp",
+   "question": "圖中，\\(E\\) 和 \\(F\\) 分別是 \\(AB\\) 和 \\(CD\\) 上的點。\\(AF\\) 與 \\(DE\\) 相交於 \\(G\\) 點。若 \\(\\triangle ABG \\cong \\triangle DCG\\)，下列何者必為正確？\n\n\\includegraphics[width=168px]{consolidation-4d4573c7b20e93e0a170af7b.webp}\n\nI. \\(\\triangle AEG \\cong \\triangle DFG\\)\n\nII. \\(\\triangle BEG \\cong \\triangle CFG\\)\n\nIII. \\(\\triangle ADE \\cong \\triangle DAF\\)",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "figures": [
+    "consolidation-4d4573c7b20e93e0a170af7b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-353086a383f2ab894db6868d.webp",
+   "question": "In the figure, \\(E\\) and \\(F\\) are points lying on \\(AB\\) and \\(CD\\) respectively. \\(AF\\) and \\(DE\\) intersect at point \\(G\\). If \\(\\triangle ABG \\cong \\triangle DCG\\), which of the following must be true?\n\n\\includegraphics[width=158px]{consolidation-b33f0d823af699dacbb9bd7a.webp}\n\nI. \\(\\triangle AEG \\cong \\triangle DFG\\)\n\nII. \\(\\triangle BEG \\cong \\triangle CFG\\)\n\nIII. \\(\\triangle ADE \\cong \\triangle DAF\\)",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": [
+    "consolidation-b33f0d823af699dacbb9bd7a.webp"
+   ]
+  }
+ }
+}

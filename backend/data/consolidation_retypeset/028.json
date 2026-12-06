@@ -1,0 +1,226 @@
+{
+ "C1B-11-S3-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-c4d2f166b05ce084ec300bad.webp",
+   "question": "圖中，\\(F\\) 和 \\(G\\) 分別是 \\(AB\\) 和 \\(AC\\) 上的點。把 \\(CF\\) 和 \\(BG\\) 分別延長至 \\(D\\) 點和 \\(E\\) 點。\\(BE\\) 與 \\(CD\\) 相交於 \\(H\\) 點。若 \\(\\triangle ABG \\cong \\triangle ACF\\)，下列何者必為正確？\n\n\\includegraphics[width=182px]{consolidation-dc071a421e8bb164fba9b07c.webp}\n\nI. \\(\\triangle BFH \\cong \\triangle CGH\\)\n\nII. \\(\\triangle BCG \\cong \\triangle CBF\\)\n\nIII. \\(\\triangle DBC \\cong \\triangle ECB\\)",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "figures": [
+    "consolidation-dc071a421e8bb164fba9b07c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-20583689f084ae1eee843b22.webp",
+   "question": "In the figure, \\(F\\) and \\(G\\) are points lying on \\(AB\\) and \\(AC\\) respectively. \\(CF\\) and \\(BG\\) are produced to points \\(D\\) and \\(E\\) respectively. \\(BE\\) and \\(CD\\) intersect at point \\(H\\). If \\(\\triangle ABG \\cong \\triangle ACF\\), which of the following must be true?\n\n\\includegraphics[width=186px]{consolidation-5662d77cf05e33c586a73da0.webp}\n\nI. \\(\\triangle BFH \\cong \\triangle CGH\\)\n\nII. \\(\\triangle BCG \\cong \\triangle CBF\\)\n\nIII. \\(\\triangle DBC \\cong \\triangle ECB\\)",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": [
+    "consolidation-5662d77cf05e33c586a73da0.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-2a658eb49181284c710ae156.webp",
+   "question": "圖中，\\(D\\) 是 \\(AC\\) 的中點，且 \\(BD \\perp AC\\)。\n\n\\includegraphics[width=112px]{consolidation-b0a61cefb5ebd03625d419e4.webp}\n\n(a) 證明 \\(\\triangle ABD \\cong \\triangle CBD\\)。\n\n(b) 證明 \\(\\triangle ABC\\) 是一個等腰三角形。",
+   "options": null,
+   "figures": [
+    "consolidation-b0a61cefb5ebd03625d419e4.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9023c472cdf041aaea89095b.webp",
+   "question": "In the figure, \\(D\\) is the mid-point of \\(AC\\) and \\(BD \\perp AC\\).\n\n\\includegraphics[width=115px]{consolidation-ea93b66bd4f19d10e9a9b62c.webp}\n\n(a) Prove that \\(\\triangle ABD \\cong \\triangle CBD\\).\n\n(b) Prove that \\(\\triangle ABC\\) is an isosceles triangle.",
+   "options": null,
+   "figures": [
+    "consolidation-ea93b66bd4f19d10e9a9b62c.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-7ad7437a02ffd6bf5eb62887.webp",
+   "question": "圖中，\\(E\\) 是 \\(BC\\) 上的一點。已知 \\(\\triangle ABE \\cong \\triangle DCE\\)、\\(AB \\parallel DE\\) 和 \\(AE \\parallel DC\\)。\n\n\\includegraphics[width=175px]{consolidation-951fcf40862cecf11649529c.webp}\n\n(a) 證明 \\(E\\) 是 \\(BC\\) 的中點。\n\n(b) 若 \\(\\angle ABE = 62^\\circ\\)，求 \\(\\angle AED\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-951fcf40862cecf11649529c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5bb0dbf15c1484975524271c.webp",
+   "question": "In the figure, \\(E\\) is a point lying on \\(BC\\). It is given that \\(\\triangle ABE \\cong \\triangle DCE\\), \\(AB \\parallel DE\\) and \\(AE \\parallel DC\\).\n\n\\includegraphics[width=175px]{consolidation-742a9541bce4bd5ed3786c41.webp}\n\n(a) Prove that \\(E\\) is the mid-point of \\(BC\\).\n\n(b) If \\(\\angle ABE = 62^\\circ\\), find \\(\\angle AED\\).",
+   "options": null,
+   "figures": [
+    "consolidation-742a9541bce4bd5ed3786c41.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-6f40ad1c91cd71b9ff30f59a.webp",
+   "question": "圖中，\\(AC\\) 和 \\(BD\\) 相交於 \\(E\\) 點。\\(F\\) 和 \\(G\\) 分別是 \\(AD\\) 和 \\(BC\\) 上的點，使 \\(FEG\\) 是一條直線。已知 \\(AD = BC\\) 和 \\(AD \\parallel BC\\)。\n\n(a) 證明 \\(\\triangle ADE \\cong \\triangle CBE\\)。\n\n(b) 志宏宣稱 \\(E\\) 是 \\(FG\\) 的中點。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-f6942835ea3fee22803c457e.webp",
+   "question": "In the figure, \\(AC\\) and \\(BD\\) intersect at point \\(E\\). \\(F\\) and \\(G\\) are points lying on \\(AD\\) and \\(BC\\) respectively such that \\(FEG\\) is a straight line. It is given that \\(AD = BC\\) and \\(AD \\parallel BC\\).\n\n\\includegraphics[width=126px]{consolidation-6468208dd53019434d11a7be.webp}\n\n(a) Prove that \\(\\triangle ADE \\cong \\triangle CBE\\).\n\n(b) Spencer claims that \\(E\\) is the mid-point of \\(FG\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-6468208dd53019434d11a7be.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-eb63f3ef8eff2120d383de43.webp",
+   "question": "圖中，\\(E\\) 是 \\(BD\\) 上的一點，使 \\(\\triangle ABE \\cong \\triangle BDC\\)。已知 \\(AB = 10\\text{ cm}\\) 和 \\(CD = 6\\text{ cm}\\)。\n\n\\includegraphics[width=120px]{consolidation-1e75556a71bab2031c235f52.webp}\n\n(a) 證明 \\(AB \\parallel DC\\)。\n\n(b) 求 \\(ED\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-1e75556a71bab2031c235f52.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-958bd0a838d3d1b75b5d6b98.webp",
+   "question": "In the figure, \\(E\\) is a point lying on \\(BD\\) such that \\(\\triangle ABE \\cong \\triangle BDC\\). It is given that \\(AB = 10\\text{ cm}\\) and \\(CD = 6\\text{ cm}\\).\n\n\\includegraphics[width=128px]{consolidation-a63f86b34445c048e104d784.webp}\n\n(a) Prove that \\(AB \\parallel DC\\).\n\n(b) Find \\(ED\\).",
+   "options": null,
+   "figures": [
+    "consolidation-a63f86b34445c048e104d784.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-5d18a076d9e8cf774b2487c5.webp",
+   "question": "圖中，\\(D\\) 和 \\(E\\) 分別是 \\(AB\\) 和 \\(AC\\) 上的點，使 \\(BE\\) 和 \\(CD\\) 相交於 \\(F\\) 點。已知 \\(AB = AC\\) 和 \\(AD = AE\\)。\n\n\\includegraphics[width=136px]{consolidation-e5c947c1a64ddd0edd21cb5b.webp}\n\n(a) 證明 \\(\\triangle ABE \\cong \\triangle ACD\\)。\n\n(b) 若 \\(\\angle DAE = 48^\\circ\\) 和 \\(\\angle DBF = 35^\\circ\\)，求 \\(\\angle BFC\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-e5c947c1a64ddd0edd21cb5b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e824fb02ac59a56a8e9d055f.webp",
+   "question": "In the figure, \\(D\\) and \\(E\\) are points lying on \\(AB\\) and \\(AC\\) respectively such that \\(BE\\) and \\(CD\\) intersect at point \\(F\\). It is given that \\(AB = AC\\) and \\(AD = AE\\).\n\n\\includegraphics[width=133px]{consolidation-ec1df1ceb89fb727b7d42763.webp}\n\n(a) Prove that \\(\\triangle ABE \\cong \\triangle ACD\\).\n\n(b) If \\(\\angle DAE = 48^\\circ\\) and \\(\\angle DBF = 35^\\circ\\), find \\(\\angle BFC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-ec1df1ceb89fb727b7d42763.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-3264cf8585a95752e2e43efd.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形。\\(E\\) 是 \\(BD\\) 上的一點，使 \\(\\triangle ADE \\cong \\triangle CDE\\)。\n\n\\includegraphics[width=135px]{consolidation-6919f9c2e13d63f25d7a4dfd.webp}\n\n(a) 證明 \\(\\triangle ABE \\cong \\triangle CBE\\)。\n\n(b) 若 \\(\\angle BEC = 102^\\circ\\)，求 \\(\\angle DAE\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-6919f9c2e13d63f25d7a4dfd.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d564ff83b8713b7ca494c6f3.webp",
+   "question": "In the figure, \\(ABCD\\) is a square. \\(E\\) is a point lying on \\(BD\\) such that \\(\\triangle ADE \\cong \\triangle CDE\\).\n\n\\includegraphics[width=133px]{consolidation-518d6859d432511b492dc19d.webp}\n\n(a) Prove that \\(\\triangle ABE \\cong \\triangle CBE\\).\n\n(b) If \\(\\angle BEC = 102^\\circ\\), find \\(\\angle DAE\\).",
+   "options": null,
+   "figures": [
+    "consolidation-518d6859d432511b492dc19d.webp"
+   ]
+  }
+ },
+ "C1B-11-S4-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-e4a21424b1db7c24d2c1cf9d.webp",
+   "question": "判斷以下各對圖形是否全等。\n\n\\includegraphics[width=227px]{consolidation-1f0bf2b71ef3e088c258395c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1f0bf2b71ef3e088c258395c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-06fb21bf5c41f1bf0a73e5ce.webp",
+   "question": "Determine whether each of the following pairs of figures are congruent.\n\n\\includegraphics[width=227px]{consolidation-15fef510bedfc12bdf10126b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-15fef510bedfc12bdf10126b.webp"
+   ]
+  }
+ },
+ "C1B-11-S4-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-9d32dd93a2c2ec6af0f65529.webp",
+   "question": "圖中，六邊形 \\(ABCDEF\\) 和 \\(QRLMNP\\) 是全等的。已知 \\(AF \\parallel BE \\parallel CD\\)、\\(AB \\parallel FE\\) 和 \\(BC \\parallel ED\\)。若 \\(\\angle BEF = \\angle MLR = 65^\\circ\\) 和 \\(AF = LM = 8\\)，求\n\n\\includegraphics[width=282px]{consolidation-a3fe0beef560007e93e3b05c.webp}\n\n(a) \\(CD\\)；\n\n(b) \\(\\angle QPN\\)；\n\n(c) \\(\\angle LRQ\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-a3fe0beef560007e93e3b05c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c7f95f1941a07ed25df9e6e1.webp",
+   "question": "In the figure, the hexagons \\(ABCDEF\\) and \\(QRLMNP\\) are congruent. It is given that \\(AF \\parallel BE \\parallel CD\\), \\(AB \\parallel FE\\) and \\(BC \\parallel ED\\). If \\(\\angle BEF = \\angle MLR = 65^\\circ\\) and \\(AF = LM = 8\\), find\n\n\\includegraphics[width=279px]{consolidation-01a9150d801c8df620d9983f.webp}\n\n(a) \\(CD\\),\n\n(b) \\(\\angle QPN\\),\n\n(c) \\(\\angle LRQ\\).",
+   "options": null,
+   "figures": [
+    "consolidation-01a9150d801c8df620d9983f.webp"
+   ]
+  }
+ },
+ "C1B-11-S4-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-d561b530dd4b2da8e39336c1.webp",
+   "question": "圖中，四邊形 \\(ABCD\\) 和 \\(AGFE\\) 是全等的。已知 \\(CD \\parallel FE\\) 和 \\(\\angle ADC = 28^\\circ\\)。\n\n\\includegraphics[width=182px]{consolidation-64adb95d8399cd49c38e7f31.webp}\n\n(a) 證明 \\(\\triangle ADE\\) 是一個等腰三角形。\n\n(b) 求 \\(\\angle DAE\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-64adb95d8399cd49c38e7f31.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-85102ad8879adde96a43e0d6.webp",
+   "question": "In the figure, the quadrilaterals \\(ABCD\\) and \\(AGFE\\) are congruent. It is given that \\(CD \\parallel FE\\) and \\(\\angle ADC = 28^\\circ\\).\n\n\\includegraphics[width=182px]{consolidation-c86af0b97efa82ae7dc838eb.webp}\n\n(a) Prove that \\(\\triangle ADE\\) is an isosceles triangle.\n\n(b) Find \\(\\angle DAE\\).",
+   "options": null,
+   "figures": [
+    "consolidation-c86af0b97efa82ae7dc838eb.webp"
+   ]
+  }
+ },
+ "C1B-11-S4-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-5b1005c16f78088f1b20460b.webp",
+   "question": "圖中，\\(ABCF\\) 是一個直角梯形，其中 \\(\\angle ABC = \\angle BAF = 90^\\circ\\)。把 \\(AF\\) 延長至 \\(D\\) 點，使梯形 \\(ABCF\\) 和 \\(DABE\\) 是全等的。\n\n\\includegraphics[width=130px]{consolidation-bb1bfc906bb1225633c9654a.webp}\n\n(a) 求 \\(\\angle BGF\\)。\n\n(b) 某人宣稱 \\(\\triangle BCG\\) 的面積與四邊形 \\(FGED\\) 的相等。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-bb1bfc906bb1225633c9654a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7db32f639708afdc80574663.webp",
+   "question": "In the figure, \\(ABCF\\) is a right-angled trapezium with \\(\\angle ABC = \\angle BAF = 90^\\circ\\). \\(AF\\) is produced to point \\(D\\) such that the trapeziums \\(ABCF\\) and \\(DABE\\) are congruent.\n\n\\includegraphics[width=130px]{consolidation-6c8a59a77fb495ed1e6527e5.webp}\n\n(a) Find \\(\\angle BGF\\).\n\n(b) Someone claims that the area of \\(\\triangle BCG\\) is equal to the area of quadrilateral \\(FGED\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-6c8a59a77fb495ed1e6527e5.webp"
+   ]
+  }
+ },
+ "C1B-11-S4-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-e394051a1f887a8e8a683ccd.webp",
+   "question": "判斷以下各對圖形是否全等。\n\n\\includegraphics[width=257px]{consolidation-48f9c9e26d7ee790f3dd0a46.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-48f9c9e26d7ee790f3dd0a46.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e097bd6655c89110d82c0d7e.webp",
+   "question": "Determine whether each of the following pairs of figures are congruent.\n\n\\includegraphics[width=248px]{consolidation-58e30d743b03201d32d0e663.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-58e30d743b03201d32d0e663.webp"
+   ]
+  }
+ }
+}

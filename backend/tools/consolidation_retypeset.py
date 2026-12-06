@@ -429,6 +429,25 @@ def ingest(args):
           f"{len(failing)} failing, {moved} changed since prepare")
 
 
+def status(args):
+    """One line per stage: which batches still need transcribing, reviewing or ingesting."""
+    work = Path(args.work_dir).resolve()
+    todo = {"transcribe": [], "review": [], "ingest": [], "done": []}
+    for path in sorted((work / "batches").glob("batch-*.json")):
+        n = path.stem.split("-")[1]
+        rows, results = load(work, n)
+        if not results or len(results) != len(rows):
+            todo["transcribe"].append(n)
+        elif not all(r.get("review") or r.get("category") == "keep" for r in results):
+            todo["review"].append(n)
+        elif not (RECORDS / f"{n}.json").exists() and any(r.get("category") != "keep" for r in results):
+            todo["ingest"].append(n)
+        else:
+            todo["done"].append(n)
+    for stage, batches in todo.items():
+        print(f"{stage:10s} {len(batches):3d}  {' '.join(batches)}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--work-dir", default=str(WORK))
@@ -450,6 +469,8 @@ def main():
     p.add_argument("--uploads", default=str(BACKEND / "uploads"))
     p.add_argument("--no-backup-check", action="store_true")
     p.set_defaults(func=ingest)
+    p = sub.add_parser("status")
+    p.set_defaults(func=status)
     args = parser.parse_args()
     args.func(args)
 

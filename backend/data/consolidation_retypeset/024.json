@@ -1,0 +1,247 @@
+{
+ "C1B-11-S2-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-9934e7226a45c010690523a9.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形，而 \\(ACFE\\) 是一個長方形。\\(D\\) 是 \\(EF\\) 上的一點。\\(BE\\) 分別與 \\(AD\\) 和 \\(AC\\) 相交於 \\(G\\) 點和 \\(M\\) 點。\\(BF\\) 分別與 \\(CD\\) 和 \\(AC\\) 相交於 \\(H\\) 點和 \\(N\\) 點。已知 \\(\\angle GAM = \\angle HCN\\)。\n\n\\includegraphics[width=153px]{consolidation-92faf1fb21699f6f38a0b86e.webp}\n\n(a) 證明 \\(\\triangle ADE \\cong \\triangle CDF\\)。\n\n(b) 證明 \\(\\triangle ABE \\cong \\triangle CBF\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-92faf1fb21699f6f38a0b86e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-10198d433994c62c53058a9e.webp",
+   "question": "In the figure, \\(ABCD\\) is a square while \\(ACFE\\) is a rectangle. \\(D\\) is a point lying on \\(EF\\). \\(BE\\) cuts \\(AD\\) and \\(AC\\) at points \\(G\\) and \\(M\\) respectively. \\(BF\\) cuts \\(CD\\) and \\(AC\\) at points \\(H\\) and \\(N\\) respectively. It is given that \\(\\angle GAM = \\angle HCN\\).\n\n\\includegraphics[width=149px]{consolidation-9b91565a0c8d6e39572130e7.webp}\n\n(a) Prove that \\(\\triangle ADE \\cong \\triangle CDF\\).\n\n(b) Prove that \\(\\triangle ABE \\cong \\triangle CBF\\).",
+   "options": null,
+   "figures": [
+    "consolidation-9b91565a0c8d6e39572130e7.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-cfd0dfaddd38ba919dce3631.webp",
+   "question": "圖中，\\(ABCD\\) 是一塊長方形木板。\\(E\\) 和 \\(F\\) 分別是 \\(AB\\) 和 \\(CD\\) 上的點。\\(BD\\) 和 \\(EF\\) 相交於 \\(G\\) 點。已知 \\(BE = DF\\)。證明四邊形 \\(AEGD\\) 和 \\(BCFG\\) 的面積相等。\n\n\\includegraphics[width=178px]{consolidation-36b7106f35b06d92f5bd8a52.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-36b7106f35b06d92f5bd8a52.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a7a618efa1fe6dde2529a55a.webp",
+   "question": "In the figure, \\(ABCD\\) is a rectangular board. \\(E\\) and \\(F\\) are points lying on \\(AB\\) and \\(CD\\) respectively. \\(BD\\) and \\(EF\\) intersect at point \\(G\\). It is given that \\(BE = DF\\). Prove that the areas of quadrilaterals \\(AEGD\\) and \\(BCFG\\) are equal.\n\n\\includegraphics[width=178px]{consolidation-afddd331153c71bb355d5a65.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-afddd331153c71bb355d5a65.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-94aaac93aec1bfc0a7f08d8b.webp",
+   "question": "在直角坐標平面上，\\(O\\) 是原點。\\(A\\) 點的坐標是 \\((-4, 3)\\)。把 \\(A\\) 沿 \\(x\\) 軸反射至 \\(B\\) 點。把 \\(B\\) 繞原點旋轉 \\(180^\\circ\\) 至 \\(C\\) 點。\\(AB\\) 與 \\(x\\) 軸相交於 \\(P\\) 點，而 \\(AC\\) 與 \\(y\\) 軸相交於 \\(Q\\) 點。\n\n(a) 求 \\(B\\) 和 \\(C\\) 的坐標。\n\n(b) 證明 \\(\\triangle BOP \\cong \\triangle OCQ\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-8f6f6ed09b81ca740c77c851.webp",
+   "question": "In a rectangular coordinate plane, \\(O\\) is the origin. The coordinates of point \\(A\\) are \\((-4, 3)\\). \\(A\\) is reflected with respect to the \\(x\\)-axis to point \\(B\\). \\(B\\) is rotated about the origin through \\(180^\\circ\\) to point \\(C\\). \\(AB\\) cuts the \\(x\\)-axis at point \\(P\\) and \\(AC\\) cuts the \\(y\\)-axis at point \\(Q\\).\n\n(a) Find the coordinates of \\(B\\) and \\(C\\).\n\n(b) Prove that \\(\\triangle BOP \\cong \\triangle OCQ\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-11-S2-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-dd38e2b53920d4f51b474436.webp",
+   "question": "圖中所示為一個時鐘，顯示的時間是 3:00。設 \\(A\\)、\\(B\\) 和 \\(O\\) 分別是 3:00 時時針的末端、分針的末端和兩支針的交點。建諾把兩支針的末端連接，形成一個三角形。\n\n\\includegraphics[width=130px]{consolidation-771b08912a2d79a77b1a5f3e.webp}\n\n(a) 設 \\(C\\) 是 9:00 時時針的末端。建諾宣稱 \\(\\triangle AOB \\cong \\triangle COB\\)。你是否同意？試解釋你的答案。\n\n(b) 在 12 小時內，時鐘會顯示出多少次與 \\(\\triangle AOB\\) 全等的三角形？（除了 \\(\\triangle AOB\\) 自身之外。）",
+   "options": null,
+   "figures": [
+    "consolidation-771b08912a2d79a77b1a5f3e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-60c44feec62f6c5c959517b7.webp",
+   "question": "The figure shows a clock showing 3:00. Let \\(A\\), \\(B\\) and \\(O\\) be the ends of the hour hand, the ends of the minute hand and the intersection of two hands respectively at 3:00. Kenneth joins the ends of two hands to form a triangle.\n\n\\includegraphics[width=131px]{consolidation-98a08efd406fc81a349cdd86.webp}\n\n(a) Let \\(C\\) be the ends of the hour hand at 9:00. Kenneth claims that \\(\\triangle AOB \\cong \\triangle COB\\). Do you agree? Explain your answer.\n\n(b) How many times does the clock show a triangle congruent to \\(\\triangle AOB\\) within 12 hours? (Except for \\(\\triangle AOB\\) itself.)",
+   "options": null,
+   "figures": [
+    "consolidation-98a08efd406fc81a349cdd86.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-bc7761159944ffc2a838f037.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形。下列何者必為正確？\n\n\\includegraphics[width=127px]{consolidation-b8c563e2a414149258cde9ec.webp}\n\nI. \\(\\triangle ABC \\cong \\triangle CDA\\) (\\(SSS\\))\n\nII. \\(\\triangle ABC \\cong \\triangle CDA\\) (\\(SAS\\))\n\nIII. \\(\\triangle ABC \\cong \\triangle ADC\\) (\\(RHS\\))",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "figures": [
+    "consolidation-b8c563e2a414149258cde9ec.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1712dd62aa839ea13314d49b.webp",
+   "question": "In the figure, \\(ABCD\\) is a square. Which of the following must be true?\n\n\\includegraphics[width=127px]{consolidation-5544a100b093da58223c3913.webp}\n\nI. \\(\\triangle ABC \\cong \\triangle CDA\\) (\\(SSS\\))\n\nII. \\(\\triangle ABC \\cong \\triangle CDA\\) (\\(SAS\\))\n\nIII. \\(\\triangle ABC \\cong \\triangle ADC\\) (\\(RHS\\))",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": [
+    "consolidation-5544a100b093da58223c3913.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-accae098c11d8ae60828333e.webp",
+   "question": "圖中，\\(D\\) 和 \\(E\\) 分別是 \\(AB\\) 和 \\(AC\\) 上的點，使 \\(AB \\perp CD\\)、\\(AC \\perp BE\\) 和 \\(BE = CD\\)。下列何者是證明 \\(\\triangle ABE \\cong \\triangle ACD\\) 的條件？\n\n\\includegraphics[width=144px]{consolidation-0b118d0985049689b0962e45.webp}\n\nI. \\(AAS\\)\n\nII. \\(ASA\\)\n\nIII. \\(RHS\\)",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "figures": [
+    "consolidation-0b118d0985049689b0962e45.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0191ec90bd191a22b5ea79eb.webp",
+   "question": "In the figure, \\(D\\) and \\(E\\) are points lying on \\(AB\\) and \\(AC\\) respectively such that \\(AB \\perp CD\\), \\(AC \\perp BE\\) and \\(BE = CD\\). Which of the following are the conditions to prove that \\(\\triangle ABE \\cong \\triangle ACD\\)?\n\n\\includegraphics[width=158px]{consolidation-fbb66c5ce89cf93fbf0a07af.webp}\n\nI. \\(AAS\\)\n\nII. \\(ASA\\)\n\nIII. \\(RHS\\)",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": [
+    "consolidation-fbb66c5ce89cf93fbf0a07af.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q29": {
+  "en": {
+   "replaces": "consolidation-64ac03ababfcf0a339456595.webp",
+   "question": "In the figure, \\(B\\) and \\(G\\) are points lying on \\(AD\\). \\(BC\\) and \\(GE\\) intersect at point \\(F\\). It is given that \\(AC /\\!/ GE\\) and \\(BC /\\!/ DE\\). Which of the following must be true?\n\n\\includegraphics[width=175px]{consolidation-a9f480f888278d68289b2193.webp}\n\nI. \\(\\angle ABC = \\angle GDE\\)\n\nII. \\(\\angle ACB = \\angle GED\\)\n\nIII. \\(\\triangle ABC \\cong \\triangle GDE\\)",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": [
+    "consolidation-a9f480f888278d68289b2193.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q3": {
+  "en": {
+   "replaces": "consolidation-075287c7c931672f329410fb.webp",
+   "question": "In each of the following, determine which two triangles are congruent and give reason.\n\n(a)\n\n\\includegraphics[width=522px]{consolidation-8b59e38afb7b3786dd93e2d8.webp}\n\n(b)\n\n\\includegraphics[width=556px]{consolidation-93ddfc98ad36e518dbdf438e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8b59e38afb7b3786dd93e2d8.webp",
+    "consolidation-93ddfc98ad36e518dbdf438e.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-b9d5608da5ea98889772859a.webp",
+   "question": "圖中，\\(ABCD\\) 是一個長方形。\\(E\\) 和 \\(F\\) 分別是 \\(AD\\) 和 \\(BC\\) 的中點。\\(AC\\) 分別與 \\(BE\\) 和 \\(DF\\) 相交於 \\(G\\) 點和 \\(H\\) 點。已知 \\(EB /\\!/ DF\\)。圖中有多少對全等三角形？\n\n\\includegraphics[width=178px]{consolidation-45fd2f8420bedf01372f2999.webp}",
+   "options": {
+    "A": "2 對",
+    "B": "3 對",
+    "C": "4 對",
+    "D": "5 對"
+   },
+   "figures": [
+    "consolidation-45fd2f8420bedf01372f2999.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-420d6925e4b12fe846cdf44d.webp",
+   "question": "In the figure, \\(ABCD\\) is a rectangle. \\(E\\) and \\(F\\) are the mid-points of \\(AD\\) and \\(BC\\) respectively. \\(AC\\) cuts \\(BE\\) and \\(DF\\) at points \\(G\\) and \\(H\\) respectively. It is given that \\(EB /\\!/ DF\\). How many pairs of congruent triangles are there in the figure?\n\n\\includegraphics[width=181px]{consolidation-5b75ef221f14b50012d83527.webp}",
+   "options": {
+    "A": "2",
+    "B": "3",
+    "C": "4",
+    "D": "5"
+   },
+   "figures": [
+    "consolidation-5b75ef221f14b50012d83527.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-75d5e676e0d6ec0ab811b62a.webp",
+   "question": "下列何者正確？\n\nI. 任何兩個面積相等的等邊三角形必定全等。\n\nII. 任何兩個面積相等的直角三角形必定全等。\n\nIII. 任何兩個面積相等的等腰三角形必定全等。",
+   "options": {
+    "A": "只有 I",
+    "B": "只有 II",
+    "C": "只有 I 及 III",
+    "D": "只有 II 及 III"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-dee28cd9f7a503135e0c557c.webp",
+   "question": "Which of the following statements is / are true?\n\nI. Any two equilateral triangles with equal area must be congruent.\n\nII. Any two right-angled triangles with equal area must be congruent.\n\nIII. Any two isosceles triangles with equal area must be congruent.",
+   "options": {
+    "A": "I only",
+    "B": "II only",
+    "C": "I and III only",
+    "D": "II and III only"
+   },
+   "figures": []
+  }
+ },
+ "C1B-11-S2-Q32": {
+  "zh-HK": {
+   "replaces": "consolidation-e42e0f8467a62b54609784fe.webp",
+   "question": "圖中，\\(AC\\) 和 \\(BD\\) 相交於 \\(E\\) 點。要加上下列哪些條件才可證明 \\(\\triangle AED \\cong \\triangle BEC\\)？\n\n\\includegraphics[width=144px]{consolidation-54f3e3308ac490accb914ec4.webp}\n\nI. \\(AD /\\!/ BC\\)\n\nII. \\(AE = BE\\)\n\nIII. \\(DE = CE\\)",
+   "options": {
+    "A": "只有 I",
+    "B": "只有 I 及 II",
+    "C": "只有 I 及 III",
+    "D": "只有 II 及 III"
+   },
+   "figures": [
+    "consolidation-54f3e3308ac490accb914ec4.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-4fe246fbbf3dbda3a0fe60c7.webp",
+   "question": "In the figure, \\(AC\\) and \\(BD\\) intersect at point \\(E\\). Which of the following conditions should be added so as to prove that \\(\\triangle AED \\cong \\triangle BEC\\)?\n\n\\includegraphics[width=146px]{consolidation-0f15efb4a7900cf5e3bb7deb.webp}\n\nI. \\(AD /\\!/ BC\\)\n\nII. \\(AE = BE\\)\n\nIII. \\(DE = CE\\)",
+   "options": {
+    "A": "I only",
+    "B": "I and II only",
+    "C": "I and III only",
+    "D": "II and III only"
+   },
+   "figures": [
+    "consolidation-0f15efb4a7900cf5e3bb7deb.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q33": {
+  "en": {
+   "replaces": "consolidation-98854b6e4b842f01d9a0caee.webp",
+   "question": "In the figure, \\(AC\\) and \\(BD\\) intersect at point \\(E\\). Which of the following conditions should be added so as to prove that \\(\\triangle ABD \\cong \\triangle DCA\\)?\n\n\\includegraphics[width=175px]{consolidation-ffd00da5dc14a17111365c05.webp}\n\nI. \\(AC = BD\\)\n\nII. \\(\\angle BAD = \\angle CDA\\)\n\nIII. \\(\\angle BAC = \\angle CDB\\)",
+   "options": {
+    "A": "II only",
+    "B": "I and II only",
+    "C": "I and III only",
+    "D": "II and III only"
+   },
+   "figures": [
+    "consolidation-ffd00da5dc14a17111365c05.webp"
+   ]
+  }
+ }
+}

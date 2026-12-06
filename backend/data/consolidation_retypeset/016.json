@@ -1,0 +1,278 @@
+{
+ "C1B-08-S3-Q45": {
+  "zh-HK": {
+   "replaces": "consolidation-71b3bf6a420ab62c63e72cb6.webp",
+   "question": "圖中，\\(BE\\) 與 \\(AD\\) 相交於 \\(C\\) 點。\\(BA \\parallel DE\\)、\\(DA \\parallel FE\\)、\\(\\angle AEB = 42^\\circ\\)、\\(\\angle DEF = 38^\\circ\\) 和反角 \\(AEF = 4\\angle BED\\)。求\n\n\\includegraphics[width=183px]{consolidation-f73c6b7a727d991bd54316d5.webp}\n\n(a) \\(\\angle BAD\\)；\n\n(b) \\(\\angle BED\\)；\n\n(c) \\(\\angle ACB\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-f73c6b7a727d991bd54316d5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d430013c04aeef83f12b63de.webp",
+   "question": "In the figure, \\(BE\\) and \\(AD\\) intersect at point \\(C\\). \\(BA \\parallel DE\\), \\(DA \\parallel FE\\), \\(\\angle AEB = 42^\\circ\\), \\(\\angle DEF = 38^\\circ\\) and reflex \\(\\angle AEF = 4\\angle BED\\). Find\n\n\\includegraphics[width=183px]{consolidation-6dfc0d389c78a3e50bf5a7d2.webp}\n\n(a) \\(\\angle BAD\\),\n\n(b) \\(\\angle BED\\),\n\n(c) \\(\\angle ACB\\).",
+   "options": null,
+   "figures": [
+    "consolidation-6dfc0d389c78a3e50bf5a7d2.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q46": {
+  "zh-HK": {
+   "replaces": "consolidation-d6af51bda8e6d80c5028c2d8.webp",
+   "question": "圖中，\\(ABCD\\)、\\(EFGH\\)、\\(IBFJ\\) 和 \\(KCGL\\) 都是直線。若 \\(AD \\parallel EH\\) 和 \\(IJ \\parallel KL\\)，試用兩種不同的方法證明以下各題。\n\n\\includegraphics[width=200px]{consolidation-0d5c1f92ebee4eeb2293cdee.webp}\n\n(a) \\(a + b + c + d = 360^\\circ\\)\n\n(b) \\(a = c\\) 和 \\(b = d\\)",
+   "options": null,
+   "figures": [
+    "consolidation-0d5c1f92ebee4eeb2293cdee.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1dd4405f67be1456e3e649d1.webp",
+   "question": "In the figure, \\(ABCD\\), \\(EFGH\\), \\(IBFJ\\) and \\(KCGL\\) are straight lines. If \\(AD \\parallel EH\\) and \\(IJ \\parallel KL\\), prove each of the following in two different ways.\n\n\\includegraphics[width=200px]{consolidation-8505dd38e191e3d9365b479a.webp}\n\n(a) \\(a + b + c + d = 360^\\circ\\)\n\n(b) \\(a = c\\) and \\(b = d\\)",
+   "options": null,
+   "figures": [
+    "consolidation-8505dd38e191e3d9365b479a.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q47": {
+  "zh-HK": {
+   "replaces": "consolidation-0de3fa34dd12aa1b425c4a7a.webp",
+   "question": "圖中，\\(ECF\\) 是一條直線和 \\(AB \\parallel EF\\)。求 \\(\\angle DCB\\)。\n\n\\includegraphics[width=183px]{consolidation-932a39d5b37e2a089ef43fac.webp}",
+   "options": {
+    "A": "\\(30^\\circ\\)",
+    "B": "\\(46^\\circ\\)",
+    "C": "\\(52^\\circ\\)",
+    "D": "\\(56^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-932a39d5b37e2a089ef43fac.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e166c3ebe8c54174316a8833.webp",
+   "question": "In the figure, \\(ECF\\) is a straight line and \\(AB \\parallel EF\\). Find \\(\\angle DCB\\).\n\n\\includegraphics[width=183px]{consolidation-7c4bea2e81e731dbbc0fe964.webp}",
+   "options": {
+    "A": "\\(30^\\circ\\)",
+    "B": "\\(46^\\circ\\)",
+    "C": "\\(52^\\circ\\)",
+    "D": "\\(56^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-7c4bea2e81e731dbbc0fe964.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q48": {
+  "zh-HK": {
+   "replaces": "consolidation-bcf3649f1508e31f4e5729ef.webp",
+   "question": "圖中，\\(AB \\parallel FE\\)。\\(x =\\)\n\n\\includegraphics[width=183px]{consolidation-01db10f651e9b95b9d8bcc9a.webp}",
+   "options": {
+    "A": "\\(174^\\circ\\)",
+    "B": "\\(266^\\circ\\)",
+    "C": "\\(286^\\circ\\)",
+    "D": "\\(292^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-01db10f651e9b95b9d8bcc9a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8995608058a593f0353ac1eb.webp",
+   "question": "In the figure, \\(AB \\parallel FE\\). \\(x =\\)\n\n\\includegraphics[width=183px]{consolidation-ba186234d31bf84c84a4a18b.webp}",
+   "options": {
+    "A": "\\(174^\\circ\\)",
+    "B": "\\(266^\\circ\\)",
+    "C": "\\(286^\\circ\\)",
+    "D": "\\(292^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-ba186234d31bf84c84a4a18b.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q49": {
+  "zh-HK": {
+   "replaces": "consolidation-9d0779c7e722d4fd03627e93.webp",
+   "question": "圖中，\\(CB \\parallel DE\\)、\\(\\angle AED = 142^\\circ\\) 和 \\(BA \\perp AE\\)。求 \\(\\angle ABC\\)。\n\n\\includegraphics[width=125px]{consolidation-a6f262d5bc8178d055d60f9c.webp}",
+   "options": {
+    "A": "\\(104^\\circ\\)",
+    "B": "\\(114^\\circ\\)",
+    "C": "\\(128^\\circ\\)",
+    "D": "\\(142^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-a6f262d5bc8178d055d60f9c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5fdf87bef0e7ea22b1dd1aa0.webp",
+   "question": "In the figure, \\(CB \\parallel DE\\), \\(\\angle AED = 142^\\circ\\) and \\(BA \\perp AE\\). Find \\(\\angle ABC\\).\n\n\\includegraphics[width=125px]{consolidation-20f7d1804c67a802a59890b9.webp}",
+   "options": {
+    "A": "\\(104^\\circ\\)",
+    "B": "\\(114^\\circ\\)",
+    "C": "\\(128^\\circ\\)",
+    "D": "\\(142^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-20f7d1804c67a802a59890b9.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-c43057553faf2e651984fb22.webp",
+   "question": "以下各題中，求未知量。\n\n\\includegraphics[width=195px]{consolidation-ff63c3665e97a9da3f4e4b62.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ff63c3665e97a9da3f4e4b62.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f1fcce3e57c01ae5f041e3d9.webp",
+   "question": "In each of the following, find the unknown(s).\n\n\\includegraphics[width=168px]{consolidation-a17fcfcc90ae1c16216516bd.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a17fcfcc90ae1c16216516bd.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q50": {
+  "zh-HK": {
+   "replaces": "consolidation-efdac8ab4b5b7b30a17870ea.webp",
+   "question": "圖中，\\(\\angle ABE = 2x\\)、\\(\\angle EBC = 5x\\)、\\(\\angle BCE = x\\)、\\(\\angle ECD = 4x\\) 和 \\(BA \\parallel CD\\)。求反角 \\(BEC\\)。\n\n\\includegraphics[width=159px]{consolidation-13a9fad96a47bdbf67abbd2b.webp}",
+   "options": {
+    "A": "\\(15^\\circ\\)",
+    "B": "\\(90^\\circ\\)",
+    "C": "\\(225^\\circ\\)",
+    "D": "\\(270^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-13a9fad96a47bdbf67abbd2b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-637ce98cea04de4c2597e25a.webp",
+   "question": "In the figure, \\(\\angle ABE = 2x\\), \\(\\angle EBC = 5x\\), \\(\\angle BCE = x\\), \\(\\angle ECD = 4x\\) and \\(BA \\parallel CD\\). Find reflex \\(\\angle BEC\\).\n\n\\includegraphics[width=159px]{consolidation-3e8754d072d722632d87a82e.webp}",
+   "options": {
+    "A": "\\(15^\\circ\\)",
+    "B": "\\(90^\\circ\\)",
+    "C": "\\(225^\\circ\\)",
+    "D": "\\(270^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-3e8754d072d722632d87a82e.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q51": {
+  "zh-HK": {
+   "replaces": "consolidation-b01904b5e2faa55774c8fbb3.webp",
+   "question": "根據圖中所示，下列何者必為正確？\n\n\\includegraphics[width=150px]{consolidation-56f246b800060b1c4b7ad7c3.webp}",
+   "options": {
+    "A": "\\(-x - y + z = 180^\\circ\\)",
+    "B": "\\(x - y + z = 360^\\circ\\)",
+    "C": "\\(-x + y + z = 360^\\circ\\)",
+    "D": "\\(x + y + z = 540^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-56f246b800060b1c4b7ad7c3.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-4a77fbb19b9aae039cd59846.webp",
+   "question": "According to the figure, which of the following must be true?\n\n\\includegraphics[width=150px]{consolidation-1307e317d8f615c65c5bf358.webp}",
+   "options": {
+    "A": "\\(-x - y + z = 180^\\circ\\)",
+    "B": "\\(x - y + z = 360^\\circ\\)",
+    "C": "\\(-x + y + z = 360^\\circ\\)",
+    "D": "\\(x + y + z = 540^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-1307e317d8f615c65c5bf358.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q52": {
+  "zh-HK": {
+   "replaces": "consolidation-5027468d9cb423e4aa7ebfd2.webp",
+   "question": "根據圖中所示，下列何者必為正確？\n\n\\includegraphics[width=161px]{consolidation-24084935d3ee598433f5682f.webp}\n\nI. \\(x + y = 360^\\circ\\)\n\nII. \\(x + z = y\\)\n\nIII. \\(x = z\\)",
+   "options": {
+    "A": "只有 I",
+    "B": "只有 II",
+    "C": "只有 I 及 II",
+    "D": "只有 II 及 III"
+   },
+   "figures": [
+    "consolidation-24084935d3ee598433f5682f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-6a338fa3f2bced0c3834cb33.webp",
+   "question": "According to the figure, which of the following must be true?\n\n\\includegraphics[width=161px]{consolidation-7eac4aeb3b535fb92c3b58f5.webp}\n\nI. \\(x + y = 360^\\circ\\)\n\nII. \\(x + z = y\\)\n\nIII. \\(x = z\\)",
+   "options": {
+    "A": "I only",
+    "B": "II only",
+    "C": "I and II only",
+    "D": "II and III only"
+   },
+   "figures": [
+    "consolidation-7eac4aeb3b535fb92c3b58f5.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-d9cb5fff5a3af6584141616d.webp",
+   "question": "以下各題中，求未知量。\n\n\\includegraphics[width=195px]{consolidation-bb6a9679b5ecf378d644f4de.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-bb6a9679b5ecf378d644f4de.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d772787062d0384e33b49578.webp",
+   "question": "In each of the following, find the unknown(s).\n\n\\includegraphics[width=192px]{consolidation-b2cb480301b8fab54b7eb209.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b2cb480301b8fab54b7eb209.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-e222adb4d9a880da88f40708.webp",
+   "question": "以下各題中，求未知量。\n\n\\includegraphics[width=195px]{consolidation-2658bc6d34399b11b780ae85.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2658bc6d34399b11b780ae85.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2ade6ccee05b7fcf1924952b.webp",
+   "question": "In each of the following, find the unknown(s).\n\n\\includegraphics[width=175px]{consolidation-45b8a0bac7b086a58461025b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-45b8a0bac7b086a58461025b.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-157a2ecdd3134c8ab14ff3a7.webp",
+   "question": "以下各題中，求未知量。\n\n\\includegraphics[width=213px]{consolidation-2041058309374c5d6afad6fc.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2041058309374c5d6afad6fc.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9d0a8da20580647cadbfd918.webp",
+   "question": "In each of the following, find the unknown(s).\n\n\\includegraphics[width=217px]{consolidation-ac3c7dd325ccc36455606db7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ac3c7dd325ccc36455606db7.webp"
+   ]
+  }
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "C1B-11-S1-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-23fcacd21b0bba918f9b4722.webp",
+   "question": "圖中，\\(E\\) 是 \\(AC\\) 上的一點，使 \\(\\triangle ABC \\cong \\triangle BDE\\)。\\(BC\\) 和 \\(DE\\) 相交於 \\(F\\) 點。若 \\(\\angle BDF = 46^\\circ\\)、\\(\\angle EBF = 14^\\circ\\) 和 \\(\\angle ABE = \\angle ACB\\)，求\n\n\\includegraphics[width=154px]{consolidation-02c37c43b722a7c17574f08a.webp}\n\n(a) \\(\\angle ECF\\)；\n\n(b) \\(\\angle BFD\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-02c37c43b722a7c17574f08a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-752f0df326e835fd7c2e2ab2.webp",
+   "question": "In the figure, \\(E\\) is a point lying on \\(AC\\) such that \\(\\triangle ABC \\cong \\triangle BDE\\). \\(BC\\) and \\(DE\\) intersect at point \\(F\\). If \\(\\angle BDF = 46^\\circ\\), \\(\\angle EBF = 14^\\circ\\) and \\(\\angle ABE = \\angle ACB\\), find\n\n\\includegraphics[width=154px]{consolidation-6603a6443d9e7c5c9c449fcb.webp}\n\n(a) \\(\\angle ECF\\),\n\n(b) \\(\\angle BFD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-6603a6443d9e7c5c9c449fcb.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q25": {
+  "en": {
+   "replaces": "consolidation-a1dbc3549f96e1e948fea53d.webp",
+   "question": "In the figure, \\(AB\\) cuts \\(CD\\) and \\(DE\\) at points \\(F\\) and \\(H\\) respectively. \\(DE\\) and \\(BC\\) intersect at point \\(G\\). It is given that \\(\\triangle ABC \\cong \\triangle EDC\\) and \\(\\triangle DFH \\cong \\triangle BGH\\). If \\(AB = 10\\ \\mathrm{cm}\\), \\(GE = 8\\ \\mathrm{cm}\\) and \\(FH = 1\\ \\mathrm{cm}\\), find\n\n\\includegraphics[width=126px]{consolidation-54a9e3f537add0df5eec9324.webp}\n\n(a) \\(GH\\),\n\n(b) \\(DH\\).",
+   "options": null,
+   "figures": [
+    "consolidation-54a9e3f537add0df5eec9324.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q26": {
+  "en": {
+   "replaces": "consolidation-6101beba8979e9627131d271.webp",
+   "question": "In the figure, \\(D\\) is a point lying on \\(AB\\). \\(DE\\) and \\(BC\\) intersect at point \\(F\\). It is given that \\(\\triangle ABC \\cong \\triangle CDE\\). If \\(AB = AC = 4\\ \\mathrm{cm}\\), \\(\\angle DCF = 27^\\circ\\) and \\(\\angle ABC = \\angle ACB = 51^\\circ\\), find\n\n\\includegraphics[width=167px]{consolidation-69ee0a03fc73ef0361bbacb9.webp}\n\n(a) \\(CE\\),\n\n(b) \\(\\angle ACE\\).",
+   "options": null,
+   "figures": [
+    "consolidation-69ee0a03fc73ef0361bbacb9.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-612641052781372c80515d26.webp",
+   "question": "已知 \\(ABC\\) 是一個三角形。\\(D\\) 是 \\(BC\\) 上的一點，使 \\(\\triangle ABD \\cong \\triangle ACD\\)。若 \\(\\angle ABC = 40^\\circ\\)，求 \\(\\angle BAC\\) 和 \\(\\angle ADC\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-c32d37a5cf83345557a11561.webp",
+   "question": "It is given that \\(ABC\\) is a triangle. \\(D\\) is a point lying on \\(BC\\) such that \\(\\triangle ABD \\cong \\triangle ACD\\). If \\(\\angle ABC = 40^\\circ\\), find \\(\\angle BAC\\) and \\(\\angle ADC\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-11-S1-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-e39493407fb4f517c281b822.webp",
+   "question": "已知 \\(ABCD\\) 是一個正方形。\\(E\\) 和 \\(F\\) 是 \\(BC\\) 上的點，使 \\(\\triangle ABF \\cong \\triangle DCE\\)。\\(AF\\) 和 \\(DE\\) 相交於 \\(G\\) 點。假設 \\(AD = 4\\ \\mathrm{cm}\\) 和 \\(BF = 3\\ \\mathrm{cm}\\)。佳瀅宣稱 \\(AD = 2EF\\)。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-b59b90cce244922ea69c6e09.webp",
+   "question": "It is given that \\(ABCD\\) is a square. \\(E\\) and \\(F\\) are points lying on \\(BC\\) such that \\(\\triangle ABF \\cong \\triangle DCE\\). \\(AF\\) and \\(DE\\) intersect at point \\(G\\). Suppose \\(AD = 4\\ \\mathrm{cm}\\) and \\(BF = 3\\ \\mathrm{cm}\\). Hazel claims that \\(AD = 2EF\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-11-S1-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-f12e97b7963399882d156d48.webp",
+   "question": "已知 \\(G\\) 和 \\(H\\) 是 \\(BC\\) 上的點，使 \\(\\triangle ABH \\cong \\triangle DCG\\)。\\(AH\\) 和 \\(DG\\) 相交於 \\(M\\) 點。把 \\(AH\\) 和 \\(DG\\) 分別延長至 \\(F\\) 點和 \\(E\\) 點，使 \\(AF \\parallel BE\\) 和 \\(DE \\parallel CF\\)。若 \\(\\angle BAM = k\\) 和 \\(\\angle FCH = 2k\\)，以 \\(k\\) 表示 \\(\\angle ABG\\) 和 \\(\\angle GHF\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-88fbfe4067748b2ae889eeca.webp",
+   "question": "It is given that \\(G\\) and \\(H\\) are points lying on \\(BC\\) such that \\(\\triangle ABH \\cong \\triangle DCG\\). \\(AH\\) and \\(DG\\) intersect at point \\(M\\). \\(AH\\) and \\(DG\\) are produced to points \\(F\\) and \\(E\\) respectively such that \\(AF \\parallel BE\\) and \\(DE \\parallel CF\\). If \\(\\angle BAM = k\\) and \\(\\angle FCH = 2k\\), express \\(\\angle ABG\\) and \\(\\angle GHF\\) in terms of \\(k\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-11-S1-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-7ef58edb26a0f7b7e6454b91.webp",
+   "question": "求以下全等三角形中的未知量 \\(a\\)、\\(b\\) 和 \\(c\\)。\n\n\\(\\triangle PQR \\cong \\triangle XYZ\\)\n\n\\includegraphics[width=196px]{consolidation-1e66adcd7b945fbd3edac42f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1e66adcd7b945fbd3edac42f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0be42ecaf5f43864d1909f61.webp",
+   "question": "Find the unknowns \\(a\\), \\(b\\) and \\(c\\) in the following pair of congruent triangles.\n\n\\(\\triangle PQR \\cong \\triangle XYZ\\)\n\n\\includegraphics[width=192px]{consolidation-05c9e020c5d7bd2d1f11e33e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-05c9e020c5d7bd2d1f11e33e.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-674bef6d316506d7f44e488f.webp",
+   "question": "若 \\(\\triangle ABC \\cong \\triangle PQR\\)，求 \\(QR\\)。\n\n\\includegraphics[width=126px]{consolidation-cf2348f943a10ccb0ce040a3.webp}",
+   "options": {
+    "A": "\\(5\\)",
+    "B": "\\(6\\)",
+    "C": "\\(7\\)",
+    "D": "未能判定"
+   },
+   "figures": [
+    "consolidation-cf2348f943a10ccb0ce040a3.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9c56c8bcbc04beb8a159d45b.webp",
+   "question": "If \\(\\triangle ABC \\cong \\triangle PQR\\), find \\(QR\\).\n\n\\includegraphics[width=132px]{consolidation-6ffbeb7ff6b6b189200aa135.webp}",
+   "options": {
+    "A": "\\(5\\)",
+    "B": "\\(6\\)",
+    "C": "\\(7\\)",
+    "D": "It cannot be determined."
+   },
+   "figures": [
+    "consolidation-6ffbeb7ff6b6b189200aa135.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q31": {
+  "en": {
+   "replaces": "consolidation-ca28222833abffbdac9bfb31.webp",
+   "question": "If \\(\\triangle ABC \\cong \\triangle PQR\\), find \\(\\angle QPR\\).\n\n\\includegraphics[width=136px]{consolidation-94d8e0b2873390a1b2b1da75.webp}",
+   "options": {
+    "A": "\\(57^\\circ\\)",
+    "B": "\\(58^\\circ\\)",
+    "C": "\\(61^\\circ\\)",
+    "D": "\\(62^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-94d8e0b2873390a1b2b1da75.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q32": {
+  "zh-HK": {
+   "replaces": "consolidation-0137eb38d5a019f8a0412d2f.webp",
+   "question": "已知 \\(\\triangle LMN \\cong \\triangle RST\\)。若 \\(LM = 5\\)、\\(MN = 9\\) 和 \\(RT = 7\\)，求 \\(LN\\)。",
+   "options": {
+    "A": "\\(5\\)",
+    "B": "\\(7\\)",
+    "C": "\\(9\\)",
+    "D": "未能判定"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-afe427c3ea08b886efe97061.webp",
+   "question": "It is given that \\(\\triangle LMN \\cong \\triangle RST\\). If \\(LM = 5\\), \\(MN = 9\\) and \\(RT = 7\\), find \\(LN\\).",
+   "options": {
+    "A": "\\(5\\)",
+    "B": "\\(7\\)",
+    "C": "\\(9\\)",
+    "D": "It cannot be determined."
+   },
+   "figures": []
+  }
+ },
+ "C1B-11-S1-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-a5031eebbb70f66defa58337.webp",
+   "question": "已知 \\(\\triangle PQR \\cong \\triangle XYZ\\)。若 \\(\\angle YZX = 63^\\circ\\) 和 \\(\\angle QPR = 58^\\circ\\)，求 \\(\\angle XYZ\\)。",
+   "options": {
+    "A": "\\(58^\\circ\\)",
+    "B": "\\(59^\\circ\\)",
+    "C": "\\(63^\\circ\\)",
+    "D": "未能判定"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-c5e4ff7e385ee26aa54b6a73.webp",
+   "question": "It is given that \\(\\triangle PQR \\cong \\triangle XYZ\\). If \\(\\angle YZX = 63^\\circ\\) and \\(\\angle QPR = 58^\\circ\\), find \\(\\angle XYZ\\).",
+   "options": {
+    "A": "\\(58^\\circ\\)",
+    "B": "\\(59^\\circ\\)",
+    "C": "\\(63^\\circ\\)",
+    "D": "It cannot be determined."
+   },
+   "figures": []
+  }
+ },
+ "C1B-11-S1-Q34": {
+  "zh-HK": {
+   "replaces": "consolidation-c9c027eeb0373e98f6f45bed.webp",
+   "question": "圖中，\\(A\\) 和 \\(D\\) 分別是 \\(EF\\) 和 \\(BC\\) 上的點，使 \\(\\triangle ABC \\cong \\triangle DEF\\)。若 \\(AB = 18\\)、\\(BC = 19\\) 和 \\(DF = 20\\)，求 \\(EF\\)。\n\n\\includegraphics[width=154px]{consolidation-cdb3d33b0765a43058d4db05.webp}",
+   "options": {
+    "A": "\\(18\\)",
+    "B": "\\(19\\)",
+    "C": "\\(20\\)",
+    "D": "未能判定"
+   },
+   "figures": [
+    "consolidation-cdb3d33b0765a43058d4db05.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3abf784e4d5195b97c6dc42c.webp",
+   "question": "In the figure, \\(A\\) and \\(D\\) are points lying on \\(EF\\) and \\(BC\\) respectively such that \\(\\triangle ABC \\cong \\triangle DEF\\). If \\(AB = 18\\), \\(BC = 19\\) and \\(DF = 20\\), find \\(EF\\).\n\n\\includegraphics[width=178px]{consolidation-16cc5ee4c948e87d27d7fad6.webp}",
+   "options": {
+    "A": "\\(18\\)",
+    "B": "\\(19\\)",
+    "C": "\\(20\\)",
+    "D": "It cannot be determined."
+   },
+   "figures": [
+    "consolidation-16cc5ee4c948e87d27d7fad6.webp"
+   ]
+  }
+ }
+}

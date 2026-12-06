@@ -1,0 +1,228 @@
+{
+ "C1B-08-S4-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-33dae8f14503d6d0346cada1.webp",
+   "question": "圖中，\\(AB \\parallel CD\\) 嗎？解釋你的答案。\n\n\\includegraphics[width=142px]{consolidation-8b8f43f48f628e206607365f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8b8f43f48f628e206607365f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b21bd1fa2fa28e046f7e869a.webp",
+   "question": "In the figure, is \\(AB \\parallel CD\\)? Explain your answer.\n\n\\includegraphics[width=150px]{consolidation-e0bb1f8bb7a4a90eacfa2184.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e0bb1f8bb7a4a90eacfa2184.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-623f980f678ec683a29b24f3.webp",
+   "question": "圖中，\\(\\angle BAC = 2y + 6^\\circ\\)、\\(\\angle ABC = 2y\\)、\\(\\angle BCA = 2y - 6^\\circ\\) 和反角 \\(\\angle BCD = 8y\\)。證明 \\(BA \\parallel CD\\)。\n\n\\includegraphics[width=212px]{consolidation-d8352a7fd116800a2aa71f27.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d8352a7fd116800a2aa71f27.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d5071d7a9d5e255a141b186e.webp",
+   "question": "In the figure, \\(\\angle BAC = 2y + 6^\\circ\\), \\(\\angle ABC = 2y\\), \\(\\angle BCA = 2y - 6^\\circ\\) and reflex \\(\\angle BCD = 8y\\). Prove that \\(BA \\parallel CD\\).\n\n\\includegraphics[width=212px]{consolidation-f005cf5211a6db8f8e205514.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f005cf5211a6db8f8e205514.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-4d45fb35197aa4cc2ad4ac92.webp",
+   "question": "圖中，\\(BCD\\) 和 \\(CEG\\) 都是直線。\\(BA \\parallel CG\\)、\\(\\angle ABD = 3a\\)、\\(\\angle GCB = 9a\\) 和 \\(\\angle GEF = 2a + 15^\\circ\\)。證明 \\(EF \\parallel BD\\)。\n\n\\includegraphics[width=217px]{consolidation-4d3e7c760df1a82b7399a3d9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4d3e7c760df1a82b7399a3d9.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8de2636d8aa6ad20e27e084f.webp",
+   "question": "In the figure, \\(BCD\\) and \\(CEG\\) are straight lines. \\(BA \\parallel CG\\), \\(\\angle ABD = 3a\\), \\(\\angle GCB = 9a\\) and \\(\\angle GEF = 2a + 15^\\circ\\). Prove that \\(EF \\parallel BD\\).\n\n\\includegraphics[width=217px]{consolidation-7c9097711a0f42ac49a8d01d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7c9097711a0f42ac49a8d01d.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-4a0deac47c79fe7dac212ba0.webp",
+   "question": "圖中，\\(BA \\parallel CE\\)、\\(\\angle DBC = 24^\\circ\\) 和 \\(\\angle CEA = 114^\\circ\\)。\\(D\\) 是 \\(CE\\) 上的一點，使 \\(BD \\perp CE\\)。證明 \\(AE \\parallel BC\\)。\n\n\\includegraphics[width=216px]{consolidation-d93da8a10cbc5d2157386b54.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d93da8a10cbc5d2157386b54.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3be434523534de640938c710.webp",
+   "question": "In the figure, \\(BA \\parallel CE\\), \\(\\angle DBC = 24^\\circ\\) and \\(\\angle CEA = 114^\\circ\\). \\(D\\) is a point lying on \\(CE\\) such that \\(BD \\perp CE\\). Prove that \\(AE \\parallel BC\\).\n\n\\includegraphics[width=216px]{consolidation-110e0a4c31b34e6b6f3dcb07.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-110e0a4c31b34e6b6f3dcb07.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-d61d3552cdf3dd4ad1a3a2f2.webp",
+   "question": "圖中，\\(CD \\parallel EF\\)、\\(BC\\) 平分 \\(\\angle ABE\\)、\\(\\angle BCD = 144^\\circ\\) 和 \\(\\angle BEF = 108^\\circ\\)。\n\n\\includegraphics[width=182px]{consolidation-e762d1d722947858263da70b.webp}\n\n(a) 求 \\(\\angle CBE\\)。\n\n(b) 證明 \\(BA \\parallel EF\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-e762d1d722947858263da70b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0d8243c1923f390bd4d02183.webp",
+   "question": "In the figure, \\(CD \\parallel EF\\), \\(BC\\) bisects \\(\\angle ABE\\), \\(\\angle BCD = 144^\\circ\\) and \\(\\angle BEF = 108^\\circ\\).\n\n\\includegraphics[width=182px]{consolidation-62973cf8904883038d06a8e7.webp}\n\n(a) Find \\(\\angle CBE\\).\n\n(b) Prove that \\(BA \\parallel EF\\).",
+   "options": null,
+   "figures": [
+    "consolidation-62973cf8904883038d06a8e7.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-292f2e2b2c3840ff7941e44e.webp",
+   "question": "圖中，\\(EB \\parallel CF\\)、\\(EB\\) 平分 \\(\\angle ABC\\) 和 \\(CF\\) 平分 \\(\\angle BCD\\)。證明 \\(AB \\parallel CD\\)。\n\n\\includegraphics[width=192px]{consolidation-7aa084eeb34698c957ecdf37.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7aa084eeb34698c957ecdf37.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-017ba064175e4ab228e640f0.webp",
+   "question": "In the figure, \\(EB \\parallel CF\\), \\(EB\\) bisects \\(\\angle ABC\\) and \\(CF\\) bisects \\(\\angle BCD\\). Prove that \\(AB \\parallel CD\\).\n\n\\includegraphics[width=192px]{consolidation-7bdc344e58839407396af73f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7bdc344e58839407396af73f.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-e224c9e0057d349ac95fd864.webp",
+   "question": "參看右圖。若 \\(\\angle BCD = m + n\\)，證明 \\(AB \\parallel ED\\)。\n\n\\includegraphics[width=170px]{consolidation-106a94f6a25702521a6c0cb2.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-106a94f6a25702521a6c0cb2.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b4764d62936df275a90179cc.webp",
+   "question": "Refer to the figure. Prove that \\(AB \\parallel ED\\) if \\(\\angle BCD = m + n\\).\n\n\\includegraphics[width=168px]{consolidation-e18d56504d12620be7514137.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e18d56504d12620be7514137.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-af776f75e6b36812d0ce2e6a.webp",
+   "question": "圖中，\\(ABCD\\) 是一條直線。證明\n\n\\includegraphics[width=222px]{consolidation-8e9925cd2af25ed0420fe169.webp}\n\n(a) \\(BF \\parallel GC\\)；\n\n(b) \\(BE \\parallel HC\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-8e9925cd2af25ed0420fe169.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f7e8586b37d73860234bfc3a.webp",
+   "question": "In the figure, \\(ABCD\\) is a straight line. Prove that\n\n\\includegraphics[width=222px]{consolidation-6e3b1a68c94dffc5ae5e4ce4.webp}\n\n(a) \\(BF \\parallel GC\\),\n\n(b) \\(BE \\parallel HC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-6e3b1a68c94dffc5ae5e4ce4.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-7635ef0d0206f25e9083f564.webp",
+   "question": "圖中，\\(BC\\) 平分 \\(\\angle ABD\\)、\\(CD\\) 平分 \\(\\angle BDE\\) 和 \\(BC \\perp CD\\)。證明 \\(AB \\parallel ED\\)。\n\n\\includegraphics[width=168px]{consolidation-f27e4292736ccb8b2fea84f7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f27e4292736ccb8b2fea84f7.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c520a9ed8d1697179709ddec.webp",
+   "question": "In the figure, \\(BC\\) bisects \\(\\angle ABD\\), \\(CD\\) bisects \\(\\angle BDE\\) and \\(BC \\perp CD\\). Prove that \\(AB \\parallel ED\\).\n\n\\includegraphics[width=168px]{consolidation-f1207bfe468f9c3744abd247.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f1207bfe468f9c3744abd247.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-8e825e379c955ce9dad2c3d1.webp",
+   "question": "圖中，\\(BCDE\\) 是一條直線。若 \\(w + x + y + z = 180^\\circ\\)，證明 \\(CA \\parallel DF\\)。\n\n\\includegraphics[width=214px]{consolidation-b5f206428b270fa86ef1b195.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b5f206428b270fa86ef1b195.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b9fc0c3978410c46d0141b53.webp",
+   "question": "In the figure, \\(BCDE\\) is a straight line. If \\(w + x + y + z = 180^\\circ\\), prove that \\(CA \\parallel DF\\).\n\n\\includegraphics[width=214px]{consolidation-601857369361f84a955158c5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-601857369361f84a955158c5.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-7129e3fa99585b60612672f0.webp",
+   "question": "圖中，\\(\\angle ABE = 55^\\circ\\) 和 \\(\\angle CBE = 34^\\circ\\)。下列何者必為正確？\n\n\\includegraphics[width=210px]{consolidation-cd9ed5f21a61c13233fbb57b.webp}\n\nI. \\(BA \\parallel DE\\)\n\nII. \\(BA \\parallel FE\\)\n\nIII. \\(BC \\parallel DE\\)",
+   "options": {
+    "A": "只有 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "figures": [
+    "consolidation-cd9ed5f21a61c13233fbb57b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-959a384b2dfde1d5f0eb05c9.webp",
+   "question": "In the figure, \\(\\angle ABE = 55^\\circ\\) and \\(\\angle CBE = 34^\\circ\\). Which of the following must be true?\n\n\\includegraphics[width=210px]{consolidation-8d16dab6c901edfff1265f98.webp}\n\nI. \\(BA \\parallel DE\\)\n\nII. \\(BA \\parallel FE\\)\n\nIII. \\(BC \\parallel DE\\)",
+   "options": {
+    "A": "II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": [
+    "consolidation-8d16dab6c901edfff1265f98.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-442ac1a6859086050dd513ae.webp",
+   "question": "圖中，\\(AB \\parallel CD\\) 嗎？解釋你的答案。\n\n\\includegraphics[width=165px]{consolidation-fd930e78f84a4b7e2a124bcd.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-fd930e78f84a4b7e2a124bcd.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e930598f9c5de015320fc516.webp",
+   "question": "In the figure, is \\(AB \\parallel CD\\)? Explain your answer.\n\n\\includegraphics[width=165px]{consolidation-e1de8175552af67cfad49e5e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e1de8175552af67cfad49e5e.webp"
+   ]
+  }
+ }
+}

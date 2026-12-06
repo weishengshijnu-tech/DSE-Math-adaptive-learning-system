@@ -1,0 +1,230 @@
+{
+ "C1B-11-S1-Q35": {
+  "zh-HK": {
+   "replaces": "consolidation-91b2732011919ab4a2578e88.webp",
+   "question": "已知 \\(AE\\) 和 \\(CD\\) 相交於 \\(B\\) 點，使 \\(\\triangle ABC \\cong \\triangle DBE\\)。若 \\(\\angle BAC = 59^\\circ\\) 和 \\(\\angle DBE = 61^\\circ\\)，求 \\(\\angle BED\\)。",
+   "options": {
+    "A": "\\(59^\\circ\\)",
+    "B": "\\(60^\\circ\\)",
+    "C": "\\(61^\\circ\\)",
+    "D": "\\(62^\\circ\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-2e32e129fe98d285bf18a417.webp",
+   "question": "It is given that \\(AE\\) and \\(CD\\) intersect at point \\(B\\) such that \\(\\triangle ABC \\cong \\triangle DBE\\). If \\(\\angle BAC = 59^\\circ\\) and \\(\\angle DBE = 61^\\circ\\), find \\(\\angle BED\\).",
+   "options": {
+    "A": "\\(59^\\circ\\)",
+    "B": "\\(60^\\circ\\)",
+    "C": "\\(61^\\circ\\)",
+    "D": "\\(62^\\circ\\)"
+   },
+   "figures": []
+  }
+ },
+ "C1B-11-S1-Q36": {
+  "zh-HK": {
+   "replaces": "consolidation-7ef38ab5fd097b5e9ee75774.webp",
+   "question": "已知 \\(AC\\) 和 \\(BD\\) 相交於 \\(E\\) 點，使 \\(\\triangle ABC \\cong \\triangle DAB\\)。若 \\(AD = 5\\) 和 \\(BD = 8\\)，求 \\(BC\\)。",
+   "options": {
+    "A": "\\(3\\)",
+    "B": "\\(4\\)",
+    "C": "\\(5\\)",
+    "D": "\\(8\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-403f33e8b104ac477ff0b17a.webp",
+   "question": "It is given that \\(AC\\) and \\(BD\\) intersect at point \\(E\\) such that \\(\\triangle ABC \\cong \\triangle DAB\\). If \\(AD = 5\\) and \\(BD = 8\\), find \\(BC\\).",
+   "options": {
+    "A": "\\(3\\)",
+    "B": "\\(4\\)",
+    "C": "\\(5\\)",
+    "D": "\\(8\\)"
+   },
+   "figures": []
+  }
+ },
+ "C1B-11-S1-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-bbf51514c96e44fb18ad2cdb.webp",
+   "question": "已知 \\(AC\\) 和 \\(BD\\) 相交於 \\(E\\) 點，使 \\(\\triangle ABC \\cong \\triangle DCB\\)。若 \\(\\angle BAC = 60^\\circ\\) 和 \\(\\angle DCB = 70^\\circ\\)，求 \\(\\angle BEC\\)。",
+   "options": {
+    "A": "\\(50^\\circ\\)",
+    "B": "\\(60^\\circ\\)",
+    "C": "\\(70^\\circ\\)",
+    "D": "\\(80^\\circ\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-5fecb01e235501def353346e.webp",
+   "question": "It is given that \\(AC\\) and \\(BD\\) intersect at point \\(E\\) such that \\(\\triangle ABC \\cong \\triangle DCB\\). If \\(\\angle BAC = 60^\\circ\\) and \\(\\angle DCB = 70^\\circ\\), find \\(\\angle BEC\\).",
+   "options": {
+    "A": "\\(50^\\circ\\)",
+    "B": "\\(60^\\circ\\)",
+    "C": "\\(70^\\circ\\)",
+    "D": "\\(80^\\circ\\)"
+   },
+   "figures": []
+  }
+ },
+ "C1B-11-S1-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-ed4abfbbc44c6c87be500023.webp",
+   "question": "求以下全等三角形中的未知量。\n\n\\(\\triangle PQR \\cong \\triangle XYZ\\)\n\n\\includegraphics[width=255px]{consolidation-277f7c3e3cbbddf444b671f5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-277f7c3e3cbbddf444b671f5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-263616799542e36c0725bce5.webp",
+   "question": "Find the unknowns in the following pair of congruent triangles.\n\n\\(\\triangle PQR \\cong \\triangle XYZ\\)\n\n\\includegraphics[width=241px]{consolidation-aff530cc8d72124137cf176e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-aff530cc8d72124137cf176e.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-a38c5e565e8e7677b0813209.webp",
+   "question": "求以下全等三角形中的未知量。\n\n\\(\\triangle ABC \\cong \\triangle PQR\\)\n\n\\includegraphics[width=164px]{consolidation-c2a2dc934fe1cb8b71cccb10.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c2a2dc934fe1cb8b71cccb10.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-68d7e8016c62d7c7704f7607.webp",
+   "question": "Find the unknowns in the following pair of congruent triangles.\n\n\\(\\triangle ABC \\cong \\triangle PQR\\)\n\n\\includegraphics[width=164px]{consolidation-20c33940b9118fbd42fcaf07.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-20c33940b9118fbd42fcaf07.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-c911928b3f5425ad6767a8a5.webp",
+   "question": "求以下全等三角形中的未知量。\n\n\\(\\triangle ABC \\cong \\triangle PQR\\)\n\n\\includegraphics[width=298px]{consolidation-bbd4ed785452eb21898d6a3a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-bbd4ed785452eb21898d6a3a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3360ee7f599ecb4ebacc17a8.webp",
+   "question": "Find the unknowns in the following pair of congruent triangles.\n\n\\(\\triangle ABC \\cong \\triangle PQR\\)\n\n\\includegraphics[width=298px]{consolidation-0a92cc926f4c5d3da969775a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0a92cc926f4c5d3da969775a.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q7": {
+  "en": {
+   "replaces": "consolidation-24f98f6dacda349bf96d51ed.webp",
+   "question": "In the figure, \\(\\triangle ABC \\cong \\triangle DBC\\). \\(\\triangle ABC\\) is a right-angled triangle with \\(\\angle ABC = 90^\\circ\\). If \\(AB = 8\\ \\mathrm{cm}\\) and \\(\\angle BCD = 28^\\circ\\), find \\(a\\), \\(b\\) and \\(c\\).\n\n\\includegraphics[width=142px]{consolidation-7a6f895efea07e249189c31c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7a6f895efea07e249189c31c.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-df99a26835244fba71954e60.webp",
+   "question": "圖中，\\(AC\\) 和 \\(BD\\) 相交於 \\(E\\) 點，使 \\(\\triangle ADE \\cong \\triangle BCE\\)。求 \\(x\\)、\\(y\\) 和 \\(z\\)。\n\n\\includegraphics[width=146px]{consolidation-0fb7d58f5d8a5ef51897fa88.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0fb7d58f5d8a5ef51897fa88.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-86ef3a151f3147acdbece7d8.webp",
+   "question": "In the figure, \\(AC\\) and \\(BD\\) intersect at point \\(E\\) such that \\(\\triangle ADE \\cong \\triangle BCE\\). Find \\(x\\), \\(y\\) and \\(z\\).\n\n\\includegraphics[width=148px]{consolidation-41a3a77da7917176c618ebdb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-41a3a77da7917176c618ebdb.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-f7c3717c0fe5ac78ab605df2.webp",
+   "question": "圖中，\\(C\\) 是 \\(BD\\) 上的一點，使 \\(\\triangle ABC \\cong \\triangle ECD\\)。若 \\(AB = 5\\) 和 \\(BD = 7\\)，求 \\(a\\)、\\(b\\) 和 \\(c\\)。\n\n\\includegraphics[width=155px]{consolidation-74b83761a100de9e7edd85f6.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-74b83761a100de9e7edd85f6.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9f618338388c1c129f792e8d.webp",
+   "question": "In the figure, \\(C\\) is a point lying on \\(BD\\) such that \\(\\triangle ABC \\cong \\triangle ECD\\). If \\(AB = 5\\) and \\(BD = 7\\), find \\(a\\), \\(b\\) and \\(c\\).\n\n\\includegraphics[width=151px]{consolidation-309d5394d1575c65e98ad6b7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-309d5394d1575c65e98ad6b7.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-b0a1814a7a218f2eac153b7e.webp",
+   "question": "以下各題中，證明兩個三角形是全等的。\n\n(a)\n\n\\includegraphics[width=238px]{consolidation-a876bd0e6e101f4f1e547558.webp}\n\n(b)\n\n\\includegraphics[width=252px]{consolidation-0012f2c3ee2dc98120e88e5a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a876bd0e6e101f4f1e547558.webp",
+    "consolidation-0012f2c3ee2dc98120e88e5a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0007468e201d68b735d299e4.webp",
+   "question": "In each of the following, prove that the two triangles are congruent.\n\n(a)\n\n\\includegraphics[width=238px]{consolidation-e522b7b197d57e73af020fe4.webp}\n\n(b)\n\n\\includegraphics[width=252px]{consolidation-2868e4866491f485df2bc550.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e522b7b197d57e73af020fe4.webp",
+    "consolidation-2868e4866491f485df2bc550.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-ccb31aa6a06edb35681ae780.webp",
+   "question": "圖中，\\(D\\) 是 \\(AC\\) 的中點，而 \\(BD \\perp AC\\)。證明 \\(\\triangle ABD \\cong \\triangle CBD\\)。\n\n\\includegraphics[width=154px]{consolidation-1bb90886822f0cd7bae2198c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1bb90886822f0cd7bae2198c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-bbf6e6902965cc602f8d232d.webp",
+   "question": "In the figure, \\(D\\) is the mid-point of \\(AC\\) and \\(BD \\perp AC\\). Prove that \\(\\triangle ABD \\cong \\triangle CBD\\).\n\n\\includegraphics[width=161px]{consolidation-6d5c86f904ec2bf7b6866e4e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6d5c86f904ec2bf7b6866e4e.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-0ea51653b465e8d37f08d6ef.webp",
+   "question": "圖中，\\(AC\\) 和 \\(BD\\) 相交於 \\(E\\) 點。已知 \\(AB \\parallel DC\\) 和 \\(AE = CE\\)。寫出一對全等三角形及其證明。\n\n\\includegraphics[width=150px]{consolidation-50bf7c6840e1084abd762cd1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-50bf7c6840e1084abd762cd1.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0121f65b043027f983ff4b40.webp",
+   "question": "In the figure, \\(AC\\) and \\(BD\\) intersect at point \\(E\\). It is given that \\(AB \\parallel DC\\) and \\(AE = CE\\). Write down a pair of congruent triangles and give the proof.\n\n\\includegraphics[width=147px]{consolidation-db3cd544947a2c5546949ad8.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-db3cd544947a2c5546949ad8.webp"
+   ]
+  }
+ }
+}

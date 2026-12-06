@@ -1,0 +1,255 @@
+{
+ "C1B-08-S2-Q39": {
+  "zh-HK": {
+   "replaces": "consolidation-2db7a50ca84ed007daa5f24a.webp",
+   "question": "圖中，\\(DAC\\)、\\(ABE\\) 和 \\(BCF\\) 三條直線組成三角形 \\(ABC\\)。若霖宣稱 \\(x+y+z\\) 永遠都等於 \\(360^\\circ\\)。你是否同意？試解釋你的答案。\n\n\\includegraphics[width=226px]{consolidation-d7deedde0837f7dada143cc5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d7deedde0837f7dada143cc5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-cc1bea2dc2731ee48c526d9a.webp",
+   "question": "In the figure, the three straight lines \\(DAC\\), \\(ABE\\) and \\(BCF\\) form a triangle \\(ABC\\). Kelly claims that \\(x+y+z\\) is always equal to \\(360^\\circ\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-08-S2-Q40": {
+  "zh-HK": {
+   "replaces": "consolidation-849ad678263e50147feab22a.webp",
+   "question": "圖中，\\(AB\\) 與 \\(CD\\) 相交於 \\(O\\) 點。若 \\(\\angle AOD=2y-8^\\circ\\)、\\(\\angle DOB=3x+y+8^\\circ\\) 和 \\(\\angle COB=x+y\\)，求 \\(x\\) 和 \\(y\\)。\n\n\\includegraphics[width=200px]{consolidation-71d1307d6a0b8b5b04724d13.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-71d1307d6a0b8b5b04724d13.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-de30f7751ab315e40883697b.webp",
+   "question": "In the figure, \\(AB\\) and \\(CD\\) intersect at point \\(O\\). If \\(\\angle AOD=2y-8^\\circ\\), \\(\\angle DOB=3x+y+8^\\circ\\) and \\(\\angle COB=x+y\\), find \\(x\\) and \\(y\\).\n\n\\includegraphics[width=200px]{consolidation-5be43606aad6bc74e3517a22.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5be43606aad6bc74e3517a22.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q41": {
+  "zh-HK": {
+   "replaces": "consolidation-2bd0e1dd01aaa1c2a68d5fe2.webp",
+   "question": "圖中，\\(AOB\\) 是一條直線。\\(\\angle COE=\\)\n\n\\includegraphics[width=176px]{consolidation-eef8b7b53be3206fcd0e423a.webp}",
+   "options": {
+    "A": "\\(20^\\circ\\)",
+    "B": "\\(40^\\circ\\)",
+    "C": "\\(80^\\circ\\)",
+    "D": "\\(100^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-eef8b7b53be3206fcd0e423a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7e696bf093105cc712d4f844.webp",
+   "question": "In the figure, \\(AOB\\) is a straight line. \\(\\angle COE=\\)\n\n\\includegraphics[width=176px]{consolidation-93c725bf05ff8dba4a5a3fa7.webp}",
+   "options": {
+    "A": "\\(20^\\circ\\)",
+    "B": "\\(40^\\circ\\)",
+    "C": "\\(80^\\circ\\)",
+    "D": "\\(100^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-93c725bf05ff8dba4a5a3fa7.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q42": {
+  "zh-HK": {
+   "replaces": "consolidation-d4f6b4419a423cef35c1f475.webp",
+   "question": "圖中，\\(AB\\) 與 \\(CD\\) 相交於 \\(O\\) 點。求 \\(\\angle COE\\)。\n\n\\includegraphics[width=178px]{consolidation-c325c09ab306647c413f8411.webp}",
+   "options": {
+    "A": "\\(12^\\circ\\)",
+    "B": "\\(16^\\circ\\)",
+    "C": "\\(48^\\circ\\)",
+    "D": "\\(64^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-c325c09ab306647c413f8411.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c7acb4c643176248ef231c7b.webp",
+   "question": "In the figure, \\(AB\\) and \\(CD\\) intersect at point \\(O\\).\n\nFind \\(\\angle COE\\).\n\n\\includegraphics[width=178px]{consolidation-9bddcf2e064cd84bad4a5494.webp}",
+   "options": {
+    "A": "\\(12^\\circ\\)",
+    "B": "\\(16^\\circ\\)",
+    "C": "\\(48^\\circ\\)",
+    "D": "\\(64^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-9bddcf2e064cd84bad4a5494.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q43": {
+  "en": {
+   "replaces": "consolidation-a863c21ceda65bd2afc01081.webp",
+   "question": "In the figure, \\(y=\\)\n\n\\includegraphics[width=153px]{consolidation-75f728c635f604e2647e5de5.webp}",
+   "options": {
+    "A": "\\(24^\\circ\\)",
+    "B": "\\(48^\\circ\\)",
+    "C": "\\(72^\\circ\\)",
+    "D": "\\(88^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-75f728c635f604e2647e5de5.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q44": {
+  "zh-HK": {
+   "replaces": "consolidation-e8639b8005d7689eb40a0168.webp",
+   "question": "圖中，\\(AOB\\) 是一條直線。求 \\(x\\) 和 \\(y\\)。\n\n\\includegraphics[width=175px]{consolidation-b26be03238942f2a367a8217.webp}",
+   "options": {
+    "A": "\\(x=146^\\circ\\)，\\(y=35^\\circ\\)",
+    "B": "\\(x=146^\\circ\\)，\\(y=34^\\circ\\)",
+    "C": "\\(x=145^\\circ\\)，\\(y=35^\\circ\\)",
+    "D": "\\(x=145^\\circ\\)，\\(y=34^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-b26be03238942f2a367a8217.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d1018cb1f66717520f426d5c.webp",
+   "question": "In the figure, \\(AOB\\) is a straight line. Find \\(x\\) and \\(y\\).\n\n\\includegraphics[width=175px]{consolidation-cc72c79f3f8882d50c8ad397.webp}",
+   "options": {
+    "A": "\\(x=146^\\circ\\), \\(y=35^\\circ\\)",
+    "B": "\\(x=146^\\circ\\), \\(y=34^\\circ\\)",
+    "C": "\\(x=145^\\circ\\), \\(y=35^\\circ\\)",
+    "D": "\\(x=145^\\circ\\), \\(y=34^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-cc72c79f3f8882d50c8ad397.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q45": {
+  "zh-HK": {
+   "replaces": "consolidation-11bf54547ba8d5f8f356b0ce.webp",
+   "question": "圖中，\\(ABCD\\)、\\(EBFG\\) 和 \\(HFCI\\) 都是直線。求 \\(\\angle HFG\\)。\n\n\\includegraphics[width=194px]{consolidation-160ea29d93179f461a5a407a.webp}",
+   "options": {
+    "A": "\\(18^\\circ\\)",
+    "B": "\\(36^\\circ\\)",
+    "C": "\\(54^\\circ\\)",
+    "D": "\\(66^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-160ea29d93179f461a5a407a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d70947a45d9f240f4b77e35f.webp",
+   "question": "In the figure, \\(ABCD\\), \\(EBFG\\) and \\(HFCI\\) are straight lines.\n\nFind \\(\\angle HFG\\).\n\n\\includegraphics[width=194px]{consolidation-6bc6f0d46b4189e8075610d3.webp}",
+   "options": {
+    "A": "\\(18^\\circ\\)",
+    "B": "\\(36^\\circ\\)",
+    "C": "\\(54^\\circ\\)",
+    "D": "\\(66^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-6bc6f0d46b4189e8075610d3.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q46": {
+  "zh-HK": {
+   "replaces": "consolidation-a8d5c6f68ded8f2db2c3fc9a.webp",
+   "question": "圖中，\\(ABCD\\)、\\(EFGH\\)、\\(IBFJ\\) 和 \\(KCGL\\) 都是直線。\\(a+b+c+d=\\)\n\n\\includegraphics[width=246px]{consolidation-865ae7ad7eccb7a1b12e1d95.webp}",
+   "options": {
+    "A": "\\(160^\\circ\\)",
+    "B": "\\(180^\\circ\\)",
+    "C": "\\(360^\\circ\\)",
+    "D": "\\(540^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-865ae7ad7eccb7a1b12e1d95.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-fe797ba25dac9ac5c062bf2c.webp",
+   "question": "In the figure, \\(ABCD\\), \\(EFGH\\), \\(IBFJ\\) and \\(KCGL\\) are straight lines. \\(a+b+c+d=\\)\n\n\\includegraphics[width=246px]{consolidation-1bc46ff60fca0b4f1f5418cc.webp}",
+   "options": {
+    "A": "\\(160^\\circ\\)",
+    "B": "\\(180^\\circ\\)",
+    "C": "\\(360^\\circ\\)",
+    "D": "\\(540^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-1bc46ff60fca0b4f1f5418cc.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-7ce09a550036480cd82ce294.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=136px]{consolidation-628519db9575c72da346c13d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-628519db9575c72da346c13d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-55d63efeaf78352a12fb142f.webp",
+   "question": "Find the unknown.\n\n\\includegraphics[width=136px]{consolidation-5596285efad3227ae023f2ce.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5596285efad3227ae023f2ce.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-112327cfaaa4397680c031c1.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=168px]{consolidation-2e64e949bdbc4ad40c27cebc.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2e64e949bdbc4ad40c27cebc.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0d94a13c3366a2ab957929a8.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=168px]{consolidation-286ebe5d55eaf3712508b85f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-286ebe5d55eaf3712508b85f.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-1d0744d24a8a232c1452827f.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=175px]{consolidation-bef9a21b3637ddb78fbea9a1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-bef9a21b3637ddb78fbea9a1.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-5922d545000b41b9fca67ac0.webp",
+   "question": "求未知量。\n\n\\includegraphics[width=172px]{consolidation-130bcde641edad47556028c8.webp}\n\n\\(BCD\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-130bcde641edad47556028c8.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-478f8f047c21d0b4530b5477.webp",
+   "question": "Find the unknown(s).\n\n\\includegraphics[width=172px]{consolidation-71951a88ce772397ba87612b.webp}\n\n\\(BCD\\) is a straight line.",
+   "options": null,
+   "figures": [
+    "consolidation-71951a88ce772397ba87612b.webp"
+   ]
+  }
+ }
+}

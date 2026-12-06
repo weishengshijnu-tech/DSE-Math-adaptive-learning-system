@@ -1,0 +1,190 @@
+{
+ "C1B-08-S1-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-c6220185ace4ace3f3a3de56.webp",
+   "question": "已知 \\(m\\) 和 \\(n\\) 互為補角。若 \\(m\\) 是 \\(n\\) 的三分之二，求 \\(m\\) 和 \\(n\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-56c63fb87c37fb8dc44f9dce.webp",
+   "question": "It is given that \\(m\\) and \\(n\\) are supplementary angles. If \\(m\\) is two-thirds of \\(n\\), find \\(m\\) and \\(n\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-08-S1-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-7c676731f4a932de6f8585f2.webp",
+   "question": "在 \\(\\triangle PQR\\) 中，\\(\\angle P = x\\)、\\(\\angle Q = 3x\\) 和 \\(\\angle R = 5x\\)。求 \\(\\angle P\\)、\\(\\angle Q\\) 和 \\(\\angle R\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-7a4bff35497df75619e7daf2.webp",
+   "question": "In \\(\\triangle PQR\\), \\(\\angle P = x\\), \\(\\angle Q = 3x\\) and \\(\\angle R = 5x\\). Find \\(\\angle P\\), \\(\\angle Q\\) and \\(\\angle R\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-08-S1-Q38": {
+  "zh-HK": {
+   "replaces": "consolidation-a60c5b4494e4cb517b1ee3bd.webp",
+   "question": "在 \\(\\triangle ABC\\) 中，\\(\\angle B\\) 較 \\(\\angle A\\) 大 \\(12^\\circ\\) 和 \\(\\angle C\\) 較 \\(\\angle A\\) 大 \\(36^\\circ\\)。求 \\(\\angle A\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-517413e1cf08dcc2a801e641.webp",
+   "question": "In \\(\\triangle ABC\\), \\(\\angle B\\) is greater than \\(\\angle A\\) by \\(12^\\circ\\) and \\(\\angle C\\) is greater than \\(\\angle A\\) by \\(36^\\circ\\). Find \\(\\angle A\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-08-S1-Q39": {
+  "zh-HK": {
+   "replaces": "consolidation-31424e732c6d9f0c78bb32b3.webp",
+   "question": "在 \\(\\triangle ABC\\) 中，\\(\\angle A = 60^\\circ\\)、\\(\\angle B = 2y\\) 和 \\(\\angle C = 4y\\)。哪個角最大？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-5a34a747c6d2d2ac46396812.webp",
+   "question": "In \\(\\triangle ABC\\), \\(\\angle A = 60^\\circ\\), \\(\\angle B = 2y\\) and \\(\\angle C = 4y\\). Which angle is the largest? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-08-S1-Q40": {
+  "zh-HK": {
+   "replaces": "consolidation-25367dae01ff3526c720467f.webp",
+   "question": "在 \\(\\triangle XYZ\\) 中，\\(\\angle X = 3m\\)、\\(\\angle Y = 2m + 20^\\circ\\) 和 \\(\\angle Z = 4m - 20^\\circ\\)。睎嵐宣稱 \\(\\triangle XYZ\\) 中三個角的大小都相等。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-d0869ef8c95e79bac0532729.webp",
+   "question": "In \\(\\triangle XYZ\\), \\(\\angle X = 3m\\), \\(\\angle Y = 2m + 20^\\circ\\) and \\(\\angle Z = 4m - 20^\\circ\\). Jessica claims that the three angles of \\(\\triangle XYZ\\) are of the same size. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-08-S1-Q41": {
+  "zh-HK": {
+   "replaces": "consolidation-48c36913d48ad9ee1297f60f.webp",
+   "question": "圖中，\\(BCD\\) 是一條直線。\\(E\\) 和 \\(F\\) 分別是 \\(AB\\) 和 \\(BC\\) 上的點，使 \\(EF\\) 垂直於 \\(BC\\)。已知 \\(\\angle AEF = 130^\\circ\\) 和 \\(\\angle ACD = 112^\\circ\\)。求 \\(\\angle BAC\\)。\n\n\\includegraphics[width=198px]{consolidation-45b9f26958dd302b8509f752.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-45b9f26958dd302b8509f752.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-27c8c2f017270fb72607d4d7.webp",
+   "question": "In the figure, \\(BCD\\) is a straight line. \\(E\\) and \\(F\\) are points lying on \\(AB\\) and \\(BC\\) respectively such that \\(EF\\) is perpendicular to \\(BC\\). It is given that \\(\\angle AEF = 130^\\circ\\) and \\(\\angle ACD = 112^\\circ\\). Find \\(\\angle BAC\\).\n\n\\includegraphics[width=198px]{consolidation-779ebb1d04a348e4d9310805.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-779ebb1d04a348e4d9310805.webp"
+   ]
+  }
+ },
+ "C1B-08-S1-Q42": {
+  "zh-HK": {
+   "replaces": "consolidation-2536acef06c970316133427b.webp",
+   "question": "圖中，\\(AEF\\) 是一條直線，\\(AD\\) 與 \\(BE\\) 相交於 \\(C\\) 點。已知 \\(\\angle ADE = \\angle DAE = \\angle ABC\\)、\\(\\angle DEF = 46^\\circ\\) 和 \\(\\angle BCD = 105^\\circ\\)。求 \\(\\angle DAB\\)。\n\n\\includegraphics[width=169px]{consolidation-3fc9e5e58ac51b8d7ebcc028.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3fc9e5e58ac51b8d7ebcc028.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7aabf565809e1ac13d5bcf86.webp",
+   "question": "In the figure, \\(AEF\\) is a straight line, \\(AD\\) and \\(BE\\) intersect at point \\(C\\). It is given that \\(\\angle ADE = \\angle DAE = \\angle ABC\\), \\(\\angle DEF = 46^\\circ\\) and \\(\\angle BCD = 105^\\circ\\). Find \\(\\angle DAB\\).\n\n\\includegraphics[width=169px]{consolidation-70028d7c682ab6b59b223d35.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-70028d7c682ab6b59b223d35.webp"
+   ]
+  }
+ },
+ "C1B-08-S1-Q43": {
+  "zh-HK": {
+   "replaces": "consolidation-55aedd0527a1ffe270cc2bc1.webp",
+   "question": "圖中，\\(D\\) 是 \\(AB\\) 上的一點，使 \\(\\angle BDC = 98^\\circ\\)。已知 \\(\\angle DBC\\) 較 \\(\\angle ACD\\) 小 \\(1^\\circ\\) 和 \\(\\angle BAC\\) 較 \\(\\angle ACD\\) 大 \\(6^\\circ\\)。求 \\(\\angle DCB\\)。\n\n\\includegraphics[width=152px]{consolidation-671e3876a3b9815c34655fd5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-671e3876a3b9815c34655fd5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-bb2d43d126b357ffdf85621b.webp",
+   "question": "In the figure, \\(D\\) is a point lying on \\(AB\\) such that \\(\\angle BDC = 98^\\circ\\). It is given that \\(\\angle DBC\\) is less than \\(\\angle ACD\\) by \\(1^\\circ\\) and \\(\\angle BAC\\) is greater than \\(\\angle ACD\\) by \\(6^\\circ\\). Find \\(\\angle DCB\\).\n\n\\includegraphics[width=152px]{consolidation-da2cc752283f6e54da0c995a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-da2cc752283f6e54da0c995a.webp"
+   ]
+  }
+ },
+ "C1B-08-S1-Q44": {
+  "zh-HK": {
+   "replaces": "consolidation-0d0d2dffd3286c6c33bd7de2.webp",
+   "question": "圖中，\\(D\\) 是 \\(CA\\) 上的一點，使 \\(BD \\perp CA\\)。若 \\(\\angle CAB\\) 較 \\(\\angle ABD\\) 大 \\(6^\\circ\\) 和 \\(\\angle CAB\\) 是 \\(\\angle BCA\\) 的四分之三，求 \\(\\angle DBC\\)。\n\n\\includegraphics[width=149px]{consolidation-532ab27060cf17d94b3e908c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-532ab27060cf17d94b3e908c.webp"
+   ]
+  }
+ },
+ "C1B-08-S1-Q45": {
+  "zh-HK": {
+   "replaces": "consolidation-1262197ff21f35e4f178a4ef.webp",
+   "question": "圖中，\\(AE\\) 與 \\(BD\\) 相交於 \\(C\\) 點。已知 \\(\\angle CAB = 2a\\)、\\(\\angle ABC = a + 16^\\circ\\)、\\(\\angle EDC = 3a - 34^\\circ\\)、\\(\\angle CED = a + 20^\\circ\\) 和 \\(\\angle BCE = 2b\\)。求 \\(a\\) 和 \\(b\\)。\n\n\\includegraphics[width=165px]{consolidation-71e6c24a91129399d8dffac8.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-71e6c24a91129399d8dffac8.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-6bdeef0ed00f6595fd42d6a2.webp",
+   "question": "In the figure, \\(AE\\) and \\(BD\\) intersect at point \\(C\\). It is given that \\(\\angle CAB = 2a\\), \\(\\angle ABC = a + 16^\\circ\\), \\(\\angle EDC = 3a - 34^\\circ\\), \\(\\angle CED = a + 20^\\circ\\) and \\(\\angle BCE = 2b\\). Find \\(a\\) and \\(b\\).\n\n\\includegraphics[width=165px]{consolidation-f011e657e52a7d32d333301a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f011e657e52a7d32d333301a.webp"
+   ]
+  }
+ },
+ "C1B-08-S1-Q46": {
+  "zh-HK": {
+   "replaces": "consolidation-31065420cd1c169ca0cd9f38.webp",
+   "question": "圖中，\\(CDE\\) 是一條直線。\\(B\\) 是 \\(AC\\) 上的一點，使 \\(BD\\) 平分 \\(\\angle ADC\\)。已知 \\(\\angle DAC = \\angle ADB\\) 和 \\(\\angle ACD = \\angle ADC\\)。求 \\(\\angle ADE\\)。\n\n\\includegraphics[width=156px]{consolidation-87ae4a7eb569169867ac1075.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-87ae4a7eb569169867ac1075.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-88b140f63b4b54b53450024b.webp",
+   "question": "In the figure, \\(CDE\\) is a straight line. \\(B\\) is a point lying on \\(AC\\) such that \\(BD\\) bisects \\(\\angle ADC\\). It is given that \\(\\angle DAC = \\angle ADB\\) and \\(\\angle ACD = \\angle ADC\\). Find \\(\\angle ADE\\).\n\n\\includegraphics[width=156px]{consolidation-4f61917acb0533f32221f4e1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4f61917acb0533f32221f4e1.webp"
+   ]
+  }
+ },
+ "C1B-08-S1-Q47": {
+  "zh-HK": {
+   "replaces": "consolidation-d1615896474a3f70e48ea341.webp",
+   "question": "圖中，\\(D\\) 是 \\(AB\\) 上的一點，使 \\(CD\\) 平分 \\(\\angle ACB\\)，而 \\(E\\) 是 \\(CD\\) 上的一點，使 \\(BE\\) 平分 \\(\\angle CBD\\)。若 \\(\\angle CAB = 52^\\circ\\)，求 \\(\\angle BED\\)。\n\n\\includegraphics[width=208px]{consolidation-285fefaa9023641d8a532ba8.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-285fefaa9023641d8a532ba8.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f296a549c92ef93f3aa4ffef.webp",
+   "question": "In the figure, \\(D\\) is a point lying on \\(AB\\) such that \\(CD\\) bisects \\(\\angle ACB\\) and \\(E\\) is a point lying on \\(CD\\) such that \\(BE\\) bisects \\(\\angle CBD\\). If \\(\\angle CAB = 52^\\circ\\), find \\(\\angle BED\\).\n\n\\includegraphics[width=208px]{consolidation-a5793e2980f6ca9981e8e7fb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a5793e2980f6ca9981e8e7fb.webp"
+   ]
+  }
+ }
+}

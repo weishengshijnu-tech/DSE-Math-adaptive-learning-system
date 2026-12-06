@@ -1,0 +1,160 @@
+{
+ "C1B-11-S4-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-91432175c287df97658051f1.webp",
+   "question": "判斷以下各對圖形是否全等。\n\n\\includegraphics[width=220px]{consolidation-77713423f8d63ec1165aa4bd.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-77713423f8d63ec1165aa4bd.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2bba52c5c67f139be3380f1c.webp",
+   "question": "Determine whether each of the following pairs of figures are congruent.\n\n\\includegraphics[width=220px]{consolidation-443190d8773c325da28a3c9a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-443190d8773c325da28a3c9a.webp"
+   ]
+  }
+ },
+ "C1B-11-S4-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-b1ad50b9ec13a148c8ebaef5.webp",
+   "question": "判斷以下各對圖形是否全等。\n\n\\includegraphics[width=263px]{consolidation-7b6eeeb0ee6c9cf8b87a3d32.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7b6eeeb0ee6c9cf8b87a3d32.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-37fb5a56593bb47c495fbb38.webp",
+   "question": "Determine whether each of the following pairs of figures are congruent.\n\n\\includegraphics[width=262px]{consolidation-4c7477f9ec2df2e0b1f0389a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4c7477f9ec2df2e0b1f0389a.webp"
+   ]
+  }
+ },
+ "C1B-11-S4-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-692dbf1ff99ab05f8c71d674.webp",
+   "question": "判斷以下各對圖形是否全等。\n\n\\includegraphics[width=234px]{consolidation-374cd0b2289442caa4f6da58.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-374cd0b2289442caa4f6da58.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-42552530b641fe2ec5daf6f1.webp",
+   "question": "Determine whether each of the following pairs of figures are congruent.\n\n\\includegraphics[width=234px]{consolidation-ae8a6024a0750f04b53e9227.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ae8a6024a0750f04b53e9227.webp"
+   ]
+  }
+ },
+ "C1B-11-S4-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-05f2d6c145d7ba5bfb0410bc.webp",
+   "question": "判斷以下各對圖形是否全等。\n\n\\includegraphics[width=265px]{consolidation-ac7fcf13a681b8c5b4aefb41.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ac7fcf13a681b8c5b4aefb41.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7e31bf055d661e66457c7d45.webp",
+   "question": "Determine whether each of the following pairs of figures are congruent.\n\n\\includegraphics[width=265px]{consolidation-742eb86adfb2ea84b9a5b357.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-742eb86adfb2ea84b9a5b357.webp"
+   ]
+  }
+ },
+ "C1B-11-S4-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-5d0f6a14e13215118518dd03.webp",
+   "question": "判斷以下各對圖形是否全等。\n\n\\includegraphics[width=258px]{consolidation-69f6be4f974eb7728f72b72f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-69f6be4f974eb7728f72b72f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8ede10a1cb6766cb67af408d.webp",
+   "question": "Determine whether each of the following pairs of figures are congruent.\n\n\\includegraphics[width=255px]{consolidation-7eb611c25c1ee659c6c2566f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7eb611c25c1ee659c6c2566f.webp"
+   ]
+  }
+ },
+ "C1B-11-S4-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-4624a39c294eded12de9bf6d.webp",
+   "question": "判斷以下各對圖形是否全等。\n\n\\includegraphics[width=231px]{consolidation-9e2a500a2fb76c9b93ef9e22.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9e2a500a2fb76c9b93ef9e22.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-43abdc2aca6f6c15faf03ed6.webp",
+   "question": "Determine whether each of the following pairs of figures are congruent.\n\n\\includegraphics[width=224px]{consolidation-f8e155046e17eab94e6bd045.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f8e155046e17eab94e6bd045.webp"
+   ]
+  }
+ },
+ "C1B-11-S4-Q9": {
+  "en": {
+   "replaces": "consolidation-5ea236f9843a4b46ac17240f.webp",
+   "question": "In the figure, the pentagons \\(ABCDE\\) and \\(PQRST\\) are congruent. Find\n\n\\includegraphics[width=295px]{consolidation-08c35ed4bd993ebeef12a72e.webp}\n\n(a) \\(RS\\),\n\n(b) \\(DE\\),\n\n(c) \\(\\angle PQR\\).",
+   "options": null,
+   "figures": [
+    "consolidation-08c35ed4bd993ebeef12a72e.webp"
+   ]
+  }
+ },
+ "C1B-12-S1-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-2259be46fa8e38b221b6d3b8.webp",
+   "question": "判斷以下數據是數值數據還是非數值數據。\n\n(a) 不同故事書的字數\n\n(b) \\(20\\) 名學生最喜愛的電影\n\n(c) 山的高度\n\n(d) 影片的點擊率\n\n(e) 某組人士擁有的智能電話的品牌\n\n(f) 不同食物的味道",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-12-S1-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-a5a83c89db4c8925f3655301.webp",
+   "question": "以下數據是 \\(20\\) 個家庭擁有的寵物數目：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}\\hline \\(0\\) & \\(2\\) & \\(1\\) & \\(1\\) & \\(2\\) & \\(3\\) & \\(2\\) & \\(1\\) & \\(2\\) & \\(0\\) \\\\ \\hline \\(2\\) & \\(3\\) & \\(1\\) & \\(0\\) & \\(4\\) & \\(0\\) & \\(1\\) & \\(1\\) & \\(0\\) & \\(4\\) \\\\ \\hline\\end{tabular}\n\n(a) 為以上數據製作一個頻數分佈表。\n\n(b) 擁有最少 \\(1\\) 隻寵物的家庭佔整體的百分之幾？\n\n(c) 擁有多於 \\(2\\) 隻寵物的家庭佔整體的百分之幾？",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-12-S1-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-436c4e32b4b7df3691b57506.webp",
+   "question": "以下是 \\(20\\) 名學生在某考試中獲得的評級：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}\\hline \\(A\\) & \\(C\\) & \\(C\\) & \\(B\\) & \\(C\\) & \\(A\\) & \\(D\\) & \\(B\\) & \\(E\\) & \\(D\\) \\\\ \\hline \\(C\\) & \\(D\\) & \\(E\\) & \\(B\\) & \\(A\\) & \\(B\\) & \\(E\\) & \\(A\\) & \\(F\\) & \\(C\\) \\\\ \\hline\\end{tabular}\n\n(a) 為以上數據製作一個頻數分佈表。\n\n(b) 獲得 \\(D\\) 級或以下的學生佔整體的百分之幾？\n\n(c) 獲得 \\(B\\) 級或 \\(C\\) 級的學生被視為成績良好。成績良好的學生佔整體的百分之幾？",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-12-S1-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-a96eef36294e49f22b6d5362.webp",
+   "question": "根據某店 \\(40\\) 天的每日盈利的記錄，製成了以下兩個頻數分佈表：\n\n\\begin{tabular}{|c|c|}\\hline 每日盈利 (\\$) & 頻數 \\\\ \\hline \\(0 - 499\\) & \\(4\\) \\\\ \\hline \\(500 - 999\\) & \\(a\\) \\\\ \\hline \\(1000 - 1499\\) & \\(9\\) \\\\ \\hline \\(1500 - 1999\\) & \\(c\\) \\\\ \\hline \\(2000 - 2499\\) & \\(6\\) \\\\ \\hline \\(2500 - 2999\\) & \\(d\\) \\\\ \\hline\\end{tabular}\n\n\\begin{tabular}{|c|c|}\\hline 每日盈利 (\\$) & 頻數 \\\\ \\hline \\(0 - 999\\) & \\(11\\) \\\\ \\hline \\(1000 - 1999\\) & \\(b\\) \\\\ \\hline \\(2000 - 2999\\) & \\(12\\) \\\\ \\hline\\end{tabular}\n\n(a) 求 \\(a\\)、\\(b\\)、\\(c\\) 和 \\(d\\) 的值。\n\n(b) 該店獲得盈利 \\$1500 或以上的日子佔整體的百分之幾？",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-12-S1-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-d5430890fe94205f81a3bc70.webp",
+   "question": "根據 \\(50\\) 名參加了一項時間挑戰賽的參加者完成任務的時間記錄，製成了以下兩個頻數分佈表：\n\n\\begin{tabular}{|c|c|}\\hline 完成時間（秒） & 頻數 \\\\ \\hline \\(61 - 90\\) & \\(a\\) \\\\ \\hline \\(91 - 120\\) & \\(10\\) \\\\ \\hline \\(121 - 150\\) & \\(17\\) \\\\ \\hline \\(151 - 180\\) & \\(c\\) \\\\ \\hline \\(181 - 210\\) & \\(c\\) \\\\ \\hline \\(211 - 240\\) & \\(3\\) \\\\ \\hline\\end{tabular}\n\n\\begin{tabular}{|c|c|}\\hline 完成時間（秒） & 頻數 \\\\ \\hline \\(61 - 150\\) & \\(29\\) \\\\ \\hline \\(151 - 240\\) & \\(b\\) \\\\ \\hline\\end{tabular}\n\n(a) 求 \\(a\\)、\\(b\\) 和 \\(c\\) 的值。\n\n(b) 若參加者在 \\(2\\) 分鐘內完成任務，該參加者可獲得一份禮物。獲得禮物的參加者佔整體的百分之幾？",
+   "options": null,
+   "figures": []
+  }
+ }
+}

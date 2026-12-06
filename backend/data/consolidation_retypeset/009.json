@@ -1,0 +1,257 @@
+{
+ "C1B-08-S1-Q48": {
+  "zh-HK": {
+   "replaces": "consolidation-244e308e4fe44e12b669233a.webp",
+   "question": "圖中，\\(ABCD\\) 是一個凹四邊形。已知 \\(\\angle DAB = 2x - 14^\\circ\\)、\\(\\angle ABC = x + 2^\\circ\\)、\\(\\angle BCD = x - 10^\\circ\\) 和 \\(\\angle CDA = 3x + 18^\\circ\\)。求 \\(\\angle CDA\\)。\n\n\\includegraphics[width=182px]{consolidation-4f4daddcba2e506c88dcf2a7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4f4daddcba2e506c88dcf2a7.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1a5a8c08ad3f2a1fda2fa1eb.webp",
+   "question": "In the figure, \\(ABCD\\) is a concave quadrilateral. It is given that \\(\\angle DAB = 2x - 14^\\circ\\), \\(\\angle ABC = x + 2^\\circ\\), \\(\\angle BCD = x - 10^\\circ\\) and \\(\\angle CDA = 3x + 18^\\circ\\). Find \\(\\angle CDA\\).\n\n\\includegraphics[width=182px]{consolidation-742782baf6b210ad051b3d35.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-742782baf6b210ad051b3d35.webp"
+   ]
+  }
+ },
+ "C1B-08-S1-Q49": {
+  "zh-HK": {
+   "replaces": "consolidation-98f7386bcbdb62e333428542.webp",
+   "question": "圖中，\\(ABC\\)、\\(DEB\\)、\\(EFG\\) 和 \\(FCH\\) 都是直線。已知 \\(\\angle DBA = 95^\\circ\\) 和 \\(\\angle HFG = 90^\\circ\\)。求 \\(\\angle BEF + \\angle FCB\\)。\n\n\\includegraphics[width=203px]{consolidation-3aa9d864a4f23909ec3ef324.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3aa9d864a4f23909ec3ef324.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9b516e961ffa7cdacf710ba0.webp",
+   "question": "In the figure, \\(ABC\\), \\(DEB\\), \\(EFG\\) and \\(FCH\\) are straight lines. It is given that \\(\\angle DBA = 95^\\circ\\) and \\(\\angle HFG = 90^\\circ\\). Find \\(\\angle BEF + \\angle FCB\\).\n\n\\includegraphics[width=203px]{consolidation-fe98b4f77d0f4b23dc60819c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-fe98b4f77d0f4b23dc60819c.webp"
+   ]
+  }
+ },
+ "C1B-08-S1-Q50": {
+  "zh-HK": {
+   "replaces": "consolidation-19921a23d40a2fd652ad7634.webp",
+   "question": "在 \\(\\triangle ABC\\) 中，\\(\\angle ABC = 68^\\circ\\) 和 \\(\\angle BCA = 72^\\circ\\)。\\(P\\) 和 \\(Q\\) 分別是 \\(AB\\) 和 \\(AC\\) 上的點，使 \\(QP \\perp AB\\)。求 \\(\\angle AQP\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-7613b2f79ecf6e1be3372c66.webp",
+   "question": "In \\(\\triangle ABC\\), \\(\\angle ABC = 68^\\circ\\) and \\(\\angle BCA = 72^\\circ\\). \\(P\\) and \\(Q\\) are points lying on \\(AB\\) and \\(AC\\) respectively such that \\(QP \\perp AB\\). Find \\(\\angle AQP\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-08-S1-Q51": {
+  "zh-HK": {
+   "replaces": "consolidation-def4fe80df73e82434ab91cd.webp",
+   "question": "在 \\(\\triangle PQR\\) 中，\\(S\\) 是 \\(PR\\) 上的點，使 \\(\\angle PQS = \\angle RQS = 16^\\circ\\)。已知 \\(\\angle QPR\\) 是 \\(\\angle QSR\\) 的四分之三。求 \\(\\angle PRQ\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-2d8dc15f567d75014cfc8895.webp",
+   "question": "In \\(\\triangle PQR\\), \\(S\\) is a point lying on \\(PR\\) such that \\(\\angle PQS = \\angle RQS = 16^\\circ\\). It is given that \\(\\angle QPR\\) is three-fourths of \\(\\angle QSR\\). Find \\(\\angle PRQ\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C1B-08-S1-Q52": {
+  "zh-HK": {
+   "replaces": "consolidation-9d355d4a7a2bedf411a09e3d.webp",
+   "question": "圖中，\\(x =\\)\n\n\\includegraphics[width=186px]{consolidation-eb17412826d953415b6facb1.webp}",
+   "options": {
+    "A": "\\(18^\\circ\\)",
+    "B": "\\(21^\\circ\\)",
+    "C": "\\(36^\\circ\\)",
+    "D": "\\(90^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-eb17412826d953415b6facb1.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ba893c404556d01042b13bb9.webp",
+   "question": "In the figure, \\(x =\\)\n\n\\includegraphics[width=182px]{consolidation-df0aae08959d751a7a768721.webp}",
+   "options": {
+    "A": "\\(18^\\circ\\)",
+    "B": "\\(21^\\circ\\)",
+    "C": "\\(36^\\circ\\)",
+    "D": "\\(90^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-df0aae08959d751a7a768721.webp"
+   ]
+  }
+ },
+ "C1B-08-S1-Q53": {
+  "zh-HK": {
+   "replaces": "consolidation-a5292542325728c861239637.webp",
+   "question": "圖中，\\(y =\\)\n\n\\includegraphics[width=182px]{consolidation-f11187c2bda6f4674ad481a0.webp}",
+   "options": {
+    "A": "\\(20^\\circ\\)",
+    "B": "\\(22^\\circ\\)",
+    "C": "\\(40^\\circ\\)",
+    "D": "\\(110^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-f11187c2bda6f4674ad481a0.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a5da08a6b46e6a7a84ae61b3.webp",
+   "question": "In the figure, \\(y =\\)\n\n\\includegraphics[width=182px]{consolidation-76b06345163cd08066963dd5.webp}",
+   "options": {
+    "A": "\\(20^\\circ\\)",
+    "B": "\\(22^\\circ\\)",
+    "C": "\\(40^\\circ\\)",
+    "D": "\\(110^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-76b06345163cd08066963dd5.webp"
+   ]
+  }
+ },
+ "C1B-08-S1-Q54": {
+  "zh-HK": {
+   "replaces": "consolidation-01d1d090bc556c2eb26bd730.webp",
+   "question": "圖中，\\(\\angle ADE =\\)\n\n\\includegraphics[width=172px]{consolidation-907d12b29668cada2a57d799.webp}",
+   "options": {
+    "A": "\\(x + y\\)",
+    "B": "\\(y + z\\)",
+    "C": "\\(x + y + z\\)",
+    "D": "\\(x + y - z\\)"
+   },
+   "figures": [
+    "consolidation-907d12b29668cada2a57d799.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9e8f68a1554432d9fcf880f1.webp",
+   "question": "In the figure, \\(\\angle ADE =\\)\n\n\\includegraphics[width=172px]{consolidation-88f81ea68620e2525310bf54.webp}",
+   "options": {
+    "A": "\\(x + y\\)",
+    "B": "\\(y + z\\)",
+    "C": "\\(x + y + z\\)",
+    "D": "\\(x + y - z\\)"
+   },
+   "figures": [
+    "consolidation-88f81ea68620e2525310bf54.webp"
+   ]
+  }
+ },
+ "C1B-08-S1-Q55": {
+  "zh-HK": {
+   "replaces": "consolidation-b39d40d9795b7849cd52c22e.webp",
+   "question": "圖中，\\(\\angle ACD =\\)\n\n\\includegraphics[width=147px]{consolidation-cd87c90c9df6b0e16c2dd13b.webp}",
+   "options": {
+    "A": "\\(x + y + z\\)",
+    "B": "\\(90^\\circ - x + y - z\\)",
+    "C": "\\(90^\\circ - x - y - z\\)",
+    "D": "\\(180^\\circ - x + y - z\\)"
+   },
+   "figures": [
+    "consolidation-cd87c90c9df6b0e16c2dd13b.webp"
+   ]
+  }
+ },
+ "C1B-08-S1-Q56": {
+  "zh-HK": {
+   "replaces": "consolidation-527b6cff6ea6af4710ff322e.webp",
+   "question": "圖中，\\(DC\\) 平分 \\(\\angle BCA\\) 而 \\(DA\\) 平分 \\(\\angle CAB\\)。求 \\(\\angle ABC\\)。\n\n\\includegraphics[width=172px]{consolidation-6233a20922073310d0506f7f.webp}",
+   "options": {
+    "A": "\\(52^\\circ\\)",
+    "B": "\\(59^\\circ\\)",
+    "C": "\\(62^\\circ\\)",
+    "D": "\\(69^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-6233a20922073310d0506f7f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ae26a83f5913c73c47ae4f4d.webp",
+   "question": "In the figure, \\(DC\\) bisects \\(\\angle BCA\\) and \\(DA\\) bisects \\(\\angle CAB\\). Find \\(\\angle ABC\\).\n\n\\includegraphics[width=172px]{consolidation-76aa18364b4bbb2560d4398a.webp}",
+   "options": {
+    "A": "\\(52^\\circ\\)",
+    "B": "\\(59^\\circ\\)",
+    "C": "\\(62^\\circ\\)",
+    "D": "\\(69^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-76aa18364b4bbb2560d4398a.webp"
+   ]
+  }
+ },
+ "C1B-08-S1-Q57": {
+  "zh-HK": {
+   "replaces": "consolidation-5a582fd9f06e8679826cd3ea.webp",
+   "question": "圖中，\\(x =\\)\n\n\\includegraphics[width=153px]{consolidation-73fd6adac6b62d3969a5d0f1.webp}",
+   "options": {
+    "A": "\\(46^\\circ\\)",
+    "B": "\\(65^\\circ\\)",
+    "C": "\\(69^\\circ\\)",
+    "D": "\\(91^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-73fd6adac6b62d3969a5d0f1.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e95f200479e62578f119742d.webp",
+   "question": "In the figure, \\(x =\\)\n\n\\includegraphics[width=153px]{consolidation-981fca2fac3dda0a592f3d4f.webp}",
+   "options": {
+    "A": "\\(46^\\circ\\)",
+    "B": "\\(65^\\circ\\)",
+    "C": "\\(69^\\circ\\)",
+    "D": "\\(91^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-981fca2fac3dda0a592f3d4f.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-b4b5607d3747552bd297945d.webp",
+   "question": "\\includegraphics[width=154px]{consolidation-5bd700468732b5b67a7419c5.webp}\n\n\\(AOB\\) 和 \\(COD\\) 都是直線。求未知量。",
+   "options": null,
+   "figures": [
+    "consolidation-5bd700468732b5b67a7419c5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ca357945d3df44dc51c9fdbb.webp",
+   "question": "\\includegraphics[width=168px]{consolidation-e34633c01301eddc490819f4.webp}\n\n\\(AOB\\) and \\(COD\\) are straight lines. Find the unknown(s).",
+   "options": null,
+   "figures": [
+    "consolidation-e34633c01301eddc490819f4.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-692f589b907b81fa2300ed11.webp",
+   "question": "\\includegraphics[width=144px]{consolidation-8f77f36c52f2702575213f0c.webp}\n\n\\(AOB\\) 和 \\(COD\\) 都是直線。求未知量。",
+   "options": null,
+   "figures": [
+    "consolidation-8f77f36c52f2702575213f0c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5309155e41550fc488d99d44.webp",
+   "question": "\\includegraphics[width=150px]{consolidation-41278d67e43b1dce0e4f5c98.webp}\n\n\\(AOB\\) and \\(COD\\) are straight lines. Find the unknown(s).",
+   "options": null,
+   "figures": [
+    "consolidation-41278d67e43b1dce0e4f5c98.webp"
+   ]
+  }
+ }
+}

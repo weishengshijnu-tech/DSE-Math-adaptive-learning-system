@@ -1,0 +1,230 @@
+{
+ "C1B-08-S4-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-f60b25324482086569142007.webp",
+   "question": "圖中，\\(BCF\\)、\\(DCG\\) 和 \\(HGFE\\) 都是直線。下列何者必為正確？\n\n\\includegraphics[width=214px]{consolidation-c1fa87e29591ce1bcd32f231.webp}\n\nI. \\(AB \\parallel HE\\)\n\nII. \\(HB \\parallel GD\\)\n\nIII. \\(BF \\parallel DE\\)",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "figures": [
+    "consolidation-c1fa87e29591ce1bcd32f231.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-dd63fa78a889d234278cd3f1.webp",
+   "question": "In the figure, \\(BCF\\), \\(DCG\\) and \\(HGFE\\) are straight lines. Which of the following must be true?\n\n\\includegraphics[width=213px]{consolidation-d4bf2e956b490d585312e91b.webp}\n\nI. \\(AB \\parallel HE\\)\n\nII. \\(HB \\parallel GD\\)\n\nIII. \\(BF \\parallel DE\\)",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": [
+    "consolidation-d4bf2e956b490d585312e91b.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-642ab01a048aa69199fc1d9c.webp",
+   "question": "圖中，\\(CBA\\) 和 \\(DEF\\) 都是直線。下列哪個 / 些條件可用於證明 \\(CA \\parallel DF\\)？\n\n\\includegraphics[width=166px]{consolidation-bc53d1a9990a77fa5c4c4909.webp}\n\nI. \\(w + x = 180^\\circ\\)\n\nII. \\(x + y = 180^\\circ\\)\n\nIII. \\(w + x + y + z = 360^\\circ\\)",
+   "options": {
+    "A": "只有 I",
+    "B": "只有 I 及 II",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "figures": [
+    "consolidation-bc53d1a9990a77fa5c4c4909.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-816996816cbdc389a651abf0.webp",
+   "question": "In the figure, \\(CBA\\) and \\(DEF\\) are straight lines. Which of the following condition(s) can be used to prove that \\(CA \\parallel DF\\)?\n\n\\includegraphics[width=166px]{consolidation-da0d40968571f6468fac7065.webp}\n\nI. \\(w + x = 180^\\circ\\)\n\nII. \\(x + y = 180^\\circ\\)\n\nIII. \\(w + x + y + z = 360^\\circ\\)",
+   "options": {
+    "A": "I only",
+    "B": "I and II only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": [
+    "consolidation-da0d40968571f6468fac7065.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-1ec6f4cd002ebf61daa06d5f.webp",
+   "question": "圖中，\\(AB \\parallel CD\\) 嗎？解釋你的答案。\n\n\\includegraphics[width=172px]{consolidation-3fff70f313ccf404326b749f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3fff70f313ccf404326b749f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b9c7a291a09f5691f901321e.webp",
+   "question": "In the figure, is \\(AB \\parallel CD\\)? Explain your answer.\n\n\\includegraphics[width=172px]{consolidation-a14e3f510f3f614c28577f54.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a14e3f510f3f614c28577f54.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-f54e4617c52a1d34041c148a.webp",
+   "question": "圖中，\\(ABCD\\)、\\(EBF\\) 和 \\(GCH\\) 都是直線。證明 \\(EF \\parallel GH\\)。\n\n\\includegraphics[width=164px]{consolidation-b5b978246ba6c4292b7aa997.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b5b978246ba6c4292b7aa997.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-26576b55426765f403c4dc1f.webp",
+   "question": "In the figure, \\(ABCD\\), \\(EBF\\) and \\(GCH\\) are straight lines. Prove that \\(EF \\parallel GH\\).\n\n\\includegraphics[width=164px]{consolidation-dc31fc43342dc15fd474845d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-dc31fc43342dc15fd474845d.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-e74704c22202d8a4393c43ef.webp",
+   "question": "圖中，\\(ABC\\)、\\(DEF\\) 和 \\(GBEH\\) 都是直線。證明 \\(AC \\parallel DF\\)。\n\n\\includegraphics[width=172px]{consolidation-19958fb65b3d2ccd414a497b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-19958fb65b3d2ccd414a497b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2a773713c0283ab7bb0c637c.webp",
+   "question": "In the figure, \\(ABC\\), \\(DEF\\) and \\(GBEH\\) are straight lines. Prove that \\(AC \\parallel DF\\).\n\n\\includegraphics[width=172px]{consolidation-fe9a77d8864f73eb60a82475.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-fe9a77d8864f73eb60a82475.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-05dde5335e2318884b80b513.webp",
+   "question": "圖中，\\(ABC\\)、\\(DEF\\) 和 \\(GBEH\\) 都是直線。證明 \\(AC \\parallel DF\\)。\n\n\\includegraphics[width=168px]{consolidation-4c66b4a6159a26a04427504f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4c66b4a6159a26a04427504f.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-0de5845515fd1acc4332d967.webp",
+   "question": "圖中，\\(BCD\\) 是一條直線。證明 \\(BA \\parallel CE\\)。\n\n\\includegraphics[width=168px]{consolidation-53cee5d849ab91c2fac586d6.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-53cee5d849ab91c2fac586d6.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b0231af07837ab1dc6c11137.webp",
+   "question": "In the figure, \\(BCD\\) is a straight line. Prove that \\(BA \\parallel CE\\).\n\n\\includegraphics[width=168px]{consolidation-8e950702a05556d834497d19.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8e950702a05556d834497d19.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-ab99b565a0d8ba4c449a8716.webp",
+   "question": "圖中，\\(ABCD\\)、\\(EBF\\) 和 \\(GCH\\) 都是直線。證明 \\(EF \\parallel GH\\)。\n\n\\includegraphics[width=186px]{consolidation-e3f277c6aecf436360a7f01d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e3f277c6aecf436360a7f01d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-4104a9bf63aa82ce53ea55b6.webp",
+   "question": "In the figure, \\(ABCD\\), \\(EBF\\) and \\(GCH\\) are straight lines. Prove that \\(EF \\parallel GH\\).\n\n\\includegraphics[width=186px]{consolidation-52a7d5d67916fdf53ff56af6.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-52a7d5d67916fdf53ff56af6.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-e2f4e716c7ee279c2afebc98.webp",
+   "question": "\\(\\triangle ABC \\cong \\triangle DEF\\)。求 \\(x\\) 和 \\(y\\)。\n\n\\includegraphics[width=248px]{consolidation-39c436f9603b8af325f93ca3.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-39c436f9603b8af325f93ca3.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f3b4e2a069e82b5e604ef359.webp",
+   "question": "\\(\\triangle ABC \\cong \\triangle DEF\\). Find \\(x\\) and \\(y\\).\n\n\\includegraphics[width=248px]{consolidation-7ea4c6178da0434812c98022.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7ea4c6178da0434812c98022.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-40c4078d07d960af7b0f86a5.webp",
+   "question": "圖中，\\(C\\) 是 \\(AD\\) 上的一點，使 \\(\\triangle ABC \\cong \\triangle ADE\\)。求 \\(x\\)、\\(y\\) 和 \\(z\\)。\n\n\\includegraphics[width=140px]{consolidation-954b242738c90353ce35af6e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-954b242738c90353ce35af6e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a669688f9716449fad44a162.webp",
+   "question": "In the figure, \\(C\\) is a point lying on \\(AD\\) such that \\(\\triangle ABC \\cong \\triangle ADE\\). Find \\(x\\), \\(y\\) and \\(z\\).\n\n\\includegraphics[width=140px]{consolidation-0b906b3853bc4110289092fb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0b906b3853bc4110289092fb.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-1e43f788e7abae4faee6ff6a.webp",
+   "question": "圖中，\\(E\\) 和 \\(F\\) 是 \\(BC\\) 上的點，使 \\(\\triangle ABF \\cong \\triangle DCE\\)。\\(AB\\) 和 \\(CD\\) 均垂直於 \\(BC\\)。求 \\(a\\) 和 \\(b\\)。\n\n\\includegraphics[width=162px]{consolidation-96025c12ba1b116c480ce741.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-96025c12ba1b116c480ce741.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-68730b8223f387cade392751.webp",
+   "question": "In the figure, \\(E\\) and \\(F\\) are points lying on \\(BC\\) such that \\(\\triangle ABF \\cong \\triangle DCE\\). \\(AB\\) and \\(CD\\) are both perpendicular to \\(BC\\). Find \\(a\\) and \\(b\\).\n\n\\includegraphics[width=162px]{consolidation-28a8e9db8e2790c1cbf02c99.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-28a8e9db8e2790c1cbf02c99.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-74951b6778f15a5369a41a19.webp",
+   "question": "圖中，\\(AC\\) 和 \\(BD\\) 相交於 \\(E\\) 點，使 \\(\\triangle ABC \\cong \\triangle BCD\\)。求 \\(a\\) 和 \\(b\\)。\n\n\\includegraphics[width=150px]{consolidation-4ef7f07ffa2aaa1e8c1b1f44.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4ef7f07ffa2aaa1e8c1b1f44.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c12196f3079feb92986bd545.webp",
+   "question": "In the figure, \\(AC\\) and \\(BD\\) intersect at point \\(E\\) such that \\(\\triangle ABC \\cong \\triangle BCD\\). Find \\(a\\) and \\(b\\).\n\n\\includegraphics[width=150px]{consolidation-609018a17ba68a23eb6f5f65.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-609018a17ba68a23eb6f5f65.webp"
+   ]
+  }
+ }
+}

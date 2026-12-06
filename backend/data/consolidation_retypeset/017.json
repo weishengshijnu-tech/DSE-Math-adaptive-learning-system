@@ -1,0 +1,202 @@
+{
+ "C1B-08-S3-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-07525bbb609fd5c0aa04fc92.webp",
+   "question": "以下各題中，求未知量。\n\n\\includegraphics[width=198px]{consolidation-a58c60e878793fbbed9667b2.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a58c60e878793fbbed9667b2.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-1f56529b34fdcbe74167386c.webp",
+   "question": "\\(AB\\) 是否平行於 \\(CD\\)？試解釋你的答案。\n\n\\includegraphics[width=158px]{consolidation-34ee10a26177a8637fcc8f4a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-34ee10a26177a8637fcc8f4a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b39810b0a9e2af8a85bbcd6e.webp",
+   "question": "Is \\(AB \\parallel CD\\)? Explain your answer.\n\n\\includegraphics[width=164px]{consolidation-71b391b1f4f180dacea51f46.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-71b391b1f4f180dacea51f46.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-68fad47cd7a757871c8fe8aa.webp",
+   "question": "圖中，\\(ABD\\) 和 \\(CDE\\) 都是直線。證明 \\(BF \\parallel CE\\)。\n\n\\includegraphics[width=193px]{consolidation-f51dfea5e0def88d5d34fb12.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f51dfea5e0def88d5d34fb12.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-58a0d70645cfecf317c429d4.webp",
+   "question": "In the figure, \\(ABD\\) and \\(CDE\\) are straight lines. Prove that \\(BF \\parallel CE\\).\n\n\\includegraphics[width=193px]{consolidation-62e51524fa3649ed3b40e4de.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-62e51524fa3649ed3b40e4de.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-bebaeb24a522bad7fa400a11.webp",
+   "question": "圖中，\\(ACE\\) 和 \\(BCD\\) 都是直線。證明 \\(BA \\parallel ED\\)。\n\n\\includegraphics[width=192px]{consolidation-5f41bb8739df0b8b4a6de30b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5f41bb8739df0b8b4a6de30b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9aad0aec92cb137fea548036.webp",
+   "question": "In the figure, \\(ACE\\) and \\(BCD\\) are straight lines. Prove that \\(BA \\parallel ED\\).\n\n\\includegraphics[width=192px]{consolidation-469861dcdc02d74d49103d5b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-469861dcdc02d74d49103d5b.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-bdbb1cc64325681987b40934.webp",
+   "question": "圖中，\\(ABC\\) 是一條直線。\n\n\\includegraphics[width=166px]{consolidation-eac81bfe009f4c67dbaf53c1.webp}\n\n(a) 求 \\(a\\)。\n\n(b) 證明 \\(BE \\parallel CD\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-eac81bfe009f4c67dbaf53c1.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7e1357bbf0699f497f981227.webp",
+   "question": "In the figure, \\(ABC\\) is a straight line.\n\n\\includegraphics[width=166px]{consolidation-cc8255bb9c0fbbeb9b00dce3.webp}\n\n(a) Find \\(a\\).\n\n(b) Prove that \\(BE \\parallel CD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-cc8255bb9c0fbbeb9b00dce3.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-08f9892a594078ecf7bfb51a.webp",
+   "question": "圖中，\\(ABCD\\) 和 \\(FCG\\) 都是直線。\n\n\\includegraphics[width=181px]{consolidation-3093d46279a4b87e258e424e.webp}\n\n(a) 求 \\(b\\)。\n\n(b) 證明 \\(BE \\parallel GF\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-3093d46279a4b87e258e424e.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-a85f9ded50d70adbf3ef7156.webp",
+   "question": "圖中，\\(CBA\\) 和 \\(DEF\\) 都是直線。證明\n\n\\includegraphics[width=160px]{consolidation-409b0ef1d7ba6c9550792190.webp}\n\n(a) \\(CA \\parallel DF\\)；\n\n(b) \\(CD \\parallel BE\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-409b0ef1d7ba6c9550792190.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-827d5df03e98ece76ef6c88b.webp",
+   "question": "In the figure, \\(CBA\\) and \\(DEF\\) are straight lines. Prove that\n\n\\includegraphics[width=160px]{consolidation-c958af384b5c2dcfffa70def.webp}\n\n(a) \\(CA \\parallel DF\\),\n\n(b) \\(CD \\parallel BE\\).",
+   "options": null,
+   "figures": [
+    "consolidation-c958af384b5c2dcfffa70def.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-8367430035d349a617f344d2.webp",
+   "question": "圖中，\\(ABC\\)、\\(DEF\\) 和 \\(GBEH\\) 都是直線。證明 \\(AC \\parallel DF\\)。\n\n\\includegraphics[width=183px]{consolidation-ed992ab4b40f091890454136.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ed992ab4b40f091890454136.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e24bd64752b09e46e1c7ebe5.webp",
+   "question": "In the figure, \\(ABC\\), \\(DEF\\) and \\(GBEH\\) are straight lines. Prove that \\(AC \\parallel DF\\).\n\n\\includegraphics[width=183px]{consolidation-230963ba389f28d10a11b3fe.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-230963ba389f28d10a11b3fe.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-4e67fc4f58984ec8553c2b94.webp",
+   "question": "圖中，\\(ABC\\) 和 \\(AED\\) 都是直線。已知 \\(\\angle ABE = \\angle AEB\\)。證明 \\(BE \\parallel CD\\)。\n\n\\includegraphics[width=174px]{consolidation-65e9bb21467d5475bbd9b549.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-65e9bb21467d5475bbd9b549.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b002bdec0a25404e66dcc6fc.webp",
+   "question": "In the figure, \\(ABC\\) and \\(AED\\) are straight lines. It is given that \\(\\angle ABE = \\angle AEB\\). Prove that \\(BE \\parallel CD\\).\n\n\\includegraphics[width=174px]{consolidation-b9692e1a8f73e1d3b0626c7b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b9692e1a8f73e1d3b0626c7b.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-f29516998f9685aae91e0ac1.webp",
+   "question": "圖中，\\(EF \\parallel CD\\)、\\(\\angle ABC = 65^\\circ\\)、\\(\\angle BCE = 30^\\circ\\) 和反角 \\(CEF = 215^\\circ\\)。證明 \\(AB \\parallel CD\\)。\n\n\\includegraphics[width=202px]{consolidation-cc021c5b96aca6b61590f6a9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-cc021c5b96aca6b61590f6a9.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2fdc10b6268f388a9359dca7.webp",
+   "question": "In the figure, \\(EF \\parallel CD\\), \\(\\angle ABC = 65^\\circ\\), \\(\\angle BCE = 30^\\circ\\) and reflex \\(\\angle CEF = 215^\\circ\\). Prove that \\(AB \\parallel CD\\).\n\n\\includegraphics[width=202px]{consolidation-1262ccb40eff21695ca82eef.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1262ccb40eff21695ca82eef.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-53ccbfc04721c85c36ad1d3d.webp",
+   "question": "圖中，\\(BCDE\\)、\\(CGF\\) 和 \\(DGA\\) 都是直線。\\(DA \\parallel EF\\)、\\(\\angle ABC = 68^\\circ\\)、\\(\\angle AGF = 66^\\circ\\) 和 \\(\\angle DEF = 46^\\circ\\)。證明 \\(BA \\parallel CF\\)。\n\n\\includegraphics[width=239px]{consolidation-3a403c8e89701852e8543dc2.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3a403c8e89701852e8543dc2.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-341ab55c6cea9120d14829a2.webp",
+   "question": "In the figure, \\(BCDE\\), \\(CGF\\) and \\(DGA\\) are straight lines. \\(DA \\parallel EF\\), \\(\\angle ABC = 68^\\circ\\), \\(\\angle AGF = 66^\\circ\\) and \\(\\angle DEF = 46^\\circ\\). Prove that \\(BA \\parallel CF\\).\n\n\\includegraphics[width=243px]{consolidation-f711f0650a7f5c381e4a3cd0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f711f0650a7f5c381e4a3cd0.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-b1830a6d6559620a12825897.webp",
+   "question": "圖中，\\(BA \\parallel CD\\)。若 \\(\\angle BAD = \\angle BCD\\)，證明 \\(CB \\parallel DA\\)。\n\n\\includegraphics[width=179px]{consolidation-33931cd126c59cb52806fd39.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-33931cd126c59cb52806fd39.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e543ce751c2b8778a02bf387.webp",
+   "question": "In the figure, \\(BA \\parallel CD\\). If \\(\\angle BAD = \\angle BCD\\), prove that \\(CB \\parallel DA\\).\n\n\\includegraphics[width=179px]{consolidation-1c2c242873063737be91d0d5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1c2c242873063737be91d0d5.webp"
+   ]
+  }
+ }
+}

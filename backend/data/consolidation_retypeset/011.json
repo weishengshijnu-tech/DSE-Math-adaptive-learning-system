@@ -1,0 +1,200 @@
+{
+ "C1B-08-S2-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-41650ae14870169c3f639110.webp",
+   "question": "參看右圖。\n\n\\includegraphics[width=172px]{consolidation-9ba0d9276c50072a8acfab98.webp}\n\n(a) 求 \\(m\\)。\n\n(b) \\(\\angle AOE\\) 和 \\(\\angle EOB\\) 是否互補？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-9ba0d9276c50072a8acfab98.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-78945721bf547d5b3d758ffa.webp",
+   "question": "Refer to the figure.\n\n\\includegraphics[width=175px]{consolidation-dbdb66a3b05e81ee071079b5.webp}\n\n(a) Find \\(m\\).\n\n(b) Are \\(\\angle AOE\\) and \\(\\angle EOB\\) supplementary angles? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-dbdb66a3b05e81ee071079b5.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-19de9a385835708b47abe921.webp",
+   "question": "參看右圖。\n\n\\includegraphics[width=168px]{consolidation-619d6120d2d8d05eeedc895e.webp}\n\n(a) 求 \\(\\angle AOD\\)。\n\n(b) 若 \\(AOB\\) 是一條直線，求 \\(\\angle BOD\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-619d6120d2d8d05eeedc895e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8fa57805647e57c36e5ee234.webp",
+   "question": "Refer to the figure.\n\n\\includegraphics[width=168px]{consolidation-e42589b08b52a7bd2cd30394.webp}\n\n(a) Find \\(\\angle AOD\\).\n\n(b) If \\(AOB\\) is a straight line, find \\(\\angle BOD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-e42589b08b52a7bd2cd30394.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-697dc3269edef6b49ad0da26.webp",
+   "question": "圖中，\\(AB\\) 分別與 \\(CD\\) 和 \\(ED\\) 相交於 \\(F\\) 點和 \\(G\\) 點。求 \\(x\\)。\n\n\\includegraphics[width=241px]{consolidation-1bfa2d86df45503df6c1309e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1bfa2d86df45503df6c1309e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f79e81c5365fc797c45b0dea.webp",
+   "question": "In the figure, \\(AB\\) cuts \\(CD\\) and \\(ED\\) at points \\(F\\) and \\(G\\) respectively. Find \\(x\\).\n\n\\includegraphics[width=241px]{consolidation-a3aa49bb7a0d53459df01a3d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a3aa49bb7a0d53459df01a3d.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-17fee478094a1b4e677fa2f3.webp",
+   "question": "圖中，\\(ABC\\)、\\(DEBF\\)、\\(GEH\\) 和 \\(IBH\\) 都是直線。\n\n\\includegraphics[width=189px]{consolidation-fc14dd9b001e8f0bcf425497.webp}\n\n(a) 求 \\(y\\)。\n\n(b) 求 \\(\\angle HBC\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-fc14dd9b001e8f0bcf425497.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-133aaa80b5f321beef333be7.webp",
+   "question": "In the figure, \\(ABC\\), \\(DEBF\\), \\(GEH\\) and \\(IBH\\) are straight lines.\n\n\\includegraphics[width=192px]{consolidation-6238e44a67d973221d60b9ec.webp}\n\n(a) Find \\(y\\).\n\n(b) Find \\(\\angle HBC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-6238e44a67d973221d60b9ec.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-a6fdef9efe0b83d5f2513aa5.webp",
+   "question": "圖中，\\(DBCE\\) 是一條直線。已知 \\(\\angle BAC = \\angle BCA\\) 和 \\(\\angle ABD\\) 是 \\(\\angle ABC\\) 的四倍。求 \\(\\angle ECF\\)。\n\n\\includegraphics[width=234px]{consolidation-8e7a2ec9e3f80496faa941d4.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8e7a2ec9e3f80496faa941d4.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-337828291573f596ea23208e.webp",
+   "question": "In the figure, \\(DBCE\\) is a straight line. It is given that \\(\\angle BAC = \\angle BCA\\) and \\(\\angle ABD\\) is four times of \\(\\angle ABC\\). Find \\(\\angle ECF\\).\n\n\\includegraphics[width=234px]{consolidation-84b34ef69cd2011764deea68.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-84b34ef69cd2011764deea68.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q32": {
+  "zh-HK": {
+   "replaces": "consolidation-39f0e7463e603d3d0a51630d.webp",
+   "question": "圖中，\\(ACE\\)、\\(DAB\\) 和 \\(BCF\\) 都是直線。求 \\(x\\)。\n\n\\includegraphics[width=214px]{consolidation-10ffb5e436c43bfb97fca144.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-10ffb5e436c43bfb97fca144.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-84abb10cbef7cba5394deea1.webp",
+   "question": "In the figure, \\(ACE\\), \\(DAB\\) and \\(BCF\\) are straight lines. Find \\(x\\).\n\n\\includegraphics[width=214px]{consolidation-27a198436bb14d8517eea855.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-27a198436bb14d8517eea855.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-2c9614aa48b182cd1efd7b64.webp",
+   "question": "圖中，\\(AOB\\) 是一條直線。求 \\(\\angle COE\\)。\n\n\\includegraphics[width=168px]{consolidation-1e3ecd6e292a9dd853e9c797.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1e3ecd6e292a9dd853e9c797.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b3bd1d3861c8cf3e8f6e06ec.webp",
+   "question": "In the figure, \\(AOB\\) is a straight line. Find \\(\\angle COE\\).\n\n\\includegraphics[width=175px]{consolidation-a5a243a0b357c2a43629fdca.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a5a243a0b357c2a43629fdca.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q34": {
+  "zh-HK": {
+   "replaces": "consolidation-a017d07533292ee68585bb30.webp",
+   "question": "圖中，\\(AOB\\) 是一條直線、\\(\\angle AOD = 138^\\circ\\) 和 \\(\\angle COB = 102^\\circ\\)。求 \\(\\angle COD\\)。\n\n\\includegraphics[width=172px]{consolidation-895d559e7ca9b5ae6ec4e94b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-895d559e7ca9b5ae6ec4e94b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-378e81548212b584682183d9.webp",
+   "question": "In the figure, \\(AOB\\) is a straight line, \\(\\angle AOD = 138^\\circ\\) and \\(\\angle COB = 102^\\circ\\). Find \\(\\angle COD\\).\n\n\\includegraphics[width=172px]{consolidation-233bd050a140e446641f6f61.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-233bd050a140e446641f6f61.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q35": {
+  "zh-HK": {
+   "replaces": "consolidation-b729643d12f0167cf50f09fa.webp",
+   "question": "圖中，\\(ABCD\\) 和 \\(GBFE\\) 都是直線。若 \\(\\angle EFC = 144^\\circ\\) 和 \\(\\angle DCF = 110^\\circ\\)。求 \\(\\angle ABG\\)。\n\n\\includegraphics[width=196px]{consolidation-b5c34a8380808a2b2f4913e3.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b5c34a8380808a2b2f4913e3.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5234a2908d6bc3ef421b8904.webp",
+   "question": "In the figure, \\(ABCD\\) and \\(GBFE\\) are straight lines. If \\(\\angle EFC = 144^\\circ\\) and \\(\\angle DCF = 110^\\circ\\). Find \\(\\angle ABG\\).\n\n\\includegraphics[width=196px]{consolidation-03bf2d4341b35298620007cb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-03bf2d4341b35298620007cb.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q36": {
+  "zh-HK": {
+   "replaces": "consolidation-9db03bb10e9bd0eecb5c22c5.webp",
+   "question": "圖中，\\(AE\\) 與 \\(BD\\) 相交於 \\(C\\) 點。若反角 \\(BAC = 14x\\)、\\(\\angle ABC = 3x + 9^\\circ\\) 和 \\(\\angle DCE = 2x\\)，求 \\(\\angle ACD\\)。\n\n\\includegraphics[width=203px]{consolidation-c288ed94055c36377467bbd3.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c288ed94055c36377467bbd3.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-468eaae914998ce22e98f618.webp",
+   "question": "In the figure, \\(AE\\) and \\(BD\\) intersect at point \\(C\\). If reflex \\(\\angle BAC = 14x\\), \\(\\angle ABC = 3x + 9^\\circ\\) and \\(\\angle DCE = 2x\\), find \\(\\angle ACD\\).\n\n\\includegraphics[width=203px]{consolidation-5f41e3d306ebf2747500a25b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5f41e3d306ebf2747500a25b.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-75aed7ac82ee112e910a1270.webp",
+   "question": "圖中，\\(AOB\\) 和 \\(COD\\) 都是直線。若 \\(\\angle AOF = y\\)、\\(\\angle COF = 90^\\circ\\)、\\(\\angle COB = x + y\\)、\\(\\angle BOE = 100^\\circ\\) 和 \\(\\angle EOD = x - y\\)，求 \\(x\\) 和 \\(y\\)。\n\n\\includegraphics[width=175px]{consolidation-e864b68c08d24a2155ebbfee.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e864b68c08d24a2155ebbfee.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a204f112063d6c13ce3f4eb4.webp",
+   "question": "In the figure, \\(AOB\\) and \\(COD\\) are straight lines. If \\(\\angle AOF = y\\), \\(\\angle COF = 90^\\circ\\), \\(\\angle COB = x + y\\), \\(\\angle BOE = 100^\\circ\\) and \\(\\angle EOD = x - y\\), find \\(x\\) and \\(y\\).\n\n\\includegraphics[width=175px]{consolidation-c093969fcc06dcd9db5f6431.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c093969fcc06dcd9db5f6431.webp"
+   ]
+  }
+ }
+}
