@@ -431,10 +431,9 @@ button.user-chip:hover { background: #cfe0ff; }
     .course-tile { min-height: 0; }
 }
 /* 360 page: book picker + chapter list */
-.c360 { --course: #b45309; --course-soft: #fffbeb; }
 .c360-books {
     display: grid;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
     gap: 12px;
     margin-bottom: 20px;
 }
@@ -456,7 +455,7 @@ button.user-chip:hover { background: #cfe0ff; }
 .c360-book.active {
     border-color: var(--course);
     background: var(--course-soft);
-    box-shadow: 0 0 0 3px rgba(180, 83, 9, .12);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--course) 14%, transparent);
 }
 .c360-book-grade { font-size: .72rem; font-weight: 700; color: var(--course); letter-spacing: .05em; }
 .c360-book-name { font-size: 1.6rem; font-weight: 700; color: var(--gray-800); line-height: 1.1; }
@@ -480,7 +479,7 @@ button.user-chip:hover { background: #cfe0ff; }
 .c360-panel-head span { font-size: .85rem; color: var(--gray-500); }
 .c360-row {
     display: grid;
-    grid-template-columns: 44px minmax(0, 1.6fr) minmax(0, 1fr) 120px auto;
+    grid-template-columns: 56px minmax(0, 1.6fr) minmax(0, 1fr) 120px auto;
     align-items: center;
     gap: 18px;
     padding: 14px 22px;
@@ -502,6 +501,9 @@ button.user-chip:hover { background: #cfe0ff; }
 .c360-name { display: flex; flex-direction: column; min-width: 0; }
 .c360-name-main { font-weight: 600; color: var(--gray-800); }
 .c360-name-en { font-size: .78rem; color: var(--gray-400); }
+.c360-note { font-size: .74rem; color: #b45309; margin-top: 2px; }
+.c360-book-name-long { font-size: 1.1rem; line-height: 1.3; min-height: 2.6em; display: flex; align-items: center; }
+.c360-ch-code { white-space: nowrap; width: auto; min-width: 36px; padding: 0 8px; font-size: .78rem; font-family: ui-monospace, Menlo, monospace; }
 .c360-progress { display: flex; flex-direction: column; gap: 6px; font-size: .8rem; color: var(--gray-500); }
 .c360-mastery { font-size: .8rem; color: var(--gray-500); }
 .c360-mastery strong { color: var(--gray-800); }
@@ -512,7 +514,8 @@ button.user-chip:hover { background: #cfe0ff; }
 .c360-row-empty .c360-name-main { color: var(--gray-400); }
 @media (max-width: 900px) {
     .c360-books { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    .c360-row { grid-template-columns: 36px minmax(0, 1fr) auto; gap: 10px 12px; padding: 14px 16px; }
+    .c360-book-name-long { font-size: .85rem; min-height: 0; }
+    .c360-row { grid-template-columns: 48px minmax(0, 1fr) auto; gap: 10px 12px; padding: 14px 16px; }
     .c360-progress { grid-column: 2 / -1; grid-row: 2; }
     .c360-mastery { grid-column: 3; grid-row: 1; text-align: right; }
     .c360-actions { grid-column: 2 / -1; justify-content: flex-start; }
