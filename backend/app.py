@@ -4132,6 +4132,8 @@ def list_user_questions():
             "question": qdata.get("question", ""),
             "options": qdata.get("options", {}),
             "correct_answer": qdata.get("correct_answer", ""),
+            "question_kind": qdata.get("question_kind", "mcq"),
+            "reference_answer": qdata.get("reference_answer", ""),
             "hkdse_trap": qdata.get("hkdse_trap", ""),
             "solution": qdata.get("solution", ""),
             "knowledge_code": q.knowledge_code,

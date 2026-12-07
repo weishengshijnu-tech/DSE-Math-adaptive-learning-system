@@ -149,14 +149,16 @@ const QuestionBank = {
                             <span v-if="langBadge(q)" class="qb-lang-badge">{{ langBadge(q) }}</span>
                         </div>
                         <div class="qb-read-stem" :data-format="q.format || ''" v-html="sanitize(q.question, q.format)"></div>
-                        <div class="qb-read-opts">
-                            <div v-for="opt in (q.options ? ['A','B','C','D'] : [])" :key="opt" class="qb-read-opt" :class="{ 'qb-read-opt-correct': opt === q.correct_answer }">
+                        <div class="qb-read-opts" v-if="hasOptions(q)">
+                            <div v-for="opt in ['A','B','C','D']" :key="opt" class="qb-read-opt" :class="{ 'qb-read-opt-correct': opt === q.correct_answer }">
                                 <span class="qb-read-letter">{{ opt }}.</span>
                                 <span class="qb-read-opt-text" :data-format="q.format || ''" v-html="sanitize(q.options[opt], q.format)"></span>
                             </div>
                         </div>
                         <div class="qb-read-footer">
-                            <span class="qb-read-answer">✓ {{ q.correct_answer }}</span>
+                            <span v-if="hasOptions(q)" class="qb-read-answer">✓ {{ q.correct_answer }}</span>
+                            <span v-else-if="q.reference_answer" class="qb-read-answer qb-read-ref">{{ t('openRefAnswer') }}：<span class="qb-read-ref-text" :data-format="q.format || ''" v-html="sanitize(q.reference_answer, q.format)"></span></span>
+                            <span v-else></span>
                             <span class="qb-diff-b" :title="calibTitle(q)">
                                 b {{ fmtB(q.difficulty_b) }}<template v-if="q.difficulty_b_calibrated != null"> → <strong>{{ fmtB(q.difficulty_b_calibrated) }}</strong></template>
                                 <span class="qb-calib-n">n={{ q.calibration_n || 0 }}</span>
@@ -592,10 +594,15 @@ const QuestionBank = {
             if (this.$refs.fullSolution) KatexRender.typeset(this.$refs.fullSolution, format);
             // Read mode cards (guard against $el being undefined in edge cases)
             if (this.$el && this.$el.querySelectorAll) {
-                this.$el.querySelectorAll('.qb-read-stem, .qb-read-opt-text').forEach(el => {
+                this.$el.querySelectorAll('.qb-read-stem, .qb-read-opt-text, .qb-read-ref-text').forEach(el => {
                     KatexRender.typeset(el, el.dataset.format || undefined);
                 });
             }
+        },
+        hasOptions(q) {
+            // Open (non-MC) questions have no A–D options; '✓' is only their answer placeholder
+            if (q.question_kind === 'open' || !q.options) return false;
+            return ['A', 'B', 'C', 'D'].some(l => String(q.options[l] || '').trim());
         },
         async loadQuestions() {
             this.loading = true;

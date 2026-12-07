@@ -2902,6 +2902,11 @@ button.user-chip:hover { background: #cfe0ff; }
     font-weight: 700;
     color: var(--success);
 }
+.qb-read-ref {
+    font-weight: 600;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
 .qb-read-wrong {
     font-size: .72rem;
     color: #ef4444;
