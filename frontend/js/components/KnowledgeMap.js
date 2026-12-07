@@ -48,6 +48,17 @@ const KnowledgeMap = {
                     <span class="course-go">{{ t('courseEnter') }} <span aria-hidden="true">→</span></span>
                 </button>
             </div>
+            <!-- Wrong answers due for spaced review -->
+            <div v-if="reviewTopics.length" class="review-banner">
+                <div class="review-banner-title">{{ t('reviewDueTitle', { n: reviewTotal }) }}</div>
+                <div class="review-banner-sub">{{ t('reviewDueSub') }}</div>
+                <div class="review-banner-list">
+                    <button v-for="tp in reviewTopics" :key="tp.code" class="btn btn-sm btn-outline"
+                            @click="$emit('start-quiz', tp.code, tp.review_due, 'review')">
+                        {{ tp.code }} {{ topicName(tp) }} · {{ tp.review_due }}
+                    </button>
+                </div>
+            </div>
             </template>
 
             <template v-else>
