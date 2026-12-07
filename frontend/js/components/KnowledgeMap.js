@@ -7,7 +7,7 @@ const MAP_COURSES = [
     { key: 'consolidation', glyph: '360', grade: 'courseGradeJunior', title: 'courseConsolidationTitle', desc: 'courseConsolidationDesc' },
 ];
 const MAP_SECTIONS = MAP_COURSES.map(c => c.key);
-const LIST_SECTIONS = ['junior', 'consolidation'];  // shown as module picker + topic list
+const LIST_SECTIONS = ['junior', 'senior', 'consolidation'];  // shown as module picker + topic list
 
 const KnowledgeMap = {
     name: 'KnowledgeMap',
@@ -159,8 +159,10 @@ const KnowledgeMap = {
                         <span class="c360-mastery">
                             <template v-if="isEmpty(topic)"></template>
                             <span v-else-if="topic.is_passed" class="topic-badge badge-passed">{{ t('badgePassed') }}</span>
+                            <template v-else-if="isRough(topic)">{{ t('masteryRange', { low: topic.mastery_low.toFixed(0), high: topic.mastery_high.toFixed(0) }) }}</template>
                             <template v-else-if="topic.answered_count">{{ t('mastery') }} <strong>{{ (topic.mastery || 0).toFixed(0) }}%</strong></template>
                             <template v-else>{{ t('mastery') }} {{ t('notMeasured') }}</template>
+                            <span v-if="!topic.is_unlocked && !topic.is_passed" class="topic-badge badge-prereq c360-prereq">{{ t('badgePrereq', { codes: (topic.missing_prereqs || []).join(', ') }) }}</span>
                         </span>
                         <span class="c360-actions">
                             <button v-if="topic.review_due" class="btn btn-sm btn-outline" @click="$emit('start-quiz', topic.code, topic.review_due, 'review')">{{ t('reviewWrongBtn', { n: topic.review_due }) }}</button>
@@ -171,71 +173,6 @@ const KnowledgeMap = {
                         </span>
                     </div>
                 </div>
-            </div>
-
-            <div v-for="stg in stages.filter(x => x.key === section && !LIST_SECTIONS.includes(x.key))" :key="stg.key" class="stage-section" :class="'stage-' + stg.key">
-            <div v-for="mod in stg.modules" :key="mod.name" class="module-section">
-                <div class="module-header">
-                    <h3 class="module-title">{{ mod.name }}</h3>
-                    <div class="module-progress">
-                        <span class="module-bank-label">{{ t('bankProgress', bankCounts(mod.topics)) }}</span>
-                        <span class="module-mastery-label">{{ t('mastery') }} {{ moduleMastery(mod.topics) }}%</span>
-                        <div class="mastery-bar">
-                            <div class="mastery-fill" :class="masteryClass(moduleMastery(mod.topics))"
-                                :style="{ width: moduleMastery(mod.topics) + '%' }"></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="topic-grid">
-                    <div
-                        v-for="topic in mod.topics"
-                        :key="topic.code"
-                        class="topic-card"
-                    >
-                        <div class="card-top">
-                            <span class="topic-code">{{ topic.chapter ? t('consolidationChapter', { n: topic.chapter }) : topic.code }}</span>
-                            <span v-if="topic.is_passed" class="topic-badge badge-passed">{{ t('badgePassed') }}</span>
-                            <span v-else-if="topic.is_unlocked" class="topic-badge badge-open">{{ t('badgeOpen') }}</span>
-                            <span v-else class="topic-badge badge-prereq">{{ t('badgePrereq', { codes: (topic.missing_prereqs || []).join(', ') }) }}</span>
-                        </div>
-                        <div class="topic-name">{{ topicName(topic) }}</div>
-                        <div v-if="lang !== 'en'" class="topic-name-en">{{ topic.name_en }}</div>
-                        <div v-if="topic.note && lang !== 'en'" class="topic-note">{{ topic.note }}</div>
-                        <div class="topic-meta">
-                            <span>{{ topic.dse_weight }}</span>
-                            <span v-if="topic.core_points.length">{{ topic.core_points.length }} {{ t('corePoints') }}</span>
-                        </div>
-                        <div class="topic-bank">
-                            {{ t('bankProgress', { done: topic.bank_practiced || 0, total: topic.bank_total || 0 }) }}
-                            <div class="bank-bar"><div class="bank-fill"
-                                :style="{ width: bankPct(topic.bank_practiced, topic.bank_total) + '%' }"></div></div>
-                        </div>
-                        <div v-if="bankDone(topic)" class="topic-bank-done">{{ t('bankDoneNote') }}</div>
-                        <div class="mastery-bar">
-                            <div v-if="isRough(topic)" class="mastery-range"
-                                :style="{ left: topic.mastery_low + '%', width: (topic.mastery_high - topic.mastery_low) + '%' }"></div>
-                            <div class="mastery-fill" :class="masteryClass(topic.mastery || 0)"
-                                :style="{ width: (topic.mastery || 0) + '%' }"></div>
-                        </div>
-                        <div class="mastery-label">
-                            <template v-if="!topic.answered_count">{{ t('mastery') }} {{ t('notMeasured') }}</template>
-                            <template v-else-if="isRough(topic)">{{ t('masteryRange', { low: topic.mastery_low.toFixed(0), high: topic.mastery_high.toFixed(0) }) }}</template>
-                            <template v-else>{{ t('mastery') }} {{ (topic.mastery || 0).toFixed(0) }}%</template>
-                        </div>
-                        <div v-if="!topic.is_passed" class="pass-progress">
-                            <div class="pass-progress-bar"><div class="pass-progress-fill"
-                                :style="{ width: passPct(topic) + '%' }"></div></div>
-                            <div class="pass-progress-label">{{ passText(topic) }}</div>
-                        </div>
-                        <button class="btn btn-primary btn-lg" style="width:100%" :disabled="practiceCount(topic) === 0" @click="$emit('start-quiz', topic.code, practiceCount(topic), pace)">
-                            {{ practiceCount(topic) ? t(pace === 'easy' ? 'startWarmup' : 'startQuiz') + ' (' + practiceCount(topic) + ')' : t('consolidationEmpty') }}
-                        </button>
-                        <button v-if="topic.review_due" class="btn btn-outline topic-review-btn" @click="$emit('start-quiz', topic.code, topic.review_due, 'review')">
-                            {{ t('reviewWrongBtn', { n: topic.review_due }) }}
-                        </button>
-                    </div>
-                </div>
-            </div>
             </div>
             </template>
         </div>
@@ -336,22 +273,6 @@ const KnowledgeMap = {
         isRough(topic) {
             return topic.answered_count > 0 && topic.confidence !== 'high' && topic.mastery_high != null;
         },
-        bankDone(topic) {
-            return topic.bank_total > 0 && topic.bank_practiced >= topic.bank_total;
-        },
-        // 過關把握相對於所需把握的進度（達到所需把握且題數夠 = 100%）
-        passPct(topic) {
-            const need = topic.pass_required || 0.8;
-            const byProb = Math.min(1, (topic.pass_probability || 0) / need);
-            const byCount = Math.min(1, (topic.scored_count || 0) / (topic.min_scored_for_pass || 8));
-            return Math.round(Math.min(byProb, byCount) * 100);
-        },
-        passText(topic) {
-            const p = Math.floor((topic.pass_probability || 0) * 100);
-            if (topic.answers_to_pass == null) return t('passFar', { p });
-            if (!topic.scored_count) return t('passFresh', { n: topic.answers_to_pass });
-            return t('passNeed', { p, n: topic.answers_to_pass });
-        },
         topicName(topic) {
             return this.lang === 'en' ? topic.name_en : topic.name;
         },
@@ -373,11 +294,6 @@ const KnowledgeMap = {
             if (!topics.length) return 0;
             const sum = topics.reduce((s, t) => s + (t.mastery || 0), 0);
             return Math.round(sum / topics.length);
-        },
-        masteryClass(val) {
-            if (val < 40) return 'mastery-low';
-            if (val < 70) return 'mastery-mid';
-            return 'mastery-high';
         },
         applyCustomCount() {
             if (this.customCount > 0) {

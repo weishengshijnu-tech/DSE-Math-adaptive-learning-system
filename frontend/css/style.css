@@ -507,6 +507,8 @@ button.user-chip:hover { background: #cfe0ff; }
 .c360-progress { display: flex; flex-direction: column; gap: 6px; font-size: .8rem; color: var(--gray-500); }
 .c360-mastery { font-size: .8rem; color: var(--gray-500); }
 .c360-mastery strong { color: var(--gray-800); }
+.c360-mastery { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.c360-prereq { white-space: normal; }
 .c360-actions { display: flex; gap: 8px; justify-content: flex-end; white-space: nowrap; }
 .c360-start { min-width: 120px; }
 .c360-none { font-size: .8rem; color: var(--gray-400); }

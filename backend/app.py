@@ -126,6 +126,17 @@ CORS(app, origins=Config.CORS_ORIGINS)
 db.init_app(app)
 engine = DSEAdaptiveEngine()
 
+
+@app.after_request
+def revalidate_frontend(response):
+    """Without Cache-Control, browsers cache the app's JS/CSS heuristically and keep showing old pages after an
+    update. no-cache makes them revalidate (a cheap 304 when the file has not changed)."""
+    path = request.path
+    if path == "/" or path.endswith((".html", ".js", ".css")):
+        response.headers.setdefault("Cache-Control", "no-cache")
+    return response
+
+
 # Ensure uploads directory exists
 os.makedirs(Config.UPLOAD_FOLDER, exist_ok=True)
 
