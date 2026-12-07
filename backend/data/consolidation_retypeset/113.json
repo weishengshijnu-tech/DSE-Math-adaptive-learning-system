@@ -1,0 +1,220 @@
+{
+ "C3B-07-S1-Q46": {
+  "zh-HK": {
+   "replaces": "consolidation-70e32ebe97e31d0271e0635b.webp",
+   "question": "圖中所示為一個直立平截頭體 \\(ABCDEFGH\\)。該平截頭體的上底和下底都是正方形。若直立角錐 \\(VABCD\\) 和 \\(VEFGH\\) 的高分別是 \\(15\\text{ cm}\\) 和 \\(6\\text{ cm}\\)，求該平截頭體的體積。\n\n\\includegraphics[width=184px]{consolidation-2878d93658b8a0bb67ecd30a.webp}",
+   "options": {
+    "A": "\\(650.88\\text{ cm}^3\\)",
+    "B": "\\(673.92\\text{ cm}^3\\)",
+    "C": "\\(842.4\\text{ cm}^3\\)",
+    "D": "\\(2021.76\\text{ cm}^3\\)"
+   },
+   "figures": [
+    "consolidation-2878d93658b8a0bb67ecd30a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-32ab1daaa957a943c8d95f5e.webp",
+   "question": "The figure shows a right frustum \\(ABCDEFGH\\). The upper base and the lower base of the frustum are squares. If the heights of right pyramids \\(VABCD\\) and \\(VEFGH\\) are \\(15\\text{ cm}\\) and \\(6\\text{ cm}\\) respectively. Find the volume of the frustum.\n\n\\includegraphics[width=184px]{consolidation-d710b3a9de4c3038e6c9a640.webp}",
+   "options": {
+    "A": "\\(650.88\\text{ cm}^3\\)",
+    "B": "\\(673.92\\text{ cm}^3\\)",
+    "C": "\\(842.4\\text{ cm}^3\\)",
+    "D": "\\(2021.76\\text{ cm}^3\\)"
+   },
+   "figures": [
+    "consolidation-d710b3a9de4c3038e6c9a640.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-dbd85eb93aae98ed9c409d17.webp",
+   "question": "圖中所示為一個角錐 \\(VABCD\\)。它的底 \\(ABCD\\) 是一個長方形。\\(VA\\) 是該角錐的高。求該角錐的體積。\n\n\\includegraphics[width=162px]{consolidation-7dc5f59c6630f9187bed4b84.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7dc5f59c6630f9187bed4b84.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5705533887fbd0fb61c17382.webp",
+   "question": "The figure shows a pyramid \\(VABCD\\). Its base \\(ABCD\\) is a rectangle. \\(VA\\) is the height of the pyramid. Find the volume of the pyramid.\n\n\\includegraphics[width=159px]{consolidation-ae816ae84ed27d58e633a80c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ae816ae84ed27d58e633a80c.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-b296020aea7867ef79ff987b.webp",
+   "question": "圖中所示為一個高 \\(5\\text{ cm}\\) 的角錐 \\(VABC\\)。它的底 \\(ABC\\) 是一個直角三角形，其中 \\(\\angle ACB = 90^\\circ\\)。求該角錐的體積。\n\n\\includegraphics[width=203px]{consolidation-d584967b996ccbcaa5e1d43e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d584967b996ccbcaa5e1d43e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f4a29c5a731a2879d52c44e4.webp",
+   "question": "The figure shows a pyramid \\(VABC\\) of height \\(5\\text{ cm}\\). Its base \\(ABC\\) is a right-angled triangle with \\(\\angle ACB = 90^\\circ\\). Find the volume of the pyramid.\n\n\\includegraphics[width=206px]{consolidation-3b0e4dcf120e309b1d0192c4.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3b0e4dcf120e309b1d0192c4.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-44a699cfddfa8524ab0f31fe.webp",
+   "question": "圖中所示為一個高 \\(15\\text{ cm}\\) 的倒置角錐 \\(VABCD\\)。它的底 \\(ABCD\\) 是一個平行四邊形。求該角錐的體積。\n\n\\includegraphics[width=198px]{consolidation-12dc509448644c131f9ec765.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-12dc509448644c131f9ec765.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-fd1ec0f49bc271f7c22713d1.webp",
+   "question": "The figure shows an inverted pyramid \\(VABCD\\) of height \\(15\\text{ cm}\\). Its base \\(ABCD\\) is a parallelogram. Find the volume of the pyramid.\n\n\\includegraphics[width=198px]{consolidation-d71fe5de8cb2e011a273c64d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d71fe5de8cb2e011a273c64d.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-a6322fed4d53c121c718ee28.webp",
+   "question": "圖中，角錐 \\(VPQRS\\) 的底是一個梯形，其中 \\(RQ \\parallel SP\\)、\\(RS = 3\\text{ cm}\\)、\\(PS = 7\\text{ cm}\\) 和 \\(RQ = 5\\text{ cm}\\)。若該角錐的體積是 \\(24\\text{ cm}^3\\)，求該角錐的高。\n\n\\includegraphics[width=192px]{consolidation-cd26259ce70e32067c41dbae.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-cd26259ce70e32067c41dbae.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ddd45ce163d53a18e5ae8064.webp",
+   "question": "In this figure, the base of the pyramid \\(VPQRS\\) is a trapezium with \\(RQ \\parallel SP\\), \\(RS = 3\\text{ cm}\\), \\(PS = 7\\text{ cm}\\) and \\(RQ = 5\\text{ cm}\\). If the volume of the pyramid is \\(24\\text{ cm}^3\\), find the height of the pyramid.\n\n\\includegraphics[width=192px]{consolidation-fd7edd506d748cfad07a329b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-fd7edd506d748cfad07a329b.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-de262833fdc5f5acdc7352dc.webp",
+   "question": "圖中所示為一個高 \\(12\\text{ cm}\\) 和體積是 \\(224\\text{ cm}^3\\) 的角錐 \\(VQRST\\)。該角錐的底 \\(QRST\\) 是一個菱形。求 \\(QR\\)。\n\n\\includegraphics[width=155px]{consolidation-d162c8ecd2e8851dcb9fe730.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d162c8ecd2e8851dcb9fe730.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3e25de0310c96acf6a6b2bf4.webp",
+   "question": "The figure shows a pyramid \\(VQRST\\) of height \\(12\\text{ cm}\\) and volume \\(224\\text{ cm}^3\\). The base of the pyramid \\(QRST\\) is a rhombus. Find \\(QR\\).\n\n\\includegraphics[width=159px]{consolidation-a7a923211816645479556436.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a7a923211816645479556436.webp"
+   ]
+  }
+ },
+ "C3B-07-S2-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-b98eef71d733f7de851c8bd8.webp",
+   "question": "求以下各直立圓錐的體積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=134px]{consolidation-f0b2c0cd5cba75035df63641.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f0b2c0cd5cba75035df63641.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-70b1e62c625023c3399ff241.webp",
+   "question": "Find the volume of each of the following right circular cones in terms of \\(\\pi\\).\n\n\\includegraphics[width=133px]{consolidation-90ba103043d0925fc5b3ed68.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-90ba103043d0925fc5b3ed68.webp"
+   ]
+  }
+ },
+ "C3B-07-S2-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-99c6a20cfbf65bf5c1fe542e.webp",
+   "question": "求以下各直立圓錐的曲面面積和總表面面積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=94px]{consolidation-adcd81400143b096987a02a0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-adcd81400143b096987a02a0.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a514163b8cd062e4c84756e6.webp",
+   "question": "Find the curved surface area and the total surface area of each of the following right circular cones in terms of \\(\\pi\\).\n\n\\includegraphics[width=98px]{consolidation-d1b4343b34fc5d8581cab42a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d1b4343b34fc5d8581cab42a.webp"
+   ]
+  }
+ },
+ "C3B-07-S2-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-ec801760396e3e2c381c11a0.webp",
+   "question": "求以下各直立圓錐的曲面面積和總表面面積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=178px]{consolidation-933ec62298231dfc03c66f22.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-933ec62298231dfc03c66f22.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-949d2064a393d887e8181b3e.webp",
+   "question": "Find the curved surface area and the total surface area of each of the following right circular cones in terms of \\(\\pi\\).\n\n\\includegraphics[width=178px]{consolidation-8b11e4889825ec9227273950.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8b11e4889825ec9227273950.webp"
+   ]
+  }
+ },
+ "C3B-07-S2-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-85cbb7eadb1fcd61a55be763.webp",
+   "question": "求以下各直立圓錐的曲面面積和總表面面積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=126px]{consolidation-1e25c4941d7348755bbe248e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1e25c4941d7348755bbe248e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c7b6031de3812af16dc16eeb.webp",
+   "question": "Find the curved surface area and the total surface area of each of the following right circular cones in terms of \\(\\pi\\).\n\n\\includegraphics[width=126px]{consolidation-fc757097578516e75e207c78.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-fc757097578516e75e207c78.webp"
+   ]
+  }
+ },
+ "C3B-07-S2-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-a672533c914d1f6caa5abbe4.webp",
+   "question": "一個直立圓錐的高是 \\(99\\text{ cm}\\)，它的斜高是 \\(101\\text{ cm}\\)。求該圓錐的曲面面積，答案以 \\(\\pi\\) 表示。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-2f665767d8b4a4fff511c393.webp",
+   "question": "The height of a right circular cone is \\(99\\text{ cm}\\) and its slant height is \\(101\\text{ cm}\\). Find the curved surface area of the circular cone in terms of \\(\\pi\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S2-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-2c375b650282390bc222265d.webp",
+   "question": "一個直立圓錐的底直徑是 \\(30\\text{ cm}\\)，它的高是 \\(8\\text{ cm}\\)。求該圓錐的總表面面積，答案以 \\(\\pi\\) 表示。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-cb81ae4a84fa242a6f09df3f.webp",
+   "question": "The base diameter of a right circular cone is \\(30\\text{ cm}\\) and its height is \\(8\\text{ cm}\\). Find the total surface area of the circular cone in terms of \\(\\pi\\).",
+   "options": null,
+   "figures": []
+  }
+ }
+}

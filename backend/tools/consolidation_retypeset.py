@@ -397,7 +397,9 @@ def ingest(args):
                 already += 1
                 continue
             match = ASSET.fullmatch((data.get("question") or "").strip())
-            if not match or match[1] != replaces:
+            earlier = record.get(row["key"], {}).get(row["language"], {})
+            ours = args.update and earlier.get("question") == data.get("question")
+            if not ours and (not match or match[1] != replaces):
                 moved += 1          # changed since the batch was prepared: leave it alone
                 continue
             names = [name for _, name, _, _ in crops]
@@ -468,6 +470,8 @@ def main():
     p.add_argument("--database", default=str(BACKEND / "dse_math.db"))
     p.add_argument("--uploads", default=str(BACKEND / "uploads"))
     p.add_argument("--no-backup-check", action="store_true")
+    p.add_argument("--update", action="store_true",
+                   help="also replace rows this tool wrote earlier and nobody has changed since")
     p.set_defaults(func=ingest)
     p = sub.add_parser("status")
     p.set_defaults(func=status)

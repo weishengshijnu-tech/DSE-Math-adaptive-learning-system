@@ -1,0 +1,148 @@
+{
+ "C2B-12-S1-Q38": {
+  "en": {
+   "replaces": "consolidation-4580bf584aad07bf5db111a8.webp",
+   "question": "The figure shows two concentric circular tracks. Sally and Phoenix are jogging along the outer track and the inner track respectively. The times taken by Sally and Phoenix to finish a lap are the same. If the ratio of the radius of the outer track to that of the inner track is \\(5 : 4\\), find the ratio of the average speed of Sally to that of Phoenix.\n\n\\includegraphics[width=101px]{consolidation-87151eb1b29a5ffc98938a79.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-87151eb1b29a5ffc98938a79.webp"
+   ]
+  }
+ },
+ "C2B-12-S1-Q39": {
+  "en": {
+   "replaces": "consolidation-4fae7c367df5beddfc3c42d3.webp",
+   "question": "In the figure, \\(\\triangle ABC\\) is a right-angled triangle with \\(\\angle ABC = 90^\\circ\\). \\(AB\\), \\(AC\\) and \\(BC\\) are the diameters of the semi-circles \\(ADB\\), \\(ABC\\) and \\(BEC\\) respectively. If \\(AC = 10\\) cm and \\(BC = 8\\) cm, find the area of the shaded region.\n\n\\includegraphics[width=151px]{consolidation-eccd545fcb30955583230c2c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-eccd545fcb30955583230c2c.webp"
+   ]
+  }
+ },
+ "C2B-12-S1-Q4": {
+  "en": {
+   "replaces": "consolidation-0f8bdadbacc0d78f6c695684.webp",
+   "question": "Find the perimeter and the area of the shaded region.\n\n\\includegraphics[width=150px]{consolidation-aadb8205124453c366d4dd1a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-aadb8205124453c366d4dd1a.webp"
+   ]
+  }
+ },
+ "C2B-12-S1-Q40": {
+  "en": {
+   "replaces": "consolidation-79951341ff4a9f654cc4e291.webp",
+   "question": "In the figure, a circle is inscribed in a larger square and a smaller square is drawn in the circle such that its four vertices lie on the circumference of the circle. Denote the areas of the smaller square, the circle and the larger square by \\(A\\), \\(B\\) and \\(C\\) respectively. Find \\(A : B : C\\). (Give the answer in terms of \\(\\pi\\).)\n\n\\includegraphics[width=104px]{consolidation-2adacda215e3c20c96bfce31.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2adacda215e3c20c96bfce31.webp"
+   ]
+  }
+ },
+ "C2B-12-S1-Q41": {
+  "en": {
+   "replaces": "consolidation-fe82a2dd9e062dae8fbc44f9.webp",
+   "question": "In the figure, two identical circles touching each other are drawn in a square. A diagonal of the square passes through the centres of the two circles. Denote the length of a side of the square and the radius of the circle by \\(d\\) and \\(r\\) respectively. Find \\(d : r\\). (Express the answer in the form \\(n : 1\\), where \\(n\\) is in surd form.)\n\n\\includegraphics[width=102px]{consolidation-3221b3735fb5b0e2526ace46.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3221b3735fb5b0e2526ace46.webp"
+   ]
+  }
+ },
+ "C2B-12-S1-Q42": {
+  "en": {
+   "replaces": "consolidation-226687c20967cd486d0ab1c1.webp",
+   "question": "The circumference of a circle with diameter \\(8\\) cm is",
+   "options": {
+    "A": "\\(4\\pi\\ \\mathrm{cm}\\)",
+    "B": "\\(8\\pi\\ \\mathrm{cm}\\)",
+    "C": "\\(16\\pi\\ \\mathrm{cm}\\)",
+    "D": "\\(64\\pi\\ \\mathrm{cm}\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2B-12-S1-Q43": {
+  "en": {
+   "replaces": "consolidation-d7ff46bca2944cca903ca1d2.webp",
+   "question": "In the figure, three identical semi-circles are cut out from a larger semi-circle. Find the perimeter of the shaded region.\n\n\\includegraphics[width=137px]{consolidation-0a425d751b51bc28d3954952.webp}",
+   "options": {
+    "A": "\\(12\\pi\\ \\mathrm{cm}\\)",
+    "B": "\\(24\\pi\\ \\mathrm{cm}\\)",
+    "C": "\\(36\\pi\\ \\mathrm{cm}\\)",
+    "D": "\\(48\\pi\\ \\mathrm{cm}\\)"
+   },
+   "figures": [
+    "consolidation-0a425d751b51bc28d3954952.webp"
+   ]
+  }
+ },
+ "C2B-12-S1-Q44": {
+  "en": {
+   "replaces": "consolidation-e2ef8a4be4940e3f5132c444.webp",
+   "question": "In the figure, \\(AB = 6\\) cm and \\(AC = 10\\) cm. Find the area of the shaded region correct to 3 significant figures.\n\n\\includegraphics[width=137px]{consolidation-c71feb797eb27ae47c172ccf.webp}",
+   "options": {
+    "A": "\\(88.4\\ \\mathrm{cm}^2\\)",
+    "B": "\\(112\\ \\mathrm{cm}^2\\)",
+    "C": "\\(153\\ \\mathrm{cm}^2\\)",
+    "D": "\\(179\\ \\mathrm{cm}^2\\)"
+   },
+   "figures": [
+    "consolidation-c71feb797eb27ae47c172ccf.webp"
+   ]
+  }
+ },
+ "C2B-12-S1-Q45": {
+  "en": {
+   "replaces": "consolidation-fce890177f4530889d7e078d.webp",
+   "question": "The figure shows a circle and a right-angled isosceles triangle with \\(AB = BC = 16\\) cm. It is given that the diameter of the circle is \\(16\\) cm.\n\n\\includegraphics[width=109px]{consolidation-fa3f67dd81f5900e61b66619.webp}\n\nThe area of the shaded region is",
+   "options": {
+    "A": "\\((128 - 16\\pi)\\ \\mathrm{cm}^2\\)",
+    "B": "\\((128 - 32\\pi)\\ \\mathrm{cm}^2\\)",
+    "C": "\\((256 - 16\\pi)\\ \\mathrm{cm}^2\\)",
+    "D": "\\((256 - 32\\pi)\\ \\mathrm{cm}^2\\)"
+   },
+   "figures": [
+    "consolidation-fa3f67dd81f5900e61b66619.webp"
+   ]
+  }
+ },
+ "C2B-12-S1-Q46": {
+  "en": {
+   "replaces": "consolidation-37144446794f6692b5074dc3.webp",
+   "question": "The figure shows two circles touching each other.\n\n\\includegraphics[width=102px]{consolidation-c6ce33870189c1fdfb5b1ffd.webp}\n\nIf \\(a : b = 2 : 3\\), then the ratio of the area of the smaller circle to that of the larger circle is",
+   "options": {
+    "A": "\\(2 : 3\\)",
+    "B": "\\(2 : 5\\)",
+    "C": "\\(4 : 9\\)",
+    "D": "\\(4 : 25\\)"
+   },
+   "figures": [
+    "consolidation-c6ce33870189c1fdfb5b1ffd.webp"
+   ]
+  }
+ },
+ "C2B-12-S1-Q47": {
+  "en": {
+   "replaces": "consolidation-77c3ee628076be410d1b63ba.webp",
+   "question": "The radius of the wheel of a car is \\(0.4\\) m. If the wheel revolves \\(8\\) times per second, find the speed of the car correct to 3 significant figures.",
+   "options": {
+    "A": "\\(20.1\\ \\mathrm{km/h}\\)",
+    "B": "\\(36.2\\ \\mathrm{km/h}\\)",
+    "C": "\\(72.4\\ \\mathrm{km/h}\\)",
+    "D": "\\(80.4\\ \\mathrm{km/h}\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2B-12-S1-Q5": {
+  "en": {
+   "replaces": "consolidation-7341ec5e536dd749e1d31f21.webp",
+   "question": "Find the perimeter and the area of the shaded region.\n\n\\includegraphics[width=147px]{consolidation-e70d21b3b30e5b11d052830b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e70d21b3b30e5b11d052830b.webp"
+   ]
+  }
+ }
+}

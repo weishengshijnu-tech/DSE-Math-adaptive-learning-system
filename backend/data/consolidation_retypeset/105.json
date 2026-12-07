@@ -1,0 +1,160 @@
+{
+ "C3A-06-S1-Q31": {
+  "en": {
+   "replaces": "consolidation-f29d536dfe4fd32e34236eff.webp",
+   "question": "In the figure, \\(AC\\) and \\(BD\\) intersect at \\(E\\). \\(F\\) is a point on \\(BC\\) such that \\(EF\\) is the perpendicular bisector of \\(BC\\). It is given that \\(AC = BD\\).\n\n\\includegraphics[width=159px]{consolidation-53863c4cfdb86f09f8335cd0.webp}\n\n(a) Prove that \\(\\angle BAC = \\angle BDC\\).\n\n(b) If \\(\\angle BEF = 57^\\circ\\) and \\(\\angle BAC = 36^\\circ\\), find \\(\\angle BCD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-53863c4cfdb86f09f8335cd0.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q32": {
+  "en": {
+   "replaces": "consolidation-ca3a52ed433c2cf8bc3318e1.webp",
+   "question": "In the figure, \\(BG\\) and \\(CF\\) are the angle bisectors of \\(\\angle ABC\\) and \\(\\angle ACB\\) respectively. \\(D\\) and \\(E\\) are points lying on \\(AB\\) and \\(AC\\) respectively such that \\(DG\\) is an altitude of \\(\\triangle BDG\\) and \\(EF\\) is an altitude of \\(\\triangle CEF\\). \\(DG\\) and \\(EF\\) intersect at \\(H\\). \\(BG\\) and \\(CF\\) intersect at \\(I\\). \\(AHIJ\\) and \\(BJC\\) are straight lines. It is given that \\(BD = CE\\) and \\(DG = EF\\).\n\n\\includegraphics[width=152px]{consolidation-d486a7c047979cd1a655314d.webp}\n\n(a) Prove that \\(IJ\\) is the perpendicular bisector of \\(BC\\).\n\n(b) Prove that \\(AJ\\) is the angle bisector of \\(\\angle BAC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-d486a7c047979cd1a655314d.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q33": {
+  "en": {
+   "replaces": "consolidation-867dec952a34dc098928fb5a.webp",
+   "question": "In the figure, \\(D\\) and \\(E\\) are points lying on \\(AB\\) and \\(BC\\) respectively such that \\(CD\\) and \\(AE\\) are altitudes of \\(\\triangle ABC\\) and they intersect at \\(F\\). It is given that \\(DF = EF\\).\n\n\\includegraphics[width=170px]{consolidation-ec2ccee25417d0e227ec3778.webp}\n\n(a) Prove that \\(BF\\) is the angle bisector of \\(\\angle ABC\\).\n\n(b) Someone claims that the angle bisector of \\(\\angle BAC\\) must pass through \\(F\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-ec2ccee25417d0e227ec3778.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q34": {
+  "en": {
+   "replaces": "consolidation-1eee18a19f9a4b561a9a27c6.webp",
+   "question": "In the figure, \\(D\\) is a point lying on \\(BC\\) such that \\(AD\\) is the angle bisector of \\(\\angle BAC\\). \\(E\\) is a point lying on \\(AB\\) such that \\(AD = DE\\). It is given that \\(\\angle ADC = 84^\\circ\\) and \\(\\angle BDE = 26^\\circ\\). Find \\(\\angle ACB\\).\n\n\\includegraphics[width=155px]{consolidation-19d24f9e0d802e21d29fe149.webp}",
+   "options": {
+    "A": "\\(34^\\circ\\)",
+    "B": "\\(41^\\circ\\)",
+    "C": "\\(42^\\circ\\)",
+    "D": "\\(55^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-19d24f9e0d802e21d29fe149.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q35": {
+  "en": {
+   "replaces": "consolidation-fdf3e741dd9345c585a7a5c1.webp",
+   "question": "In the figure, \\(D\\) is a point lying on \\(AB\\) such that \\(CD\\) is the angle bisector of \\(\\angle ACB\\). \\(E\\) is a point lying on \\(BC\\) such that \\(AE\\) is an altitude of \\(\\triangle ABC\\). \\(AE\\) and \\(CD\\) intersect at \\(F\\). It is given that \\(AF = CF\\) and \\(\\angle ABC = 65^\\circ\\), then \\(\\angle BAC =\\)\n\n\\includegraphics[width=153px]{consolidation-35651d91eda819c287356ced.webp}",
+   "options": {
+    "A": "\\(40^\\circ\\)",
+    "B": "\\(50^\\circ\\)",
+    "C": "\\(55^\\circ\\)",
+    "D": "\\(65^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-35651d91eda819c287356ced.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q36": {
+  "en": {
+   "replaces": "consolidation-0f1b3e1b16d340b304506a18.webp",
+   "question": "In \\(\\triangle ABC\\), \\(D\\) is a point lying on \\(BC\\) such that \\(AD\\) is the angle bisector of \\(\\angle BAC\\). It is given that \\(AC = BC\\) and \\(\\angle ADC = 111^\\circ\\). Find \\(\\angle ACB\\).",
+   "options": {
+    "A": "\\(32^\\circ\\)",
+    "B": "\\(37^\\circ\\)",
+    "C": "\\(48^\\circ\\)",
+    "D": "\\(74^\\circ\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3A-06-S1-Q37": {
+  "en": {
+   "replaces": "consolidation-259548c63e5d38abd1fe2803.webp",
+   "question": "In the figure, \\(D\\) and \\(E\\) are points lying on \\(AB\\) and \\(AC\\) respectively such that \\(DE\\) is the perpendicular bisector of \\(AB\\). It is given that \\(\\angle ACB = 90^\\circ\\), \\(AE = 25\\text{ cm}\\) and \\(CE = 7\\text{ cm}\\). Find \\(BC\\).\n\n\\includegraphics[width=166px]{consolidation-999ab0e2459a3a323a6a541e.webp}",
+   "options": {
+    "A": "\\(18\\text{ cm}\\)",
+    "B": "\\(20\\text{ cm}\\)",
+    "C": "\\(24\\text{ cm}\\)",
+    "D": "\\(40\\text{ cm}\\)"
+   },
+   "figures": [
+    "consolidation-999ab0e2459a3a323a6a541e.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q38": {
+  "en": {
+   "replaces": "consolidation-7cfe0a91d57222937fb86d62.webp",
+   "question": "In the figure, \\(AC\\) and \\(BD\\) intersect at \\(E\\). It is given that \\(\\angle ACD = \\angle CAD\\) and \\(DE\\) is a median of \\(\\triangle ACD\\). Which of the following must be true?\n\n\\includegraphics[width=160px]{consolidation-223a1b370e4cdedc1cb36663.webp}\n\nI. \\(AD = CD\\)\n\nII. \\(BE\\) is an altitude of \\(\\triangle ABC\\).\n\nIII. \\(AC\\) is the perpendicular bisector of \\(BD\\).",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": [
+    "consolidation-223a1b370e4cdedc1cb36663.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q39": {
+  "en": {
+   "replaces": "consolidation-11a9c459cf3439199e1de4b0.webp",
+   "question": "In the figure, \\(D\\) is a point lying on \\(AB\\) such that \\(CD\\) is the angle bisector of \\(\\angle ACB\\). \\(F\\) is a point lying on \\(AC\\) such that \\(BF\\) is the angle bisector of \\(\\angle ABC\\). \\(BF\\) and \\(CD\\) intersect at \\(G\\). \\(AG\\) is produced to meet \\(BC\\) at \\(E\\). It is given that \\(AB = AC\\). Which of the following must be true?\n\n\\includegraphics[width=159px]{consolidation-8cb4803ce465b4348bde1bf9.webp}\n\nI. \\(\\triangle BCD \\cong \\triangle CBF\\)\n\nII. \\(AE\\) is the angle bisector of \\(\\angle BAC\\).\n\nIII. \\(AE\\) is the perpendicular bisector of \\(BC\\).",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": [
+    "consolidation-8cb4803ce465b4348bde1bf9.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q4": {
+  "en": {
+   "replaces": "consolidation-10fae215baca1f0cf9024728.webp",
+   "question": "In the figure, \\(D\\) is a point lying on \\(AB\\) such that \\(CD\\) is an altitude of \\(\\triangle ABC\\). If \\(BD = CD\\) and \\(\\angle BAC = 34^\\circ\\), find \\(\\angle ACB\\).\n\n\\includegraphics[width=134px]{consolidation-ef02f8cbec7bb0af2222636e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ef02f8cbec7bb0af2222636e.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q40": {
+  "en": {
+   "replaces": "consolidation-ac8f8ea045b885153e9b5d2c.webp",
+   "question": "In the figure, \\(AC\\) and \\(BD\\) intersect at \\(F\\). \\(E\\) is a point lying on \\(AF\\) such that \\(BE\\) and \\(DE\\) are the medians of \\(\\triangle ABF\\) and \\(\\triangle ADF\\) respectively. It is given that \\(AB = AD\\) and \\(BE = DE\\). Which of the following must be true?\n\n\\includegraphics[width=166px]{consolidation-b3cd50010552633863d74f2e.webp}\n\nI. \\(DE\\) is the angle bisector of \\(\\angle ADF\\).\n\nII. \\(AC\\) is the perpendicular bisector of \\(BD\\).\n\nIII. \\(\\triangle BCD\\) is an isosceles triangle.",
+   "options": {
+    "A": "I only",
+    "B": "II only",
+    "C": "I and III only",
+    "D": "II and III only"
+   },
+   "figures": [
+    "consolidation-b3cd50010552633863d74f2e.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q41": {
+  "en": {
+   "replaces": "consolidation-f8af92f694c974033f1599e3.webp",
+   "question": "In the figure, \\(Q\\) is a point lying on \\(BC\\) such that \\(AQ\\) is an altitude of \\(\\triangle ABC\\) and the angle bisector of \\(\\angle BAC\\). \\(P\\) and \\(R\\) are points lying on \\(AB\\) and \\(AC\\) respectively such that \\(BC \\parallel PR\\). Which of the following must be true?\n\n\\includegraphics[width=148px]{consolidation-b3932dba9ebff6277f1da306.webp}\n\nI. \\(\\triangle PQS \\cong \\triangle RQS\\)\n\nII. \\(\\triangle PQR\\) is an equilateral triangle.\n\nIII. \\(PR\\) is the perpendicular bisector of \\(AQ\\).",
+   "options": {
+    "A": "I only",
+    "B": "II only",
+    "C": "I and III only",
+    "D": "II and III only"
+   },
+   "figures": [
+    "consolidation-b3932dba9ebff6277f1da306.webp"
+   ]
+  }
+ }
+}

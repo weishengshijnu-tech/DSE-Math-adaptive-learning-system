@@ -1,0 +1,218 @@
+{
+ "C2B-11-S2-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-171eaf851d5a4ce22b05c47f.webp",
+   "question": "圖中所示為四邊形 \\(ABDC\\)。求\n\n\\includegraphics[width=153px]{consolidation-6db27133e474f1325cf4282f.webp}\n\n\\textbf{(a)} \\(y\\)；\n\n\\textbf{(b)} \\(\\theta\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-6db27133e474f1325cf4282f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b354ccd8165518bedb6bfda8.webp",
+   "question": "The figure shows a quadrilateral \\(ABDC\\). Find\n\n\\includegraphics[width=155px]{consolidation-4dd61e5d918f90760db70708.webp}\n\n\\textbf{(a)} \\(y\\),\n\n\\textbf{(b)} \\(\\theta\\).",
+   "options": null,
+   "figures": [
+    "consolidation-4dd61e5d918f90760db70708.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-d93682b93908f9162ef301c7.webp",
+   "question": "圖中，\\(ADC\\) 是一條直線。求\n\n\\includegraphics[width=204px]{consolidation-595bf84eea7184c1b40aee39.webp}\n\n\\textbf{(a)} \\(\\angle DBC\\)；\n\n\\textbf{(b)} \\(\\theta\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-595bf84eea7184c1b40aee39.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-dbd83c18b913c62ea6e871b8.webp",
+   "question": "In the figure, \\(ADC\\) is a straight line. Find\n\n\\includegraphics[width=204px]{consolidation-990235b12af40fb05c8a2be4.webp}\n\n\\textbf{(a)} \\(\\angle DBC\\),\n\n\\textbf{(b)} \\(\\theta\\).",
+   "options": null,
+   "figures": [
+    "consolidation-990235b12af40fb05c8a2be4.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-7b65da12b692e044692b81f9.webp",
+   "question": "圖中，\\(BCD\\) 是一條直線。求\n\n\\includegraphics[width=196px]{consolidation-6d86a72bdf3d0cbb501aecda.webp}\n\n\\textbf{(a)} \\(AD\\)；\n\n\\textbf{(b)} \\(\\angle CAB\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-6d86a72bdf3d0cbb501aecda.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a4ea1af37a339a17e501441b.webp",
+   "question": "In the figure, \\(BCD\\) is a straight line. Find\n\n\\includegraphics[width=196px]{consolidation-1eed4b964d5ba7edcefd8d68.webp}\n\n\\textbf{(a)} \\(AD\\),\n\n\\textbf{(b)} \\(\\angle CAB\\).",
+   "options": null,
+   "figures": [
+    "consolidation-1eed4b964d5ba7edcefd8d68.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-7e54845da732aa9cea6465a3.webp",
+   "question": "圖中，\\(B\\) 是 \\(AC\\) 上的一點，使 \\(\\angle BDC = 28^\\circ\\)。求 \\(\\angle ADB\\)。\n\n\\includegraphics[width=162px]{consolidation-56433fb36fbedd37107e50a3.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-56433fb36fbedd37107e50a3.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-05e3d9ca691f1181a56bc6b0.webp",
+   "question": "In the figure, \\(B\\) is a point lying on \\(AC\\) such that \\(\\angle BDC = 28^\\circ\\). Find \\(\\angle ADB\\).\n\n\\includegraphics[width=159px]{consolidation-ad92bc521f8d292c1bb44fa9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ad92bc521f8d292c1bb44fa9.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-58945a05bef4e29eac2f695c.webp",
+   "question": "圖中，\\(C\\) 是 \\(BD\\) 上的一點，使 \\(AC \\perp BD\\)。求 \\(BD\\)。\n\n\\includegraphics[width=205px]{consolidation-57d07ac47cd107521dbdf392.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-57d07ac47cd107521dbdf392.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-6dae454a6bf92128e4a02acb.webp",
+   "question": "In the figure, \\(C\\) is a point lying on \\(BD\\) such that \\(AC \\perp BD\\). Find \\(BD\\).\n\n\\includegraphics[width=205px]{consolidation-7f57f784e5cb154584ef7592.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7f57f784e5cb154584ef7592.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-1b90eeb281627b46401f01ab.webp",
+   "question": "圖中，\\(ADCB\\) 是一個梯形，其中 \\(\\angle DAB = \\angle ADC = 90^\\circ\\)。求 \\(\\angle BCD\\)。\n\n\\includegraphics[width=211px]{consolidation-4fb8dd153aa5e158d318a141.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4fb8dd153aa5e158d318a141.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7996772d2ce73c300a38ccf1.webp",
+   "question": "In the figure, \\(ADCB\\) is a trapezium with \\(\\angle DAB = \\angle ADC = 90^\\circ\\). Find \\(\\angle BCD\\).\n\n\\includegraphics[width=209px]{consolidation-243d6f50fd59ea34a77e00ec.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-243d6f50fd59ea34a77e00ec.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-f88cc54d479b6decf3a171de.webp",
+   "question": "圖中，\\(C\\) 是 \\(BD\\) 上的一點，使 \\(AC \\perp BD\\)。\\(E\\) 是 \\(AC\\) 上的一點，使 \\(AE = 2\\)。求\n\n\\includegraphics[width=161px]{consolidation-c3cf5558bc61329a8987bc64.webp}\n\n\\textbf{(a)} \\(EC\\)；\n\n\\textbf{(b)} \\(ED\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-c3cf5558bc61329a8987bc64.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-923ce3e8a5e9cd01cf53560d.webp",
+   "question": "In the figure, \\(C\\) is a point lying on \\(BD\\) such that \\(AC \\perp BD\\). \\(E\\) is a point lying on \\(AC\\) such that \\(AE = 2\\). Find\n\n\\includegraphics[width=161px]{consolidation-33aadfb8a53c64c0d5ea8db3.webp}\n\n\\textbf{(a)} \\(EC\\),\n\n\\textbf{(b)} \\(ED\\).",
+   "options": null,
+   "figures": [
+    "consolidation-33aadfb8a53c64c0d5ea8db3.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-9655a62dfe5743af97cf7baa.webp",
+   "question": "圖中，\\(D\\) 是 \\(AC\\) 的中點和 \\(E\\) 是 \\(BC\\) 上的一點，使 \\(BE = 1.5\\) 和 \\(CE = 3\\)。求\n\n\\includegraphics[width=216px]{consolidation-6c710d3d5ccdaba2e802f5ba.webp}\n\n\\textbf{(a)} \\(CD\\)；\n\n\\textbf{(b)} \\(\\angle DEC\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-6c710d3d5ccdaba2e802f5ba.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-09c70a37c0e978d0be850d89.webp",
+   "question": "In the figure, \\(D\\) is the mid-point of \\(AC\\) and \\(E\\) is a point lying on \\(BC\\) such that \\(BE = 1.5\\) and \\(CE = 3\\). Find\n\n\\includegraphics[width=216px]{consolidation-04c88cf850a9fc85881cd89d.webp}\n\n\\textbf{(a)} \\(CD\\),\n\n\\textbf{(b)} \\(\\angle DEC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-04c88cf850a9fc85881cd89d.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-a044aede9cd2507258b50aed.webp",
+   "question": "圖中所示為四邊形 \\(ACDE\\)。求\n\n\\includegraphics[width=202px]{consolidation-6bb4cfd27117d89f8c1e0d84.webp}\n\n\\textbf{(a)} \\(CD\\)；\n\n\\textbf{(b)} \\(AC\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-6bb4cfd27117d89f8c1e0d84.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ff6e8499f0eef44b2a327e99.webp",
+   "question": "The figure shows a quadrilateral \\(ACDE\\). Find\n\n\\includegraphics[width=198px]{consolidation-7ff9db21e58d1cb32b1cb85e.webp}\n\n\\textbf{(a)} \\(CD\\),\n\n\\textbf{(b)} \\(AC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-7ff9db21e58d1cb32b1cb85e.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-5fff43f7827535c78aad1e2b.webp",
+   "question": "圖中，\\(D\\) 是 \\(EC\\) 上的一點，使 \\(\\angle DBC = 36^\\circ\\)。求\n\n\\includegraphics[width=94px]{consolidation-99599a7b237bb146e0a48bf8.webp}\n\n\\textbf{(a)} \\(EC\\)；\n\n\\textbf{(b)} \\(ED\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-99599a7b237bb146e0a48bf8.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e0447d5bfab742f22cb9784d.webp",
+   "question": "In the figure, \\(D\\) is a point lying on \\(EC\\) such that \\(\\angle DBC = 36^\\circ\\). Find\n\n\\includegraphics[width=94px]{consolidation-140cc1d9af09f423641864c3.webp}\n\n\\textbf{(a)} \\(EC\\),\n\n\\textbf{(b)} \\(ED\\).",
+   "options": null,
+   "figures": [
+    "consolidation-140cc1d9af09f423641864c3.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-55c20f03e75724a6ad04cf48.webp",
+   "question": "圖中，\\(C\\) 是 \\(BD\\) 上的一點，使 \\(AC \\perp BD\\)。\n\n\\includegraphics[width=172px]{consolidation-9f8d9b9bb826191918844985.webp}\n\n\\textbf{(a)} 求 \\(\\angle ABC\\)。\n\n\\textbf{(b)} \\(AB\\) 是否平行於 \\(EC\\)？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-9f8d9b9bb826191918844985.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3aed446257ba50503cbe5adf.webp",
+   "question": "In the figure, \\(C\\) is a point lying on \\(BD\\) such that \\(AC \\perp BD\\).\n\n\\includegraphics[width=172px]{consolidation-36cb9d2ac17bad425d8ba6f5.webp}\n\n\\textbf{(a)} Find \\(\\angle ABC\\).\n\n\\textbf{(b)} Is \\(AB\\) parallel to \\(EC\\)? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-36cb9d2ac17bad425d8ba6f5.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-32df1aaa1662b80fd199ab6f.webp",
+   "question": "圖中所示為四邊形 \\(ADCB\\)。求\n\n\\includegraphics[width=175px]{consolidation-1d8ff000e9edc1abc0a6bc73.webp}\n\n\\textbf{(a)} \\(BD\\)；\n\n\\textbf{(b)} \\(\\angle ADB\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-1d8ff000e9edc1abc0a6bc73.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b818c996cc36778bd0b2901c.webp",
+   "question": "The figure shows a quadrilateral \\(ADCB\\). Find\n\n\\includegraphics[width=175px]{consolidation-18c7b958c7ac88b111104846.webp}\n\n\\textbf{(a)} \\(BD\\),\n\n\\textbf{(b)} \\(\\angle ADB\\).",
+   "options": null,
+   "figures": [
+    "consolidation-18c7b958c7ac88b111104846.webp"
+   ]
+  }
+ }
+}

@@ -1,0 +1,232 @@
+{
+ "C2A-07-S1-Q34": {
+  "zh-HK": {
+   "replaces": "consolidation-dccd17e3ad4a3ff003129aca.webp",
+   "question": "考慮某頻數分佈表中的四個組區間：\n\n\\(15 - 19\\)，\\(20 - 24\\)，\\(25 - 29\\)，\\(30 - 34\\)\n\n組區間 \\(20 - 24\\) 的組中點是",
+   "options": {
+    "A": "\\(21.5\\)。",
+    "B": "\\(22\\)。",
+    "C": "\\(22.5\\)。",
+    "D": "\\(23\\)。"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-ee829e730f1b97d13086f82f.webp",
+   "question": "Consider four class intervals in a frequency distribution table:\n\n\\(15 - 19\\), \\(20 - 24\\), \\(25 - 29\\), \\(30 - 34\\)\n\nThe class mark of the class interval \\(20 - 24\\) is",
+   "options": {
+    "A": "\\(21.5\\)",
+    "B": "\\(22\\)",
+    "C": "\\(22.5\\)",
+    "D": "\\(23\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2A-07-S1-Q35": {
+  "zh-HK": {
+   "replaces": "consolidation-ce21733c146365508af12ac1.webp",
+   "question": "以下數據是學生在某次中文科考試中的得分：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|}\\hline\n\\(52\\) & \\(60\\) & \\(93\\) & \\(77\\) & \\(88\\) & \\(87\\) & \\(99\\) & \\(53\\) & \\(65\\) \\\\ \\hline\n\\(80\\) & \\(74\\) & \\(73\\) & \\(92\\) & \\(94\\) & \\(92\\) & \\(59\\) & \\(70\\) & \\(51\\) \\\\ \\hline\n\\(60\\) & \\(55\\) & \\(79\\) & \\(60\\) & \\(85\\) & \\(94\\) & \\(54\\) & \\(61\\) & \\(78\\) \\\\ \\hline\n\\(77\\) & \\(63\\) & \\(60\\) & & & & & & \\\\ \\hline\n\\end{tabular}\n\n假設第一個組區間是 \\(51 - 60\\)。哪個組區間的頻數最高？",
+   "options": {
+    "A": "\\(51 - 60\\)",
+    "B": "\\(61 - 70\\)",
+    "C": "\\(71 - 80\\)",
+    "D": "\\(91 - 100\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-de420c90798246ed436b4448.webp",
+   "question": "The following data show the scores of students in a Chinese examination.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|}\\hline\n\\(52\\) & \\(60\\) & \\(93\\) & \\(77\\) & \\(88\\) & \\(87\\) & \\(99\\) & \\(53\\) & \\(65\\) \\\\ \\hline\n\\(80\\) & \\(74\\) & \\(73\\) & \\(92\\) & \\(94\\) & \\(92\\) & \\(59\\) & \\(70\\) & \\(51\\) \\\\ \\hline\n\\(60\\) & \\(55\\) & \\(79\\) & \\(60\\) & \\(85\\) & \\(94\\) & \\(54\\) & \\(61\\) & \\(78\\) \\\\ \\hline\n\\(77\\) & \\(63\\) & \\(60\\) & & & & & & \\\\ \\hline\n\\end{tabular}\n\nThe first class interval is set to be \\(51 - 60\\). Which class interval has the highest frequency?",
+   "options": {
+    "A": "\\(51 - 60\\)",
+    "B": "\\(61 - 70\\)",
+    "C": "\\(71 - 80\\)",
+    "D": "\\(91 - 100\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2A-07-S1-Q36": {
+  "zh-HK": {
+   "replaces": "consolidation-e2f20a26a1d8c9c00d6156dd.webp",
+   "question": "下列哪些關於直方圖的描述正確？\n\n\\(\\mathrm{I}\\). 直方圖適合用來表達連續數據。\n\n\\(\\mathrm{II}\\). 直方圖中的長方棒之間是沒有空隙的。\n\n\\(\\mathrm{III}\\). 每個長方棒的面積代表對應組區間的頻數。",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-231bd9533e71400f26dd0217.webp",
+   "question": "Which of the following descriptions about histograms are true?\n\n\\(\\mathrm{I}\\). Histograms are suitable for presenting continuous data.\n\n\\(\\mathrm{II}\\). There is no space between the bars in a histogram.\n\n\\(\\mathrm{III}\\). The area of each bar represents the frequency of the corresponding class interval.",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+    "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+    "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+    "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2A-07-S1-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-6e4c3dea481c7d43361a1864.webp",
+   "question": "下列哪些關於頻數多邊形/曲線的描述正確？\n\n\\(\\mathrm{I}\\). 頻數多邊形/曲線的兩端均位於橫軸上。\n\n\\(\\mathrm{II}\\). 頻數多邊形上的每個頂點代表每個組區間的組中點。\n\n\\(\\mathrm{III}\\). 某個分佈的頻數曲線必須穿過該分佈的頻數多邊形的所有頂點。",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-8a3684559ad9f8cf5caa9991.webp",
+   "question": "Which of the following descriptions about frequency polygons/curves are true?\n\n\\(\\mathrm{I}\\). Both ends of a frequency polygon/curve lie on the horizontal axis.\n\n\\(\\mathrm{II}\\). Each vertex of a frequency polygon represents the class mark of each class interval.\n\n\\(\\mathrm{III}\\). A frequency curve of a distribution must pass through all the vertices of a frequency polygon of the distribution.",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+    "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+    "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+    "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2A-07-S1-Q38": {
+  "zh-HK": {
+   "replaces": "consolidation-656dc3f9c229984e5136cc08.webp",
+   "question": "以下直方圖顯示某組股票星期一的收市價相對於上星期五收市價的百分增加的分佈。\n\n\\includegraphics[width=406px]{consolidation-c7178b8c893fc94dbe4eba62.webp}\n\n有多少只股票的收市價在星期一錄得 \\(5.5\\%\\) 或以上的百分增加？",
+   "options": {
+    "A": "\\(40\\) 只",
+    "B": "\\(50\\) 只",
+    "C": "\\(80\\) 只",
+    "D": "\\(130\\) 只"
+   },
+   "figures": [
+    "consolidation-c7178b8c893fc94dbe4eba62.webp"
+   ]
+  }
+ },
+ "C2A-07-S1-Q39": {
+  "zh-HK": {
+   "replaces": "consolidation-530528fa9468cbf29b3cff21.webp",
+   "question": "以下頻數多邊形顯示一組學生在某次英文科口試中的得分（準確至最接近的 \\(1\\) 分）的分佈。\n\n\\includegraphics[width=374px]{consolidation-c0860474445492cefc365790.webp}\n\n有多少名學生在口試中獲得 \\(60\\) 分或以上？",
+   "options": {
+    "A": "\\(0\\) 名",
+    "B": "\\(11\\) 名",
+    "C": "\\(14\\) 名",
+    "D": "\\(25\\) 名"
+   },
+   "figures": [
+    "consolidation-c0860474445492cefc365790.webp"
+   ]
+  }
+ },
+ "C2A-07-S1-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-f16f03ed98f3c49a33eab152.webp",
+   "question": "下表顯示某珠寶店中耳環的售價的分佈：\n\n\\includegraphics[width=630px]{consolidation-d4be9ff704c4df7cc57e0181.webp}\n\n(a) 完成以上頻數分佈表。\n\n(b) 製作一個直方圖來表達以上數據。",
+   "options": null,
+   "figures": [
+    "consolidation-d4be9ff704c4df7cc57e0181.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-4814c806c73d19f9207fd343.webp",
+   "question": "The following table shows the distribution of the prices of earrings in a jewellery shop.\n\n\\includegraphics[width=630px]{consolidation-948600a930a3a2d5a0896c96.webp}\n\n(a) Complete the above frequency distribution table.\n\n(b) Draw a histogram to present the data.",
+   "options": null,
+   "figures": [
+    "consolidation-948600a930a3a2d5a0896c96.webp"
+   ]
+  }
+ },
+ "C2A-07-S1-Q40": {
+  "zh-HK": {
+   "replaces": "consolidation-3d4d8574f9b03739f9086d6f.webp",
+   "question": "以下頻數多邊形顯示一組學生在接受寫作訓練前和訓練後在寫作測驗中的得分（準確至最接近的 \\(1\\) 分）的分佈。\n\n\\includegraphics[width=397px]{consolidation-fdabce12224c13d6a1acb766.webp}\n\n根據上圖，下列何者必為正確？\n\n\\(\\mathrm{I}\\). 訓練前的第一個組區間是 \\(10 - 19\\) 分。\n\n\\(\\mathrm{II}\\). 訓練後的最後一個組區間是 \\(60 - 69\\) 分。\n\n\\(\\mathrm{III}\\). 該訓練提高了學生的得分。",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-fdabce12224c13d6a1acb766.webp"
+   ]
+  }
+ },
+ "C2A-07-S1-Q41": {
+  "zh-HK": {
+   "replaces": "consolidation-eb19f50cf126d1278b6913b8.webp",
+   "question": "以下頻數分佈表顯示某問卷調查中顧客給予某公司的分數的分佈。\n\n\\begin{tabular}{|c|c|}\\hline\n分數 & 頻數 \\\\ \\hline\n\\(0 - 19\\) & \\(12\\) \\\\ \\hline\n\\(20 - 39\\) & \\(6\\) \\\\ \\hline\n\\(40 - 59\\) & \\(2\\) \\\\ \\hline\n\\(60 - 79\\) & \\(8\\) \\\\ \\hline\n\\(80 - 99\\) & \\(13\\) \\\\ \\hline\n\\end{tabular}\n\n以下哪個形狀最適合用來形容上述分佈的頻數多邊形的形狀？",
+   "options": {
+    "A": "鐘形",
+    "B": "\\(V\\) 形",
+    "C": "\\(M\\) 形",
+    "D": "\\(W\\) 形"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-8cffc7305b54907b63803a04.webp",
+   "question": "The following frequency distribution table shows the distribution of the scores given by the customers to a restaurant in a survey.\n\n\\begin{tabular}{|c|c|}\\hline\nScore & Frequency \\\\ \\hline\n\\(0 - 19\\) & \\(12\\) \\\\ \\hline\n\\(20 - 39\\) & \\(6\\) \\\\ \\hline\n\\(40 - 59\\) & \\(2\\) \\\\ \\hline\n\\(60 - 79\\) & \\(8\\) \\\\ \\hline\n\\(80 - 99\\) & \\(13\\) \\\\ \\hline\n\\end{tabular}\n\nWhich of the following is the best description of the shape of the frequency curve of the distribution?",
+   "options": {
+    "A": "Bell-shape",
+    "B": "\\(V\\)-shape",
+    "C": "\\(M\\)-shape",
+    "D": "\\(W\\)-shape"
+   },
+   "figures": []
+  }
+ },
+ "C2A-07-S1-Q42": {
+  "zh-HK": {
+   "replaces": "consolidation-5b61a5d75a74625ccbcef65b.webp",
+   "question": "以下直方圖顯示某組硬幣的重量的分佈。\n\n\\includegraphics[width=346px]{consolidation-0c26f886543daa8945590b1e.webp}\n\n下列哪一個頻數曲線最能表達以上數據？",
+   "options": {
+    "A": "\\includegraphics[width=197px]{consolidation-750579067cffb16bca041383.webp}",
+    "B": "\\includegraphics[width=201px]{consolidation-75cb90ad3bb3299b790f24bf.webp}",
+    "C": "\\includegraphics[width=188px]{consolidation-e34856218955b954ac72e3e9.webp}",
+    "D": "\\includegraphics[width=194px]{consolidation-ede606f558a1a43628b88ca5.webp}"
+   },
+   "figures": [
+    "consolidation-0c26f886543daa8945590b1e.webp",
+    "consolidation-750579067cffb16bca041383.webp",
+    "consolidation-75cb90ad3bb3299b790f24bf.webp",
+    "consolidation-e34856218955b954ac72e3e9.webp",
+    "consolidation-ede606f558a1a43628b88ca5.webp"
+   ]
+  }
+ },
+ "C2A-07-S1-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-5f82fe94a9261d2f2f910c8d.webp",
+   "question": "下表顯示一批薄餅的直徑：\n\n\\begin{tabular}{|c|c|c|c|c|}\\hline\n直徑 (\\(\\mathrm{cm}\\)) & 組界 (\\(\\mathrm{cm}\\)) & 組中點 (\\(\\mathrm{cm}\\)) & 劃記 & 頻數 \\\\ \\hline\n\\(16 - 20\\) & & & & \\(1\\) \\\\ \\hline\n\\(21 - 25\\) & & & & \\(5\\) \\\\ \\hline\n\\(26 - 30\\) & & & & \\(6\\) \\\\ \\hline\n\\(31 - 35\\) & & & & \\(8\\) \\\\ \\hline\n\\(36 - 40\\) & & & & \\(5\\) \\\\ \\hline\n\\end{tabular}\n\n(a) 完成以上頻數分佈表。\n\n(b) 製作一個頻數多邊形來表達以上數據。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-b7dc292860bb658e298ca4c7.webp",
+   "question": "The following table shows the distribution of the diameters of a batch of pizzas.\n\n\\begin{tabular}{|c|c|c|c|}\\hline\nDiameter (\\(\\mathrm{cm}\\)) & Class boundaries (\\(\\mathrm{cm}\\)) & Class mark (\\(\\mathrm{cm}\\)) & Frequency \\\\ \\hline\n\\(16 - 20\\) & & & \\(1\\) \\\\ \\hline\n\\(21 - 25\\) & & & \\(5\\) \\\\ \\hline\n\\(26 - 30\\) & & & \\(6\\) \\\\ \\hline\n\\(31 - 35\\) & & & \\(8\\) \\\\ \\hline\n\\(36 - 40\\) & & & \\(5\\) \\\\ \\hline\n\\end{tabular}\n\n(a) Complete the above frequency distribution table.\n\n(b) Draw a frequency polygon to present the data.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S1-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-c7e387f40f951d679c06a35e.webp",
+   "question": "以下數據是某百貨公司中各款餅乾的售價（以 \\(\\$\\) 為單位）：\n\n\\begin{tabular}{|c|c|c|c|c|c|}\\hline\n\\(34\\) & \\(70\\) & \\(37\\) & \\(40\\) & \\(42\\) & \\(65\\) \\\\ \\hline\n\\(66\\) & \\(45\\) & \\(52\\) & \\(51\\) & \\(57\\) & \\(60\\) \\\\ \\hline\n\\(42\\) & \\(47\\) & \\(41\\) & \\(38\\) & \\(53\\) & \\(41\\) \\\\ \\hline\n\\(48\\) & \\(61\\) & \\(39\\) & \\(52\\) & \\(39\\) & \\(66\\) \\\\ \\hline\n\\end{tabular}\n\n(a) 製作一個包括組界和組中點的頻數分佈表。以 \\(\\$31 - \\$40\\) 為第一個組區間、\\(\\$41 - \\$50\\) 為第二個組區間，如此類推。\n\n(b) 製作一個直方圖來表達以上數據。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-4585215cbdc6e7c94569343b.webp",
+   "question": "The following data show the prices (in \\(\\$\\)) of different boxes of biscuits in a department store.\n\n\\begin{tabular}{|c|c|c|c|c|c|}\\hline\n\\(34\\) & \\(70\\) & \\(37\\) & \\(40\\) & \\(42\\) & \\(65\\) \\\\ \\hline\n\\(66\\) & \\(45\\) & \\(52\\) & \\(51\\) & \\(57\\) & \\(60\\) \\\\ \\hline\n\\(42\\) & \\(47\\) & \\(41\\) & \\(38\\) & \\(53\\) & \\(41\\) \\\\ \\hline\n\\(48\\) & \\(61\\) & \\(39\\) & \\(52\\) & \\(39\\) & \\(66\\) \\\\ \\hline\n\\end{tabular}\n\n(a) Using \\(\\$31 - \\$40\\), \\(\\$41 - \\$50\\), etc. as the class intervals, construct a frequency distribution table including class boundaries and class marks.\n\n(b) Draw a histogram to present the data.",
+   "options": null,
+   "figures": []
+  }
+ }
+}

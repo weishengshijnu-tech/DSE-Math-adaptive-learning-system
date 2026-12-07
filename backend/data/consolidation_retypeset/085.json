@@ -1,0 +1,218 @@
+{
+ "C3A-04-S1-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-9ffc2b385d59622eef493efd.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。求 \\(\\angle BAD\\)。\n\n\\includegraphics[width=214px]{consolidation-efd5fd0473152ed0f544df6b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-efd5fd0473152ed0f544df6b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-cfa405e5dca682106b7bd180.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. Find \\(\\angle BAD\\).\n\n\\includegraphics[width=214px]{consolidation-3bf7891463fea31ab10e3536.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3bf7891463fea31ab10e3536.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-338a20899731748fc86e8907.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。求 \\(\\angle ACB\\)。\n\n\\includegraphics[width=183px]{consolidation-a2fddfa3f1ababebcfefc3c1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a2fddfa3f1ababebcfefc3c1.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9ea2b67f14b258417f3bbb07.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. Find \\(\\angle ACB\\).\n\n\\includegraphics[width=183px]{consolidation-9f5405df01dcf299b6e10241.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9f5405df01dcf299b6e10241.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-3a871b1f64e8308c020d3bd9.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 是 \\(AD\\) 上的一點，使 \\(CE = CD\\)。求 \\(\\angle ABC\\)。\n\n\\includegraphics[width=209px]{consolidation-af0a00d74fafe4bc5123c146.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-af0a00d74fafe4bc5123c146.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ecc910907d6b09cec0e96f85.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(E\\) is a point lying on \\(AD\\) such that \\(CE = CD\\). Find \\(\\angle ABC\\).\n\n\\includegraphics[width=209px]{consolidation-5eb86828886e767a838fe476.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5eb86828886e767a838fe476.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-08da2d14cd820521e1f3425d.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 是 \\(AB\\) 上的一點，使 \\(AE = AD\\)。求 \\(\\angle BCD\\)。\n\n\\includegraphics[width=159px]{consolidation-61e386575f77ca70118b0b5d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-61e386575f77ca70118b0b5d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-67d690e472e6e21466c2b2be.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(E\\) is a point lying on \\(AB\\) such that \\(AE = AD\\). Find \\(\\angle BCD\\).\n\n\\includegraphics[width=159px]{consolidation-f534024f95f2ba6926a74ade.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f534024f95f2ba6926a74ade.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-6ed17855b456d6fd3e969da3.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 是 \\(CD\\) 上的一點。\n\n\\includegraphics[width=200px]{consolidation-72b1f1dee5b5fbc4b735fc64.webp}\n\n求 \\(\\angle AEC\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-72b1f1dee5b5fbc4b735fc64.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5c667e0e2dfded876b65e312.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(E\\) is a point lying on \\(CD\\).\n\n\\includegraphics[width=200px]{consolidation-54f1a09b7d921ad5aad3cf00.webp}\n\nFind \\(\\angle AEC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-54f1a09b7d921ad5aad3cf00.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-2c36f63331621ac185af150c.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 是 \\(BC\\) 上的一點。\n\n\\includegraphics[width=217px]{consolidation-edee194b8b4b771f0a8f8fc6.webp}\n\n求 \\(\\angle EDC\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-edee194b8b4b771f0a8f8fc6.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c3ae322777d1d7ef82ef26d3.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(E\\) is a point lying on \\(BC\\).\n\n\\includegraphics[width=217px]{consolidation-6d6517109410c9829a01a463.webp}\n\nFind \\(\\angle EDC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-6d6517109410c9829a01a463.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-d1eebb14c062f0c3c3d6bea9.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 是 \\(BD\\) 上的一點。\n\n\\includegraphics[width=152px]{consolidation-121c76cb3e577a14f53b23b8.webp}\n\n求 \\(\\angle DEC\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-121c76cb3e577a14f53b23b8.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-264014966ee809a800bb4bbb.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(E\\) is a point lying on \\(BD\\).\n\n\\includegraphics[width=152px]{consolidation-9ce7508dce6e5f0d9ac49f17.webp}\n\nFind \\(\\angle DEC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-9ce7508dce6e5f0d9ac49f17.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-62c6f8ffd9ea74d0af74e554.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。延長 \\(BC\\) 至 \\(E\\) 點。\n\n\\includegraphics[width=251px]{consolidation-c59a48b5c3edb8b9e6b43343.webp}\n\n證明 \\(ACED\\) 是一個平行四邊形。",
+   "options": null,
+   "figures": [
+    "consolidation-c59a48b5c3edb8b9e6b43343.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-4f704f5a741e238c54d352ed.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(BC\\) is produced to point \\(E\\).\n\n\\includegraphics[width=251px]{consolidation-0020a59c605c434bc77ee7b7.webp}\n\nProve that \\(ACED\\) is a parallelogram.",
+   "options": null,
+   "figures": [
+    "consolidation-0020a59c605c434bc77ee7b7.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-4a2ba6ff662e07fffda254e8.webp",
+   "question": "證明 \\(ABCD\\) 是一個平行四邊形。\n\n\\includegraphics[width=194px]{consolidation-8356a7be848d0e6abf80fe8f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8356a7be848d0e6abf80fe8f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-524b712aca06b215e8e7f7b2.webp",
+   "question": "Prove that \\(ABCD\\) is a parallelogram.\n\n\\includegraphics[width=194px]{consolidation-9235de6ff2e2f07cd79f0995.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9235de6ff2e2f07cd79f0995.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-4c575435d17c1f3d42ab892e.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個平行四邊形。求未知量。\n\n\\includegraphics[width=203px]{consolidation-27eb91d76193309fef099363.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-27eb91d76193309fef099363.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0873039ca6a117260f0cd3e2.webp",
+   "question": "In each of the following, \\(ABCD\\) is a parallelogram. Find the unknown(s).\n\n\\includegraphics[width=203px]{consolidation-47985e03c08b9ecf19d8534f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-47985e03c08b9ecf19d8534f.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-26a01a87c178631765c1f20a.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 和 \\(F\\) 分別是 \\(AB\\) 和 \\(CD\\) 上的點。證明 \\(AECF\\) 是一個平行四邊形。\n\n\\includegraphics[width=203px]{consolidation-56e6b99d360a976db65c2a47.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-56e6b99d360a976db65c2a47.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-6b2f48e19fa64fa9021a9c9b.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(E\\) and \\(F\\) are points lying on \\(AB\\) and \\(CD\\) respectively. Prove that \\(AECF\\) is a parallelogram.\n\n\\includegraphics[width=206px]{consolidation-d35c4d200c368266dce23e39.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d35c4d200c368266dce23e39.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-f52586937463eb42ad476454.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形。\\(E\\) 和 \\(F\\) 分別是 \\(AD\\) 和 \\(BC\\) 上的點。證明 \\(AFCE\\) 是一個平行四邊形。\n\n\\includegraphics[width=128px]{consolidation-a4b25e7161096933d7825682.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a4b25e7161096933d7825682.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c5fcc8b142f192de70173b1c.webp",
+   "question": "In the figure, \\(ABCD\\) is a square. \\(E\\) and \\(F\\) are points lying on \\(AD\\) and \\(BC\\) respectively. Prove that \\(AFCE\\) is a parallelogram.\n\n\\includegraphics[width=128px]{consolidation-face3232256eb4d4ca3ea3cb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-face3232256eb4d4ca3ea3cb.webp"
+   ]
+  }
+ }
+}

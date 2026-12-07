@@ -1,0 +1,96 @@
+{
+ "C2B-12-S3-Q11": {
+  "en": {
+   "replaces": "consolidation-8f314a0b7d9456e77964faa7.webp",
+   "question": "The base area and the curved surface area of a right circular cylinder are \\(49\\pi\\ \\mathrm{cm}^2\\) and \\(98\\pi\\ \\mathrm{cm}^2\\) respectively. Find the volume of the cylinder in terms of \\(\\pi\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S3-Q12": {
+  "en": {
+   "replaces": "consolidation-86042a2f9e61711b5d6458eb.webp",
+   "question": "The curved surface area and the circumference of the base of a right circular cylinder are \\(15\\pi\\ \\mathrm{cm}^2\\) and \\(6\\pi\\ \\mathrm{cm}\\) respectively.\n\n(a) Find the total surface area of the circular cylinder in terms of \\(\\pi\\).\n\n(b) Find the volume of the circular cylinder in terms of \\(\\pi\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S3-Q13": {
+  "en": {
+   "replaces": "consolidation-0bb632e1c75344fbcac774f6.webp",
+   "question": "The total surface area and the circumference of the base of a right circular cylinder are \\(240\\pi\\ \\mathrm{cm}^2\\) and \\(16\\pi\\ \\mathrm{cm}\\) respectively.\n\n(a) Find the height of the circular cylinder.\n\n(b) Find the volume of the circular cylinder in terms of \\(\\pi\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S3-Q14": {
+  "en": {
+   "replaces": "consolidation-4a37fefb2bc1cd0965ce29cb.webp",
+   "question": "In the figure, a right circular cylindrical container of base radius \\(8\\ \\mathrm{cm}\\) contains \\(384\\pi\\ \\mathrm{cm}^3\\) of water. A block is put in the container and it is totally immersed in water. The rise in water level is \\(0.5\\ \\mathrm{cm}\\).\n\n\\includegraphics[width=119px]{consolidation-7511cd37febe583f9e7c3ca4.webp}\n\n(a) Find the depth of water in the container now.\n\n(b) Find the volume of the block.",
+   "options": null,
+   "figures": [
+    "consolidation-7511cd37febe583f9e7c3ca4.webp"
+   ]
+  }
+ },
+ "C2B-12-S3-Q15": {
+  "en": {
+   "replaces": "consolidation-5cd5a8c016914b6a08954ad9.webp",
+   "question": "In the figure, a right circular cylinder of base radius \\(5\\ \\mathrm{cm}\\) and height \\(9\\ \\mathrm{cm}\\) is cut out from a cuboid of the same height. The base of the cuboid is a square of side \\(14\\ \\mathrm{cm}\\). The cost of the material in making the solid is \\$0.8/\\(\\mathrm{cm}^3\\). Find the cost of the material in making the solid.\n\n\\includegraphics[width=127px]{consolidation-ac8aa2dc756ea090de727854.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ac8aa2dc756ea090de727854.webp"
+   ]
+  }
+ },
+ "C2B-12-S3-Q16": {
+  "en": {
+   "replaces": "consolidation-a6aed07b90a704444a31da1d.webp",
+   "question": "The volumes of two right circular cylinders \\(A\\) and \\(B\\) are the same. The height and the base radius of cylinder \\(A\\) are \\(12\\ \\mathrm{cm}\\) and \\(9\\ \\mathrm{cm}\\) respectively. If the height of cylinder \\(B\\) is \\(27\\ \\mathrm{cm}\\), find the total surface area of cylinder \\(B\\) in terms of \\(\\pi\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S3-Q17": {
+  "en": {
+   "replaces": "consolidation-176685e71bf7790b64d59d00.webp",
+   "question": "The base radius and the height of a right circular cylinder are the same. If the total surface area of the circular cylinder is \\(100\\pi\\ \\mathrm{cm}^2\\), find the height of the circular cylinder.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S3-Q18": {
+  "en": {
+   "replaces": "consolidation-14d87f392a74a2aab1102fc1.webp",
+   "question": "Denote the base radius and the height of a right circular cylinder by \\(r\\ \\mathrm{cm}\\) and \\(h\\ \\mathrm{cm}\\) respectively. If the sum of the areas of the two bases of the cylinder is twice its curved surface area, prove that \\(r : h = 2 : 1\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S3-Q19": {
+  "en": {
+   "replaces": "consolidation-8c5c0345812481e24bbc2107.webp",
+   "question": "The ratio of the base area to the curved surface area of a right circular cylinder is \\(1 : 4\\). Find the ratio of the base radius to the height of the cylinder.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S3-Q20": {
+  "en": {
+   "replaces": "consolidation-ef72b9c145b3eeb49a0622d8.webp",
+   "question": "Water flows into an empty right circular cylindrical tank of base radius \\(24\\ \\mathrm{cm}\\) and height \\(50\\ \\mathrm{cm}\\). If the rate of water flow is \\(30\\pi\\ \\mathrm{cm}^3/\\mathrm{s}\\), find the time (in minute) it takes to fully fill the tank.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S3-Q21": {
+  "en": {
+   "replaces": "consolidation-43f2c042b8c8ea824a6dd5e4.webp",
+   "question": "\\includegraphics[width=122px]{consolidation-a147ec8ed17c46c2d22b4bb3.webp}\n\nThe figure shows a solid which consists of two right circular cylinders of base radii \\(16\\ \\mathrm{cm}\\) and \\(5\\ \\mathrm{cm}\\) respectively. The heights of the top cylinder and the bottom cylinder are \\(5\\ \\mathrm{cm}\\) and \\(16\\ \\mathrm{cm}\\) respectively. Find the total surface area of the solid in terms of \\(\\pi\\).",
+   "options": null,
+   "figures": [
+    "consolidation-a147ec8ed17c46c2d22b4bb3.webp"
+   ]
+  }
+ }
+}

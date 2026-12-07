@@ -1,0 +1,228 @@
+{
+ "C2A-07-S2-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-64fd90ba8e9e1f8f9652a17b.webp",
+   "question": "以下累積頻數曲線顯示某商店中水瓶的售價的分佈：\n\n\\includegraphics[width=364px]{consolidation-29763f8ae8b10066771f5585.webp}\n\n(a) 求水瓶的售價的第 \\(30\\) 個百分位數。\n\n(b) 在售價最高的 \\(40\\%\\) 的水瓶中，最低的售價是多少？",
+   "options": null,
+   "figures": [
+    "consolidation-29763f8ae8b10066771f5585.webp"
+   ]
+  }
+ },
+ "C2A-07-S2-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-2ea287cef4a48d9e1f9f00d3.webp",
+   "question": "以下累積頻數曲線顯示學生在某次測驗中的得分（準確至最接近的 \\(1\\) 分）的分佈：\n\n\\includegraphics[width=362px]{consolidation-1e5eb402441cfd7806569ec9.webp}\n\n(a) 共有多少名學生參與該次測驗？\n\n(b) 若最低分的三分之一學生需要重測，在需要重測的學生中，最高分的學生的得分是多少？",
+   "options": null,
+   "figures": [
+    "consolidation-1e5eb402441cfd7806569ec9.webp"
+   ]
+  }
+ },
+ "C2A-07-S2-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-f760b482c307f6385ba6b3d9.webp",
+   "question": "完成以下累積頻數表。\n\n\\begin{tabular}{|c|c|}\\hline\n組區間 & 頻數 \\\\ \\hline\n\\(11 - 20\\) & \\(7\\) \\\\ \\hline\n\\(21 - 30\\) & \\(9\\) \\\\ \\hline\n\\(31 - 40\\) & \\(11\\) \\\\ \\hline\n\\(41 - 50\\) & \\(8\\) \\\\ \\hline\n\\(51 - 60\\) & \\(2\\) \\\\ \\hline\n\\end{tabular}\n\n\\begin{tabular}{|c|c|}\\hline\n數據少於 & 累積頻數 \\\\ \\hline\n\\(10.5\\) & \\(0\\) \\\\ \\hline\n\\(20.5\\) &  \\\\ \\hline\n\\(30.5\\) &  \\\\ \\hline\n\\(40.5\\) &  \\\\ \\hline\n\\(50.5\\) &  \\\\ \\hline\n\\(60.5\\) &  \\\\ \\hline\n\\end{tabular}",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-7b0f9d82f9680946af301812.webp",
+   "question": "Complete the following cumulative frequency table.\n\n\\begin{tabular}{|c|c|}\\hline\nClass interval & Frequency \\\\ \\hline\n\\(11 - 20\\) & \\(7\\) \\\\ \\hline\n\\(21 - 30\\) & \\(9\\) \\\\ \\hline\n\\(31 - 40\\) & \\(11\\) \\\\ \\hline\n\\(41 - 50\\) & \\(8\\) \\\\ \\hline\n\\(51 - 60\\) & \\(2\\) \\\\ \\hline\n\\end{tabular}\n\n\\begin{tabular}{|c|c|}\\hline\nData less than & Cumulative frequency \\\\ \\hline\n\\(10.5\\) & \\(0\\) \\\\ \\hline\n\\(20.5\\) &  \\\\ \\hline\n\\(30.5\\) &  \\\\ \\hline\n\\(40.5\\) &  \\\\ \\hline\n\\(50.5\\) &  \\\\ \\hline\n\\(60.5\\) &  \\\\ \\hline\n\\end{tabular}",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S2-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-9a74c15870db3103389f2bf0.webp",
+   "question": "以下累積頻數曲線顯示一些兼職員工的時薪的分佈：\n\n\\includegraphics[width=367px]{consolidation-5502ebf67cec75b5ccff8cec.webp}\n\n(a) 有多少名員工的時薪是至少 \\(\\$47\\)？\n\n(b) 有多少名員工的時薪低於 \\(\\$62\\)？\n\n(c) 思凝宣稱有多於 \\(40\\%\\) 的員工時薪在 \\(\\$52\\) 或以上但少於 \\(\\$62\\)。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-5502ebf67cec75b5ccff8cec.webp"
+   ]
+  }
+ },
+ "C2A-07-S2-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-e90a228768ef8a30c86fee35.webp",
+   "question": "以下累積頻數多邊形顯示某批次的橙的重量（準確至最接近的 \\(\\mathrm{g}\\)）的分佈：\n\n\\includegraphics[width=367px]{consolidation-c226fe8b88f47b079bc4624c.webp}\n\n(a) 該批次有多少個橙？\n\n(b) 重量在 \\(114.5\\,\\mathrm{g}\\) 或以上但少於 \\(154.5\\,\\mathrm{g}\\) 的橙有多少個？\n\n(c) 求重量在 \\(134.5\\,\\mathrm{g}\\) 或以上的橙佔整體的百分數。",
+   "options": null,
+   "figures": [
+    "consolidation-c226fe8b88f47b079bc4624c.webp"
+   ]
+  }
+ },
+ "C2A-07-S2-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-1643973f990edbb8e999ecd8.webp",
+   "question": "考慮以下累積頻數曲線。比較兩條累積頻數曲線的中位數、下四分位數和上四分位數。\n\n\\includegraphics[width=367px]{consolidation-b62bf11ee699fa44c991895e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b62bf11ee699fa44c991895e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-6a81dc2b08d5f08354ac957b.webp",
+   "question": "Consider the following cumulative frequency curves. Compare the median, the lower quartile and the upper quartile of the two curves.\n\n\\includegraphics[width=365px]{consolidation-095443435999bc906d076a86.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-095443435999bc906d076a86.webp"
+   ]
+  }
+ },
+ "C2A-07-S2-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-4e2a30529174039a4fbd240f.webp",
+   "question": "以下頻數多邊形顯示某推鉛球比賽中參賽者的成績（準確至最接近的 \\(\\mathrm{m}\\)）的分佈：\n\n\\includegraphics[width=367px]{consolidation-a9948e39f80b9aec6d6eba1c.webp}\n\n(a) 該比賽共有多少名參賽者？\n\n(b) 為以上數據製作對應的累積頻數多邊形。\n\n(c) 根據 \\((b)\\) 部製作的累積頻數多邊形，\n\n(i) 求參賽者成績的中位數；\n\n(ii) 估算成績最佳的第 \\(10\\) 名參賽者的成績，答案須準確至最接近的 \\(\\mathrm{m}\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-a9948e39f80b9aec6d6eba1c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-355f9306f72ddea5ccd24c52.webp",
+   "question": "The following frequency polygon shows the distribution of the results (correct to the nearest \\(\\mathrm{m}\\)) of the candidates in a shot put competition.\n\n\\includegraphics[width=364px]{consolidation-2de6b94c4aa8b14a99be6ca4.webp}\n\n(a) How many candidates participated in the competition?\n\n(b) Draw the corresponding cumulative frequency polygon for the above data.\n\n(c) According to the cumulative frequency polygon drawn in \\((b)\\),\n\n(i) find the median of the results of the candidates,\n\n(ii) estimate the result of the \\(10\\)th best candidate correct to the nearest \\(\\mathrm{m}\\).",
+   "options": null,
+   "figures": [
+    "consolidation-2de6b94c4aa8b14a99be6ca4.webp"
+   ]
+  }
+ },
+ "C2A-07-S2-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-6b6b9c0818236a75652c98f2.webp",
+   "question": "下表顯示某馬拉松比賽中 \\(40\\) 名參賽者的平均速率（準確至最接近的 \\(0.1\\,\\mathrm{m/s}\\)）的分佈。求 \\(y\\) 的值。\n\n\\begin{tabular}{|c|c|}\\hline\n速率 (\\(\\mathrm{m/s}\\)) & 頻數 \\\\ \\hline\n\\(2.0 - 2.4\\) & \\(4\\) \\\\ \\hline\n\\(2.5 - 2.9\\) & \\(10\\) \\\\ \\hline\n\\(3.0 - 3.4\\) & \\(x\\) \\\\ \\hline\n\\(3.5 - 3.9\\) & \\(8\\) \\\\ \\hline\n\\end{tabular}\n\n\\begin{tabular}{|c|c|}\\hline\n速率低於 (\\(\\mathrm{m/s}\\)) & 累積頻數 \\\\ \\hline\n\\(1.95\\) & \\(0\\) \\\\ \\hline\n\\(2.45\\) & \\(4\\) \\\\ \\hline\n\\(2.95\\) & \\(14\\) \\\\ \\hline\n\\(3.45\\) & \\(y\\) \\\\ \\hline\n\\(3.95\\) & \\(40\\) \\\\ \\hline\n\\end{tabular}",
+   "options": {
+    "A": "\\(4\\)",
+    "B": "\\(18\\)",
+    "C": "\\(26\\)",
+    "D": "\\(32\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-8930e51bf188e2684c08fa76.webp",
+   "question": "The following tables show the distribution of the average speeds (correct to the nearest \\(0.1\\,\\mathrm{m/s}\\)) of \\(40\\) candidates in a marathon. Find the value of \\(y\\).\n\n\\begin{tabular}{|c|c|}\\hline\nSpeed (\\(\\mathrm{m/s}\\)) & Frequency \\\\ \\hline\n\\(2.0 - 2.4\\) & \\(4\\) \\\\ \\hline\n\\(2.5 - 2.9\\) & \\(10\\) \\\\ \\hline\n\\(3.0 - 3.4\\) & \\(x\\) \\\\ \\hline\n\\(3.5 - 3.9\\) & \\(8\\) \\\\ \\hline\n\\end{tabular}\n\n\\begin{tabular}{|c|c|}\\hline\nSpeed less than (\\(\\mathrm{m/s}\\)) & Cumulative frequency \\\\ \\hline\n\\(1.95\\) & \\(0\\) \\\\ \\hline\n\\(2.45\\) & \\(4\\) \\\\ \\hline\n\\(2.95\\) & \\(14\\) \\\\ \\hline\n\\(3.45\\) & \\(y\\) \\\\ \\hline\n\\(3.95\\) & \\(40\\) \\\\ \\hline\n\\end{tabular}",
+   "options": {
+    "A": "\\(4\\)",
+    "B": "\\(18\\)",
+    "C": "\\(26\\)",
+    "D": "\\(32\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2A-07-S2-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-fdcb05b02eb96714fce47c21.webp",
+   "question": "下表顯示香港上月的每日平均氣壓（準確至最接近的 \\(\\mathrm{hPa}\\)）的分佈。求該月的日數。\n\n\\begin{tabular}{|c|c|}\\hline\n氣壓 (\\(\\mathrm{hPa}\\)) & 頻數 \\\\ \\hline\n\\(990 - 999\\) & \\(7\\) \\\\ \\hline\n\\(1000 - 1009\\) & \\(x\\) \\\\ \\hline\n\\(1010 - 1019\\) & \\(12\\) \\\\ \\hline\n\\(1020 - 1029\\) & \\(5\\) \\\\ \\hline\n\\end{tabular}\n\n\\begin{tabular}{|c|c|}\\hline\n氣壓低於 (\\(\\mathrm{hPa}\\)) & 累積頻數 \\\\ \\hline\n\\(989.5\\) & \\(0\\) \\\\ \\hline\n\\(999.5\\) & \\(7\\) \\\\ \\hline\n\\(1009.5\\) & \\(12\\) \\\\ \\hline\n\\(1019.5\\) & \\(24\\) \\\\ \\hline\n\\(1029.5\\) & \\(y\\) \\\\ \\hline\n\\end{tabular}",
+   "options": {
+    "A": "\\(28\\) 日",
+    "B": "\\(29\\) 日",
+    "C": "\\(30\\) 日",
+    "D": "\\(31\\) 日"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-bf25ebd79da64e55f95a0fa3.webp",
+   "question": "The following tables show the distribution of the daily average air pressures (correct to the nearest \\(\\mathrm{hPa}\\)) in Hong Kong last month. Find the number of days in the month.\n\n\\begin{tabular}{|c|c|}\\hline\nAir pressure (\\(\\mathrm{hPa}\\)) & Frequency \\\\ \\hline\n\\(990 - 999\\) & \\(7\\) \\\\ \\hline\n\\(1000 - 1009\\) & \\(x\\) \\\\ \\hline\n\\(1010 - 1019\\) & \\(12\\) \\\\ \\hline\n\\(1020 - 1029\\) & \\(5\\) \\\\ \\hline\n\\end{tabular}\n\n\\begin{tabular}{|c|c|}\\hline\nAir pressure less than (\\(\\mathrm{hPa}\\)) & Cumulative frequency \\\\ \\hline\n\\(989.5\\) & \\(0\\) \\\\ \\hline\n\\(999.5\\) & \\(7\\) \\\\ \\hline\n\\(1009.5\\) & \\(12\\) \\\\ \\hline\n\\(1019.5\\) & \\(24\\) \\\\ \\hline\n\\(1029.5\\) & \\(y\\) \\\\ \\hline\n\\end{tabular}",
+   "options": {
+    "A": "\\(28\\)",
+    "B": "\\(29\\)",
+    "C": "\\(30\\)",
+    "D": "\\(31\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2A-07-S2-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-1cfea7688860bb0c11210bb1.webp",
+   "question": "下列哪些關於百分位數的描述正確？\n\n\\(\\mathrm{I}\\). 上四分位數是第 \\(25\\) 個百分位數。\n\n\\(\\mathrm{II}\\). 中位數是第 \\(50\\) 個百分位數。\n\n\\(\\mathrm{III}\\). 從累積頻數曲線中讀取的百分位數只是近似值。",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-53a5f5a173c6887dd0642202.webp",
+   "question": "Which of the following descriptions about percentiles are true?\n\n\\(\\mathrm{I}\\). The upper-quartile is the \\(25\\)th percentile.\n\n\\(\\mathrm{II}\\). The median is the \\(50\\)th percentile.\n\n\\(\\mathrm{III}\\). Percentiles obtained from a cumulative frequency curve are approximated values.",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+    "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+    "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+    "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2A-07-S2-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-3fc8dda225edf6cbc86e6691.webp",
+   "question": "根據以下累積頻數曲線，數據的第 \\(20\\) 個百分位數是\n\n\\includegraphics[width=368px]{consolidation-145c5eb3823b9b1755c8e906.webp}",
+   "options": {
+    "A": "\\(15.5\\)。",
+    "B": "\\(20.5\\)。",
+    "C": "\\(25.5\\)。",
+    "D": "\\(40.5\\)。"
+   },
+   "figures": [
+    "consolidation-145c5eb3823b9b1755c8e906.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-945ec7cd2f58660a037dc9e3.webp",
+   "question": "According to the cumulative frequency curve below, the \\(20\\)th percentile of the data is\n\n\\includegraphics[width=365px]{consolidation-d36860a204beaf384504d17e.webp}",
+   "options": {
+    "A": "\\(15.5\\)",
+    "B": "\\(20.5\\)",
+    "C": "\\(25.5\\)",
+    "D": "\\(40.5\\)"
+   },
+   "figures": [
+    "consolidation-d36860a204beaf384504d17e.webp"
+   ]
+  }
+ },
+ "C2A-07-S2-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-62bd42adccc678b364590676.webp",
+   "question": "以下直方圖顯示一些玩具皮球的直徑的分佈：\n\n\\includegraphics[width=348px]{consolidation-c52c7fd9a3f64e76768484d1.webp}\n\n下列哪一個累積頻數曲線最能表達以上數據？",
+   "options": {
+    "A": "\\includegraphics[width=198px]{consolidation-8b6268d9b400fd2d78906428.webp}",
+    "B": "\\includegraphics[width=200px]{consolidation-c7c506bb59127a186bcdcba4.webp}",
+    "C": "\\includegraphics[width=198px]{consolidation-e12be97f8e618dbd87c23acc.webp}",
+    "D": "\\includegraphics[width=196px]{consolidation-7eb7d75880157a61dfe02f21.webp}"
+   },
+   "figures": [
+    "consolidation-c52c7fd9a3f64e76768484d1.webp",
+    "consolidation-8b6268d9b400fd2d78906428.webp",
+    "consolidation-c7c506bb59127a186bcdcba4.webp",
+    "consolidation-e12be97f8e618dbd87c23acc.webp",
+    "consolidation-7eb7d75880157a61dfe02f21.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-814799a14157509417249003.webp",
+   "question": "The following histogram shows the distribution of the diameters of some toy balls.\n\n\\includegraphics[width=343px]{consolidation-3fcd18ba90345fd346501c90.webp}\n\nWhich of the following cumulative frequency curves best represents the above data?",
+   "options": {
+    "A": "\\includegraphics[width=220px]{consolidation-06488e6fed1ad796ff364945.webp}",
+    "B": "\\includegraphics[width=224px]{consolidation-0d5918b6684aed26fed74f3d.webp}",
+    "C": "\\includegraphics[width=220px]{consolidation-cf27f43959146fd9418a9954.webp}",
+    "D": "\\includegraphics[width=224px]{consolidation-143709c1591383d5cc9d8dd9.webp}"
+   },
+   "figures": [
+    "consolidation-3fcd18ba90345fd346501c90.webp",
+    "consolidation-06488e6fed1ad796ff364945.webp",
+    "consolidation-0d5918b6684aed26fed74f3d.webp",
+    "consolidation-cf27f43959146fd9418a9954.webp",
+    "consolidation-143709c1591383d5cc9d8dd9.webp"
+   ]
+  }
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "C3A-04-S1-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-09e14c79e32566be6af64d38.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個平行四邊形。求未知量。\n\n\\includegraphics[width=175px]{consolidation-4c3ebe0f406c58e08190d2c7.webp}\n\n\\(BEC\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-4c3ebe0f406c58e08190d2c7.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-300dd2fd53b4438b7a528b96.webp",
+   "question": "In each of the following, \\(ABCD\\) is a parallelogram. Find the unknown(s).\n\n\\includegraphics[width=175px]{consolidation-5567082a3dd2d6a8678c4d8e.webp}\n\n\\(BEC\\) is a straight line.",
+   "options": null,
+   "figures": [
+    "consolidation-5567082a3dd2d6a8678c4d8e.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-aebcbabb4f8ca7f34eafea2e.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個菱形。求未知量。\n\n\\includegraphics[width=162px]{consolidation-334b231af2fae8907268bd3d.webp}\n\n\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。",
+   "options": null,
+   "figures": [
+    "consolidation-334b231af2fae8907268bd3d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-dee46c18518489e8ddee8013.webp",
+   "question": "In each of the following, \\(ABCD\\) is a rhombus. Find the unknown(s).\n\n\\includegraphics[width=162px]{consolidation-31e4b7c7d2526b65be26d9d3.webp}\n\n\\(AC\\) and \\(BD\\) intersect at point \\(E\\).",
+   "options": null,
+   "figures": [
+    "consolidation-31e4b7c7d2526b65be26d9d3.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-fa11559f6c3d02441fbeed16.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個長方形。求未知量。\n\n\\includegraphics[width=183px]{consolidation-de3783af139ed7dd24f926ef.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-de3783af139ed7dd24f926ef.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d37b6a81fe5d548f8a7f5d71.webp",
+   "question": "In each of the following, \\(ABCD\\) is a rectangle. Find the unknown(s).\n\n\\includegraphics[width=180px]{consolidation-e6c46dac8abcdede2da32bbb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e6c46dac8abcdede2da32bbb.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-7abfeed05b7e32ae33ece44a.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個長方形。求未知量。\n\n\\includegraphics[width=176px]{consolidation-c0b30be8d21c438706fd62be.webp}\n\n\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。",
+   "options": null,
+   "figures": [
+    "consolidation-c0b30be8d21c438706fd62be.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-99c742a8cbe41a8e7eeb20e4.webp",
+   "question": "In each of the following, \\(ABCD\\) is a rectangle. Find the unknown(s).\n\n\\includegraphics[width=168px]{consolidation-e3ec1caf9e30b00eb196f2cb.webp}\n\n\\(AC\\) and \\(BD\\) intersect at point \\(E\\).",
+   "options": null,
+   "figures": [
+    "consolidation-e3ec1caf9e30b00eb196f2cb.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-91a658d61fe0db8071e0f7a5.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個長方形。求未知量。\n\n\\includegraphics[width=133px]{consolidation-781417afb8a436c84eec6a5b.webp}\n\n\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。",
+   "options": null,
+   "figures": [
+    "consolidation-781417afb8a436c84eec6a5b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-de5c7c513b93fb56ffdf077b.webp",
+   "question": "In each of the following, \\(ABCD\\) is a rectangle. Find the unknown(s).\n\n\\includegraphics[width=133px]{consolidation-008472a800eee53e11a3867e.webp}\n\n\\(AC\\) and \\(BD\\) intersect at point \\(E\\).",
+   "options": null,
+   "figures": [
+    "consolidation-008472a800eee53e11a3867e.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-37f8497ad253943841235fb1.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個正方形。求未知量。\n\n\\includegraphics[width=115px]{consolidation-388fee7751bbc958ce7c6d59.webp}\n\n\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。",
+   "options": null,
+   "figures": [
+    "consolidation-388fee7751bbc958ce7c6d59.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8848f833f73897378cbf28a4.webp",
+   "question": "In each of the following, \\(ABCD\\) is a square. Find the unknown(s).\n\n\\includegraphics[width=111px]{consolidation-81f3b6ddb03d72a89b157df7.webp}\n\n\\(AC\\) and \\(BD\\) intersect at point \\(E\\).",
+   "options": null,
+   "figures": [
+    "consolidation-81f3b6ddb03d72a89b157df7.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-6e1c7c2c568c2507402b09a6.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個正方形。求未知量。\n\n\\includegraphics[width=130px]{consolidation-5cf56a67120777d53aafdaba.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5cf56a67120777d53aafdaba.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a192a90644739e779db8e969.webp",
+   "question": "In each of the following, \\(ABCD\\) is a square. Find the unknown(s).\n\n\\includegraphics[width=126px]{consolidation-1e2b51477ea2d4c12218a6ab.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1e2b51477ea2d4c12218a6ab.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-af54093c884c3f10d9d2d9ae.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個正方形。求未知量。\n\n\\includegraphics[width=109px]{consolidation-9b43688422b7dec71c2cd327.webp}\n\n\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。",
+   "options": null,
+   "figures": [
+    "consolidation-9b43688422b7dec71c2cd327.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a9431bfe1b260054e6d1fa81.webp",
+   "question": "In each of the following, \\(ABCD\\) is a square. Find the unknown(s).\n\n\\includegraphics[width=111px]{consolidation-380ea0746334f0d2554c33f1.webp}\n\n\\(AC\\) and \\(BD\\) intersect at point \\(E\\).",
+   "options": null,
+   "figures": [
+    "consolidation-380ea0746334f0d2554c33f1.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-f544dd7bfaf89e037a640177.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個正方形。求未知量。\n\n\\includegraphics[width=106px]{consolidation-17968a9101d149793ad87f07.webp}\n\n\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。",
+   "options": null,
+   "figures": [
+    "consolidation-17968a9101d149793ad87f07.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5b731c0ae3f7d97850f06731.webp",
+   "question": "In each of the following, \\(ABCD\\) is a square. Find the unknown(s).\n\n\\includegraphics[width=105px]{consolidation-e8e7b3fa5b2cf63a491abf4c.webp}\n\n\\(AC\\) and \\(BD\\) intersect at point \\(E\\).",
+   "options": null,
+   "figures": [
+    "consolidation-e8e7b3fa5b2cf63a491abf4c.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-281e63260fb7523b548581ac.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個正方形。求未知量。\n\n\\includegraphics[width=118px]{consolidation-1c11ec0ec7e46827beb4d805.webp}\n\n\\(E\\) 是 \\(CD\\) 上的一點。",
+   "options": null,
+   "figures": [
+    "consolidation-1c11ec0ec7e46827beb4d805.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e60102a884c6753c8bf83f26.webp",
+   "question": "In each of the following, \\(ABCD\\) is a square. Find the unknown(s).\n\n\\includegraphics[width=119px]{consolidation-f64ec840a050d019d0afc864.webp}\n\n\\(E\\) is a point lying on \\(CD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-f64ec840a050d019d0afc864.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-87562da75b322f2ab1d9ed00.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個正方形。求未知量。\n\n\\includegraphics[width=112px]{consolidation-a88eda415a00b5260334cbd8.webp}\n\n\\(E\\) 是 \\(CD\\) 上的一點。 \\(AC\\) 與 \\(BE\\) 相交於 \\(F\\) 點。",
+   "options": null,
+   "figures": [
+    "consolidation-a88eda415a00b5260334cbd8.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-53acedf85ce193e161ba21e5.webp",
+   "question": "In each of the following, \\(ABCD\\) is a square. Find the unknown(s).\n\n\\includegraphics[width=112px]{consolidation-73b7a8e14fe97f724e7dc85b.webp}\n\n\\(E\\) is a point lying on \\(CD\\). \\(AC\\) and \\(BE\\) intersect at point \\(F\\).",
+   "options": null,
+   "figures": [
+    "consolidation-73b7a8e14fe97f724e7dc85b.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-473edc481a496ab98f32e03b.webp",
+   "question": "\\includegraphics[width=161px]{consolidation-7b643446892da0a3e487b915.webp}\n\n圖中，\\(ABCD\\) 是一個菱形。\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。\n\n若 \\(AD = BD = 12\\ \\text{cm}\\)，求 \\(AC\\)，答案須準確至三位有效數字。",
+   "options": null,
+   "figures": [
+    "consolidation-7b643446892da0a3e487b915.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f04777c88e9bd931e7cbbbba.webp",
+   "question": "\\includegraphics[width=161px]{consolidation-c4b6d06d0abd98e70936464c.webp}\n\nIn the figure, \\(ABCD\\) is a rhombus. \\(AC\\) and \\(BD\\) intersect at point \\(E\\). If \\(AD = BD = 12\\ \\text{cm}\\), find \\(AC\\) correct to 3 significant figures.",
+   "options": null,
+   "figures": [
+    "consolidation-c4b6d06d0abd98e70936464c.webp"
+   ]
+  }
+ }
+}

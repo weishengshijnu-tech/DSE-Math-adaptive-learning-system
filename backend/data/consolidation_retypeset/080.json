@@ -1,0 +1,130 @@
+{
+ "C2B-12-S2-Q39": {
+  "en": {
+   "replaces": "consolidation-9a4380979dca03278022f4e1.webp",
+   "question": "In the figure, \\(O\\) is the centre of the sectors \\(OAB\\) and \\(OCD\\).\n\n\\includegraphics[width=133px]{consolidation-010f6c6078eab8d87866c510.webp}\n\nIf \\(OA : AC = 1 : 2\\), then \\(\\overset{\\frown}{AB} : \\overset{\\frown}{CD} =\\)",
+   "options": {
+    "A": "\\(1 : 2\\)",
+    "B": "\\(1 : 3\\)",
+    "C": "\\(1 : 4\\)",
+    "D": "\\(1 : 8\\)"
+   },
+   "figures": [
+    "consolidation-010f6c6078eab8d87866c510.webp"
+   ]
+  }
+ },
+ "C2B-12-S2-Q4": {
+  "en": {
+   "replaces": "consolidation-e51ad43391009837db91abe1.webp",
+   "question": "Find the angle subtended at the centre by the arc \\(PQ\\).\n\n\\includegraphics[width=136px]{consolidation-573f6339f3d8c1d7f7f96e7d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-573f6339f3d8c1d7f7f96e7d.webp"
+   ]
+  }
+ },
+ "C2B-12-S2-Q40": {
+  "en": {
+   "replaces": "consolidation-a04d399828ce8a9bb984cc61.webp",
+   "question": "In the figure, \\(O\\) is the centre of the sectors \\(OAB\\) and \\(OCD\\).\n\n\\includegraphics[width=168px]{consolidation-27cc8a71cb8d9251a1f4b2fe.webp}\n\nIf \\(BD : OB = 1 : 2\\), then the ratio of the area of the sector \\(OAB\\) to that of the shaded region is",
+   "options": {
+    "A": "\\(1 : 1\\)",
+    "B": "\\(1 : 2\\)",
+    "C": "\\(2 : 3\\)",
+    "D": "\\(4 : 5\\)"
+   },
+   "figures": [
+    "consolidation-27cc8a71cb8d9251a1f4b2fe.webp"
+   ]
+  }
+ },
+ "C2B-12-S2-Q41": {
+  "en": {
+   "replaces": "consolidation-60ba25316891639e71178189.webp",
+   "question": "In the figure, \\(OAB\\) and \\(OCD\\) are sectors with centre \\(O\\). It is given that \\(OA = 10\\ \\mathrm{cm}\\) and \\(AC = 15\\ \\mathrm{cm}\\). The area of the shaded region is \\(105\\pi\\ \\mathrm{cm}^2\\). Which of the following must be true?\n\n\\includegraphics[width=147px]{consolidation-a82e96c88d6620120c2886a2.webp}\n\nI. The angle of the sector \\(OAB\\) is \\(72^\\circ\\).\n\nII. The area of the sector \\(OCD\\) is \\(45\\pi\\ \\mathrm{cm}^2\\).\n\nIII. The length of \\(\\overset{\\frown}{CD}\\) is \\(10\\pi\\ \\mathrm{cm}\\).",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": [
+    "consolidation-a82e96c88d6620120c2886a2.webp"
+   ]
+  }
+ },
+ "C2B-12-S2-Q42": {
+  "en": {
+   "replaces": "consolidation-94d3f9c669e7fd8ee0ea96a3.webp",
+   "question": "In the figure, the diameter of the semi-circle \\(ABC\\) is \\(10\\ \\mathrm{cm}\\).\n\n\\includegraphics[width=162px]{consolidation-78d7e8bccdbd05b04f93e420.webp}\n\nIf \\(BC = 6\\ \\mathrm{cm}\\), find the area of the shaded region correct to 3 significant figures.",
+   "options": {
+    "A": "\\(4.09\\ \\mathrm{cm}^2\\)",
+    "B": "\\(6.07\\ \\mathrm{cm}^2\\)",
+    "C": "\\(9.20\\ \\mathrm{cm}^2\\)",
+    "D": "\\(11.2\\ \\mathrm{cm}^2\\)"
+   },
+   "figures": [
+    "consolidation-78d7e8bccdbd05b04f93e420.webp"
+   ]
+  }
+ },
+ "C2B-12-S2-Q5": {
+  "en": {
+   "replaces": "consolidation-4e1c089b050130652ae7056f.webp",
+   "question": "Find the angle subtended at the centre by the arc \\(PQ\\).\n\n\\includegraphics[width=112px]{consolidation-1f98117b61c99496d65fcdb5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1f98117b61c99496d65fcdb5.webp"
+   ]
+  }
+ },
+ "C2B-12-S2-Q6": {
+  "en": {
+   "replaces": "consolidation-f011a386c927f8ae3ecc1407.webp",
+   "question": "Find the angle subtended at the centre by the arc \\(PQ\\).\n\n\\includegraphics[width=122px]{consolidation-5c69c9dfdcbcebf979ef301a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5c69c9dfdcbcebf979ef301a.webp"
+   ]
+  }
+ },
+ "C2B-12-S2-Q7": {
+  "en": {
+   "replaces": "consolidation-0d9cd63ac3316981199644f0.webp",
+   "question": "Find the radius of the sector \\(OMN\\).\n\n\\includegraphics[width=150px]{consolidation-0a2c05b51e9020bf65feb8d2.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0a2c05b51e9020bf65feb8d2.webp"
+   ]
+  }
+ },
+ "C2B-12-S2-Q8": {
+  "en": {
+   "replaces": "consolidation-799619c6683876c11c99dbb3.webp",
+   "question": "Find the radius of the sector \\(OMN\\).\n\n\\includegraphics[width=158px]{consolidation-34b1d0e582300301729630a9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-34b1d0e582300301729630a9.webp"
+   ]
+  }
+ },
+ "C2B-12-S2-Q9": {
+  "en": {
+   "replaces": "consolidation-5c8c5fab29dc3751c31d9385.webp",
+   "question": "Find the radius of the sector \\(OMN\\).\n\n\\includegraphics[width=161px]{consolidation-2f1ba73d119d096cbc6c5ffe.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2f1ba73d119d096cbc6c5ffe.webp"
+   ]
+  }
+ },
+ "C2B-12-S3-Q10": {
+  "en": {
+   "replaces": "consolidation-741f28c873f1710b0fa56bb7.webp",
+   "question": "The base radius and the volume of a right circular cylinder are \\(30\\ \\mathrm{mm}\\) and \\(63\\pi\\ \\mathrm{cm}^2\\) respectively. Find the curved surface area of the cylinder in terms of \\(\\pi\\).",
+   "options": null,
+   "figures": []
+  }
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "C2B-11-S2-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-00d9a3dd253df771d1fb2bc4.webp",
+   "question": "圖中，\\(ADEC\\) 是一個長方形。\\(B\\) 是 \\(AC\\) 上的一點，使 \\(\\angle BEC = 30^\\circ\\)。求 \\(\\angle ABD\\)。\n\n\\includegraphics[width=238px]{consolidation-8f6bdc100e19077aa2c0d024.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8f6bdc100e19077aa2c0d024.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-adf2d320055a8c9327c863fb.webp",
+   "question": "In the figure, \\(ADEC\\) is a rectangle. \\(B\\) is a point lying on \\(AC\\) such that \\(\\angle BEC = 30^\\circ\\). Find \\(\\angle ABD\\).\n\n\\includegraphics[width=238px]{consolidation-96215e9a7fe2d69c8bb3c1a1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-96215e9a7fe2d69c8bb3c1a1.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-666d7c17b913e8c654c69f78.webp",
+   "question": "圖中，求 \\(\\triangle ABC\\) 的面積。\n\n\\includegraphics[width=179px]{consolidation-8a19ca9102f9f7478f2e7deb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8a19ca9102f9f7478f2e7deb.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-099c239459116d12afe04514.webp",
+   "question": "In the figure, find the area of \\(\\triangle ABC\\).\n\n\\includegraphics[width=178px]{consolidation-f399caf1a285dd3921921ee9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f399caf1a285dd3921921ee9.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-3c8ec4eb28cf61a1567dc5b1.webp",
+   "question": "圖中，求平行四邊形 \\(ADCB\\) 的面積。\n\n\\includegraphics[width=210px]{consolidation-8eb0cee76d5322baa7649ee3.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8eb0cee76d5322baa7649ee3.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f36749412ca61d8bb2b56b1a.webp",
+   "question": "In the figure, find the area of parallelogram \\(ADCB\\).\n\n\\includegraphics[width=200px]{consolidation-67538d4deeb2092dffc11c87.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-67538d4deeb2092dffc11c87.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-cfbdfbbbc37999ee7be73c5a.webp",
+   "question": "圖中，求 \\(ABCD\\) 的面積。\n\n\\includegraphics[width=174px]{consolidation-24baebac703a65191e35c2c5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-24baebac703a65191e35c2c5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3b31a5e88efdd7383e792ed5.webp",
+   "question": "In the figure, find the area of \\(ABCD\\).\n\n\\includegraphics[width=171px]{consolidation-6e33bba6520e777140062d7b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6e33bba6520e777140062d7b.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-0557095ab67429d323c1e8fb.webp",
+   "question": "圖中，\\(\\triangle ABC\\) 是一個等腰三角形，其中 \\(AB = AC = 16\\)。\\(D\\) 是 \\(BC\\) 上的一點，使 \\(AD \\perp BC\\)。若 \\(\\angle BAC = 78^\\circ\\)，求 \\(BC\\)。\n\n\\includegraphics[width=183px]{consolidation-1706319e22aabd27248139f3.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1706319e22aabd27248139f3.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-dc6a3c4c09ed749f62345200.webp",
+   "question": "In the figure, \\(\\triangle ABC\\) is an isosceles triangle with \\(AB = AC = 16\\). \\(D\\) is a point lying on \\(BC\\) such that \\(AD \\perp BC\\). If \\(\\angle BAC = 78^\\circ\\), find \\(BC\\).\n\n\\includegraphics[width=179px]{consolidation-292ddd606509a0468429c73e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-292ddd606509a0468429c73e.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-308421a22a9e9b3b5b3a829e.webp",
+   "question": "圖中，\\(\\triangle ABC\\) 是一個等腰三角形，其中 \\(AB = BC\\)。若 \\(\\triangle ABC\\) 的面積是 \\(70\\) cm\\textsuperscript{2}，求 \\(\\angle ABC\\)。\n\n\\includegraphics[width=136px]{consolidation-722fa2175d84d9bc4caee0af.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-722fa2175d84d9bc4caee0af.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b08f4431986f59f6f1504b6d.webp",
+   "question": "In the figure, \\(\\triangle ABC\\) is an isosceles triangle with \\(AB = BC\\). If the area of \\(\\triangle ABC\\) is \\(70\\) cm\\textsuperscript{2}, find \\(\\angle ABC\\).\n\n\\includegraphics[width=136px]{consolidation-f9b077ad54b148c6b2fdb8c6.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f9b077ad54b148c6b2fdb8c6.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-bedee2d3de5875e7b2d798f3.webp",
+   "question": "圖中，\\(AB \\parallel ED\\)。\n\n\\includegraphics[width=218px]{consolidation-79eadb0acb4241438b21327d.webp}\n\n\\textbf{(a)} 若 \\(F\\) 是 \\(ED\\) 上的一點，使 \\(AF \\perp ED\\)，求 \\(AF\\)。\n\n\\textbf{(b)} 求 \\(ED\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-79eadb0acb4241438b21327d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0fa2481eb5f00e85938cbefb.webp",
+   "question": "In the figure, \\(AB \\parallel ED\\).\n\n\\includegraphics[width=218px]{consolidation-65e4cf4e34bf9e37c657288c.webp}\n\n\\textbf{(a)} If \\(F\\) is a point lying on \\(ED\\) such that \\(AF \\perp ED\\), find \\(AF\\).\n\n\\textbf{(b)} Find \\(ED\\).",
+   "options": null,
+   "figures": [
+    "consolidation-65e4cf4e34bf9e37c657288c.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-a9925c7745dc46e3ffeab22d.webp",
+   "question": "圖中，\\(AE \\parallel BC\\)。求\n\n\\includegraphics[width=230px]{consolidation-7ae37ffbd19aafe580d1253d.webp}\n\n\\textbf{(a)} \\(BC\\) 與 \\(AE\\) 之間的垂直距離；\n\n\\textbf{(b)} \\(\\angle CDE\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-7ae37ffbd19aafe580d1253d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-58d1028ec3df94bcf3dd9104.webp",
+   "question": "In the figure, \\(AE \\parallel BC\\). Find\n\n\\includegraphics[width=230px]{consolidation-5c4832618779c532c6558978.webp}\n\n\\textbf{(a)} the perpendicular distance between \\(BC\\) and \\(AE\\),\n\n\\textbf{(b)} \\(\\angle CDE\\).",
+   "options": null,
+   "figures": [
+    "consolidation-5c4832618779c532c6558978.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-64446a1b95999eb846a9036e.webp",
+   "question": "圖中，\\(GHBE\\) 和 \\(GCDF\\) 是兩個長方形。\\(B\\) 和 \\(C\\) 都是 \\(AD\\) 上的點，而 \\(E\\) 是 \\(DF\\) 上的一點。\\(BE\\) 與 \\(CG\\) 相交於 \\(I\\) 點。已知 \\(GE = 10\\) cm 和 \\(\\angle ABH = 35^\\circ\\)。求 \\(GF\\)。\n\n\\includegraphics[width=138px]{consolidation-d45bb5a6d5fbfba0936bd6b5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d45bb5a6d5fbfba0936bd6b5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c84a0ba92672e85bb98e4c73.webp",
+   "question": "In the figure, \\(GHBE\\) and \\(GCDF\\) are two rectangles. \\(B\\) and \\(C\\) are points lying on \\(AD\\) while \\(E\\) is a point lying on \\(DF\\). \\(BE\\) and \\(CG\\) intersect at point \\(I\\). It is given that \\(GE = 10\\) cm and \\(\\angle ABH = 35^\\circ\\). Find \\(GF\\).\n\n\\includegraphics[width=144px]{consolidation-24ca4c0558a6124776cf290a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-24ca4c0558a6124776cf290a.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-135ccb90b1259459284d8982.webp",
+   "question": "圖中，\\(CD = 3BC\\)。求 \\(BC\\)。\n\n\\includegraphics[width=178px]{consolidation-ad7f2128e29ee79bd139100f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ad7f2128e29ee79bd139100f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-44a7ae64c296c1d9e0a9a0c9.webp",
+   "question": "In the figure, \\(CD = 3BC\\). Find \\(BC\\).\n\n\\includegraphics[width=179px]{consolidation-e51392e75801527b2905271e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e51392e75801527b2905271e.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-87440f3be0319bad57f827a6.webp",
+   "question": "圖中所示為四邊形 \\(ADCB\\)。求 \\(BC\\)。\n\n\\includegraphics[width=187px]{consolidation-a9b304a8bb9808311d143de7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a9b304a8bb9808311d143de7.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-aebb64613b5f6a2d3f99e0bb.webp",
+   "question": "The figure shows a quadrilateral \\(ADCB\\). Find \\(BC\\).\n\n\\includegraphics[width=190px]{consolidation-c2f5b30daa56a97f91b854c5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c2f5b30daa56a97f91b854c5.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-77d970fc0f11393c3d957a74.webp",
+   "question": "圖中，\\(\\mathrm{I}\\) 和 \\(\\mathrm{II}\\) 是位於直角三角形 \\(ABC\\) 內的兩個正方形。若 \\(\\tan\\angle ACB = 2\\)，求陰影區域的面積。\n\n\\includegraphics[width=156px]{consolidation-82bfba5ff2f248fc8f2bac61.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-82bfba5ff2f248fc8f2bac61.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-55852ab2f79b25e92806d8dd.webp",
+   "question": "In the figure, \\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) are two squares inside a right-angled triangle \\(ABC\\). If \\(\\tan\\angle ACB = 2\\), find the area of the shaded region.\n\n\\includegraphics[width=156px]{consolidation-8584a591f969e85793392823.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8584a591f969e85793392823.webp"
+   ]
+  }
+ }
+}

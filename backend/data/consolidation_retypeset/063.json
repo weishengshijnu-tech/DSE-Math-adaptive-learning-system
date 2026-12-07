@@ -1,0 +1,178 @@
+{
+ "C2B-11-S1-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-642ea3599664bf69b34f0d7a.webp",
+   "question": "求 \\(x\\)（準確至三位有效數字）。\n\n\\includegraphics[width=148px]{consolidation-56c1491294f7f70497cb013d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-56c1491294f7f70497cb013d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-cbb2f61099f0a144b088c93d.webp",
+   "question": "Find \\(x\\) (correct to 3 significant figures).\n\n\\includegraphics[width=148px]{consolidation-eb55463cc297d8e1be83e93a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-eb55463cc297d8e1be83e93a.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-f0474579c2794e8894382096.webp",
+   "question": "求 \\(a\\)（準確至三位有效數字）。\n\n\\includegraphics[width=172px]{consolidation-ad9ebe212358e9b316944816.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ad9ebe212358e9b316944816.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2da9043db47a1ae87ff63b13.webp",
+   "question": "Find \\(a\\) (correct to 3 significant figures).\n\n\\includegraphics[width=177px]{consolidation-4869bab956403bd5a7927399.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4869bab956403bd5a7927399.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-b99af6b300c36fbac5698aa7.webp",
+   "question": "求 \\(x\\) 和 \\(y\\)。\n\n\\includegraphics[width=117px]{consolidation-ea2818dce089b0bb742e5ce0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ea2818dce089b0bb742e5ce0.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7b8430d796b8c854ff103006.webp",
+   "question": "Find \\(x\\) and \\(y\\).\n\n\\includegraphics[width=115px]{consolidation-93fb2aa61a209f72a720bc5d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-93fb2aa61a209f72a720bc5d.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-ab53bdf86e794b69458b4565.webp",
+   "question": "求 \\(a\\) 和 \\(b\\)。\n\n\\includegraphics[width=155px]{consolidation-d65cc46e5c490f0faeff54d2.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d65cc46e5c490f0faeff54d2.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-94ce1c34926e51b7a8535414.webp",
+   "question": "Find \\(a\\) and \\(b\\).\n\n\\includegraphics[width=157px]{consolidation-f8cac5bdbfb91a353d08921a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f8cac5bdbfb91a353d08921a.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-24455cc748038a69856f7d0c.webp",
+   "question": "以下各題中，寫出 \\(\\sin\\theta\\)、\\(\\cos\\theta\\) 和 \\(\\tan\\theta\\) 的值。\n\n\\includegraphics[width=163px]{consolidation-77db4c543983ad0b543986fa.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-77db4c543983ad0b543986fa.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9726510fa8f1c044d82e0573.webp",
+   "question": "In each of the following, write down the values of \\(\\sin\\theta\\), \\(\\cos\\theta\\) and \\(\\tan\\theta\\).\n\n\\includegraphics[width=172px]{consolidation-52ddb0d58dc78af63e71604f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-52ddb0d58dc78af63e71604f.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-c2457dc2d5c8aaa3ca51851e.webp",
+   "question": "求 \\(a\\) 和 \\(b\\)。\n\n\\includegraphics[width=182px]{consolidation-9db80bc245a3249a2afcf76d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9db80bc245a3249a2afcf76d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-171c46a536bc041bcb989325.webp",
+   "question": "Find \\(a\\) and \\(b\\).\n\n\\includegraphics[width=181px]{consolidation-14de290bf7126a29236be5c7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-14de290bf7126a29236be5c7.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-04831b373b5c285b77ea041f.webp",
+   "question": "求 \\(\\theta\\)。\n\n\\includegraphics[width=174px]{consolidation-6825950d88c76abb53c8602f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6825950d88c76abb53c8602f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-fe451fe2e21b2862d93dd28e.webp",
+   "question": "Find \\(\\theta\\).\n\n\\includegraphics[width=174px]{consolidation-49cd1ebbc20ccba06e8e0715.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-49cd1ebbc20ccba06e8e0715.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q24": {
+  "en": {
+   "replaces": "consolidation-1f69bad390a6ad28e450ab20.webp",
+   "question": "Find \\(\\theta\\).\n\n\\includegraphics[width=234px]{consolidation-d9d25e402d25c0fc126cf053.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d9d25e402d25c0fc126cf053.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q25": {
+  "en": {
+   "replaces": "consolidation-42a904af261af06d93054703.webp",
+   "question": "Find \\(\\theta\\).\n\n\\includegraphics[width=168px]{consolidation-779312d8b100a23212954049.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-779312d8b100a23212954049.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q26": {
+  "en": {
+   "replaces": "consolidation-5090dfd477163fe94a78dae2.webp",
+   "question": "Find \\(\\theta\\) and \\(\\phi\\).\n\n\\includegraphics[width=183px]{consolidation-c5550113b889c0daf67c29d0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c5550113b889c0daf67c29d0.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q27": {
+  "en": {
+   "replaces": "consolidation-22d6f34de7c653bbf45de6ce.webp",
+   "question": "Find \\(\\theta\\) and \\(\\phi\\).\n\n\\includegraphics[width=127px]{consolidation-b63c35bf5e1cffe9b5dd58fb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b63c35bf5e1cffe9b5dd58fb.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q28": {
+  "en": {
+   "replaces": "consolidation-cd51cf97710cd7297ef82bf8.webp",
+   "question": "Find \\(\\theta\\) and \\(\\phi\\).\n\n\\includegraphics[width=108px]{consolidation-59a478fd4ebb935b9590056c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-59a478fd4ebb935b9590056c.webp"
+   ]
+  }
+ }
+}

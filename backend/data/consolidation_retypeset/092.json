@@ -1,0 +1,280 @@
+{
+ "C3A-04-S2-Q41": {
+  "zh-HK": {
+   "replaces": "consolidation-822ad7ce7bae25a39c085a5d.webp",
+   "question": "圖中，\\(ABCD\\) 和 \\(CEFG\\) 是兩個完全相同的正方形，其邊長為 \\(8\\ \\text{cm}\\)。\\(AD\\) 與 \\(FG\\) 相交於 \\(H\\) 點。\\(AGC\\) 和 \\(CDF\\) 都是直線。求四邊形 \\(CDHG\\) 的面積，答案須準確至三位有效數字。\n\n\\includegraphics[width=178px]{consolidation-9a3d1d79a2213cfc2b1a5326.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9a3d1d79a2213cfc2b1a5326.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-dd88562d52effdcc4d0f8e7c.webp",
+   "question": "In the figure, \\(ABCD\\) and \\(CEFG\\) are two identical squares with side \\(8\\ \\text{cm}\\). \\(AD\\) and \\(FG\\) intersect at point \\(H\\). \\(AGC\\) and \\(CDF\\) are straight lines. Find the area of quadrilateral \\(CDHG\\) correct to 3 significant figures.\n\n\\includegraphics[width=178px]{consolidation-d912ea79bf8936bad055ff23.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d912ea79bf8936bad055ff23.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q42": {
+  "zh-HK": {
+   "replaces": "consolidation-bbbc4fb6bd1a439aa71779ec.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形。\\(E\\) 是 \\(CD\\) 上的一點。\\(AE\\) 與 \\(BD\\) 相交於 \\(F\\) 點。已知 \\(AB = BF\\) 和 \\(DE = DF\\)。\n\n\\includegraphics[width=126px]{consolidation-b698d08b497c1343d2120d37.webp}\n\n(a) 證明 \\(\\triangle ADF \\cong \\triangle CDF\\)。\n\n(b) 由此，或用其他方法，求 \\(\\angle CFE\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-b698d08b497c1343d2120d37.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0d7adfb6618e508d4f147d38.webp",
+   "question": "In the figure, \\(ABCD\\) is a square. \\(E\\) is a point lying on \\(CD\\). \\(AE\\) and \\(BD\\) intersect at point \\(F\\). It is given that \\(AB = BF\\) and \\(DE = DF\\).\n\n\\includegraphics[width=126px]{consolidation-9e00caf258aabe0ba1454cc1.webp}\n\n(a) Prove that \\(\\triangle ADF \\cong \\triangle CDF\\).\n\n(b) Hence, or otherwise, find \\(\\angle CFE\\).",
+   "options": null,
+   "figures": [
+    "consolidation-9e00caf258aabe0ba1454cc1.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q43": {
+  "zh-HK": {
+   "replaces": "consolidation-4c03c9f162f8f58ec3fa7b58.webp",
+   "question": "圖中，\\(ABCD\\) 是一個菱形。\\(AC\\) 與 \\(BD\\) 相交於 \\(G\\) 點。分別延長 \\(CD\\) 和 \\(CA\\) 至 \\(E\\) 點和 \\(F\\) 點。已知 \\(DF\\) 平分 \\(\\angle BDE\\) 和 \\(\\angle ABC = 80^\\circ\\)。求 \\(\\angle AFD\\)。\n\n\\includegraphics[width=154px]{consolidation-b9bcbc921b80d9473d36c6de.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b9bcbc921b80d9473d36c6de.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8a6431ad148696625193adc8.webp",
+   "question": "In the figure, \\(ABCD\\) is a rhombus. \\(AC\\) and \\(BD\\) intersect at point \\(G\\). \\(CD\\) and \\(CA\\) are produced to points \\(E\\) and \\(F\\) respectively. It is given that \\(DF\\) bisects \\(\\angle BDE\\) and \\(\\angle ABC = 80^\\circ\\). Find \\(\\angle AFD\\).\n\n\\includegraphics[width=156px]{consolidation-d2986fc88dd331c20a6e6224.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d2986fc88dd331c20a6e6224.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q44": {
+  "zh-HK": {
+   "replaces": "consolidation-b796d12b779309f16ac6ea64.webp",
+   "question": "圖中，\\(ABCD\\) 是一個長方形。\\(F\\) 和 \\(H\\) 分別是 \\(AB\\) 和 \\(CD\\) 的中點，其中 \\(AD \\parallel FH \\parallel BC\\) 和 \\(EFGH\\) 是一個正方形。\\(EF\\) 和 \\(EH\\) 分別與 \\(AD\\) 相交於 \\(P\\) 點和 \\(S\\) 點。\\(GF\\) 和 \\(GH\\) 分別與 \\(BC\\) 相交於 \\(Q\\) 點和 \\(R\\) 點。已知 \\(AB : FH = 2 : 3\\)。若 \\(\\triangle EPS\\) 的面積是 \\(x\\ \\text{cm}^2\\)，以 \\(x\\) 表示長方形 \\(ABCD\\) 的面積。\n\n\\includegraphics[width=154px]{consolidation-1c00ca4c9a8dc3a3631a4cba.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1c00ca4c9a8dc3a3631a4cba.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2071dd627470296d0d1552f0.webp",
+   "question": "In the figure, \\(ABCD\\) is a rectangle. \\(F\\) and \\(H\\) are the mid-points of \\(AB\\) and \\(CD\\) respectively, where \\(AD \\parallel FH \\parallel BC\\) and \\(EFGH\\) is a square. \\(EF\\) and \\(EH\\) cut \\(AD\\) at points \\(P\\) and \\(S\\) respectively. \\(GF\\) and \\(GH\\) cut \\(BC\\) at points \\(Q\\) and \\(R\\) respectively. It is given that \\(AB : FH = 2 : 3\\). If the area of \\(\\triangle EPS\\) is \\(x\\ \\text{cm}^2\\), express the area of rectangle \\(ABCD\\) in terms of \\(x\\).\n\n\\includegraphics[width=154px]{consolidation-faee81e8941f7a76c585836b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-faee81e8941f7a76c585836b.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q45": {
+  "zh-HK": {
+   "replaces": "consolidation-9f5246b06279359990d6bef2.webp",
+   "question": "圖中所示為菱形 \\(ABCD\\)。\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。\n\n\\includegraphics[width=141px]{consolidation-e9aa1ec660f012ba8c331698.webp}\n\n下列何者必為正確？\n\n\\(\\mathrm{I}.\\quad AB = BC\\)\n\n\\(\\mathrm{II}.\\quad AC = BD\\)\n\n\\(\\mathrm{III}.\\quad AC \\perp BD\\)",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-e9aa1ec660f012ba8c331698.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ea4363a38b8c9f26eba3b65c.webp",
+   "question": "The figure shows a rhombus \\(ABCD\\). \\(AC\\) and \\(BD\\) intersect at point \\(E\\).\n\n\\includegraphics[width=141px]{consolidation-bfe619aa2c4fe7bf86f673e9.webp}\n\nWhich of the following must be true?\n\n\\(\\mathrm{I}.\\quad AB = BC\\)\n\n\\(\\mathrm{II}.\\quad AC = BD\\)\n\n\\(\\mathrm{III}.\\quad AC \\perp BD\\)",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+    "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+    "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+    "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-bfe619aa2c4fe7bf86f673e9.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q46": {
+  "zh-HK": {
+   "replaces": "consolidation-edb8c23d35917f0487fe4803.webp",
+   "question": "圖中所示為長方形 \\(EFGH\\)。\\(EG\\) 與 \\(FH\\) 相交於 \\(M\\) 點。\n\n\\includegraphics[width=128px]{consolidation-21640d13b8068c3775d2226c.webp}\n\n下列何者必為正確？\n\n\\(\\mathrm{I}.\\quad EM = FM\\)\n\n\\(\\mathrm{II}.\\quad EG = FH\\)\n\n\\(\\mathrm{III}.\\quad EG \\perp FH\\)",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-21640d13b8068c3775d2226c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c94c80e17bcfa757f9a862e7.webp",
+   "question": "The figure shows a rectangle \\(EFGH\\). \\(EG\\) and \\(FH\\) intersect at point \\(M\\).\n\n\\includegraphics[width=128px]{consolidation-9df6b5cf797c1582d01f32ee.webp}\n\nWhich of the following must be true?\n\n\\(\\mathrm{I}.\\quad EM = FM\\)\n\n\\(\\mathrm{II}.\\quad EG = FH\\)\n\n\\(\\mathrm{III}.\\quad EG \\perp FH\\)",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+    "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+    "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+    "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-9df6b5cf797c1582d01f32ee.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q47": {
+  "zh-HK": {
+   "replaces": "consolidation-0ce4386221d7832d663b06bb.webp",
+   "question": "圖中所示為正方形 \\(PQRS\\)。\\(PR\\) 與 \\(QS\\) 相交於 \\(T\\) 點。\n\n\\includegraphics[width=116px]{consolidation-9d184545e9ff1ee834c13f33.webp}\n\n下列何者必為正確？\n\n\\(\\mathrm{I}.\\quad \\angle PQT = \\angle QRT\\)\n\n\\(\\mathrm{II}.\\quad PT = QT\\)\n\n\\(\\mathrm{III}.\\quad PR \\perp QS\\)",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-9d184545e9ff1ee834c13f33.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1f1753a241a008923fe986e9.webp",
+   "question": "The figure shows a square \\(PQRS\\). \\(PR\\) and \\(QS\\) intersect at point \\(T\\).\n\n\\includegraphics[width=116px]{consolidation-a0819d1337555b45dc9514d2.webp}\n\nWhich of the following must be true?\n\n\\(\\mathrm{I}.\\quad \\angle PQT = \\angle QRT\\)\n\n\\(\\mathrm{II}.\\quad PT = QT\\)\n\n\\(\\mathrm{III}.\\quad PR \\perp QS\\)",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+    "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+    "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+    "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-a0819d1337555b45dc9514d2.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q48": {
+  "zh-HK": {
+   "replaces": "consolidation-eafc11c818c3425559076c97.webp",
+   "question": "若 \\(ABCD\\) 是一個菱形，則 \\(ABCD\\) 也必然是一個\n\n\\(\\mathrm{I}.\\) 平行四邊形。\n\n\\(\\mathrm{II}.\\) 長方形。\n\n\\(\\mathrm{III}.\\) 正方形。",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\)",
+    "B": "只有 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "D": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-62adaf3ba910fcb98c4fa346.webp",
+   "question": "If \\(ABCD\\) is a rhombus, then \\(ABCD\\) must also be a\n\n\\(\\mathrm{I}.\\) parallelogram.\n\n\\(\\mathrm{II}.\\) rectangle.\n\n\\(\\mathrm{III}.\\) square.",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) only",
+    "B": "\\(\\mathrm{III}\\) only",
+    "C": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+    "D": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only"
+   },
+   "figures": []
+  }
+ },
+ "C3A-04-S2-Q49": {
+  "zh-HK": {
+   "replaces": "consolidation-975fb0d96147378ec002cc7e.webp",
+   "question": "考慮一個菱形 \\(ABCD\\)。若 \\(AC = 10\\ \\text{cm}\\) 和 \\(BD = 24\\ \\text{cm}\\)，則該菱形的周界是",
+   "options": {
+    "A": "\\(46\\ \\text{cm}\\)。",
+    "B": "\\(52\\ \\text{cm}\\)。",
+    "C": "\\(72\\ \\text{cm}\\)。",
+    "D": "\\(120\\ \\text{cm}\\)。"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-2a2aec6045f3f82828e17253.webp",
+   "question": "Consider a rhombus \\(ABCD\\). If \\(AC = 10\\ \\text{cm}\\) and \\(BD = 24\\ \\text{cm}\\), then the perimeter of the rhombus is",
+   "options": {
+    "A": "\\(46\\ \\text{cm}\\).",
+    "B": "\\(52\\ \\text{cm}\\).",
+    "C": "\\(72\\ \\text{cm}\\).",
+    "D": "\\(120\\ \\text{cm}\\)."
+   },
+   "figures": []
+  }
+ },
+ "C3A-04-S2-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-36f29bda9d495dfb6de72a32.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個菱形。求未知量。\n\n\\includegraphics[width=215px]{consolidation-77f6784772ba06352eb2fb55.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-77f6784772ba06352eb2fb55.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3ed70963eec1915de5a74143.webp",
+   "question": "In each of the following, \\(ABCD\\) is a rhombus. Find the unknown(s).\n\n\\includegraphics[width=215px]{consolidation-4af0df4350d9fa365a5954a1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4af0df4350d9fa365a5954a1.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q50": {
+  "zh-HK": {
+   "replaces": "consolidation-2a2cedfb7656dd1868195031.webp",
+   "question": "圖中，\\(ABCD\\) 是一個菱形。\\(AE\\) 與 \\(BC\\) 和 \\(BD\\) 分別相交於 \\(F\\) 點和 \\(G\\) 點。若 \\(AB = BE\\)、\\(\\angle BCD = 122^\\circ\\) 和 \\(\\angle BEA = 33^\\circ\\)，則 \\(\\angle EFC =\\)\n\n\\includegraphics[width=159px]{consolidation-e0e19e3d58d4c651cf65f1f7.webp}",
+   "options": {
+    "A": "\\(88^\\circ\\)。",
+    "B": "\\(89^\\circ\\)。",
+    "C": "\\(91^\\circ\\)。",
+    "D": "\\(92^\\circ\\)。"
+   },
+   "figures": [
+    "consolidation-e0e19e3d58d4c651cf65f1f7.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8e9b9c14d50a5d22ff79d6ea.webp",
+   "question": "In the figure, \\(ABCD\\) is a rhombus. \\(AE\\) cuts \\(BC\\) and \\(BD\\) at points \\(F\\) and \\(G\\) respectively. If \\(AB = BE\\), \\(\\angle BCD = 122^\\circ\\) and \\(\\angle BEA = 33^\\circ\\), then \\(\\angle EFC =\\)\n\n\\includegraphics[width=159px]{consolidation-cc60c07168910aa8ecfcfe7a.webp}",
+   "options": {
+    "A": "\\(88^\\circ\\).",
+    "B": "\\(89^\\circ\\).",
+    "C": "\\(91^\\circ\\).",
+    "D": "\\(92^\\circ\\)."
+   },
+   "figures": [
+    "consolidation-cc60c07168910aa8ecfcfe7a.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q51": {
+  "zh-HK": {
+   "replaces": "consolidation-846480f4afbb84488b44045c.webp",
+   "question": "圖中，\\(ABCD\\) 是一個長方形。\\(E\\) 和 \\(F\\) 分別是 \\(BC\\) 和 \\(AC\\) 上的點，使 \\(BE = BF\\) 和 \\(AF = CF\\)。若 \\(\\angle DAC = 38^\\circ\\)，則 \\(\\angle EFC =\\)\n\n\\includegraphics[width=147px]{consolidation-850b5ae8d9e6420e6e4e028f.webp}",
+   "options": {
+    "A": "\\(25^\\circ\\)。",
+    "B": "\\(30^\\circ\\)。",
+    "C": "\\(33^\\circ\\)。",
+    "D": "\\(38^\\circ\\)。"
+   },
+   "figures": [
+    "consolidation-850b5ae8d9e6420e6e4e028f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0c40d8f11a3d26b3b3bf93c4.webp",
+   "question": "In the figure, \\(ABCD\\) is a rectangle. \\(E\\) and \\(F\\) are points lying on \\(BC\\) and \\(AC\\) respectively such that \\(BE = BF\\) and \\(AF = CF\\). If \\(\\angle DAC = 38^\\circ\\), then \\(\\angle EFC =\\)\n\n\\includegraphics[width=148px]{consolidation-d1b3a72b18d57813829d1979.webp}",
+   "options": {
+    "A": "\\(25^\\circ\\).",
+    "B": "\\(30^\\circ\\).",
+    "C": "\\(33^\\circ\\).",
+    "D": "\\(38^\\circ\\)."
+   },
+   "figures": [
+    "consolidation-d1b3a72b18d57813829d1979.webp"
+   ]
+  }
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "C2B-12-S2-Q28": {
+  "en": {
+   "replaces": "consolidation-acbd7a4ae5dd2c92f99eef8d.webp",
+   "question": "The figure shown consists of a sector \\(OAB\\) with centre \\(O\\) and a right-angled triangle \\(OAB\\) with \\(AB = 8\\mathrm{ cm}\\) and \\(\\angle AOB = 90^\\circ\\).\n\n\\includegraphics[width=134px]{consolidation-c291f3ee0acc1927bd70c9c4.webp}\n\n(a) Find the radius of the sector \\(OAB\\).\n\n(b) Find the perimeter of the shaded region.\n\n(c) Find the area of the shaded region.",
+   "options": null,
+   "figures": [
+    "consolidation-c291f3ee0acc1927bd70c9c4.webp"
+   ]
+  }
+ },
+ "C2B-12-S2-Q29": {
+  "en": {
+   "replaces": "consolidation-b803fb60d817b911cbeb4d1b.webp",
+   "question": "In the figure, \\(O\\) is the centre of the sector \\(OBCA\\). \\(\\triangle AOB\\) is an equilateral triangle of side \\(12\\mathrm{ cm}\\).\n\n\\includegraphics[width=119px]{consolidation-40931cac4c3cf41521497b03.webp}\n\n(a) Find the perimeter of the shaded region.\n\n(b) Find the area of the shaded region.",
+   "options": null,
+   "figures": [
+    "consolidation-40931cac4c3cf41521497b03.webp"
+   ]
+  }
+ },
+ "C2B-12-S2-Q3": {
+  "en": {
+   "replaces": "consolidation-a0d833a83e5ca8bc80d0f294.webp",
+   "question": "In each of the following, find the length of \\(AB\\) and the area of the sector \\(OAB\\) in terms of \\(\\pi\\).\n\n\\includegraphics[width=106px]{consolidation-ea0614e8471d7cc937a64dc1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ea0614e8471d7cc937a64dc1.webp"
+   ]
+  }
+ },
+ "C2B-12-S2-Q30": {
+  "en": {
+   "replaces": "consolidation-2e16a3bdba76ec1eb354c359.webp",
+   "question": "In the figure, \\(O\\) is the centre of the sector \\(OAB\\). \\(C\\) is a point lying on \\(OA\\) such that \\(BC \\perp OA\\) and \\(BC : OA = 1 : 2\\). It is given that \\(OB = 36\\mathrm{ cm}\\).\n\n\\includegraphics[width=137px]{consolidation-c85ff2f0f3a6fe9e92844f95.webp}\n\n(a) Find \\(\\angle AOB\\).\n\n(b) Find the area of the shaded region.",
+   "options": null,
+   "figures": [
+    "consolidation-c85ff2f0f3a6fe9e92844f95.webp"
+   ]
+  }
+ },
+ "C2B-12-S2-Q31": {
+  "en": {
+   "replaces": "consolidation-1c580bfead42d961c160562e.webp",
+   "question": "In the figure, \\(O\\) is the centre of the sector \\(OACB\\). \\(AB\\) is the diameter of the semi-circle \\(ADB\\). It is given that \\(OA = 9\\mathrm{ cm}\\) and \\(\\angle AOB = 80^\\circ\\).\n\n\\includegraphics[width=135px]{consolidation-d50902f52bebda070e01b3be.webp}\n\n(a) Find the radius of the semi-circle \\(ADB\\).\n\n(b) Find the area of the shaded region.",
+   "options": null,
+   "figures": [
+    "consolidation-d50902f52bebda070e01b3be.webp"
+   ]
+  }
+ },
+ "C2B-12-S2-Q32": {
+  "en": {
+   "replaces": "consolidation-30dff64dbbc779a30f7b19fb.webp",
+   "question": "In the figure, \\(ABCD\\) is a rectangle. \\(O\\), \\(P\\), \\(Q\\) and \\(R\\) are points lying on \\(AB\\), \\(BC\\), \\(CD\\) and \\(AD\\) respectively such that \\(O\\) is the centre of the sector \\(OPQR\\). It is given that \\(AB : AD = 3 : 4\\). Ted claims that the area of the shaded region is greater than that of the sector \\(OPQR\\). Do you agree? Explain your answer.\n\n\\includegraphics[width=213px]{consolidation-19c2d9ee2d52cc9b30748271.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-19c2d9ee2d52cc9b30748271.webp"
+   ]
+  }
+ },
+ "C2B-12-S2-Q33": {
+  "en": {
+   "replaces": "consolidation-e5f83f092ec1a2eaa536bf59.webp",
+   "question": "In the figure, \\(O\\) is the centre of the circle \\(ABCD\\). \\(E\\) is a point lying on \\(BD\\). \\(B\\) is the centre of the sector \\(BCEA\\). It is given that \\(AC \\perp BD\\). Suppose the radius of the circle \\(ABCD\\) is \\(r\\mathrm{ cm}\\).\n\n\\includegraphics[width=157px]{consolidation-d467f20d68a7d1ddcc95eb8c.webp}\n\n(a) Express \\(BE\\) in terms of \\(r\\).\n\n(b) If \\(OA = 4\\mathrm{ cm}\\), find the area of the shaded region.",
+   "options": null,
+   "figures": [
+    "consolidation-d467f20d68a7d1ddcc95eb8c.webp"
+   ]
+  }
+ },
+ "C2B-12-S2-Q34": {
+  "en": {
+   "replaces": "consolidation-d11d837df355aab1c5f93596.webp",
+   "question": "In the figure, the vertices \\(A\\), \\(B\\) and \\(C\\) of \\(\\triangle ABC\\) lie on the circumference of a circle with diameter \\(AB\\). It is given that \\(\\angle ACB = 90^\\circ\\) and \\(BC : AB = 1 : 2\\).\n\n\\includegraphics[width=138px]{consolidation-df2f6c4720e5d9b65dec6db8.webp}\n\nFind \\(\\overset{\\frown}{BPC} : \\overset{\\frown}{AQC} : \\overset{\\frown}{ARB}\\).",
+   "options": null,
+   "figures": [
+    "consolidation-df2f6c4720e5d9b65dec6db8.webp"
+   ]
+  }
+ },
+ "C2B-12-S2-Q35": {
+  "en": {
+   "replaces": "consolidation-987b448a2be68c5c77063125.webp",
+   "question": "In the figure, \\(A\\), \\(B\\), \\(C\\) and \\(D\\) are points lying on the circumference of a circle of radius \\(10\\mathrm{ cm}\\). It is given that \\(\\overset{\\frown}{AB} : \\overset{\\frown}{CD} : \\overset{\\frown}{AD} : \\overset{\\frown}{BC} = 1 : 2 : 3 : 4\\).\n\n\\includegraphics[width=150px]{consolidation-383b3269165f4ee29a155e73.webp}\n\nFind the perimeter of the quadrilateral \\(ABCD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-383b3269165f4ee29a155e73.webp"
+   ]
+  }
+ },
+ "C2B-12-S2-Q36": {
+  "en": {
+   "replaces": "consolidation-59985909e71325ea0de40df6.webp",
+   "question": "In the figure, the radius and the angle of the sector are \\(9\\mathrm{ cm}\\) and \\(120^\\circ\\) respectively.\n\n\\includegraphics[width=125px]{consolidation-9b72c16e1ad6a47100fece8e.webp}\n\nThe arc length of the sector is",
+   "options": {
+    "A": "\\(3\\pi\\mathrm{ cm}\\)",
+    "B": "\\(6\\pi\\mathrm{ cm}\\)",
+    "C": "\\(18\\pi\\mathrm{ cm}\\)",
+    "D": "\\(27\\pi\\mathrm{ cm}\\)"
+   },
+   "figures": [
+    "consolidation-9b72c16e1ad6a47100fece8e.webp"
+   ]
+  }
+ },
+ "C2B-12-S2-Q37": {
+  "en": {
+   "replaces": "consolidation-cfe63aa7f5374962412e9863.webp",
+   "question": "In the figure, the radius and the angle of the sector are \\(10\\mathrm{ cm}\\) and \\(288^\\circ\\) respectively.\n\n\\includegraphics[width=117px]{consolidation-126c01022ce2203c3c185c78.webp}\n\nThe area of the sector is",
+   "options": {
+    "A": "\\(8\\pi\\mathrm{ cm}^2\\)",
+    "B": "\\(16\\pi\\mathrm{ cm}^2\\)",
+    "C": "\\(80\\pi\\mathrm{ cm}^2\\)",
+    "D": "\\(160\\pi\\mathrm{ cm}^2\\)"
+   },
+   "figures": [
+    "consolidation-126c01022ce2203c3c185c78.webp"
+   ]
+  }
+ },
+ "C2B-12-S2-Q38": {
+  "en": {
+   "replaces": "consolidation-45e5ad61fdfdd5a102b85f82.webp",
+   "question": "If the angle of a sector is decreased by \\(20\\%\\), then the area of the sector is decreased by",
+   "options": {
+    "A": "\\(10\\%\\)",
+    "B": "\\(20\\%\\)",
+    "C": "\\(36\\%\\)",
+    "D": "\\(40\\%\\)"
+   },
+   "figures": []
+  }
+ }
+}

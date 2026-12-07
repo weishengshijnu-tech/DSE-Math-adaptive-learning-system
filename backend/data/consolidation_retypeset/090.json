@@ -1,0 +1,218 @@
+{
+ "C3A-04-S2-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-a10488d3a3b6eab771884cf0.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個菱形。求未知量。\n\n\\includegraphics[width=95px]{consolidation-f65dc87d41653f11447372c9.webp}\n\n\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。",
+   "options": null,
+   "figures": [
+    "consolidation-f65dc87d41653f11447372c9.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b3b8ecba5850f7c4afd55364.webp",
+   "question": "In each of the following, \\(ABCD\\) is a rhombus. Find the unknown(s).\n\n\\includegraphics[width=95px]{consolidation-e9ea89de614fc8c65b7187a1.webp}\n\n\\(AC\\) and \\(BD\\) intersect at point \\(E\\).",
+   "options": null,
+   "figures": [
+    "consolidation-e9ea89de614fc8c65b7187a1.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-9a82e7930e1421bfeedd75df.webp",
+   "question": "\\includegraphics[width=137px]{consolidation-dba25273b4d6a2e3e16c6329.webp}\n\n圖中，\\(ABCD\\) 是一個平行四邊形。\\underline{逸藍}宣稱它也是一個菱形。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-dba25273b4d6a2e3e16c6329.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f7ebb9196bf39f8be8b9b3f3.webp",
+   "question": "\\includegraphics[width=137px]{consolidation-9c001694147c77f3a7036d65.webp}\n\nIn the figure, \\(ABCD\\) is a parallelogram. Daniel claims that it is also a rhombus. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-9c001694147c77f3a7036d65.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-63525ce71c1674e83a3d77d1.webp",
+   "question": "\\includegraphics[width=143px]{consolidation-dd6386dba65e6a1582e30781.webp}\n\n圖中，\\(ABCD\\) 是一個長方形。\\underline{以琛}宣稱它也是一個正方形。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-dd6386dba65e6a1582e30781.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f124f6ec1f7d0118aedde643.webp",
+   "question": "\\includegraphics[width=143px]{consolidation-26dfb5818c773feebb227a01.webp}\n\nIn the figure, \\(ABCD\\) is a rectangle. Hugo claims that it is also a square. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-26dfb5818c773feebb227a01.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-a0c03e693f530112f9249781.webp",
+   "question": "\\includegraphics[width=172px]{consolidation-80d5fad421ca82c9dce3b615.webp}\n\n圖中，\\(ABCD\\) 是一個長方形和 \\(ABEF\\) 是一個菱形。\\(AD\\) 與 \\(BF\\) 相交於 \\(G\\) 點。已知 \\(\\angle FAG = 22^\\circ\\)。求\n\n(a) \\(\\angle BEF\\)；\n\n(b) \\(\\angle AGB\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-80d5fad421ca82c9dce3b615.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-72dea7c2a044901a1fe41e26.webp",
+   "question": "\\includegraphics[width=172px]{consolidation-0f97a6286380c5db01691e56.webp}\n\nIn the figure, \\(ABCD\\) is a rectangle and \\(ABEF\\) is a rhombus. \\(AD\\) and \\(BF\\) intersect at point \\(G\\). It is given that \\(\\angle FAG = 22^\\circ\\). Find\n\n(a) \\(\\angle BEF\\),\n\n(b) \\(\\angle AGB\\).",
+   "options": null,
+   "figures": [
+    "consolidation-0f97a6286380c5db01691e56.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-9d9a761e4cc44e27bce29e30.webp",
+   "question": "\\includegraphics[width=186px]{consolidation-d9d2677742945114865bf81f.webp}\n\n圖中，\\(ABCD\\) 是一個菱形。\\(E\\) 是 \\(BC\\) 上的一點，使 \\(\\angle AEC = 105^\\circ\\)。\\(AE\\) 與 \\(BD\\) 相交於 \\(F\\) 點。延長 \\(CB\\) 至 \\(G\\) 點。已知 \\(\\angle ABG = 132^\\circ\\)。求 \\(\\angle DFE\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-d9d2677742945114865bf81f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8acd4d29c5a5a2f817b48e3c.webp",
+   "question": "\\includegraphics[width=186px]{consolidation-e329e53dfffdd770fdb29408.webp}\n\nIn the figure, \\(ABCD\\) is a rhombus. \\(E\\) is a point lying on \\(BC\\) such that \\(\\angle AEC = 105^\\circ\\). \\(AE\\) and \\(BD\\) intersect at point \\(F\\). \\(CB\\) is produced to point \\(G\\). It is given that \\(\\angle ABG = 132^\\circ\\). Find \\(\\angle DFE\\).",
+   "options": null,
+   "figures": [
+    "consolidation-e329e53dfffdd770fdb29408.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-b61c06b6c143cd8020b9525f.webp",
+   "question": "\\includegraphics[width=182px]{consolidation-5b00751859807102d858029e.webp}\n\n圖中，\\(ABCD\\) 是一個菱形和 \\(\\triangle AEC\\) 是一個等腰三角形，其中 \\(AC = AE\\)。\\(AE\\) 與 \\(BC\\) 相交於 \\(F\\) 點。已知 \\(AE\\) 平分 \\(\\angle BAC\\) 和 \\(\\angle ADC = 52^\\circ\\)。求 \\(\\angle FCE\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-5b00751859807102d858029e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-21d9d92a31348ca96e03fbbc.webp",
+   "question": "\\includegraphics[width=192px]{consolidation-c4c20723f02308d94bbf3287.webp}\n\nIn the figure, \\(ABCD\\) is a rhombus and \\(\\triangle AEC\\) is an isosceles triangle where \\(AC = AE\\). \\(AE\\) and \\(BC\\) intersect at point \\(F\\). It is given that \\(AE\\) bisects \\(\\angle BAC\\) and \\(\\angle ADC = 52^\\circ\\). Find \\(\\angle FCE\\).",
+   "options": null,
+   "figures": [
+    "consolidation-c4c20723f02308d94bbf3287.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-31541d7c160dd9a5b79009b0.webp",
+   "question": "\\includegraphics[width=152px]{consolidation-af789fced08d8f8d64395125.webp}\n\n圖中，\\(ABCD\\) 是一個長方形。\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。已知 \\(\\triangle ABE\\) 是一個等邊三角形，其中 \\(AB = 2\\ \\text{cm}\\)。求 \\(AD\\)，答案須準確至三位有效數字。",
+   "options": null,
+   "figures": [
+    "consolidation-af789fced08d8f8d64395125.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1b83a660c1c20e63ff39b64f.webp",
+   "question": "\\includegraphics[width=152px]{consolidation-cba089f40c78121a223409af.webp}\n\nIn the figure, \\(ABCD\\) is a rectangle. \\(AC\\) and \\(BD\\) intersect at point \\(E\\). It is given that \\(\\triangle ABE\\) is an equilateral triangle with \\(AB = 2\\ \\text{cm}\\). Find \\(AD\\) correct to 3 significant figures.",
+   "options": null,
+   "figures": [
+    "consolidation-cba089f40c78121a223409af.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-8ad9d2d8e279583c666902bd.webp",
+   "question": "\\includegraphics[width=158px]{consolidation-f3b86eba50be2c6c837dbd56.webp}\n\n圖中，\\(ABCF\\) 是一個長方形和 \\(ACDE\\) 是一個正方形。已知 \\(AE = 8\\ \\text{cm}\\) 和 \\(AF = 4\\ \\text{cm}\\)。求 \\(\\angle FCD\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-f3b86eba50be2c6c837dbd56.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7fcd814c626ebdf683f786a4.webp",
+   "question": "\\includegraphics[width=158px]{consolidation-628f3129191d7bb6769121df.webp}\n\nIn the figure, \\(ABCF\\) is a rectangle and \\(ACDE\\) is a square. It is given that \\(AE = 8\\ \\text{cm}\\) and \\(AF = 4\\ \\text{cm}\\). Find \\(\\angle FCD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-628f3129191d7bb6769121df.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-c761357ecc3f47a0bc037de6.webp",
+   "question": "\\includegraphics[width=147px]{consolidation-efb0b0a6e0f1eefbcc684072.webp}\n\n圖中，\\(ABCD\\) 是一個正方形。\\(F\\) 是 \\(AB\\) 上的一點。\\(BD\\) 與 \\(FC\\) 相交於 \\(E\\) 點，使 \\(\\angle DEC = 84^\\circ\\)。求 \\(\\angle AFC\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-efb0b0a6e0f1eefbcc684072.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-86a909883c248488c1b45eab.webp",
+   "question": "\\includegraphics[width=147px]{consolidation-aa9120219223abaf40386de9.webp}\n\nIn the figure, \\(ABCD\\) is a square. \\(F\\) is a point lying on \\(AB\\). \\(BD\\) and \\(FC\\) intersect at point \\(E\\) such that \\(\\angle DEC = 84^\\circ\\). Find \\(\\angle AFC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-aa9120219223abaf40386de9.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-9846ae231c36e5b40bd5fd27.webp",
+   "question": "\\includegraphics[width=126px]{consolidation-70f67fac7870f85af805021d.webp}\n\n圖中，\\(ABCD\\) 是一個正方形。\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。\\(F\\) 是 \\(CD\\) 上的一點，使 \\(DE = DF\\)。求 \\(\\angle CEF\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-70f67fac7870f85af805021d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c8e6c63281dcb0340bc9ebe5.webp",
+   "question": "\\includegraphics[width=126px]{consolidation-8738e9da429c30108f83ead3.webp}\n\nIn the figure, \\(ABCD\\) is a square. \\(AC\\) and \\(BD\\) intersect at point \\(E\\). \\(F\\) is a point lying on \\(CD\\) such that \\(DE = DF\\). Find \\(\\angle CEF\\).",
+   "options": null,
+   "figures": [
+    "consolidation-8738e9da429c30108f83ead3.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-4dc8b7497f529923fb3651df.webp",
+   "question": "\\includegraphics[width=161px]{consolidation-d2b01b6c2515cac8acda0fae.webp}\n\n圖中，\\(ABCD\\) 是一個正方形和 \\(AEFD\\) 是一個菱形。已知 \\(\\angle DAE = 30^\\circ\\)。求 \\(\\angle EDC\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-d2b01b6c2515cac8acda0fae.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-761a62ead35cefe09671288a.webp",
+   "question": "\\includegraphics[width=164px]{consolidation-6f728a69ecb562c533315f85.webp}\n\nIn the figure, \\(ABCD\\) is a square and \\(AEFD\\) is a rhombus. It is given that \\(\\angle DAE = 30^\\circ\\). Find \\(\\angle EDC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-6f728a69ecb562c533315f85.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-9b556476a748f454788d707c.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個菱形。求未知量。\n\n\\includegraphics[width=152px]{consolidation-45f2a7ef539d01de079e6577.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-45f2a7ef539d01de079e6577.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-56f3e0ea615eb86b7427aa06.webp",
+   "question": "In each of the following, \\(ABCD\\) is a rhombus. Find the unknown(s).\n\n\\includegraphics[width=152px]{consolidation-01b572dc73e7fed8260552f2.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-01b572dc73e7fed8260552f2.webp"
+   ]
+  }
+ }
+}

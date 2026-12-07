@@ -1,0 +1,178 @@
+{
+ "C2B-11-S1-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-79a6a45cf753e37d36dae355.webp",
+   "question": "以下各題中，寫出 \\(\\sin\\theta\\)、\\(\\cos\\theta\\) 和 \\(\\tan\\theta\\) 的值。\n\n\\includegraphics[width=156px]{consolidation-181666b8ea61f6f0140240f4.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-181666b8ea61f6f0140240f4.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-dd3b5386a01dd3078cc037de.webp",
+   "question": "In each of the following, write down the values of \\(\\sin\\theta\\), \\(\\cos\\theta\\) and \\(\\tan\\theta\\).\n\n\\includegraphics[width=167px]{consolidation-ab0f2cc873c2f31bdfd4426e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ab0f2cc873c2f31bdfd4426e.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q32": {
+  "en": {
+   "replaces": "consolidation-2ed803aba6a6982f503da4b2.webp",
+   "question": "In each of the following, find the unknown(s).\n\nFind \\(x\\) and \\(y\\) (correct to 3 significant figures).\n\n\\includegraphics[width=162px]{consolidation-ecf401ccf58f98fc0a100185.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ecf401ccf58f98fc0a100185.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q33": {
+  "en": {
+   "replaces": "consolidation-7be16c09bd175ed39e7c6b4b.webp",
+   "question": "In each of the following, find the unknown(s).\n\nFind \\(x\\) and \\(y\\) (correct to 3 significant figures).\n\n\\includegraphics[width=168px]{consolidation-db0fee0b0d7c6aed128c35f0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-db0fee0b0d7c6aed128c35f0.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q36": {
+  "zh-HK": {
+   "replaces": "consolidation-2ade72d36ec37f9f1c7719a9.webp",
+   "question": "求以下各題中的未知量。\n\n求 \\(\\theta\\) 和 \\(\\phi\\)。\n\n\\includegraphics[width=180px]{consolidation-d6fdf738ee54681418958249.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d6fdf738ee54681418958249.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5303e36476564a243811b979.webp",
+   "question": "In each of the following, find the unknown(s).\n\nFind \\(\\theta\\) and \\(\\phi\\).\n\n\\includegraphics[width=182px]{consolidation-6bb7f042e498d0f915c29d59.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6bb7f042e498d0f915c29d59.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q37": {
+  "en": {
+   "replaces": "consolidation-8a6a9d6fe80524219b5ec4a9.webp",
+   "question": "In each of the following, find the unknown(s).\n\nFind \\(\\theta\\) and \\(\\phi\\).\n\n\\includegraphics[width=140px]{consolidation-d945cff7303038c4b5ee784a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d945cff7303038c4b5ee784a.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q38": {
+  "zh-HK": {
+   "replaces": "consolidation-c1edd2bd4f0127147a85b85b.webp",
+   "question": "在 \\(\\triangle ABC\\) 中，\\(\\angle ACB = 90^\\circ\\)、\\(AC = 7\\text{ cm}\\) 和 \\(BC = 24\\text{ cm}\\)。求 \\(\\angle ABC\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-3549b7703df5f96c82d03a9f.webp",
+   "question": "In \\(\\triangle ABC\\), \\(\\angle ACB = 90^\\circ\\), \\(AC = 7\\text{ cm}\\) and \\(BC = 24\\text{ cm}\\). Find \\(\\angle ABC\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S1-Q39": {
+  "zh-HK": {
+   "replaces": "consolidation-e06fb5c145f7ab60bb340afd.webp",
+   "question": "在 \\(\\triangle PQR\\) 中，\\(\\angle QPR = 90^\\circ\\)、\\(\\angle PRQ = 48^\\circ\\) 和 \\(PQ = 37\\text{ cm}\\)。求 \\(PR\\) 和 \\(QR\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-9292901dce9250cba656246d.webp",
+   "question": "In \\(\\triangle PQR\\), \\(\\angle QPR = 90^\\circ\\), \\(\\angle PRQ = 48^\\circ\\) and \\(PQ = 37\\text{ cm}\\). Find \\(PR\\) and \\(QR\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S1-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-21ab77b73d22786ee604a4d6.webp",
+   "question": "以下各題中，寫出 \\(\\sin\\theta\\)、\\(\\cos\\theta\\) 和 \\(\\tan\\theta\\) 的值。\n\n\\includegraphics[width=182px]{consolidation-bb6af9e9d6f17d3f9038aa08.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-bb6af9e9d6f17d3f9038aa08.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1501bffde8f4e08d27c6134f.webp",
+   "question": "In each of the following, write down the values of \\(\\sin\\theta\\), \\(\\cos\\theta\\) and \\(\\tan\\theta\\).\n\n\\includegraphics[width=190px]{consolidation-9d636b5a05f0b0045c042bb0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9d636b5a05f0b0045c042bb0.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q40": {
+  "zh-HK": {
+   "replaces": "consolidation-9a82f194cc61c3a778a7c6e6.webp",
+   "question": "圖中，\\(AB = 10\\) 和 \\(BC = 5\\)。求以下各題的值。\n\n\\includegraphics[width=154px]{consolidation-5bd2b3448f12254075d5d28c.webp}\n\n(a) \\(AC\\)\n\n(b) \\(\\sin\\angle A\\)\n\n（答案以根式表示。）",
+   "options": null,
+   "figures": [
+    "consolidation-5bd2b3448f12254075d5d28c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f8ea7799f3e0dc4108509b6b.webp",
+   "question": "In the figure, \\(AB = 10\\) and \\(BC = 5\\). Find the values of\n\n\\includegraphics[width=154px]{consolidation-79c95d8ddbd7bb7aac5b00be.webp}\n\n(a) \\(AC\\),\n\n(b) \\(\\sin\\angle A\\).\n\n(Leave the answers in surd form.)",
+   "options": null,
+   "figures": [
+    "consolidation-79c95d8ddbd7bb7aac5b00be.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q41": {
+  "zh-HK": {
+   "replaces": "consolidation-9ac66cbf555b1caec74da282.webp",
+   "question": "在 \\(\\triangle ABC\\) 中，\\(AC \\perp CB\\)、\\(AC = 6\\) 和 \\(AB = 8\\)。求以下各三角比的值。\n\n(a) \\(\\cos\\angle B\\)\n\n(b) \\(\\tan\\angle A\\)\n\n（答案以根式表示。）",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-f22d70b5fa9d2609b0ac3e85.webp",
+   "question": "In \\(\\triangle ABC\\), \\(AC \\perp CB\\), \\(AC = 6\\) and \\(AB = 8\\). Find the values of\n\n(a) \\(\\cos\\angle B\\),\n\n(b) \\(\\tan\\angle A\\).\n\n(Leave the answers in surd form.)",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S1-Q42": {
+  "zh-HK": {
+   "replaces": "consolidation-b0f7b6ee4feaeb7b565d13c3.webp",
+   "question": "圖中，\\(\\angle B = 90^\\circ\\) 和 \\(\\cos\\angle A = \\dfrac{1}{4}\\)。若 \\(AC = 8\\)，求以下各邊的長度。\n\n\\includegraphics[width=255px]{consolidation-254409bd2650eab51dd638e5.webp}\n\n(a) \\(AB\\)\n\n(b) \\(BC\\)\n\n（如有需要，答案以根式表示。）",
+   "options": null,
+   "figures": [
+    "consolidation-254409bd2650eab51dd638e5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-295816619b436abf894da595.webp",
+   "question": "In the figure, \\(\\angle B = 90^\\circ\\) and \\(\\cos\\angle A = \\dfrac{1}{4}\\). If \\(AC = 8\\), find\n\n\\includegraphics[width=255px]{consolidation-041121bc7383c7ffbfbbfc0a.webp}\n\n(a) \\(AB\\),\n\n(b) \\(BC\\).\n\n(Leave the answers in surd form if necessary.)",
+   "options": null,
+   "figures": [
+    "consolidation-041121bc7383c7ffbfbbfc0a.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q43": {
+  "zh-HK": {
+   "replaces": "consolidation-a0c65bcf8a930759852b29b7.webp",
+   "question": "在 \\(\\triangle ABC\\) 中，\\(\\angle C = 90^\\circ\\) 和 \\(\\sin\\angle A = 0.5\\)。若 \\(BC = 12\\)，求 \\(AC\\)。\n\n（答案以根式表示。）",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-9f7f177656b94b7981282859.webp",
+   "question": "In \\(\\triangle ABC\\), \\(\\angle C = 90^\\circ\\) and \\(\\sin\\angle A = 0.5\\). If \\(BC = 12\\), find \\(AC\\).\n\n(Leave the answer in surd form.)",
+   "options": null,
+   "figures": []
+  }
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "C2B-11-S3-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-c755e88d93300ff9da018c81.webp",
+   "question": "已知 \\(\\cos\\theta = \\dfrac{\\sqrt{2}}{3}\\)。利用畢氏定理，求 \\(\\sin\\theta\\) 和 \\(\\tan\\theta\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-1e16d31b6e02aa8fb85c5b52.webp",
+   "question": "It is given that \\(\\cos\\theta = \\dfrac{\\sqrt{2}}{3}\\). Find the values of \\(\\sin\\theta\\) and \\(\\tan\\theta\\) using Pythagoras' theorem.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S4-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-c8238f5e503b77726ecf4b4e.webp",
+   "question": "已知 \\(\\sin\\theta = \\dfrac{5}{7}\\)。利用三角恆等式，求 \\(\\cos\\theta\\) 和 \\(\\tan\\theta\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-a7454764c3800d1b86a3406a.webp",
+   "question": "It is given that \\(\\sin\\theta = \\dfrac{5}{7}\\). Find the values of \\(\\cos\\theta\\) and \\(\\tan\\theta\\) using trigonometric identities.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S4-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-f9c075b43fa148ad3c3c7b37.webp",
+   "question": "已知 \\(\\cos\\theta = \\dfrac{65}{97}\\)。利用三角恆等式，求 \\(\\sin\\theta\\) 和 \\(\\tan\\theta\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-3a0ab515d8b8701aff4a7f10.webp",
+   "question": "It is given that \\(\\cos\\theta = \\dfrac{65}{97}\\). Find the values of \\(\\sin\\theta\\) and \\(\\tan\\theta\\) using trigonometric identities.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S4-Q35": {
+  "zh-HK": {
+   "replaces": "consolidation-5ec9f8ecd5e76ae36f79db02.webp",
+   "question": "已知 \\(\\cos\\theta = \\dfrac{\\sqrt{19}}{\\sqrt{35}}\\)。利用三角恆等式，求 \\(\\dfrac{\\sin\\theta}{\\tan\\theta}\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-9e4c4661788e73e4eaba75fc.webp",
+   "question": "It is given that \\(\\cos\\theta = \\dfrac{\\sqrt{19}}{\\sqrt{35}}\\). Find the value of \\(\\dfrac{\\sin\\theta}{\\tan\\theta}\\) using trigonometric identities.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S4-Q36": {
+  "zh-HK": {
+   "replaces": "consolidation-5c31c969e87111dfacb81cf0.webp",
+   "question": "已知 \\(\\tan\\theta = \\dfrac{8}{15}\\)。利用三角恆等式，求 \\(\\dfrac{\\sin\\theta}{\\cos\\theta + \\sin\\theta}\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-6dfb8764e68c837b843545cb.webp",
+   "question": "It is given that \\(\\tan\\theta = \\dfrac{8}{15}\\). Find the value of \\(\\dfrac{\\sin\\theta}{\\cos\\theta + \\sin\\theta}\\) using trigonometric identities.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S4-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-f69bc540277c1077097c09f7.webp",
+   "question": "已知 \\(\\tan\\theta = \\dfrac{16}{13}\\)。利用三角恆等式，求 \\(\\dfrac{\\sin\\theta - 2\\cos\\theta}{\\cos\\theta + \\sin\\theta}\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-e5fbe69c9b83c462aad72412.webp",
+   "question": "It is given that \\(\\tan\\theta = \\dfrac{16}{13}\\). Find the value of \\(\\dfrac{\\sin\\theta - 2\\cos\\theta}{\\cos\\theta + \\sin\\theta}\\) using trigonometric identities.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S4-Q38": {
+  "zh-HK": {
+   "replaces": "consolidation-0771a9cd183c8e48b3b05de7.webp",
+   "question": "已知 \\(\\sin\\theta = \\dfrac{6}{\\sqrt{46}}\\)。利用三角恆等式，求 \\((\\sin^2\\theta - 1)\\tan^2\\theta\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-77c1536eb6b932fa64ef2dbc.webp",
+   "question": "It is given that \\(\\sin\\theta = \\dfrac{6}{\\sqrt{46}}\\). Find the value of \\((\\sin^2\\theta - 1)\\tan^2\\theta\\) using trigonometric identities.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S4-Q39": {
+  "zh-HK": {
+   "replaces": "consolidation-ccc8719d90845cac703627b8.webp",
+   "question": "以下各題中，利用三角恆等式，求 \\(\\theta\\)。\n\n\\(\\sin(\\theta + 10^\\circ) = \\cos 50^\\circ\\)",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-9ef7ee0f9aa75bfdaf0c8352.webp",
+   "question": "In each of the following, find \\(\\theta\\) using trigonometric identities.\n\n\\(\\sin(\\theta + 10^\\circ) = \\cos 50^\\circ\\)",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S4-Q49": {
+  "zh-HK": {
+   "replaces": "consolidation-f092f9ac583ceff71e3bf4e7.webp",
+   "question": "化簡以下各數式。\n\n\\(\\dfrac{1-(\\cos\\theta-\\sin\\theta)^2}{\\cos(90^\\circ-\\theta)}\\)",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-b9215dfa1da993fdbbc39f9b.webp",
+   "question": "Simplify each of the following expressions.\n\n\\(\\dfrac{1-(\\cos\\theta-\\sin\\theta)^2}{\\cos(90^\\circ-\\theta)}\\)",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S4-Q54": {
+  "zh-HK": {
+   "replaces": "consolidation-e948d6e2d4d16c780b3b2446.webp",
+   "question": "以 \\(\\cos\\theta\\) 表示 \\(\\left[\\left(\\dfrac{1}{\\cos\\theta}-\\dfrac{\\sin\\theta}{\\tan(90^\\circ-\\theta)}\\right)-5\\cos\\theta\\right](1-\\sin^2\\theta)\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-b09e1f969534566e44292ea8.webp",
+   "question": "Express \\(\\left[\\left(\\dfrac{1}{\\cos\\theta}-\\dfrac{\\sin\\theta}{\\tan(90^\\circ-\\theta)}\\right)-5\\cos\\theta\\right](1-\\sin^2\\theta)\\) in terms of \\(\\cos\\theta\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S4-Q60": {
+  "zh-HK": {
+   "replaces": "consolidation-d156ce853972d7f22929eb59.webp",
+   "question": "求 \\(\\sin^2 1^\\circ + \\sin^2 2^\\circ + \\ldots + \\sin^2 88^\\circ + \\sin^2 89^\\circ\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-2b27e19a2159bfebf9d1cf68.webp",
+   "question": "Find the value of \\(\\sin^2 1^\\circ + \\sin^2 2^\\circ + \\ldots + \\sin^2 88^\\circ + \\sin^2 89^\\circ\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S4-Q61": {
+  "zh-HK": {
+   "replaces": "consolidation-4140a5a3f88363194aeb1612.webp",
+   "question": "判斷 \\(\\tan 2^\\circ \\times \\ldots \\times \\tan 88^\\circ \\times \\tan 89^\\circ\\) 的值是否大於 \\(1\\)。試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-df9f43d75e9ae5b4fa043f12.webp",
+   "question": "Determine whether the value of \\(\\tan 2^\\circ \\times \\ldots \\times \\tan 88^\\circ \\times \\tan 89^\\circ\\) is greater than \\(1\\). Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ }
+}

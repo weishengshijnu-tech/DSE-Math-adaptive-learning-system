@@ -1,0 +1,186 @@
+{
+ "C3B-07-S3-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-8506e02f9df585b68af2c96b.webp",
+   "question": "一支高 \\(150\\text{ mm}\\) 的試管由一個半球形及一個直立圓柱組成，而兩部分的底相同。該半球形的直徑是 \\(12\\text{ mm}\\)。\n\n(a) 求該試管的容量，答案以 \\(\\pi\\) 表示。\n\n(b) 設該試管鉛垂地放置。若把 \\(1620\\pi\\text{ mm}^3\\) 的液體倒進試管內，求試管內液體的高度。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-9ce6390fcc76409f657413d4.webp",
+   "question": "A test-tube of height \\(150\\text{ mm}\\) is formed by a hemisphere and a right circular cylinder with the same base. The diameter of the hemisphere is \\(12\\text{ mm}\\).\n\n(a) Find the capacity of the test-tube in terms of \\(\\pi\\).\n\n(b) Suppose that the test-tube is held vertically. If \\(1620\\pi\\text{ mm}^3\\) of liquid is poured into the test-tube, find the depth of the liquid in the test-tube.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S3-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-f4d62bd2a74185ee29fcdf78.webp",
+   "question": "求以下各半球形的體積和總表面面積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=108px]{consolidation-bb7fd86567f50d5d0fff05bd.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-bb7fd86567f50d5d0fff05bd.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-441fd94ad978d16f204b179c.webp",
+   "question": "In each of the following, find the volume and the total surface area of the hemisphere in terms of \\(\\pi\\).\n\n\\includegraphics[width=108px]{consolidation-2891db46d7206088ff19b689.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2891db46d7206088ff19b689.webp"
+   ]
+  }
+ },
+ "C3B-07-S3-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-c1f9f5f3234e4a6849aa0e25.webp",
+   "question": "一個底半徑為 \\(15\\text{ cm}\\) 的直立圓柱形容器內盛了一些水。把兩個半徑分別為 \\(6\\text{ cm}\\) 和 \\(9\\text{ cm}\\) 的金屬球形放進容器內，且完全浸沒在水裏。求水位上升了的高度。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-7b92e06160a1c1f9ce180891.webp",
+   "question": "A right circular cylindrical container of base radius \\(15\\text{ cm}\\) contains some water. Two metal spheres of radii \\(6\\text{ cm}\\) and \\(9\\text{ cm}\\) are put into the container and totally immersed in water. Find the rise in the water level.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S3-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-285ac4da19dee5b7f558a4b0.webp",
+   "question": "一個直立圓柱形容器內盛了一些水。把五個大小相同且半徑都是 \\(3\\text{ cm}\\) 的金屬球形完全浸沒在水裏，水位上升了 \\(3.2\\text{ cm}\\)。求該容器的底半徑。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-e558d1190360e0d42e41143c.webp",
+   "question": "A right circular cylindrical container contains some water. Five identical metal spheres of radii \\(3\\text{ cm}\\) are totally immersed in water and the water level rises by \\(3.2\\text{ cm}\\). Find the base radius of the container.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S3-Q32": {
+  "zh-HK": {
+   "replaces": "consolidation-a86bdbad70a8483e6fef5f4d.webp",
+   "question": "一個直立圓柱形容器的底半徑是 \\(12\\text{ cm}\\)，並盛了一些水。把一個半徑是 \\(4\\text{ cm}\\) 的金屬球放進容器內，水剛好浸沒該金屬球。求容器內原來的水深。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-b101147e7c1525d729fb6a66.webp",
+   "question": "A right circular cylindrical container of base radius \\(12\\text{ cm}\\) contains some water. A metal ball of radius \\(4\\text{ cm}\\) is put into the container and it is just covered by the water. Find the depth of water in the container originally.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S3-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-fe9ac7054b97e4841d97a1d2.webp",
+   "question": "一個膠碗是從一個半徑為 \\(25\\text{ cm}\\) 的半球形中挖去一個半徑為 \\(24.5\\text{ cm}\\) 的半球形而成的。\n\n(a) 兆強宣稱製造該碗所使用的塑膠的體積大於 \\(2000\\text{ cm}^3\\)。你是否同意？試解釋你的答案。\n\n(b) 兆強又宣稱該碗的總表面面積小於 \\(0.8\\text{ m}^2\\)。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-94f142d0234c7cf19a4256cf.webp",
+   "question": "A plastic bowl is formed by removing a hemisphere of radius \\(24.5\\text{ cm}\\) from another hemisphere of radius \\(25\\text{ cm}\\).\n\n(a) Alex claims that the volume of plastic used to form the bowl is greater than \\(2000\\text{ cm}^3\\). Do you agree? Explain your answer.\n\n(b) Alex also claims that the total surface area of the bowl is less than \\(0.8\\text{ m}^2\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S3-Q34": {
+  "zh-HK": {
+   "replaces": "consolidation-c2462b8db5ab3e4abeb2565d.webp",
+   "question": "把一個球形切兩刀，分成 \\(4\\) 等份。若該球形的體積是 \\(288\\pi\\text{ cm}^3\\)，求每份的總表面面積。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-6be9b5f518f507e66a00922d.webp",
+   "question": "A sphere is divided into \\(4\\) equal parts by two straight cuts. If the volume of the sphere is \\(288\\pi\\text{ cm}^3\\), find the total surface area of each part.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S3-Q35": {
+  "zh-HK": {
+   "replaces": "consolidation-892efb2423eaf9d806145ce2.webp",
+   "question": "一個較大的球形的表面面積是三個半徑為 \\(7\\text{ cm}\\) 的較小球形的表面面積之和。\n\n(a) 求較大的球形的半徑，答案以根式表示。\n\n(b) 求該四個球形的體積之和。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-537818352739c1386798b33c.webp",
+   "question": "The surface area of a larger sphere is the sum of the surface areas of three smaller spheres of radii \\(7\\text{ cm}\\).\n\n(a) Find the radius of the larger sphere in surd form.\n\n(b) Find the sum of the volumes of the four spheres.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S3-Q36": {
+  "zh-HK": {
+   "replaces": "consolidation-3ee85449bc5d545156ac55da.webp",
+   "question": "把一個底半徑是 \\(24\\text{ cm}\\) 和高是 \\(32\\text{ cm}\\) 的實心金屬直立圓錐熔化，並重鑄成一個實心直立圓柱和一個實心球形。該圓柱的底半徑和該球形的半徑都是 \\(8\\text{ cm}\\)。\n\n(a) 求該圓柱的高。\n\n(b) 求總表面面積的百分變化。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-cb5a42e31940408bfdf54d4b.webp",
+   "question": "A solid metal right circular cone of base radius \\(24\\text{ cm}\\) and height \\(32\\text{ cm}\\) is melted and recast into a solid right circular cylinder and a solid sphere. The base radius of the circular cylinder and the radius of the sphere are \\(8\\text{ cm}\\).\n\n(a) Find the height of the circular cylinder.\n\n(b) Find the percentage change in the total surface area.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S3-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-37e7f258691456e1976ea20d.webp",
+   "question": "一個半徑是 \\(34\\text{ cm}\\) 的半球形容器鉛垂地放置於一個水平面上。該容器內盛滿了水。如圖所示，把一個底半徑是 \\(30\\text{ cm}\\) 的實心金屬直立圓柱放置於該容器內。\n\n\\includegraphics[width=140px]{consolidation-da867ef738bf6b4dc2af885d.webp}\n\n(a) 求該圓柱被水浸濕的表面面積，答案以 \\(\\pi\\) 表示。\n\n(b) 某人宣稱容器內餘下的水的體積小於 \\(0.04\\text{ m}^3\\)。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-da867ef738bf6b4dc2af885d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-09bf13d86d4cc4cb58af9ec9.webp",
+   "question": "A hemispherical container of radius \\(34\\text{ cm}\\) is held vertically on a horizontal surface. The container is fully filled with water. A solid metal right circular cylinder of base radius \\(30\\text{ cm}\\) is then put into the container as shown in the figure.\n\n\\includegraphics[width=137px]{consolidation-a58915b3703b0398ba160d6d.webp}\n\n(a) Find the wet surface area of the circular cylinder in terms of \\(\\pi\\).\n\n(b) Someone claims that the volume of the water remaining in the container is less than \\(0.04\\text{ m}^3\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-a58915b3703b0398ba160d6d.webp"
+   ]
+  }
+ },
+ "C3B-07-S3-Q38": {
+  "zh-HK": {
+   "replaces": "consolidation-386bcef59b8aea2fc27a85c9.webp",
+   "question": "圖中，從一個實心半球形中移去一個倒置的直立角錐 \\(VABCD\\)。已知該角錐的底 \\(ABCD\\) 是一個正方形，且內切於半球形的底，而該角錐的頂點 \\(V\\) 位於半球形的表面之上。該角錐底部的邊長是 \\(15\\text{ cm}\\)。\n\n\\includegraphics[width=158px]{consolidation-58ebcf338559945e7e32c829.webp}\n\n(a) 求該半球體的半徑。\n\n(b) 求餘下立體的體積。\n\n(c) 求餘下立體的總表面面積。",
+   "options": null,
+   "figures": [
+    "consolidation-58ebcf338559945e7e32c829.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-17e5b9cd8757b82808e206e5.webp",
+   "question": "In the figure, an inverted right pyramid \\(VABCD\\) is removed from a solid hemisphere. It is given that the square base \\(ABCD\\) of the pyramid is inscribed in the base of the hemisphere and the vertex \\(V\\) lies on the surface of the hemisphere. The length of a side of the base of the pyramid is \\(15\\text{ cm}\\).\n\n\\includegraphics[width=160px]{consolidation-8576134fab65f735934e5886.webp}\n\n(a) Find the radius of the hemisphere.\n\n(b) Find the volume of the remaining solid.\n\n(c) Find the total surface area of the remaining solid.",
+   "options": null,
+   "figures": [
+    "consolidation-8576134fab65f735934e5886.webp"
+   ]
+  }
+ },
+ "C3B-07-S3-Q39": {
+  "zh-HK": {
+   "replaces": "consolidation-2c47a85e7525dafb5ea20ad9.webp",
+   "question": "圖中，把一個半徑是 \\(2.5\\text{ cm}\\) 的球形雪糕球放進一個直立平截頭體形的杯內。該平截頭體形杯上底的半徑、下底的半徑和高分別是 \\(4\\text{ cm}\\)、\\(3\\text{ cm}\\) 和 \\(6\\text{ cm}\\)。其後，該雪糕完全融化。樂言宣稱雪糕完全融化後在平截頭體形杯中的深度大於 \\(2\\text{ cm}\\)。你是否同意？試解釋你的答案。\n\n\\includegraphics[width=135px]{consolidation-0bccfb87322d1ba7f1cce6bb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0bccfb87322d1ba7f1cce6bb.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-82c335f9dcb528c1b7e6ec07.webp",
+   "question": "In the figure, a spherical ice cream ball of radius \\(2.5\\text{ cm}\\) is put into a right frustum shaped cup. The upper base radius, lower base radius and the height of the frustum cup are \\(4\\text{ cm}\\), \\(3\\text{ cm}\\) and \\(6\\text{ cm}\\) respectively. The ice cream melts completely later. Sunny claims that the depth of the ice cream in the frustum cup is more than \\(2\\text{ cm}\\) after melting. Do you agree? Explain your answer.\n\n\\includegraphics[width=130px]{consolidation-c8e7bc6a7b2232194e8b1baf.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c8e7bc6a7b2232194e8b1baf.webp"
+   ]
+  }
+ }
+}

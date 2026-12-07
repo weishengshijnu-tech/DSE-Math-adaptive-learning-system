@@ -1,0 +1,206 @@
+{
+ "C3B-07-S1-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-44ea96ed7cf5e868278eda38.webp",
+   "question": "圖中所示為一個直立角錐 \\(VABCD\\)，它的底是一個長方形。\n\n\\includegraphics[width=194px]{consolidation-f468fb3861a0560595e63fa8.webp}\n\n\\(VM\\) 和 \\(VN\\) 分別是 \\(\\triangle VAB\\) 和 \\(\\triangle VBC\\) 的高。\\(VM = 13\\mathrm{\\ cm}\\)、\\(VN = 15\\mathrm{\\ cm}\\)、\\(AB = 18\\mathrm{\\ cm}\\) 和 \\(BC = 10\\mathrm{\\ cm}\\)。求該角錐的總表面面積。",
+   "options": null,
+   "figures": [
+    "consolidation-f468fb3861a0560595e63fa8.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-7e814ea4cbca7f539aeb2f68.webp",
+   "question": "圖中所示為一個倒置直立角錐 \\(VABCD\\)，它的底是一個正方形。\n\n\\includegraphics[width=211px]{consolidation-4dba9dbd8eea79a409d50c99.webp}\n\n它的所有側面的總面積是 \\(70\\mathrm{\\ cm}^2\\)。\\(M\\) 是 \\(BC\\) 上的一點，使 \\(VM \\perp BC\\)。若 \\(VM = 5\\mathrm{\\ cm}\\)，求該角錐的總表面面積。",
+   "options": null,
+   "figures": [
+    "consolidation-4dba9dbd8eea79a409d50c99.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-cee4f977cdf01ddeb5571549.webp",
+   "question": "The figure shows an inverted right pyramid \\(VABCD\\) with a square base.\n\n\\includegraphics[width=211px]{consolidation-687628346711f314206b2686.webp}\n\nThe total area of all lateral faces is \\(70\\mathrm{\\ cm}^2\\). \\(M\\) is a point on \\(BC\\) such that \\(VM \\perp BC\\). If \\(VM = 5\\mathrm{\\ cm}\\), find the total surface area of the pyramid.",
+   "options": null,
+   "figures": [
+    "consolidation-687628346711f314206b2686.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-1475df6092732799004175e3.webp",
+   "question": "一個直立角錐的底是一個邊長為 \\(4\\mathrm{\\ cm}\\) 的正六邊形。它每個側面的面積都是 \\(10\\mathrm{\\ cm}^2\\)。求該角錐的總表面面積。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-f646705c33c22a309df4c84d.webp",
+   "question": "The base of a right pyramid is a regular hexagon of side \\(4\\mathrm{\\ cm}\\). The area of each of its lateral faces is \\(10\\mathrm{\\ cm}^2\\). Find the total surface area of the pyramid.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S1-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-9b31f98b56b6453e7321ac31.webp",
+   "question": "圖中所示為一個平截頭體 \\(ABCDEF\\)。\n\n\\includegraphics[width=195px]{consolidation-45cd55e6f2ba2aad0a3dd57b.webp}\n\n該平截頭體的上底和下底的面積分別是 \\(2\\mathrm{\\ cm}^2\\) 和 \\(18\\mathrm{\\ cm}^2\\)。角錐 \\(VDEF\\) 和平截頭體 \\(ABCDEF\\) 的高分別是 \\(2\\mathrm{\\ cm}\\) 和 \\(4\\mathrm{\\ cm}\\)。求該平截頭體的體積。",
+   "options": null,
+   "figures": [
+    "consolidation-45cd55e6f2ba2aad0a3dd57b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b35790389c3de524ff61e5e5.webp",
+   "question": "The figure shows a frustum \\(ABCDEF\\).\n\n\\includegraphics[width=195px]{consolidation-22a6a951c551b8b7a0c82737.webp}\n\nThe areas of the upper base and the lower base of the frustum are \\(2\\mathrm{\\ cm}^2\\) and \\(18\\mathrm{\\ cm}^2\\) respectively. The heights of pyramid \\(VDEF\\) and the frustum \\(ABCDEF\\) are \\(2\\mathrm{\\ cm}\\) and \\(4\\mathrm{\\ cm}\\) respectively. Find the volume of the frustum.",
+   "options": null,
+   "figures": [
+    "consolidation-22a6a951c551b8b7a0c82737.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-c9109082cc938812a17e22ca.webp",
+   "question": "圖中所示為一個直立平截頭體 \\(ABCDEFGH\\)。\n\n\\includegraphics[width=191px]{consolidation-4d5aed5d8b6d161dea827c4a.webp}\n\n該平截頭體的上底和下底都是長方形。直立角錐 \\(VEFGH\\) 和 \\(VABCD\\) 的高分別是 \\(4.5\\mathrm{\\ cm}\\) 和 \\(9\\mathrm{\\ cm}\\)。\n\n\\textbf{(a)} 求角錐 \\(VABCD\\) 的體積。\n\n\\textbf{(b)} 求該平截頭體的體積。",
+   "options": null,
+   "figures": [
+    "consolidation-4d5aed5d8b6d161dea827c4a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-48104e4997316f676ea4c708.webp",
+   "question": "The figure shows a right frustum \\(ABCDEFGH\\).\n\n\\includegraphics[width=188px]{consolidation-07fd91570046726750c66894.webp}\n\nThe upper base and the lower base of the frustum are rectangles. The heights of right pyramids \\(VEFGH\\) and \\(VABCD\\) are \\(4.5\\mathrm{\\ cm}\\) and \\(9\\mathrm{\\ cm}\\) respectively.\n\n\\textbf{(a)} Find the volume of pyramid \\(VABCD\\).\n\n\\textbf{(b)} Find the volume of the frustum.",
+   "options": null,
+   "figures": [
+    "consolidation-07fd91570046726750c66894.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-8f2e602013167d14e8a54793.webp",
+   "question": "圖中所示為一個直立平截頭體 \\(EFGHIJKL\\)。\n\n\\includegraphics[width=189px]{consolidation-9809471a85b72da1bd16e346.webp}\n\n該平截頭體的上底和下底都是正方形。\\(EF\\) 和 \\(JK\\) 的長度分別是 \\(16\\mathrm{\\ cm}\\) 和 \\(12\\mathrm{\\ cm}\\)。直立角錐 \\(VEFGH\\) 和該平截頭體的高分別是 \\(24\\mathrm{\\ cm}\\) 和 \\(6\\mathrm{\\ cm}\\)。求該平截頭體的體積。",
+   "options": null,
+   "figures": [
+    "consolidation-9809471a85b72da1bd16e346.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d9df46a73de8a4a01d66b5ce.webp",
+   "question": "The figure shows a right frustum \\(EFGHIJKL\\).\n\n\\includegraphics[width=186px]{consolidation-ce3e944ceed83707b2b81ce6.webp}\n\nThe upper base and the lower base of the frustum are squares. The lengths of \\(EF\\) and \\(JK\\) are \\(16\\mathrm{\\ cm}\\) and \\(12\\mathrm{\\ cm}\\) respectively. The heights of right pyramid \\(VEFGH\\) and the frustum are \\(24\\mathrm{\\ cm}\\) and \\(6\\mathrm{\\ cm}\\) respectively. Find the volume of the frustum.",
+   "options": null,
+   "figures": [
+    "consolidation-ce3e944ceed83707b2b81ce6.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-dba11aff0cbe690a99c629dd.webp",
+   "question": "圖中所示為一個底是長方形的直立角錐 \\(VPQRS\\)。\n\n\\includegraphics[width=138px]{consolidation-945ad1420b3117a58c59a63a.webp}\n\n\\(VP = 13\\mathrm{\\ cm}\\)、\\(PQ = 6\\mathrm{\\ cm}\\) 和 \\(QR = 8\\mathrm{\\ cm}\\)。\\(O\\) 是 \\(V\\) 在底上的投影。\n\n\\textbf{(a)} 求 \\(VO\\)。\n\n\\textbf{(b)} 求該角錐的體積。",
+   "options": null,
+   "figures": [
+    "consolidation-945ad1420b3117a58c59a63a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3f48569e2d3305f0c8e4dcde.webp",
+   "question": "The figure shows a right pyramid \\(VPQRS\\) with a rectangular base.\n\n\\includegraphics[width=138px]{consolidation-c7b21596a79d030db7198813.webp}\n\n\\(VP = 13\\mathrm{\\ cm}\\), \\(PQ = 6\\mathrm{\\ cm}\\) and \\(QR = 8\\mathrm{\\ cm}\\). \\(O\\) is the projection of \\(V\\) on the base.\n\n\\textbf{(a)} Find \\(VO\\).\n\n\\textbf{(b)} Find the volume of the pyramid.",
+   "options": null,
+   "figures": [
+    "consolidation-c7b21596a79d030db7198813.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-dca820d6ed425dbbcbe4e9ca.webp",
+   "question": "求以下各角錐的體積。\n\n\\includegraphics[width=200px]{consolidation-88a9b652ec2cf53c5f7c7780.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-88a9b652ec2cf53c5f7c7780.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-50860353334be070169bbe25.webp",
+   "question": "Find the volume of each of the following pyramids.\n\n\\includegraphics[width=186px]{consolidation-598cc9feb09688f4960dcdda.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-598cc9feb09688f4960dcdda.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-5aa588327fb1601b64808dc0.webp",
+   "question": "圖中所示為一個直立角錐 \\(VABCD\\)，它的底是一個邊長為 \\(8\\mathrm{\\ cm}\\) 的正方形。\n\n\\includegraphics[width=173px]{consolidation-5718b31b88aeba3bf0ccd42f.webp}\n\n該角錐的斜棱 \\(VA\\) 長 \\(9\\mathrm{\\ cm}\\)。求該角錐的體積。",
+   "options": null,
+   "figures": [
+    "consolidation-5718b31b88aeba3bf0ccd42f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2453959ddcb4b053e612df08.webp",
+   "question": "The figure shows a right pyramid \\(VABCD\\) with a square base of side \\(8\\mathrm{\\ cm}\\).\n\n\\includegraphics[width=180px]{consolidation-3c2f1cc92c1513c1fc87ae73.webp}\n\nThe length of slant edge \\(VA\\) of the pyramid is \\(9\\mathrm{\\ cm}\\). Find the volume of the pyramid.",
+   "options": null,
+   "figures": [
+    "consolidation-3c2f1cc92c1513c1fc87ae73.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-06f767c21451f408ee945e64.webp",
+   "question": "圖中所示為一個底是正方形的直立角錐 \\(VABCD\\)。\n\n\\includegraphics[width=187px]{consolidation-5a3c5fec31008f4d86981bc5.webp}\n\n\\(AB = 32\\mathrm{\\ cm}\\) 和 \\(VA = 34\\mathrm{\\ cm}\\)。求該角錐的總表面面積。",
+   "options": null,
+   "figures": [
+    "consolidation-5a3c5fec31008f4d86981bc5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-85d3fe9c56827f485992f4e4.webp",
+   "question": "The figure shows a right pyramid \\(VABCD\\) with a square base.\n\n\\includegraphics[width=187px]{consolidation-a8d37273d08acecc838f4ddb.webp}\n\n\\(AB = 32\\mathrm{\\ cm}\\) and \\(VA = 34\\mathrm{\\ cm}\\). Find the total surface area of the pyramid.",
+   "options": null,
+   "figures": [
+    "consolidation-a8d37273d08acecc838f4ddb.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-3aea346e11d21f1b7221fd59.webp",
+   "question": "圖中所示為一個底是長方形的直立角錐 \\(VABCD\\)。\n\n\\includegraphics[width=190px]{consolidation-fe7abc050353837d482017c2.webp}\n\n\\(M\\) 是 \\(AB\\) 的中點，使 \\(VM \\perp AB\\)。\\(AB = 30\\mathrm{\\ cm}\\)、\\(BC = 14\\mathrm{\\ cm}\\) 和 \\(VM = 20\\mathrm{\\ cm}\\)。求該角錐的總表面面積。",
+   "options": null,
+   "figures": [
+    "consolidation-fe7abc050353837d482017c2.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-18c668d070417248f9e5de21.webp",
+   "question": "The figure shows a right pyramid \\(VABCD\\) with a rectangular base.\n\n\\includegraphics[width=194px]{consolidation-9cee4e75fd4d7ad655739832.webp}\n\n\\(M\\) is the mid-point of \\(AB\\) such that \\(VM \\perp AB\\). \\(AB = 30\\mathrm{\\ cm}\\), \\(BC = 14\\mathrm{\\ cm}\\) and \\(VM = 20\\mathrm{\\ cm}\\). Find the total surface area of the pyramid.",
+   "options": null,
+   "figures": [
+    "consolidation-9cee4e75fd4d7ad655739832.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-2f1b526675172440c7d9b973.webp",
+   "question": "圖中所示為一個體積是 \\(1050\\mathrm{\\ cm}^3\\) 的直立角錐 \\(VPQRS\\)。它的底是一個長 \\(21\\mathrm{\\ cm}\\) 和闊 \\(15\\mathrm{\\ cm}\\) 的長方形。\n\n\\includegraphics[width=209px]{consolidation-160220af28cc89caf2007838.webp}\n\n\\textbf{(a)} 求該角錐的高。\n\n\\textbf{(b)} 求該角錐的總表面面積。",
+   "options": null,
+   "figures": [
+    "consolidation-160220af28cc89caf2007838.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-91a9bd1249a980d2988df4b3.webp",
+   "question": "The figure shows a right pyramid \\(VPQRS\\) of volume \\(1050\\mathrm{\\ cm}^3\\). Its base is a rectangle of length \\(21\\mathrm{\\ cm}\\) and width \\(15\\mathrm{\\ cm}\\).\n\n\\includegraphics[width=200px]{consolidation-1bbe58d236434b3cec8921e4.webp}\n\n\\textbf{(a)} Find the height of the pyramid.\n\n\\textbf{(b)} Find the total surface area of the pyramid.",
+   "options": null,
+   "figures": [
+    "consolidation-1bbe58d236434b3cec8921e4.webp"
+   ]
+  }
+ }
+}

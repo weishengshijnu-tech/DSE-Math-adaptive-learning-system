@@ -1,0 +1,110 @@
+{
+ "C2B-12-S3-Q33": {
+  "en": {
+   "replaces": "consolidation-dd0c14881b1a76ec4f0ae11f.webp",
+   "question": "Both the base radius and the height of a right circular cylinder are measured as \\(14.0 \\mathrm{m}\\), correct to the nearest \\(0.1 \\mathrm{m}\\). Can the actual total surface area of the circular cylinder exceed \\(2500 \\mathrm{m}^2\\)? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S3-Q34": {
+  "en": {
+   "replaces": "consolidation-480d87e00289251215dedaa1.webp",
+   "question": "The volume of a circular cylinder of base radius \\(R\\) is ten times that of another circular cylinder of base radius \\(r\\). If the height of the larger circular cylinder is twice that of the smaller circular cylinder, express \\(R : r\\) in surd form.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S3-Q35": {
+  "en": {
+   "replaces": "consolidation-59f20459961ea30d54a0ca41.webp",
+   "question": "In the figure, a hollow right circular cylinder \\(P\\) is cut along its height and then unfolded into a rectangle. Then, the rectangle is folded into another right circular cylinder \\(Q\\). It is given that \\(d : h = 2 : 3\\).\n\n\\includegraphics[width=542px]{consolidation-d160118f2a529f52630a903a.webp}\n\n(a) Express the volume of cylinder \\(Q\\) in terms of \\(h\\).\n\n(b) If the volume of cylinder \\(Q\\) is \\(36 \\mathrm{cm}^3\\), find the values of \\(d\\) and \\(h\\).",
+   "options": null,
+   "figures": [
+    "consolidation-d160118f2a529f52630a903a.webp"
+   ]
+  }
+ },
+ "C2B-12-S3-Q36": {
+  "en": {
+   "replaces": "consolidation-4cd8c86d624d8d2a959d951f.webp",
+   "question": "The figure shows a solid which is formed by a cube of side \\(k \\mathrm{cm}\\) with a right circular cylindrical portion being cut out. The base radius and the height of the removed portion are \\(r \\mathrm{cm}\\) and \\(h \\mathrm{cm}\\) respectively. It is given that \\(k : r : h = 4 : 2 : 1\\).\n\n\\includegraphics[width=106px]{consolidation-e844014628b66aaad3208f68.webp}\n\n(a) Express the volume of the solid in terms of \\(k\\) and \\(\\pi\\).\n\n(b) Express the total surface area of the solid in terms of \\(k\\) and \\(\\pi\\).",
+   "options": null,
+   "figures": [
+    "consolidation-e844014628b66aaad3208f68.webp"
+   ]
+  }
+ },
+ "C2B-12-S3-Q37": {
+  "en": {
+   "replaces": "consolidation-b94940901a8bf836bcc4f558.webp",
+   "question": "The figure shows a dumbbell which consists of 3 right circular cylinders. The top and bottom cylinders are identical. The base radius of the middle cylinder is half that of the top cylinder while the height of the middle cylinder is twice that of the top cylinder. Denote the base radius and the height of the top cylinder by \\(r\\) and \\(h\\) respectively and \\(r : h = 2 : 1\\).\n\n\\includegraphics[width=113px]{consolidation-222bb0a6f861ab5768d421cc.webp}\n\n(a) Express the volume of the dumbbell in terms of \\(r\\) and \\(\\pi\\).\n\n(b) Express the curved surface area of the dumbbell in terms of \\(r\\) and \\(\\pi\\).",
+   "options": null,
+   "figures": [
+    "consolidation-222bb0a6f861ab5768d421cc.webp"
+   ]
+  }
+ },
+ "C2B-12-S3-Q38": {
+  "en": {
+   "replaces": "consolidation-cf5aa4373aa001fd34fdd82d.webp",
+   "question": "In the figure, a right circular cylindrical tank of base radius \\(20 \\mathrm{cm}\\) and height \\(40 \\mathrm{cm}\\) contains some water. A right circular cylindrical metal rod of base radius \\(4 \\mathrm{cm}\\) and height \\(60 \\mathrm{cm}\\) is placed vertically in the tank. Denote the depths of water before and after putting in the rod by \\(a \\mathrm{cm}\\) and \\(b \\mathrm{cm}\\) respectively. Find \\(a : b\\).\n\n\\includegraphics[width=105px]{consolidation-d9ab5842b871bf24302833f7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d9ab5842b871bf24302833f7.webp"
+   ]
+  }
+ },
+ "C2B-12-S3-Q39": {
+  "en": {
+   "replaces": "consolidation-157a3619f0c77c4bcc773076.webp",
+   "question": "In the figure, a right circular cylinder of base radius \\(20 \\mathrm{cm}\\) and height \\(25 \\mathrm{cm}\\) is cut along a plane to form two solids \\(P\\) and \\(Q\\) which have uniform cross sections. It is given that \\(AB = 32 \\mathrm{cm}\\).\n\n\\includegraphics[width=343px]{consolidation-ce4170884a37acc75adbc4d9.webp}\n\n(a) Find the difference in the volumes of solids \\(P\\) and \\(Q\\).\n\n(b) Find the difference in the curved surface areas of solids \\(P\\) and \\(Q\\).",
+   "options": null,
+   "figures": [
+    "consolidation-ce4170884a37acc75adbc4d9.webp"
+   ]
+  }
+ },
+ "C2B-12-S3-Q40": {
+  "en": {
+   "replaces": "consolidation-a26397dffb0125599583f408.webp",
+   "question": "The figure shows the base of a solid which has uniform cross sections. The solid is formed by cutting away a regular triangular prism from a right circular cylinder. It is given that the radius of the base of the cylinder is \\(16 \\mathrm{cm}\\) and the height of the cylinder is \\(20 \\mathrm{cm}\\).\n\n\\includegraphics[width=104px]{consolidation-ab0002949d02b8d5b6bb4e9c.webp}\n\n\\includegraphics[width=79px]{consolidation-e78b74a8390e8ca790189d71.webp}\n\n(a) Find the area of the shaded region.\n\n(b) Find the total surface area of the solid.",
+   "options": null,
+   "figures": [
+    "consolidation-ab0002949d02b8d5b6bb4e9c.webp",
+    "consolidation-e78b74a8390e8ca790189d71.webp"
+   ]
+  }
+ },
+ "C2B-12-S3-Q41": {
+  "en": {
+   "replaces": "consolidation-8bd7b4e9f150ef5acf7aba8a.webp",
+   "question": "The figure shows a container which consists of two parts. The top and the bottom parts are both in the shape of right circular cylinders. Water is filled into the container at a constant rate of \\(k \\mathrm{cm}^3/\\mathrm{s}\\). The depths of water are increased at the rates of \\(a \\mathrm{cm/s}\\) and \\(b \\mathrm{cm/s}\\) at the top and bottom parts respectively. Denote the base radii of the top and bottom parts of the container by \\(r\\) and \\(R\\) respectively. If \\(a : b = 5 : 3\\), find \\(r : R\\).\n\n\\includegraphics[width=105px]{consolidation-e91439b3ae76e01db8c780d4.webp}\n\n(Give the answer in surd form.)",
+   "options": null,
+   "figures": [
+    "consolidation-e91439b3ae76e01db8c780d4.webp"
+   ]
+  }
+ },
+ "C2B-12-S3-Q42": {
+  "en": {
+   "replaces": "consolidation-54be30611fcae6f4c68ef437.webp",
+   "question": "The general terms of two sequences are \\(r_n = 2^n\\) and \\(h_n = \\dfrac{1}{4^n}\\), where \\(r_n\\) and \\(h_n\\) are the base radius and the height of the \\(n\\)th right circular cylinder.\n\n(a) Prove that the volumes of all cylinders in the sequence are the same.\n\n(b) Suppose \\(C_n\\) is the curved surface area of the \\(n\\)th right circular cylinder.\n\n(i) Express \\(C_n\\) in terms of \\(n\\) and \\(\\pi\\).\n\n(ii) Find \\(C_{n+1} : C_n\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S3-Q43": {
+  "en": {
+   "replaces": "consolidation-d621329fc560e9e806e49ff1.webp",
+   "question": "If the base area and the height of a right circular cylinder are \\(6 \\mathrm{cm}^2\\) and \\(5 \\mathrm{cm}\\) respectively, then the volume of the cylinder is",
+   "options": {
+    "A": "\\(30 \\mathrm{cm}^3\\)",
+    "B": "\\(45 \\mathrm{cm}^3\\)",
+    "C": "\\(30\\pi \\mathrm{cm}^3\\)",
+    "D": "\\(45\\pi \\mathrm{cm}^3\\)"
+   },
+   "figures": []
+  }
+ }
+}

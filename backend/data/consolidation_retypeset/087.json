@@ -1,0 +1,216 @@
+{
+ "C3A-04-S1-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-06233864f23aa1c7c95b7ec5.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 是 \\(BC\\) 上的一點，使 \\(BE : EC = 2 : 1\\)。\\(AE\\) 與 \\(BD\\) 相交於 \\(F\\) 點。\n\n\\includegraphics[width=178px]{consolidation-641a482c9372978274e4d0c1.webp}\n\n(a) 求 \\(AF : FE\\)。\n\n(b) 若 \\(\\triangle ABF\\) 的面積是 \\(30\\ \\mathrm{cm}^2\\)，求四邊形 \\(DFEC\\) 的面積。",
+   "options": null,
+   "figures": [
+    "consolidation-641a482c9372978274e4d0c1.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8d83d06fee7353ab25b89202.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(E\\) is a point lying on \\(BC\\) such that \\(BE : EC = 2 : 1\\). \\(AE\\) and \\(BD\\) intersect at point \\(F\\).\n\n\\includegraphics[width=178px]{consolidation-1c3a6e8d8c9ddc94a9227a08.webp}\n\n(a) Find \\(AF : FE\\).\n\n(b) If the area of \\(\\triangle ABF\\) is \\(30\\ \\mathrm{cm}^2\\), find the area of the quadrilateral \\(DFEC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-1c3a6e8d8c9ddc94a9227a08.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q34": {
+  "zh-HK": {
+   "replaces": "consolidation-e37c8c4c040e226ad894dbe2.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 是 \\(AB\\) 上的一點，使 \\(AE : EB = 4 : 1\\)。\\(AC\\) 與 \\(DE\\) 相交於 \\(F\\) 點。\n\n\\includegraphics[width=204px]{consolidation-ca8f1718b701c2d749d42bf8.webp}\n\n(a) 求 \\(AF : CF\\)。\n\n(b) 若 \\(\\triangle AEF\\) 的面積是 \\(16\\ \\mathrm{cm}^2\\)，求平行四邊形 \\(ABCD\\) 的面積。",
+   "options": null,
+   "figures": [
+    "consolidation-ca8f1718b701c2d749d42bf8.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-fd82171007c5339c05d922b8.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(E\\) is a point lying on \\(AB\\) such that \\(AE : EB = 4 : 1\\). \\(AC\\) and \\(DE\\) intersect at point \\(F\\).\n\n\\includegraphics[width=204px]{consolidation-904b8e31d41bea04d96050d6.webp}\n\n(a) Find \\(AF : CF\\).\n\n(b) If the area of \\(\\triangle AEF\\) is \\(16\\ \\mathrm{cm}^2\\), find the area of the parallelogram \\(ABCD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-904b8e31d41bea04d96050d6.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q35": {
+  "zh-HK": {
+   "replaces": "consolidation-a0db9a233e51fd994549ecbd.webp",
+   "question": "圖中，\\(ABCD\\) 是一個長方形。\\(E\\) 和 \\(F\\) 分別是 \\(AD\\) 和 \\(BC\\) 上的點，使 \\(\\triangle ABF \\cong \\triangle CDE\\)。證明 \\(AFCE\\) 是一個平行四邊形。\n\n\\includegraphics[width=150px]{consolidation-53d8846489d0fd8869ab36c4.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-53d8846489d0fd8869ab36c4.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2376d322bda56f8645af6850.webp",
+   "question": "In the figure, \\(ABCD\\) is a rectangle. \\(E\\) and \\(F\\) are points lying on \\(AD\\) and \\(BC\\) respectively such that \\(\\triangle ABF \\cong \\triangle CDE\\). Prove that \\(AFCE\\) is a parallelogram.\n\n\\includegraphics[width=153px]{consolidation-471d04bd8c6dfce54d86c663.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-471d04bd8c6dfce54d86c663.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q36": {
+  "zh-HK": {
+   "replaces": "consolidation-06dc0c5dadc877e7cd26199e.webp",
+   "question": "圖中，\\(ABCD\\) 是一個四邊形。\\(E\\) 是 \\(BC\\) 的中點。\\(AE\\) 與 \\(BD\\) 相交於 \\(F\\) 點。已知 \\(\\triangle ADF \\sim \\triangle EBF\\) 和 \\(AF : FE = 2 : 1\\)。證明 \\(ABCD\\) 是一個平行四邊形。\n\n\\includegraphics[width=211px]{consolidation-39c0112413ab2987cd5700a2.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-39c0112413ab2987cd5700a2.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-52ecbe047bc54aa3953c4979.webp",
+   "question": "In the figure, \\(ABCD\\) is a quadrilateral. \\(E\\) is the mid-point of \\(BC\\). \\(AE\\) and \\(BD\\) intersect at point \\(F\\). It is given that \\(\\triangle ADF \\sim \\triangle EBF\\) and \\(AF : FE = 2 : 1\\). Prove that \\(ABCD\\) is a parallelogram.\n\n\\includegraphics[width=186px]{consolidation-fe1a49fa1bb71833302135f4.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-fe1a49fa1bb71833302135f4.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-e5f2eb92de3b03f18cf277c1.webp",
+   "question": "圖中，\\(ABCD\\) 是一個四邊形。\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點，使 \\(\\triangle ABE\\)、\\(\\triangle BCE\\)、\\(\\triangle CDE\\) 和 \\(\\triangle DAE\\) 的面積相等。證明 \\(ABCD\\) 是一個平行四邊形。\n\n\\includegraphics[width=188px]{consolidation-46ace64897bb4da79de5a12b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-46ace64897bb4da79de5a12b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a7a5ba79a77b4c93c20bdace.webp",
+   "question": "In the figure, \\(ABCD\\) is a quadrilateral. \\(AC\\) and \\(BD\\) intersect at point \\(E\\) such that the areas of \\(\\triangle ABE\\), \\(\\triangle BCE\\), \\(\\triangle CDE\\) and \\(\\triangle DAE\\) are the same. Prove that \\(ABCD\\) is a parallelogram.\n\n\\includegraphics[width=202px]{consolidation-91f5f1636281f7442ceb4408.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-91f5f1636281f7442ceb4408.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q38": {
+  "zh-HK": {
+   "replaces": "consolidation-3b9000b5b1faae260965229d.webp",
+   "question": "圖中，\\(ABCD\\) 是一個四邊形。\\(E\\) 和 \\(F\\) 分別是 \\(AD\\) 和 \\(BC\\) 上的點，使 \\(AFCE\\) 是一個平行四邊形。已知 \\(\\angle BAF = \\angle DCE\\)。證明 \\(ABCD\\) 是一個平行四邊形。\n\n\\includegraphics[width=200px]{consolidation-35c8ee2f7e12009c73285b64.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-35c8ee2f7e12009c73285b64.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-51f31a7f4bafb45b0c7395ff.webp",
+   "question": "In the figure, \\(ABCD\\) is a quadrilateral. \\(E\\) and \\(F\\) are points lying on \\(AD\\) and \\(BC\\) respectively such that \\(AFCE\\) is a parallelogram. It is given that \\(\\angle BAF = \\angle DCE\\). Prove that \\(ABCD\\) is a parallelogram.\n\n\\includegraphics[width=196px]{consolidation-9babce15c2db6244c0f795eb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9babce15c2db6244c0f795eb.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q39": {
+  "zh-HK": {
+   "replaces": "consolidation-70a6ee8869625ea189d3dc89.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 和 \\(F\\) 分別是 \\(AD\\) 和 \\(BC\\) 上的點。已知 \\(BE\\) 平分 \\(\\angle ABC\\) 和 \\(FD\\) 平分 \\(\\angle ADC\\)。證明 \\(EBFD\\) 是一個平行四邊形。\n\n\\includegraphics[width=190px]{consolidation-f60c42613445ac104ad674c2.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f60c42613445ac104ad674c2.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-334f0bf6ff536e7ab2c7de86.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(E\\) and \\(F\\) are points lying on \\(AD\\) and \\(BC\\) respectively. It is given that \\(BE\\) bisects \\(\\angle ABC\\) and \\(FD\\) bisects \\(\\angle ADC\\). Prove that \\(EBFD\\) is a parallelogram.\n\n\\includegraphics[width=204px]{consolidation-7cf5a0d4e25d770edf94cb5b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7cf5a0d4e25d770edf94cb5b.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-fd0eb8aff37a099af2b375dd.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個平行四邊形。求未知量。\n\n\\includegraphics[width=140px]{consolidation-c87e3ffcf26340034223c77e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c87e3ffcf26340034223c77e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-621ecfeaa91d697e88303b70.webp",
+   "question": "In each of the following, \\(ABCD\\) is a parallelogram. Find the unknown(s).\n\n\\includegraphics[width=133px]{consolidation-e6236f6c2506075f2a0ad886.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e6236f6c2506075f2a0ad886.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q40": {
+  "zh-HK": {
+   "replaces": "consolidation-30dce7b6877a9b979985ab8a.webp",
+   "question": "圖中，\\(ABCD\\) 和 \\(BEFC\\) 都是平行四邊形。\n\n\\includegraphics[width=201px]{consolidation-6746b4e0c2b05294438e24ce.webp}\n\n(a) 證明 \\(AEFD\\) 是一個平行四邊形。\n\n(b) 由此，證明 \\(\\triangle ABE \\cong \\triangle DCF\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-6746b4e0c2b05294438e24ce.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ed603b8065b875b26706a20a.webp",
+   "question": "In the figure, \\(ABCD\\) and \\(BEFC\\) are parallelograms.\n\n\\includegraphics[width=190px]{consolidation-2c0ca77cca41a6b1efd57555.webp}\n\n(a) Prove that \\(AEFD\\) is a parallelogram.\n\n(b) Hence, prove that \\(\\triangle ABE \\cong \\triangle DCF\\).",
+   "options": null,
+   "figures": [
+    "consolidation-2c0ca77cca41a6b1efd57555.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q41": {
+  "zh-HK": {
+   "replaces": "consolidation-1ae6e96937ccfb2469bf85c5.webp",
+   "question": "已知 \\(ABCD\\) 是一個四邊形。\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。已知 \\(\\triangle ABE \\cong \\triangle CDE\\)。利用兩個不同的方法，證明 \\(ABCD\\) 是一個平行四邊形。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-5519f374f1fdc18b017e47cb.webp",
+   "question": "It is given that \\(ABCD\\) is a quadrilateral. \\(AC\\) and \\(BD\\) intersect at point \\(E\\). It is given that \\(\\triangle ABE \\cong \\triangle CDE\\). Use two different methods to prove that \\(ABCD\\) is a parallelogram.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3A-04-S1-Q42": {
+  "zh-HK": {
+   "replaces": "consolidation-77554a76ff29bf1a545d3d3a.webp",
+   "question": "已知 \\(ABCD\\) 是一個四邊形。\\(E\\) 和 \\(F\\) 都是 \\(AC\\) 上的點，使 \\(\\angle ADE = \\angle CBF\\)。若 \\(BFDE\\) 是一個平行四邊形，證明 \\(ABCD\\) 是一個平行四邊形。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-c8315288ce63de4b9f6c8017.webp",
+   "question": "It is given that \\(ABCD\\) is a quadrilateral. \\(E\\) and \\(F\\) are points lying on \\(AC\\) such that \\(\\angle ADE = \\angle CBF\\). If \\(BFDE\\) is a parallelogram, prove that \\(ABCD\\) is a parallelogram.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3A-04-S1-Q43": {
+  "zh-HK": {
+   "replaces": "consolidation-b9ddb67b984825031b037762.webp",
+   "question": "考慮一個凸四邊形 \\(PQRS\\)。下列何者必為正確？\n\nI. \\(PQ\\) 和 \\(RS\\) 是一對對邊。\n\nII. \\(\\angle P\\) 和 \\(\\angle R\\) 是一對對角。\n\nIII. \\(QS\\) 是四邊形的一條對角線。",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-a27f3b2de9ca0fecf364d439.webp",
+   "question": "Consider a convex quadrilateral \\(PQRS\\). Which of the following are true?\n\nI. \\(PQ\\) and \\(RS\\) are opposite sides.\n\nII. \\(\\angle P\\) and \\(\\angle R\\) are opposite angles.\n\nIII. \\(QS\\) is a diagonal of the quadrilateral.",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": []
+  }
+ }
+}

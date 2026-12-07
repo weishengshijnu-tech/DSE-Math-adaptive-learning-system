@@ -1,0 +1,122 @@
+{
+ "C3A-06-S2-Q15": {
+  "en": {
+   "replaces": "consolidation-b6ed74fa03bddd9ffedb4e94.webp",
+   "question": "In the figure, \\(G\\) is the centroid of \\(\\triangle ABC\\). \\(CG\\) and \\(AG\\) are produced to meet \\(AB\\) and \\(BC\\) at \\(D\\) and \\(E\\) respectively. It is given that \\(AD = 18\\mathrm{\\ cm}\\), \\(CE = 15\\mathrm{\\ cm}\\) and \\(EG = 13\\mathrm{\\ cm}\\).\n\n\\includegraphics[width=124px]{consolidation-62d66dc32b19b5553e93e4b2.webp}\n\n(a) Is \\(\\triangle ABC\\) a right-angled triangle? Explain your answer.\n\n(b) Find the area of \\(\\triangle ACE\\).",
+   "options": null,
+   "figures": [
+    "consolidation-62d66dc32b19b5553e93e4b2.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q16": {
+  "en": {
+   "replaces": "consolidation-79639664515a763fee01c355.webp",
+   "question": "In the figure, \\(I\\) is the incentre of \\(\\triangle ABC\\). \\(D\\) is a point lying on \\(AB\\) such that \\(AB \\perp ID\\). It is given that \\(\\angle ABC = 72^\\circ\\), \\(\\angle ACB = 68^\\circ\\) and \\(DI = 10\\mathrm{\\ cm}\\).\n\n\\includegraphics[width=114px]{consolidation-1da19b10b92f52043bdd0ee4.webp}\n\n(a) Find \\(AB\\) correct to 3 significant figures.\n\n(b) Someone claims that the perimeter of \\(\\triangle ABC\\) is greater than \\(120\\mathrm{\\ cm}\\). Is the claim correct? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-1da19b10b92f52043bdd0ee4.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q17": {
+  "en": {
+   "replaces": "consolidation-8cbfda895a60f7d2a398519b.webp",
+   "question": "In the figure, \\(H\\) is the orthocentre of \\(\\triangle ABC\\). \\(AH\\) is produced to meet \\(BC\\) at \\(D\\). It is given that \\(AC = 9\\mathrm{\\ cm}\\), \\(\\angle ABC = 48^\\circ\\) and \\(\\angle ACB = 64^\\circ\\). Find the area of \\(\\triangle ABC\\) correct to 3 significant figures.\n\n\\includegraphics[width=135px]{consolidation-faf9cbc04d9465195f7fbed8.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-faf9cbc04d9465195f7fbed8.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q18": {
+  "en": {
+   "replaces": "consolidation-a1e21a253bdf5f6495c02599.webp",
+   "question": "In the figure, \\(I\\) is the incentre of \\(\\triangle ABC\\). \\(CI\\) and \\(BI\\) are produced to meet \\(AB\\) and \\(AC\\) at \\(D\\) and \\(E\\) respectively. It is given that \\(\\angle BDC = 95^\\circ\\) and \\(\\angle BEC = 79^\\circ\\).\n\n\\includegraphics[width=144px]{consolidation-99c81ec524e6ceb2e1dd9419.webp}\n\n(a) Find \\(\\angle BCD\\) and \\(\\angle CBE\\).\n\n(b) Hence, find \\(\\angle BAC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-99c81ec524e6ceb2e1dd9419.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q19": {
+  "en": {
+   "replaces": "consolidation-4426bbf93ccd63f28e231858.webp",
+   "question": "In the figure, \\(O\\) is the circumcentre of \\(\\triangle ABC\\). It is given that \\(\\angle ABC = 54^\\circ\\) and \\(\\angle ACB = 69^\\circ\\).\n\n\\includegraphics[width=121px]{consolidation-b4dcdc7142186bc1a0774581.webp}\n\n(a) Is \\(\\triangle OAB\\) an isosceles triangle? Explain your answer.\n\n(b) Let \\(\\angle OBC = \\theta\\).\n\n(i) Show that \\(\\angle BAC = 123^\\circ - 2\\theta\\).\n\n(ii) Hence, find \\(\\theta\\).",
+   "options": null,
+   "figures": [
+    "consolidation-b4dcdc7142186bc1a0774581.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q2": {
+  "en": {
+   "replaces": "consolidation-b204803350e04001dd6691c3.webp",
+   "question": "In the figure, \\(I\\) is the incentre of \\(\\triangle ABC\\). If \\(\\angle ABC = 54^\\circ\\) and \\(\\angle ACB = 66^\\circ\\), find \\(\\angle AIB\\).\n\n\\includegraphics[width=129px]{consolidation-27ce9c434a83930684f1ca84.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-27ce9c434a83930684f1ca84.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q20": {
+  "en": {
+   "replaces": "consolidation-4a5ea00325c08329023a9cd1.webp",
+   "question": "In the figure, \\(O\\) is the circumcentre of \\(\\triangle ABC\\). \\(CO\\) and \\(AO\\) are produced to meet \\(AB\\) and \\(BC\\) at \\(D\\) and \\(E\\) respectively.\n\n\\includegraphics[width=123px]{consolidation-d1b89b3785daf077706f8854.webp}\n\n(a) Suppose that \\(\\angle OAB = x\\) and \\(\\angle OBC = y\\). Express \\(\\angle ADC\\) and \\(\\angle AEC\\) in terms of \\(x\\) and \\(y\\).\n\n(b) If \\(\\angle ADC = 85^\\circ\\) and \\(\\angle AEC = 80^\\circ\\), find \\(\\angle AOC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-d1b89b3785daf077706f8854.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q21": {
+  "en": {
+   "replaces": "consolidation-8cfafb861370f3eca0454672.webp",
+   "question": "In the figure, \\(O\\) is the circumcentre of \\(\\triangle ABC\\). \\(D\\) is a point lying on \\(AC\\) such that \\(OD \\perp AC\\). It is given that \\(\\angle ACB = 50^\\circ\\) and \\(\\angle BAC = 70^\\circ\\).\n\n\\includegraphics[width=133px]{consolidation-8b9734564f28188e9c030aca.webp}\n\n(a) Show that \\(OA = \\dfrac{2}{\\sqrt{3}}AD\\).\n\n(b) If \\(AC = 8\\sqrt{3}\\mathrm{\\ cm}\\), find the circumference of the circumscribed circle of \\(\\triangle ABC\\) in terms of \\(\\pi\\).",
+   "options": null,
+   "figures": [
+    "consolidation-8b9734564f28188e9c030aca.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q22": {
+  "en": {
+   "replaces": "consolidation-3954c9f48321a9b0bd6d4d05.webp",
+   "question": "In the figure, \\(G\\) is the centroid of \\(\\triangle PQR\\). \\(QG\\) is produced to meet \\(PR\\) at \\(S\\). It is given that the area of \\(\\triangle PGS\\) is \\(22\\mathrm{\\ cm}^2\\). Find the area of \\(\\triangle QGR\\).\n\n\\includegraphics[width=155px]{consolidation-2052c0a0498f749e51ff0887.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2052c0a0498f749e51ff0887.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q23": {
+  "en": {
+   "replaces": "consolidation-da03063f3ebb544ba0d0eb5c.webp",
+   "question": "In the figure, \\(G\\) is the centroid of \\(\\triangle ABC\\). \\(AG\\) is produced to meet \\(BC\\) at \\(D\\). It is given that \\(AB = AC = 17\\mathrm{\\ cm}\\) and \\(BC = 16\\mathrm{\\ cm}\\). Find \\(CG\\) correct to 3 significant figures.\n\n\\includegraphics[width=138px]{consolidation-eb02da0650f5ed6996d51e2f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-eb02da0650f5ed6996d51e2f.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q24": {
+  "en": {
+   "replaces": "consolidation-5815e7d4d411df0b196fc499.webp",
+   "question": "In the figure, \\(E\\) and \\(F\\) are the mid-points of \\(AC\\) and \\(CD\\) respectively. \\(AC\\) is the angle bisector of \\(\\angle BAD\\). \\(B\\) is the circumcentre of \\(\\triangle ACD\\).\n\n\\includegraphics[width=223px]{consolidation-9ae3d96fd5f001682233b4f4.webp}\n\n(a) Prove that \\(AD \\parallel BC\\).\n\n(b) If \\(\\angle ADC = 112^\\circ\\), find \\(\\angle CBF\\).",
+   "options": null,
+   "figures": [
+    "consolidation-9ae3d96fd5f001682233b4f4.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q25": {
+  "en": {
+   "replaces": "consolidation-9a31908814afde57c1f5f0a8.webp",
+   "question": "The figure shows an equilateral triangle \\(XYZ\\). \\(O\\) is a point inside \\(\\triangle XYZ\\) such that \\(OX = OY = OZ\\).\n\n\\includegraphics[width=131px]{consolidation-6ce737756da46c64ca7cbf7b.webp}\n\n(a) Prove that \\(O\\) is the incentre of \\(\\triangle XYZ\\).\n\n(b) Is \\(O\\) also the centroid of \\(\\triangle XYZ\\)? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-6ce737756da46c64ca7cbf7b.webp"
+   ]
+  }
+ }
+}

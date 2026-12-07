@@ -1,0 +1,183 @@
+{
+ "C2B-10-S2-Q57": {
+  "zh-HK": {
+   "replaces": "consolidation-eb304acd1e3ebe6595098afb.webp",
+   "question": "把一個正 \\(m\\) 邊形和正 \\(n\\) 邊形中每個外角的大小分別記為 \\(a\\) 和 \\(b\\)。若 \\(m:n=3:4\\)，則 \\(a:b=\\)",
+   "options": {
+    "A": "\\(3:4\\)",
+    "B": "\\(4:3\\)",
+    "C": "\\(3:1\\)",
+    "D": "\\(4:1\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-6982f9ff1923ef07c476ac12.webp",
+   "question": "求 \\(x\\)。\n\n\\includegraphics[width=154px]{consolidation-e4bd129a2c33e54784113713.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e4bd129a2c33e54784113713.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-66f122a5798678bf16250a7f.webp",
+   "question": "求 \\(x\\)。\n\n\\includegraphics[width=141px]{consolidation-2a34c4d0302cc69a06daaf3b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2a34c4d0302cc69a06daaf3b.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-28fee412c244f0c6cc658636.webp",
+   "question": "求 \\(x\\)。\n\n\\includegraphics[width=166px]{consolidation-8aec77f86a2ea5b16e8c1ee6.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8aec77f86a2ea5b16e8c1ee6.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-9f96314e8e2bcadb3d32c388.webp",
+   "question": "求 \\(x\\)。\n\n\\includegraphics[width=150px]{consolidation-27cfa3fc4c9fd3bf49e4a456.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-27cfa3fc4c9fd3bf49e4a456.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-fd3b3e2f2757547d7215ed32.webp",
+   "question": "以下各題中，寫出斜邊及標示角的對邊和鄰邊。\n\n(a)\n\n\\includegraphics[width=133px]{consolidation-e7309befcc80d43f95f39245.webp}\n\n(b)\n\n\\includegraphics[width=155px]{consolidation-518260df7c69e02467a80825.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e7309befcc80d43f95f39245.webp",
+    "consolidation-518260df7c69e02467a80825.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-969a782262f78d1cd8857080.webp",
+   "question": "In each of the following, write down the hypotenuse, the opposite side and the adjacent side of the marked angle(s).\n\n(a)\n\n\\includegraphics[width=140px]{consolidation-32796b41492cc94b68141b01.webp}\n\n(b)\n\n\\includegraphics[width=157px]{consolidation-3f6eae57a4edf2922c120412.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-32796b41492cc94b68141b01.webp",
+    "consolidation-3f6eae57a4edf2922c120412.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-758634cc0278e224ce2ea2bd.webp",
+   "question": "以下各題中，以 \\(\\ell\\) 和 \\(\\theta\\) 表示 \\(BC\\) 的長度。\n\n\\includegraphics[width=134px]{consolidation-6b981220427dc2cc1503f828.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6b981220427dc2cc1503f828.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2888a7f406138d53ba8307f6.webp",
+   "question": "In each of the following, express the length of \\(BC\\) in terms of \\(\\ell\\) and \\(\\theta\\).\n\n\\includegraphics[width=129px]{consolidation-0468e4fa1b015c2defcd0211.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0468e4fa1b015c2defcd0211.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-3794160458d4f62fc5e3921c.webp",
+   "question": "以下各題中，以 \\(\\ell\\) 和 \\(\\theta\\) 表示 \\(BC\\) 的長度。\n\n\\includegraphics[width=169px]{consolidation-56d429491d867274ffa5f5e8.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-56d429491d867274ffa5f5e8.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7f644d5fc8107ca648265837.webp",
+   "question": "In each of the following, express the length of \\(BC\\) in terms of \\(\\ell\\) and \\(\\theta\\).\n\n\\includegraphics[width=172px]{consolidation-aa22db5e63bac113d70b7927.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-aa22db5e63bac113d70b7927.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-6425f8ae50b44118426df5ec.webp",
+   "question": "求 \\(x\\)（準確至三位有效數字）。\n\n\\includegraphics[width=140px]{consolidation-6b8ab398e4e3e7bf3648f8a4.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6b8ab398e4e3e7bf3648f8a4.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-63d8c5be4a105b3cdf3283e7.webp",
+   "question": "Find \\(x\\) (correct to 3 significant figures).\n\n\\includegraphics[width=141px]{consolidation-07f695130f78fcc069d362f9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-07f695130f78fcc069d362f9.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-22dccf2fa83c69c3a6ddb037.webp",
+   "question": "求 \\(x\\)（準確至三位有效數字）。\n\n\\includegraphics[width=171px]{consolidation-024ce9ba9d419a9c0e9656be.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-024ce9ba9d419a9c0e9656be.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-444b98b28ca17173ee58c234.webp",
+   "question": "Find \\(x\\) (correct to 3 significant figures).\n\n\\includegraphics[width=174px]{consolidation-9b4924b8d6a9bb5ce12bc183.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9b4924b8d6a9bb5ce12bc183.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-e3e9c4c605cb0a406fd141ed.webp",
+   "question": "求 \\(x\\)（準確至三位有效數字）。\n\n\\includegraphics[width=161px]{consolidation-c735714348c5045823637ace.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c735714348c5045823637ace.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0fdcfec0ae6a7ca1542b571a.webp",
+   "question": "Find \\(x\\) (correct to 3 significant figures).\n\n\\includegraphics[width=161px]{consolidation-c6d08cfc1428249fcbc699ac.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c6d08cfc1428249fcbc699ac.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-746c1ba3edba8b6e7c2773f6.webp",
+   "question": "求 \\(x\\)（準確至三位有效數字）。\n\n\\includegraphics[width=91px]{consolidation-c4b1a4ab4b1ac0e1a218b212.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c4b1a4ab4b1ac0e1a218b212.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f70499648ca0891ca102d3fb.webp",
+   "question": "Find \\(x\\) (correct to 3 significant figures).\n\n\\includegraphics[width=92px]{consolidation-09acbe6e24102b58d5cde2c0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-09acbe6e24102b58d5cde2c0.webp"
+   ]
+  }
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "C2B-12-S1-Q27": {
+  "en": {
+   "replaces": "consolidation-f94177c38e1e097b7a596173.webp",
+   "question": "The diameter of a wheel of a car is \\(0.5\\) m. The wheel revolves \\(16\\) times per second. Find the time taken by the car to travel \\(50\\) km in hours.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S1-Q28": {
+  "en": {
+   "replaces": "consolidation-2f63eb78895fcf2767d083c1.webp",
+   "question": "It is given that the area of circle \\(P\\) is the difference of the areas of circles \\(Q\\) and \\(R\\). If the radii of circles \\(Q\\) and \\(R\\) are \\(9\\) cm and \\(15\\) cm respectively, find the radius of circle \\(P\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S1-Q29": {
+  "en": {
+   "replaces": "consolidation-f07aeb03825f9b0ac08e3535.webp",
+   "question": "The diameter of a wheel of a truck is \\(1.5\\) m. The wheel revolves \\(4\\) times per second.\n\n(a) Find the distance travelled (in m) by the truck per second.\n\n(b) Find the speed of the truck in km/h.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S1-Q3": {
+  "en": {
+   "replaces": "consolidation-553fe72f74980027ab6e94c8.webp",
+   "question": "Find the perimeter and the area of the shaded region.\n\n\\includegraphics[width=147px]{consolidation-57a616ea79a44f337395d411.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-57a616ea79a44f337395d411.webp"
+   ]
+  }
+ },
+ "C2B-12-S1-Q30": {
+  "en": {
+   "replaces": "consolidation-28a80923798a9cb4ddef3fb1.webp",
+   "question": "The ratio of the radii of two circles is \\(4 : 3\\). If the area of the smaller circle is \\(36\\pi\\ \\mathrm{cm}^2\\), find the circumference of the larger circle in terms of \\(\\pi\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S1-Q31": {
+  "en": {
+   "replaces": "consolidation-14e8457a99e444d913fe6629.webp",
+   "question": "The ratio of the areas of two circles is \\(4 : 1\\). If the radius of the smaller circle is \\(7\\) cm, find the circumference of the larger circle in terms of \\(\\pi\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S1-Q32": {
+  "en": {
+   "replaces": "consolidation-b350329cb5110eb090f0e3ef.webp",
+   "question": "The figure shows two concentric circles such that the area of the shaded region is \\(91\\pi\\ \\mathrm{cm}^2\\). If the radius of the smaller circle is \\(3\\) cm, find the circumference of the larger circle in terms of \\(\\pi\\).\n\n\\includegraphics[width=104px]{consolidation-a238918f7ceb98f86e5d3c77.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a238918f7ceb98f86e5d3c77.webp"
+   ]
+  }
+ },
+ "C2B-12-S1-Q33": {
+  "en": {
+   "replaces": "consolidation-06ab63956a2da46989f31e4c.webp",
+   "question": "The figure shows two concentric circles such that the area of the shaded region is \\(169\\pi\\ \\mathrm{cm}^2\\). If the circumference of the smaller circle is \\(82.5\\pi\\) cm, find the circumference of the larger circle in terms of \\(\\pi\\).\n\n\\includegraphics[width=89px]{consolidation-e4da8f0a5b4284ccf41b124a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e4da8f0a5b4284ccf41b124a.webp"
+   ]
+  }
+ },
+ "C2B-12-S1-Q34": {
+  "en": {
+   "replaces": "consolidation-5e2207c1d31fb52c1ad063c0.webp",
+   "question": "The figure shown consists of two semi-circles. The area of the shaded region is \\(40\\pi\\ \\mathrm{cm}^2\\).\n\n\\includegraphics[width=120px]{consolidation-c5f3e91bac4e7425233a28de.webp}\n\n(a) Find the value of \\(x\\).\n\n(b) Find the perimeter of the figure.",
+   "options": null,
+   "figures": [
+    "consolidation-c5f3e91bac4e7425233a28de.webp"
+   ]
+  }
+ },
+ "C2B-12-S1-Q35": {
+  "en": {
+   "replaces": "consolidation-7c3be988a457d26ab4fc1217.webp",
+   "question": "The radius of a circle is measured as \\(36\\) cm correct to the nearest cm.\n\n(a) Find the least possible circumference of the circle.\n\n(b) Can the area of the circle be \\(3950\\ \\mathrm{cm}^2\\)? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S1-Q36": {
+  "en": {
+   "replaces": "consolidation-7bd5c5adb4394a4c66a48552.webp",
+   "question": "Hazel bends a piece of wire into a circle. Then she bends the circle into a square. Find the percentage change in areas of the figures formed.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S1-Q37": {
+  "en": {
+   "replaces": "consolidation-b426abbb471ef1c40cdb26bc.webp",
+   "question": "Consider three circles \\(P\\), \\(Q\\) and \\(R\\). It is given that the circumference of \\(P\\) is equal to the sum of the circumferences of \\(Q\\) and \\(R\\). Molly claims that the area of \\(P\\) is less than the sum of the areas of \\(Q\\) and \\(R\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ }
+}

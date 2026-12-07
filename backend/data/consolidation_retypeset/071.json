@@ -1,0 +1,234 @@
+{
+ "C2B-11-S3-Q44": {
+  "zh-HK": {
+   "replaces": "consolidation-bfc205604e47bd6c1961a42c.webp",
+   "question": "圖中，\\(AC = 5\\ \\mathrm{cm}\\) 和 \\(\\angle BAC = 60^\\circ\\)。求 \\(\\triangle ABC\\) 的面積。\n\n\\includegraphics[width=126px]{consolidation-4ce08170f4738f33477078db.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4ce08170f4738f33477078db.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9fb831707fbc5286ecf56963.webp",
+   "question": "In the figure, \\(AC = 5\\ \\mathrm{cm}\\) and \\(\\angle BAC = 60^\\circ\\). Find the area of \\(\\triangle ABC\\).\n\n\\includegraphics[width=126px]{consolidation-dfc3d7fb7ca09ab6a8eb8a2f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-dfc3d7fb7ca09ab6a8eb8a2f.webp"
+   ]
+  }
+ },
+ "C2B-11-S3-Q45": {
+  "zh-HK": {
+   "replaces": "consolidation-c8c56c89ba6f00785b85bf20.webp",
+   "question": "圖中，\\(B\\) 是 \\(AC\\) 上的一點。若 \\(AD = 8\\)、\\(BD = 4\\sqrt{2}\\) 和 \\(\\angle BDC = 45^\\circ\\)，求\n\n\\includegraphics[width=136px]{consolidation-9d8b7c4a9b3ea0b521444555.webp}\n\n\\textbf{(a)} \\(CD\\)；\n\n\\textbf{(b)} \\(\\angle ADB\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-9d8b7c4a9b3ea0b521444555.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ac2568cae257bafc14c01fc8.webp",
+   "question": "In the figure, \\(B\\) is a point lying on \\(AC\\). If \\(AD = 8\\), \\(BD = 4\\sqrt{2}\\) and \\(\\angle BDC = 45^\\circ\\), find\n\n\\includegraphics[width=136px]{consolidation-17f1926fe559d91d26f33311.webp}\n\n\\textbf{(a)} \\(CD\\),\n\n\\textbf{(b)} \\(\\angle ADB\\).",
+   "options": null,
+   "figures": [
+    "consolidation-17f1926fe559d91d26f33311.webp"
+   ]
+  }
+ },
+ "C2B-11-S3-Q46": {
+  "zh-HK": {
+   "replaces": "consolidation-d5e9ac46c9fbd330a8cf0547.webp",
+   "question": "圖中，\\(C\\) 是 \\(BD\\) 上的一點。若 \\(AB = 3\\sqrt{3}\\)、\\(BC = 9\\) 和 \\(CD = 5\\)，求\n\n\\includegraphics[width=193px]{consolidation-6f3ea51436ccac0d5c4db44f.webp}\n\n\\textbf{(a)} \\(\\angle ACB\\)；\n\n\\textbf{(b)} \\(CE\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-6f3ea51436ccac0d5c4db44f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-088daeccc13e6be501333052.webp",
+   "question": "In the figure, \\(C\\) is a point lying on \\(BD\\). If \\(AB = 3\\sqrt{3}\\), \\(BC = 9\\) and \\(CD = 5\\), find\n\n\\includegraphics[width=193px]{consolidation-fbf2a689963648f876952ecc.webp}\n\n\\textbf{(a)} \\(\\angle ACB\\),\n\n\\textbf{(b)} \\(CE\\).",
+   "options": null,
+   "figures": [
+    "consolidation-fbf2a689963648f876952ecc.webp"
+   ]
+  }
+ },
+ "C2B-11-S3-Q47": {
+  "zh-HK": {
+   "replaces": "consolidation-04a6285621c53c7a7f66ade9.webp",
+   "question": "圖中，\\(C\\) 是 \\(BD\\) 上的一點。若 \\(\\angle ABC = 60^\\circ\\)、\\(\\angle ADC = 30^\\circ\\) 和 \\(AC = \\sqrt{3}\\)，求 \\(BD\\)。\n\n\\includegraphics[width=216px]{consolidation-8b143659989c91a83ccc2b34.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8b143659989c91a83ccc2b34.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-88bda5f92d15c1e20a7eb90f.webp",
+   "question": "In the figure, \\(C\\) is a point lying on \\(BD\\). If \\(\\angle ABC = 60^\\circ\\), \\(\\angle ADC = 30^\\circ\\) and \\(AC = \\sqrt{3}\\), find \\(BD\\).\n\n\\includegraphics[width=211px]{consolidation-9f44d915e34d79df42a43ec2.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9f44d915e34d79df42a43ec2.webp"
+   ]
+  }
+ },
+ "C2B-11-S3-Q48": {
+  "zh-HK": {
+   "replaces": "consolidation-59bde41fe5b13f07e3a148d2.webp",
+   "question": "圖中所示為四邊形 \\(ABCD\\)。若 \\(AB = 2\\sqrt{3}\\)、\\(BC = \\sqrt{3}\\) 和 \\(AD = \\dfrac{3\\sqrt{3}}{2}\\)，求 \\(\\angle BAD\\)。\n\n\\includegraphics[width=118px]{consolidation-d844a92a8c166527e6e87755.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d844a92a8c166527e6e87755.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7a76a638b5f2c1b514845d3c.webp",
+   "question": "The figure shows a quadrilateral \\(ABCD\\). If \\(AB = 2\\sqrt{3}\\), \\(BC = \\sqrt{3}\\) and \\(AD = \\dfrac{3\\sqrt{3}}{2}\\), find \\(\\angle BAD\\).\n\n\\includegraphics[width=118px]{consolidation-0c426d8ea72675e6abc49bee.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0c426d8ea72675e6abc49bee.webp"
+   ]
+  }
+ },
+ "C2B-11-S3-Q49": {
+  "zh-HK": {
+   "replaces": "consolidation-fe73bae56d935b413475790a.webp",
+   "question": "圖中，\\(C\\) 是 \\(BD\\) 上的一點，使 \\(AC = CD = 2\\sqrt{3}\\)。\n\n\\includegraphics[width=246px]{consolidation-e61bee87b1f22a2cfaeae0f5.webp}\n\n\\textbf{(a)} 求 \\(\\angle ACB\\)。\n\n\\textbf{(b)} 由此，或用其他方法，證明 \\(\\tan 15^\\circ = \\dfrac{1}{\\sqrt{3}+2}\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-e61bee87b1f22a2cfaeae0f5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a93e7751d6b53dc319e15e44.webp",
+   "question": "In the figure, \\(C\\) is a point lying on \\(BD\\) such that \\(AC = CD = 2\\sqrt{3}\\).\n\n\\includegraphics[width=246px]{consolidation-402ee4840367ea91fb1c1cab.webp}\n\n\\textbf{(a)} Find \\(\\angle ACB\\).\n\n\\textbf{(b)} Hence, or otherwise, prove that \\(\\tan 15^\\circ = \\dfrac{1}{\\sqrt{3}+2}\\).",
+   "options": null,
+   "figures": [
+    "consolidation-402ee4840367ea91fb1c1cab.webp"
+   ]
+  }
+ },
+ "C2B-11-S3-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-eab8147797cb8dad6e1e31db.webp",
+   "question": "已知 \\(\\sin\\theta = 0.7\\)。利用畢氏定理，求 \\(\\cos\\theta\\) 和 \\(\\tan\\theta\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-7734dd3acb01013354809bbd.webp",
+   "question": "It is given that \\(\\sin\\theta = 0.7\\). Find the values of \\(\\cos\\theta\\) and \\(\\tan\\theta\\) using Pythagoras' theorem.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S3-Q50": {
+  "zh-HK": {
+   "replaces": "consolidation-01114a67d1a5888977fe63e2.webp",
+   "question": "設 \\(\\tan\\theta = x\\)。以 \\(x\\) 表示 \\(\\cos^4\\theta - \\sin^4\\theta\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-1c56b2fb1c105893d23069cc.webp",
+   "question": "Let \\(\\tan\\theta = x\\). Express \\(\\cos^4\\theta - \\sin^4\\theta\\) in terms of \\(x\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S3-Q51": {
+  "zh-HK": {
+   "replaces": "consolidation-9d05d01285a71943d4bc5477.webp",
+   "question": "下列何者是一個無理數？",
+   "options": {
+    "A": "\\(\\sin^2 45^\\circ\\)",
+    "B": "\\(\\cos^{10} 45^\\circ\\)",
+    "C": "\\(\\tan^9 45^\\circ\\)",
+    "D": "\\(\\tan^7 60^\\circ\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-3eb550d419bfeb33bf7d9cd8.webp",
+   "question": "Which of the following is an irrational number?",
+   "options": {
+    "A": "\\(\\sin^2 45^\\circ\\)",
+    "B": "\\(\\cos^{10} 45^\\circ\\)",
+    "C": "\\(\\tan^9 45^\\circ\\)",
+    "D": "\\(\\tan^7 60^\\circ\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2B-11-S3-Q52": {
+  "zh-HK": {
+   "replaces": "consolidation-af0cf7f06751887bf6b6600c.webp",
+   "question": "求 \\(2(\\sin 60^\\circ + \\cos 45^\\circ)\\) 的值。",
+   "options": {
+    "A": "\\(\\dfrac{\\sqrt{3}+1}{2}\\)",
+    "B": "\\(\\sqrt{3}+1\\)",
+    "C": "\\(\\sqrt{5}\\)",
+    "D": "\\(\\sqrt{3}+\\sqrt{2}\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-e218e53b38f72055b411e05b.webp",
+   "question": "Find the value of \\(2(\\sin 60^\\circ + \\cos 45^\\circ)\\).",
+   "options": {
+    "A": "\\(\\dfrac{\\sqrt{3}+1}{2}\\)",
+    "B": "\\(\\sqrt{3}+1\\)",
+    "C": "\\(\\sqrt{5}\\)",
+    "D": "\\(\\sqrt{3}+\\sqrt{2}\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2B-11-S3-Q53": {
+  "zh-HK": {
+   "replaces": "consolidation-ad522bb8b30a0a34bc546234.webp",
+   "question": "求 \\(\\sin^2 60^\\circ + \\cos 60^\\circ\\) 的值。",
+   "options": {
+    "A": "\\(1\\)",
+    "B": "\\(\\dfrac{3}{4}\\)",
+    "C": "\\(\\dfrac{5}{4}\\)",
+    "D": "\\(\\dfrac{\\sqrt{3}+1}{2}\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-1381819d59a23a2a6ba74591.webp",
+   "question": "Find the value of \\(\\sin^2 60^\\circ + \\cos 60^\\circ\\).",
+   "options": {
+    "A": "\\(1\\)",
+    "B": "\\(\\dfrac{3}{4}\\)",
+    "C": "\\(\\dfrac{5}{4}\\)",
+    "D": "\\(\\dfrac{\\sqrt{3}+1}{2}\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2B-11-S3-Q54": {
+  "zh-HK": {
+   "replaces": "consolidation-5f51ed204e726af25a2b4278.webp",
+   "question": "假設 \\(0^\\circ < \\alpha < \\beta < 90^\\circ\\)。下列何者必為正確？\n\nI. \\(\\sin\\alpha < \\sin\\beta\\)\n\nII. \\(\\cos\\alpha < \\cos\\beta\\)\n\nIII. \\(\\tan\\alpha < \\tan\\beta\\)",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-e0e6c72b41f920891058c4f9.webp",
+   "question": "Suppose \\(0^\\circ < \\alpha < \\beta < 90^\\circ\\). Which of the following must be true?\n\nI. \\(\\sin\\alpha < \\sin\\beta\\)\n\nII. \\(\\cos\\alpha < \\cos\\beta\\)\n\nIII. \\(\\tan\\alpha < \\tan\\beta\\)",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": []
+  }
+ }
+}

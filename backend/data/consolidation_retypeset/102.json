@@ -1,0 +1,270 @@
+{
+ "C3A-05-S2-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-afafb77c7f61666c44cab637.webp",
+   "question": "\\includegraphics[width=126px]{consolidation-ea81b5efcf54908633638696.webp}\n\n圖中，\\(ABCD\\) 是一個正方形。\\(E\\) 和 \\(F\\) 分別是 \\(BC\\) 和 \\(AD\\) 上的點，使 \\(\\angle AEB = \\angle CFD\\)。下列何者必為正確？\n\nI. \\(\\triangle ABE \\cong \\triangle CDF\\)\n\nII. \\(BE = DF\\)\n\nIII. \\(AE \\parallel FC\\)",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-ea81b5efcf54908633638696.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-254dd1dec6ddbd08a36ef1b3.webp",
+   "question": "\\includegraphics[width=126px]{consolidation-b91287191faaada9774a9b5a.webp}\n\nIn the figure, \\(ABCD\\) is a square. \\(E\\) and \\(F\\) are points lying on \\(BC\\) and \\(AD\\) respectively such that \\(\\angle AEB = \\angle CFD\\). Which of the following must be true?\n\nI. \\(\\triangle ABE \\cong \\triangle CDF\\)\n\nII. \\(BE = DF\\)\n\nIII. \\(AE \\parallel FC\\)",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+    "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+    "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+    "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-b91287191faaada9774a9b5a.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q34": {
+  "zh-HK": {
+   "replaces": "consolidation-3f61846680eb8cb4e54544f7.webp",
+   "question": "已知 \\(ABCD\\) 是一個長方形。\\(E\\) 和 \\(F\\) 是 \\(AC\\) 上的點，使 \\(AE = CF\\)。下列何者必為正確？\n\nI. \\(\\triangle ABC \\cong \\triangle CDA\\)\n\nII. \\(\\triangle ABE \\cong \\triangle CDF\\)\n\nIII. \\(\\triangle AFD \\cong \\triangle CEB\\)",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-8ecaa7bb56959d731895265e.webp",
+   "question": "It is given that \\(ABCD\\) is a rectangle. \\(E\\) and \\(F\\) are points lying on \\(AC\\) such that \\(AE = CF\\). Which of the following must be true?\n\nI. \\(\\triangle ABC \\cong \\triangle CDA\\)\n\nII. \\(\\triangle ABE \\cong \\triangle CDF\\)\n\nIII. \\(\\triangle AFD \\cong \\triangle CEB\\)",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+    "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+    "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+    "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3A-05-S2-Q35": {
+  "zh-HK": {
+   "replaces": "consolidation-f53bc0ebf5bb4ab1225893ba.webp",
+   "question": "\\includegraphics[width=230px]{consolidation-43452e60eb8569b6d8ab0670.webp}\n\n圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\)、\\(F\\)、\\(G\\) 和 \\(H\\) 分別是 \\(AB\\)、\\(BC\\)、\\(CD\\) 和 \\(AD\\) 上的點，使 \\(AE = CG\\) 和 \\(\\angle AHE = \\angle CFG\\)。下列何者必為正確？\n\nI. \\(\\triangle AEH \\cong \\triangle CGF\\)\n\nII. \\(EFGH\\) 是一個平行四邊形。\n\nIII. \\(AD \\parallel EG\\)",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-43452e60eb8569b6d8ab0670.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f243cf1ffb4c602b0c0be32e.webp",
+   "question": "\\includegraphics[width=247px]{consolidation-f899761849880883c5716ab8.webp}\n\nIn the figure, \\(ABCD\\) is a parallelogram. \\(E\\), \\(F\\), \\(G\\) and \\(H\\) are points lying on \\(AB\\), \\(BC\\), \\(CD\\) and \\(AD\\) respectively such that \\(AE = CG\\) and \\(\\angle AHE = \\angle CFG\\). Which of the following must be true?\n\nI. \\(\\triangle AEH \\cong \\triangle CGF\\)\n\nII. \\(EFGH\\) is a parallelogram.\n\nIII. \\(AD \\parallel EG\\)",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+    "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+    "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+    "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-f899761849880883c5716ab8.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q36": {
+  "zh-HK": {
+   "replaces": "consolidation-6d388f12ae2b7d2ff6aaca34.webp",
+   "question": "已知 \\(ABCD\\) 是一個平行四邊形。若 \\(AC = BD\\)，下列何者必為正確？\n\nI. \\(ABCD\\) 是一個菱形。\n\nII. \\(ABCD\\) 是一個長方形。\n\nIII. \\(ABCD\\) 是一個正方形。",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\)",
+    "B": "只有 \\(\\mathrm{II}\\)",
+    "C": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-936e037747914de1293f5dbc.webp",
+   "question": "It is given that \\(ABCD\\) is a parallelogram. If \\(AC = BD\\), which of the following must be true?\n\nI. \\(ABCD\\) is a rhombus.\n\nII. \\(ABCD\\) is a rectangle.\n\nIII. \\(ABCD\\) is a square.",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) only",
+    "B": "\\(\\mathrm{II}\\) only",
+    "C": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+    "D": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only"
+   },
+   "figures": []
+  }
+ },
+ "C3A-05-S2-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-2ebd042dc9d9377347f1412c.webp",
+   "question": "\\includegraphics[width=225px]{consolidation-6b22b2d41b48a075d608b8c5.webp}\n\n圖中，\\(ABCD\\) 是一個長方形。\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。\\(F\\) 和 \\(G\\) 是 \\(AC\\) 的延線上的點，使 \\(AF = CG\\)。下列何者必為正確？\n\nI. \\(\\triangle DEF \\cong \\triangle BEG\\)\n\nII. \\(BGDF\\) 是一個平行四邊形。\n\nIII. 若 \\(ABCD\\) 是一個正方形，則 \\(BGDF\\) 是一個菱形。",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-6b22b2d41b48a075d608b8c5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-33e2f995ca06ca26d22bcc15.webp",
+   "question": "\\includegraphics[width=225px]{consolidation-b09662f9d5b92524c53b2cca.webp}\n\nIn the figure, \\(ABCD\\) is a rectangle. \\(AC\\) and \\(BD\\) intersect at point \\(E\\). \\(F\\) and \\(G\\) are points lying on \\(AC\\) produced such that \\(AF = CG\\). Which of the following must be true?\n\nI. \\(\\triangle DEF \\cong \\triangle BEG\\)\n\nII. \\(BGDF\\) is a parallelogram.\n\nIII. If \\(ABCD\\) is a square, then \\(BGDF\\) is a rhombus.",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+    "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+    "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+    "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-b09662f9d5b92524c53b2cca.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q38": {
+  "zh-HK": {
+   "replaces": "consolidation-2266ab71db081645f35dd4f8.webp",
+   "question": "\\includegraphics[width=265px]{consolidation-c17dba4931a71b15892b793a.webp}\n\n圖中，\\(ABCD\\) 是一個平行四邊形。\\(AC\\) 與 \\(BD\\) 相交於 \\(O\\) 點。\\(E\\)、\\(F\\)、\\(G\\) 和 \\(H\\) 分別是 \\(AB\\)、\\(BC\\)、\\(CD\\) 和 \\(AD\\) 的中點。下列何者必為正確？\n\nI. \\(HG \\parallel AC\\)\n\nII. \\(\\angle EHG = 90^\\circ\\)\n\nIII. \\(EFGH\\) 是一個長方形。",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-c17dba4931a71b15892b793a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5caaefce1f9eb725030caf5e.webp",
+   "question": "\\includegraphics[width=251px]{consolidation-3fa3ac2d182ec47f0dbeeff7.webp}\n\nIn the figure, \\(ABCD\\) is a parallelogram. \\(AC\\) and \\(BD\\) intersect at \\(O\\). \\(E\\), \\(F\\), \\(G\\) and \\(H\\) are the mid-points of \\(AB\\), \\(BC\\), \\(CD\\) and \\(AD\\) respectively. Which of the following must be true?\n\nI. \\(HG \\parallel AC\\)\n\nII. \\(\\angle EHG = 90^\\circ\\)\n\nIII. \\(EFGH\\) is a rectangle.",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+    "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+    "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+    "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-3fa3ac2d182ec47f0dbeeff7.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-23814c0e91b49737e5650b69.webp",
+   "question": "\\includegraphics[width=206px]{consolidation-0de253b22a501e9dd467b839.webp}\n\n圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 是 \\(AD\\) 上的一點，使 \\(\\angle BAD = \\angle AEC\\)。證明 \\(\\triangle CDE\\) 是一個等腰三角形。",
+   "options": null,
+   "figures": [
+    "consolidation-0de253b22a501e9dd467b839.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a9d770dabfc5368ed2eaf80f.webp",
+   "question": "\\includegraphics[width=214px]{consolidation-63b1e68ea1be78bfab295fd9.webp}\n\nIn the figure, \\(ABCD\\) is a parallelogram. \\(E\\) is a point lying on \\(AD\\) such that \\(\\angle BAD = \\angle AEC\\). Prove that \\(\\triangle CDE\\) is an isosceles triangle.",
+   "options": null,
+   "figures": [
+    "consolidation-63b1e68ea1be78bfab295fd9.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-1d0ada369acf2b86967c3f68.webp",
+   "question": "\\includegraphics[width=212px]{consolidation-134ce30283fa90396f3212fb.webp}\n\n圖中，\\(ABCD\\) 是一個菱形。\\(E\\) 是 \\(AC\\) 上的一點，證明 \\(\\triangle ABE \\cong \\triangle ADE\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-134ce30283fa90396f3212fb.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-bd9267aac65cc484e53a3b25.webp",
+   "question": "\\includegraphics[width=212px]{consolidation-50b3c05843eec882ff3b766b.webp}\n\nIn the figure, \\(ABCD\\) is a rhombus. \\(E\\) is a point lying on \\(AC\\). Prove that \\(\\triangle ABE \\cong \\triangle ADE\\).",
+   "options": null,
+   "figures": [
+    "consolidation-50b3c05843eec882ff3b766b.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-ba9bad056ff8cd2e615e98ce.webp",
+   "question": "\\includegraphics[width=230px]{consolidation-ebdddd743ac920b8911594b4.webp}\n\n圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 和 \\(F\\) 是 \\(BD\\) 上的點，使 \\(AE \\parallel FC\\)。\n\n(a) 證明 \\(\\triangle ABE \\cong \\triangle CDF\\)。\n\n(b) 證明 \\(AE = FC\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-ebdddd743ac920b8911594b4.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-21ad362b01ed52d91e128417.webp",
+   "question": "\\includegraphics[width=230px]{consolidation-d37c2e8478e7a59d166a587b.webp}\n\nIn the figure, \\(ABCD\\) is a parallelogram. \\(E\\) and \\(F\\) are points lying on \\(BD\\) such that \\(AE \\parallel FC\\).\n\n(a) Prove that \\(\\triangle ABE \\cong \\triangle CDF\\).\n\n(b) Prove that \\(AE = FC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-d37c2e8478e7a59d166a587b.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-e2fef802eea78399335f58fc.webp",
+   "question": "\\includegraphics[width=230px]{consolidation-9a58ec3f4e00ca40da5285d8.webp}\n\n圖中，\\(ABCD\\) 是一個長方形。它的對角線 \\(AC\\) 與 \\(BD\\) 相交於 \\(O\\) 點。\\(E\\) 是 \\(BC\\) 上的一點，使 \\(OE \\perp BC\\)。\n\n(a) 證明 \\(\\triangle OBE \\cong \\triangle OCE\\)。\n\n(b) 證明 \\(OE\\) 平分 \\(\\angle BOC\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-9a58ec3f4e00ca40da5285d8.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1ea536567aad79d3b71d8cd3.webp",
+   "question": "\\includegraphics[width=230px]{consolidation-f5502b93a4ada1494b7bba31.webp}\n\nIn the figure, \\(ABCD\\) is a rectangle. Its diagonals \\(AC\\) and \\(BD\\) intersect at point \\(O\\). \\(E\\) is a point lying on \\(BC\\) such that \\(OE \\perp BC\\).\n\n(a) Prove that \\(\\triangle OBE \\cong \\triangle OCE\\).\n\n(b) Prove that \\(OE\\) bisects \\(\\angle BOC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-f5502b93a4ada1494b7bba31.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-e33eb7851f51ad7f9af41e1d.webp",
+   "question": "\\includegraphics[width=227px]{consolidation-0326dbdb853780a98356a58d.webp}\n\n圖中，\\(ABCD\\) 是一個菱形。\\(E\\) 和 \\(F\\) 分別是 \\(AD\\) 和 \\(CD\\) 的中點。證明 \\(\\angle ABE = \\angle CBF\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-0326dbdb853780a98356a58d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-4efec8dd04da75fa8d36adea.webp",
+   "question": "\\includegraphics[width=227px]{consolidation-0bf3d2f52b8c9edb48d1ac89.webp}\n\nIn the figure, \\(ABCD\\) is a rhombus. \\(E\\) and \\(F\\) are the mid-points of \\(AD\\) and \\(CD\\) respectively. Prove that \\(\\angle ABE = \\angle CBF\\).",
+   "options": null,
+   "figures": [
+    "consolidation-0bf3d2f52b8c9edb48d1ac89.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-5e8ad133392b8551e89eb53e.webp",
+   "question": "\\includegraphics[width=224px]{consolidation-0e43522972cb367fef6f9786.webp}\n\n圖中，\\(ABCD\\) 是一個菱形。\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。\\(F\\) 是 \\(DE\\) 上的一點。證明 \\(\\angle EAF = \\angle ECF\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-0e43522972cb367fef6f9786.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c62a15ff495f1a5b613b5889.webp",
+   "question": "\\includegraphics[width=224px]{consolidation-0fe6a59a972ef7541a99c3df.webp}\n\nIn the figure, \\(ABCD\\) is a rhombus. \\(AC\\) and \\(BD\\) intersect at point \\(E\\). \\(F\\) is a point lying on \\(DE\\). Prove that \\(\\angle EAF = \\angle ECF\\).",
+   "options": null,
+   "figures": [
+    "consolidation-0fe6a59a972ef7541a99c3df.webp"
+   ]
+  }
+ }
+}

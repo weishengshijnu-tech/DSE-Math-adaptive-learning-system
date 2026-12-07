@@ -1,0 +1,108 @@
+{
+ "C2B-10-S2-Q35": {
+  "zh-HK": {
+   "replaces": "consolidation-c6ceee2050fd8dec2c562a6d.webp",
+   "question": "圖中，\\(ABCDEF\\) 是一個正六邊形，而 \\(CGHIJKLD\\) 是一個正八邊形。求 \\(\\angle BCG\\)。\n\n\\includegraphics[width=101px]{consolidation-716265e05371d805c7ff6ff9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-716265e05371d805c7ff6ff9.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q36": {
+  "zh-HK": {
+   "replaces": "consolidation-589fef0226f2ae9219dfc8fc.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形，而 \\(BEFGHIJC\\) 是一個正八邊形。求 \\(\\angle EAB\\)。\n\n\\includegraphics[width=97px]{consolidation-d2f60eb4008a8bc4825b3944.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d2f60eb4008a8bc4825b3944.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-c563163b8dfb4f086e60703b.webp",
+   "question": "圖中，\\(ABCDE\\) 是一個正五邊形，而 \\(FGHIJKLMC\\) 是一個正九邊形。\\(C\\) 是 \\(FD\\) 的中點。求 \\(m : n\\)。\n\n\\includegraphics[width=124px]{consolidation-2aa67bfff46262c47217b380.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2aa67bfff46262c47217b380.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q38": {
+  "zh-HK": {
+   "replaces": "consolidation-22df2b500334dd1192ba38a6.webp",
+   "question": "圖中，\\(ABCDEFGH\\) 是一個正八邊形。分別延長 \\(DE\\) 和 \\(DG\\) 至 \\(M\\) 點和 \\(N\\) 點，使 \\(\\triangle DMN\\) 是一個等腰直角三角形，其中 \\(MD = MN\\) 和 \\(\\angle DMN = 90^\\circ\\)。\n\n\\textbf{(a)} 證明 \\(DN \\parallel EF\\)。\n\n\\textbf{(b)} 求 \\(a : b\\)。\n\n\\includegraphics[width=130px]{consolidation-c99459258e867c1a2db00852.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c99459258e867c1a2db00852.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q39": {
+  "zh-HK": {
+   "replaces": "consolidation-770a2b091ad484c1e7211cb9.webp",
+   "question": "一個正多邊形每個內角的大小是否有可能等於 \\(110^\\circ\\)？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-aead66aab62b2121ed26302a.webp",
+   "question": "以下各題中，求未知量。\n\n\\includegraphics[width=124px]{consolidation-ef80f59dc5c03c9a3d118bcf.webp}\n\n求 \\(x\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-ef80f59dc5c03c9a3d118bcf.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q40": {
+  "zh-HK": {
+   "replaces": "consolidation-78cbf1fae60eccfe0f6cbe55.webp",
+   "question": "\\underline{曉欣}宣稱一個正九邊形的每個外角都大於 \\(30^\\circ\\)。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q41": {
+  "zh-HK": {
+   "replaces": "consolidation-20e6b80e0f3babbe2c5c72de.webp",
+   "question": "一個十二邊形的其中 \\(10\\) 個內角是否有可能都是直角？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q42": {
+  "zh-HK": {
+   "replaces": "consolidation-229e38c01e72cae2c0aca9a3.webp",
+   "question": "已知一個正 \\(m\\) 邊形每個外角的大小是 \\(x\\)，而一個正 \\(n\\) 邊形每個外角的大小是 \\(y\\)。若 \\(x : y = 2 : 3\\)，求 \\(m : n\\)。",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q43": {
+  "zh-HK": {
+   "replaces": "consolidation-410f220b878ecc810ba1ba46.webp",
+   "question": "子蓋宣稱一個正 \\(m\\) 邊形每個內角的大小與一個正 \\(n\\) 邊形每個內角的大小之比可以是 \\(1 : 4\\)。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q44": {
+  "zh-HK": {
+   "replaces": "consolidation-789a33d81fbdf6b979bda90d.webp",
+   "question": "\\textbf{(a)} 一個凸六邊形的六個內角是否有可能等於 \\(x\\)、\\(2x\\)、\\(3x\\)、\\(4x\\)、\\(5x\\) 和 \\(6x\\)？試解釋你的答案。\n\n\\textbf{(b)} 一個凸七邊形的七個外角是否有可能等於 \\(x\\)、\\(2x\\)、\\(3x\\)、\\(4x\\)、\\(5x\\)、\\(6x\\) 和 \\(7x\\)？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q45": {
+  "zh-HK": {
+   "replaces": "consolidation-6e2b77c130d41ef5c5f55f55.webp",
+   "question": "一個五邊形五個內角的大小之比是 \\(2 : 3 : 4 : 5 : 6\\)。\\underline{曈嵐}宣稱它是一個凹五邊形。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  }
+ }
+}

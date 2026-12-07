@@ -1,0 +1,218 @@
+{
+ "C3A-04-S1-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-13bf568145660898a5918583.webp",
+   "question": "圖中，\\(ABCD\\) 是一個四邊形。\\(E\\) 和 \\(F\\) 分別是 \\(AD\\) 和 \\(BC\\) 上的點，使 \\(ABFD\\) 和 \\(EFCD\\) 都是平行四邊形。若 \\(AE = 5\\) 和 \\(BF = 9\\)，求 \\(BC\\)。\n\n\\includegraphics[width=230px]{consolidation-54cd7d86de21ef1807f76aca.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-54cd7d86de21ef1807f76aca.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-13c727159e6aef7e343f0348.webp",
+   "question": "In the figure, \\(ABCD\\) is a quadrilateral. \\(E\\) and \\(F\\) are points lying on \\(AD\\) and \\(BC\\) respectively such that \\(ABFD\\) and \\(EFCD\\) are parallelograms. If \\(AE = 5\\) and \\(BF = 9\\), find \\(BC\\).\n\n\\includegraphics[width=195px]{consolidation-b27ec4d2d821300d7a2441de.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b27ec4d2d821300d7a2441de.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-c6f7b57b056bd31a15f17a57.webp",
+   "question": "圖中，\\(ABCD\\) 是一個四邊形。\\(E\\) 和 \\(F\\) 都是 \\(AD\\) 上的點，使 \\(ABCE\\) 和 \\(FBCD\\) 都是平行四邊形。\\(BF\\) 與 \\(CE\\) 相交於 \\(G\\) 點。若 \\(BC = EF = 3\\)，求 \\(AD\\)。\n\n\\includegraphics[width=237px]{consolidation-3394d41acc6390e994514260.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3394d41acc6390e994514260.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-4d3ee39954028747ec246c28.webp",
+   "question": "In the figure, \\(ABCD\\) is a quadrilateral. \\(E\\) and \\(F\\) are points lying on \\(AD\\) such that \\(ABCE\\) and \\(FBCD\\) are parallelograms. \\(BF\\) and \\(CE\\) intersect at \\(G\\). If \\(BC = EF = 3\\), find \\(AD\\).\n\n\\includegraphics[width=237px]{consolidation-a1331bb8f0840ed8e1479f0e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a1331bb8f0840ed8e1479f0e.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-15dea71a5c5797af63665276.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。延長 \\(BC\\) 至 \\(E\\) 點，使 \\(AE\\) 平分 \\(\\angle BAD\\)。若 \\(AD = 13\\) 和 \\(AB = 17\\)，求 \\(CE\\)。\n\n\\includegraphics[width=190px]{consolidation-32aec815f98b4a19e5efb602.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-32aec815f98b4a19e5efb602.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-70214a8771ccf5449dd9d249.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(BC\\) is produced to point \\(E\\) such that \\(AE\\) bisects \\(\\angle BAD\\). If \\(AD = 13\\) and \\(AB = 17\\), find \\(CE\\).\n\n\\includegraphics[width=169px]{consolidation-7de2e6b53ac76e407a881557.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7de2e6b53ac76e407a881557.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-c66742fca025ff00d15be77d.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(AC\\) 與 \\(BD\\) 相交於 \\(F\\) 點。延長 \\(BC\\) 至 \\(E\\) 點，使 \\(DE \\perp BE\\)。已知 \\(AB = 9\\) 和 \\(DE = BF = 8\\)。求 \\(BC\\)，答案須準確至三位有效數字。\n\n\\includegraphics[width=223px]{consolidation-f0cb44494bda5919f2f3bcc1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f0cb44494bda5919f2f3bcc1.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0717619b73121ecffce682ac.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(AC\\) and \\(BD\\) intersect at point \\(F\\). \\(BC\\) is produced to point \\(E\\) such that \\(DE \\perp BE\\). It is given that \\(AB = 9\\) and \\(DE = BF = 8\\). Find \\(BC\\) correct to 3 significant figures.\n\n\\includegraphics[width=209px]{consolidation-ad215b8fd5a8ffb6851b3487.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ad215b8fd5a8ffb6851b3487.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-0a7dfe9e7bb4a13163fa41bd.webp",
+   "question": "圖中，\\(ABGF\\)、\\(BCDG\\) 和 \\(GDEF\\) 都是平行四邊形。已知 \\(\\angle BCD = 123^\\circ\\) 和 \\(\\angle EDG = 72^\\circ\\)。求 \\(\\angle BAF\\)。\n\n\\includegraphics[width=177px]{consolidation-9f81dce1bda03ad501f6f77d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9f81dce1bda03ad501f6f77d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-91b0b4adbeadeb9bd86ce26b.webp",
+   "question": "In the figure, \\(ABGF\\), \\(BCDG\\) and \\(GDEF\\) are parallelograms. It is given that \\(\\angle BCD = 123^\\circ\\) and \\(\\angle EDG = 72^\\circ\\). Find \\(\\angle BAF\\).\n\n\\includegraphics[width=182px]{consolidation-c3d692eb5b08b76d36733160.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c3d692eb5b08b76d36733160.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-b439a4119711970db13a2e30.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形和 \\(ABED\\) 是一個四邊形。已知 \\(\\angle CBE = 25^\\circ\\)、\\(\\angle CDE = 20^\\circ\\) 和 \\(\\angle BED = 70^\\circ\\)。求 \\(\\angle BAD\\)。\n\n\\includegraphics[width=163px]{consolidation-599affe71e0db50eeb070653.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-599affe71e0db50eeb070653.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2518c93ddd1ef7baff70cdf3.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram and \\(ABED\\) is a quadrilateral. It is given that \\(\\angle CBE = 25^\\circ\\), \\(\\angle CDE = 20^\\circ\\) and \\(\\angle BED = 70^\\circ\\). Find \\(\\angle BAD\\).\n\n\\includegraphics[width=167px]{consolidation-392e976badd7b2ba07a696d2.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-392e976badd7b2ba07a696d2.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-3cfe5cb0e099b0ce2928903e.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 是 \\(BC\\) 上的一點，使 \\(DE = DC\\)。\\(AC\\) 與 \\(DE\\) 相交於 \\(F\\) 點。已知 \\(\\angle EDC = 50^\\circ\\) 和 \\(\\angle BAC = 36^\\circ\\)。\n\n\\includegraphics[width=204px]{consolidation-35a879b0328e3d15fbd5d93f.webp}\n\n(a) 求 \\(\\angle ABC\\)。\n\n(b) 求 \\(\\angle DAC\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-35a879b0328e3d15fbd5d93f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b48cdbd6198d3a03269552d3.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(E\\) is a point lying on \\(BC\\) such that \\(DE = DC\\). \\(AC\\) and \\(DE\\) intersect at point \\(F\\). It is given that \\(\\angle EDC = 50^\\circ\\) and \\(\\angle BAC = 36^\\circ\\).\n\n\\includegraphics[width=194px]{consolidation-afac9ec9f460d8aaa5c09b12.webp}\n\n(a) Find \\(\\angle ABC\\).\n\n(b) Find \\(\\angle DAC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-afac9ec9f460d8aaa5c09b12.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-6e7e2e6c799d1fa17a7dbc51.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 是 \\(BC\\) 的中點，使 \\(\\triangle ABE\\) 是一個等邊三角形。\n\n\\includegraphics[width=211px]{consolidation-a67b848a02c65c610f8483c6.webp}\n\n(a) 求 \\(\\angle EDC\\)。\n\n(b) 求 \\(\\angle AED\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-a67b848a02c65c610f8483c6.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-56ae96cb2bfa93dab3473024.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(E\\) is the mid-point of \\(BC\\) such that \\(\\triangle ABE\\) is an equilateral triangle.\n\n\\includegraphics[width=208px]{consolidation-957c97a3c9e1a87befff79b6.webp}\n\n(a) Find \\(\\angle EDC\\).\n\n(b) Find \\(\\angle AED\\).",
+   "options": null,
+   "figures": [
+    "consolidation-957c97a3c9e1a87befff79b6.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-4a536b03f4c009576d7af595.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個平行四邊形。求未知量。\n\n\\includegraphics[width=175px]{consolidation-4bf0a56f1826c780e377c035.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4bf0a56f1826c780e377c035.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d81ad2afb7dd2f2575dbf72e.webp",
+   "question": "In each of the following, \\(ABCD\\) is a parallelogram. Find the unknown(s).\n\n\\includegraphics[width=178px]{consolidation-5a272d456ecb292254b1ddcd.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5a272d456ecb292254b1ddcd.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-6e9645a1f93880ece5b87854.webp",
+   "question": "圖中，\\(ABDE\\) 是一個平行四邊形。已知 \\(\\angle AED = 70^\\circ\\)、\\(\\angle BAD = 75^\\circ\\) 和 \\(\\angle CBD = 35^\\circ\\)。證明 \\(AD \\parallel BC\\)。\n\n\\includegraphics[width=186px]{consolidation-430c446bb6555894f5d7736b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-430c446bb6555894f5d7736b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1dcf840d6442e0fa8a1e77c1.webp",
+   "question": "In the figure, \\(ABDE\\) is a parallelogram. It is given that \\(\\angle AED = 70^\\circ\\), \\(\\angle BAD = 75^\\circ\\) and \\(\\angle CBD = 35^\\circ\\). Prove that \\(AD \\parallel BC\\).\n\n\\includegraphics[width=186px]{consolidation-cb67907e10a2121c2a03d7b6.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-cb67907e10a2121c2a03d7b6.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-4a77b32feb7bfdde6a417932.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 是 \\(CD\\) 上的一點，使 \\(\\angle AEC = \\angle BCE = 112^\\circ\\)。證明 \\(\\triangle AED\\) 是一個等腰三角形。\n\n\\includegraphics[width=200px]{consolidation-1612bd5bd43dc4091e98f7d9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1612bd5bd43dc4091e98f7d9.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-044dbef9513dc284014cf1d6.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(E\\) is a point lying on \\(CD\\) such that \\(\\angle AEC = \\angle BCE = 112^\\circ\\). Prove that \\(\\triangle AED\\) is an isosceles triangle.\n\n\\includegraphics[width=189px]{consolidation-2accb8aac3d01d671830dc56.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2accb8aac3d01d671830dc56.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q32": {
+  "zh-HK": {
+   "replaces": "consolidation-cae420ad1e43129d464330a4.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\)、\\(F\\) 和 \\(G\\) 分別是 \\(AD\\)、\\(AB\\) 和 \\(CD\\) 上的點，使 \\(FE \\parallel BG\\)。證明 \\(\\triangle AFE \\sim \\triangle CGB\\)。\n\n\\includegraphics[width=209px]{consolidation-d539eaeaa7e1a5a0b3232c8a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d539eaeaa7e1a5a0b3232c8a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2c1f26013e4d25391fdae199.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(E\\), \\(F\\) and \\(G\\) are points lying on \\(AD\\), \\(AB\\) and \\(CD\\) respectively such that \\(FE \\parallel BG\\). Prove that \\(\\triangle AFE \\sim \\triangle CGB\\).\n\n\\includegraphics[width=212px]{consolidation-b010373d74a944e2d7a34ff0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b010373d74a944e2d7a34ff0.webp"
+   ]
+  }
+ }
+}

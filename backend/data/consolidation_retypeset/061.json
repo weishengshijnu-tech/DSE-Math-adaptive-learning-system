@@ -1,0 +1,146 @@
+{
+ "C2B-10-S2-Q46": {
+  "zh-HK": {
+   "replaces": "consolidation-09522d8ecbee7277c5da82db.webp",
+   "question": "圖中，\\(ABCDE\\) 是一個正五邊形，而 \\(\\triangle CGF\\) 是一個等邊三角形。\\(AE\\) 與 \\(CF\\) 相交於 \\(H\\) 點。已知 \\(CDG\\) 和 \\(FEG\\) 都是直線。求 \\(a : b : c\\)。\n\n\\includegraphics[width=147px]{consolidation-fa46a0a128d2d63246914d37.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-fa46a0a128d2d63246914d37.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q47": {
+  "zh-HK": {
+   "replaces": "consolidation-ea6d320897451f37317b065e.webp",
+   "question": "圖中，\\(ABCDE\\) 是一個正五邊形。\\(F\\)、\\(G\\)、\\(H\\)、\\(I\\) 和 \\(J\\) 分別是 \\(AB\\)、\\(BC\\)、\\(CD\\)、\\(DE\\) 和 \\(AE\\) 的中點，使 \\(FGHIJ\\) 也是一個正五邊形。延長 \\(CD\\) 至 \\(K\\) 點，使 \\(GH = IK\\) 和 \\(GH \\parallel IK\\)。證明 \\(\\triangle DKI\\) 是一個等腰三角形。\n\n\\includegraphics[width=169px]{consolidation-6b030ad1b5c7125a734b2ca4.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6b030ad1b5c7125a734b2ca4.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q48": {
+  "zh-HK": {
+   "replaces": "consolidation-bcc52fa93140d07ce3954792.webp",
+   "question": "圖中，\\(ABCDEF\\) 是一個正六邊形。分別延長 \\(CD\\) 和 \\(AE\\)，使它們相交於 \\(G\\) 點。已知 \\(AF \\parallel CG\\) 和 \\(BC \\parallel AD \\parallel FE\\)。\n\n\\includegraphics[width=192px]{consolidation-65dfdefec9d1d0c28352dffa.webp}\n\n\\textbf{(a)} 證明\n\n\\textbf{(i)} \\(\\triangle ACG \\sim \\triangle DEG\\)；\n\n\\textbf{(ii)} \\(\\triangle DEA \\cong \\triangle DEG\\)。\n\n\\textbf{(b)} 延長 \\(FE\\)，使它與 \\(DG\\) 相交於 \\(H\\) 點。利用 \\((a)\\) 部的結果或其他方法，證明 \\(H\\) 是 \\(DG\\) 的中點。",
+   "options": null,
+   "figures": [
+    "consolidation-65dfdefec9d1d0c28352dffa.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q49": {
+  "zh-HK": {
+   "replaces": "consolidation-c5d1305f5efd5e7a47aa5531.webp",
+   "question": "一個十一邊形的內角之和是",
+   "options": {
+    "A": "\\(1620^\\circ\\)。",
+    "B": "\\(1980^\\circ\\)。",
+    "C": "\\(2340^\\circ\\)。",
+    "D": "\\(2700^\\circ\\)。"
+   },
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-cbdf0503906c51391784558e.webp",
+   "question": "以下各題中，求未知量。\n\n\\includegraphics[width=112px]{consolidation-69660de54abfae61b6e443aa.webp}\n\n求 \\(x\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-69660de54abfae61b6e443aa.webp"
+   ]
+  }
+ },
+ "C2B-10-S2-Q50": {
+  "zh-HK": {
+   "replaces": "consolidation-e5d0e5568c3bdd271ef7d971.webp",
+   "question": "一個正十五邊形每個內角的大小是",
+   "options": {
+    "A": "\\(150^\\circ\\)。",
+    "B": "\\(156^\\circ\\)。",
+    "C": "\\(159^\\circ\\)。",
+    "D": "\\(164^\\circ\\)。"
+   },
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q51": {
+  "zh-HK": {
+   "replaces": "consolidation-ae5400c9069c29f3f695c6ac.webp",
+   "question": "一個正二十邊形每個外角的大小是",
+   "options": {
+    "A": "\\(15^\\circ\\)。",
+    "B": "\\(16^\\circ\\)。",
+    "C": "\\(18^\\circ\\)。",
+    "D": "\\(20^\\circ\\)。"
+   },
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q52": {
+  "zh-HK": {
+   "replaces": "consolidation-1ec1d3d0531be9b6decd47d4.webp",
+   "question": "若一個正 \\(n\\) 邊形的內角之和是 \\(3600^\\circ\\)，則 \\(n =\\)",
+   "options": {
+    "A": "\\(18\\)。",
+    "B": "\\(20\\)。",
+    "C": "\\(22\\)。",
+    "D": "\\(24\\)。"
+   },
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q53": {
+  "zh-HK": {
+   "replaces": "consolidation-6da787587f6a22b3a582a867.webp",
+   "question": "若一個正 \\(n\\) 邊形每個內角的大小是 \\(165^\\circ\\)，則 \\(n =\\)",
+   "options": {
+    "A": "\\(22\\)。",
+    "B": "\\(24\\)。",
+    "C": "\\(26\\)。",
+    "D": "\\(28\\)。"
+   },
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q54": {
+  "zh-HK": {
+   "replaces": "consolidation-f60b1ec1b47038d36148cf94.webp",
+   "question": "若一個正 \\(n\\) 邊形每個外角的大小是 \\(12^\\circ\\)，則 \\(n =\\)",
+   "options": {
+    "A": "\\(28\\)。",
+    "B": "\\(30\\)。",
+    "C": "\\(32\\)。",
+    "D": "\\(34\\)。"
+   },
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q55": {
+  "zh-HK": {
+   "replaces": "consolidation-5d725666558e7c2039fce817.webp",
+   "question": "在一個正 \\(m\\) 邊形中，每個內角都比每個外角大 \\(108^\\circ\\)。下列何者正確？\n\n\\(\\mathrm{I}.\\)\\quad 它是一個凸多邊形。\n\n\\(\\mathrm{II}.\\)\\quad \\(m = 8\\)\n\n\\(\\mathrm{III}.\\)\\quad 每個外角是 \\(36^\\circ\\)。",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)。",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)。",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)。",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)。"
+   },
+   "figures": []
+  }
+ },
+ "C2B-10-S2-Q56": {
+  "zh-HK": {
+   "replaces": "consolidation-0044d3f75c5c63d98d019e2e.webp",
+   "question": "在一個正 \\(n\\) 邊形中，每個內角都是每個外角的兩倍。下列何者正確？\n\n\\(\\mathrm{I}.\\)\\quad \\(n = 6\\)\n\n\\(\\mathrm{II}.\\)\\quad 內角之和是 \\(720^\\circ\\)。\n\n\\(\\mathrm{III}.\\)\\quad 每個外角是 \\(60^\\circ\\)。",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)。",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)。",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)。",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)。"
+   },
+   "figures": []
+  }
+ }
+}

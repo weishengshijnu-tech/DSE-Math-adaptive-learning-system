@@ -1,0 +1,218 @@
+{
+ "C3A-04-S3-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-218f82d5750747c2dcaa949b.webp",
+   "question": "以下各題中，求未知量。\n\n\\includegraphics[width=138px]{consolidation-cf6ed07133b241083e10e3a2.webp}\n\n\\(ABCD\\) 和 \\(EFGH\\) 都是直線。",
+   "options": null,
+   "figures": [
+    "consolidation-cf6ed07133b241083e10e3a2.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-97dbd25f2071954887ddf603.webp",
+   "question": "In each of the following, find the unknown(s).\n\n\\includegraphics[width=138px]{consolidation-a5f744a766d661c8b330ff11.webp}\n\n\\(ABCD\\) and \\(EFGH\\) are straight lines.",
+   "options": null,
+   "figures": [
+    "consolidation-a5f744a766d661c8b330ff11.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-39a4610f82b412a0cb29dd68.webp",
+   "question": "以下各題中，求未知量。\n\n\\includegraphics[width=134px]{consolidation-059f968e8dfc495cd8e72b1d.webp}\n\n\\(AEB\\) 和 \\(AFC\\) 都是直線。",
+   "options": null,
+   "figures": [
+    "consolidation-059f968e8dfc495cd8e72b1d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2d7ae033ff7af7968559003a.webp",
+   "question": "In each of the following, find the unknown(s).\n\n\\includegraphics[width=134px]{consolidation-a20d6f3735b739bbde06e64c.webp}\n\n\\(AEB\\) and \\(AFC\\) are straight lines.",
+   "options": null,
+   "figures": [
+    "consolidation-a20d6f3735b739bbde06e64c.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-a6767ac337b1fad0dc1fd010.webp",
+   "question": "圖中，\\(AD\\) 與 \\(CF\\) 相交於 \\(O\\) 點。若 \\(\\angle AOB = \\angle EOF\\)，證明 \\(a = b\\)。\n\n\\includegraphics[width=177px]{consolidation-9893a7822575e847a8ac1eff.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9893a7822575e847a8ac1eff.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-46ac85d2f204b3820ac5b412.webp",
+   "question": "In the figure, \\(AD\\) and \\(CF\\) intersect at point \\(O\\). If \\(\\angle AOB = \\angle EOF\\), prove that \\(a = b\\).\n\n\\includegraphics[width=177px]{consolidation-260142d659cb5bad9de42efc.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-260142d659cb5bad9de42efc.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-ba979ae0d701dac742eb289a.webp",
+   "question": "圖中，\\(BCD\\) 是一條直線和 \\(y = 2x\\)。證明 \\(\\triangle ABC\\) 是一個等腰三角形。\n\n\\includegraphics[width=192px]{consolidation-62ae5aabebedc1ccee8a73f8.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-62ae5aabebedc1ccee8a73f8.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-dcbef5563b6e935f3347f4a7.webp",
+   "question": "In the figure, \\(BCD\\) is a straight line and \\(y = 2x\\). Prove that \\(\\triangle ABC\\) is an isosceles triangle.\n\n\\includegraphics[width=194px]{consolidation-8474d4f066ea7aee56d5c9f0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8474d4f066ea7aee56d5c9f0.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-ccee6476cd97d91e20096349.webp",
+   "question": "圖中，\\(AB = BC\\)、\\(AB \\parallel CD\\) 和 \\(BC \\parallel ED\\)。證明 \\(b = 2a\\)。\n\n\\includegraphics[width=102px]{consolidation-64a3f108588a23e279b12b1c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-64a3f108588a23e279b12b1c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f39b07f440be46e736dd9df6.webp",
+   "question": "In the figure, \\(AB = BC\\), \\(AB \\parallel CD\\) and \\(BC \\parallel ED\\). Prove that \\(b = 2a\\).\n\n\\includegraphics[width=102px]{consolidation-afe748c6a22acdbeec0cf3b6.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-afe748c6a22acdbeec0cf3b6.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-4cb4f6ca0bfba77e5cdd5b99.webp",
+   "question": "圖中，\\(AE\\) 與 \\(BD\\) 相交於 \\(C\\) 點。\\(AC = CD\\) 和 \\(\\angle ABD = \\angle AED\\)。證明 \\(\\triangle ABC \\cong \\triangle DEC\\)。\n\n\\includegraphics[width=177px]{consolidation-29916844731ada5220ad1f7f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-29916844731ada5220ad1f7f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e12fa8cb8bdfe1fc8eb54614.webp",
+   "question": "In the figure, \\(AE\\) and \\(BD\\) intersect at point \\(C\\). \\(AC = CD\\) and \\(\\angle ABD = \\angle AED\\). Prove that \\(\\triangle ABC \\cong \\triangle DEC\\).\n\n\\includegraphics[width=177px]{consolidation-025bce0b095a177172b18355.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-025bce0b095a177172b18355.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-ce99bc813f55863be11ab7c6.webp",
+   "question": "圖中，\\(BCDE\\) 和 \\(AFE\\) 都是直線。已知 \\(\\triangle ACE \\cong \\triangle DFB\\)。證明 \\(BF = EF\\)。\n\n\\includegraphics[width=262px]{consolidation-a0a636704990d8541d9e7ebc.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a0a636704990d8541d9e7ebc.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e185790bb2a78463192402a8.webp",
+   "question": "In the figure, \\(BCDE\\) and \\(AFE\\) are straight lines. It is given that \\(\\triangle ACE \\cong \\triangle DFB\\). Prove that \\(BF = EF\\).\n\n\\includegraphics[width=262px]{consolidation-8c639516f14c23c076315320.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8c639516f14c23c076315320.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-713ed9e5795e2220582e0b7a.webp",
+   "question": "圖中，\\(D\\) 和 \\(E\\) 分別是 \\(AB\\) 和 \\(BC\\) 上的點，使 \\(\\triangle ABE \\cong \\triangle CBD\\)。\\underline{家瑤宣稱} \\(c = a + 2b\\)。你是否同意？試解釋你的答案。\n\n\\includegraphics[width=204px]{consolidation-b37d359a33073fbc71169cd0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b37d359a33073fbc71169cd0.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-37ea5b6dc9c75b9579061106.webp",
+   "question": "In the figure, \\(D\\) and \\(E\\) are points lying on \\(AB\\) and \\(BC\\) respectively such that \\(\\triangle ABE \\cong \\triangle CBD\\). Doris claims that \\(c = a + 2b\\). Do you agree? Explain your answer.\n\n\\includegraphics[width=204px]{consolidation-d73fb0b7740c802c4c2291b9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d73fb0b7740c802c4c2291b9.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-1d4d752331bf12c7117db631.webp",
+   "question": "圖中，\\(ABC\\)、\\(CDE\\) 和 \\(AEF\\) 都是直線。\\(a\\) 和 \\(b\\) 互為補角。證明 \\(\\triangle ACE \\sim \\triangle BCD\\)。\n\n\\includegraphics[width=200px]{consolidation-c4c37b562bb6841f523a2f43.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c4c37b562bb6841f523a2f43.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-fd8fda3304decc2aa2e37cb2.webp",
+   "question": "In the figure, \\(ABC\\), \\(CDE\\) and \\(AEF\\) are straight lines. \\(a\\) and \\(b\\) are supplementary angles. Prove that \\(\\triangle ACE \\sim \\triangle BCD\\).\n\n\\includegraphics[width=200px]{consolidation-35eeabe20655340110c488b0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-35eeabe20655340110c488b0.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-6f6a6ddd58f30164084004da.webp",
+   "question": "圖中，\\(E\\) 是 \\(BC\\) 上的一點、\\(BD \\parallel EF\\) 和 \\(\\angle BDE = \\angle EFC\\)。證明 \\(\\triangle BDE \\sim \\triangle EFC\\)。\n\n\\includegraphics[width=227px]{consolidation-c19532ef36988229b6f0285d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c19532ef36988229b6f0285d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e2d6050175c552fd1adc0ce9.webp",
+   "question": "In the figure, \\(E\\) is a point lying on \\(BC\\), \\(BD \\parallel EF\\) and \\(\\angle BDE = \\angle EFC\\). Prove that \\(\\triangle BDE \\sim \\triangle EFC\\).\n\n\\includegraphics[width=227px]{consolidation-7a920155f227ecc81951c452.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7a920155f227ecc81951c452.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-84a4bb18e7c219c2a79563e5.webp",
+   "question": "圖中，\\(AB = AC\\)。\\(D\\) 和 \\(E\\) 分別是 \\(AB\\) 和 \\(BC\\) 上的點，使 \\(\\triangle ABC \\sim \\triangle EBD\\)。\\(x\\) 和 \\(y\\) 有甚麼關係？試解釋你的答案。\n\n\\includegraphics[width=209px]{consolidation-4243ba6962ffa843993e1a59.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4243ba6962ffa843993e1a59.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a0cf85ba101a9828c4c85df1.webp",
+   "question": "In the figure, \\(AB = AC\\). \\(D\\) and \\(E\\) are points lying on \\(AB\\) and \\(BC\\) respectively such that \\(\\triangle ABC \\sim \\triangle EBD\\). What is the relation between \\(x\\) and \\(y\\)? Explain your answer.\n\n\\includegraphics[width=209px]{consolidation-492f6d6649ccbbd9a9a527c9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-492f6d6649ccbbd9a9a527c9.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-f7bf8cdb75a57e9902ea7b27.webp",
+   "question": "圖中，\\(BE\\) 和 \\(CE\\) 分別平分 \\(\\angle ABC\\) 和 \\(\\angle BCD\\)，且 \\(BE \\perp CE\\)。證明 \\(AB \\parallel DC\\)。\n\n\\includegraphics[width=144px]{consolidation-2149321f8a167622fbf72ad0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2149321f8a167622fbf72ad0.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-21f53cf36a54eaeeee37005f.webp",
+   "question": "In the figure, \\(BE\\) and \\(CE\\) bisect \\(\\angle ABC\\) and \\(\\angle BCD\\) respectively and \\(BE \\perp CE\\). Prove that \\(AB \\parallel DC\\).\n\n\\includegraphics[width=144px]{consolidation-937abf9bf3b2de3469a90cb7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-937abf9bf3b2de3469a90cb7.webp"
+   ]
+  }
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "C3A-05-S2-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-710a7b6d307877afdf79003b.webp",
+   "question": "\\includegraphics[width=209px]{consolidation-b754e2762721344a19efbbc5.webp}\n\n圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 和 \\(F\\) 分別是 \\(AD\\) 和 \\(BC\\) 上的點，使 \\(AFCE\\) 是一個平行四邊形。\\(AF\\) 與 \\(BE\\) 相交於 \\(G\\) 點，而 \\(CE\\) 與 \\(DF\\) 相交於 \\(H\\) 點。證明 \\(BFDE\\) 和 \\(EGFH\\) 都是平行四邊形。",
+   "options": null,
+   "figures": [
+    "consolidation-b754e2762721344a19efbbc5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-4bc25635eca30f18e34268df.webp",
+   "question": "\\includegraphics[width=214px]{consolidation-c2a657296dab08385e1033d1.webp}\n\nIn the figure, \\(ABCD\\) is a parallelogram. \\(E\\) and \\(F\\) are points lying on \\(AD\\) and \\(BC\\) respectively such that \\(AFCE\\) is a parallelogram. \\(AF\\) and \\(BE\\) intersect at point \\(G\\) while \\(CE\\) and \\(DF\\) intersect at point \\(H\\). Prove that \\(BFDE\\) and \\(EGFH\\) are parallelograms.",
+   "options": null,
+   "figures": [
+    "consolidation-c2a657296dab08385e1033d1.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-c60825d2f864eb299a2329dc.webp",
+   "question": "\\includegraphics[width=142px]{consolidation-30c4f9d185b3def35cb9744f.webp}\n\n圖中，\\(E\\) 和 \\(F\\) 分別是 \\(AD\\) 和 \\(BC\\) 上的點。\\(AC\\) 分別與 \\(BE\\) 和 \\(DF\\) 相交於 \\(G\\) 點和 \\(H\\) 點。已知 \\(BFDE\\) 是一個平行四邊形和 \\(\\angle ABE = \\angle CDF\\)。證明 \\(ABCD\\) 是一個平行四邊形。",
+   "options": null,
+   "figures": [
+    "consolidation-30c4f9d185b3def35cb9744f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7632beef2e02da1b4c5791a7.webp",
+   "question": "\\includegraphics[width=142px]{consolidation-45353990a6902c9b30855aa7.webp}\n\nIn the figure, \\(E\\) and \\(F\\) are points lying on \\(AD\\) and \\(BC\\) respectively. \\(AC\\) cuts \\(BE\\) and \\(DF\\) at points \\(G\\) and \\(H\\) respectively. It is given that \\(BFDE\\) is a parallelogram and \\(\\angle ABE = \\angle CDF\\). Prove that \\(ABCD\\) is a parallelogram.",
+   "options": null,
+   "figures": [
+    "consolidation-45353990a6902c9b30855aa7.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-581829fe65c3e3fb82ca3b54.webp",
+   "question": "\\includegraphics[width=162px]{consolidation-d4c5e8cb796b88c20ff8f6d8.webp}\n\n圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 和 \\(F\\) 是 \\(BD\\) 上的點，使 \\(\\angle AEF = \\angle CFE\\)。證明 \\(AECF\\) 是一個平行四邊形。",
+   "options": null,
+   "figures": [
+    "consolidation-d4c5e8cb796b88c20ff8f6d8.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-880cf342b2530b22e2d4ce1c.webp",
+   "question": "\\includegraphics[width=172px]{consolidation-c32642883319d7202a1b295b.webp}\n\nIn the figure, \\(ABCD\\) is a parallelogram. \\(E\\) and \\(F\\) are points lying on \\(BD\\) such that \\(\\angle AEF = \\angle CFE\\). Prove that \\(AECF\\) is a parallelogram.",
+   "options": null,
+   "figures": [
+    "consolidation-c32642883319d7202a1b295b.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-5dc3ba1348c6e71e15d94053.webp",
+   "question": "\\includegraphics[width=202px]{consolidation-bc9d54fb48b384dddcf84db6.webp}\n\n圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\)、\\(F\\)、\\(G\\) 和 \\(H\\) 分別是 \\(AB\\)、\\(BC\\)、\\(CD\\) 和 \\(AD\\) 的中點。證明 \\(EFGH\\) 是一個平行四邊形。",
+   "options": null,
+   "figures": [
+    "consolidation-bc9d54fb48b384dddcf84db6.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-dd149a456cd246b6237e5c44.webp",
+   "question": "\\includegraphics[width=209px]{consolidation-4e88856589014302113f6649.webp}\n\nIn the figure, \\(ABCD\\) is a parallelogram. \\(E\\), \\(F\\), \\(G\\) and \\(H\\) are the mid-points of \\(AB\\), \\(BC\\), \\(CD\\) and \\(AD\\) respectively. Prove that \\(EFGH\\) is a parallelogram.",
+   "options": null,
+   "figures": [
+    "consolidation-4e88856589014302113f6649.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-0b1c93d9586d5b06841e8145.webp",
+   "question": "\\includegraphics[width=209px]{consolidation-7e08ab5e7d2101d3024e5506.webp}\n\n圖中，\\(ABED\\) 是一個四邊形，其中 \\(AB = AE = AD\\)。\\(C\\) 是 \\(BE\\) 上的一點。\\(AE\\) 與 \\(CD\\) 相交於 \\(F\\) 點，使 \\(\\triangle ABE \\sim \\triangle FDA\\)。\n\n(a) 證明 \\(ABCD\\) 是一個平行四邊形。\n\n(b) \\underline{逸藍}宣稱 \\(ABCD\\) 是一個菱形。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-7e08ab5e7d2101d3024e5506.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-53bc8b359f45263b5002e366.webp",
+   "question": "\\includegraphics[width=209px]{consolidation-635fe47430519738151cea6d.webp}\n\nIn the figure, \\(ABED\\) is a quadrilateral where \\(AB = AE = AD\\). \\(C\\) is a point lying on \\(BE\\). \\(AE\\) and \\(CD\\) intersect at point \\(F\\) such that \\(\\triangle ABE \\sim \\triangle FDA\\).\n\n(a) Prove that \\(ABCD\\) is a parallelogram.\n\n(b) Daniel claims that \\(ABCD\\) is a rhombus. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-635fe47430519738151cea6d.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-239e429662a68adbbe1ae0a0.webp",
+   "question": "\\includegraphics[width=187px]{consolidation-3592eba0a1e43791a7f2c6e9.webp}\n\n圖中，\\(ABCD\\) 是一個菱形。\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。\\(F\\) 和 \\(G\\) 是 \\(AC\\) 上的點，使 \\(EF = EG\\)。\n\n(a) 證明 \\(BGDF\\) 是一個平行四邊形。\n\n(b) \\underline{靖相}宣稱 \\(BGDF\\) 是一個菱形。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-3592eba0a1e43791a7f2c6e9.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-227d000f18073703f8c4a0d8.webp",
+   "question": "\\includegraphics[width=201px]{consolidation-d729222d4dd0cd170a03d640.webp}\n\nIn the figure, \\(ABCD\\) is a rhombus. \\(AC\\) and \\(BD\\) intersect at point \\(E\\). \\(F\\) and \\(G\\) are points lying on \\(AC\\) such that \\(EF = EG\\).\n\n(a) Prove that \\(BGDF\\) is a parallelogram.\n\n(b) Phoenix claims that \\(BGDF\\) is a rhombus. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-d729222d4dd0cd170a03d640.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-f649e00d18f60f6622dd0d98.webp",
+   "question": "\\includegraphics[width=176px]{consolidation-5c8373089232b503bddba871.webp}\n\n圖中，\\(\\triangle ABC\\) 是一個直角三角形，其中 \\(\\angle ABC = 90^\\circ\\)。\\(E\\) 是 \\(AB\\) 上的一點。\\(ED\\) 與 \\(AC\\) 相交於 \\(F\\) 點，使 \\(\\triangle ABC \\sim \\triangle CDF\\)。證明 \\(BCDE\\) 是一個長方形。",
+   "options": null,
+   "figures": [
+    "consolidation-5c8373089232b503bddba871.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f4b15dfb0595c9e1195c1c0c.webp",
+   "question": "\\includegraphics[width=176px]{consolidation-a60badeebefaff51b0a5a6ae.webp}\n\nIn the figure, \\(\\triangle ABC\\) is a right-angled triangle where \\(\\angle ABC = 90^\\circ\\). \\(E\\) is a point lying on \\(AB\\). \\(ED\\) and \\(AC\\) intersect at point \\(F\\) such that \\(\\triangle ABC \\sim \\triangle CDF\\). Prove that \\(BCDE\\) is a rectangle.",
+   "options": null,
+   "figures": [
+    "consolidation-a60badeebefaff51b0a5a6ae.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-a7d1b01da48bd78139b81e83.webp",
+   "question": "\\includegraphics[width=122px]{consolidation-b9b4b6345969707096548d09.webp}\n\n圖中，\\(ABCD\\) 是一個四邊形，其中 \\(\\angle ABC = \\angle ADC = 90^\\circ\\)。\\(E\\) 和 \\(F\\) 是 \\(CD\\) 上的點，使 \\(AB = EB\\)、\\(AD = ED\\) 和 \\(BF \\perp CD\\)。\n\n(a) 證明 \\(\\triangle BEF \\cong \\triangle BCF\\)。\n\n(b) 若 \\(BF = 8 \\text{ cm}\\)，利用\\((a)\\)部的結果，求四邊形 \\(ABCD\\) 的面積。",
+   "options": null,
+   "figures": [
+    "consolidation-b9b4b6345969707096548d09.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-6d3b81be136912039b145e9b.webp",
+   "question": "\\includegraphics[width=122px]{consolidation-d10237c13b1f8819c82db6e3.webp}\n\nIn the figure, \\(ABCD\\) is a quadrilateral where \\(\\angle ABC = \\angle ADC = 90^\\circ\\). \\(E\\) and \\(F\\) are points lying on \\(CD\\) such that \\(AB = EB\\), \\(AD = ED\\) and \\(BF \\perp CD\\).\n\n(a) Prove that \\(\\triangle BEF \\cong \\triangle BCF\\).\n\n(b) If \\(BF = 8 \\text{ cm}\\), using the result in \\((a)\\), find the area of quadrilateral \\(ABCD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-d10237c13b1f8819c82db6e3.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-a892dcd68f8fbb12f943111d.webp",
+   "question": "\\includegraphics[width=212px]{consolidation-ba2ff9e21ed48a077b9465c6.webp}\n\n圖中，\\(ABCD\\) 是一個菱形。\\(E\\) 和 \\(F\\) 分別是 \\(AC\\) 和 \\(AD\\) 上的點，使 \\(EF \\parallel CD\\)。證明 \\(\\triangle AEF\\) 是一個等腰三角形。",
+   "options": null,
+   "figures": [
+    "consolidation-ba2ff9e21ed48a077b9465c6.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-23b1b76077fc5e888d9ee2f6.webp",
+   "question": "\\includegraphics[width=212px]{consolidation-282841e20a74d16f0753ac39.webp}\n\nIn the figure, \\(ABCD\\) is a rhombus. \\(E\\) and \\(F\\) are points lying on \\(AC\\) and \\(AD\\) respectively such that \\(EF \\parallel CD\\). Prove that \\(\\triangle AEF\\) is an isosceles triangle.",
+   "options": null,
+   "figures": [
+    "consolidation-282841e20a74d16f0753ac39.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-a74a47efe6841f6aa42ee60c.webp",
+   "question": "\\includegraphics[width=160px]{consolidation-7bfe8f4bd10dcbe66097b911.webp}\n\n圖中，\\(ABCDEF\\) 是一個六邊形。\\(ACDF\\) 和 \\(BCEF\\) 都是平行四邊形。\\(AC\\) 與 \\(BF\\) 相交於 \\(G\\) 點，而 \\(CE\\) 與 \\(DF\\) 相交於 \\(H\\) 點。\n\n(a) 證明 \\(\\triangle ABC \\cong \\triangle DEF\\)。\n\n(b) 由此，或用其他方法，證明 \\(AB \\parallel ED\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-7bfe8f4bd10dcbe66097b911.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-04ebfd69c64d88802428ec0b.webp",
+   "question": "\\includegraphics[width=169px]{consolidation-86efdef9dd31b529ddf554ce.webp}\n\nIn the figure, \\(ABCDEF\\) is a hexagon. \\(ACDF\\) and \\(BCEF\\) are parallelograms. \\(AC\\) and \\(BF\\) intersect at point \\(G\\) while \\(CE\\) and \\(DF\\) intersect at point \\(H\\).\n\n(a) Prove that \\(\\triangle ABC \\cong \\triangle DEF\\).\n\n(b) Hence, or otherwise, prove that \\(AB \\parallel ED\\).",
+   "options": null,
+   "figures": [
+    "consolidation-86efdef9dd31b529ddf554ce.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-f36eb9a00e60c6dd38af99cd.webp",
+   "question": "\\includegraphics[width=240px]{consolidation-78a16149bb91a4720a5454ee.webp}\n\n圖中，\\(ABCD\\) 是一個正方形。\\(E\\) 是 \\(AC\\) 上的一點。\\(DE\\) 的延線與 \\(BC\\) 相交於 \\(G\\) 點，且與 \\(AB\\) 的延線相交於 \\(F\\) 點。\\(H\\) 是 \\(DF\\) 上的一點，使 \\(BH = FH\\)。證明 \\(EB \\perp BH\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-78a16149bb91a4720a5454ee.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-4b7e996dfdc96a42d38216e9.webp",
+   "question": "\\includegraphics[width=206px]{consolidation-0d45281a5194ba14a14abc7b.webp}\n\nIn the figure, \\(ABCD\\) is a square. \\(E\\) is a point lying on \\(AC\\). \\(DE\\) produced cuts \\(BC\\) at point \\(G\\) and meets \\(AB\\) produced at point \\(F\\). \\(H\\) is a point lying on \\(DF\\) such that \\(BH = FH\\). Prove that \\(EB \\perp BH\\).",
+   "options": null,
+   "figures": [
+    "consolidation-0d45281a5194ba14a14abc7b.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q32": {
+  "zh-HK": {
+   "replaces": "consolidation-1846679a5448779be2580e5e.webp",
+   "question": "\\includegraphics[width=136px]{consolidation-1fdf4f49ef1e18e387da31c4.webp}\n\n圖中，\\(ABCD\\) 是一個正方形。\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。\\(F\\) 是 \\(CE\\) 的中點。\\(BF\\) 的延線與 \\(CD\\) 相交於 \\(G\\) 點。證明 \\(\\angle FEG = \\angle FBE\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-1fdf4f49ef1e18e387da31c4.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9b3d0c85c4f0810d2db99638.webp",
+   "question": "\\includegraphics[width=154px]{consolidation-295e1b77114f60fdb092b5e4.webp}\n\nIn the figure, \\(ABCD\\) is a square. \\(AC\\) and \\(BD\\) intersect at point \\(E\\). \\(F\\) is the mid-point of \\(CE\\). \\(BF\\) is produced to meet \\(CD\\) at point \\(G\\). Prove that \\(\\angle FEG = \\angle FBE\\).",
+   "options": null,
+   "figures": [
+    "consolidation-295e1b77114f60fdb092b5e4.webp"
+   ]
+  }
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "C2B-11-S2-Q42": {
+  "zh-HK": {
+   "replaces": "consolidation-42f63146ddafb34b2a7cac9b.webp",
+   "question": "圖中，\\(AD\\) 與 \\(BE\\) 相交於 \\(C\\) 點。求 \\(\\angle ACE\\)。\n\n\\includegraphics[width=133px]{consolidation-e482312c01a72c83739428de.webp}",
+   "options": {
+    "A": "\\(90^\\circ\\)",
+    "B": "\\(105^\\circ\\)",
+    "C": "\\(108^\\circ\\)",
+    "D": "\\(110^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-e482312c01a72c83739428de.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-6aae014782270a0c55ba7bce.webp",
+   "question": "In the figure, \\(AD\\) and \\(BE\\) intersect at point \\(C\\). Find \\(\\angle ACE\\).\n\n\\includegraphics[width=134px]{consolidation-d82e01e6298944edf5233618.webp}",
+   "options": {
+    "A": "\\(90^\\circ\\)",
+    "B": "\\(105^\\circ\\)",
+    "C": "\\(108^\\circ\\)",
+    "D": "\\(110^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-d82e01e6298944edf5233618.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q43": {
+  "zh-HK": {
+   "replaces": "consolidation-48dae3a6374250c12e389da0.webp",
+   "question": "圖中，\\(D\\) 是 \\(AC\\) 上的一點，使 \\(AB = AD\\) 和 \\(BD = CD\\)。求 \\(BC\\)。\n\n\\includegraphics[width=178px]{consolidation-3f64cb4dfb24717e8b7fc5ec.webp}",
+   "options": {
+    "A": "\\(\\dfrac{AB}{\\sin 22.5^\\circ}\\)",
+    "B": "\\(\\dfrac{AC}{\\sin 45^\\circ}\\)",
+    "C": "\\(AC\\cos 22.5^\\circ\\)",
+    "D": "\\(\\dfrac{AB}{\\cos 45^\\circ}\\)"
+   },
+   "figures": [
+    "consolidation-3f64cb4dfb24717e8b7fc5ec.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c74d87cbc4455d77daaf3d2b.webp",
+   "question": "In the figure, \\(D\\) is a point lying on \\(AC\\) such that \\(AB = AD\\) and \\(BD = CD\\). Find \\(BC\\).\n\n\\includegraphics[width=178px]{consolidation-622f9c21eaff8722c37b81ab.webp}",
+   "options": {
+    "A": "\\(\\dfrac{AB}{\\sin 22.5^\\circ}\\)",
+    "B": "\\(\\dfrac{AC}{\\sin 45^\\circ}\\)",
+    "C": "\\(AC\\cos 22.5^\\circ\\)",
+    "D": "\\(\\dfrac{AB}{\\cos 45^\\circ}\\)"
+   },
+   "figures": [
+    "consolidation-622f9c21eaff8722c37b81ab.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-2ce4703677f1199b91245288.webp",
+   "question": "圖中，\\(D\\) 是 \\(BC\\) 上的一點，使 \\(AD \\perp BC\\)。求\n\n\\includegraphics[width=193px]{consolidation-fcd8bac28b51e5f12dee21be.webp}\n\n(a) \\(AD\\)；\n\n(b) \\(AB\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-fcd8bac28b51e5f12dee21be.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-bb5e498a45038d4fce7fd4a8.webp",
+   "question": "In the figure, \\(D\\) is a point lying on \\(BC\\) such that \\(AD \\perp BC\\). Find\n\n\\includegraphics[width=193px]{consolidation-348cc36acc40c873893e4071.webp}\n\n(a) \\(AD\\),\n\n(b) \\(AB\\).",
+   "options": null,
+   "figures": [
+    "consolidation-348cc36acc40c873893e4071.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-b19e4294d8930fa197bcfdd4.webp",
+   "question": "圖中，\\(H\\) 是 \\(QR\\) 上的一點，使 \\(PH \\perp QR\\)。求 \\(\\theta\\)。\n\n\\includegraphics[width=161px]{consolidation-42e97dd39236c802d3000dae.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-42e97dd39236c802d3000dae.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-db8c184530b657af7020f5bf.webp",
+   "question": "In the figure, \\(H\\) is a point lying on \\(QR\\) such that \\(PH \\perp QR\\). Find \\(\\theta\\).\n\n\\includegraphics[width=161px]{consolidation-2cee8b2d437673ad45b66034.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2cee8b2d437673ad45b66034.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-1eade004d47791b0a8bb341b.webp",
+   "question": "圖中，\\(C\\) 是 \\(BD\\) 上的一點，使 \\(\\angle ACB = 40^\\circ\\) 和 \\(BC = 30\\)。求\n\n\\includegraphics[width=189px]{consolidation-e0fdea5e2e9aea6ca417ebfe.webp}\n\n(a) \\(AB\\)；\n\n(b) \\(AD\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-e0fdea5e2e9aea6ca417ebfe.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-79fccbf42e30cfe168579ba3.webp",
+   "question": "In the figure, \\(C\\) is a point lying on \\(BD\\) such that \\(\\angle ACB = 40^\\circ\\) and \\(BC = 30\\). Find\n\n\\includegraphics[width=189px]{consolidation-b75c4c0f1d8d52ad421a59d2.webp}\n\n(a) \\(AB\\),\n\n(b) \\(AD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-b75c4c0f1d8d52ad421a59d2.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-8078ac6bbd799fee45a87fce.webp",
+   "question": "圖中，\\(D\\) 是 \\(AB\\) 上的一點。求 \\(\\theta\\)。\n\n\\includegraphics[width=161px]{consolidation-60bad7ed5ca943612624f8e9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-60bad7ed5ca943612624f8e9.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9ec4aed0d37bb37564ed537d.webp",
+   "question": "In the figure, \\(D\\) is a point lying on \\(AB\\). Find \\(\\theta\\).\n\n\\includegraphics[width=169px]{consolidation-6446156442b7d31c222192a9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6446156442b7d31c222192a9.webp"
+   ]
+  }
+ },
+ "C2B-11-S2-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-27dc6c393b4cd6b7428de69c.webp",
+   "question": "圖中，\\(C\\) 是 \\(BD\\) 上的一點，使 \\(\\angle DAC = 18^\\circ\\) 和 \\(\\angle CAB = 30^\\circ\\)。求 \\(AC\\)。\n\n\\includegraphics[width=153px]{consolidation-b8e9d231ed1cf46ab27fd7cc.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b8e9d231ed1cf46ab27fd7cc.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-cbe563cb4ae41c11cbfe8a2c.webp",
+   "question": "In the figure, \\(C\\) is a point lying on \\(BD\\) such that \\(\\angle DAC = 18^\\circ\\) and \\(\\angle CAB = 30^\\circ\\). Find \\(AC\\).\n\n\\includegraphics[width=154px]{consolidation-bf71a2c0597321c46ca0742f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-bf71a2c0597321c46ca0742f.webp"
+   ]
+  }
+ },
+ "C2B-11-S3-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-652684697a4c0cefa72357e3.webp",
+   "question": "已知 \\(\\sin\\theta = \\dfrac{5}{13}\\)。利用畢氏定理，求 \\(\\cos\\theta\\) 和 \\(\\tan\\theta\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-9fc759d67990a90ccac5bdce.webp",
+   "question": "It is given that \\(\\sin\\theta = \\dfrac{5}{13}\\). Find the values of \\(\\cos\\theta\\) and \\(\\tan\\theta\\) using Pythagoras' theorem.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S3-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-6519d56aaefc169ab04265f5.webp",
+   "question": "已知 \\(\\cos\\theta = \\dfrac{3}{5}\\)。利用畢氏定理，求 \\(\\sin\\theta\\) 和 \\(\\tan\\theta\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-1ee3b35a76f1af4d0253e645.webp",
+   "question": "It is given that \\(\\cos\\theta = \\dfrac{3}{5}\\). Find the values of \\(\\sin\\theta\\) and \\(\\tan\\theta\\) using Pythagoras' theorem.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S3-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-5d74e88457cfcda975f2c074.webp",
+   "question": "已知 \\(\\tan\\theta = \\sqrt{3}\\)。考慮特殊角的三角比，求 \\(\\sin\\theta\\) 和 \\(\\cos\\theta\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-4cef3026fed0f97b269ddf48.webp",
+   "question": "It is given that \\(\\tan\\theta = \\sqrt{3}\\). Find the values of \\(\\sin\\theta\\) and \\(\\cos\\theta\\) by considering trigonometric ratios of special angles.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S3-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-dac949cac7df87f851ca498c.webp",
+   "question": "求以下各題中的未知量。\n\n求 \\(x\\)。\n\n\\includegraphics[width=100px]{consolidation-471671c712a35bdf014bf071.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-471671c712a35bdf014bf071.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e36026e576e89a630d7312b7.webp",
+   "question": "In each of the following, find the unknown(s).\n\nFind \\(x\\).\n\n\\includegraphics[width=91px]{consolidation-97446f154f7b8cc53e16daea.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-97446f154f7b8cc53e16daea.webp"
+   ]
+  }
+ },
+ "C2B-11-S3-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-95cf7f5c618f3bdfbb150243.webp",
+   "question": "求以下各題中的未知量。\n\n求 \\(x\\)。\n\n\\includegraphics[width=141px]{consolidation-7ab7c655cac6ebf4ea19428a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7ab7c655cac6ebf4ea19428a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5323140b897ead2ca07aea01.webp",
+   "question": "In each of the following, find the unknown(s).\n\nFind \\(x\\).\n\n\\includegraphics[width=138px]{consolidation-5010ac81a2bc633ffd438ce7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5010ac81a2bc633ffd438ce7.webp"
+   ]
+  }
+ }
+}

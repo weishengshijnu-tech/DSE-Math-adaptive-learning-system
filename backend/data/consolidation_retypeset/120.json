@@ -1,0 +1,240 @@
+{
+ "C3B-07-S3-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-38c4e5f77477f2b5cc88d801.webp",
+   "question": "求以下各半球形的體積和總表面面積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=115px]{consolidation-69c1ac1732ac98c57de0f40e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-69c1ac1732ac98c57de0f40e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0609687eef1054a9bd0c1339.webp",
+   "question": "In each of the following, find the volume and the total surface area of the hemisphere in terms of \\(\\pi\\).\n\n\\includegraphics[width=114px]{consolidation-6c875c141b2ce4dae7ad7585.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6c875c141b2ce4dae7ad7585.webp"
+   ]
+  }
+ },
+ "C3B-07-S3-Q40": {
+  "zh-HK": {
+   "replaces": "consolidation-2cfb52044cd308610bd9c9b7.webp",
+   "question": "若一個半徑是 \\(r\\text{ cm}\\) 的半球形的體積等於一個高是 \\(h\\text{ cm}\\) 和底半徑是 \\(r\\text{ cm}\\) 直立圓錐的體積，則 \\(r : h =\\)",
+   "options": {
+    "A": "\\(1 : 2\\)",
+    "B": "\\(1 : 3\\)",
+    "C": "\\(2 : 3\\)",
+    "D": "\\(3 : 2\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-a405c7249bd5b44000fea25b.webp",
+   "question": "If the volume of a hemisphere of radius \\(r\\text{ cm}\\) is equal to the volume of a right circular cone of height \\(h\\text{ cm}\\) and base radius \\(r\\text{ cm}\\), then \\(r : h =\\)",
+   "options": {
+    "A": "\\(1 : 2\\)",
+    "B": "\\(1 : 3\\)",
+    "C": "\\(2 : 3\\)",
+    "D": "\\(3 : 2\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3B-07-S3-Q41": {
+  "zh-HK": {
+   "replaces": "consolidation-5a97a2c558a16c1003b4e60d.webp",
+   "question": "把兩個半徑都是 \\(12\\text{ cm}\\) 的實心金屬球形熔化，並重鑄成 \\(36\\) 個大小相同且底半徑都是 \\(2\\text{ cm}\\) 的實心直立圓柱。求該圓柱的高。",
+   "options": {
+    "A": "\\(8\\text{ cm}\\)",
+    "B": "\\(16\\text{ cm}\\)",
+    "C": "\\(32\\text{ cm}\\)",
+    "D": "\\(576\\text{ cm}\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-934f02c3addbc8744261a94d.webp",
+   "question": "Two solid metal spheres of radius \\(12\\text{ cm}\\) are melted and recast into \\(36\\) identical solid right circular cylinders of base radius \\(2\\text{ cm}\\). Find the height of the circular cylinder.",
+   "options": {
+    "A": "\\(8\\text{ cm}\\)",
+    "B": "\\(16\\text{ cm}\\)",
+    "C": "\\(32\\text{ cm}\\)",
+    "D": "\\(576\\text{ cm}\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3B-07-S3-Q42": {
+  "zh-HK": {
+   "replaces": "consolidation-ad5d44ea07e2da52175ad0d9.webp",
+   "question": "圖中所示的立體由一個直立圓錐和一個半球形組成，它們有共同的底。求該立體的總表面面積。\n\n\\includegraphics[width=125px]{consolidation-0a6850fa10354870d19c75b7.webp}",
+   "options": {
+    "A": "\\(1006.5\\pi\\text{ cm}^2\\)",
+    "B": "\\(1080.75\\pi\\text{ cm}^2\\)",
+    "C": "\\(1625.25\\pi\\text{ cm}^2\\)",
+    "D": "\\(5535.75\\pi\\text{ cm}^2\\)"
+   },
+   "figures": [
+    "consolidation-0a6850fa10354870d19c75b7.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d7619eadec87ac46a07927f8.webp",
+   "question": "The figure shows a solid which consists of a right circular cone and a hemisphere with a common base. Find the total surface area of the solid.\n\n\\includegraphics[width=125px]{consolidation-4068575fd9233174c2a709ce.webp}",
+   "options": {
+    "A": "\\(1006.5\\pi\\text{ cm}^2\\)",
+    "B": "\\(1080.75\\pi\\text{ cm}^2\\)",
+    "C": "\\(1625.25\\pi\\text{ cm}^2\\)",
+    "D": "\\(5535.75\\pi\\text{ cm}^2\\)"
+   },
+   "figures": [
+    "consolidation-4068575fd9233174c2a709ce.webp"
+   ]
+  }
+ },
+ "C3B-07-S3-Q43": {
+  "zh-HK": {
+   "replaces": "consolidation-e3a39b7ba617ae8b3170f74c.webp",
+   "question": "圖中所示的立體由兩個半球形組成。較大的半球形的半徑等於較小的半球形的直徑。求該立體的總表面面積。\n\n\\includegraphics[width=133px]{consolidation-06f337a2ca3e5ce86fc8d9bc.webp}",
+   "options": {
+    "A": "\\(40\\pi\\text{ cm}^2\\)",
+    "B": "\\(44\\pi\\text{ cm}^2\\)",
+    "C": "\\(52\\pi\\text{ cm}^2\\)",
+    "D": "\\(56\\pi\\text{ cm}^2\\)"
+   },
+   "figures": [
+    "consolidation-06f337a2ca3e5ce86fc8d9bc.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2f699683ed568156d88c82b6.webp",
+   "question": "The figure shows a solid which is formed by two hemispheres. The radius of the larger hemisphere is equal to the diameter of the smaller hemisphere. Find the total surface area of the solid.\n\n\\includegraphics[width=133px]{consolidation-19715f5764e3a06d95cdd30d.webp}",
+   "options": {
+    "A": "\\(40\\pi\\text{ cm}^2\\)",
+    "B": "\\(44\\pi\\text{ cm}^2\\)",
+    "C": "\\(52\\pi\\text{ cm}^2\\)",
+    "D": "\\(56\\pi\\text{ cm}^2\\)"
+   },
+   "figures": [
+    "consolidation-19715f5764e3a06d95cdd30d.webp"
+   ]
+  }
+ },
+ "C3B-07-S3-Q44": {
+  "zh-HK": {
+   "replaces": "consolidation-c91abc2e3bfa062118accf9a.webp",
+   "question": "圖中所示的立體由兩個半球形和一個直立圓柱組成，它們有共同的底。以下何者必為正確？\n\n\\includegraphics[width=143px]{consolidation-22af335588c1366f1d66ceac.webp}\n\nI. 該立體的總表面面積 \\(= 6\\pi r\\text{ cm}^2\\)\n\nII. 該立體的體積 \\(= \\dfrac{7}{3}\\pi r^3\\text{ cm}^3\\)",
+   "options": {
+    "A": "只有 \\(\\text{I}\\)",
+    "B": "只有 \\(\\text{II}\\)",
+    "C": "\\(\\text{I}\\) 及 \\(\\text{II}\\)",
+    "D": "以上皆非"
+   },
+   "figures": [
+    "consolidation-22af335588c1366f1d66ceac.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5020a718b01c0a67cbcaae77.webp",
+   "question": "The figure shows a solid which consists of two hemispheres and a right circular cylinder with the same base. Which of the following must be true?\n\n\\includegraphics[width=143px]{consolidation-b5791481202ac60dff4aba62.webp}\n\nI. The total surface area of the solid \\(= 6\\pi r\\text{ cm}^2\\)\n\nII. The volume of the solid \\(= \\dfrac{7}{3}\\pi r^3\\text{ cm}^3\\)",
+   "options": {
+    "A": "\\(\\text{I}\\) only",
+    "B": "\\(\\text{II}\\) only",
+    "C": "\\(\\text{I}\\) and \\(\\text{II}\\)",
+    "D": "None of the above"
+   },
+   "figures": [
+    "consolidation-b5791481202ac60dff4aba62.webp"
+   ]
+  }
+ },
+ "C3B-07-S3-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-9f18bb3cf2deabec38706e56.webp",
+   "question": "若一個球形的體積是 \\(36\\pi\\text{ cm}^3\\)，求它的半徑。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-cf418a6ce2d64a0bb018f19d.webp",
+   "question": "If the volume of a sphere is \\(36\\pi\\text{ cm}^3\\), find its radius.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S3-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-e90f34f88b229ee7ebbf3714.webp",
+   "question": "把一個半球形切成 \\(6\\) 等份，每份的體積是 \\(24\\pi\\text{ cm}^3\\)。求該半球形的半徑。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-9b68631f74a49a49c788e234.webp",
+   "question": "A hemisphere is cut into \\(6\\) equal pieces. The volume of each piece is \\(24\\pi\\text{ cm}^3\\). Find the radius of the hemisphere.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S3-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-0d194bbdf1f70b252f80f9f3.webp",
+   "question": "一個半球形的體積是 \\(2250\\pi\\text{ cm}^3\\)。求該半球形的直徑。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-2fc33bdb382664472306e9eb.webp",
+   "question": "The volume of a hemisphere is \\(2250\\pi\\text{ cm}^3\\). Find the diameter of the hemisphere.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S3-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-ef54d14f46700e055699417c.webp",
+   "question": "一個半球形底部的圓周是 \\(15\\pi\\text{ cm}\\)。求該半球形的曲面面積，答案以 \\(\\pi\\) 表示。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-568b1506951971237a9f010a.webp",
+   "question": "The base circumference of a hemisphere is \\(15\\pi\\text{ cm}\\). Find the curved surface area of the hemisphere in terms of \\(\\pi\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S3-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-94b8af2bfe3fe73f2feb3db8.webp",
+   "question": "一個球形的表面面積是 \\(225\\pi\\text{ cm}^2\\)。求該球形的直徑。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-12ba8fd8e46bc483fd78c6d6.webp",
+   "question": "The surface area of a sphere is \\(225\\pi\\text{ cm}^2\\). Find the diameter of the sphere.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-22e538cf242629ba57f5d82b.webp",
+   "question": "圖中的兩個標誌是相似圖形。\n\n\\includegraphics[width=161px]{consolidation-bb051ea4c10e44a7e7ff2bd2.webp}\n\n(a) 求小標誌的面積與大標誌的面積之比。\n\n(b) 若大標誌的面積是 \\(100.8\\text{ cm}^2\\)，求小標誌的面積。",
+   "options": null,
+   "figures": [
+    "consolidation-bb051ea4c10e44a7e7ff2bd2.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-6ace2269b43d9d5329539317.webp",
+   "question": "In the figure, the two logos are similar figures.\n\n\\includegraphics[width=161px]{consolidation-76c113db671ffb4a62b96e8b.webp}\n\n(a) Find the ratio of the area of the smaller logo to that of the larger logo.\n\n(b) If the area of the larger logo is \\(100.8\\text{ cm}^2\\), find the area of the smaller logo.",
+   "options": null,
+   "figures": [
+    "consolidation-76c113db671ffb4a62b96e8b.webp"
+   ]
+  }
+ }
+}

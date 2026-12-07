@@ -1,0 +1,152 @@
+{
+ "C2B-11-S4-Q62": {
+  "zh-HK": {
+   "replaces": "consolidation-d9985e672407f1e85662bf48.webp",
+   "question": "求 \\(\\cos^2 1^\\circ + \\sin^2 2^\\circ + \\cos^2 3^\\circ + \\sin^2 4^\\circ + \\ldots + \\sin^2 88^\\circ + \\cos^2 89^\\circ\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-80f2a45b0d071f7322804ee7.webp",
+   "question": "Find the value of \\(\\cos^2 1^\\circ + \\sin^2 2^\\circ + \\cos^2 3^\\circ + \\sin^2 4^\\circ + \\ldots + \\sin^2 88^\\circ + \\cos^2 89^\\circ\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S4-Q63": {
+  "zh-HK": {
+   "replaces": "consolidation-d4857b55abde7c6b0c44760b.webp",
+   "question": "求 \\((4^{\\sin 18^\\circ})^{\\sin 18^\\circ}(4^{\\sin 72^\\circ})^{\\sin 72^\\circ}\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-bebc39c35c598b3a3a69510e.webp",
+   "question": "Find the value of \\((4^{\\sin 18^\\circ})^{\\sin 18^\\circ}(4^{\\sin 72^\\circ})^{\\sin 72^\\circ}\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S4-Q64": {
+  "zh-HK": {
+   "replaces": "consolidation-975eb3d5db531bd4964c591b.webp",
+   "question": "已知 \\(\\sin(A + B) \\equiv \\sin A\\cos B + \\cos A\\sin B\\)。以根式表示 \\(\\cos 15^\\circ\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-af523fff86f69e4239b07b67.webp",
+   "question": "It is given that \\(\\sin(A + B) \\equiv \\sin A\\cos B + \\cos A\\sin B\\). Express the value of \\(\\cos 15^\\circ\\) in surd form.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S4-Q67": {
+  "zh-HK": {
+   "replaces": "consolidation-27380e5c716636115832d67b.webp",
+   "question": "若 \\(0^\\circ < \\theta < 90^\\circ\\)，下列何者必為正確？\n\nI. \\(\\sin^2\\theta + \\sin^2(90^\\circ - \\theta) = 1\\)\n\nII. \\(\\cos\\theta - \\cos(90^\\circ - \\theta) < 0\\)\n\nIII. \\(\\tan\\theta\\tan(90^\\circ - \\theta) = 1\\)",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-e2500b1737697cec6ead45d0.webp",
+   "question": "If \\(0^\\circ < \\theta < 90^\\circ\\), which of the following must be true?\n\nI. \\(\\sin^2\\theta + \\sin^2(90^\\circ - \\theta) = 1\\)\n\nII. \\(\\cos\\theta - \\cos(90^\\circ - \\theta) < 0\\)\n\nIII. \\(\\tan\\theta\\tan(90^\\circ - \\theta) = 1\\)",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": []
+  }
+ },
+ "C2B-11-S4-Q69": {
+  "zh-HK": {
+   "replaces": "consolidation-184432b2c6e1e0c9b0b2e137.webp",
+   "question": "若 \\(\\sin(90^\\circ - \\theta) = \\dfrac{3}{8}\\)，則 \\(\\dfrac{\\tan\\theta\\sin\\theta}{1-\\cos^2\\theta} =\\)",
+   "options": {
+    "A": "\\(\\dfrac{3}{8}\\)。",
+    "B": "\\(\\dfrac{\\sqrt{55}}{8}\\)。",
+    "C": "\\(\\dfrac{8}{3}\\)。",
+    "D": "\\(\\dfrac{8}{\\sqrt{55}}\\)。"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-15a0ab1043a058a3aa3d0367.webp",
+   "question": "If \\(\\sin(90^\\circ - \\theta) = \\dfrac{3}{8}\\), then \\(\\dfrac{\\tan\\theta\\sin\\theta}{1-\\cos^2\\theta} =\\)",
+   "options": {
+    "A": "\\(\\dfrac{3}{8}\\).",
+    "B": "\\(\\dfrac{\\sqrt{55}}{8}\\).",
+    "C": "\\(\\dfrac{8}{3}\\).",
+    "D": "\\(\\dfrac{8}{\\sqrt{55}}\\)."
+   },
+   "figures": []
+  }
+ },
+ "C2B-12-S1-Q1": {
+  "en": {
+   "replaces": "consolidation-de30dc0a0bf92f56a0f4add3.webp",
+   "question": "The diameter of a circle is \\(12\\ \\mathrm{m}\\). Find the circumference and the area of the circle in terms of \\(\\pi\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S1-Q10": {
+  "en": {
+   "replaces": "consolidation-22aaf8e048b3d2c661888d4a.webp",
+   "question": "In each of the following, find the area of the shaded region.\n\n\\includegraphics[width=126px]{consolidation-485ab1d4ef8884ee86dbde86.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-485ab1d4ef8884ee86dbde86.webp"
+   ]
+  }
+ },
+ "C2B-12-S1-Q11": {
+  "en": {
+   "replaces": "consolidation-7acbb44a569d5b397ea973a8.webp",
+   "question": "In each of the following, find the area of the shaded region.\n\n\\includegraphics[width=102px]{consolidation-c94eb4986980f472b040f77d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c94eb4986980f472b040f77d.webp"
+   ]
+  }
+ },
+ "C2B-12-S1-Q12": {
+  "en": {
+   "replaces": "consolidation-4233a624c2d6251a5e910587.webp",
+   "question": "\\(P\\) and \\(Q\\) are two circles. The circumference of \\(P\\) is \\(17\\pi\\ \\mathrm{cm}\\). The circumference of \\(Q\\) is \\(8\\pi\\ \\mathrm{cm}\\) longer than that of \\(P\\). Find the diameter of \\(Q\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S1-Q13": {
+  "en": {
+   "replaces": "consolidation-7fb86c10f84320e728b84825.webp",
+   "question": "\\(A\\) and \\(B\\) are two circles. The circumference of \\(A\\) is \\(32\\pi\\ \\mathrm{cm}\\). The circumference of \\(B\\) is \\(14\\pi\\ \\mathrm{cm}\\) shorter than that of \\(A\\). Find the radius of \\(B\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S1-Q14": {
+  "en": {
+   "replaces": "consolidation-bce565cf8514e26e0ed14a73.webp",
+   "question": "The circumference of a circular coaster is \\(8\\pi\\ \\mathrm{cm}\\). Find the area of the coaster in terms of \\(\\pi\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S1-Q15": {
+  "en": {
+   "replaces": "consolidation-df48dac46e12a6a0226228b6.webp",
+   "question": "If a wire of length \\(68\\pi\\ \\mathrm{cm}\\) is bent into a circle, find the area of the circle in terms of \\(\\pi\\).",
+   "options": null,
+   "figures": []
+  }
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "C2B-12-S3-Q44": {
+  "en": {
+   "replaces": "consolidation-62d06a8d5e4436a5bba8fd6c.webp",
+   "question": "If the base radius and the volume of a right circular cylinder are \\(4 \\mathrm{cm}\\) and \\(16\\pi \\mathrm{cm}^3\\) respectively, then the curved surface area of the cylinder is",
+   "options": {
+    "A": "\\(4\\pi \\mathrm{cm}^2\\)",
+    "B": "\\(8\\pi \\mathrm{cm}^2\\)",
+    "C": "\\(16\\pi \\mathrm{cm}^2\\)",
+    "D": "\\(32\\pi \\mathrm{cm}^2\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2B-12-S3-Q45": {
+  "en": {
+   "replaces": "consolidation-a4d57dfebcba90c61e3844bf.webp",
+   "question": "Consider two right circular cylinders \\(P\\) and \\(Q\\) with equal volume. If the base area of \\(P\\) is twice that of \\(Q\\), then the ratio of the height of \\(P\\) to the height of \\(Q\\) is",
+   "options": {
+    "A": "\\(1 : 2\\)",
+    "B": "\\(1 : \\sqrt{2}\\)",
+    "C": "\\(\\sqrt{2} : 1\\)",
+    "D": "\\(2 : 1\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2B-12-S3-Q46": {
+  "en": {
+   "replaces": "consolidation-cfa4e23d85e5af0ba51fd39e.webp",
+   "question": "A metal right circular cylinder of base radius \\(6 \\mathrm{cm}\\) and height \\(6 \\mathrm{cm}\\) is melted and recast into \\(18\\) identical small right circular cylinders each of height \\(3 \\mathrm{cm}\\). The curved surface area of each small cylinder is",
+   "options": {
+    "A": "\\(3\\pi \\mathrm{cm}^2\\)",
+    "B": "\\(6\\pi \\mathrm{cm}^2\\)",
+    "C": "\\(12\\pi \\mathrm{cm}^2\\)",
+    "D": "\\(18\\pi \\mathrm{cm}^2\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2B-12-S3-Q47": {
+  "en": {
+   "replaces": "consolidation-951b026bf0c465051f91e79e.webp",
+   "question": "Consider a right circular cylinder \\(P\\). If its base radius is doubled and the height is halved, which of the following must be true?\n\nI. The base area of \\(P\\) is doubled.\n\nII. The curved surface area of \\(P\\) remains unchanged.\n\nIII. The volume of \\(P\\) is doubled.",
+   "options": {
+    "A": "I only",
+    "B": "II only",
+    "C": "I and III only",
+    "D": "II and III only"
+   },
+   "figures": []
+  }
+ },
+ "C2B-12-S3-Q48": {
+  "en": {
+   "replaces": "consolidation-e69240bd3a4602452930222f.webp",
+   "question": "The figure shows a solid which has uniform cross sections and its base is a part of a circle with centre \\(O\\) and radius \\(4 \\mathrm{cm}\\). \\(A\\) and \\(B\\) are points lying on the circumference of the circle such that \\(\\angle AOB = 135^\\circ\\). Find the total surface area of the solid correct to 3 significant figures.\n\n\\includegraphics[width=170px]{consolidation-60fa470ca531e7ae46eead1d.webp}",
+   "options": {
+    "A": "\\(74.1 \\mathrm{cm}^2\\)",
+    "B": "\\(94.2 \\mathrm{cm}^2\\)",
+    "C": "\\(168 \\mathrm{cm}^2\\)",
+    "D": "\\(213 \\mathrm{cm}^2\\)"
+   },
+   "figures": [
+    "consolidation-60fa470ca531e7ae46eead1d.webp"
+   ]
+  }
+ },
+ "C2B-12-S3-Q5": {
+  "en": {
+   "replaces": "consolidation-8f34575035ed52fc4e7cec95.webp",
+   "question": "Find the volume and the total surface area of the cylinder shown in terms of \\(\\pi\\).\n\n\\includegraphics[width=143px]{consolidation-f96d0db360868b5d13688816.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f96d0db360868b5d13688816.webp"
+   ]
+  }
+ },
+ "C2B-12-S3-Q6": {
+  "en": {
+   "replaces": "consolidation-2598c1d6a8f57b49ffcc58ce.webp",
+   "question": "Find the volume and the total surface area of the cylinder shown in terms of \\(\\pi\\).\n\n\\includegraphics[width=122px]{consolidation-7afbdf3c3e1d7b06ec54d9ad.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7afbdf3c3e1d7b06ec54d9ad.webp"
+   ]
+  }
+ },
+ "C2B-12-S3-Q7": {
+  "en": {
+   "replaces": "consolidation-055a7a76d5a745575f3f8be8.webp",
+   "question": "The base radius and the volume of a circular cylinder are \\(3 \\mathrm{m}\\) and \\(72\\pi \\mathrm{m}^3\\) respectively. The height of the circular cylinder is \\(h \\mathrm{m}\\). Find the value of \\(h\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S3-Q8": {
+  "en": {
+   "replaces": "consolidation-ffe539b1fc642b5c3f935bfa.webp",
+   "question": "The height and the volume of a circular cylinder are \\(8 \\mathrm{cm}\\) and \\(200\\pi \\mathrm{cm}^3\\) respectively. The base radius of the circular cylinder is \\(r \\mathrm{cm}\\). Find the value of \\(r\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-12-S3-Q9": {
+  "en": {
+   "replaces": "consolidation-390bffb801b531eb049cdc01.webp",
+   "question": "The height and the curved surface area of a right circular cylinder are \\(8 \\mathrm{cm}\\) and \\(80\\pi \\mathrm{cm}^2\\) respectively. The volume of the cylinder is \\(V \\mathrm{cm}^3\\). Find the value of \\(V\\) in terms of \\(\\pi\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3A-04-S1-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-856d62d4bf0a6036e1c1ef96.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個平行四邊形。求未知量。\n\n\\includegraphics[width=182px]{consolidation-b969c85361a2572175792a4c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b969c85361a2572175792a4c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-fe72b4cfa64b7d1984abdf98.webp",
+   "question": "In each of the following, \\(ABCD\\) is a parallelogram. Find the unknown(s).\n\n\\includegraphics[width=178px]{consolidation-460b196c560053fa82fa5bcf.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-460b196c560053fa82fa5bcf.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-4a769bf3dde85c3b7e1da455.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 是 \\(CD\\) 上的一點。\n\n\\includegraphics[width=189px]{consolidation-632cc12f3efd8d4f62e36c94.webp}\n\n求 \\(\\angle ABC\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-632cc12f3efd8d4f62e36c94.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3b956328f12ff0266fc26da7.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(E\\) is a point lying on \\(CD\\).\n\n\\includegraphics[width=192px]{consolidation-04429fb6e4bec93828d63505.webp}\n\nFind \\(\\angle ABC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-04429fb6e4bec93828d63505.webp"
+   ]
+  }
+ }
+}

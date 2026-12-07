@@ -1,0 +1,154 @@
+{
+ "C3A-06-S2-Q37": {
+  "en": {
+   "replaces": "consolidation-109c6477e38c4b06981a2576.webp",
+   "question": "Which of the following about \\(\\triangle ABC\\) must be true?\n\nI. The centroid of \\(\\triangle ABC\\) lies inside \\(\\triangle ABC\\).\n\nII. The circumcentre of \\(\\triangle ABC\\) is equidistant from the vertices \\(A\\), \\(B\\) and \\(C\\).\n\nIII. The incentre of \\(\\triangle ABC\\) is equidistant from the sides \\(AB\\), \\(BC\\) and \\(CA\\).",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": []
+  }
+ },
+ "C3A-06-S2-Q38": {
+  "en": {
+   "replaces": "consolidation-820b2e0d39212fdefbe30b91.webp",
+   "question": "In the figure, \\(BDC\\) is a straight line and \\(AD\\) is the perpendicular bisector of \\(BC\\). \\(E\\) is a point on \\(AD\\) such that \\(\\angle ABE = \\angle CBE = 30^\\circ\\). Which of the following are true?\n\n\\includegraphics[width=134px]{consolidation-c5857d30aaab6d29fe90b7be.webp}\n\nI. \\(E\\) is the circumcentre of \\(\\triangle ABC\\).\n\nII. \\(A\\) is the orthocentre of \\(\\triangle BCE\\).\n\nIII. Area of \\(\\triangle ABE\\) = area of \\(\\triangle BCE\\).",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": [
+    "consolidation-c5857d30aaab6d29fe90b7be.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q4": {
+  "en": {
+   "replaces": "consolidation-c4df1fccabc8e5956b8ae760.webp",
+   "question": "In the figure, \\(G\\) is the centroid of \\(\\triangle ABC\\). \\(CG\\) and \\(BG\\) are produced to meet \\(AB\\) and \\(AC\\) at \\(D\\) and \\(E\\) respectively. It is given that \\(AB = AC\\), \\(AD = 7\\mathrm{\\ cm}\\) and the perimeter of \\(\\triangle ABC\\) is \\(40\\mathrm{\\ cm}\\). Find \\(BC\\).\n\n\\includegraphics[width=140px]{consolidation-e03af9ed213b776a3bff4192.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e03af9ed213b776a3bff4192.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q5": {
+  "en": {
+   "replaces": "consolidation-59eb5407c21cff0641a2ab53.webp",
+   "question": "In the figure, \\(H\\) is the orthocentre of \\(\\triangle ABC\\). If \\(\\angle ACH = 36^\\circ\\), find \\(\\angle BAC\\).\n\n\\includegraphics[width=146px]{consolidation-c86b0851fbbf96faf9fa20de.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c86b0851fbbf96faf9fa20de.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q6": {
+  "en": {
+   "replaces": "consolidation-d2350badcf42d454c114b0a0.webp",
+   "question": "In the figure, \\(O\\) is the circumcentre of \\(\\triangle ABC\\). \\(D\\) and \\(E\\) are the mid-points of \\(AB\\) and \\(BC\\) respectively. If \\(AD = 60\\mathrm{\\ cm}\\), \\(OD = 25\\mathrm{\\ cm}\\) and \\(OE = 33\\mathrm{\\ cm}\\), find \\(CE\\).\n\n\\includegraphics[width=138px]{consolidation-18261167f7f89b6500609b52.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-18261167f7f89b6500609b52.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q7": {
+  "en": {
+   "replaces": "consolidation-f9e7f3fd8452f6f36b9f48d7.webp",
+   "question": "In the figure, \\(H\\) is the orthocentre of \\(\\triangle ABC\\). \\(CH\\) and \\(BH\\) are produced to meet \\(AB\\) and \\(AC\\) at \\(D\\) and \\(E\\) respectively. If \\(DH = EH\\), prove that \\(\\triangle BCH\\) is an isosceles triangle.\n\n\\includegraphics[width=140px]{consolidation-e7025ac72429b3274413a562.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e7025ac72429b3274413a562.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q8": {
+  "en": {
+   "replaces": "consolidation-05f383626bcfa61bb0f3918a.webp",
+   "question": "In the figure, \\(G\\) is the centroid of \\(\\triangle PQR\\). \\(PG\\), \\(QG\\) and \\(RG\\) are produced to meet \\(QR\\), \\(PR\\) and \\(PQ\\) at \\(X\\), \\(Y\\) and \\(Z\\) respectively. If \\(PY = 24\\mathrm{\\ cm}\\), \\(XR = 26\\mathrm{\\ cm}\\) and \\(\\angle QPR = 90^\\circ\\), find \\(PZ\\).\n\n\\includegraphics[width=182px]{consolidation-a380980d2581f1a2de85e42b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a380980d2581f1a2de85e42b.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q9": {
+  "en": {
+   "replaces": "consolidation-5d188d728f3fdc77550e3cfa.webp",
+   "question": "In the figure, \\(G\\) is the centroid of \\(\\triangle ABC\\). \\(AG\\) is produced to meet \\(BC\\) at \\(D\\). It is given that \\(BG = CG\\). Is \\(\\triangle ABC\\) an isosceles triangle? Explain your answer.\n\n\\includegraphics[width=136px]{consolidation-b2edaba377e95eded4ddb3f1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b2edaba377e95eded4ddb3f1.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-078e4c0c535b1cea9ce8d89e.webp",
+   "question": "求以下各角錐的體積。\n\n\\includegraphics[width=161px]{consolidation-56ff39e05487a12640fb6a8d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-56ff39e05487a12640fb6a8d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f74439e552afaa740e26f8da.webp",
+   "question": "Find the volume of each of the following pyramids.\n\n\\includegraphics[width=164px]{consolidation-ea2a308ceec55f747186b850.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ea2a308ceec55f747186b850.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-c3e249b02ede75e0f87314fa.webp",
+   "question": "一個角錐的高是 \\(12\\mathrm{\\ cm}\\)。若該角錐的體積是 \\(144\\mathrm{\\ cm}^3\\)，求該角錐的底面積。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-2167c0d16ccbb9ed358d4c55.webp",
+   "question": "The height of a pyramid is \\(12\\mathrm{\\ cm}\\). If the volume of the pyramid is \\(144\\mathrm{\\ cm}^3\\), find the base area of the pyramid.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S1-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-ea8321c78f2605cf4b2d027f.webp",
+   "question": "一個角錐的高和體積分別是 \\(4\\mathrm{\\ cm}\\) 和 \\(48\\mathrm{\\ cm}^3\\)。若該角錐的底是一個等邊三角形，求底的邊長。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-557b568d81b5efbf8994db8c.webp",
+   "question": "The height and the volume of a pyramid are \\(4\\mathrm{\\ cm}\\) and \\(48\\mathrm{\\ cm}^3\\) respectively. If the base of the pyramid is an equilateral triangle, find the length of a side of the base.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S1-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-010460c5c56f2bd3ccad3c7e.webp",
+   "question": "圖中所示為一個直立角錐 \\(VPQRS\\)，它的底是一個正方形。\\(\\triangle VQR\\) 的高是 \\(8\\mathrm{\\ cm}\\)。求該角錐的總表面面積。\n\n\\includegraphics[width=196px]{consolidation-049596902e34143a02cadd06.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-049596902e34143a02cadd06.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b5e24370786161ac5ed589ff.webp",
+   "question": "The figure shows a right pyramid \\(VPQRS\\) with a square base. The height of \\(\\triangle VQR\\) is \\(8\\mathrm{\\ cm}\\). Find the total surface area of the pyramid.\n\n\\includegraphics[width=192px]{consolidation-3557699c4a23acb06e5e3728.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3557699c4a23acb06e5e3728.webp"
+   ]
+  }
+ }
+}

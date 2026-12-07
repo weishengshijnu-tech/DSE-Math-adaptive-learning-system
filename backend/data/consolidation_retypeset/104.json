@@ -1,0 +1,122 @@
+{
+ "C3A-06-S1-Q20": {
+  "en": {
+   "replaces": "consolidation-340fc04c4058f67c04c02cc1.webp",
+   "question": "In the figure, \\(AB\\) is an altitude of \\(\\triangle ABC\\). \\(D\\) and \\(E\\) are points lying on \\(AC\\) and \\(BC\\) respectively such that \\(DE\\) is the perpendicular bisector of \\(AC\\).\n\n\\includegraphics[width=154px]{consolidation-4706054a06b9a54a42b47738.webp}\n\n(a) Prove that \\(AE = CE\\).\n\n(b) If \\(\\angle AEC = 122^\\circ\\), find \\(\\angle BAC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-4706054a06b9a54a42b47738.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q21": {
+  "en": {
+   "replaces": "consolidation-6338b4e2bbf427f2c4edd885.webp",
+   "question": "In the figure, \\(D\\) is a point lying on \\(AB\\) such that \\(CD\\) is the angle bisector of \\(\\angle ACB\\). \\(E\\) is a point lying on \\(AC\\) such that \\(CE = DE\\). It is given that \\(AD = CD\\). Prove that \\(\\triangle ADE \\sim \\triangle CBD\\).\n\n\\includegraphics[width=167px]{consolidation-6f8e51726d1d355d49349e91.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6f8e51726d1d355d49349e91.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q22": {
+  "en": {
+   "replaces": "consolidation-ecbc55e6122aec4859fd0b7b.webp",
+   "question": "In the figure, \\(E\\) is a point lying on \\(AB\\) such that \\(AD \\parallel EC\\). \\(BD\\) and \\(CE\\) intersect at \\(F\\). It is given that \\(AB = BD\\) and \\(\\angle ABC = \\angle BDC\\). Prove that \\(CE\\) is the angle bisector of \\(\\angle BCD\\).\n\n\\includegraphics[width=137px]{consolidation-0ee58698f8f38163fea23ff6.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0ee58698f8f38163fea23ff6.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q23": {
+  "en": {
+   "replaces": "consolidation-59cd13f919c46b06e9e22be6.webp",
+   "question": "In the figure, \\(AC\\) and \\(BD\\) intersect at \\(E\\). It is given that \\(AB = AD\\) and \\(AE\\) is a median of \\(\\triangle BAD\\). Is \\(\\triangle BCD\\) an isosceles triangle? Explain your answer.\n\n\\includegraphics[width=140px]{consolidation-616691e40e0f440cec9880d4.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-616691e40e0f440cec9880d4.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q24": {
+  "en": {
+   "replaces": "consolidation-4b6c9a9fe7d009a724ac7993.webp",
+   "question": "In the figure, \\(AC\\) and \\(BD\\) intersect at \\(E\\). It is given that \\(\\angle ACB = \\angle CAB\\) and \\(AC\\) is the perpendicular bisector of \\(BD\\). If \\(AC = 32\\text{ cm}\\) and \\(BD = 60\\text{ cm}\\), find the perimeter of the quadrilateral \\(ABCD\\).\n\n\\includegraphics[width=166px]{consolidation-2abb6e581ee1f11d8e58a4f1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2abb6e581ee1f11d8e58a4f1.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q25": {
+  "en": {
+   "replaces": "consolidation-8c425a07a4ea9c6e62cd3f07.webp",
+   "question": "In the figure, \\(D\\) is a point lying inside \\(\\triangle ABC\\) such that \\(AD = BD\\). It is given that \\(AC = BC\\).\n\n\\includegraphics[width=150px]{consolidation-2690d9a3b5c90d5ea6fe1f17.webp}\n\n(a) Prove that \\(CD\\) is the angle bisector of \\(\\angle ACB\\).\n\n(b) Suppose that \\(\\angle ACB = 36^\\circ\\) and \\(\\angle ADC = 122^\\circ\\). Find \\(\\angle ABD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-2690d9a3b5c90d5ea6fe1f17.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q26": {
+  "en": {
+   "replaces": "consolidation-7d644476edf2903f48703d66.webp",
+   "question": "In the figure, \\(ABC\\) and \\(CFD\\) are straight lines. \\(BE\\) and \\(BF\\) are the angle bisectors of \\(\\angle ABD\\) and \\(\\angle CBD\\) respectively. It is given that \\(BE \\parallel CD\\). Prove that \\(BF\\) is the perpendicular bisector of \\(CD\\).\n\n\\includegraphics[width=170px]{consolidation-16bdb0c3b55a27ac300ebd4b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-16bdb0c3b55a27ac300ebd4b.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q27": {
+  "en": {
+   "replaces": "consolidation-3bdc799fd05c7f70fbce0d24.webp",
+   "question": "The figure shows \\(\\triangle ABC\\). \\(D\\) and \\(E\\) are points lying on \\(AC\\) and \\(BC\\) respectively such that \\(DE\\) is the perpendicular bisector of \\(AC\\). It is given that \\(CE = 75\\text{ cm}\\) and \\(DE = 45\\text{ cm}\\).\n\n\\includegraphics[width=161px]{consolidation-c5c8e6ee5df2b81ecd4e29fb.webp}\n\n(a) Find \\(AC\\).\n\n(b) Suppose that \\(AB\\) is an altitude of \\(\\triangle ABC\\). Find \\(BE\\).",
+   "options": null,
+   "figures": [
+    "consolidation-c5c8e6ee5df2b81ecd4e29fb.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q28": {
+  "en": {
+   "replaces": "consolidation-1181ca072be3ae1181995656.webp",
+   "question": "In the figure, \\(AB = BC = CD\\). \\(AC\\) and \\(BD\\) intersect at \\(E\\). It is given that \\(BD\\) is the angle bisector of \\(\\angle ABC\\).\n\n\\includegraphics[width=158px]{consolidation-9c6c30e3264381cd899c440b.webp}\n\n(a) Prove that \\(AC\\) is the angle bisector of \\(\\angle BCD\\).\n\n(b) Someone claims that \\(ABCD\\) is a rhombus. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-9c6c30e3264381cd899c440b.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q29": {
+  "en": {
+   "replaces": "consolidation-e97e2e3b200b1aa328b2621c.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. Diagonals \\(AC\\) and \\(BD\\) intersect at \\(E\\). It is given that \\(EM\\) is a median of \\(\\triangle ADE\\).\n\n\\includegraphics[width=157px]{consolidation-3a57fce39f091a855ed49a6f.webp}\n\n(a) Prove that \\(AB \\parallel ME\\).\n\n(b) \\(ME\\) is produced to meet \\(BC\\) at \\(N\\). Prove that \\(EN\\) is a median of \\(\\triangle BCE\\).",
+   "options": null,
+   "figures": [
+    "consolidation-3a57fce39f091a855ed49a6f.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q3": {
+  "en": {
+   "replaces": "consolidation-565d1ca97ea93c05b7f7115b.webp",
+   "question": "In the figure, \\(S\\) is a point lying on \\(QR\\) such that \\(PS\\) is a median of \\(\\triangle PQR\\). If the area of \\(\\triangle PRS\\) is \\(19\\text{ cm}^2\\), find the area of \\(\\triangle PQR\\).\n\n\\includegraphics[width=152px]{consolidation-4c2424ba73f49dae66dd17d1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4c2424ba73f49dae66dd17d1.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q30": {
+  "en": {
+   "replaces": "consolidation-1234505990ff76b074dbf1ba.webp",
+   "question": "In the figure, \\(D\\) is a point lying on \\(AB\\) such that \\(CD\\) is the median of \\(\\triangle ABC\\). \\(E\\) is a point lying on \\(BC\\) such that \\(DE\\) is the perpendicular bisector of \\(BC\\). Prove that \\(AC\\) is an altitude of \\(\\triangle ABC\\).\n\n\\includegraphics[width=157px]{consolidation-c602ebac4aa3161005f80ee8.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c602ebac4aa3161005f80ee8.webp"
+   ]
+  }
+ }
+}

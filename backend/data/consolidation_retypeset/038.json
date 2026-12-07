@@ -1,0 +1,154 @@
+{
+ "C2A-07-S1-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-b80a7d4ed62896d797015499.webp",
+   "question": "以下數據是某籌款活動中一組義工的年齡（以歲為單位）：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline\n\\(21\\) & \\(23\\) & \\(25\\) & \\(31\\) & \\(30\\) & \\(35\\) & \\(39\\) & \\(23\\) \\\\ \\hline\n\\(22\\) & \\(34\\) & \\(40\\) & \\(24\\) & \\(21\\) & \\(32\\) & \\(23\\) & \\(26\\) \\\\ \\hline\n\\end{tabular}\n\n(a) 製作一個包括組界和組中點的頻數分佈表。以 \\(21 - 25\\) 歲為第一個組區間、\\(26 - 30\\) 歲為第二個組區間，如此類推。\n\n(b) 製作一個直方圖來表達以上數據。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-3ac57de7409dc75faef4aad8.webp",
+   "question": "The following data show the ages of a group of volunteers in a fundraising event.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline\n\\(21\\) & \\(23\\) & \\(25\\) & \\(31\\) & \\(30\\) & \\(35\\) & \\(39\\) & \\(23\\) \\\\ \\hline\n\\(22\\) & \\(34\\) & \\(40\\) & \\(24\\) & \\(21\\) & \\(32\\) & \\(23\\) & \\(26\\) \\\\ \\hline\n\\end{tabular}\n\n(a) Using \\(21 - 25\\), \\(26 - 30\\), etc. as the class intervals, construct a frequency distribution table including class boundaries and class marks.\n\n(b) Draw a histogram to present the data.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S1-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-e31dc81fd1eedfbdce5f668e.webp",
+   "question": "以下數據是某學校各課室的噪音水平（準確至最接近的 \\(\\mathrm{dB}\\)）：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|}\\hline\n\\(45\\) & \\(46\\) & \\(38\\) & \\(52\\) & \\(62\\) & \\(60\\) & \\(62\\) \\\\ \\hline\n\\(46\\) & \\(40\\) & \\(35\\) & \\(37\\) & \\(55\\) & \\(64\\) & \\(54\\) \\\\ \\hline\n\\(50\\) & \\(51\\) & \\(48\\) & \\(56\\) & \\(51\\) & \\(63\\) & \\(57\\) \\\\ \\hline\n\\end{tabular}\n\n(a) 製作一個包括組界和組中點的頻數分佈表。以 \\(35 - 39\\,\\mathrm{dB}\\) 為第一個組區間、\\(40 - 44\\,\\mathrm{dB}\\) 為第二個組區間，如此類推。\n\n(b) 製作一個頻數多邊形來表達以上數據。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-3b6e5732ed7b82eb3cb5293a.webp",
+   "question": "The following data show the noise levels (correct to the nearest \\(\\mathrm{dB}\\)) in the classrooms of a school.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|}\\hline\n\\(45\\) & \\(46\\) & \\(38\\) & \\(52\\) & \\(62\\) & \\(60\\) & \\(62\\) \\\\ \\hline\n\\(46\\) & \\(40\\) & \\(35\\) & \\(37\\) & \\(55\\) & \\(64\\) & \\(54\\) \\\\ \\hline\n\\(50\\) & \\(51\\) & \\(48\\) & \\(56\\) & \\(51\\) & \\(63\\) & \\(57\\) \\\\ \\hline\n\\end{tabular}\n\n(a) Using \\(35\\,\\mathrm{dB} - 39\\,\\mathrm{dB}\\), \\(40\\,\\mathrm{dB} - 44\\,\\mathrm{dB}\\), etc. as the class intervals, construct a frequency distribution table including class boundaries and class marks.\n\n(b) Draw a frequency polygon to present the data.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S1-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-a53e2fff88abe649a46430a8.webp",
+   "question": "以下數據是某袋子中石塊的體積（準確至最接近的 \\(0.1\\,\\mathrm{cm}^3\\)）：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline\n\\(2.3\\) & \\(3.6\\) & \\(4.5\\) & \\(2.9\\) & \\(2.8\\) & \\(3.1\\) & \\(2.8\\) & \\(3.6\\) \\\\ \\hline\n\\(2.8\\) & \\(2.0\\) & \\(4.3\\) & \\(4.0\\) & \\(4.2\\) & \\(3.5\\) & \\(2.4\\) & \\(3.2\\) \\\\ \\hline\n\\(3.7\\) & \\(2.8\\) & \\(3.0\\) & \\(4.7\\) & \\(4.1\\) & \\(3.9\\) & \\(2.1\\) & \\(2.6\\) \\\\ \\hline\n\\end{tabular}\n\n(a) 製作一個包括組界和組中點的頻數分佈表。以 \\(2.0 - 2.4\\,\\mathrm{cm}^3\\) 為第一個組區間、\\(2.5 - 2.9\\,\\mathrm{cm}^3\\) 為第二個組區間，如此類推。\n\n(b) 製作一個頻數多邊形來表達以上數據。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-c8e65606a7b42d00076c468b.webp",
+   "question": "The following data show the volumes (correct to the nearest \\(0.1\\,\\mathrm{cm}^3\\)) of the small stones in a bag.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline\n\\(2.3\\) & \\(3.6\\) & \\(4.5\\) & \\(2.9\\) & \\(2.8\\) & \\(3.1\\) & \\(2.8\\) & \\(3.6\\) \\\\ \\hline\n\\(2.8\\) & \\(2.0\\) & \\(4.3\\) & \\(4.0\\) & \\(4.2\\) & \\(3.5\\) & \\(2.4\\) & \\(3.2\\) \\\\ \\hline\n\\(3.7\\) & \\(2.8\\) & \\(3.0\\) & \\(4.7\\) & \\(4.1\\) & \\(3.9\\) & \\(2.1\\) & \\(2.6\\) \\\\ \\hline\n\\end{tabular}\n\n(a) Using \\(2.0 - 2.4\\,\\mathrm{cm}^3\\), \\(2.5 - 2.9\\,\\mathrm{cm}^3\\) etc. as the class intervals, construct a frequency distribution table including class boundaries and class marks.\n\n(b) Draw a frequency polygon to present the data.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S2-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-44982bafa42645767366d1a9.webp",
+   "question": "完成以下累積頻數表。\n\n\\begin{tabular}{|c|c|}\\hline\n組區間 & 頻數 \\\\ \\hline\n\\(141 - 150\\) & \\(4\\) \\\\ \\hline\n\\(151 - 160\\) & \\(8\\) \\\\ \\hline\n\\(161 - 170\\) & \\(10\\) \\\\ \\hline\n\\(171 - 180\\) & \\(7\\) \\\\ \\hline\n\\(181 - 190\\) & \\(3\\) \\\\ \\hline\n\\end{tabular}\n\n\\begin{tabular}{|c|c|}\\hline\n數據少於 & 累積頻數 \\\\ \\hline\n\\(140.5\\) & \\(0\\) \\\\ \\hline\n\\(150.5\\) &  \\\\ \\hline\n\\(160.5\\) &  \\\\ \\hline\n\\(170.5\\) &  \\\\ \\hline\n\\(180.5\\) &  \\\\ \\hline\n\\(190.5\\) &  \\\\ \\hline\n\\end{tabular}",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-6fcec6ae9a996a21d1fb163e.webp",
+   "question": "Complete the following cumulative frequency table.\n\n\\begin{tabular}{|c|c|}\\hline\nClass interval & Frequency \\\\ \\hline\n\\(141 - 150\\) & \\(4\\) \\\\ \\hline\n\\(151 - 160\\) & \\(8\\) \\\\ \\hline\n\\(161 - 170\\) & \\(10\\) \\\\ \\hline\n\\(171 - 180\\) & \\(7\\) \\\\ \\hline\n\\(181 - 190\\) & \\(3\\) \\\\ \\hline\n\\end{tabular}\n\n\\begin{tabular}{|c|c|}\\hline\nData less than & Cumulative frequency \\\\ \\hline\n\\(140.5\\) & \\(0\\) \\\\ \\hline\n\\(150.5\\) &  \\\\ \\hline\n\\(160.5\\) &  \\\\ \\hline\n\\(170.5\\) &  \\\\ \\hline\n\\(180.5\\) &  \\\\ \\hline\n\\(190.5\\) &  \\\\ \\hline\n\\end{tabular}",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S2-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-89cb9a528b9da7d7eb79f76e.webp",
+   "question": "以下數據是某城鎮過去 \\(24\\) 天的每日平均氣溫（準確至最接近的 \\(0.1^\\circ\\mathrm{C}\\)）：\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline\n\\(12.2\\) & \\(13.8\\) & \\(10.6\\) & \\(14.5\\) & \\(12.7\\) & \\(11.0\\) & \\(10.4\\) & \\(12.3\\) \\\\ \\hline\n\\(14.2\\) & \\(13.1\\) & \\(12.5\\) & \\(12.6\\) & \\(11.7\\) & \\(11.4\\) & \\(13.2\\) & \\(13.0\\) \\\\ \\hline\n\\(12.9\\) & \\(11.3\\) & \\(12.2\\) & \\(11.1\\) & \\(14.9\\) & \\(10.7\\) & \\(14.6\\) & \\(12.4\\) \\\\ \\hline\n\\end{tabular}\n\n製作一個合適的累積頻數多邊形來表達以上數據。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-81501c786e0a72fdbc0d7739.webp",
+   "question": "The following data show the daily average temperatures (correct to the nearest \\(0.1^\\circ\\mathrm{C}\\)) of a town in the past \\(24\\) days.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline\n\\(12.2\\) & \\(13.8\\) & \\(10.6\\) & \\(14.5\\) & \\(12.7\\) & \\(11.0\\) & \\(10.4\\) & \\(12.3\\) \\\\ \\hline\n\\(14.2\\) & \\(13.1\\) & \\(12.5\\) & \\(12.6\\) & \\(11.7\\) & \\(11.4\\) & \\(13.2\\) & \\(13.0\\) \\\\ \\hline\n\\(12.9\\) & \\(11.3\\) & \\(12.2\\) & \\(11.1\\) & \\(14.9\\) & \\(10.7\\) & \\(14.6\\) & \\(12.4\\) \\\\ \\hline\n\\end{tabular}\n\nDraw a suitable cumulative frequency polygon to present the above data.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S2-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-bf500268c371ed324dff7d87.webp",
+   "question": "以下累積頻數分佈表顯示某商店售出的智能電話的售價（準確至最接近的元）的分佈：\n\n\\begin{tabular}{|c|c|}\\hline\n售價少於 (\\$) & 累積頻數 \\\\ \\hline\n\\(2000.5\\) & \\(0\\) \\\\ \\hline\n\\(3000.5\\) & \\(7\\) \\\\ \\hline\n\\(4000.5\\) & \\(10\\) \\\\ \\hline\n\\(5000.5\\) & \\(15\\) \\\\ \\hline\n\\(6000.5\\) & \\(17\\) \\\\ \\hline\n\\end{tabular}\n\n(a) 製作一個包括組界和組中點的頻數分佈表。\n\n(b) 根據 \\((a)\\) 部所得的頻數分佈表，製作一個頻數多邊形。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-85d2ced3552fc0c71e919db5.webp",
+   "question": "The following cumulative frequency table shows the distribution of the prices (correct to the nearest dollar) of smartphones sold in a shop.\n\n\\begin{tabular}{|c|c|}\\hline\nPrice less than (\\$) & Cumulative frequency \\\\ \\hline\n\\(2000.5\\) & \\(0\\) \\\\ \\hline\n\\(3000.5\\) & \\(7\\) \\\\ \\hline\n\\(4000.5\\) & \\(10\\) \\\\ \\hline\n\\(5000.5\\) & \\(15\\) \\\\ \\hline\n\\(6000.5\\) & \\(17\\) \\\\ \\hline\n\\end{tabular}\n\n(a) Construct a frequency distribution table including class boundaries and class marks.\n\n(b) Draw a frequency polygon according to the frequency distribution table obtained in \\((a)\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S2-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-805130c6aa2f4a4724ad860c.webp",
+   "question": "以下累積頻數曲線顯示受訪者對於某公司的滿意度評分的分佈：\n\n\\includegraphics[width=364px]{consolidation-25da2b29a9fd37757fbea62a.webp}\n\n(a) 求評分的中位數和下四分位數。\n\n(b) 求評分的第 \\(62.5\\) 個百分位數。\n\n(c) 有多少名受訪者給予該公司 \\(44.5\\) 分或以上？",
+   "options": null,
+   "figures": [
+    "consolidation-25da2b29a9fd37757fbea62a.webp"
+   ]
+  }
+ },
+ "C2A-07-S2-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-fc5e42e19dc54c657fe647af.webp",
+   "question": "下表顯示某健身中心的 \\(50\\) 名會員上月使用健身室的時間（準確至最接近的小時）的分佈：\n\n\\begin{tabular}{|c|c|}\\hline\n時間 (小時) & 頻數 \\\\ \\hline\n\\(16 - 20\\) & \\(6\\) \\\\ \\hline\n\\(21 - 25\\) &  \\\\ \\hline\n\\(26 - 30\\) & \\(9\\) \\\\ \\hline\n\\(31 - 35\\) &  \\\\ \\hline\n\\(36 - 40\\) & \\(10\\) \\\\ \\hline\n\\(41 - 45\\) &  \\\\ \\hline\n\\end{tabular}\n\n\\begin{tabular}{|c|c|}\\hline\n時間少於 (小時) & 累積頻數 \\\\ \\hline\n\\(15.5\\) & \\(0\\) \\\\ \\hline\n &  \\\\ \\hline\n & \\(18\\) \\\\ \\hline\n &  \\\\ \\hline\n & \\(36\\) \\\\ \\hline\n &  \\\\ \\hline\n\\(45.5\\) &  \\\\ \\hline\n\\end{tabular}\n\n(a) 完成上表。\n\n(b) 求上月使用健身室少於 \\(30.5\\) 小時的會員佔整體的百分數。\n\n(c) 求上月使用健身室至少 \\(25.5\\) 小時的會員佔整體的百分數。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-6393a8b52073fe7be989668a.webp",
+   "question": "The following table shows the distribution of the times (correct to the nearest \\(\\mathrm{h}\\)) that \\(50\\) members spent exercising in a gym room last month.\n\n\\begin{tabular}{|c|c|}\\hline\nTime (\\(\\mathrm{h}\\)) & Frequency \\\\ \\hline\n\\(16 - 20\\) & \\(6\\) \\\\ \\hline\n\\(21 - 25\\) &  \\\\ \\hline\n\\(26 - 30\\) & \\(9\\) \\\\ \\hline\n\\(31 - 35\\) &  \\\\ \\hline\n\\(36 - 40\\) & \\(10\\) \\\\ \\hline\n\\(41 - 45\\) &  \\\\ \\hline\n\\end{tabular}\n\n\\begin{tabular}{|c|c|}\\hline\nTime less than (\\(\\mathrm{h}\\)) & Cumulative frequency \\\\ \\hline\n\\(15.5\\) & \\(0\\) \\\\ \\hline\n &  \\\\ \\hline\n & \\(18\\) \\\\ \\hline\n &  \\\\ \\hline\n & \\(36\\) \\\\ \\hline\n &  \\\\ \\hline\n\\(45.5\\) &  \\\\ \\hline\n\\end{tabular}\n\n(a) Complete the above tables.\n\n(b) Find the percentage of the members who spent less than \\(30.5\\) hours exercising in the gym room last month.\n\n(c) Find the percentage of the members who spent at least \\(25.5\\) hours exercising in the gym room last month.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S2-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-c4ec76e0961d43dbd30c81b1.webp",
+   "question": "下表顯示 \\(25\\) 名學生完成 \\(400\\,\\mathrm{m}\\) 賽跑所需的時間（準確至最接近的秒）的分佈：\n\n\\begin{tabular}{|c|c|}\\hline\n時間 (秒) & 頻數 \\\\ \\hline\n\\(61 - 65\\) & \\(2\\) \\\\ \\hline\n &  \\\\ \\hline\n & \\(4\\) \\\\ \\hline\n &  \\\\ \\hline\n & \\(8\\) \\\\ \\hline\n &  \\\\ \\hline\n\\end{tabular}\n\n\\begin{tabular}{|c|c|}\\hline\n時間少於 (秒) & 累積頻數 \\\\ \\hline\n\\(60.5\\) & \\(0\\) \\\\ \\hline\n &  \\\\ \\hline\n & \\(5\\) \\\\ \\hline\n &  \\\\ \\hline\n & \\(15\\) \\\\ \\hline\n\\(85.5\\) &  \\\\ \\hline\n\\(90.5\\) &  \\\\ \\hline\n\\end{tabular}\n\n(a) 完成上表。\n\n(b) 求以少於 \\(70.5\\) 秒的時間完成賽跑的學生佔整體的百分數。\n\n(c) 求以 \\(85.5\\) 秒或以上的時間完成賽跑的學生佔整體的百分數。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-2efe499ed32ee8960de6706e.webp",
+   "question": "The following table shows the distribution of the times taken (correct to the nearest \\(\\mathrm{s}\\)) by \\(25\\) students to finish a \\(400\\,\\mathrm{m}\\) run.\n\n\\begin{tabular}{|c|c|}\\hline\nTime (\\(\\mathrm{s}\\)) & Frequency \\\\ \\hline\n\\(61 - 65\\) & \\(2\\) \\\\ \\hline\n &  \\\\ \\hline\n & \\(4\\) \\\\ \\hline\n &  \\\\ \\hline\n & \\(8\\) \\\\ \\hline\n &  \\\\ \\hline\n\\end{tabular}\n\n\\begin{tabular}{|c|c|}\\hline\nTime less than (\\(\\mathrm{s}\\)) & Cumulative frequency \\\\ \\hline\n\\(60.5\\) & \\(0\\) \\\\ \\hline\n &  \\\\ \\hline\n & \\(5\\) \\\\ \\hline\n &  \\\\ \\hline\n & \\(15\\) \\\\ \\hline\n\\(85.5\\) &  \\\\ \\hline\n\\(90.5\\) &  \\\\ \\hline\n\\end{tabular}\n\n(a) Complete the above tables.\n\n(b) Find the percentage of the students who finished the run in less than \\(70.5\\,\\mathrm{s}\\).\n\n(c) Find the percentage of the students who finished the run in \\(85.5\\,\\mathrm{s}\\) or more.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2A-07-S2-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-b315b2d80f400333199a9783.webp",
+   "question": "以下累積頻數多邊形顯示某診所中 \\(45\\) 名病人量得的血壓下壓（準確至最接近的 \\(\\mathrm{mmHg}\\)）的分佈：\n\n\\includegraphics[width=371px]{consolidation-7319cadcdfd2713b90c7a4e6.webp}\n\n(a) 製作一個包括組界和組中點的頻數分佈表。\n\n(b) 根據 \\((a)\\) 部所得的頻數分佈表，製作一個頻數多邊形。",
+   "options": null,
+   "figures": [
+    "consolidation-7319cadcdfd2713b90c7a4e6.webp"
+   ]
+  }
+ },
+ "C2A-07-S2-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-43632f58727b91493dd66569.webp",
+   "question": "以下累積頻數多邊形顯示某班學生的身高（準確至最接近的 \\(\\mathrm{cm}\\)）的分佈：\n\n\\includegraphics[width=369px]{consolidation-68cd8dea723c461e5d9cb7cb.webp}\n\n(a) 該班共有多少名學生？\n\n(b) 求該班學生身高的中位數。\n\n(c) 漢文宣稱有少於三分之一的學生的身高是至少 \\(165.5\\,\\mathrm{cm}\\)。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-68cd8dea723c461e5d9cb7cb.webp"
+   ]
+  }
+ },
+ "C2A-07-S2-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-b1336a6bb10fb1d2b0d01d86.webp",
+   "question": "以下累積頻數多邊形顯示某商店中貯物櫃的高度（準確至最接近的 \\(\\mathrm{cm}\\)）的分佈：\n\n\\includegraphics[width=364px]{consolidation-b2c63d2b6dea98235ba3b100.webp}\n\n(a) 該商店共有多少個貯物櫃？\n\n(b) 求貯物櫃高度的中位數、下四分位數及上四分位數。\n\n(c) 若最高的 \\(12.5\\%\\) 的貯物櫃附設送貨服務，求附設送貨服務的貯物櫃的最小可能高度。",
+   "options": null,
+   "figures": [
+    "consolidation-b2c63d2b6dea98235ba3b100.webp"
+   ]
+  }
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "C3A-05-S1-Q40": {
+  "zh-HK": {
+   "replaces": "consolidation-1796869c2aeea413c668bf50.webp",
+   "question": "圖中，\\(AB \\parallel CD\\)。\\(E\\) 是 \\(AC\\) 上的一點。下列何者必為正確？\n\n\\includegraphics[width=259px]{consolidation-2230cba7ac2ce19eefd0903c.webp}",
+   "options": {
+    "A": "\\(a + b + c = 180^\\circ\\)",
+    "B": "\\(a - b + c = 180^\\circ\\)",
+    "C": "\\(b + c - a = 180^\\circ\\)",
+    "D": "\\(a + b = c\\)"
+   },
+   "figures": [
+    "consolidation-2230cba7ac2ce19eefd0903c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-63a00aedc94624883d2f359b.webp",
+   "question": "In the figure, \\(AB \\parallel CD\\). \\(E\\) is a point lying on \\(AC\\). Which of the following must be true?\n\n\\includegraphics[width=259px]{consolidation-bb438ad8f04b7df394020b5e.webp}",
+   "options": {
+    "A": "\\(a + b + c = 180^\\circ\\)",
+    "B": "\\(a - b + c = 180^\\circ\\)",
+    "C": "\\(b + c - a = 180^\\circ\\)",
+    "D": "\\(a + b = c\\)"
+   },
+   "figures": [
+    "consolidation-bb438ad8f04b7df394020b5e.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q41": {
+  "zh-HK": {
+   "replaces": "consolidation-73b9974aba2203241cf1a187.webp",
+   "question": "圖中，\\(AB \\parallel DE\\)。下列何者必為正確？\n\nI. \\(a + b - c = 180^\\circ\\)\n\nII. \\(a + b + c = 270^\\circ\\)\n\nIII. \\(b + c = a\\)\n\n\\includegraphics[width=224px]{consolidation-355113ce688852ab11a6bc81.webp}",
+   "options": {
+    "A": "只有 I",
+    "B": "只有 III",
+    "C": "只有 I 及 II",
+    "D": "只有 II 及 III"
+   },
+   "figures": [
+    "consolidation-355113ce688852ab11a6bc81.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a721e68e063f074b6b260041.webp",
+   "question": "In the figure, \\(AB \\parallel DE\\). Which of the following must be true?\n\nI. \\(a + b - c = 180^\\circ\\)\n\nII. \\(a + b + c = 270^\\circ\\)\n\nIII. \\(b + c = a\\)\n\n\\includegraphics[width=224px]{consolidation-6bc9087d1e1740a6219d1d5b.webp}",
+   "options": {
+    "A": "I only",
+    "B": "III only",
+    "C": "I and II only",
+    "D": "II and III only"
+   },
+   "figures": [
+    "consolidation-6bc9087d1e1740a6219d1d5b.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q42": {
+  "zh-HK": {
+   "replaces": "consolidation-72153a7b3503ed03b4a6350b.webp",
+   "question": "圖中，\\(E\\) 和 \\(F\\) 都是 \\(AB\\) 上的點。\\(CE\\) 與 \\(DF\\) 相交於 \\(G\\) 點。若 \\(\\triangle ADF \\cong \\triangle EBC\\)，下列何者必為正確？\n\nI. \\(AD \\parallel EC\\)\n\nII. \\(\\triangle EBC \\sim \\triangle EGF\\)\n\nIII. \\(\\angle DGC = \\angle EBC\\)\n\n\\includegraphics[width=278px]{consolidation-98ccfc2f2358d884af4fac87.webp}",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "figures": [
+    "consolidation-98ccfc2f2358d884af4fac87.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2abe10005e1d9e7777b0d408.webp",
+   "question": "In the figure, \\(E\\) and \\(F\\) are points lying on \\(AB\\). \\(CE\\) and \\(DF\\) intersect at point \\(G\\). If \\(\\triangle ADF \\cong \\triangle EBC\\), which of the following must be true?\n\nI. \\(AD \\parallel EC\\)\n\nII. \\(\\triangle EBC \\sim \\triangle EGF\\)\n\nIII. \\(\\angle DGC = \\angle EBC\\)\n\n\\includegraphics[width=278px]{consolidation-a0cd4d90f4f2d2afe6c543aa.webp}",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": [
+    "consolidation-a0cd4d90f4f2d2afe6c543aa.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q43": {
+  "zh-HK": {
+   "replaces": "consolidation-54ef6eddf765dfb9fe90f6d4.webp",
+   "question": "圖中，\\(E\\) 是 \\(BC\\) 上的一點，使 \\(AB \\parallel DE\\)。\\(AC\\) 與 \\(DE\\) 相交於 \\(F\\) 點。若 \\(AC = BC\\) 和 \\(DE = DC\\)，下列何者必為正確？\n\nI. \\(\\triangle ABC \\sim \\triangle EFC\\)\n\nII. \\(\\triangle ABC \\cong \\triangle ECD\\)\n\nIII. \\(\\triangle EFC \\sim \\triangle ECD\\)\n\n\\includegraphics[width=186px]{consolidation-49b0f2270419aff85196b1cb.webp}",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "figures": [
+    "consolidation-49b0f2270419aff85196b1cb.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8ffddf6a93477658dd0a5e25.webp",
+   "question": "In the figure, \\(E\\) is a point lying on \\(BC\\) such that \\(AB \\parallel DE\\). \\(AC\\) and \\(DE\\) intersect at point \\(F\\). If \\(AC = BC\\) and \\(DE = DC\\), which of the following must be true?\n\nI. \\(\\triangle ABC \\sim \\triangle EFC\\)\n\nII. \\(\\triangle ABC \\cong \\triangle ECD\\)\n\nIII. \\(\\triangle EFC \\sim \\triangle ECD\\)\n\n\\includegraphics[width=186px]{consolidation-c69a2a9ff7aeca15c94f1061.webp}",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": [
+    "consolidation-c69a2a9ff7aeca15c94f1061.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q44": {
+  "zh-HK": {
+   "replaces": "consolidation-af3ce5c08f84a3bd3291b94b.webp",
+   "question": "圖中，\\(AGF\\)、\\(DGE\\)、\\(BEF\\) 和 \\(DFC\\) 都是直線。已知 \\(\\angle BAF = 90^\\circ\\)、\\(\\triangle DGF \\cong \\triangle EGF\\) 和 \\(\\triangle ABF \\sim \\triangle EDC\\)。下列何者必為正確？\n\nI. \\(AF \\perp DE\\)\n\nII. \\(AF \\parallel EC\\)\n\nIII. \\(\\triangle ECF\\) 是一個等腰三角形。\n\n\\includegraphics[width=231px]{consolidation-6dfef1122f67635fa0a60a46.webp}",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "figures": [
+    "consolidation-6dfef1122f67635fa0a60a46.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d529c44e99d88adb669cdf27.webp",
+   "question": "In the figure, \\(AGF\\), \\(DGE\\), \\(BEF\\) and \\(DFC\\) are straight lines. It is given that \\(\\angle BAF = 90^\\circ\\), \\(\\triangle DGF \\cong \\triangle EGF\\) and \\(\\triangle ABF \\sim \\triangle EDC\\). Which of the following must be true?\n\nI. \\(AF \\perp DE\\)\n\nII. \\(AF \\parallel EC\\)\n\nIII. \\(\\triangle ECF\\) is an isosceles triangle.\n\n\\includegraphics[width=231px]{consolidation-131a47d38bbd9f2ea6b69839.webp}",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": [
+    "consolidation-131a47d38bbd9f2ea6b69839.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-07c873dab62aa9656f1e83a6.webp",
+   "question": "圖中，\\(PS\\) 與 \\(QT\\) 相交於 \\(R\\) 點。證明 \\(p + q = s + t\\)。\n\n\\includegraphics[width=217px]{consolidation-a812a5434bef2f7e7e0d107f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a812a5434bef2f7e7e0d107f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-643a3e2d035703367250b13a.webp",
+   "question": "In the figure, \\(PS\\) and \\(QT\\) intersect at point \\(R\\). Prove that \\(p + q = s + t\\).\n\n\\includegraphics[width=210px]{consolidation-daabf59fd410ee035361a195.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-daabf59fd410ee035361a195.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-98bce72520f68693fe587587.webp",
+   "question": "圖中，\\(PS\\) 分別與 \\(AB\\) 和 \\(CD\\) 相交於 \\(Q\\) 點和 \\(R\\) 點，且 \\(AB \\parallel CD\\)。證明 \\(x = y\\)。\n\n\\includegraphics[width=196px]{consolidation-6f7f2ef3b7b2e9413e67d3e5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6f7f2ef3b7b2e9413e67d3e5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-514a43cfef659259c77fbf40.webp",
+   "question": "In the figure, \\(PS\\) cuts \\(AB\\) and \\(CD\\) at points \\(Q\\) and \\(R\\) respectively and \\(AB \\parallel CD\\). Prove that \\(x = y\\).\n\n\\includegraphics[width=196px]{consolidation-3e4a9e26461a194e996c4fe5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3e4a9e26461a194e996c4fe5.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-bc9967997d9af369c697fa3e.webp",
+   "question": "圖中，\\(ABDF\\) 是一條直線。若 \\(x + y = z\\)，判斷 \\(BC\\) 是否平行於 \\(DE\\)，並解釋你的答案。\n\n\\includegraphics[width=178px]{consolidation-d6a7adbddd6b9bc2e8f12786.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d6a7adbddd6b9bc2e8f12786.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e2da58415db6d3f46b541203.webp",
+   "question": "In the figure, \\(ABDF\\) is a straight line. If \\(x + y = z\\), determine whether \\(BC\\) is parallel to \\(DE\\). Explain your answer.\n\n\\includegraphics[width=182px]{consolidation-0c4834ec630370b3d9fa9062.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0c4834ec630370b3d9fa9062.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-947ccb0ae9c69fa5ae8e71c6.webp",
+   "question": "圖中，\\(AB \\parallel DC\\) 和 \\(a = 180^\\circ - b\\)。判斷 \\(BC\\) 是否平行於 \\(DE\\)，並解釋你的答案。\n\n\\includegraphics[width=209px]{consolidation-c925697ecc38e753a095e40d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c925697ecc38e753a095e40d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-35ca9c6dd3834324c53d8848.webp",
+   "question": "In the figure, \\(AB \\parallel DC\\) and \\(a = 180^\\circ - b\\). Determine whether \\(BC\\) is parallel to \\(DE\\). Explain your answer.\n\n\\includegraphics[width=203px]{consolidation-4fe90d3d3c6bdb893b9f855c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4fe90d3d3c6bdb893b9f855c.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-078d9da97e805ca6852150e3.webp",
+   "question": "圖中，\\(AB \\parallel CD \\parallel EF\\)。證明 \\(x + y = z\\)。\n\n\\includegraphics[width=241px]{consolidation-3a5c084cb555f086917ddf5b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3a5c084cb555f086917ddf5b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5d9762de6040e2756f29c8c0.webp",
+   "question": "In the figure, \\(AB \\parallel CD \\parallel EF\\). Prove that \\(x + y = z\\).\n\n\\includegraphics[width=241px]{consolidation-c8f79e89eb6cd7df119a9154.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c8f79e89eb6cd7df119a9154.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-0ca8a9cb7c01adeb04e80e4e.webp",
+   "question": "圖中所示為一個長方形 \\(ABCD\\)。\\(E\\) 和 \\(F\\) 分別是 \\(AD\\) 和 \\(BC\\) 上的點，使 \\(BFDE\\) 是一個平行四邊形。證明 \\(AE = CF\\)。\n\n\\includegraphics[width=209px]{consolidation-acdf5212ed34543540b257ce.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-acdf5212ed34543540b257ce.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-4bb62c6f61fc0c163f3d4215.webp",
+   "question": "The figure shows a rectangle \\(ABCD\\). \\(E\\) and \\(F\\) are points lying on \\(AD\\) and \\(BC\\) respectively such that \\(BFDE\\) is a parallelogram. Prove that \\(AE = CF\\).\n\n\\includegraphics[width=214px]{consolidation-0ff3fcf03544682c73c98088.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0ff3fcf03544682c73c98088.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-5397c02e5128bfec6cbf1980.webp",
+   "question": "圖中，\\(E\\) 是 \\(AD\\) 上的一點，使 \\(ABCE\\) 是一個平行四邊形。\\(BD\\) 與 \\(CE\\) 相交於 \\(F\\) 點。若 \\(F\\) 是 \\(CE\\) 的中點，證明 \\(E\\) 是 \\(AD\\) 的中點。\n\n\\includegraphics[width=192px]{consolidation-b191efa1ed6b88b2431c7910.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b191efa1ed6b88b2431c7910.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f1f969b3d2da9cbce861acbc.webp",
+   "question": "In the figure, \\(E\\) is a point lying on \\(AD\\) such that \\(ABCE\\) is a parallelogram. \\(BD\\) and \\(CE\\) intersect at point \\(F\\). If \\(F\\) is the mid-point of \\(CE\\), prove that \\(E\\) is the mid-point of \\(AD\\).\n\n\\includegraphics[width=205px]{consolidation-d2cf80e05975f1b1c00a6fb5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d2cf80e05975f1b1c00a6fb5.webp"
+   ]
+  }
+ }
+}

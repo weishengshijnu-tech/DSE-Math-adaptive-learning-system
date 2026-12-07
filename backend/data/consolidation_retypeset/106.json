@@ -1,0 +1,125 @@
+{
+ "C3A-06-S1-Q42": {
+  "en": {
+   "replaces": "consolidation-4a6daef0e6f830eb0754d32f.webp",
+   "question": "If \\(\\triangle PQR\\) is an obtuse-angled triangle, which of the following lines may lie outside \\(\\triangle PQR\\)?\n\nI. An altitude of \\(\\triangle PQR\\)\n\nII. The angle bisector of an interior angle of \\(\\triangle PQR\\)\n\nIII. A median of \\(\\triangle PQR\\)",
+   "options": {
+    "A": "I only",
+    "B": "II only",
+    "C": "I and III only",
+    "D": "II and III only"
+   },
+   "figures": []
+  }
+ },
+ "C3A-06-S1-Q5": {
+  "en": {
+   "replaces": "consolidation-47519ee2c3ba86f70ea45333.webp",
+   "question": "In the figure, \\(D\\) is a point lying on \\(BC\\) such that \\(AD\\) is an altitude of \\(\\triangle ABC\\). If \\(AC = BC\\) and \\(\\angle BAD = 25^\\circ\\), find \\(\\angle ACB\\).\n\n\\includegraphics[width=170px]{consolidation-83a88474e35ca5c4f138faaa.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-83a88474e35ca5c4f138faaa.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q6": {
+  "en": {
+   "replaces": "consolidation-b92abd30e27a363f57cc8d8f.webp",
+   "question": "In the figure, \\(D\\) is a point lying on \\(AC\\) such that \\(BD\\) is the angle bisector of \\(\\angle ABC\\). If \\(\\angle ACB = 65^\\circ\\) and \\(\\angle BAC = 77^\\circ\\), find \\(\\angle BDC\\).\n\n\\includegraphics[width=168px]{consolidation-2ee5e018113f7b626845e1f9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2ee5e018113f7b626845e1f9.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q7": {
+  "en": {
+   "replaces": "consolidation-7df7dce952a6bd54750faade.webp",
+   "question": "In the figure, \\(\\triangle PRS\\) is an equilateral triangle. \\(T\\) is a point lying on \\(QR\\) such that \\(PT\\) is the angle bisector of \\(\\angle QPR\\). If \\(PS \\parallel QR\\) and \\(\\angle PTR = 92^\\circ\\), find \\(\\angle PQR\\).\n\n\\includegraphics[width=182px]{consolidation-82a5b7837f5325a4a17dd25e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-82a5b7837f5325a4a17dd25e.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q8": {
+  "en": {
+   "replaces": "consolidation-67b123655233a2a9946be953.webp",
+   "question": "In the figure, \\(AD\\) is the perpendicular bisector of \\(BC\\). If \\(AD = 24\\text{ cm}\\) and \\(BC = 20\\text{ cm}\\), find \\(AC\\).\n\n\\includegraphics[width=161px]{consolidation-eefa348257bf62dbbcecb09d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-eefa348257bf62dbbcecb09d.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q9": {
+  "en": {
+   "replaces": "consolidation-038cd32fff6646d73c6c46a2.webp",
+   "question": "In the figure, \\(D\\) is a point lying on \\(BC\\) such that \\(AD\\) is an altitude of \\(\\triangle ABC\\). \\(E\\) is a point lying on \\(AC\\) such that \\(BE\\) is the angle bisector of \\(\\angle ABC\\). \\(AD\\) and \\(BE\\) intersect at point \\(F\\). If \\(\\angle BAC = 71^\\circ\\) and \\(\\angle ACB = 47^\\circ\\), find \\(\\angle DFE\\).\n\n\\includegraphics[width=164px]{consolidation-af244d5eba41a0cdcbb4f55d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-af244d5eba41a0cdcbb4f55d.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q1": {
+  "en": {
+   "replaces": "consolidation-17e4f0135fa32b91d612192c.webp",
+   "question": "In the figure, \\(I\\) is the incentre of \\(\\triangle ABC\\). If \\(\\angle ABI = 21^\\circ\\) and \\(\\angle ACI = 27^\\circ\\), find \\(\\angle BIC\\).\n\n\\includegraphics[width=161px]{consolidation-cbeb03b4be8e8b8598db10ac.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-cbeb03b4be8e8b8598db10ac.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q10": {
+  "en": {
+   "replaces": "consolidation-f5abb59aceb1cebe5902340a.webp",
+   "question": "In the figure, \\(O\\) is the circumcentre of \\(\\triangle ABC\\). It is given that \\(\\angle OCA = \\angle OCB = 30^\\circ\\). Is \\(\\triangle ABC\\) an equilateral triangle? Explain your answer.\n\n\\includegraphics[width=158px]{consolidation-bab99a6cd936770199189f84.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-bab99a6cd936770199189f84.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q11": {
+  "en": {
+   "replaces": "consolidation-5766c1b5d4e311e513d0c14a.webp",
+   "question": "In the figure, \\(ADB\\) and \\(AEC\\) are straight lines. \\(BE\\) and \\(CD\\) intersect at \\(F\\). It is given that \\(AD = AE\\) and \\(\\angle ABC = \\angle ACB\\). If \\(BD \\perp CD\\), prove that \\(A\\) is the orthocentre of \\(\\triangle BFC\\).\n\n\\includegraphics[width=166px]{consolidation-f5d2fab1381fa52f21363204.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f5d2fab1381fa52f21363204.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q12": {
+  "en": {
+   "replaces": "consolidation-d01dfc3f6b3b1f4cd88db0fd.webp",
+   "question": "In the figure, \\(I\\) is the incentre of \\(\\triangle ABC\\). If \\(\\angle AIC = 128^\\circ\\), find \\(\\angle ABC\\).\n\n\\includegraphics[width=182px]{consolidation-5181967a91b9351d0a3ab512.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5181967a91b9351d0a3ab512.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q13": {
+  "en": {
+   "replaces": "consolidation-b011b6eb6a20a37a856a69e7.webp",
+   "question": "In the figure, \\(I_1\\) and \\(I_2\\) are the incentres of \\(\\triangle ABC\\) and \\(\\triangle ADC\\) respectively. \\(AC\\) is a diagonal of the quadrilateral \\(ABCD\\). \\(E\\) is a point lying on \\(AC\\) such that \\(BE\\) and \\(DE\\) pass through \\(I_1\\) and \\(I_2\\) respectively. It is given that \\(\\angle BAD = 57^\\circ\\) and \\(\\angle BCD = 105^\\circ\\). Find \\(\\angle BED\\).\n\n\\includegraphics[width=160px]{consolidation-3b6648118eead5d79636d1ef.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3b6648118eead5d79636d1ef.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q14": {
+  "en": {
+   "replaces": "consolidation-650b42b4cc560a6e320d6705.webp",
+   "question": "In the figure, \\(G\\) is the centroid of \\(\\triangle ABC\\). \\(D\\) is a point lying on \\(AC\\) such that \\(BD\\) passes through \\(G\\). It is given that \\(\\angle BAC = \\angle BCA\\), \\(AB = 16\\text{ cm}\\) and \\(\\angle ABC = 120^\\circ\\). Find the area of \\(\\triangle ABC\\) in surd form.\n\n\\includegraphics[width=140px]{consolidation-5c379597e434957425c294a1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5c379597e434957425c294a1.webp"
+   ]
+  }
+ }
+}

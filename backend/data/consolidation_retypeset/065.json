@@ -1,0 +1,238 @@
+{
+ "C2B-11-S1-Q44": {
+  "zh-HK": {
+   "replaces": "consolidation-2d21a44c0a486204677a2b28.webp",
+   "question": "已知 \\(\\theta\\) 是某直角三角形的其中一個內角及 \\(\\theta < 90^\\circ\\)。\\underline{恩瑜}宣稱 \\(0 < \\sin\\theta < 1\\)。你是否同意？考慮 \\(\\sin\\theta\\) 的定義，試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-a6f4426482be9be00fe1973d.webp",
+   "question": "It is given that \\(\\theta\\) is an interior angle in a right-angled triangle and \\(\\theta < 90^\\circ\\). Brenda claims that \\(0 < \\sin\\theta < 1\\). Do you agree? By considering the definition of \\(\\sin\\theta\\), explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S1-Q45": {
+  "zh-HK": {
+   "replaces": "consolidation-2ebe2e4544e13aeae4df0d9c.webp",
+   "question": "在 \\(\\triangle ABC\\) 中，\\(AB = 4.8\\)、\\(BC = 5.5\\) 和 \\(AC = 7.3\\)。求 \\(\\triangle ABC\\) 中每個內角的大小。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-506f9c27293c4a24e91caef7.webp",
+   "question": "In \\(\\triangle ABC\\), \\(AB = 4.8\\), \\(BC = 5.5\\) and \\(AC = 7.3\\). Find the size of each interior angle of \\(\\triangle ABC\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S1-Q46": {
+  "zh-HK": {
+   "replaces": "consolidation-972472c4d68dc12a8eea25b0.webp",
+   "question": "已知某直角三角形的其中一個內角是 \\(50^\\circ\\)。設斜邊的長度是 \\(x\\) cm。\n\n\\textbf{(a)} 證明該三角形的周界是 \\(x(1 + \\sin 50^\\circ + \\cos 50^\\circ)\\) cm。\n\n\\textbf{(b)} 若該三角形周界是 \\(30\\) cm，求該三角形中最短的邊的長度。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-b009580bcf052d4c96bf05ee.webp",
+   "question": "It is given that one of the interior angles of a right-angled triangle is \\(50^\\circ\\). Let \\(x\\) cm be the length of the hypotenuse.\n\n\\textbf{(a)} Prove that the perimeter of the triangle is \\(x(1 + \\sin 50^\\circ + \\cos 50^\\circ)\\) cm.\n\n\\textbf{(b)} If the perimeter of the triangle is \\(30\\) cm, find the length of the shortest side of the triangle.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S1-Q47": {
+  "zh-HK": {
+   "replaces": "consolidation-2c308dc796bee3f4f63bb838.webp",
+   "question": "已知某直角三角形的面積是 \\(180\\) cm\\textsuperscript{2}，而其中一個內角是 \\(14^\\circ\\)。求該三角形中最長的邊的長度。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-3ba9a6f9e5597689e500b464.webp",
+   "question": "It is given that the area of a right-angled triangle is \\(180\\) cm\\textsuperscript{2} and one of its interior angles is \\(14^\\circ\\). Find the length of the longest side of the triangle.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C2B-11-S1-Q48": {
+  "zh-HK": {
+   "replaces": "consolidation-c1dd60f52067935e51f6a585.webp",
+   "question": "在 \\(\\triangle ABC\\) 中，\\(\\angle B = 90^\\circ\\)、\\(AC = 25\\)、\\(AB = 24\\) 和 \\(BC = 7\\)。求 \\(\\cos\\angle C\\) 的值。",
+   "options": {
+    "A": "\\(0.15\\)",
+    "B": "\\(0.28\\)",
+    "C": "\\(0.292\\)",
+    "D": "\\(0.96\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-df416de401a4b207c739e0b2.webp",
+   "question": "In \\(\\triangle ABC\\), \\(\\angle B = 90^\\circ\\), \\(AC = 25\\), \\(AB = 24\\) and \\(BC = 7\\). Find the value of \\(\\cos\\angle C\\).",
+   "options": {
+    "A": "\\(0.15\\)",
+    "B": "\\(0.28\\)",
+    "C": "\\(0.292\\)",
+    "D": "\\(0.96\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2B-11-S1-Q49": {
+  "zh-HK": {
+   "replaces": "consolidation-f7dd7d7dce951b635e3a03a9.webp",
+   "question": "圖中，\\(AC =\\)\n\n\\includegraphics[width=158px]{consolidation-1d359ffbd6fdb1ba9ca89ae6.webp}",
+   "options": {
+    "A": "\\(BC\\sin\\theta\\)。",
+    "B": "\\(\\dfrac{BC}{\\sin\\theta}\\)。",
+    "C": "\\(BC\\cos\\theta\\)。",
+    "D": "\\(\\dfrac{BC}{\\cos\\theta}\\)。"
+   },
+   "figures": [
+    "consolidation-1d359ffbd6fdb1ba9ca89ae6.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-81fc03dc2cb3db39b12d5f32.webp",
+   "question": "In the figure, \\(AC =\\)\n\n\\includegraphics[width=158px]{consolidation-1611ba9d48e11389e9b1cd9a.webp}",
+   "options": {
+    "A": "\\(BC\\sin\\theta\\).",
+    "B": "\\(\\dfrac{BC}{\\sin\\theta}\\).",
+    "C": "\\(BC\\cos\\theta\\).",
+    "D": "\\(\\dfrac{BC}{\\cos\\theta}\\)."
+   },
+   "figures": [
+    "consolidation-1611ba9d48e11389e9b1cd9a.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-7210f995a98e1249958088b5.webp",
+   "question": "參看附圖。求\n\n\\includegraphics[width=178px]{consolidation-b730db3c58d990d8edd5e1ea.webp}\n\n\\textbf{(a)} \\(\\tan\\theta\\)；\n\n\\textbf{(b)} \\(\\sin\\phi\\)；\n\n\\textbf{(c)} \\(\\cos\\phi\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-b730db3c58d990d8edd5e1ea.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f458a41d8948696d2ec3f423.webp",
+   "question": "Refer to the figure. Find\n\n\\includegraphics[width=175px]{consolidation-baf15a0baf77b25f55c15270.webp}\n\n\\textbf{(a)} \\(\\tan\\theta\\),\n\n\\textbf{(b)} \\(\\sin\\phi\\),\n\n\\textbf{(c)} \\(\\cos\\phi\\).",
+   "options": null,
+   "figures": [
+    "consolidation-baf15a0baf77b25f55c15270.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q50": {
+  "zh-HK": {
+   "replaces": "consolidation-704eb30d1089bde4f5f3b7ee.webp",
+   "question": "圖中，\\(AB =\\)\n\n\\includegraphics[width=164px]{consolidation-be84233e81c441eb39e58449.webp}",
+   "options": {
+    "A": "\\(AC\\tan\\theta\\)。",
+    "B": "\\(\\dfrac{AC}{\\tan\\theta}\\)。",
+    "C": "\\(BC\\cos\\theta\\)。",
+    "D": "\\(\\dfrac{BC}{\\tan\\theta}\\)。"
+   },
+   "figures": [
+    "consolidation-be84233e81c441eb39e58449.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c07061edbddac68806f0d5d1.webp",
+   "question": "In the figure, \\(AB =\\)\n\n\\includegraphics[width=164px]{consolidation-cafe7af0ba426c25ef506609.webp}",
+   "options": {
+    "A": "\\(AC\\tan\\theta\\).",
+    "B": "\\(\\dfrac{AC}{\\tan\\theta}\\).",
+    "C": "\\(BC\\cos\\theta\\).",
+    "D": "\\(\\dfrac{BC}{\\tan\\theta}\\)."
+   },
+   "figures": [
+    "consolidation-cafe7af0ba426c25ef506609.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q51": {
+  "zh-HK": {
+   "replaces": "consolidation-f37c0772e27c575f197f4459.webp",
+   "question": "在一個直角三角形 \\(ABC\\) 中，\\(\\tan\\angle B = 1\\)。下列何者必為正確？\n\nI. \\(\\triangle ABC\\) 是一個等腰三角形。\n\nII. \\(\\angle A = 45^\\circ\\)\n\nIII. \\(\\angle B = 45^\\circ\\)",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-5a931f17d095644517dd8c27.webp",
+   "question": "In a right-angled triangle \\(ABC\\), \\(\\tan\\angle B = 1\\). Which of the following must be true?\n\nI. \\(\\triangle ABC\\) is an isosceles triangle.\n\nII. \\(\\angle A = 45^\\circ\\)\n\nIII. \\(\\angle B = 45^\\circ\\)",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": []
+  }
+ },
+ "C2B-11-S1-Q52": {
+  "zh-HK": {
+   "replaces": "consolidation-844830bb65ffde9685d61dcc.webp",
+   "question": "在 \\(\\triangle ABC\\) 中，\\(\\angle B = 90^\\circ\\)、\\(AC = 3\\) 和 \\(AB > BC\\)。下列何者必為正確？\n\nI. \\(\\tan\\angle C > 1\\)\n\nII. \\(\\tan\\angle A > 1\\)\n\nIII. \\(\\cos\\angle C > \\cos\\angle A\\)",
+   "options": {
+    "A": "只有 I",
+    "B": "只有 II",
+    "C": "只有 I 及 III",
+    "D": "只有 II 及 III"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-e58feeb2a7aeee85246838be.webp",
+   "question": "In \\(\\triangle ABC\\), \\(\\angle B = 90^\\circ\\), \\(AC = 3\\) and \\(AB > BC\\). Which of the following must be true?\n\nI. \\(\\tan\\angle C > 1\\)\n\nII. \\(\\tan\\angle A > 1\\)\n\nIII. \\(\\cos\\angle C > \\cos\\angle A\\)",
+   "options": {
+    "A": "I only",
+    "B": "II only",
+    "C": "I and III only",
+    "D": "II and III only"
+   },
+   "figures": []
+  }
+ },
+ "C2B-11-S1-Q53": {
+  "zh-HK": {
+   "replaces": "consolidation-9661b3d10f7cc9400e061e35.webp",
+   "question": "在 \\(\\triangle ABC\\) 中，\\(\\angle B = 90^\\circ\\)、\\(AC = 2\\) 和 \\(BC = 1\\)。求 \\(\\sin\\angle C\\) 的值。",
+   "options": {
+    "A": "\\(0.205\\)",
+    "B": "\\(0.5\\)",
+    "C": "\\(0.707\\)",
+    "D": "\\(0.866\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-30ba953d895d880559116627.webp",
+   "question": "In \\(\\triangle ABC\\), \\(\\angle B = 90^\\circ\\), \\(AC = 2\\) and \\(BC = 1\\). Find the value of \\(\\sin\\angle C\\).",
+   "options": {
+    "A": "\\(0.205\\)",
+    "B": "\\(0.5\\)",
+    "C": "\\(0.707\\)",
+    "D": "\\(0.866\\)"
+   },
+   "figures": []
+  }
+ },
+ "C2B-11-S1-Q9": {
+  "en": {
+   "replaces": "consolidation-f96c90610367a5ee2f54a98b.webp",
+   "question": "In each of the following, express the length of \\(BC\\) in terms of \\(\\ell\\) and \\(\\theta\\).\n\n\\includegraphics[width=102px]{consolidation-198e3f689cf646752d7929c3.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-198e3f689cf646752d7929c3.webp"
+   ]
+  }
+ }
+}

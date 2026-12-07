@@ -1,0 +1,144 @@
+{
+ "C3A-06-S2-Q26": {
+  "en": {
+   "replaces": "consolidation-56ff40db4e0dfa4df00450a3.webp",
+   "question": "In the figure, \\(P\\) is the orthocentre of \\(\\triangle PQR\\). \\(S\\) is a point lying on \\(QR\\) such that \\(\\triangle PSR\\) is an equilateral triangle.\n\n\\includegraphics[width=171px]{consolidation-1e31ce2e332c6fb237723424.webp}\n\n(a) Prove that \\(PS\\) is a median of \\(\\triangle PQR\\).\n\n(b) Someone claims that \\(S\\) is the circumcentre of \\(\\triangle PQR\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-1e31ce2e332c6fb237723424.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q27": {
+  "en": {
+   "replaces": "consolidation-0ecb0147414ab2bff793641a.webp",
+   "question": "In the figure, \\(O\\) is the circumcentre of \\(\\triangle ABC\\). It is given that \\(\\angle ABC = 45^\\circ\\) and \\(\\angle ACB = 60^\\circ\\). Find the ratio of the area of \\(\\triangle OAB\\) to the area of \\(\\triangle OAC\\). (Express the answer in surd form.)\n\n\\includegraphics[width=153px]{consolidation-3eee9aa6f2e67533d1fb8a1a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3eee9aa6f2e67533d1fb8a1a.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q28": {
+  "en": {
+   "replaces": "consolidation-f306900be7d7ab4978526f82.webp",
+   "question": "In the figure, \\(D\\) and \\(E\\) are points lying on \\(BC\\) such that the centroid \\(G_1\\) of \\(\\triangle ABE\\) and the centroid \\(G_2\\) of \\(\\triangle ACD\\) lie on \\(AD\\) and \\(AE\\) respectively. If \\(BC = 297\\mathrm{\\ cm}\\), find \\(G_1G_2\\).\n\n\\includegraphics[width=147px]{consolidation-e45c9becaaec22a66a1693c8.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e45c9becaaec22a66a1693c8.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q29": {
+  "en": {
+   "replaces": "consolidation-d3723dd6fd34e8e0196637f6.webp",
+   "question": "In the figure, \\(O\\) is the circumcentre of \\(\\triangle ABC\\). \\(D\\), \\(E\\) and \\(F\\) are the mid-points of \\(AB\\), \\(BC\\) and \\(CA\\) respectively. \\(DO\\) and \\(FO\\) are produced to meet \\(BC\\) at \\(H\\) and \\(G\\) respectively. \\(EO\\) is produced to point \\(A\\). It is given that \\(AC = 60\\mathrm{\\ cm}\\) and \\(BC = 72\\mathrm{\\ cm}\\).\n\n\\includegraphics[width=140px]{consolidation-6dba660f62880762c9fd1188.webp}\n\n(a) Express \\(\\cos\\angle ACE\\) as a fraction.\n\n(b) Find \\(GE\\).\n\n(c) Find the area of \\(\\triangle OGH\\).",
+   "options": null,
+   "figures": [
+    "consolidation-6dba660f62880762c9fd1188.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q3": {
+  "en": {
+   "replaces": "consolidation-6cf97377f7026782a9dd04db.webp",
+   "question": "In the figure, \\(O\\) is the circumcentre of \\(\\triangle ABC\\). \\(D\\) and \\(E\\) are the mid-points of \\(AB\\) and \\(BC\\) respectively. If \\(\\angle ACB = 48^\\circ\\) and \\(\\angle BAC = 68^\\circ\\), find \\(\\angle DOE\\).\n\n\\includegraphics[width=133px]{consolidation-2fbf32313c8fa42f5b128d00.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2fbf32313c8fa42f5b128d00.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q30": {
+  "en": {
+   "replaces": "consolidation-f7fb41a0defadc0fd1388372.webp",
+   "question": "In \\(\\triangle ABC\\), the circumcentre \\(O\\) lies on \\(BC\\). It is given that \\(OB = 16\\mathrm{\\ cm}\\) and \\(\\angle ABC = 30^\\circ\\).\n\n(a) Find the area of \\(\\triangle ABC\\) in surd form.\n\n(b) Let \\(H\\) be the orthocentre of \\(\\triangle ABC\\). Find \\(OH\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3A-06-S2-Q31": {
+  "en": {
+   "replaces": "consolidation-cebeb960b8ae438dfcc8a57b.webp",
+   "question": "In the figure, \\(I\\) is the incentre of \\(\\triangle ABC\\). It is given that \\(AB = BC\\) and \\(\\angle BAI = 25^\\circ\\). Find \\(\\angle ABC\\).\n\n\\includegraphics[width=99px]{consolidation-7f2485749c1422498ae7e61b.webp}",
+   "options": {
+    "A": "\\(50^\\circ\\)",
+    "B": "\\(75^\\circ\\)",
+    "C": "\\(80^\\circ\\)",
+    "D": "\\(100^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-7f2485749c1422498ae7e61b.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q32": {
+  "en": {
+   "replaces": "consolidation-734b19b6136714ec6a3fbd82.webp",
+   "question": "In the figure, \\(H\\) is the orthocentre of \\(\\triangle ABC\\). \\(CH\\), \\(AH\\) and \\(BH\\) are produced to meet \\(AB\\), \\(BC\\) and \\(CA\\) at \\(D\\), \\(E\\) and \\(F\\) respectively. It is given that \\(DH = FH\\). Which of the following must be true?\n\n\\includegraphics[width=130px]{consolidation-8dc8795377c8f318996310c9.webp}\n\nI. \\(\\triangle ABC\\) is an isosceles triangle.\n\nII. \\(BH = CH\\)\n\nIII. \\(AE\\) is the perpendicular bisector of \\(BC\\).",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": [
+    "consolidation-8dc8795377c8f318996310c9.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q33": {
+  "en": {
+   "replaces": "consolidation-1f3f819e041e778a1e5c4570.webp",
+   "question": "\\(\\triangle ABC\\) is a right-angled triangle with \\(\\angle ABC = 90^\\circ\\). \\(D\\) is a point lying on \\(AC\\) such that \\(BD\\) is an altitude of \\(\\triangle ABC\\). Which of the following must be true?\n\nI. The circumcentre of \\(\\triangle ABC\\) lies on \\(AC\\).\n\nII. The centroid of \\(\\triangle ABC\\) lies outside \\(\\triangle ABC\\).\n\nIII. \\(BD = \\dfrac{AB \\times BC}{AC}\\)",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": []
+  }
+ },
+ "C3A-06-S2-Q34": {
+  "en": {
+   "replaces": "consolidation-98ce59e20b33615797e06fe9.webp",
+   "question": "In the figure, \\(O\\) is the circumcentre of \\(\\triangle ABC\\). \\(CO\\) is produced to meet \\(AB\\) at \\(D\\). It is given that \\(D\\) is the mid-point of \\(AB\\). Which of the following must be true?\n\n\\includegraphics[width=122px]{consolidation-3514af60d3a220cba7fb9570.webp}\n\nI. \\(AB \\perp CD\\)\n\nII. \\(\\triangle ABC\\) is an equilateral triangle.\n\nIII. The incentre of \\(\\triangle ABC\\) lies on \\(CD\\).",
+   "options": {
+    "A": "I only",
+    "B": "II only",
+    "C": "I and III only",
+    "D": "II and III only"
+   },
+   "figures": [
+    "consolidation-3514af60d3a220cba7fb9570.webp"
+   ]
+  }
+ },
+ "C3A-06-S2-Q35": {
+  "en": {
+   "replaces": "consolidation-d8730cfbb6b227d1e526eab9.webp",
+   "question": "\\(\\triangle PQR\\) is an acute-angled triangle, where \\(PQ = PR\\). \\(S\\) is a point lying on \\(QR\\) such that \\(PS\\) is the angle bisector of \\(\\angle QPR\\). Which of the following points must lie on \\(PS\\)?\n\nI. The orthocentre of \\(\\triangle PQR\\)\n\nII. The circumcentre of \\(\\triangle PQR\\)\n\nIII. The centroid of \\(\\triangle PQR\\)",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": []
+  }
+ },
+ "C3A-06-S2-Q36": {
+  "en": {
+   "replaces": "consolidation-1e24289a36e2da007d523c12.webp",
+   "question": "If \\(\\triangle ABC\\) is an obtuse-angled triangle, which of the following points must lie inside \\(\\triangle ABC\\)?\n\nI. The incentre of \\(\\triangle ABC\\)\n\nII. The circumcentre of \\(\\triangle ABC\\)\n\nIII. The orthocentre of \\(\\triangle ABC\\)",
+   "options": {
+    "A": "I only",
+    "B": "II only",
+    "C": "I and III only",
+    "D": "II and III only"
+   },
+   "figures": []
+  }
+ }
+}

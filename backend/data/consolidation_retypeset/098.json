@@ -1,0 +1,234 @@
+{
+ "C3A-05-S1-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-6d370850df1f6ca622a78cee.webp",
+   "question": "圖中，\\(AO \\perp CO\\) 和 \\(BO \\perp DO\\)。證明 \\(\\angle AOB = \\angle COD\\)。\n\n\\includegraphics[width=167px]{consolidation-06477aba38a123b7a05b6c4b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-06477aba38a123b7a05b6c4b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e886960ed1e2b90c40608ac6.webp",
+   "question": "In the figure, \\(AO \\perp CO\\) and \\(BO \\perp DO\\). Prove that \\(\\angle AOB = \\angle COD\\).\n\n\\includegraphics[width=167px]{consolidation-6ca4a9cf3e4b162620237563.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6ca4a9cf3e4b162620237563.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-4bc4499ddd8ebfcaf5071206.webp",
+   "question": "圖中，\\(ABCDEF\\) 是一個正六邊形。判斷以下各題是否必為正確，並解釋你的答案。\n\n(a) \\(\\triangle ACE\\) 是一個等邊三角形。\n\n(b) \\(\\angle CAE\\) 與 \\(\\angle CDE\\) 之和是 \\(180^\\circ\\)。\n\n\\includegraphics[width=183px]{consolidation-392d5547c572b01e4b2d4686.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-392d5547c572b01e4b2d4686.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3bf5340810b8fc858c988aba.webp",
+   "question": "In the figure, \\(ABCDEF\\) is a regular hexagon. Determine whether each of the following must be true. Explain your answer.\n\n(a) \\(\\triangle ACE\\) is an equilateral triangle.\n\n(b) The sum of the sizes of \\(\\angle CAE\\) and \\(\\angle CDE\\) is \\(180^\\circ\\).\n\n\\includegraphics[width=183px]{consolidation-adc5a889dc1377bc60f3b096.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-adc5a889dc1377bc60f3b096.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-7176d24655701c57715762e4.webp",
+   "question": "已知 \\(ABCDE\\) 是一個正五邊形。\\(F\\) 是 \\(CD\\) 的中點。證明 \\(\\triangle ABF \\cong \\triangle AEF\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-b2613c698311db233a701308.webp",
+   "question": "It is given that \\(ABCDE\\) is a regular pentagon. \\(F\\) is the mid-point of \\(CD\\). Prove that \\(\\triangle ABF \\cong \\triangle AEF\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3A-05-S1-Q32": {
+  "zh-HK": {
+   "replaces": "consolidation-f4b0dcacb0537e2e56db5184.webp",
+   "question": "圖中，\\(ABCD\\) 是一張長方形紙。若把該紙沿著 \\(AC\\) 摺起來，使 \\(AD\\) 與 \\(BC\\) 相交於 \\(E\\) 點，\\(BE\\) 是否相等於 \\(DE\\)？試解釋你的答案。\n\n\\includegraphics[width=313px]{consolidation-3922cd7d3424b6147b24de63.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3922cd7d3424b6147b24de63.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3149dbc16dc30772780d60aa.webp",
+   "question": "In the figure, \\(ABCD\\) is a rectangular paper. If the paper is folded along \\(AC\\) such that \\(AD\\) and \\(BC\\) intersect at point \\(E\\), is \\(BE\\) equal to \\(DE\\)? Explain your answer.\n\n\\includegraphics[width=313px]{consolidation-3b80de7b0e32ec229ee18da7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3b80de7b0e32ec229ee18da7.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-7da6de6a8218bd0d483ac894.webp",
+   "question": "圖中，\\(ABCD\\) 是一張正方形紙。若把該紙沿著 \\(EF\\) 摺起來，使 \\(D\\) 點位於 \\(BC\\) 上，且 \\(AD\\) 與 \\(BE\\) 相交於 \\(G\\) 點。\n\n(a) 證明 \\(\\triangle AGE \\sim \\triangle BGD\\)；\n\n(b) 證明 \\(\\angle AEG = \\angle BDG = \\angle CFD\\)。\n\n\\includegraphics[width=290px]{consolidation-087444e2a94a1fdc707e87c9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-087444e2a94a1fdc707e87c9.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-03e88ea10f1470a42bd18de1.webp",
+   "question": "In the figure, \\(ABCD\\) is a square paper. If the paper is folded along \\(EF\\) such that point \\(D\\) lies on \\(BC\\) and \\(AD\\) cuts \\(BE\\) at point \\(G\\),\n\n(a) prove that \\(\\triangle AGE \\sim \\triangle BGD\\),\n\n(b) prove that \\(\\angle AEG = \\angle BDG = \\angle CFD\\).\n\n\\includegraphics[width=290px]{consolidation-be022c0ec1d3b8301c32fbdc.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-be022c0ec1d3b8301c32fbdc.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q34": {
+  "zh-HK": {
+   "replaces": "consolidation-4eaff6ec39e159e685a09c2b.webp",
+   "question": "圖中，\\(C\\) 是 \\(BD\\) 上的一點。\\(AC\\) 與 \\(BE\\) 相交於 \\(F\\) 點。已知 \\(AB = BD\\)、\\(BC = DE\\)、\\(AB \\perp BD\\) 和 \\(AB \\parallel DE\\)。證明 \\(AC \\perp BE\\)。\n\n\\includegraphics[width=172px]{consolidation-5540f36866d7eb1a156b2f75.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5540f36866d7eb1a156b2f75.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-dfdaca1b70aa360f1c350d6b.webp",
+   "question": "In the figure, \\(C\\) is a point lying on \\(BD\\). \\(AC\\) and \\(BE\\) intersect at point \\(F\\). It is given that \\(AB = BD\\), \\(BC = DE\\), \\(AB \\perp BD\\) and \\(AB \\parallel DE\\). Prove that \\(AC \\perp BE\\).\n\n\\includegraphics[width=172px]{consolidation-b0f0bece72f174ca577c65cf.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b0f0bece72f174ca577c65cf.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q35": {
+  "zh-HK": {
+   "replaces": "consolidation-af422c07907983d828a5a903.webp",
+   "question": "圖中，\\(AFB\\)、\\(BGHC\\) 和 \\(AEC\\) 都是直線。已知 \\(AB \\parallel EH\\) 和 \\(AC \\parallel FG\\)。\n\n(a) 證明 \\(\\triangle ABC \\sim \\triangle FBG\\)。\n\n(b) 若 \\(BG = GH = CH\\)，證明 \\(\\triangle ABC \\sim \\triangle AFE\\)。\n\n\\includegraphics[width=234px]{consolidation-e527befc86a21055878bc2fa.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e527befc86a21055878bc2fa.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-898b62c570bdb0988c22ce4c.webp",
+   "question": "In the figure, \\(AFB\\), \\(BGHC\\) and \\(AEC\\) are straight lines. It is given that \\(AB \\parallel EH\\) and \\(AC \\parallel FG\\).\n\n(a) Prove that \\(\\triangle ABC \\sim \\triangle FBG\\).\n\n(b) If \\(BG = GH = CH\\), prove that \\(\\triangle ABC \\sim \\triangle AFE\\).\n\n\\includegraphics[width=234px]{consolidation-d3e954b93dc5e7e9a68c4e23.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d3e954b93dc5e7e9a68c4e23.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q36": {
+  "zh-HK": {
+   "replaces": "consolidation-832190b22eac196a40c221af.webp",
+   "question": "圖中，\\(ABCD\\) 是一個四邊形。\\(E\\) 是 \\(AC\\) 上的一點。\\(AC\\) 與 \\(BD\\) 相交於 \\(F\\) 點。已知 \\(\\triangle ABD\\) 和 \\(\\triangle BCE\\) 都是等邊三角形。證明 \\(BE \\parallel CD\\)。\n\n\\includegraphics[width=161px]{consolidation-13482b2fa0a3178014a77393.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-13482b2fa0a3178014a77393.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-29487bf5cc28ebff1763a779.webp",
+   "question": "In the figure, \\(ABCD\\) is a quadrilateral. \\(E\\) is a point lying on \\(AC\\). \\(AC\\) and \\(BD\\) intersect at point \\(F\\). It is given that \\(\\triangle ABD\\) and \\(\\triangle BCE\\) are equilateral triangles. Prove that \\(BE \\parallel CD\\).\n\n\\includegraphics[width=161px]{consolidation-ac9fa8f2ca4bd280b0b1821f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ac9fa8f2ca4bd280b0b1821f.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-a55a934dc52be2b44bf166c2.webp",
+   "question": "圖中，\\(BCDE\\) 是一條直線。\\(AC = CG\\)、\\(DG = DF\\)、\\(\\angle ABC = \\angle ACG = \\angle GDF = \\angle DEF = 90^\\circ\\)。證明 \\(AB + FE = CD\\)。\n\n\\includegraphics[width=224px]{consolidation-2fce7125681d2d07501d5664.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2fce7125681d2d07501d5664.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f3fae9e653ab9ae3bab86957.webp",
+   "question": "In the figure, \\(BCDE\\) is a straight line. \\(AC = CG\\), \\(DG = DF\\), \\(\\angle ABC = \\angle ACG = \\angle GDF = \\angle DEF = 90^\\circ\\). Prove that \\(AB + FE = CD\\).\n\n\\includegraphics[width=224px]{consolidation-85c2ce47a8fa7145428e60f1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-85c2ce47a8fa7145428e60f1.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q38": {
+  "zh-HK": {
+   "replaces": "consolidation-8e6051e86785d606febf1497.webp",
+   "question": "圖中，\\(DE\\) 分別與 \\(AB\\) 和 \\(BC\\) 相交於 \\(F\\) 點和 \\(G\\) 點。下列何者必為正確？\n\n\\includegraphics[width=209px]{consolidation-af2344670d57d1953d2352a8.webp}",
+   "options": {
+    "A": "\\(a + b + c = 180^\\circ\\)",
+    "B": "\\(a - b + c = 180^\\circ\\)",
+    "C": "\\(a + b - c = 180^\\circ\\)",
+    "D": "\\(b + c = a\\)"
+   },
+   "figures": [
+    "consolidation-af2344670d57d1953d2352a8.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2359a2297f137e827676a1e8.webp",
+   "question": "In the figure, \\(DE\\) cuts \\(AB\\) and \\(BC\\) at points \\(F\\) and \\(G\\) respectively. Which of the following must be true?\n\n\\includegraphics[width=209px]{consolidation-1f0c3303106ef88f67f5ef55.webp}",
+   "options": {
+    "A": "\\(a + b + c = 180^\\circ\\)",
+    "B": "\\(a - b + c = 180^\\circ\\)",
+    "C": "\\(a + b - c = 180^\\circ\\)",
+    "D": "\\(b + c = a\\)"
+   },
+   "figures": [
+    "consolidation-1f0c3303106ef88f67f5ef55.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q39": {
+  "zh-HK": {
+   "replaces": "consolidation-6cf8525f1b84c6d6891cd9a1.webp",
+   "question": "圖中，\\(C\\) 是 \\(BD\\) 上的一點。若 \\(AC = BC = CD\\)，下列何者必為正確？\n\nI. \\(AC \\perp BD\\)\n\nII. \\(BA \\perp AD\\)\n\nIII. \\(AB = AD\\)\n\n\\includegraphics[width=203px]{consolidation-8828679fe24cc67df31ce53d.webp}",
+   "options": {
+    "A": "只有 II",
+    "B": "只有 III",
+    "C": "只有 I 及 II",
+    "D": "只有 I 及 III"
+   },
+   "figures": [
+    "consolidation-8828679fe24cc67df31ce53d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-633ff9ec59296b15343642f0.webp",
+   "question": "In the figure, \\(C\\) is a point lying on \\(BD\\). If \\(AC = BC = CD\\), which of the following must be true?\n\nI. \\(AC \\perp BD\\)\n\nII. \\(BA \\perp AD\\)\n\nIII. \\(AB = AD\\)\n\n\\includegraphics[width=205px]{consolidation-a69bcdc1e21a3ff3d83e77c2.webp}",
+   "options": {
+    "A": "II only",
+    "B": "III only",
+    "C": "I and II only",
+    "D": "I and III only"
+   },
+   "figures": [
+    "consolidation-a69bcdc1e21a3ff3d83e77c2.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-d06a61e330a41e8f6950cc80.webp",
+   "question": "參看右圖。證明 \\(c - a - b = 180^\\circ\\)。\n\n\\includegraphics[width=192px]{consolidation-f13e977cde772bf710044589.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f13e977cde772bf710044589.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-af3e4fe571f71efbd801af37.webp",
+   "question": "Refer to the figure. Prove that \\(c - a - b = 180^\\circ\\).\n\n\\includegraphics[width=192px]{consolidation-49b48e58f4da10b6f502066d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-49b48e58f4da10b6f502066d.webp"
+   ]
+  }
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "C3B-07-S4-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-114ca84883d8f74ac7198ae0.webp",
+   "question": "圖中，\\(S\\) 和 \\(T\\) 分別是 \\(AB\\) 和 \\(AC\\) 上的點，使 \\(AS : SB = AT : TC = 5 : 2\\)。\n\n\\includegraphics[width=159px]{consolidation-fc255e2248bdac83e8d649b3.webp}\n\n若 \\(\\triangle AST\\) 的面積是 \\(15\\text{ cm}^2\\)，求四邊形 \\(STCB\\) 的面積。",
+   "options": null,
+   "figures": [
+    "consolidation-fc255e2248bdac83e8d649b3.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2e9a1079f99f03c04e79e40b.webp",
+   "question": "In the figure, \\(S\\) and \\(T\\) are points lying on \\(AB\\) and \\(AC\\) respectively such that \\(AS : SB = AT : TC = 5 : 2\\).\n\n\\includegraphics[width=164px]{consolidation-5c2a26f8767645c878b96374.webp}\n\nIf the area of \\(\\triangle AST\\) is \\(15\\text{ cm}^2\\), find the area of quadrilateral \\(STCB\\).",
+   "options": null,
+   "figures": [
+    "consolidation-5c2a26f8767645c878b96374.webp"
+   ]
+  }
+ },
+ "C3B-07-S4-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-37608742d459cad0ad0c164d.webp",
+   "question": "把一個底半徑是 \\(6\\text{ cm}\\) 的實心金屬圓錐熔化，並重鑄成一些較小的實心圓錐，它們的大小相同且底半徑都是 \\(2\\text{ cm}\\)。已知較小的圓錐與原本的圓錐相似。求較小的圓錐的數量。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-8eb205d4a1c18dfb6f93388e.webp",
+   "question": "A solid metal circular cone of base radius \\(6\\text{ cm}\\) is melted and recast into some smaller identical solid circular cones of base radius \\(2\\text{ cm}\\). It is given that the smaller circular cones and the original circular cone are similar. Find the number of the smaller circular cones.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-3dfb21909edde3d30013d397.webp",
+   "question": "圖中，一個倒置的直立圓錐形器皿內盛了 \\(36\\text{ cm}^3\\) 的水。器皿的底半徑是 \\(10\\text{ cm}\\) 和水面的半徑是 \\(4\\text{ cm}\\)。需要加多少水才可注滿該器皿？\n\n\\includegraphics[width=137px]{consolidation-86bb3e5faec5e700d56cf400.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-86bb3e5faec5e700d56cf400.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d441c4c382a9cd4ae8904c37.webp",
+   "question": "In the figure, an inverted right circular conical vessel contains \\(36\\text{ cm}^3\\) of water. The base radius of the vessel is \\(10\\text{ cm}\\) and the radius of the water surface is \\(4\\text{ cm}\\). How much water should be added to fill up the vessel?\n\n\\includegraphics[width=137px]{consolidation-b98d2f78f89cb6375b7f9edf.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b98d2f78f89cb6375b7f9edf.webp"
+   ]
+  }
+ },
+ "C3B-07-S4-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-496e2eed4cd9e390080b88ce.webp",
+   "question": "把一個高 \\(20\\text{ cm}\\) 的倒置的直立圓錐形器皿鉛垂放置，而器皿內盛了一些水，水的體積是器皿的容量的四分之一。求器皿內的水深。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-1fc40229d0e7f41c81e6079f.webp",
+   "question": "An inverted right circular conical vessel of height \\(20\\text{ cm}\\) is held vertically. The vessel contains some water such that the volume of water is one-fourth the capacity of the vessel. Find the depth of water in the vessel.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-b9acb5585562b8228430f742.webp",
+   "question": "下表顯示長方體 \\(A\\)、\\(B\\) 和 \\(C\\) 的高、總表面面積和體積。\n\n\\begin{tabular}{|c|c|c|c|}\\hline & \\textbf{高} & \\textbf{總表面面積} & \\textbf{體積} \\\\ \\hline \\textbf{長方體 \\(A\\)} & \\(10\\text{ cm}\\) & \\(900\\text{ cm}^2\\) & \\(1800\\text{ cm}^3\\) \\\\ \\hline \\textbf{長方體 \\(B\\)} & \\(20\\text{ cm}\\) & \\(3600\\text{ cm}^2\\) & \\(14\\,000\\text{ cm}^3\\) \\\\ \\hline \\textbf{長方體 \\(C\\)} & \\(30\\text{ cm}\\) & \\(8070\\text{ cm}^2\\) & \\(48\\,600\\text{ cm}^3\\) \\\\ \\hline\\end{tabular}\n\n子龍宣稱上述的長方體中，有兩個是相似長方體。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-84ff272a0228019df9bd7331.webp",
+   "question": "The heights, the total surface areas and the volumes of cuboids \\(A\\), \\(B\\) and \\(C\\) are shown in the following table.\n\n\\begin{tabular}{|c|c|c|c|}\\hline & \\textbf{Height} & \\textbf{Total surface area} & \\textbf{Volume} \\\\ \\hline \\textbf{Cuboid \\(A\\)} & \\(10\\text{ cm}\\) & \\(900\\text{ cm}^2\\) & \\(1800\\text{ cm}^3\\) \\\\ \\hline \\textbf{Cuboid \\(B\\)} & \\(20\\text{ cm}\\) & \\(3600\\text{ cm}^2\\) & \\(14\\,000\\text{ cm}^3\\) \\\\ \\hline \\textbf{Cuboid \\(C\\)} & \\(30\\text{ cm}\\) & \\(8070\\text{ cm}^2\\) & \\(48\\,600\\text{ cm}^3\\) \\\\ \\hline\\end{tabular}\n\nMark claims that there are similar cuboids. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-0ffffcbf80791a85bb5cec98.webp",
+   "question": "把一個鉛垂放置的直立圓錐水平切開，得到一個較小的圓錐 \\(A\\) 及一個平截頭體 \\(B\\)。已知原來的圓錐和圓錐 \\(A\\) 是相似圓錐。原來的圓錐和圓錐 \\(A\\) 的高分別是 \\(42\\text{ cm}\\) 和 \\(14\\text{ cm}\\)。\n\n(a) 求圓錐 \\(A\\) 的曲面面積與平截頭體 \\(B\\) 的曲面面積之比。\n\n(b) 求圓錐 \\(A\\) 的體積與平截頭體 \\(B\\) 的體積之比。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-f1a1a983f2ce35c7da66930e.webp",
+   "question": "A right circular cone standing vertically is cut horizontally to get a small circular cone \\(A\\) and a frustum \\(B\\). It is given that the original circular cone and circular cone \\(A\\) are similar cones. The heights of the original circular cone and circular cone \\(A\\) are \\(42\\text{ cm}\\) and \\(14\\text{ cm}\\) respectively.\n\n(a) Find the ratio of the curved surface area of circular cone \\(A\\) to that of frustum \\(B\\).\n\n(b) Find the ratio of the volume of circular cone \\(A\\) to that of frustum \\(B\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-562fa71a998339666271b42b.webp",
+   "question": "把一個高 \\(10\\text{ cm}\\) 的倒置直立圓錐形器皿鉛垂放置，器皿內盛了 \\(686\\pi\\text{ cm}^3\\) 的牛奶，而牛奶的深度是 \\(7\\text{ cm}\\)。需要加多少牛奶才可注滿該器皿？（答案以 \\(\\pi\\) 表示。）",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-58aeebb7085446e30fc37d14.webp",
+   "question": "An inverted right circular conical vessel of height \\(10\\text{ cm}\\) is held vertically. It contains \\(686\\pi\\text{ cm}^3\\) of milk and the depth of milk is \\(7\\text{ cm}\\). How much milk should be added to fill up the vessel? (Leave the answer in terms of \\(\\pi\\).)",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-e57246126ba53f3c30be5f45.webp",
+   "question": "把一個高 \\(24\\text{ cm}\\) 的倒置直立圓錐形器皿鉛垂放置。它的容量是 \\(400\\pi\\text{ cm}^3\\)。器皿內盛了一些水，而水深是 \\(18\\text{ cm}\\)。需要加多少水才可注滿該器皿？（答案以 \\(\\pi\\) 表示。）",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-95c3e8633249a9ad35ab6261.webp",
+   "question": "An inverted right circular conical vessel of height \\(24\\text{ cm}\\) is held vertically and its capacity is \\(400\\pi\\text{ cm}^3\\). It contains some water and the depth of water is \\(18\\text{ cm}\\). How much water should be added to fill up the vessel? (Leave the answer in terms of \\(\\pi\\).)",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-dc7dc89bd5e41097a9d4baba.webp",
+   "question": "一個半球形加熱後，它的曲面面積增加了 \\(4.04\\%\\)。假設該立體在加熱後仍是半球形。\n\n(a) 求該半球形半徑的百分增加。\n\n(b) 求該半球形體積的百分增加。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-a5998c85810855f37e8c2cd2.webp",
+   "question": "A hemisphere is heated, and its curved surface area increases by \\(4.04\\%\\). Suppose that the solid is still in the shape of hemisphere after heating.\n\n(a) Find the percentage increase in the radius of the hemisphere.\n\n(b) Find the percentage increase in the volume of the hemisphere.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-7fb7a0115b9fbd049240b3c3.webp",
+   "question": "一個角錐冷卻後，它的體積減少了 \\(11.5264\\%\\)。假設該角錐在冷卻前後是相似立體圖形。\n\n(a) 求該角錐高度的百分減少。\n\n(b) 求該角錐總表面面積的百分減少。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-bf95bd526b48feb5a3493f12.webp",
+   "question": "The volume of a pyramid decreases by \\(11.5264\\%\\) when it is cooled down. Suppose that the pyramids before and after cooling are similar.\n\n(a) Find the percentage decrease in the height of the pyramid.\n\n(b) Find the percentage decrease in the total surface area of the pyramid.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-63bb254ccb3303d9c57d2240.webp",
+   "question": "兩個相似圓錐的高分別是 \\(12\\text{ cm}\\) 和 \\(15\\text{ cm}\\)。\n\n(a) 求小圓錐的曲面面積與大圓錐的曲面面積之比。\n\n(b) 求小圓錐的體積與大圓錐的體積之比。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-cc2433c80dd4bc49f6975bd6.webp",
+   "question": "The heights of two similar circular cones are \\(12\\text{ cm}\\) and \\(15\\text{ cm}\\) respectively.\n\n(a) Find the ratio of the curved surface area of the smaller circular cone to that of the larger circular cone.\n\n(b) Find the ratio of the volume of the smaller circular cone to that of the larger circular cone.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-ee2e738f6756bb11400fc44c.webp",
+   "question": "圖中，\\(ABCD\\) 是一個梯形，其中 \\(AD \\parallel BC\\)。對角線 \\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。\\(\\triangle ADE\\) 的面積和 \\(\\triangle BCE\\) 的面積分別是 \\(75\\text{ cm}^2\\) 和 \\(108\\text{ cm}^2\\)。\n\n\\includegraphics[width=168px]{consolidation-a227d6d5b47f1e3644df7df6.webp}\n\n(a) 寫出一對相似三角形及其證明。\n\n(b) 已知 \\(BD = 22\\text{ cm}\\)。求 \\(BE\\)。\n\n(c) 某人宣稱梯形 \\(ABCD\\) 的面積大於 \\(360\\text{ cm}^2\\)。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-a227d6d5b47f1e3644df7df6.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0def3b2857a7ceee4da8cd81.webp",
+   "question": "In the figure, \\(ABCD\\) is a trapezium with \\(AD \\parallel BC\\). The diagonals \\(AC\\) and \\(BD\\) intersect at point \\(E\\). The areas of \\(\\triangle ADE\\) and \\(\\triangle BCE\\) are \\(75\\text{ cm}^2\\) and \\(108\\text{ cm}^2\\) respectively.\n\n\\includegraphics[width=164px]{consolidation-1a1af8765de40817e9958154.webp}\n\n(a) Write down a pair of similar triangles and give the proof.\n\n(b) It is given that \\(BD = 22\\text{ cm}\\). Find \\(BE\\).\n\n(c) Someone claims that the area of the trapezium \\(ABCD\\) exceeds \\(360\\text{ cm}^2\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-1a1af8765de40817e9958154.webp"
+   ]
+  }
+ }
+}

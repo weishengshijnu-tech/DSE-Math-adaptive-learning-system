@@ -1,0 +1,268 @@
+{
+ "C3A-04-S3-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-58955113f14b7f091432d256.webp",
+   "question": "圖中，\\(B\\) 和 \\(G\\) 分別是 \\(AH\\) 和 \\(AF\\) 的中點。\\(DCH\\) 和 \\(DEF\\) 都是直線。\\(AD \\parallel BC \\parallel GE\\)。\\underline{以諾宣稱} \\(BG = CE\\)。你是否同意？試解釋你的答案。\n\n\\includegraphics[width=160px]{consolidation-615c7e647e4295620770fff5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-615c7e647e4295620770fff5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c0babb425a1e7842e6a23c3a.webp",
+   "question": "In the figure, \\(B\\) and \\(G\\) are the mid-points of \\(AH\\) and \\(AF\\) respectively. \\(DCH\\) and \\(DEF\\) are straight lines. \\(AD \\parallel BC \\parallel GE\\). Felix claims that \\(BG = CE\\). Do you agree? Explain your answer.\n\n\\includegraphics[width=152px]{consolidation-053ca73131898a004671975c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-053ca73131898a004671975c.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-7ec41cd5140a5d5d363d4ef1.webp",
+   "question": "圖中，\\(B\\)、\\(D\\)、\\(F\\) 和 \\(H\\) 分別是 \\(CG\\)、\\(CE\\)、\\(AE\\) 和 \\(AG\\) 的中點。證明 \\(BDFH\\) 是一個平行四邊形。\n\n\\includegraphics[width=160px]{consolidation-d1913908a8c6996ff909a0a6.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d1913908a8c6996ff909a0a6.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-497e64ddc6a01e8589ecf0a4.webp",
+   "question": "In the figure, \\(B\\), \\(D\\), \\(F\\) and \\(H\\) are the mid-points of \\(CG\\), \\(CE\\), \\(AE\\) and \\(AG\\) respectively. Prove that \\(BDFH\\) is a parallelogram.\n\n\\includegraphics[width=160px]{consolidation-5db2b2a40c093a180354532f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5db2b2a40c093a180354532f.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-84b1dd957ef8e2540386962b.webp",
+   "question": "圖中，\\(D\\) 和 \\(E\\) 分別是 \\(AB\\) 和 \\(BC\\) 的中點。\\(AFC\\) 是一條直線。下列何者必為正確？\n\n\\includegraphics[width=163px]{consolidation-adfd26b9947dffd55838009b.webp}\n\nI.\\quad \\(DE \\parallel AC\\)\n\nII.\\quad \\(DF \\parallel BC\\)\n\nIII.\\quad \\(F\\) 是 \\(AC\\) 的中點。",
+   "options": {
+    "A": "只有 \\(I\\)",
+    "B": "只有 \\(II\\)",
+    "C": "只有 \\(I\\) 及 \\(III\\)",
+    "D": "只有 \\(II\\) 及 \\(III\\)"
+   },
+   "figures": [
+    "consolidation-adfd26b9947dffd55838009b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ecca37648f018e9c304f1b0d.webp",
+   "question": "In the figure, \\(D\\) and \\(E\\) are the mid-points of \\(AB\\) and \\(BC\\) respectively. \\(AFC\\) is a straight line. Which of the following must be true?\n\n\\includegraphics[width=161px]{consolidation-91b1f74bd716bcde78d5b62c.webp}\n\nI.\\quad \\(DE \\parallel AC\\)\n\nII.\\quad \\(DF \\parallel BC\\)\n\nIII.\\quad \\(F\\) is the mid-point of \\(AC\\).",
+   "options": {
+    "A": "\\(I\\) only",
+    "B": "\\(II\\) only",
+    "C": "\\(I\\) and \\(III\\) only",
+    "D": "\\(II\\) and \\(III\\) only"
+   },
+   "figures": [
+    "consolidation-91b1f74bd716bcde78d5b62c.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-791ebe58451af5800fd46d71.webp",
+   "question": "以下各題中，求未知量。\n\n\\includegraphics[width=140px]{consolidation-0ee4a85e3c3fc7dec1e756ef.webp}\n\n\\(ACE\\) 和 \\(BDE\\) 都是直線。",
+   "options": null,
+   "figures": [
+    "consolidation-0ee4a85e3c3fc7dec1e756ef.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-cb5cdee7251e0f1547d22214.webp",
+   "question": "In each of the following, find the unknown(s).\n\n\\includegraphics[width=142px]{consolidation-2647675b2944ab550fff7eed.webp}\n\n\\(ACE\\) and \\(BDE\\) are straight lines.",
+   "options": null,
+   "figures": [
+    "consolidation-2647675b2944ab550fff7eed.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-b1d896cd759b2baa08c75b74.webp",
+   "question": "圖中，\\(D\\) 是 \\(AB\\) 的中點。\\(F\\) 是 \\(AC\\) 上的點，使 \\(DF \\parallel BC\\)。\\(E\\) 是 \\(BC\\) 上的點，而 \\(AE\\) 與 \\(DF\\) 相交於 \\(G\\) 點。下列何者必為正確？\n\n\\includegraphics[width=164px]{consolidation-efe03768a32be86dbda43a9c.webp}\n\nI.\\quad \\(F\\) 是 \\(AC\\) 的中點。\n\nII.\\quad \\(E\\) 是 \\(BC\\) 的中點。\n\nIII.\\quad \\(G\\) 是 \\(AE\\) 的中點。",
+   "options": {
+    "A": "只有 \\(I\\) 及 \\(II\\)",
+    "B": "只有 \\(I\\) 及 \\(III\\)",
+    "C": "只有 \\(II\\) 及 \\(III\\)",
+    "D": "\\(I\\)、\\(II\\) 及 \\(III\\)"
+   },
+   "figures": [
+    "consolidation-efe03768a32be86dbda43a9c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-944d770985a02414b58587cf.webp",
+   "question": "In the figure, \\(D\\) is the mid-point of \\(AB\\). \\(F\\) is a point lying on \\(AC\\) such that \\(DF \\parallel BC\\). \\(E\\) is a point lying on \\(BC\\) and \\(AE\\) cuts \\(DF\\) at point \\(G\\). Which of the following must be true?\n\n\\includegraphics[width=164px]{consolidation-c940c0ea9c440f94338dc7aa.webp}\n\nI.\\quad \\(F\\) is the mid-point of \\(AC\\).\n\nII.\\quad \\(E\\) is the mid-point of \\(BC\\).\n\nIII.\\quad \\(G\\) is the mid-point of \\(AE\\).",
+   "options": {
+    "A": "\\(I\\) and \\(II\\) only",
+    "B": "\\(I\\) and \\(III\\) only",
+    "C": "\\(II\\) and \\(III\\) only",
+    "D": "\\(I\\), \\(II\\) and \\(III\\)"
+   },
+   "figures": [
+    "consolidation-c940c0ea9c440f94338dc7aa.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-3c904243f56c9967df8b6a40.webp",
+   "question": "圖中，\\(E\\)、\\(F\\) 和 \\(G\\) 分別是 \\(AB\\)、\\(BC\\) 和 \\(AC\\) 的中點。若 \\(AB = 5\\text{ cm}\\) 和 \\(AC = 6\\text{ cm}\\)，則四邊形 \\(AEFG\\) 的周界是\n\n\\includegraphics[width=158px]{consolidation-f2fb0a96f173143af77e409c.webp}",
+   "options": {
+    "A": "\\(10\\text{ cm}\\)。",
+    "B": "\\(11\\text{ cm}\\)。",
+    "C": "\\(12\\text{ cm}\\)。",
+    "D": "\\(22\\text{ cm}\\)。"
+   },
+   "figures": [
+    "consolidation-f2fb0a96f173143af77e409c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-70cc1ab4548c797ee9b1fccf.webp",
+   "question": "In the figure, \\(E\\), \\(F\\) and \\(G\\) are the mid-points of \\(AB\\), \\(BC\\) and \\(AC\\) respectively. If \\(AB = 5\\text{ cm}\\) and \\(AC = 6\\text{ cm}\\), then the perimeter of quadrilateral \\(AEFG\\) is\n\n\\includegraphics[width=158px]{consolidation-4d8b0e53e7a0ebf8b95c49a5.webp}",
+   "options": {
+    "A": "\\(10\\text{ cm}\\).",
+    "B": "\\(11\\text{ cm}\\).",
+    "C": "\\(12\\text{ cm}\\).",
+    "D": "\\(22\\text{ cm}\\)."
+   },
+   "figures": [
+    "consolidation-4d8b0e53e7a0ebf8b95c49a5.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q32": {
+  "zh-HK": {
+   "replaces": "consolidation-43d6acba883dc51691c771f6.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。\\(F\\)、\\(G\\) 和 \\(H\\) 分別是 \\(AB\\)、\\(BE\\) 和 \\(CE\\) 上的點，使 \\(AD \\parallel FE \\parallel GH \\parallel BC\\) 和 \\(CH = EH\\)。求 \\(FE : GH\\)。\n\n\\includegraphics[width=178px]{consolidation-6d3984be685560f5ebc289b3.webp}",
+   "options": {
+    "A": "\\(1 : 1\\)",
+    "B": "\\(2 : 3\\)",
+    "C": "\\(3 : 2\\)",
+    "D": "\\(3 : 4\\)"
+   },
+   "figures": [
+    "consolidation-6d3984be685560f5ebc289b3.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1da9b2915069e76412202d17.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(AC\\) and \\(BD\\) intersect at point \\(E\\). \\(F\\), \\(G\\) and \\(H\\) are points lying on \\(AB\\), \\(BE\\) and \\(CE\\) respectively such that \\(AD \\parallel FE \\parallel GH \\parallel BC\\) and \\(CH = EH\\). Find \\(FE : GH\\).\n\n\\includegraphics[width=176px]{consolidation-5db7ccd778d51569f2dfeb57.webp}",
+   "options": {
+    "A": "\\(1 : 1\\)",
+    "B": "\\(2 : 3\\)",
+    "C": "\\(3 : 2\\)",
+    "D": "\\(3 : 4\\)"
+   },
+   "figures": [
+    "consolidation-5db7ccd778d51569f2dfeb57.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-f07fa5da93b5be7cd113b306.webp",
+   "question": "圖中，\\(D\\) 和 \\(E\\) 分別是 \\(AB\\) 和 \\(AC\\) 的中點。\\(F\\) 是 \\(BC\\) 上的一點，使 \\(BF : CF = 2 : 1\\)。\\(G\\)、\\(H\\) 和 \\(M\\) 分別是 \\(BD\\)、\\(EF\\) 和 \\(DF\\) 的中點。求 \\(DE : GH\\)。\n\n\\includegraphics[width=109px]{consolidation-ca214b99bb4fe02098424b60.webp}",
+   "options": {
+    "A": "\\(3 : 4\\)",
+    "B": "\\(4 : 5\\)",
+    "C": "\\(5 : 6\\)",
+    "D": "\\(6 : 7\\)"
+   },
+   "figures": [
+    "consolidation-ca214b99bb4fe02098424b60.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-4f5685fcff108d583a96a07c.webp",
+   "question": "In the figure, \\(D\\) and \\(E\\) are the mid-points of \\(AB\\) and \\(AC\\) respectively. \\(F\\) is a point lying on \\(BC\\) such that \\(BF : CF = 2 : 1\\). \\(G\\), \\(H\\) and \\(M\\) are the mid-points of \\(BD\\), \\(EF\\) and \\(DF\\) respectively. Find \\(DE : GH\\).\n\n\\includegraphics[width=112px]{consolidation-43b247ba6041beb0f1401636.webp}",
+   "options": {
+    "A": "\\(3 : 4\\)",
+    "B": "\\(4 : 5\\)",
+    "C": "\\(5 : 6\\)",
+    "D": "\\(6 : 7\\)"
+   },
+   "figures": [
+    "consolidation-43b247ba6041beb0f1401636.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-2964675e6c7d7c5efd114517.webp",
+   "question": "以下各題中，求未知量。\n\n\\includegraphics[width=159px]{consolidation-a0c149cceacad1972bf4b02e.webp}\n\n\\(ABD\\) 和 \\(ACE\\) 都是直線。",
+   "options": null,
+   "figures": [
+    "consolidation-a0c149cceacad1972bf4b02e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-082dd8fe5d844bb8528a1f6f.webp",
+   "question": "In each of the following, find the unknown(s).\n\n\\includegraphics[width=159px]{consolidation-8a5fc4056cfed61e857f041f.webp}\n\n\\(ABD\\) and \\(ACE\\) are straight lines.",
+   "options": null,
+   "figures": [
+    "consolidation-8a5fc4056cfed61e857f041f.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-1c032ec16b4164c2bf2355e7.webp",
+   "question": "以下各題中，求未知量。\n\n\\includegraphics[width=147px]{consolidation-c70a4382b6b72d9b58fe433f.webp}\n\n\\(ABD\\) 和 \\(ACE\\) 都是直線。",
+   "options": null,
+   "figures": [
+    "consolidation-c70a4382b6b72d9b58fe433f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-bcdc057804303788399d3992.webp",
+   "question": "In each of the following, find the unknown(s).\n\n\\includegraphics[width=150px]{consolidation-9321417f7eedfdf6a690d350.webp}\n\n\\(ABD\\) and \\(ACE\\) are straight lines.",
+   "options": null,
+   "figures": [
+    "consolidation-9321417f7eedfdf6a690d350.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-61d7e33368c60be217049cb5.webp",
+   "question": "以下各題中，求未知量。\n\n\\includegraphics[width=141px]{consolidation-d22a5adcc59fde0e68273c82.webp}\n\n\\(ACE\\) 和 \\(BDF\\) 都是直線。",
+   "options": null,
+   "figures": [
+    "consolidation-d22a5adcc59fde0e68273c82.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-823216183ef8844ceede6805.webp",
+   "question": "In each of the following, find the unknown(s).\n\n\\includegraphics[width=143px]{consolidation-30cddd48e1cac5da4f0dab00.webp}\n\n\\(ACE\\) and \\(BDF\\) are straight lines.",
+   "options": null,
+   "figures": [
+    "consolidation-30cddd48e1cac5da4f0dab00.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-6841ed1ec0cdcab49c204cb9.webp",
+   "question": "以下各題中，求未知量。\n\n\\includegraphics[width=131px]{consolidation-6ff1950be234018067e9c5a3.webp}\n\n\\(ABC\\) 和 \\(DEF\\) 都是直線。",
+   "options": null,
+   "figures": [
+    "consolidation-6ff1950be234018067e9c5a3.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b10fae6d2a0f0077abbce044.webp",
+   "question": "In each of the following, find the unknown(s).\n\n\\includegraphics[width=126px]{consolidation-8ab5080f451e28c410ac51fc.webp}\n\n\\(ABC\\) and \\(DEF\\) are straight lines.",
+   "options": null,
+   "figures": [
+    "consolidation-8ab5080f451e28c410ac51fc.webp"
+   ]
+  }
+ }
+}
