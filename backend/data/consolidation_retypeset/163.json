@@ -1,0 +1,140 @@
+{
+ "C1B-08-S1-Q44": {
+  "en": {
+   "replaces": "consolidation-7de431365c0253e8c666ef56.webp",
+   "question": "In the figure, \\(D\\) is a point lying on \\(CA\\) such that \\(BD \\perp CA\\). If \\(\\angle CAB\\) is greater than \\(\\angle ABD\\) by \\(6^\\circ\\) and \\(\\angle CAB\\) is three-fourths of \\(\\angle BCA\\), find \\(\\angle DBC\\).\n\n\\includegraphics[width=149px]{consolidation-532ab27060cf17d94b3e908c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-532ab27060cf17d94b3e908c.webp"
+   ]
+  }
+ },
+ "C1B-08-S1-Q55": {
+  "en": {
+   "replaces": "consolidation-03a3cd3a8f5c646634029191.webp",
+   "question": "In the figure, \\(\\angle ACD =\\)\n\n\\includegraphics[width=147px]{consolidation-cd87c90c9df6b0e16c2dd13b.webp}",
+   "options": {
+    "A": "\\(x + y + z\\)",
+    "B": "\\(90^\\circ - x + y - z\\)",
+    "C": "\\(90^\\circ - x - y - z\\)",
+    "D": "\\(180^\\circ - x + y - z\\)"
+   },
+   "figures": [
+    "consolidation-cd87c90c9df6b0e16c2dd13b.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q20": {
+  "en": {
+   "replaces": "consolidation-aea560fbd01abc2f0f043f42.webp",
+   "question": "In the figure, \\(ACF\\) and \\(DCE\\) are straight lines. Find \\(m\\).\n\n\\includegraphics[width=195px]{consolidation-d62dbe5d6ec3d3431e3a4198.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d62dbe5d6ec3d3431e3a4198.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q38": {
+  "zh-HK": {
+   "replaces": "consolidation-9570ee0af71c16b086c87393.webp",
+   "question": "圖中，\\(AC\\) 與 \\(DE\\) 相交於 \\(B\\) 點。已知 \\(\\angle BAE = x - 25^\\circ\\)、反角 \\(\\angle AEB = 3x + 85^\\circ\\)、\\(\\angle BCD = 40^\\circ\\) 和反角 \\(\\angle CDB = 4x\\)。曉樂宣稱 \\(\\angle BAE = \\angle AEB\\)。你是否同意？試解釋你的答案。\n\n\\includegraphics[width=172px]{consolidation-c1be1d3e9fb2f352b6008ed4.webp}\n\n（\\(C\\) 是圖中最下方的頂點。）",
+   "options": null,
+   "figures": [
+    "consolidation-c1be1d3e9fb2f352b6008ed4.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3d12fc1e5b9f07e1974a1996.webp",
+   "question": "In the figure, \\(AC\\) and \\(DE\\) intersect at point \\(B\\). It is given that \\(\\angle BAE = x - 25^\\circ\\), reflex \\(\\angle AEB = 3x + 85^\\circ\\), \\(\\angle BCD = 40^\\circ\\) and reflex \\(\\angle CDB = 4x\\). Gary claims that \\(\\angle BAE = \\angle AEB\\). Do you agree? Explain your answer.\n\n\\includegraphics[width=172px]{consolidation-e42a782c0fde90311645e965.webp}\n\n(\\(C\\) is the lowest vertex in the figure.)",
+   "options": null,
+   "figures": [
+    "consolidation-e42a782c0fde90311645e965.webp"
+   ]
+  }
+ },
+ "C1B-08-S2-Q43": {
+  "zh-HK": {
+   "replaces": "consolidation-e4c4015ae645b314f576bf19.webp",
+   "question": "圖中，\\(y=\\)\n\n\\includegraphics[width=153px]{consolidation-75f728c635f604e2647e5de5.webp}",
+   "options": {
+    "A": "\\(24^\\circ\\)",
+    "B": "\\(48^\\circ\\)",
+    "C": "\\(72^\\circ\\)",
+    "D": "\\(88^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-75f728c635f604e2647e5de5.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q10": {
+  "en": {
+   "replaces": "consolidation-9400e8cee836e91bb3b3e143.webp",
+   "question": "In the figure, find \\(p\\) and \\(q\\).\n\n\\includegraphics[width=175px]{consolidation-bef9a21b3637ddb78fbea9a1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-bef9a21b3637ddb78fbea9a1.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q19": {
+  "en": {
+   "replaces": "consolidation-ad010b57d7bab3bc11d47da9.webp",
+   "question": "In the figure, find \\(a\\) and \\(b\\).\n\n\\includegraphics[width=190px]{consolidation-0760b481b3343b6b8185eb79.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0760b481b3343b6b8185eb79.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q20": {
+  "en": {
+   "replaces": "consolidation-4b39acebba2b8f3270da0a72.webp",
+   "question": "In the figure, \\(BFA\\) and \\(BCD\\) are straight lines. Find \\(m\\).\n\n\\includegraphics[width=182px]{consolidation-6d2b9425c0bbc345ba13fa54.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6d2b9425c0bbc345ba13fa54.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q38": {
+  "en": {
+   "replaces": "consolidation-1da8c563fc1fab3d338f1322.webp",
+   "question": "In the figure, \\(BA \\parallel FG \\parallel DE\\), \\(DC \\parallel EF\\), \\(\\angle ABC = 45^\\circ\\) and reflex \\(\\angle BCD = 264^\\circ\\), find \\(\\angle EFG\\).\n\n\\includegraphics[width=228px]{consolidation-5de5fb31764457628e0af663.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5de5fb31764457628e0af663.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q39": {
+  "en": {
+   "replaces": "consolidation-60630a33303833a85a991c63.webp",
+   "question": "In the figure, \\(ACF\\), \\(BCD\\) and \\(EFG\\) are straight lines. \\(BD \\parallel EG\\), \\(\\angle CAB = 2x\\), \\(\\angle ABC = 4x\\) and \\(\\angle CFG = 3x + 60^\\circ\\). Find \\(\\angle ACB\\).\n\n\\includegraphics[width=183px]{consolidation-dc9daf9e810c901102d6b998.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-dc9daf9e810c901102d6b998.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q43": {
+  "en": {
+   "replaces": "consolidation-492c8dd0812fbe9f659f18c8.webp",
+   "question": "In the figure, \\(BA \\parallel EF\\), \\(\\angle ABC = 110^\\circ\\), \\(\\angle CDE = 130^\\circ\\) and \\(\\angle DEF = 50^\\circ\\). Find \\(\\angle BCD\\).\n\n\\includegraphics[width=206px]{consolidation-681944bc1e36697c580ac684.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-681944bc1e36697c580ac684.webp"
+   ]
+  }
+ },
+ "C1B-08-S3-Q44": {
+  "en": {
+   "replaces": "consolidation-ae82519869de4954336cf14b.webp",
+   "question": "In the figure, \\(BFED\\) is a straight line. \\(BA \\parallel CE\\), \\(CB \\parallel FA\\), \\(\\angle ABD = 51^\\circ\\), \\(\\angle AFD = 144^\\circ\\) and \\(\\angle BDC = 37^\\circ\\). Find\n\n(a) \\(\\angle BCE\\),\n\n(b) \\(\\angle ECD\\).\n\n\\includegraphics[width=239px]{consolidation-308fb4203fe3908548670407.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-308fb4203fe3908548670407.webp"
+   ]
+  }
+ }
+}

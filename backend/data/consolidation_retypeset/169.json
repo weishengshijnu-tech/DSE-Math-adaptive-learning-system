@@ -1,0 +1,42 @@
+{
+ "C3B-09-S6-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-364cbcb1f3db3a055f1b9f0a.webp",
+   "question": "圖中，\\(BM\\) 是 \\(OA\\) 的垂直平分線，其中 \\(M\\) 位於 \\(x\\) 軸上。已知 \\(B\\) 的 \\(y\\) 坐標是 \\(\\frac{\\sqrt{3}}{2}a\\)。證明 \\(\\triangle OAB\\) 是一個等邊三角形。\n\n\\includegraphics[width=162px]{consolidation-0f09d8939a96dbf5e8cca75f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0f09d8939a96dbf5e8cca75f.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-TM-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-6fb8a37c35b483f949a80889.webp",
+   "question": "圖中，\\(BCD\\) 是一條直線。\n\n(a) 寫出兩個與 \\(\\triangle ABD\\) 相似的三角形名稱，並說明理由。\n\n(b) 求 \\(AD\\) 和 \\(CD\\)。\n\n\\includegraphics[width=176px]{consolidation-35db5d19103a4a34c9b223e0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-35db5d19103a4a34c9b223e0.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.3-S1-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-b30b33f9d8ab4a7669e699a1.webp",
+   "question": "求下列各對相似圖形中的未知量。\n\n\\includegraphics[width=339px]{consolidation-59ecc9ce9304d1346d2b66af.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-59ecc9ce9304d1346d2b66af.webp"
+   ]
+  }
+ },
+ "MIF2e-2B-9.2-TM-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-bbfe9fd18571ede277c10057.webp",
+   "question": "圖中，聯立方程 \\(\\begin{cases} x+y=k \\\\ x-4y-16=0 \\end{cases}\\) 的圖像相交於 \\(y\\) 軸上的點 \\(A\\)。\n\n(a) 求 \\(A\\) 的坐標。\n\n(b) 由此，求 \\(k\\) 的值。\n\n\\includegraphics[width=197px]{consolidation-9cea34e7166c58c2325960f3.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9cea34e7166c58c2325960f3.webp"
+   ]
+  }
+ }
+}

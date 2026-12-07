@@ -94,7 +94,7 @@
  "C3B-07-S2-Q20": {
   "zh-HK": {
    "replaces": "consolidation-e968ab95b5374f9fa49ba388.webp",
-   "question": "圖中所示為一個直立平截頭體 \\(PQRS\\)。該平截頭體上底和下底的半徑分別是 \\(21\\text{ m}\\) 和 \\(15\\text{ m}\\)。已知 \\(VN = 30\\text{ m}\\) 和 \\(MN = 12\\text{ m}\\)。求該平截頭體的體積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=210px]{consolidation-33dee612173a2db982e5c33b.webp}",
+   "question": "圖中所示為一個直立平截頭體 \\(PQRS\\)。該平截頭體上底和下底的半徑分別是 \\(21\\text{ m}\\) 和 \\(15\\text{ m}\\)。\\(V\\) 是把平截頭體延長所得圓錐的頂點。已知 \\(VN = 30\\text{ m}\\) 和 \\(MN = 12\\text{ m}\\)。求該平截頭體的體積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=210px]{consolidation-33dee612173a2db982e5c33b.webp}",
    "options": null,
    "figures": [
     "consolidation-33dee612173a2db982e5c33b.webp"
@@ -102,7 +102,7 @@
   },
   "en": {
    "replaces": "consolidation-8dd4e1d68ba97b242dd92fe8.webp",
-   "question": "The figure shows a right frustum \\(PQRS\\). The radii of the upper base and the lower base of the frustum are \\(21\\text{ m}\\) and \\(15\\text{ m}\\) respectively. It is given that \\(VN = 30\\text{ m}\\) and \\(MN = 12\\text{ m}\\). Find the volume of the frustum in terms of \\(\\pi\\).\n\n\\includegraphics[width=210px]{consolidation-a5dfc6b15d204604a1fe137e.webp}",
+   "question": "The figure shows a right frustum \\(PQRS\\). The radii of the upper base and the lower base of the frustum are \\(21\\text{ m}\\) and \\(15\\text{ m}\\) respectively. \\(V\\) is the vertex of the cone from which the frustum is cut. It is given that \\(VN = 30\\text{ m}\\) and \\(MN = 12\\text{ m}\\). Find the volume of the frustum in terms of \\(\\pi\\).\n\n\\includegraphics[width=210px]{consolidation-a5dfc6b15d204604a1fe137e.webp}",
    "options": null,
    "figures": [
     "consolidation-a5dfc6b15d204604a1fe137e.webp"

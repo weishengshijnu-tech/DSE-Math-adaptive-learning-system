@@ -1,0 +1,160 @@
+{
+ "C2B-12-S3-Q2": {
+  "en": {
+   "replaces": "consolidation-f5a5df46b529058fcf82c505.webp",
+   "question": "The figure shows a right circular cylinder. Find the volume and the total surface area of the cylinder in terms of \\(\\pi\\).\n\n\\includegraphics[width=111px]{consolidation-b3e89bd6b6f3fd79f5b77f23.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b3e89bd6b6f3fd79f5b77f23.webp"
+   ]
+  }
+ },
+ "C2B-12-S3-Q4": {
+  "en": {
+   "replaces": "consolidation-794499f42ac2fc7159654fc6.webp",
+   "question": "The figure shows a right circular cylinder. Find the volume and the total surface area of the cylinder in terms of \\(\\pi\\).\n\n\\includegraphics[width=122px]{consolidation-eb88ed1233338867d19d1ed6.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-eb88ed1233338867d19d1ed6.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q13": {
+  "en": {
+   "replaces": "consolidation-b4aca30cd906008ec9712396.webp",
+   "question": "The figure shows a right pyramid \\(VABCD\\) with a rectangular base. \\(VM\\) and \\(VN\\) are the heights of \\(\\triangle VAB\\) and \\(\\triangle VBC\\) respectively. \\(VM = 13\\text{ cm}\\), \\(VN = 15\\text{ cm}\\), \\(AB = 18\\text{ cm}\\) and \\(BC = 10\\text{ cm}\\). Find the total surface area of the pyramid.\n\n\\includegraphics[width=194px]{consolidation-f468fb3861a0560595e63fa8.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f468fb3861a0560595e63fa8.webp"
+   ]
+  }
+ },
+ "C3B-07-S2-Q42": {
+  "zh-HK": {
+   "replaces": "consolidation-48407ad9f653e9337eefcd70.webp",
+   "question": "圖中，一個實心直立圓錐被放進一個直立圓柱形容器內。容器的內半徑等於圓錐的底半徑。把水倒入容器內，直到水位剛好到達圓錐的頂點。求該圓錐的體積與水的體積之比。\n\n\\includegraphics[width=112px]{consolidation-a483e0e2cc84384a7b13c5a4.webp}",
+   "options": {
+    "A": "\\(1 : 1\\)",
+    "B": "\\(1 : 2\\)",
+    "C": "\\(1 : 3\\)",
+    "D": "\\(3 : 1\\)"
+   },
+   "figures": [
+    "consolidation-a483e0e2cc84384a7b13c5a4.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ebd7d6930bdeff0238b08704.webp",
+   "question": "In the figure, a solid right circular cone is put into a right circular cylindrical container. The internal radius of the container is equal to the base radius of the cone. Water is then poured into the container until the water level just reaches the vertex of the cone. Find the ratio of the volume of the cone to the volume of water.\n\n\\includegraphics[width=115px]{consolidation-e9c807855329888fe7bb6f0c.webp}",
+   "options": {
+    "A": "\\(1 : 1\\)",
+    "B": "\\(1 : 2\\)",
+    "C": "\\(1 : 3\\)",
+    "D": "\\(3 : 1\\)"
+   },
+   "figures": [
+    "consolidation-e9c807855329888fe7bb6f0c.webp"
+   ]
+  }
+ },
+ "C3B-07-S3-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-824999a23ff0376165e7b999.webp",
+   "question": "一個空心黃金球形的外半徑和內半徑分別是 \\(1.2\\text{ cm}\\) 和 \\(0.6\\text{ cm}\\)。\n\n(a) 求製造該球形所用黃金的體積，答案以 \\(\\pi\\) 表示。\n\n(b) 若黃金的密度是 \\(19.3\\text{ g/cm}^3\\)，而黃金的售價是 \\(\\$450/\\text{g}\\)，求該黃金球形的售價。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-36c060263d1aad946c11132e.webp",
+   "question": "The external and internal radii of a hollow gold sphere are \\(1.2\\text{ cm}\\) and \\(0.6\\text{ cm}\\) respectively.\n\n(a) Find the volume of gold used to make the sphere in terms of \\(\\pi\\).\n\n(b) If the density of gold is \\(19.3\\text{ g/cm}^3\\) and the selling price of gold is \\(\\$450/\\text{g}\\), find the selling price of the gold sphere.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S3-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-6f0a0313e5321a4df931a9b5.webp",
+   "question": "一個立體由兩個半球形組成：半徑 \\(21\\text{ cm}\\) 的半球形放在半徑 \\(27\\text{ cm}\\) 的半球形的平面上，兩者的圓心重合。求該立體的總表面面積。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-5c7b5cb35f60bece26c3c156.webp",
+   "question": "A solid is formed by two hemispheres: a hemisphere of radius \\(21\\text{ cm}\\) is placed on the plane face of a hemisphere of radius \\(27\\text{ cm}\\), with their centres coinciding. Find the total surface area of the solid.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-08-S3-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-3302f9e6466dcbdecdc9bf52.webp",
+   "question": "凱喬正看着一棵直立於地面上的樹 \\(PQ\\)，該樹的高度是 \\(4\\text{ m}\\)。已知凱喬的眼睛距離水平地面 \\(1.5\\text{ m}\\)，而凱喬與樹之間的水平距離是 \\(3\\text{ m}\\)。\n\n(a) 求由凱喬測得 \\(Q\\) 的俯角。\n\n(b) 求由凱喬測得 \\(P\\) 的仰角。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-55eb1dbf3c7affd90d30b36a.webp",
+   "question": "Kary is looking at a vertical tree \\(PQ\\) of height \\(4\\text{ m}\\) on a horizontal ground. It is given that Kary's eye level is \\(1.5\\text{ m}\\) above the horizontal ground and the horizontal distance between Kary and the tree is \\(3\\text{ m}\\).\n\n(a) Find the angle of depression of \\(Q\\) from Kary.\n\n(b) Find the angle of elevation of \\(P\\) from Kary.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-08-S3-Q12": {
+  "en": {
+   "replaces": "consolidation-d38dd36aa57f789d335c611c.webp",
+   "question": "In the figure, \\(AB\\) is a shop on a horizontal ground. \\(P\\) is a point on the same horizontal ground such that the horizontal distance of \\(P\\) from \\(B\\) is \\(8\\text{ m}\\). \\(C\\) is a point on \\(AB\\) such that \\(AC = 1\\text{ m}\\). It is given that the angle of elevation of \\(A\\) from \\(P\\) is \\(28^\\circ\\).\n\n(a) Find the height of \\(AB\\).\n\n(b) Find the angle of elevation of \\(C\\) from \\(P\\).\n\n\\includegraphics[width=215px]{consolidation-79d4b46905cd625db303711d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-79d4b46905cd625db303711d.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q19": {
+  "en": {
+   "replaces": "consolidation-94519614c15247dfa7a1200e.webp",
+   "question": "In the figure, \\(PQ\\) is a vertical tree standing on a horizontal ground. \\(R\\) and \\(S\\) are two points lying on the same horizontal ground as \\(Q\\). \\(Q\\), \\(R\\) and \\(S\\) lie on a straight line. The angles of elevation of \\(P\\) from \\(R\\) and \\(S\\) are \\(45^\\circ\\) and \\(22^\\circ\\) respectively. If the distance between \\(R\\) and \\(S\\) is \\(8\\text{ m}\\), find the height of the tree \\(PQ\\).\n\n\\includegraphics[width=167px]{consolidation-43fb1fae7482fbceaa0ece08.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-43fb1fae7482fbceaa0ece08.webp"
+   ]
+  }
+ },
+ "C3B-08-S4-Q11": {
+  "en": {
+   "replaces": "consolidation-352465d8d102b96a93764722.webp",
+   "question": "In the figure, \\(O\\), \\(P\\) and \\(Q\\) are points lying on the same horizontal ground. The compass bearings of \\(P\\) and \\(Q\\) from \\(O\\) are \\(\\mathrm{N}59^\\circ\\mathrm{W}\\) and \\(\\mathrm{S}37^\\circ\\mathrm{W}\\) respectively. If \\(P\\) and \\(Q\\) are both \\(134\\text{ m}\\) apart from \\(O\\), find\n\n(a) the distance between \\(P\\) and \\(Q\\),\n\n(b) the true bearing of \\(Q\\) from \\(P\\).\n\n\\includegraphics[width=122px]{consolidation-9b7eb9dfe05bab6b9e48f6fb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9b7eb9dfe05bab6b9e48f6fb.webp"
+   ]
+  }
+ },
+ "C3B-09-S4-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-67249ccaf8daf43f16fdef54.webp",
+   "question": "以下各題中，求線段 \\(AB\\) 的中點 \\(M\\) 的坐標。\n\n(a) \\(A(9, 0)\\)，\\(B(-7, 8)\\)\n\n(b) \\(A(20, -5)\\)，\\(B(10, 3)\\)\n\n(c) \\(A(-13, -8)\\)，\\(B(7, -2)\\)\n\n(d) \\(A(73, -19)\\)，\\(B(-27, 61)\\)\n\n(e) \\(A(12, 22)\\)，\\(B(-12, -4)\\)\n\n(f) \\(A(-55, 34)\\)，\\(B(-17, -26)\\)",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-7ec0ede27525b5466ccdc2a2.webp",
+   "question": "In each of the following, find the coordinates of the mid-point \\(M\\) of the line segment \\(AB\\).\n\n(a) \\(A(9, 0)\\), \\(B(-7, 8)\\)\n\n(b) \\(A(20, -5)\\), \\(B(10, 3)\\)\n\n(c) \\(A(-13, -8)\\), \\(B(7, -2)\\)\n\n(d) \\(A(73, -19)\\), \\(B(-27, 61)\\)\n\n(e) \\(A(12, 22)\\), \\(B(-12, -4)\\)\n\n(f) \\(A(-55, 34)\\), \\(B(-17, -26)\\)",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S5-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-95a24361a25420527bce7af2.webp",
+   "question": "以下各題中，\\(P\\) 是連接 \\(A\\) 和 \\(B\\) 兩點的線段上的一點，並按所給的比把該線段內分。求 \\(P\\) 的坐標。\n\n(a) \\(A(7, 17)\\)，\\(B(-5, 21)\\)，\\(AP : PB = 1 : 3\\)\n\n(b) \\(A(-12, -39)\\)，\\(B(6, -27)\\)，\\(AP : PB = 5 : 1\\)\n\n(c) \\(A(-4, 8)\\)，\\(B(5, -10)\\)，\\(AP : PB = 5 : 4\\)\n\n(d) \\(A(-10, 1)\\)，\\(B(26, -8)\\)，\\(AP : PB = 7 : 2\\)",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-fea8884bb8b5bf2b03b74a31.webp",
+   "question": "In each of the following, \\(P\\) is a point lying on the line segment joining points \\(A\\) and \\(B\\) in the given ratio. Find the coordinates of \\(P\\).\n\n(a) \\(A(7, 17)\\), \\(B(-5, 21)\\), \\(AP : PB = 1 : 3\\)\n\n(b) \\(A(-12, -39)\\), \\(B(6, -27)\\), \\(AP : PB = 5 : 1\\)\n\n(c) \\(A(-4, 8)\\), \\(B(5, -10)\\), \\(AP : PB = 5 : 4\\)\n\n(d) \\(A(-10, 1)\\), \\(B(26, -8)\\), \\(AP : PB = 7 : 2\\)",
+   "options": null,
+   "figures": []
+  }
+ }
+}

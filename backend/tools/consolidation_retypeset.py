@@ -30,6 +30,7 @@ if str(BACKEND) not in sys.path:
 WORK = BACKEND / ".work" / "retypeset"
 RECORDS = BACKEND / "data" / "consolidation_retypeset"
 MEDIA = BACKEND / "data" / "consolidation_review" / "media"
+UPLOADS = BACKEND / "uploads"
 MODULE = "初中 360 強化練習"
 METHOD = "question transcribed from its screenshot and reviewed; drawings cropped from the screenshot"
 ASSET = re.compile(r"\\includegraphics(?:\[[^\]]*\])?\{([^{}]+)\}")
@@ -83,6 +84,7 @@ def prepare(args):
             "SELECT pair_key, language, raw_ai_json FROM user_questions WHERE source_label=? ORDER BY pair_key, language",
             (MODULE,))]
     texts = {(pk, lang): text_of(d) for pk, lang, d in rows}
+    by_key = {(pk, lang): d for pk, lang, d in rows}
     order = {}
     for pk, lang, data in rows:
         match = ASSET.fullmatch((data.get("question") or "").strip())
@@ -95,6 +97,13 @@ def prepare(args):
         if not grid.exists():
             gridded(image, grid)
         other = "en" if lang == "zh-HK" else "zh-HK"
+        counterpart = by_key.get((pk, other)) or {}
+        # Figures the other language already has as reviewed crops: a row whose own screenshot cuts its
+        # drawing off can reuse them ("reuse" in a figure entry).
+        other_crops = [{"name": name, "width": int(width)} for width, name in re.findall(
+            r"\\includegraphics\[width=(\d+)px\]\{([^}]+)\}", counterpart.get("question") or "")
+            ] if counterpart.get("retypeset") else []
+        still = ASSET.fullmatch((counterpart.get("question") or "").strip())
         options = data.get("options")
         if isinstance(options, str):
             options = json.loads(options or "{}")
@@ -106,12 +115,15 @@ def prepare(args):
             "answer": data.get("reference_answer") or data.get("correct_answer"),
             "solution": (data.get("solution") or "")[:2500],
             "other_language_text": texts.get((pk, other)),
+            "other_crops": other_crops,
+            "other_image": str(uploads / still[1]) if still and (uploads / still[1]).exists() else None,
         })
     # Numbering continues after the batches already recorded, so a rebuilt work folder never reuses one.
     done = [int(p.stem) for p in RECORDS.glob("[0-9]*.json")]
     start = max(done, default=0) + 1
     for old in (work / "batches").glob("batch-*.json"):
-        old.unlink()
+        if not (RECORDS / f"{old.stem.split('-')[1]}.json").exists():
+            old.unlink()
     keys = list(order)
     batches = [keys[i:i + KEYS_PER_BATCH] for i in range(0, len(keys), KEYS_PER_BATCH)]
     for n, batch in enumerate(batches, start):
@@ -127,28 +139,41 @@ def prepare(args):
 
 def figure_crops(row, result):
     """[(id, name, webp bytes, css width)] for the boxes a row's result names."""
-    crops = []
-    with Image.open(row["image"]) as im:
-        im = im.convert("RGB")
+    crops, images = [], {}
+    for figure in result.get("figures") or []:
+        if figure.get("reuse"):             # a reviewed crop of the other language version, used as it is
+            known = {c["name"]: c["width"] for c in row.get("other_crops") or []}
+            if figure["reuse"] not in known:
+                raise ValueError(f"{figure['id']}: {figure['reuse']} is not one of other_crops")
+            source = next(p for p in (MEDIA / figure["reuse"], UPLOADS / figure["reuse"]) if p.exists())
+            crops.append((figure["id"], figure["reuse"], source.read_bytes(), known[figure["reuse"]]))
+            continue
+        # "from": "other" boxes the other language's screenshot (when both versions were kept).
+        path = row.get("other_image") if figure.get("from") == "other" else row["image"]
+        if not path:
+            raise ValueError(f"{figure['id']}: this row has no other_image")
+        if path not in images:
+            with Image.open(path) as opened:
+                images[path] = opened.convert("RGB")
+        im = images[path]
         factor = CSS_PER_PX if row["key"].startswith("C") else MAX_WIDTH / im.width
-        for figure in result.get("figures") or []:
-            a, b, c, d = (int(round(float(v))) for v in figure["box"])
-            x0, x1 = max(0, min(a, c)), min(im.width, max(a, c))
-            y0, y1 = max(0, min(b, d)), min(im.height, max(b, d))
-            if x1 - x0 < 8 or y1 - y0 < 8:
-                raise ValueError(f"{figure['id']}: box {figure['box']} is empty")
-            piece = im.crop((x0, y0, x1, y1))
-            if figure.get("erase"):
-                draw = ImageDraw.Draw(piece)
-                for e in figure["erase"]:       # stray prose inside the box, in screenshot pixels
-                    ex0, ey0, ex1, ey1 = (float(v) for v in e)
-                    draw.rectangle([min(ex0, ex1) - x0, min(ey0, ey1) - y0, max(ex0, ex1) - x0, max(ey0, ey1) - y0],
-                                   fill="white")
-            buffer = BytesIO()
-            piece.save(buffer, "WEBP", quality=92)
-            payload = buffer.getvalue()
-            name = media_name(f"{row['key']}/{row['language']}/{figure['id']}", payload)
-            crops.append((figure["id"], name, payload, min(round((x1 - x0) * factor), MAX_WIDTH)))
+        a, b, c, d = (int(round(float(v))) for v in figure["box"])
+        x0, x1 = max(0, min(a, c)), min(im.width, max(a, c))
+        y0, y1 = max(0, min(b, d)), min(im.height, max(b, d))
+        if x1 - x0 < 8 or y1 - y0 < 8:
+            raise ValueError(f"{figure['id']}: box {figure['box']} is empty")
+        piece = im.crop((x0, y0, x1, y1))
+        if figure.get("erase"):
+            draw = ImageDraw.Draw(piece)
+            for e in figure["erase"]:           # stray prose inside the box, in screenshot pixels
+                ex0, ey0, ex1, ey1 = (float(v) for v in e)
+                draw.rectangle([min(ex0, ex1) - x0, min(ey0, ey1) - y0, max(ex0, ex1) - x0, max(ey0, ey1) - y0],
+                               fill="white")
+        buffer = BytesIO()
+        piece.save(buffer, "WEBP", quality=92)
+        payload = buffer.getvalue()
+        name = media_name(f"{row['key']}/{row['language']}/{figure['id']}", payload)
+        crops.append((figure["id"], name, payload, min(round((x1 - x0) * factor), MAX_WIDTH)))
     return crops
 
 
@@ -195,7 +220,13 @@ RULES = """LaTeX rules (the site renderer is strict):
   and as little surrounding prose as possible. Labels inside a drawing are not typed again in the text.
   If a stray word or character of prose sits inside the box and cannot be avoided without cutting a
   label, add "erase": [[x0, y0, x1, y1], ...] to that figure (screenshot pixels) to blank it out.
-  A value table is typed as tabular, not boxed."""
+  A value table is typed as tabular, not boxed.
+- If a row's own screenshot cuts off or garbles a drawing, but the row lists "other_crops" (reviewed crops
+  of the same drawing from the other language version; open them with Read in the uploads folder), use one
+  instead of a box: {"id": "FIG1", "reuse": "<name from other_crops>"}. Use it only when that crop shows
+  the same drawing with the labels this row's text refers to. If instead the row has "other_image" (the
+  other language's screenshot, also not yet retyped) and the drawing is whole there, box it on that image
+  and add "from": "other" to the figure (coordinates in that image's pixels)."""
 
 TRANSCRIBE = """You are retyping practice questions from a Hong Kong junior-secondary maths workbook
 (360° 強化練習) into LaTeX for a web question bank. The only source is each question's screenshot.

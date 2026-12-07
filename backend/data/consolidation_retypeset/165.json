@@ -1,0 +1,143 @@
+{
+ "C1B-11-S2-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-dbdf1ac470bcde19b784b02f.webp",
+   "question": "圖中，\\(E\\) 是 \\(BC\\) 上的一點。把 \\(AE\\) 延長至 \\(D\\) 點，使 \\(AE = DE\\)。\n\n\\(F\\) 和 \\(G\\) 分別是 \\(BC\\) 和 \\(AB\\) 上的點，使 \\(DF \\perp BC\\) 和 \\(EG \\perp AB\\)。\n\n已知 \\(AC \\parallel GE\\) 和 \\(\\angle CAE = \\angle EDF\\)。證明 \\(\\triangle DEF \\cong \\triangle EAG\\)。\n\n\\includegraphics[width=152px]{consolidation-ac137c21ad063ba1f77b65c3.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ac137c21ad063ba1f77b65c3.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-163747ae97f98e7692b22b2e.webp",
+   "question": "圖中，\\(B\\) 和 \\(G\\) 是 \\(AD\\) 上的點。\\(BC\\) 和 \\(GE\\) 相交於 \\(F\\) 點。已知 \\(AC \\parallel GE\\) 和 \\(BC \\parallel DE\\)。\n\n\\includegraphics[width=175px]{consolidation-a9f480f888278d68289b2193.webp}\n\n下列何者必為正確？\n\nI. \\(\\angle ABC = \\angle GDE\\)\n\nII. \\(\\angle ACB = \\angle GED\\)\n\nIII. \\(\\triangle ABC \\cong \\triangle GDE\\)",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "figures": [
+    "consolidation-a9f480f888278d68289b2193.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-2f3f95512929261d0252be8e.webp",
+   "question": "以下各題中，判斷哪兩個三角形是全等的，並說明理由。\n\n(a)\n\n\\includegraphics[width=545px]{consolidation-0f16fb779cc123502e267ea4.webp}\n\n(b)\n\n\\includegraphics[width=556px]{consolidation-93ddfc98ad36e518dbdf438e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0f16fb779cc123502e267ea4.webp",
+    "consolidation-93ddfc98ad36e518dbdf438e.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-4ae531b0e9dcdc6892ed6303.webp",
+   "question": "圖中，\\(AC\\) 和 \\(BD\\) 相交於 \\(E\\) 點。要加上下列哪些條件才可證明 \\(\\triangle ABD \\cong \\triangle DCA\\)？\n\n\\includegraphics[width=175px]{consolidation-ffd00da5dc14a17111365c05.webp}\n\nI. \\(AC = BD\\)\n\nII. \\(\\angle BAD = \\angle CDA\\)\n\nIII. \\(\\angle BAC = \\angle CDB\\)",
+   "options": {
+    "A": "只有 II",
+    "B": "只有 I 及 II",
+    "C": "只有 I 及 III",
+    "D": "只有 II 及 III"
+   },
+   "figures": [
+    "consolidation-ffd00da5dc14a17111365c05.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-d00e399224f10a39fa49fdad.webp",
+   "question": "圖中，\\(\\angle BAD = \\angle BCD\\) 和 \\(\\angle ADB = \\angle CDB\\)。證明 \\(\\triangle ABD \\cong \\triangle CBD\\)。\n\n\\includegraphics[width=140px]{consolidation-6a635dab8883e8e11be12b7d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6a635dab8883e8e11be12b7d.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-fc74d025b9d1f09079fd9782.webp",
+   "question": "圖中，\\(ABCDE\\) 是一個正五邊形。證明 \\(\\triangle ACD\\) 是一個等腰三角形。\n\n\\includegraphics[width=130px]{consolidation-e56bcf49db487650cf0c84fd.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e56bcf49db487650cf0c84fd.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q16": {
+  "en": {
+   "replaces": "consolidation-5d51cf790c038aad677fedc4.webp",
+   "question": "In the figure, \\(E\\) and \\(F\\) are points lying on \\(BD\\) such that \\(AE \\parallel FC\\). It is given that \\(\\triangle ABD \\cong \\triangle CDB\\).\n\n\\includegraphics[width=154px]{consolidation-9b9e91d26dd888b605fc37ed.webp}\n\n(a) Prove that \\(\\triangle ADE \\cong \\triangle CBF\\).\n\n(b) Write down another pair of congruent triangles and give the proof.",
+   "options": null,
+   "figures": [
+    "consolidation-9b9e91d26dd888b605fc37ed.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-53faa2d499f697ddc90c8b79.webp",
+   "question": "圖中，\\(AC\\) 和 \\(BD\\) 相交於 \\(G\\) 點，使 \\(\\triangle ADG \\cong \\triangle CBG\\)。已知 \\(EA \\parallel CF\\) 和 \\(ED \\parallel BF\\)。\n\n\\includegraphics[width=144px]{consolidation-970de738e0ef47bcf8e6f599.webp}\n\n(a) 證明 \\(AD \\parallel BC\\)。\n\n(b) 證明 \\(\\triangle ADE \\cong \\triangle CBF\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-970de738e0ef47bcf8e6f599.webp"
+   ]
+  }
+ },
+ "C1B-11-S3-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-1f9d25e97319b0a6e5cf686c.webp",
+   "question": "圖中，\\(D\\) 和 \\(E\\) 是 \\(AC\\) 上的點。\\(BD\\)、\\(BF\\) 和 \\(BE\\) 把 \\(\\angle ABC\\) 分成四等份。已知 \\(\\triangle BDF \\cong \\triangle BEF\\) 和 \\(AB = BC\\)。\n\n\\includegraphics[width=140px]{consolidation-f1a7708b1d7b0653d5bef387.webp}\n\n(a) 證明 \\(\\triangle BAE \\cong \\triangle BCD\\)。\n\n(b) 心悅宣稱 \\(AD = CE\\)。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-f1a7708b1d7b0653d5bef387.webp"
+   ]
+  }
+ },
+ "C1B-11-S4-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-4bdfc6ce8a882e03e241d112.webp",
+   "question": "圖中，五邊形 \\(ABCDE\\) 和 \\(PQRST\\) 是全等的。求\n\n(a) \\(RS\\)；\n\n(b) \\(DE\\)；\n\n(c) \\(\\angle PQR\\)。\n\n\\includegraphics[width=295px]{consolidation-08c35ed4bd993ebeef12a72e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-08c35ed4bd993ebeef12a72e.webp"
+   ]
+  }
+ },
+ "C2A-07-S1-Q38": {
+  "en": {
+   "replaces": "consolidation-a2ca23fb001da31cbe0154eb.webp",
+   "question": "The following histogram shows the distribution of the percentage increase in the closing prices of a group of stocks on Monday as compared to last Friday.\n\n\\includegraphics[width=404px]{consolidation-755c7c9e65f7aecc12106df6.webp}\n\nHow many stocks had a percentage increase in closing price of \\(5.5\\%\\) or above on Monday?",
+   "options": {
+    "A": "\\(40\\)",
+    "B": "\\(50\\)",
+    "C": "\\(80\\)",
+    "D": "\\(130\\)"
+   },
+   "figures": [
+    "consolidation-755c7c9e65f7aecc12106df6.webp"
+   ]
+  }
+ },
+ "C2A-07-S1-Q39": {
+  "en": {
+   "replaces": "consolidation-a83902dde8ebbede5e40fb02.webp",
+   "question": "The following frequency polygon shows the distribution of the scores (correct to the nearest \\(1\\) mark) of a group of students in an English oral test.\n\n\\includegraphics[width=369px]{consolidation-be4df1f853767f1676ebe864.webp}\n\n(The horizontal axis shows the score (marks).)\n\nHow many students got \\(60\\) marks or above in the test?",
+   "options": {
+    "A": "\\(0\\)",
+    "B": "\\(11\\)",
+    "C": "\\(14\\)",
+    "D": "\\(25\\)"
+   },
+   "figures": [
+    "consolidation-be4df1f853767f1676ebe864.webp"
+   ]
+  }
+ }
+}

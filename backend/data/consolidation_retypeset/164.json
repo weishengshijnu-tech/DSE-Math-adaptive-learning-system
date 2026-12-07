@@ -1,0 +1,127 @@
+{
+ "C1B-08-S3-Q9": {
+  "en": {
+   "replaces": "consolidation-ed21b6f176f27d7089a517d3.webp",
+   "question": "In the figure, find \\(x\\).\n\n\\includegraphics[width=198px]{consolidation-a58c60e878793fbbed9667b2.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a58c60e878793fbbed9667b2.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q13": {
+  "en": {
+   "replaces": "consolidation-249303ec9ee1dd68255f90eb.webp",
+   "question": "In the figure, \\(ABCD\\) and \\(FCG\\) are straight lines.\n\n(a) Find \\(b\\).\n\n(b) Prove that \\(BE \\parallel GF\\).\n\n\\includegraphics[width=181px]{consolidation-3093d46279a4b87e258e424e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3093d46279a4b87e258e424e.webp"
+   ]
+  }
+ },
+ "C1B-08-S4-Q7": {
+  "en": {
+   "replaces": "consolidation-28b106e44608b450dda1925f.webp",
+   "question": "In the figure, \\(ABC\\), \\(DEF\\) and \\(GBEH\\) are straight lines. Prove that \\(AC \\parallel DF\\).\n\n\\includegraphics[width=168px]{consolidation-4c66b4a6159a26a04427504f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4c66b4a6159a26a04427504f.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-81b01f2d983a0e785bbfe681.webp",
+   "question": "圖中，\\(\\triangle ABD \\cong \\triangle CDB\\)。求 \\(a\\) 和 \\(b\\)。\n\n\\includegraphics[width=178px]{consolidation-2155a31c97c202544d1688b0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2155a31c97c202544d1688b0.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-131226baf14767d39f78b5a4.webp",
+   "question": "圖中，\\(E\\) 是 \\(BC\\) 上的一點，使 \\(\\triangle ABE \\cong \\triangle BCD\\)。若 \\(AB = 12\\ \\mathrm{cm}\\) 和 \\(DC = 5\\ \\mathrm{cm}\\)，求 \\(EC\\)。\n\n\\includegraphics[width=140px]{consolidation-8a916fc022c4d6987782ac4f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8a916fc022c4d6987782ac4f.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-8b6fe3a3f7b762f67028800b.webp",
+   "question": "圖中，\\(AB\\) 分別與 \\(CD\\) 和 \\(DE\\) 相交於 \\(F\\) 點和 \\(H\\) 點。\\(DE\\) 和 \\(BC\\) 相交於 \\(G\\) 點。已知 \\(\\triangle ABC \\cong \\triangle EDC\\) 和 \\(\\triangle DFH \\cong \\triangle BGH\\)。若 \\(AB = 10\\ \\mathrm{cm}\\)、\\(GE = 8\\ \\mathrm{cm}\\) 和 \\(FH = 1\\ \\mathrm{cm}\\)，求\n\n(a) \\(GH\\)；\n\n(b) \\(DH\\)。\n\n\\includegraphics[width=126px]{consolidation-54a9e3f537add0df5eec9324.webp}\n\n（圖中左上方的頂點是 \\(A\\)。）",
+   "options": null,
+   "figures": [
+    "consolidation-54a9e3f537add0df5eec9324.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-96003ab25cb283f1197f97f3.webp",
+   "question": "圖中，\\(D\\) 是 \\(AB\\) 上的一點。\\(DE\\) 和 \\(BC\\) 相交於 \\(F\\) 點。已知 \\(\\triangle ABC \\cong \\triangle CDE\\)。若 \\(AB = AC = 4\\ \\mathrm{cm}\\)、\\(\\angle DCF = 27^\\circ\\) 和 \\(\\angle ABC = \\angle ACB = 51^\\circ\\)，求\n\n(a) \\(CE\\)；\n\n(b) \\(\\angle ACE\\)。\n\n\\includegraphics[width=167px]{consolidation-69ee0a03fc73ef0361bbacb9.webp}\n\n（圖中最上方的頂點是 \\(C\\)。）",
+   "options": null,
+   "figures": [
+    "consolidation-69ee0a03fc73ef0361bbacb9.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-f8ed2782fd60cd3bfe63631c.webp",
+   "question": "若 \\(\\triangle ABC \\cong \\triangle PQR\\)，求 \\(\\angle QPR\\)。\n\n\\includegraphics[width=136px]{consolidation-94d8e0b2873390a1b2b1da75.webp}",
+   "options": {
+    "A": "\\(57^\\circ\\)",
+    "B": "\\(58^\\circ\\)",
+    "C": "\\(61^\\circ\\)",
+    "D": "\\(62^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-94d8e0b2873390a1b2b1da75.webp"
+   ]
+  }
+ },
+ "C1B-11-S1-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-4672999ccfdd8de00843a5ba.webp",
+   "question": "圖中，\\(\\triangle ABC \\cong \\triangle DBC\\)。\\(\\triangle ABC\\) 是一個直角三角形，其中 \\(\\angle ABC = 90^\\circ\\)。若 \\(AB = 8\\ \\mathrm{cm}\\) 和 \\(\\angle BCD = 28^\\circ\\)，求 \\(a\\)、\\(b\\) 和 \\(c\\)。\n\n\\includegraphics[width=142px]{consolidation-7a6f895efea07e249189c31c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7a6f895efea07e249189c31c.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-38ff3c297592f990c03ca39a.webp",
+   "question": "圖中，\\(E\\) 和 \\(F\\) 是 \\(BD\\) 上的點，使 \\(BE = EF = FD\\)。已知 \\(AF \\parallel EC\\) 和 \\(AB \\parallel DC\\)。證明 \\(\\triangle ABF \\cong \\triangle CDE\\)。\n\n\\includegraphics[width=176px]{consolidation-6a3303da6f83980da940f2b1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6a3303da6f83980da940f2b1.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-caf766bd556e7e25410819ea.webp",
+   "question": "圖中，\\(D\\) 和 \\(E\\) 分別是 \\(AB\\) 和 \\(BC\\) 上的點。已知 \\(BD = BE\\) 和 \\(AB = BC\\)。證明 \\(\\triangle ABE \\cong \\triangle CBD\\)。\n\n\\includegraphics[width=141px]{consolidation-76f29785468078724ec4edcd.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-76f29785468078724ec4edcd.webp"
+   ]
+  }
+ },
+ "C1B-11-S2-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-f8aaf0a2be5596b7a9b71d72.webp",
+   "question": "圖中，\\(M\\) 是 \\(AC\\) 的中點。把 \\(BM\\) 延長至 \\(D\\) 點，使 \\(CD \\perp BD\\)。\\(E\\) 是 \\(BD\\) 上的一點，使 \\(AE \\perp BD\\)。\\underline{詠詩}宣稱 \\(\\triangle AEM \\cong \\triangle CDM\\)。你是否同意？試解釋你的答案。\n\n\\includegraphics[width=172px]{consolidation-f95d6b707b9351af600777bd.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f95d6b707b9351af600777bd.webp"
+   ]
+  }
+ }
+}

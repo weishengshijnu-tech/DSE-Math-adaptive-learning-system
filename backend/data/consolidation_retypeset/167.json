@@ -1,0 +1,122 @@
+{
+ "C2A-07-S3-Q13": {
+  "en": {
+   "replaces": "consolidation-c1928c12bc8e15ed04b08da9.webp",
+   "question": "The following broken line graphs show the annual average temperatures from \\(2016\\) to \\(2020\\) and from \\(1940\\) to \\(2020\\) respectively.\n\n\\includegraphics[width=648px]{consolidation-559b4648c1794dbd8fbf886e.webp}\n\n(a) Describe the trend in the annual average temperatures from \\(2016\\) to \\(2020\\).\n\n(b) Describe the trend in the annual average temperatures from \\(1940\\) to \\(2020\\).\n\n(c) Nicole claims that global warming is fake while Sharon claims that it is real. Whom do you agree with? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-559b4648c1794dbd8fbf886e.webp"
+   ]
+  }
+ },
+ "C2A-07-S3-Q9": {
+  "en": {
+   "replaces": "consolidation-8f883ab028b77b6a92c1ae37.webp",
+   "question": "The following bar chart shows the numbers of votes that candidates \\(A\\) and \\(B\\) got in an election.\n\n\\includegraphics[width=378px]{consolidation-634d1368feff55216d15c9be.webp}\n\n(The chart is labelled in Chinese: the vertical axis shows the number of votes in millions, from \\(3.00\\) to \\(3.05\\); the horizontal axis shows the candidates.)\n\n(a) What is the ratio of the height of candidate \\(A\\)'s bar to that of candidate \\(B\\)'s bar?\n\n(b) What is the ratio of the numbers of votes that candidates \\(A\\) and \\(B\\) got?\n\n(c) Do you think the chart misleads the readers? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-634d1368feff55216d15c9be.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-8b6727a97e70df74fbc984cf.webp",
+   "question": "求圖中的未知量 \\(\\theta\\)。\n\n\\includegraphics[width=234px]{consolidation-d9d25e402d25c0fc126cf053.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d9d25e402d25c0fc126cf053.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-cd97d15105aba1fddeff8cb0.webp",
+   "question": "求圖中的未知量 \\(\\theta\\)。\n\n\\includegraphics[width=168px]{consolidation-779312d8b100a23212954049.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-779312d8b100a23212954049.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-1cf8eb2c2b707d8486e83b58.webp",
+   "question": "求圖中的未知量 \\(\\theta\\) 和 \\(\\phi\\)。\n\n\\includegraphics[width=183px]{consolidation-c5550113b889c0daf67c29d0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c5550113b889c0daf67c29d0.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-23d8c809a14c2127e7327cb5.webp",
+   "question": "求圖中的未知量 \\(\\theta\\) 和 \\(\\phi\\)。\n\n\\includegraphics[width=127px]{consolidation-b63c35bf5e1cffe9b5dd58fb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b63c35bf5e1cffe9b5dd58fb.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-e1f520f7d1f82b2ceba21b44.webp",
+   "question": "求圖中的未知量 \\(\\theta\\) 和 \\(\\phi\\)。\n\n\\includegraphics[width=108px]{consolidation-59a478fd4ebb935b9590056c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-59a478fd4ebb935b9590056c.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q32": {
+  "zh-HK": {
+   "replaces": "consolidation-2b9f055b1d6f578e8b5bb943.webp",
+   "question": "求圖中的未知量 \\(x\\) 和 \\(y\\)（準確至三位有效數字）。\n\n\\includegraphics[width=162px]{consolidation-ecf401ccf58f98fc0a100185.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ecf401ccf58f98fc0a100185.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-269438b03a60360d59074250.webp",
+   "question": "求圖中的未知量 \\(x\\) 和 \\(y\\)（準確至三位有效數字）。\n\n\\includegraphics[width=168px]{consolidation-db0fee0b0d7c6aed128c35f0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-db0fee0b0d7c6aed128c35f0.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-591a79023e078b92a31a56d7.webp",
+   "question": "求圖中的未知量 \\(\\theta\\) 和 \\(\\phi\\)。\n\n\\includegraphics[width=140px]{consolidation-d945cff7303038c4b5ee784a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d945cff7303038c4b5ee784a.webp"
+   ]
+  }
+ },
+ "C2B-11-S1-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-e737b6e8b007db882117ccf3.webp",
+   "question": "圖中，以 \\(\\ell\\) 和 \\(\\theta\\) 表示 \\(BC\\) 的長度。\n\n\\includegraphics[width=102px]{consolidation-198e3f689cf646752d7929c3.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-198e3f689cf646752d7929c3.webp"
+   ]
+  }
+ },
+ "C2B-12-S3-Q1": {
+  "en": {
+   "replaces": "consolidation-f9499a9f946d0cf1e07e21e6.webp",
+   "question": "The figure shows a right circular cylinder. Find the volume and the total surface area of the cylinder in terms of \\(\\pi\\).\n\n\\includegraphics[width=112px]{consolidation-1dec7284c028db68018dca70.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1dec7284c028db68018dca70.webp"
+   ]
+  }
+ }
+}

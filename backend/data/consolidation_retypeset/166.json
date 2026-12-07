@@ -1,0 +1,141 @@
+{
+ "C2A-07-S1-Q40": {
+  "en": {
+   "replaces": "consolidation-9bb4a9a2524c20809ead2ce0.webp",
+   "question": "The following frequency polygons show the distributions of the scores (correct to the nearest \\(1\\) mark) of a group of students in a writing test before and after a training program.\n\n\\includegraphics[width=397px]{consolidation-fdabce12224c13d6a1acb766.webp}\n\n(The graph is labelled in Chinese: the vertical axis is the number of students and the horizontal axis is the score (marks); 訓練前 (×) = before training, 訓練後 (●) = after training.)\n\nAccording to the above graphs, which of the following must be true?\n\nI. The first class interval before training was \\(10\\) marks – \\(19\\) marks.\n\nII. The last class interval after training was \\(60\\) marks – \\(69\\) marks.\n\nIII. The training program boosted the scores of the students.",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": [
+    "consolidation-fdabce12224c13d6a1acb766.webp"
+   ]
+  }
+ },
+ "C2A-07-S1-Q42": {
+  "en": {
+   "replaces": "consolidation-d82bbb1ab0b80236371c64d9.webp",
+   "question": "The following histogram shows the distribution of the weights of a group of coins.\n\n\\includegraphics[width=346px]{consolidation-0c26f886543daa8945590b1e.webp}\n\n(The histogram is labelled in Chinese: the vertical axis is the number of coins and the horizontal axis is the weight (g).)\n\nWhich of the following frequency curves best represents the above data?",
+   "options": {
+    "A": "\\includegraphics[width=206px]{consolidation-1e97cda466eaf767e035842b.webp}",
+    "B": "\\includegraphics[width=206px]{consolidation-e25c77f0ffa42859a48b6281.webp}",
+    "C": "\\includegraphics[width=206px]{consolidation-5cda65f329435d31f475b624.webp}",
+    "D": "\\includegraphics[width=206px]{consolidation-38f06875a0dffe7c2169db6a.webp}"
+   },
+   "figures": [
+    "consolidation-0c26f886543daa8945590b1e.webp",
+    "consolidation-1e97cda466eaf767e035842b.webp",
+    "consolidation-e25c77f0ffa42859a48b6281.webp",
+    "consolidation-5cda65f329435d31f475b624.webp",
+    "consolidation-38f06875a0dffe7c2169db6a.webp"
+   ]
+  }
+ },
+ "C2A-07-S2-Q12": {
+  "en": {
+   "replaces": "consolidation-1ab1d4b8b2af3525d828efe2.webp",
+   "question": "The following cumulative frequency curve shows the distribution of the scores given by the interviewees in terms of the satisfactory level to a company.\n\n\\includegraphics[width=364px]{consolidation-25da2b29a9fd37757fbea62a.webp}\n\n(The graph is labelled in Chinese: the vertical axis is the cumulative frequency and the horizontal axis is the score (points).)\n\n(a) Find the median and the lower quartile.\n\n(b) Find the \\(62.5\\)th percentile.\n\n(c) How many interviewees gave \\(44.5\\) points or above to the company?",
+   "options": null,
+   "figures": [
+    "consolidation-25da2b29a9fd37757fbea62a.webp"
+   ]
+  }
+ },
+ "C2A-07-S2-Q15": {
+  "en": {
+   "replaces": "consolidation-f616915f7b500b24b0f4bb24.webp",
+   "question": "The following cumulative frequency polygon shows the distribution of the diastolic blood pressures (correct to the nearest \\(1\\) mmHg) of \\(45\\) patients in a clinic.\n\n\\includegraphics[width=371px]{consolidation-7319cadcdfd2713b90c7a4e6.webp}\n\n(The graph is labelled in Chinese: the vertical axis is the cumulative frequency and the horizontal axis is the diastolic blood pressure (mmHg).)\n\n(a) Construct a frequency distribution table for the data using the class marks.\n\n(b) Draw a frequency polygon for the distribution according to the class boundaries and frequencies obtained in (a).",
+   "options": null,
+   "figures": [
+    "consolidation-7319cadcdfd2713b90c7a4e6.webp"
+   ]
+  }
+ },
+ "C2A-07-S2-Q16": {
+  "en": {
+   "replaces": "consolidation-8b8964eac6488b4eaa9b39ed.webp",
+   "question": "The following cumulative frequency polygon shows the distribution of the heights (correct to the nearest cm) of students in a class.\n\n\\includegraphics[width=369px]{consolidation-68cd8dea723c461e5d9cb7cb.webp}\n\n(The graph is labelled in Chinese: the vertical axis is the cumulative frequency and the horizontal axis is the height (cm).)\n\n(a) How many students are in the class?\n\n(b) Find the median of the heights of the students.\n\n(c) Herman claims that the heights of less than one-third of the students are at least \\(165.5\\) cm. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-68cd8dea723c461e5d9cb7cb.webp"
+   ]
+  }
+ },
+ "C2A-07-S2-Q17": {
+  "en": {
+   "replaces": "consolidation-b6da83d2db451d28e76ed217.webp",
+   "question": "The following cumulative frequency polygon shows the distribution of the heights (correct to the nearest cm) of cabinets in a shop.\n\n\\includegraphics[width=364px]{consolidation-b2c63d2b6dea98235ba3b100.webp}\n\n(The graph is labelled in Chinese: the vertical axis is the cumulative frequency and the horizontal axis is the height (cm).)\n\n(a) How many cabinets are in the shop?\n\n(b) Find the median, the lower quartile and the upper quartile of the heights of the cabinets.\n\n(c) If the tallest \\(12.5\\%\\) of the cabinets are provided with delivery service, find the least possible height of the cabinet with delivery service.",
+   "options": null,
+   "figures": [
+    "consolidation-b2c63d2b6dea98235ba3b100.webp"
+   ]
+  }
+ },
+ "C2A-07-S2-Q18": {
+  "en": {
+   "replaces": "consolidation-424193ddf693b4184dd0b6cd.webp",
+   "question": "The following cumulative frequency curve shows the distribution of the prices of water bottles in a shop.\n\n\\includegraphics[width=364px]{consolidation-29763f8ae8b10066771f5585.webp}\n\n(The graph is labelled in Chinese: the vertical axis is the cumulative frequency and the horizontal axis is the price (\\$).)\n\n(a) Find the \\(30\\)th percentile.\n\n(b) Among the water bottles with the highest \\(40\\%\\) prices, find the minimum price.",
+   "options": null,
+   "figures": [
+    "consolidation-29763f8ae8b10066771f5585.webp"
+   ]
+  }
+ },
+ "C2A-07-S2-Q19": {
+  "en": {
+   "replaces": "consolidation-3e969332fe6b9f2f4c0e95ac.webp",
+   "question": "The following cumulative frequency curve shows the distribution of the scores (correct to the nearest \\(1\\) mark) of students in a test.\n\n\\includegraphics[width=362px]{consolidation-1e5eb402441cfd7806569ec9.webp}\n\n(The graph is labelled in Chinese: the vertical axis is the cumulative frequency and the horizontal axis is the score (marks).)\n\n(a) How many students took the test?\n\n(b) If the students with the lowest \\(20\\%\\) scores need to take the retest, find the highest score of the student who needs to take the retest.",
+   "options": null,
+   "figures": [
+    "consolidation-1e5eb402441cfd7806569ec9.webp"
+   ]
+  }
+ },
+ "C2A-07-S2-Q20": {
+  "en": {
+   "replaces": "consolidation-0233eb3998497976500d64b5.webp",
+   "question": "The following cumulative frequency curve shows the distribution of the hourly wages of part-time workers.\n\n\\includegraphics[width=367px]{consolidation-5502ebf67cec75b5ccff8cec.webp}\n\n(The graph is labelled in Chinese: the vertical axis is the cumulative frequency and the horizontal axis is the hourly wage (\\$).)\n\n(a) How many workers have an hourly wage equal to or more than \\(\\$42\\)?\n\n(b) How many workers have an hourly wage lower than \\(\\$62\\)?\n\n(c) Sally claims that more than \\(40\\%\\) of the workers have an hourly wage equal to or more than \\(\\$52\\) but less than \\(\\$62\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-5502ebf67cec75b5ccff8cec.webp"
+   ]
+  }
+ },
+ "C2A-07-S2-Q21": {
+  "en": {
+   "replaces": "consolidation-2e0f0c4cedff6c4072dde752.webp",
+   "question": "The following cumulative frequency polygon shows the distribution of the weights (correct to the nearest g) of a batch of oranges.\n\n\\includegraphics[width=367px]{consolidation-c226fe8b88f47b079bc4624c.webp}\n\n(The graph is labelled in Chinese: the vertical axis is the cumulative frequency and the horizontal axis is the weight (g).)\n\n(a) How many oranges are in the batch?\n\n(b) How many oranges weigh less than \\(124.5\\) g?\n\n(c) Find the percentage of the oranges which weigh \\(134.5\\) g or above.",
+   "options": null,
+   "figures": [
+    "consolidation-c226fe8b88f47b079bc4624c.webp"
+   ]
+  }
+ },
+ "C2A-07-S2-Q31": {
+  "en": {
+   "replaces": "consolidation-178c5df9edd632bba9771b5d.webp",
+   "question": "According to the cumulative frequency curves below, which of the following are true?\n\n\\includegraphics[width=318px]{consolidation-cddf3e7c363986693dee9f16.webp}\n\n(The graph is labelled in Chinese: the vertical axis is the cumulative frequency, the horizontal axis is the data, and the curves are group \\(A\\) (A 組) and group \\(B\\) (B 組).)\n\nI. The median of group \\(A\\) is greater than the median of group \\(B\\).\n\nII. The \\(10\\)th percentile of group \\(A\\) is greater than the \\(10\\)th percentile of group \\(B\\).\n\nIII. The total frequencies of group \\(A\\) and group \\(B\\) are equal.",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": [
+    "consolidation-cddf3e7c363986693dee9f16.webp"
+   ]
+  }
+ },
+ "C2A-07-S3-Q12": {
+  "en": {
+   "replaces": "consolidation-caacff90467ebcbdc397d9bc.webp",
+   "question": "The following bar charts show the distributions of the favourite countries of two groups of interviewees in two surveys.\n\n\\includegraphics[width=598px]{consolidation-8063ec0c939549c5e0640702.webp}\n\n(The charts are labelled in Chinese: they show the favourite countries of \\(5\\) interviewees and of \\(1000\\) interviewees; the vertical axes are the numbers of interviewees and the horizontal axes are the countries.)\n\nAngela claims that more interviewees in the two surveys chose country \\(A\\) than country \\(D\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-8063ec0c939549c5e0640702.webp"
+   ]
+  }
+ }
+}
