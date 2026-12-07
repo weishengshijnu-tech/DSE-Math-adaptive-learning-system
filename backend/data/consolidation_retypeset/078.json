@@ -18,7 +18,7 @@
  "C2B-12-S2-Q19": {
   "en": {
    "replaces": "consolidation-9ab1cb26090ccee58bea8964.webp",
-   "question": "A sector with radius \\(30\\mathrm{ cm}\\) is formed by a piece of wire. The angle of the sector is \\(48^\\circ\\).\n\n(a) Find the length of the wire in terms of \\(\\pi\\).\n\n(b) Is it possible to bend the wire into a new sector with radius \\(10\\mathrm{ cm}\\) and no wire left? Explain your answer.",
+   "question": "A sector with radius \\(30\\mathrm{ cm}\\) is formed by a piece of wire. The angle of the sector is \\(48^\\circ\\).\n\n(a) Find the length of the wire in terms of \\(\\pi\\).\n\n(b) Is it possible to bend the wire into a new sector with radius \\(10\\mathrm{ cm}\\) and no wire left? Explain your answer.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }
@@ -36,7 +36,7 @@
  "C2B-12-S2-Q20": {
   "en": {
    "replaces": "consolidation-6211869f44ba0098d4a53f96.webp",
-   "question": "If the length of an arc is four times its radius, find the angle subtended at the centre by the arc.",
+   "question": "If the length of an arc is four times its radius, find the angle subtended at the centre by the arc.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }
@@ -44,7 +44,7 @@
  "C2B-12-S2-Q21": {
   "en": {
    "replaces": "consolidation-9abee46c565fe9c4c46e8f47.webp",
-   "question": "In the figure, \\(OAB\\) and \\(OCD\\) are two sectors with radii \\(20\\mathrm{ cm}\\) and \\(12\\mathrm{ cm}\\) respectively. \\(OCB\\) and \\(ODA\\) are straight lines. It is given that the length of the arc \\(AB\\) is \\(27\\pi\\mathrm{ cm}\\).\n\n\\includegraphics[width=131px]{consolidation-b3158201561a7c7571082982.webp}\n\n(a) Find \\(\\angle COD\\).\n\n(b) Find the area of the shaded region.\n\n(c) Find the perimeter of the shaded region.",
+   "question": "In the figure, \\(OAB\\) and \\(OCD\\) are two sectors with radii \\(20\\mathrm{ cm}\\) and \\(12\\mathrm{ cm}\\) respectively. \\(OCB\\) and \\(ODA\\) are straight lines. It is given that the length of the arc \\(AB\\) is \\(27\\pi\\mathrm{ cm}\\).\n\n\\includegraphics[width=131px]{consolidation-b3158201561a7c7571082982.webp}\n\n(a) Find \\(\\angle COD\\).\n\n(b) Find the area of the shaded region.\n\n(c) Find the perimeter of the shaded region.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-b3158201561a7c7571082982.webp"
@@ -54,7 +54,7 @@
  "C2B-12-S2-Q22": {
   "en": {
    "replaces": "consolidation-ab585b74b7cdbb571b939a5b.webp",
-   "question": "A piece of wire of length \\(48\\pi\\mathrm{ cm}\\) is cut into two parts in the ratio \\(1 : 3\\). The shorter part is bent into a square while the longer part is bent into a sector of radius \\(20\\mathrm{ cm}\\).\n\n(a) Find the angle of the sector.\n\n(b) Find the total area of the square and the sector.",
+   "question": "A piece of wire of length \\(48\\pi\\mathrm{ cm}\\) is cut into two parts in the ratio \\(1 : 3\\). The shorter part is bent into a square while the longer part is bent into a sector of radius \\(20\\mathrm{ cm}\\).\n\n(a) Find the angle of the sector.\n\n(b) Find the total area of the square and the sector.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }
@@ -70,7 +70,7 @@
  "C2B-12-S2-Q24": {
   "en": {
    "replaces": "consolidation-3b1bd41b2337a1e0b93d693d.webp",
-   "question": "In the figure, \\(ABCD\\) and \\(CEFD\\) are two identical squares of side \\(8\\mathrm{ cm}\\). \\(G\\) is a point lying on \\(CF\\) such that \\(FGE\\) is a sector with centre \\(F\\). \\(ADF\\) and \\(BCE\\) are straight lines. Find the area of the shaded region.\n\n\\includegraphics[width=196px]{consolidation-34dafb135d311f632c835bda.webp}",
+   "question": "In the figure, \\(ABCD\\) and \\(CEFD\\) are two identical squares of side \\(8\\mathrm{ cm}\\). \\(G\\) is a point lying on \\(CF\\) such that \\(FGE\\) is a sector with centre \\(F\\). \\(ADF\\) and \\(BCE\\) are straight lines. Find the area of the shaded region.\n\n\\includegraphics[width=196px]{consolidation-34dafb135d311f632c835bda.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-34dafb135d311f632c835bda.webp"
@@ -80,7 +80,7 @@
  "C2B-12-S2-Q25": {
   "en": {
    "replaces": "consolidation-6ca47acee082c9b8d0926770.webp",
-   "question": "In the figure, \\(ABCD\\) is a square. \\(O\\) is the centre of the semi-circle \\(OBEC\\). \\(AEO\\) is a straight line. It is given that \\(AB = 20\\mathrm{ cm}\\).\n\n\\includegraphics[width=108px]{consolidation-fc2195e29c0247c1f8f320a1.webp}\n\n(a) Find \\(\\angle AOC\\).\n\n(b) Find the area of the shaded region.",
+   "question": "In the figure, \\(ABCD\\) is a square. \\(O\\) is the centre of the semi-circle \\(OBEC\\). \\(AEO\\) is a straight line. It is given that \\(AB = 20\\mathrm{ cm}\\).\n\n\\includegraphics[width=108px]{consolidation-fc2195e29c0247c1f8f320a1.webp}\n\n(a) Find \\(\\angle AOC\\).\n\n(b) Find the area of the shaded region.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-fc2195e29c0247c1f8f320a1.webp"
@@ -90,7 +90,7 @@
  "C2B-12-S2-Q26": {
   "en": {
    "replaces": "consolidation-e603e3fb0a61a8b0b7e4dbd6.webp",
-   "question": "In the figure, \\(O\\) is the centre of the sectors \\(OAB\\) and \\(OCD\\). It is given that \\(OA = 12\\mathrm{ cm}\\) and \\(AC = 10\\mathrm{ cm}\\). The area of the shaded region \\(ACDB\\) is \\(221\\pi\\mathrm{ cm}^2\\).\n\n\\includegraphics[width=129px]{consolidation-e5da8e10d95e96075a6807f3.webp}\n\n(a) Find the angle of the sector \\(OAB\\).\n\n(b) Find the perimeter of the shaded region \\(ACDB\\).",
+   "question": "In the figure, \\(O\\) is the centre of the sectors \\(OAB\\) and \\(OCD\\). It is given that \\(OA = 12\\mathrm{ cm}\\) and \\(AC = 10\\mathrm{ cm}\\). The area of the shaded region \\(ACDB\\) is \\(221\\pi\\mathrm{ cm}^2\\).\n\n\\includegraphics[width=129px]{consolidation-e5da8e10d95e96075a6807f3.webp}\n\n(a) Find the angle of the sector \\(OAB\\).\n\n(b) Find the perimeter of the shaded region \\(ACDB\\).\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-e5da8e10d95e96075a6807f3.webp"
@@ -100,7 +100,7 @@
  "C2B-12-S2-Q27": {
   "en": {
    "replaces": "consolidation-3dac85120395f43f3a55b179.webp",
-   "question": "In the figure, \\(O\\) is the centre of the sectors \\(OAB\\) and \\(OCD\\). It is given that \\(\\angle AOB = 54^\\circ\\) and the area of the sector \\(OAB\\) is \\(15\\pi\\mathrm{ cm}^2\\).\n\n\\includegraphics[width=117px]{consolidation-d2a6cfe709a8fb5a3b65a7c9.webp}\n\n(a) Find the radius of the sector \\(OAB\\).\n\n(b) If the ratio of the area of the sector \\(OAB\\) to that of the shaded region is \\(3 : 4\\), find \\(AC\\).",
+   "question": "In the figure, \\(O\\) is the centre of the sectors \\(OAB\\) and \\(OCD\\). It is given that \\(\\angle AOB = 54^\\circ\\) and the area of the sector \\(OAB\\) is \\(15\\pi\\mathrm{ cm}^2\\).\n\n\\includegraphics[width=117px]{consolidation-d2a6cfe709a8fb5a3b65a7c9.webp}\n\n(a) Find the radius of the sector \\(OAB\\).\n\n(b) If the ratio of the area of the sector \\(OAB\\) to that of the shaded region is \\(3 : 4\\), find \\(AC\\).\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-d2a6cfe709a8fb5a3b65a7c9.webp"

@@ -52,13 +52,13 @@
  "C3B-07-S4-Q13": {
   "zh-HK": {
    "replaces": "consolidation-496e2eed4cd9e390080b88ce.webp",
-   "question": "把一個高 \\(20\\text{ cm}\\) 的倒置的直立圓錐形器皿鉛垂放置，而器皿內盛了一些水，水的體積是器皿的容量的四分之一。求器皿內的水深。",
+   "question": "把一個高 \\(20\\text{ cm}\\) 的倒置的直立圓錐形器皿鉛垂放置，而器皿內盛了一些水，水的體積是器皿的容量的四分之一。求器皿內的水深。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": []
   },
   "en": {
    "replaces": "consolidation-1fc40229d0e7f41c81e6079f.webp",
-   "question": "An inverted right circular conical vessel of height \\(20\\text{ cm}\\) is held vertically. The vessel contains some water such that the volume of water is one-fourth the capacity of the vessel. Find the depth of water in the vessel.",
+   "question": "An inverted right circular conical vessel of height \\(20\\text{ cm}\\) is held vertically. The vessel contains some water such that the volume of water is one-fourth the capacity of the vessel. Find the depth of water in the vessel.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }

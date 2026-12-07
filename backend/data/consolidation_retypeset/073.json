@@ -100,7 +100,7 @@
  "C2B-12-S1-Q10": {
   "en": {
    "replaces": "consolidation-22aaf8e048b3d2c661888d4a.webp",
-   "question": "In each of the following, find the area of the shaded region.\n\n\\includegraphics[width=126px]{consolidation-485ab1d4ef8884ee86dbde86.webp}",
+   "question": "In each of the following, find the area of the shaded region.\n\n\\includegraphics[width=126px]{consolidation-485ab1d4ef8884ee86dbde86.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-485ab1d4ef8884ee86dbde86.webp"
@@ -110,7 +110,7 @@
  "C2B-12-S1-Q11": {
   "en": {
    "replaces": "consolidation-7acbb44a569d5b397ea973a8.webp",
-   "question": "In each of the following, find the area of the shaded region.\n\n\\includegraphics[width=102px]{consolidation-c94eb4986980f472b040f77d.webp}",
+   "question": "In each of the following, find the area of the shaded region.\n\n\\includegraphics[width=102px]{consolidation-c94eb4986980f472b040f77d.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-c94eb4986980f472b040f77d.webp"

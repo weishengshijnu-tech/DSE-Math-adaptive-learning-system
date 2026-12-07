@@ -76,7 +76,7 @@
  "C3B-08-S1-Q1": {
   "zh-HK": {
    "replaces": "consolidation-082ffb3e06302b33c59e37e6.webp",
-   "question": "圖中，一根高 \\(4\\ \\mathrm{m}\\) 的直立柱子 \\(AB\\) 位於水平地面上。工人用一條鐵線把柱子的頂部 \\(A\\) 連接到位於同一個水平地面上的 \\(C\\) 點。求鐵線 \\(AC\\) 的長度。\n\n\\includegraphics[width=154px]{consolidation-b0e0bdda02d14c1e9c0a2d71.webp}",
+   "question": "圖中，一根高 \\(4\\ \\mathrm{m}\\) 的直立柱子 \\(AB\\) 位於水平地面上。工人用一條鐵線把柱子的頂部 \\(A\\) 連接到位於同一個水平地面上的 \\(C\\) 點。求鐵線 \\(AC\\) 的長度。\n\n\\includegraphics[width=154px]{consolidation-b0e0bdda02d14c1e9c0a2d71.webp}\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-b0e0bdda02d14c1e9c0a2d71.webp"
@@ -84,7 +84,7 @@
   },
   "en": {
    "replaces": "consolidation-56a32c299ab3852fae89cdd9.webp",
-   "question": "In the figure, \\(AB\\) is a vertical post of height \\(4\\ \\mathrm{m}\\) standing on a horizontal ground. A wire is used to connect the top \\(A\\) of the post to a point \\(C\\) on the ground. Find the length of the wire \\(AC\\).\n\n\\includegraphics[width=172px]{consolidation-0fe76cac3b48ee52d0839e91.webp}",
+   "question": "In the figure, \\(AB\\) is a vertical post of height \\(4\\ \\mathrm{m}\\) standing on a horizontal ground. A wire is used to connect the top \\(A\\) of the post to a point \\(C\\) on the ground. Find the length of the wire \\(AC\\).\n\n\\includegraphics[width=172px]{consolidation-0fe76cac3b48ee52d0839e91.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-0fe76cac3b48ee52d0839e91.webp"

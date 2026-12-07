@@ -111,7 +111,7 @@
  "C2B-11-S1-Q12": {
   "zh-HK": {
    "replaces": "consolidation-6425f8ae50b44118426df5ec.webp",
-   "question": "求 \\(x\\)（準確至三位有效數字）。\n\n\\includegraphics[width=140px]{consolidation-6b8ab398e4e3e7bf3648f8a4.webp}",
+   "question": "圖中，\\(AB = x\\)。求 \\(x\\)（準確至三位有效數字）。\n\n\\includegraphics[width=140px]{consolidation-6b8ab398e4e3e7bf3648f8a4.webp}",
    "options": null,
    "figures": [
     "consolidation-6b8ab398e4e3e7bf3648f8a4.webp"
@@ -119,7 +119,7 @@
   },
   "en": {
    "replaces": "consolidation-63d8c5be4a105b3cdf3283e7.webp",
-   "question": "Find \\(x\\) (correct to 3 significant figures).\n\n\\includegraphics[width=141px]{consolidation-07f695130f78fcc069d362f9.webp}",
+   "question": "In the figure, \\(AB = x\\). Find \\(x\\) (correct to 3 significant figures).\n\n\\includegraphics[width=141px]{consolidation-07f695130f78fcc069d362f9.webp}",
    "options": null,
    "figures": [
     "consolidation-07f695130f78fcc069d362f9.webp"
@@ -129,7 +129,7 @@
  "C2B-11-S1-Q13": {
   "zh-HK": {
    "replaces": "consolidation-22dccf2fa83c69c3a6ddb037.webp",
-   "question": "求 \\(x\\)（準確至三位有效數字）。\n\n\\includegraphics[width=171px]{consolidation-024ce9ba9d419a9c0e9656be.webp}",
+   "question": "圖中，\\(AC = x\\)。求 \\(x\\)（準確至三位有效數字）。\n\n\\includegraphics[width=171px]{consolidation-024ce9ba9d419a9c0e9656be.webp}",
    "options": null,
    "figures": [
     "consolidation-024ce9ba9d419a9c0e9656be.webp"
@@ -137,7 +137,7 @@
   },
   "en": {
    "replaces": "consolidation-444b98b28ca17173ee58c234.webp",
-   "question": "Find \\(x\\) (correct to 3 significant figures).\n\n\\includegraphics[width=174px]{consolidation-9b4924b8d6a9bb5ce12bc183.webp}",
+   "question": "In the figure, \\(AC = x\\). Find \\(x\\) (correct to 3 significant figures).\n\n\\includegraphics[width=174px]{consolidation-9b4924b8d6a9bb5ce12bc183.webp}",
    "options": null,
    "figures": [
     "consolidation-9b4924b8d6a9bb5ce12bc183.webp"
@@ -147,7 +147,7 @@
  "C2B-11-S1-Q14": {
   "zh-HK": {
    "replaces": "consolidation-e3e9c4c605cb0a406fd141ed.webp",
-   "question": "求 \\(x\\)（準確至三位有效數字）。\n\n\\includegraphics[width=161px]{consolidation-c735714348c5045823637ace.webp}",
+   "question": "圖中，\\(AB = x\\)。求 \\(x\\)（準確至三位有效數字）。\n\n\\includegraphics[width=161px]{consolidation-c735714348c5045823637ace.webp}",
    "options": null,
    "figures": [
     "consolidation-c735714348c5045823637ace.webp"
@@ -155,7 +155,7 @@
   },
   "en": {
    "replaces": "consolidation-0fdcfec0ae6a7ca1542b571a.webp",
-   "question": "Find \\(x\\) (correct to 3 significant figures).\n\n\\includegraphics[width=161px]{consolidation-c6d08cfc1428249fcbc699ac.webp}",
+   "question": "In the figure, \\(AB = x\\). Find \\(x\\) (correct to 3 significant figures).\n\n\\includegraphics[width=161px]{consolidation-c6d08cfc1428249fcbc699ac.webp}",
    "options": null,
    "figures": [
     "consolidation-c6d08cfc1428249fcbc699ac.webp"

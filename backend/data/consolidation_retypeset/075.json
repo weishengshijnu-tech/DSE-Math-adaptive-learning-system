@@ -2,7 +2,7 @@
  "C2B-12-S1-Q27": {
   "en": {
    "replaces": "consolidation-f94177c38e1e097b7a596173.webp",
-   "question": "The diameter of a wheel of a car is \\(0.5\\) m. The wheel revolves \\(16\\) times per second. Find the time taken by the car to travel \\(50\\) km in hours.",
+   "question": "The diameter of a wheel of a car is \\(0.5\\) m. The wheel revolves \\(16\\) times per second. Find the time taken by the car to travel \\(50\\) km in hours.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }
@@ -18,7 +18,7 @@
  "C2B-12-S1-Q29": {
   "en": {
    "replaces": "consolidation-f07aeb03825f9b0ac08e3535.webp",
-   "question": "The diameter of a wheel of a truck is \\(1.5\\) m. The wheel revolves \\(4\\) times per second.\n\n(a) Find the distance travelled (in m) by the truck per second.\n\n(b) Find the speed of the truck in km/h.",
+   "question": "The diameter of a wheel of a truck is \\(1.5\\) m. The wheel revolves \\(4\\) times per second.\n\n(a) Find the distance travelled (in m) by the truck per second.\n\n(b) Find the speed of the truck in km/h.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }
@@ -26,7 +26,7 @@
  "C2B-12-S1-Q3": {
   "en": {
    "replaces": "consolidation-553fe72f74980027ab6e94c8.webp",
-   "question": "Find the perimeter and the area of the shaded region.\n\n\\includegraphics[width=147px]{consolidation-57a616ea79a44f337395d411.webp}",
+   "question": "Find the perimeter and the area of the shaded region.\n\n\\includegraphics[width=147px]{consolidation-57a616ea79a44f337395d411.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-57a616ea79a44f337395d411.webp"
@@ -72,7 +72,7 @@
  "C2B-12-S1-Q34": {
   "en": {
    "replaces": "consolidation-5e2207c1d31fb52c1ad063c0.webp",
-   "question": "The figure shown consists of two semi-circles. The area of the shaded region is \\(40\\pi\\ \\mathrm{cm}^2\\).\n\n\\includegraphics[width=120px]{consolidation-c5f3e91bac4e7425233a28de.webp}\n\n(a) Find the value of \\(x\\).\n\n(b) Find the perimeter of the figure.",
+   "question": "The figure shown consists of two semi-circles. The area of the shaded region is \\(40\\pi\\ \\mathrm{cm}^2\\).\n\n\\includegraphics[width=120px]{consolidation-c5f3e91bac4e7425233a28de.webp}\n\n(a) Find the value of \\(x\\).\n\n(b) Find the perimeter of the figure.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-c5f3e91bac4e7425233a28de.webp"
@@ -90,7 +90,7 @@
  "C2B-12-S1-Q36": {
   "en": {
    "replaces": "consolidation-7bd5c5adb4394a4c66a48552.webp",
-   "question": "Hazel bends a piece of wire into a circle. Then she bends the circle into a square. Find the percentage change in areas of the figures formed.",
+   "question": "Hazel bends a piece of wire into a circle. Then she bends the circle into a square. Find the percentage change in areas of the figures formed.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }

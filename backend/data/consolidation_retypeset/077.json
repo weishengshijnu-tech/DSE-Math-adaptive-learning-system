@@ -2,7 +2,7 @@
  "C2B-12-S1-Q6": {
   "en": {
    "replaces": "consolidation-1377c0878871745f929789d8.webp",
-   "question": "Find the perimeter and the area of the shaded region.\n\n\\includegraphics[width=161px]{consolidation-bb320afceede80c38beb6659.webp}",
+   "question": "Find the perimeter and the area of the shaded region.\n\n\\includegraphics[width=161px]{consolidation-bb320afceede80c38beb6659.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-bb320afceede80c38beb6659.webp"
@@ -12,7 +12,7 @@
  "C2B-12-S1-Q7": {
   "en": {
    "replaces": "consolidation-9ee2f837e9a592915d99afc1.webp",
-   "question": "Find the perimeter and the area of the shaded region.\n\n\\includegraphics[width=133px]{consolidation-1e20ae1512fe8676b02953e2.webp}",
+   "question": "Find the perimeter and the area of the shaded region.\n\n\\includegraphics[width=133px]{consolidation-1e20ae1512fe8676b02953e2.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-1e20ae1512fe8676b02953e2.webp"
@@ -22,7 +22,7 @@
  "C2B-12-S1-Q8": {
   "en": {
    "replaces": "consolidation-ed563e8ee105fe93ae419dba.webp",
-   "question": "Find the perimeter and the area of the shaded region.\n\n\\includegraphics[width=139px]{consolidation-413183c53f4ba2ab31fcc060.webp}",
+   "question": "Find the perimeter and the area of the shaded region.\n\n\\includegraphics[width=139px]{consolidation-413183c53f4ba2ab31fcc060.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-413183c53f4ba2ab31fcc060.webp"
@@ -32,7 +32,7 @@
  "C2B-12-S1-Q9": {
   "en": {
    "replaces": "consolidation-0d95096b4ebad81e747cba3b.webp",
-   "question": "Find the area of the shaded region.\n\n\\includegraphics[width=139px]{consolidation-c1b6f07b1c033ff3afbacc95.webp}",
+   "question": "Find the area of the shaded region.\n\n\\includegraphics[width=139px]{consolidation-c1b6f07b1c033ff3afbacc95.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-c1b6f07b1c033ff3afbacc95.webp"
@@ -76,7 +76,7 @@
  "C2B-12-S2-Q13": {
   "en": {
    "replaces": "consolidation-c0514e3572b1ae0320fe86bd.webp",
-   "question": "The figure shows a sector with radius \\(9\\mathrm{ cm}\\).\n\n\\includegraphics[width=99px]{consolidation-57f0f4b6a904adeab685a84b.webp}\n\n(a) Find the perimeter of the sector.\n\n(b) Find the area of the sector.",
+   "question": "The figure shows a sector with radius \\(9\\mathrm{ cm}\\).\n\n\\includegraphics[width=99px]{consolidation-57f0f4b6a904adeab685a84b.webp}\n\n(a) Find the perimeter of the sector.\n\n(b) Find the area of the sector.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-57f0f4b6a904adeab685a84b.webp"
@@ -86,7 +86,7 @@
  "C2B-12-S2-Q14": {
   "en": {
    "replaces": "consolidation-0e5d76995711d61823bf8443.webp",
-   "question": "The figure shows a sector with radius \\(16\\mathrm{ cm}\\). The area of the sector is \\(160\\pi\\mathrm{ cm}^2\\).\n\n\\includegraphics[width=124px]{consolidation-ca9c86f33014cc4bb8e9c702.webp}\n\n(a) Find \\(x\\).\n\n(b) Hence, find the perimeter of the sector.",
+   "question": "The figure shows a sector with radius \\(16\\mathrm{ cm}\\). The area of the sector is \\(160\\pi\\mathrm{ cm}^2\\).\n\n\\includegraphics[width=124px]{consolidation-ca9c86f33014cc4bb8e9c702.webp}\n\n(a) Find \\(x\\).\n\n(b) Hence, find the perimeter of the sector.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-ca9c86f33014cc4bb8e9c702.webp"
@@ -96,7 +96,7 @@
  "C2B-12-S2-Q15": {
   "en": {
    "replaces": "consolidation-84e8bbb7763100c33059eb58.webp",
-   "question": "In the figure, \\(O\\) is the centre of the sectors \\(OAB\\) and \\(OCD\\), where \\(OC = 32\\mathrm{ cm}\\), \\(AC = 12\\mathrm{ cm}\\) and reflex \\(\\angle AOB = 315^\\circ\\).\n\n\\includegraphics[width=125px]{consolidation-0a9ba2c55edd6044025f7a87.webp}\n\n(a) Find the perimeter of the shaded region.\n\n(b) Find the area of the shaded region.",
+   "question": "In the figure, \\(O\\) is the centre of the sectors \\(OAB\\) and \\(OCD\\), where \\(OC = 32\\mathrm{ cm}\\), \\(AC = 12\\mathrm{ cm}\\) and reflex \\(\\angle AOB = 315^\\circ\\).\n\n\\includegraphics[width=125px]{consolidation-0a9ba2c55edd6044025f7a87.webp}\n\n(a) Find the perimeter of the shaded region.\n\n(b) Find the area of the shaded region.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-0a9ba2c55edd6044025f7a87.webp"
@@ -106,7 +106,7 @@
  "C2B-12-S2-Q16": {
   "en": {
    "replaces": "consolidation-c5dd8c55bd94f9363dd2f759.webp",
-   "question": "In the figure, \\(\\angle AOB\\) is the angle of the sector \\(OAB\\) and \\(OCA\\) is a semi-circle. It is given that \\(OB = 30\\mathrm{ cm}\\).\n\n\\includegraphics[width=146px]{consolidation-2c13d869bd6c3beb98bea4c0.webp}\n\n(a) Find the area of the shaded region.\n\n(b) Find the perimeter of the shaded region.",
+   "question": "In the figure, \\(\\angle AOB\\) is the angle of the sector \\(OAB\\) and \\(OCA\\) is a semi-circle. It is given that \\(OB = 30\\mathrm{ cm}\\).\n\n\\includegraphics[width=146px]{consolidation-2c13d869bd6c3beb98bea4c0.webp}\n\n(a) Find the area of the shaded region.\n\n(b) Find the perimeter of the shaded region.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-2c13d869bd6c3beb98bea4c0.webp"

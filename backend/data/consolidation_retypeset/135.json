@@ -16,7 +16,7 @@
  "C3B-09-S1-Q10": {
   "zh-HK": {
    "replaces": "consolidation-e859e6c25f8972dd3e4019a0.webp",
-   "question": "以下各題中，求 \\(AB\\) 的長度。\n\n\\includegraphics[width=254px]{consolidation-df8e90126737ff87d82abf7d.webp}",
+   "question": "以下各題中，求 \\(AB\\) 的長度。\n\n\\includegraphics[width=254px]{consolidation-df8e90126737ff87d82abf7d.webp}\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-df8e90126737ff87d82abf7d.webp"
@@ -24,7 +24,7 @@
   },
   "en": {
    "replaces": "consolidation-3dce4e15f8856241d98951d8.webp",
-   "question": "In each of the following, find the length of \\(AB\\).\n\n\\includegraphics[width=252px]{consolidation-a5ea7ea0fe5a2222dcf60d19.webp}",
+   "question": "In each of the following, find the length of \\(AB\\).\n\n\\includegraphics[width=252px]{consolidation-a5ea7ea0fe5a2222dcf60d19.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-a5ea7ea0fe5a2222dcf60d19.webp"
@@ -76,13 +76,13 @@
  "C3B-09-S1-Q14": {
   "zh-HK": {
    "replaces": "consolidation-70d7466b20e99201272e2635.webp",
-   "question": "已知 \\(A(5, 9)\\)、\\(B(-25, 5)\\)、\\(C\\) 和 \\(D(12, -6)\\) 是一個長方形的頂點。某人宣稱 \\(ABCD\\) 的面積大於 \\(560\\) 平方單位。你是否同意？試解釋你的答案。",
+   "question": "已知 \\(A(5, 9)\\)、\\(B(-25, 5)\\)、\\(C\\) 和 \\(D(7, -6)\\) 是一個長方形的頂點。某人宣稱 \\(ABCD\\) 的面積大於 \\(560\\) 平方單位。你是否同意？試解釋你的答案。",
    "options": null,
    "figures": []
   },
   "en": {
    "replaces": "consolidation-98fb4f386487cfbc2191c66d.webp",
-   "question": "\\(A(5, 9)\\), \\(B(-25, 5)\\), \\(C\\) and \\(D(12, -6)\\) are the vertices of a rectangle. Someone claims that the area of \\(ABCD\\) is greater than \\(560\\) sq. units. Do you agree? Explain your answer.",
+   "question": "\\(A(5, 9)\\), \\(B(-25, 5)\\), \\(C\\) and \\(D(7, -6)\\) are the vertices of a rectangle. Someone claims that the area of \\(ABCD\\) is greater than \\(560\\) sq. units. Do you agree? Explain your answer.",
    "options": null,
    "figures": []
   }

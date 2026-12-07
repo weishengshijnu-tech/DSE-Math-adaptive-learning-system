@@ -12,7 +12,7 @@
  "C2B-12-S3-Q23": {
   "en": {
    "replaces": "consolidation-840ee1397fd90b1b374fa2ed.webp",
-   "question": "The figure shows a solid which has uniform cross sections. It is formed by cutting away half of a right circular cylinder from a cube of side \\(10\\ \\mathrm{cm}\\).\n\n\\includegraphics[width=115px]{consolidation-96dcad8ef92938893c738dc9.webp}\n\n(a) Find the total surface area of the solid.\n\n(b) Find the volume of the solid.",
+   "question": "The figure shows a solid which has uniform cross sections. It is formed by cutting away half of a right circular cylinder from a cube of side \\(10\\ \\mathrm{cm}\\).\n\n\\includegraphics[width=115px]{consolidation-96dcad8ef92938893c738dc9.webp}\n\n(a) Find the total surface area of the solid.\n\n(b) Find the volume of the solid.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-96dcad8ef92938893c738dc9.webp"
@@ -22,7 +22,7 @@
  "C2B-12-S3-Q24": {
   "en": {
    "replaces": "consolidation-d78f697ff2f7cefd7f45d318.webp",
-   "question": "The figure shows a solid which has uniform cross sections. The base of the solid is in a shape formed by cutting away \\(6\\) identical sectors from a regular hexagon of side \\(6\\ \\mathrm{cm}\\).\n\n\\includegraphics[width=153px]{consolidation-690d182e9c56cf3036db3697.webp}\n\n(a) Find the perimeter of the base of the solid.\n\n(b) Find the curved surface area of the solid.",
+   "question": "The figure shows a solid which has uniform cross sections. The base of the solid is in a shape formed by cutting away \\(6\\) identical sectors from a regular hexagon of side \\(6\\ \\mathrm{cm}\\).\n\n\\includegraphics[width=153px]{consolidation-690d182e9c56cf3036db3697.webp}\n\n(a) Find the perimeter of the base of the solid.\n\n(b) Find the curved surface area of the solid.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-690d182e9c56cf3036db3697.webp"
@@ -32,7 +32,7 @@
  "C2B-12-S3-Q25": {
   "en": {
    "replaces": "consolidation-0aa172c0873e45fad903ae6f.webp",
-   "question": "The figure shows a right circular cylindrical pipe. The outer radius of the pipe is \\(8\\ \\mathrm{cm}\\) and the thickness is \\(1\\ \\mathrm{cm}\\). Water flows through the pipe at a constant speed of \\(20\\ \\mathrm{cm/s}\\).\n\n\\includegraphics[width=102px]{consolidation-c33256c3660de05b5e11718f.webp}\n\n(a) Find the volume (in L) of water that flows through the pipe in 3 minutes.\n\n(b) Nelson claims that if the thickness of the pipe is increased by \\(1\\ \\mathrm{cm}\\) and the outer radius remains unchanged, then the volume of water that flows through the pipe in 3 minutes is decreased by more than \\(30\\%\\). Do you agree? Explain your answer.",
+   "question": "The figure shows a right circular cylindrical pipe. The outer radius of the pipe is \\(8\\ \\mathrm{cm}\\) and the thickness is \\(1\\ \\mathrm{cm}\\). Water flows through the pipe at a constant speed of \\(20\\ \\mathrm{cm/s}\\).\n\n\\includegraphics[width=102px]{consolidation-c33256c3660de05b5e11718f.webp}\n\n(a) Find the volume (in L) of water that flows through the pipe in 3 minutes.\n\n(b) Nelson claims that if the thickness of the pipe is increased by \\(1\\ \\mathrm{cm}\\) and the outer radius remains unchanged, then the volume of water that flows through the pipe in 3 minutes is decreased by more than \\(30\\%\\). Do you agree? Explain your answer.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-c33256c3660de05b5e11718f.webp"
@@ -42,7 +42,7 @@
  "C2B-12-S3-Q26": {
   "en": {
    "replaces": "consolidation-382a21e1abf2fe9e92888173.webp",
-   "question": "A right circular cylindrical container of base radius \\(15\\ \\mathrm{cm}\\) is filled with some water. Seven identical coins are put in the container and they are totally immersed in water. The water level rises by \\(0.14\\ \\mathrm{cm}\\) and no water overflows. Find the volume of each coin.",
+   "question": "A right circular cylindrical container of base radius \\(15\\ \\mathrm{cm}\\) is filled with some water. Seven identical coins are put in the container and they are totally immersed in water. The water level rises by \\(0.14\\ \\mathrm{cm}\\) and no water overflows. Find the volume of each coin.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }
@@ -50,7 +50,7 @@
  "C2B-12-S3-Q27": {
   "en": {
    "replaces": "consolidation-226ab2ebc987ef345f4cc921.webp",
-   "question": "The base radius and the height of a right circular cylindrical container are \\(8\\ \\mathrm{cm}\\) and \\(10\\ \\mathrm{cm}\\) respectively. There is \\(576\\pi\\ \\mathrm{cm}^3\\) of water in the container. A stone is put in the container such that it is totally immersed in water and \\(32\\pi\\ \\mathrm{cm}^3\\) of water overflows.\n\n(a) Find the volume of the stone.\n\n(b) If the stone is taken out from the container, find the depth of water in the container.",
+   "question": "The base radius and the height of a right circular cylindrical container are \\(8\\ \\mathrm{cm}\\) and \\(10\\ \\mathrm{cm}\\) respectively. There is \\(576\\pi\\ \\mathrm{cm}^3\\) of water in the container. A stone is put in the container such that it is totally immersed in water and \\(32\\pi\\ \\mathrm{cm}^3\\) of water overflows.\n\n(a) Find the volume of the stone.\n\n(b) If the stone is taken out from the container, find the depth of water in the container.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }
@@ -58,7 +58,7 @@
  "C2B-12-S3-Q28": {
   "en": {
    "replaces": "consolidation-54a70a28eb1343d259b35ed0.webp",
-   "question": "Consider two right circular cylindrical containers \\(A\\) and \\(B\\) of heights \\(12\\ \\mathrm{cm}\\) and \\(15\\ \\mathrm{cm}\\) respectively. The base radius of container \\(A\\) is \\(5\\ \\mathrm{cm}\\) and it is full of water. Samuel pours all the water in container \\(A\\) into container \\(B\\) such that the depth of water in container \\(B\\) is \\(3\\ \\mathrm{cm}\\).\n\n(a) Find the base radius of container \\(B\\).\n\n(b) Find the area of the wet surface of container \\(B\\).",
+   "question": "Consider two right circular cylindrical containers \\(A\\) and \\(B\\) of heights \\(12\\ \\mathrm{cm}\\) and \\(15\\ \\mathrm{cm}\\) respectively. The base radius of container \\(A\\) is \\(5\\ \\mathrm{cm}\\) and it is full of water. Samuel pours all the water in container \\(A\\) into container \\(B\\) such that the depth of water in container \\(B\\) is \\(3\\ \\mathrm{cm}\\).\n\n(a) Find the base radius of container \\(B\\).\n\n(b) Find the area of the wet surface of container \\(B\\).\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }
@@ -66,7 +66,7 @@
  "C2B-12-S3-Q29": {
   "en": {
    "replaces": "consolidation-ffed96f8069561e0ce8fddeb.webp",
-   "question": "The diameter and the length of a piece of circular cylindrical metal wire are \\(4\\ \\mathrm{mm}\\) and \\(50\\ \\mathrm{m}\\) respectively. It is melted and recast into a solid circular cylinder of base diameter \\(20\\ \\mathrm{cm}\\).\n\n(a) Find the volume of the circular cylinder in \\(\\mathrm{cm}^3\\).\n\n(b) Find the height of the circular cylinder in \\(\\mathrm{cm}\\).",
+   "question": "The diameter and the length of a piece of circular cylindrical metal wire are \\(4\\ \\mathrm{mm}\\) and \\(50\\ \\mathrm{m}\\) respectively. It is melted and recast into a solid circular cylinder of base diameter \\(20\\ \\mathrm{cm}\\).\n\n(a) Find the volume of the circular cylinder in \\(\\mathrm{cm}^3\\).\n\n(b) Find the height of the circular cylinder in \\(\\mathrm{cm}\\).\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }
@@ -84,7 +84,7 @@
  "C2B-12-S3-Q30": {
   "en": {
    "replaces": "consolidation-0f8eaa92ff3ff57044401414.webp",
-   "question": "The base radius and the height of a right circular cylindrical tank are \\(2\\ \\mathrm{m}\\) and \\(2.5\\ \\mathrm{m}\\) respectively.\n\n(a) Find the capacity of the tank.\n\n(b) Water is pumped into the tank at \\(1200\\ \\mathrm{cm}^3/\\mathrm{s}\\). If the tank is empty at the beginning, is the tank fully filled up in \\(7\\) hours? Explain your answer.",
+   "question": "The base radius and the height of a right circular cylindrical tank are \\(2\\ \\mathrm{m}\\) and \\(2.5\\ \\mathrm{m}\\) respectively.\n\n(a) Find the capacity of the tank.\n\n(b) Water is pumped into the tank at \\(1200\\ \\mathrm{cm}^3/\\mathrm{s}\\). If the tank is empty at the beginning, is the tank fully filled up in \\(7\\) hours? Explain your answer.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }

@@ -2,7 +2,7 @@
  "C2B-09-S2-Q15": {
   "en": {
    "replaces": "consolidation-67b945a247196c06e23c70df.webp",
-   "question": "Find the unknown in the following triangle.\n\n\\includegraphics[width=227px]{consolidation-08611b605bc925e9608c3053.webp}",
+   "question": "Find the unknown in the following triangle.\n\n\\includegraphics[width=227px]{consolidation-08611b605bc925e9608c3053.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-08611b605bc925e9608c3053.webp"
@@ -32,7 +32,7 @@
  "C2B-09-S2-Q18": {
   "en": {
    "replaces": "consolidation-8888474824dd91a51209b058.webp",
-   "question": "Find the unknown in the following triangle.\n\n\\includegraphics[width=186px]{consolidation-b32c1d2ed97828be6dde8d1d.webp}",
+   "question": "Find the unknown in the following triangle.\n\n\\includegraphics[width=186px]{consolidation-b32c1d2ed97828be6dde8d1d.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-b32c1d2ed97828be6dde8d1d.webp"

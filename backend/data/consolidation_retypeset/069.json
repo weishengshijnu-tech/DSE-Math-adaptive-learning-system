@@ -208,7 +208,7 @@
  "C2B-11-S3-Q24": {
   "zh-HK": {
    "replaces": "consolidation-95cf7f5c618f3bdfbb150243.webp",
-   "question": "求以下各題中的未知量。\n\n求 \\(x\\)。\n\n\\includegraphics[width=141px]{consolidation-7ab7c655cac6ebf4ea19428a.webp}",
+   "question": "求以下各題中的未知量。\n\n圖中，\\(AB = 2\\sqrt{3}\\)。求 \\(x\\)。\n\n\\includegraphics[width=141px]{consolidation-7ab7c655cac6ebf4ea19428a.webp}",
    "options": null,
    "figures": [
     "consolidation-7ab7c655cac6ebf4ea19428a.webp"
@@ -216,7 +216,7 @@
   },
   "en": {
    "replaces": "consolidation-5323140b897ead2ca07aea01.webp",
-   "question": "In each of the following, find the unknown(s).\n\nFind \\(x\\).\n\n\\includegraphics[width=138px]{consolidation-5010ac81a2bc633ffd438ce7.webp}",
+   "question": "In each of the following, find the unknown(s).\n\nIn the figure, \\(AB = 2\\sqrt{3}\\). Find \\(x\\).\n\n\\includegraphics[width=138px]{consolidation-5010ac81a2bc633ffd438ce7.webp}",
    "options": null,
    "figures": [
     "consolidation-5010ac81a2bc633ffd438ce7.webp"

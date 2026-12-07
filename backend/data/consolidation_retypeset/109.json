@@ -122,13 +122,13 @@
  "C3B-07-S1-Q11": {
   "zh-HK": {
    "replaces": "consolidation-ea8321c78f2605cf4b2d027f.webp",
-   "question": "一個角錐的高和體積分別是 \\(4\\mathrm{\\ cm}\\) 和 \\(48\\mathrm{\\ cm}^3\\)。若該角錐的底是一個等邊三角形，求底的邊長。",
+   "question": "一個角錐的高和體積分別是 \\(4\\mathrm{\\ cm}\\) 和 \\(48\\mathrm{\\ cm}^3\\)。若該角錐的底是一個等邊三角形，求底的邊長。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": []
   },
   "en": {
    "replaces": "consolidation-557b568d81b5efbf8994db8c.webp",
-   "question": "The height and the volume of a pyramid are \\(4\\mathrm{\\ cm}\\) and \\(48\\mathrm{\\ cm}^3\\) respectively. If the base of the pyramid is an equilateral triangle, find the length of a side of the base.",
+   "question": "The height and the volume of a pyramid are \\(4\\mathrm{\\ cm}\\) and \\(48\\mathrm{\\ cm}^3\\) respectively. If the base of the pyramid is an equilateral triangle, find the length of a side of the base.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }

@@ -86,7 +86,7 @@
  "C2B-09-S2-Q10": {
   "en": {
    "replaces": "consolidation-fdb4f3ce9f9b0a853f9995c1.webp",
-   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=230px]{consolidation-f4f8571f6685b415e205fa7f.webp}",
+   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=230px]{consolidation-f4f8571f6685b415e205fa7f.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-f4f8571f6685b415e205fa7f.webp"
@@ -96,7 +96,7 @@
  "C2B-09-S2-Q11": {
   "en": {
    "replaces": "consolidation-7a9244233f025359e5431b9c.webp",
-   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=134px]{consolidation-8dcee629e97c93b4be01ceba.webp}",
+   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=134px]{consolidation-8dcee629e97c93b4be01ceba.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-8dcee629e97c93b4be01ceba.webp"
@@ -106,7 +106,7 @@
  "C2B-09-S2-Q12": {
   "en": {
    "replaces": "consolidation-9fe56303aa24c4609a831005.webp",
-   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=154px]{consolidation-ccba9c714809af4db3e7e42b.webp}",
+   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=154px]{consolidation-ccba9c714809af4db3e7e42b.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-ccba9c714809af4db3e7e42b.webp"
@@ -116,7 +116,7 @@
  "C2B-09-S2-Q13": {
   "en": {
    "replaces": "consolidation-31b696f143ec966b477fa7ec.webp",
-   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=182px]{consolidation-34e967e54d877de982f920c2.webp}",
+   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=182px]{consolidation-34e967e54d877de982f920c2.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-34e967e54d877de982f920c2.webp"
@@ -126,7 +126,7 @@
  "C2B-09-S2-Q14": {
   "en": {
    "replaces": "consolidation-7ed2b08c9e45c1acf97deceb.webp",
-   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=210px]{consolidation-ff23fd0e33122794eea66a9d.webp}",
+   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=210px]{consolidation-ff23fd0e33122794eea66a9d.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-ff23fd0e33122794eea66a9d.webp"

@@ -32,7 +32,7 @@
  "C2B-09-S2-Q29": {
   "en": {
    "replaces": "consolidation-bac5ff78c0df48cf3a40bb1e.webp",
-   "question": "Find the unknowns in the following figure.\n\n\\includegraphics[width=168px]{consolidation-4799f401673fe87908b2f4c6.webp}",
+   "question": "Find the unknowns in the following figure.\n\n\\includegraphics[width=168px]{consolidation-4799f401673fe87908b2f4c6.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-4799f401673fe87908b2f4c6.webp"
@@ -52,7 +52,7 @@
  "C2B-09-S2-Q30": {
   "en": {
    "replaces": "consolidation-7087f8aa5d076c8a8892b7d0.webp",
-   "question": "Find the unknowns in the following figure.\n\n\\includegraphics[width=164px]{consolidation-6f072bd14732771c6f23b3fc.webp}",
+   "question": "Find the unknowns in the following figure.\n\n\\includegraphics[width=164px]{consolidation-6f072bd14732771c6f23b3fc.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-6f072bd14732771c6f23b3fc.webp"
@@ -62,7 +62,7 @@
  "C2B-09-S2-Q31": {
   "en": {
    "replaces": "consolidation-25b85a7be379dec5ecfc94e2.webp",
-   "question": "Find the unknowns in the following figure.\n\n\\includegraphics[width=140px]{consolidation-0a0647055ba315efe3c57993.webp}",
+   "question": "Find the unknowns in the following figure.\n\n\\includegraphics[width=140px]{consolidation-0a0647055ba315efe3c57993.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-0a0647055ba315efe3c57993.webp"
@@ -92,7 +92,7 @@
  "C2B-09-S2-Q34": {
   "en": {
    "replaces": "consolidation-00dd9bba890832aa68e9c8ba.webp",
-   "question": "In the figure, \\(ABFG\\) and \\(BCDE\\) are two squares adjacent to each other such that \\(ABC\\) and \\(BFE\\) are straight lines. It is given that \\(AG = 16\\) cm and \\(FE = 8\\) cm.\n\n\\includegraphics[width=138px]{consolidation-4691449bdf5b9dde67220223.webp}\n\nFind the lengths of\n\n(a) \\(AF\\),\n\n(b) \\(AD\\).",
+   "question": "In the figure, \\(ABFG\\) and \\(BCDE\\) are two squares adjacent to each other such that \\(ABC\\) and \\(BFE\\) are straight lines. It is given that \\(AG = 16\\) cm and \\(FE = 8\\) cm.\n\n\\includegraphics[width=138px]{consolidation-4691449bdf5b9dde67220223.webp}\n\nFind the lengths of\n\n(a) \\(AF\\),\n\n(b) \\(AD\\).\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-4691449bdf5b9dde67220223.webp"
@@ -102,7 +102,7 @@
  "C2B-09-S2-Q35": {
   "en": {
    "replaces": "consolidation-b60f52c357dc9079145ee95c.webp",
-   "question": "In the figure, \\(PRSQ\\) and \\(STUV\\) are two squares such that \\(PSU\\), \\(QST\\) and \\(RSV\\) are straight lines. It is given that \\(QV = 25\\) cm and \\(ST = 7\\) cm. Find the length of \\(PU\\).\n\n\\includegraphics[width=198px]{consolidation-f3165759f79eee2d48818df4.webp}",
+   "question": "In the figure, \\(PRSQ\\) and \\(STUV\\) are two squares such that \\(PSU\\), \\(QST\\) and \\(RSV\\) are straight lines. It is given that \\(QV = 25\\) cm and \\(ST = 7\\) cm. Find the length of \\(PU\\).\n\n\\includegraphics[width=198px]{consolidation-f3165759f79eee2d48818df4.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-f3165759f79eee2d48818df4.webp"
@@ -112,7 +112,7 @@
  "C2B-09-S2-Q36": {
   "en": {
    "replaces": "consolidation-30939fde66245a1264c7103d.webp",
-   "question": "In the figure, \\(AB\\) and \\(CD\\) are two vertical poles on a horizontal ground. The tops of the two poles are connected by a wire of length \\(8\\) m. Find the distance between\n\n(a) \\(B\\) and \\(D\\),\n\n(b) \\(B\\) and \\(C\\).\n\n\\includegraphics[width=283px]{consolidation-dfe5b579da12083f9ce49112.webp}",
+   "question": "In the figure, \\(AB\\) and \\(CD\\) are two vertical poles on a horizontal ground. The tops of the two poles are connected by a wire of length \\(8\\) m. Find the distance between\n\n(a) \\(B\\) and \\(D\\),\n\n(b) \\(B\\) and \\(C\\).\n\n\\includegraphics[width=283px]{consolidation-dfe5b579da12083f9ce49112.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-dfe5b579da12083f9ce49112.webp"

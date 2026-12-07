@@ -2,13 +2,13 @@
  "C3B-07-S2-Q26": {
   "zh-HK": {
    "replaces": "consolidation-72bd50615a508e3a90fb1251.webp",
-   "question": "一個直立圓錐的曲面面積和斜高分別是 \\(309.4\\pi\\text{ cm}^2\\) 和 \\(22.1\\text{ cm}\\)。求該圓錐的體積。",
+   "question": "一個直立圓錐的曲面面積和斜高分別是 \\(309.4\\pi\\text{ cm}^2\\) 和 \\(22.1\\text{ cm}\\)。求該圓錐的體積。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": []
   },
   "en": {
    "replaces": "consolidation-f455cd8e306d7bd12328fee3.webp",
-   "question": "The curved surface area and the slant height of a right circular cone are \\(309.4\\pi\\text{ cm}^2\\) and \\(22.1\\text{ cm}\\) respectively. Find the volume of the circular cone.",
+   "question": "The curved surface area and the slant height of a right circular cone are \\(309.4\\pi\\text{ cm}^2\\) and \\(22.1\\text{ cm}\\) respectively. Find the volume of the circular cone.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }
@@ -16,7 +16,7 @@
  "C3B-07-S2-Q27": {
   "zh-HK": {
    "replaces": "consolidation-119839c7f0b23da4fd3dc650.webp",
-   "question": "一個直立圓錐的高和底半徑分別是 \\(21\\text{ cm}\\) 和 \\(6\\text{ cm}\\)。圖中所示的平截頭體是從該圓錐切去其上方的部分而成。該平截頭體的高是 \\(7\\text{ cm}\\)。求該平截頭體的體積。\n\n\\includegraphics[width=122px]{consolidation-ebbb2b5ffca84b0c6f987a6e.webp}",
+   "question": "一個直立圓錐的高和底半徑分別是 \\(21\\text{ cm}\\) 和 \\(6\\text{ cm}\\)。圖中所示的平截頭體是從該圓錐切去其上方的部分而成。該平截頭體的高是 \\(7\\text{ cm}\\)。求該平截頭體的體積。\n\n\\includegraphics[width=122px]{consolidation-ebbb2b5ffca84b0c6f987a6e.webp}\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-ebbb2b5ffca84b0c6f987a6e.webp"
@@ -24,7 +24,7 @@
   },
   "en": {
    "replaces": "consolidation-976a6951a33d3feeb1b6e325.webp",
-   "question": "The height and the base radius of a right circular cone are \\(21\\text{ cm}\\) and \\(6\\text{ cm}\\) respectively. The figure shows a frustum which is made by cutting off the upper part of the circular cone. The height of the frustum is \\(7\\text{ cm}\\). Find the volume of the frustum.\n\n\\includegraphics[width=122px]{consolidation-73a2c8a669adc01ed82ce087.webp}",
+   "question": "The height and the base radius of a right circular cone are \\(21\\text{ cm}\\) and \\(6\\text{ cm}\\) respectively. The figure shows a frustum which is made by cutting off the upper part of the circular cone. The height of the frustum is \\(7\\text{ cm}\\). Find the volume of the frustum.\n\n\\includegraphics[width=122px]{consolidation-73a2c8a669adc01ed82ce087.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-73a2c8a669adc01ed82ce087.webp"
@@ -34,7 +34,7 @@
  "C3B-07-S2-Q28": {
   "zh-HK": {
    "replaces": "consolidation-16275f8aca0f9ff56b03199d.webp",
-   "question": "圖中所示為一個直立平截頭體 \\(ABCD\\)。該平截頭體的上底和下底的半徑分別是 \\(18\\text{ cm}\\) 和 \\(10\\text{ cm}\\)。\n\n\\includegraphics[width=166px]{consolidation-305affdfcb3d7713a13bf40a.webp}\n\n(a) 求 \\(VC\\)。\n\n(b) 求該平截頭體的總表面面積。",
+   "question": "圖中所示為一個直立平截頭體 \\(ABCD\\)。該平截頭體的上底和下底的半徑分別是 \\(18\\text{ cm}\\) 和 \\(10\\text{ cm}\\)。\n\n\\includegraphics[width=166px]{consolidation-305affdfcb3d7713a13bf40a.webp}\n\n(a) 求 \\(VC\\)。\n\n(b) 求該平截頭體的總表面面積。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-305affdfcb3d7713a13bf40a.webp"
@@ -42,7 +42,7 @@
   },
   "en": {
    "replaces": "consolidation-55c57e6cc762f885798379ae.webp",
-   "question": "The figure shows a right frustum \\(ABCD\\). The radii of the upper base and the lower base of the frustum are \\(18\\text{ cm}\\) and \\(10\\text{ cm}\\) respectively.\n\n\\includegraphics[width=166px]{consolidation-890688c53d400a16b60d784d.webp}\n\n(a) Find \\(VC\\).\n\n(b) Find the total surface area of the frustum.",
+   "question": "The figure shows a right frustum \\(ABCD\\). The radii of the upper base and the lower base of the frustum are \\(18\\text{ cm}\\) and \\(10\\text{ cm}\\) respectively.\n\n\\includegraphics[width=166px]{consolidation-890688c53d400a16b60d784d.webp}\n\n(a) Find \\(VC\\).\n\n(b) Find the total surface area of the frustum.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-890688c53d400a16b60d784d.webp"
@@ -106,13 +106,13 @@
  "C3B-07-S2-Q31": {
   "zh-HK": {
    "replaces": "consolidation-9dfa9e0c93360bb61399e50f.webp",
-   "question": "一個實心金屬直立圓錐的斜高和底半徑分別是 \\(15\\text{ m}\\) 和 \\(9\\text{ m}\\)。把該圓錐熔化，並重鑄成一個高是 \\(16\\text{ m}\\) 的實心直立圓柱。\n\n(a) 求該圓柱的底半徑。\n\n(b) 求曲面面積的百分變化。",
+   "question": "一個實心金屬直立圓錐的斜高和底半徑分別是 \\(15\\text{ m}\\) 和 \\(9\\text{ m}\\)。把該圓錐熔化，並重鑄成一個高是 \\(16\\text{ m}\\) 的實心直立圓柱。\n\n(a) 求該圓柱的底半徑。\n\n(b) 求曲面面積的百分變化。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": []
   },
   "en": {
    "replaces": "consolidation-8c221aafefc90b3e226ef6dc.webp",
-   "question": "The slant height and the base radius of a solid metal right circular cone are \\(15\\text{ m}\\) and \\(9\\text{ m}\\) respectively. The circular cone is melted and recast into a solid right circular cylinder of height \\(16\\text{ m}\\).\n\n(a) Find the base radius of the circular cylinder.\n\n(b) Find the percentage change in the curved surface area.",
+   "question": "The slant height and the base radius of a solid metal right circular cone are \\(15\\text{ m}\\) and \\(9\\text{ m}\\) respectively. The circular cone is melted and recast into a solid right circular cylinder of height \\(16\\text{ m}\\).\n\n(a) Find the base radius of the circular cylinder.\n\n(b) Find the percentage change in the curved surface area.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }
@@ -120,13 +120,13 @@
  "C3B-07-S2-Q32": {
   "zh-HK": {
    "replaces": "consolidation-4a4070ddd298c60999d9c4d9.webp",
-   "question": "一個實心金屬直立圓錐的高和底半徑分別是 \\(12\\text{ cm}\\) 和 \\(8\\text{ cm}\\)。把該圓錐熔化，並重鑄成一個底半徑是 \\(4\\text{ cm}\\) 的實心直立圓柱。\n\n(a) 求該圓柱的高。\n\n(b) 求總表面面積的百分變化。",
+   "question": "一個實心金屬直立圓錐的高和底半徑分別是 \\(12\\text{ cm}\\) 和 \\(8\\text{ cm}\\)。把該圓錐熔化，並重鑄成一個底半徑是 \\(4\\text{ cm}\\) 的實心直立圓柱。\n\n(a) 求該圓柱的高。\n\n(b) 求總表面面積的百分變化。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": []
   },
   "en": {
    "replaces": "consolidation-4862d266900fe9110da58dfa.webp",
-   "question": "The height and the base radius of a solid metal right circular cone are \\(12\\text{ cm}\\) and \\(8\\text{ cm}\\) respectively. The circular cone is melted and recast into a solid right circular cylinder of base radius \\(4\\text{ cm}\\).\n\n(a) Find the height of the circular cylinder.\n\n(b) Find the percentage change in the total surface area.",
+   "question": "The height and the base radius of a solid metal right circular cone are \\(12\\text{ cm}\\) and \\(8\\text{ cm}\\) respectively. The circular cone is melted and recast into a solid right circular cylinder of base radius \\(4\\text{ cm}\\).\n\n(a) Find the height of the circular cylinder.\n\n(b) Find the percentage change in the total surface area.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }
@@ -134,13 +134,13 @@
  "C3B-07-S2-Q33": {
   "zh-HK": {
    "replaces": "consolidation-7898aabe748cac34153e0b4f.webp",
-   "question": "一個長方體形容器盛滿了水。容器的長、闊和高分別是 \\(8\\text{ cm}\\)、\\(4\\text{ cm}\\) 和 \\(5\\text{ cm}\\)。把容器內的水全部倒進一個底半徑是 \\(10\\text{ cm}\\) 的倒置直立圓錐形器皿中，且沒有水溢出。求該器皿的高的最小可取值。",
+   "question": "一個長方體形容器盛滿了水。容器的長、闊和高分別是 \\(8\\text{ cm}\\)、\\(4\\text{ cm}\\) 和 \\(5\\text{ cm}\\)。把容器內的水全部倒進一個底半徑是 \\(10\\text{ cm}\\) 的倒置直立圓錐形器皿中，且沒有水溢出。求該器皿的高的最小可取值。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": []
   },
   "en": {
    "replaces": "consolidation-e0540c871ef5289d93e95ff3.webp",
-   "question": "A rectangular container is full of water. The length, the width and the height of the container are \\(8\\text{ cm}\\), \\(4\\text{ cm}\\) and \\(5\\text{ cm}\\) respectively. All water in the container is poured into an inverted right circular conical vessel of base radius \\(10\\text{ cm}\\). Find the minimum height of the vessel so that no water overflows.",
+   "question": "A rectangular container is full of water. The length, the width and the height of the container are \\(8\\text{ cm}\\), \\(4\\text{ cm}\\) and \\(5\\text{ cm}\\) respectively. All water in the container is poured into an inverted right circular conical vessel of base radius \\(10\\text{ cm}\\). Find the minimum height of the vessel so that no water overflows.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }
@@ -148,7 +148,7 @@
  "C3B-07-S2-Q34": {
   "zh-HK": {
    "replaces": "consolidation-fd4b432ac4f5902f4257fd76.webp",
-   "question": "圖中所示的漏斗由一個直立圓柱和一個倒置直立圓錐組成，它們有共同的底。圓柱的高和底半徑分別是 \\(9\\text{ cm}\\) 和 \\(8\\text{ cm}\\)，而圓錐的斜高是 \\(15\\text{ cm}\\)。\n\n\\includegraphics[width=96px]{consolidation-e667beee11df2dc2934e6743.webp}\n\n(a) 求該漏斗的曲面面積。\n\n(b) 起初，該漏斗盛滿了水。其後，水以每分鐘 \\(50\\text{ cm}^3\\) 的速率從漏斗中流出。漏斗內的水需時多久才會全部流出？",
+   "question": "圖中所示的漏斗由一個直立圓柱和一個倒置直立圓錐組成，它們有共同的底。圓柱的高和底半徑分別是 \\(9\\text{ cm}\\) 和 \\(8\\text{ cm}\\)，而圓錐的斜高是 \\(15\\text{ cm}\\)。\n\n\\includegraphics[width=96px]{consolidation-e667beee11df2dc2934e6743.webp}\n\n(a) 求該漏斗的曲面面積。\n\n(b) 起初，該漏斗盛滿了水。其後，水以每分鐘 \\(50\\text{ cm}^3\\) 的速率從漏斗中流出。漏斗內的水需時多久才會全部流出？\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-e667beee11df2dc2934e6743.webp"
@@ -156,7 +156,7 @@
   },
   "en": {
    "replaces": "consolidation-5814ee1466b7afc46596588a.webp",
-   "question": "The figure shows a funnel which consists of a right circular cylinder and an inverted right circular cone with a common base. The height and the base radius of the circular cylinder are \\(9\\text{ cm}\\) and \\(8\\text{ cm}\\) respectively while the slant height of the circular cone is \\(15\\text{ cm}\\).\n\n\\includegraphics[width=96px]{consolidation-4c817b1ef3bd05ca7d36fa9d.webp}\n\n(a) Find the curved surface area of the funnel.\n\n(b) The funnel is full of water initially. Then the water runs out at a rate of \\(50\\text{ cm}^3\\) per minute. How long does it take to empty the funnel?",
+   "question": "The figure shows a funnel which consists of a right circular cylinder and an inverted right circular cone with a common base. The height and the base radius of the circular cylinder are \\(9\\text{ cm}\\) and \\(8\\text{ cm}\\) respectively while the slant height of the circular cone is \\(15\\text{ cm}\\).\n\n\\includegraphics[width=96px]{consolidation-4c817b1ef3bd05ca7d36fa9d.webp}\n\n(a) Find the curved surface area of the funnel.\n\n(b) The funnel is full of water initially. Then the water runs out at a rate of \\(50\\text{ cm}^3\\) per minute. How long does it take to empty the funnel?\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-4c817b1ef3bd05ca7d36fa9d.webp"

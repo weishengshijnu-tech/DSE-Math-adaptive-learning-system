@@ -116,7 +116,7 @@
  "C3B-07-S1-Q30": {
   "zh-HK": {
    "replaces": "consolidation-ef406e6bb10cdf9c92ae5d2d.webp",
-   "question": "圖中所示為一個角錐 \\(VABC\\)。\n\n\\includegraphics[width=157px]{consolidation-e336a19ef18ab54f892c317d.webp}\n\n\\(\\angle VBA = \\angle VBC = \\angle BAC = 90^\\circ\\) 和 \\(VB = AB = AC = 20\\mathrm{\\ cm}\\)。\n\n\\textbf{(a)} 證明 \\(\\triangle VAC \\cong \\triangle CBV\\)。\n\n\\textbf{(b)} 求該角錐的總表面面積。",
+   "question": "圖中所示為一個角錐 \\(VABC\\)。\n\n\\includegraphics[width=157px]{consolidation-e336a19ef18ab54f892c317d.webp}\n\n\\(\\angle VBA = \\angle VBC = \\angle BAC = 90^\\circ\\) 和 \\(VB = AB = AC = 20\\mathrm{\\ cm}\\)。\n\n\\textbf{(a)} 證明 \\(\\triangle VAC \\cong \\triangle CBV\\)。\n\n\\textbf{(b)} 求該角錐的總表面面積。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-e336a19ef18ab54f892c317d.webp"
@@ -124,7 +124,7 @@
   },
   "en": {
    "replaces": "consolidation-bf5b09f12045c65ef2f6aa85.webp",
-   "question": "The figure shows a pyramid \\(VABC\\).\n\n\\includegraphics[width=160px]{consolidation-cc5e4c7d1eafc8188d41ccfb.webp}\n\n\\(\\angle VBA = \\angle VBC = \\angle BAC = 90^\\circ\\) and \\(VB = AB = AC = 20\\mathrm{\\ cm}\\).\n\n\\textbf{(a)} Prove that \\(\\triangle VAC \\cong \\triangle CBV\\).\n\n\\textbf{(b)} Find the total surface area of the pyramid.",
+   "question": "The figure shows a pyramid \\(VABC\\).\n\n\\includegraphics[width=160px]{consolidation-cc5e4c7d1eafc8188d41ccfb.webp}\n\n\\(\\angle VBA = \\angle VBC = \\angle BAC = 90^\\circ\\) and \\(VB = AB = AC = 20\\mathrm{\\ cm}\\).\n\n\\textbf{(a)} Prove that \\(\\triangle VAC \\cong \\triangle CBV\\).\n\n\\textbf{(b)} Find the total surface area of the pyramid.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-cc5e4c7d1eafc8188d41ccfb.webp"
@@ -134,7 +134,7 @@
  "C3B-07-S1-Q31": {
   "zh-HK": {
    "replaces": "consolidation-f44ef7a17db762d54b9f47f9.webp",
-   "question": "圖中所示為一個邊長為 \\(9\\mathrm{\\ cm}\\) 的正方體 \\(ABCDEFGH\\)。\n\n\\includegraphics[width=156px]{consolidation-6e0842afe725afb96dbf486d.webp}\n\n\\(EA \\perp AB\\) 和 \\(EC \\perp BC\\)。\n\n\\textbf{(a)} 求角錐 \\(ABCDE\\) 的體積。\n\n\\textbf{(b)} 求角錐 \\(ABCDE\\) 的總表面面積。",
+   "question": "圖中所示為一個邊長為 \\(9\\mathrm{\\ cm}\\) 的正方體 \\(ABCDEFGH\\)。\n\n\\includegraphics[width=156px]{consolidation-6e0842afe725afb96dbf486d.webp}\n\n\\(EA \\perp AB\\) 和 \\(EC \\perp BC\\)。\n\n\\textbf{(a)} 求角錐 \\(ABCDE\\) 的體積。\n\n\\textbf{(b)} 求角錐 \\(ABCDE\\) 的總表面面積。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-6e0842afe725afb96dbf486d.webp"
@@ -142,7 +142,7 @@
   },
   "en": {
    "replaces": "consolidation-970d3166870043018c263c9e.webp",
-   "question": "The figure shows a cube \\(ABCDEFGH\\) of side \\(9\\mathrm{\\ cm}\\).\n\n\\includegraphics[width=156px]{consolidation-f85b3ce04f47ca3f9a65c02f.webp}\n\n\\(EA \\perp AB\\) and \\(EC \\perp BC\\).\n\n\\textbf{(a)} Find the volume of the pyramid \\(ABCDE\\).\n\n\\textbf{(b)} Find the total surface area of the pyramid \\(ABCDE\\).",
+   "question": "The figure shows a cube \\(ABCDEFGH\\) of side \\(9\\mathrm{\\ cm}\\).\n\n\\includegraphics[width=156px]{consolidation-f85b3ce04f47ca3f9a65c02f.webp}\n\n\\(EA \\perp AB\\) and \\(EC \\perp BC\\).\n\n\\textbf{(a)} Find the volume of the pyramid \\(ABCDE\\).\n\n\\textbf{(b)} Find the total surface area of the pyramid \\(ABCDE\\).\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-f85b3ce04f47ca3f9a65c02f.webp"

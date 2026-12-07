@@ -60,13 +60,13 @@
  "C3B-07-S3-Q19": {
   "zh-HK": {
    "replaces": "consolidation-824999a23ff0376165e7b999.webp",
-   "question": "一個空心黃金球形的外半徑和內半徑分別是 \\(1.2\\text{ cm}\\) 和 \\(0.6\\text{ cm}\\)。\n\n(a) 求製造該球形所用黃金的體積，答案以 \\(\\pi\\) 表示。\n\n(b) 若黃金的密度是 \\(19.3\\text{ g/cm}^3\\)，而黃金的售價是 \\(\\$450/\\text{g}\\)，求該黃金球形的售價。",
+   "question": "一個空心黃金球形的外半徑和內半徑分別是 \\(1.2\\text{ cm}\\) 和 \\(0.6\\text{ cm}\\)。\n\n(a) 求製造該球形所用黃金的體積，答案以 \\(\\pi\\) 表示。\n\n(b) 若黃金的密度是 \\(19.3\\text{ g/cm}^3\\)，而黃金的售價是 \\(\\$450/\\text{g}\\)，求該黃金球形的售價。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": []
   },
   "en": {
    "replaces": "consolidation-36c060263d1aad946c11132e.webp",
-   "question": "The external and internal radii of a hollow gold sphere are \\(1.2\\text{ cm}\\) and \\(0.6\\text{ cm}\\) respectively.\n\n(a) Find the volume of gold used to make the sphere in terms of \\(\\pi\\).\n\n(b) If the density of gold is \\(19.3\\text{ g/cm}^3\\) and the selling price of gold is \\(\\$450/\\text{g}\\), find the selling price of the gold sphere.",
+   "question": "The external and internal radii of a hollow gold sphere are \\(1.2\\text{ cm}\\) and \\(0.6\\text{ cm}\\) respectively.\n\n(a) Find the volume of gold used to make the sphere in terms of \\(\\pi\\).\n\n(b) If the density of gold is \\(19.3\\text{ g/cm}^3\\) and the selling price of gold is \\(\\$450/\\text{g}\\), find the selling price of the gold sphere.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }
@@ -74,13 +74,13 @@
  "C3B-07-S3-Q26": {
   "zh-HK": {
    "replaces": "consolidation-6f0a0313e5321a4df931a9b5.webp",
-   "question": "一個立體由兩個半球形組成：半徑 \\(21\\text{ cm}\\) 的半球形放在半徑 \\(27\\text{ cm}\\) 的半球形的平面上，兩者的圓心重合。求該立體的總表面面積。",
+   "question": "一個立體由兩個半球形組成：半徑 \\(21\\text{ cm}\\) 的半球形放在半徑 \\(27\\text{ cm}\\) 的半球形的平面上，兩者的圓心重合。求該立體的總表面面積。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": []
   },
   "en": {
    "replaces": "consolidation-5c7b5cb35f60bece26c3c156.webp",
-   "question": "A solid is formed by two hemispheres: a hemisphere of radius \\(21\\text{ cm}\\) is placed on the plane face of a hemisphere of radius \\(27\\text{ cm}\\), with their centres coinciding. Find the total surface area of the solid.",
+   "question": "A solid is formed by two hemispheres: a hemisphere of radius \\(21\\text{ cm}\\) is placed on the plane face of a hemisphere of radius \\(27\\text{ cm}\\), with their centres coinciding. Find the total surface area of the solid.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }

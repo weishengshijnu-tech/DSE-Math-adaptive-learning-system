@@ -130,13 +130,13 @@
  "C2B-11-S3-Q32": {
   "zh-HK": {
    "replaces": "consolidation-6fc45dfe6ec0d08e2dee3e68.webp",
-   "question": "已知 \\(\\sin x = \\dfrac{4}{5}\\) 和 \\(\\cos y = \\dfrac{80}{89}\\)。在不求 \\(\\theta\\) 的值的情況下，求 \\(\\sin y : \\cos x\\) 的值。",
+   "question": "已知 \\(\\sin x = \\dfrac{4}{5}\\) 和 \\(\\cos y = \\dfrac{80}{89}\\)。在不求 \\(x\\) 和 \\(y\\) 的值的情況下，求 \\(\\sin y : \\cos x\\) 的值。",
    "options": null,
    "figures": []
   },
   "en": {
    "replaces": "consolidation-241dfe81029a8d1a4488d177.webp",
-   "question": "It is given that \\(\\sin x = \\dfrac{4}{5}\\) and \\(\\cos y = \\dfrac{80}{89}\\). Find the value of \\(\\sin y : \\cos x\\) without evaluating \\(\\theta\\).",
+   "question": "It is given that \\(\\sin x = \\dfrac{4}{5}\\) and \\(\\cos y = \\dfrac{80}{89}\\). Find the value of \\(\\sin y : \\cos x\\) without evaluating \\(x\\) and \\(y\\).",
    "options": null,
    "figures": []
   }

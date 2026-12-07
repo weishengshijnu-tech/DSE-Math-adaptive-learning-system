@@ -58,7 +58,7 @@
  "C2B-12-S3-Q39": {
   "en": {
    "replaces": "consolidation-157a3619f0c77c4bcc773076.webp",
-   "question": "In the figure, a right circular cylinder of base radius \\(20 \\mathrm{cm}\\) and height \\(25 \\mathrm{cm}\\) is cut along a plane to form two solids \\(P\\) and \\(Q\\) which have uniform cross sections. It is given that \\(AB = 32 \\mathrm{cm}\\).\n\n\\includegraphics[width=343px]{consolidation-ce4170884a37acc75adbc4d9.webp}\n\n(a) Find the difference in the volumes of solids \\(P\\) and \\(Q\\).\n\n(b) Find the difference in the curved surface areas of solids \\(P\\) and \\(Q\\).",
+   "question": "In the figure, a right circular cylinder of base radius \\(20 \\mathrm{cm}\\) and height \\(25 \\mathrm{cm}\\) is cut along a plane to form two solids \\(P\\) and \\(Q\\) which have uniform cross sections. It is given that \\(AB = 32 \\mathrm{cm}\\).\n\n\\includegraphics[width=343px]{consolidation-ce4170884a37acc75adbc4d9.webp}\n\n(a) Find the difference in the volumes of solids \\(P\\) and \\(Q\\).\n\n(b) Find the difference in the curved surface areas of solids \\(P\\) and \\(Q\\).\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-ce4170884a37acc75adbc4d9.webp"
@@ -68,7 +68,7 @@
  "C2B-12-S3-Q40": {
   "en": {
    "replaces": "consolidation-a26397dffb0125599583f408.webp",
-   "question": "The figure shows the base of a solid which has uniform cross sections. The solid is formed by cutting away a regular triangular prism from a right circular cylinder. It is given that the radius of the base of the cylinder is \\(16 \\mathrm{cm}\\) and the height of the cylinder is \\(20 \\mathrm{cm}\\).\n\n\\includegraphics[width=104px]{consolidation-ab0002949d02b8d5b6bb4e9c.webp}\n\n\\includegraphics[width=79px]{consolidation-e78b74a8390e8ca790189d71.webp}\n\n(a) Find the area of the shaded region.\n\n(b) Find the total surface area of the solid.",
+   "question": "The figure shows the base of a solid which has uniform cross sections. The solid is formed by cutting away a regular triangular prism from a right circular cylinder. It is given that the radius of the base of the cylinder is \\(16 \\mathrm{cm}\\) and the height of the cylinder is \\(20 \\mathrm{cm}\\).\n\n\\includegraphics[width=104px]{consolidation-ab0002949d02b8d5b6bb4e9c.webp}\n\n\\includegraphics[width=79px]{consolidation-e78b74a8390e8ca790189d71.webp}\n\n(a) Find the area of the shaded region.\n\n(b) Find the total surface area of the solid.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-ab0002949d02b8d5b6bb4e9c.webp",

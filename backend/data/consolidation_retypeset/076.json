@@ -22,7 +22,7 @@
  "C2B-12-S1-Q4": {
   "en": {
    "replaces": "consolidation-0f8bdadbacc0d78f6c695684.webp",
-   "question": "Find the perimeter and the area of the shaded region.\n\n\\includegraphics[width=150px]{consolidation-aadb8205124453c366d4dd1a.webp}",
+   "question": "Find the perimeter and the area of the shaded region.\n\n\\includegraphics[width=150px]{consolidation-aadb8205124453c366d4dd1a.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-aadb8205124453c366d4dd1a.webp"
@@ -138,7 +138,7 @@
  "C2B-12-S1-Q5": {
   "en": {
    "replaces": "consolidation-7341ec5e536dd749e1d31f21.webp",
-   "question": "Find the perimeter and the area of the shaded region.\n\n\\includegraphics[width=147px]{consolidation-e70d21b3b30e5b11d052830b.webp}",
+   "question": "Find the perimeter and the area of the shaded region.\n\n\\includegraphics[width=147px]{consolidation-e70d21b3b30e5b11d052830b.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-e70d21b3b30e5b11d052830b.webp"

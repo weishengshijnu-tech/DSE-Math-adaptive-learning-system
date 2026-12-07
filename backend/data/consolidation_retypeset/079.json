@@ -2,7 +2,7 @@
  "C2B-12-S2-Q28": {
   "en": {
    "replaces": "consolidation-acbd7a4ae5dd2c92f99eef8d.webp",
-   "question": "The figure shown consists of a sector \\(OAB\\) with centre \\(O\\) and a right-angled triangle \\(OAB\\) with \\(AB = 8\\mathrm{ cm}\\) and \\(\\angle AOB = 90^\\circ\\).\n\n\\includegraphics[width=134px]{consolidation-c291f3ee0acc1927bd70c9c4.webp}\n\n(a) Find the radius of the sector \\(OAB\\).\n\n(b) Find the perimeter of the shaded region.\n\n(c) Find the area of the shaded region.",
+   "question": "The figure shown consists of a sector \\(OAB\\) with centre \\(O\\) and a right-angled triangle \\(OAB\\) with \\(AB = 8\\mathrm{ cm}\\) and \\(\\angle AOB = 90^\\circ\\).\n\n\\includegraphics[width=134px]{consolidation-c291f3ee0acc1927bd70c9c4.webp}\n\n(a) Find the radius of the sector \\(OAB\\).\n\n(b) Find the perimeter of the shaded region.\n\n(c) Find the area of the shaded region.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-c291f3ee0acc1927bd70c9c4.webp"
@@ -12,7 +12,7 @@
  "C2B-12-S2-Q29": {
   "en": {
    "replaces": "consolidation-b803fb60d817b911cbeb4d1b.webp",
-   "question": "In the figure, \\(O\\) is the centre of the sector \\(OBCA\\). \\(\\triangle AOB\\) is an equilateral triangle of side \\(12\\mathrm{ cm}\\).\n\n\\includegraphics[width=119px]{consolidation-40931cac4c3cf41521497b03.webp}\n\n(a) Find the perimeter of the shaded region.\n\n(b) Find the area of the shaded region.",
+   "question": "In the figure, \\(O\\) is the centre of the sector \\(OBCA\\). \\(\\triangle AOB\\) is an equilateral triangle of side \\(12\\mathrm{ cm}\\).\n\n\\includegraphics[width=119px]{consolidation-40931cac4c3cf41521497b03.webp}\n\n(a) Find the perimeter of the shaded region.\n\n(b) Find the area of the shaded region.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-40931cac4c3cf41521497b03.webp"
@@ -32,7 +32,7 @@
  "C2B-12-S2-Q30": {
   "en": {
    "replaces": "consolidation-2e16a3bdba76ec1eb354c359.webp",
-   "question": "In the figure, \\(O\\) is the centre of the sector \\(OAB\\). \\(C\\) is a point lying on \\(OA\\) such that \\(BC \\perp OA\\) and \\(BC : OA = 1 : 2\\). It is given that \\(OB = 36\\mathrm{ cm}\\).\n\n\\includegraphics[width=137px]{consolidation-c85ff2f0f3a6fe9e92844f95.webp}\n\n(a) Find \\(\\angle AOB\\).\n\n(b) Find the area of the shaded region.",
+   "question": "In the figure, \\(O\\) is the centre of the sector \\(OAB\\). \\(C\\) is a point lying on \\(OA\\) such that \\(BC \\perp OA\\) and \\(BC : OA = 1 : 2\\). It is given that \\(OB = 36\\mathrm{ cm}\\).\n\n\\includegraphics[width=137px]{consolidation-c85ff2f0f3a6fe9e92844f95.webp}\n\n(a) Find \\(\\angle AOB\\).\n\n(b) Find the area of the shaded region.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-c85ff2f0f3a6fe9e92844f95.webp"
@@ -42,7 +42,7 @@
  "C2B-12-S2-Q31": {
   "en": {
    "replaces": "consolidation-1c580bfead42d961c160562e.webp",
-   "question": "In the figure, \\(O\\) is the centre of the sector \\(OACB\\). \\(AB\\) is the diameter of the semi-circle \\(ADB\\). It is given that \\(OA = 9\\mathrm{ cm}\\) and \\(\\angle AOB = 80^\\circ\\).\n\n\\includegraphics[width=135px]{consolidation-d50902f52bebda070e01b3be.webp}\n\n(a) Find the radius of the semi-circle \\(ADB\\).\n\n(b) Find the area of the shaded region.",
+   "question": "In the figure, \\(O\\) is the centre of the sector \\(OACB\\). \\(AB\\) is the diameter of the semi-circle \\(ADB\\). It is given that \\(OA = 9\\mathrm{ cm}\\) and \\(\\angle AOB = 80^\\circ\\).\n\n\\includegraphics[width=135px]{consolidation-d50902f52bebda070e01b3be.webp}\n\n(a) Find the radius of the semi-circle \\(ADB\\).\n\n(b) Find the area of the shaded region.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-d50902f52bebda070e01b3be.webp"
@@ -82,7 +82,7 @@
  "C2B-12-S2-Q35": {
   "en": {
    "replaces": "consolidation-987b448a2be68c5c77063125.webp",
-   "question": "In the figure, \\(A\\), \\(B\\), \\(C\\) and \\(D\\) are points lying on the circumference of a circle of radius \\(10\\mathrm{ cm}\\). It is given that \\(\\overset{\\frown}{AB} : \\overset{\\frown}{CD} : \\overset{\\frown}{AD} : \\overset{\\frown}{BC} = 1 : 2 : 3 : 4\\).\n\n\\includegraphics[width=150px]{consolidation-383b3269165f4ee29a155e73.webp}\n\nFind the perimeter of the quadrilateral \\(ABCD\\).",
+   "question": "In the figure, \\(A\\), \\(B\\), \\(C\\) and \\(D\\) are points lying on the circumference of a circle of radius \\(10\\mathrm{ cm}\\). It is given that \\(\\overset{\\frown}{AB} : \\overset{\\frown}{CD} : \\overset{\\frown}{AD} : \\overset{\\frown}{BC} = 1 : 2 : 3 : 4\\).\n\n\\includegraphics[width=150px]{consolidation-383b3269165f4ee29a155e73.webp}\n\nFind the perimeter of the quadrilateral \\(ABCD\\).\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-383b3269165f4ee29a155e73.webp"

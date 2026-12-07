@@ -2,7 +2,7 @@
  "C2B-09-S2-Q48": {
   "en": {
    "replaces": "consolidation-a1fcdc1e45716ace1d28d000.webp",
-   "question": "In the figure, \\(\\triangle PQR\\) is a right-angled triangle. \\(U\\), \\(S\\) and \\(T\\) are points lying on \\(PQ\\), \\(PR\\) and \\(QR\\) respectively such that \\(UQTS\\) is a square.\n\n\\includegraphics[width=192px]{consolidation-1368fe8b4dead4b14fd3400d.webp}\n\nIf \\(PQ = 28\\mathrm{ cm}\\) and \\(QR = 45\\mathrm{ cm}\\), find the lengths of\n\n(a) \\(QT\\),\n\n(b) \\(SR\\).",
+   "question": "In the figure, \\(\\triangle PQR\\) is a right-angled triangle. \\(U\\), \\(S\\) and \\(T\\) are points lying on \\(PQ\\), \\(PR\\) and \\(QR\\) respectively such that \\(UQTS\\) is a square.\n\n\\includegraphics[width=192px]{consolidation-1368fe8b4dead4b14fd3400d.webp}\n\nIf \\(PQ = 28\\mathrm{ cm}\\) and \\(QR = 45\\mathrm{ cm}\\), find the lengths of\n\n(a) \\(QT\\),\n\n(b) \\(SR\\).\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-1368fe8b4dead4b14fd3400d.webp"
@@ -22,7 +22,7 @@
  "C2B-09-S2-Q5": {
   "en": {
    "replaces": "consolidation-c5f92321d57593e399f4c037.webp",
-   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=154px]{consolidation-f1d4f82919e6934ef4b757a9.webp}",
+   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=154px]{consolidation-f1d4f82919e6934ef4b757a9.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-f1d4f82919e6934ef4b757a9.webp"
@@ -118,7 +118,7 @@
  "C2B-09-S2-Q6": {
   "en": {
    "replaces": "consolidation-c1663da48045466d9e2c117c.webp",
-   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=163px]{consolidation-3d9326d4a344b34b9429bafd.webp}",
+   "question": "Find the unknown in each of the following triangles.\n\n\\includegraphics[width=163px]{consolidation-3d9326d4a344b34b9429bafd.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-3d9326d4a344b34b9429bafd.webp"

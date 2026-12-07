@@ -26,7 +26,7 @@
  "C2B-12-S3-Q14": {
   "en": {
    "replaces": "consolidation-4a37fefb2bc1cd0965ce29cb.webp",
-   "question": "In the figure, a right circular cylindrical container of base radius \\(8\\ \\mathrm{cm}\\) contains \\(384\\pi\\ \\mathrm{cm}^3\\) of water. A block is put in the container and it is totally immersed in water. The rise in water level is \\(0.5\\ \\mathrm{cm}\\).\n\n\\includegraphics[width=119px]{consolidation-7511cd37febe583f9e7c3ca4.webp}\n\n(a) Find the depth of water in the container now.\n\n(b) Find the volume of the block.",
+   "question": "In the figure, a right circular cylindrical container of base radius \\(8\\ \\mathrm{cm}\\) contains \\(384\\pi\\ \\mathrm{cm}^3\\) of water. A block is put in the container and it is totally immersed in water. The rise in water level is \\(0.5\\ \\mathrm{cm}\\).\n\n\\includegraphics[width=119px]{consolidation-7511cd37febe583f9e7c3ca4.webp}\n\n(a) Find the depth of water in the container now.\n\n(b) Find the volume of the block.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-7511cd37febe583f9e7c3ca4.webp"
@@ -36,7 +36,7 @@
  "C2B-12-S3-Q15": {
   "en": {
    "replaces": "consolidation-5cd5a8c016914b6a08954ad9.webp",
-   "question": "In the figure, a right circular cylinder of base radius \\(5\\ \\mathrm{cm}\\) and height \\(9\\ \\mathrm{cm}\\) is cut out from a cuboid of the same height. The base of the cuboid is a square of side \\(14\\ \\mathrm{cm}\\). The cost of the material in making the solid is \\$0.8/\\(\\mathrm{cm}^3\\). Find the cost of the material in making the solid.\n\n\\includegraphics[width=127px]{consolidation-ac8aa2dc756ea090de727854.webp}",
+   "question": "In the figure, a right circular cylinder of base radius \\(5\\ \\mathrm{cm}\\) and height \\(9\\ \\mathrm{cm}\\) is cut out from a cuboid of the same height. The base of the cuboid is a square of side \\(14\\ \\mathrm{cm}\\). The cost of the material in making the solid is \\$0.8/\\(\\mathrm{cm}^3\\). Find the cost of the material in making the solid.\n\n\\includegraphics[width=127px]{consolidation-ac8aa2dc756ea090de727854.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-ac8aa2dc756ea090de727854.webp"

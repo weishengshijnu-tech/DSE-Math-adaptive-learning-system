@@ -56,13 +56,13 @@
  "C3B-07-S3-Q21": {
   "zh-HK": {
    "replaces": "consolidation-48611a4ec09df9d99efa4703.webp",
-   "question": "一個半球形的總表面面積是 \\(168.75\\pi\\text{ cm}^2\\)。求該半球形的體積。",
+   "question": "一個半球形的總表面面積是 \\(168.75\\pi\\text{ cm}^2\\)。求該半球形的體積。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": []
   },
   "en": {
    "replaces": "consolidation-036bbf87ada566247a54fcb9.webp",
-   "question": "The total surface area of a hemisphere is \\(168.75\\pi\\text{ cm}^2\\). Find the volume of the hemisphere.",
+   "question": "The total surface area of a hemisphere is \\(168.75\\pi\\text{ cm}^2\\). Find the volume of the hemisphere.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }
@@ -70,13 +70,13 @@
  "C3B-07-S3-Q22": {
   "zh-HK": {
    "replaces": "consolidation-46cb9d9b925f3f693fcaae26.webp",
-   "question": "把 15 個直徑為 \\(5\\text{ cm}\\) 的實心金屬球形熔化，並重鑄成一個較大的實心球形。求較大的球形的半徑。",
+   "question": "把 15 個直徑為 \\(5\\text{ cm}\\) 的實心金屬球形熔化，並重鑄成一個較大的實心球形。求較大的球形的半徑。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": []
   },
   "en": {
    "replaces": "consolidation-e9f37ab2cb3bda829a1e792e.webp",
-   "question": "It is given that 15 solid metal spheres of diameters \\(5\\text{ cm}\\) are melted and recast into a larger solid sphere. Find the radius of the larger sphere.",
+   "question": "It is given that 15 solid metal spheres of diameters \\(5\\text{ cm}\\) are melted and recast into a larger solid sphere. Find the radius of the larger sphere.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }
@@ -126,7 +126,7 @@
  "C3B-07-S3-Q27": {
   "zh-HK": {
    "replaces": "consolidation-bb056c8b0ca74c71b44168ad.webp",
-   "question": "圖中所示的立體由一個底直徑和高都為 \\(r\\text{ cm}\\) 的直立圓錐及一個半徑為 \\(r\\text{ cm}\\) 的半球形組成。該立體的體積是 \\(384\\pi\\text{ cm}^3\\)。\n\n\\includegraphics[width=106px]{consolidation-ddcf646fc4b10b8b577f0f86.webp}\n\n(a) 求該立體的高。\n\n(b) 求該立體的總表面面積。",
+   "question": "圖中所示的立體由一個底直徑和高都為 \\(r\\text{ cm}\\) 的直立圓錐及一個半徑為 \\(r\\text{ cm}\\) 的半球形組成。該立體的體積是 \\(384\\pi\\text{ cm}^3\\)。\n\n\\includegraphics[width=106px]{consolidation-ddcf646fc4b10b8b577f0f86.webp}\n\n(a) 求該立體的高。\n\n(b) 求該立體的總表面面積。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-ddcf646fc4b10b8b577f0f86.webp"
@@ -134,7 +134,7 @@
   },
   "en": {
    "replaces": "consolidation-ae58ed511bf7df76828973d2.webp",
-   "question": "In the figure, a solid is formed by a right circular cone of base diameter \\(r\\text{ cm}\\) and height \\(r\\text{ cm}\\) and a hemisphere of radius \\(r\\text{ cm}\\). The volume of the solid is \\(384\\pi\\text{ cm}^3\\).\n\n\\includegraphics[width=106px]{consolidation-edc22774e010d6115ec334c5.webp}\n\n(a) Find the height of the solid.\n\n(b) Find the total surface area of the solid.",
+   "question": "In the figure, a solid is formed by a right circular cone of base diameter \\(r\\text{ cm}\\) and height \\(r\\text{ cm}\\) and a hemisphere of radius \\(r\\text{ cm}\\). The volume of the solid is \\(384\\pi\\text{ cm}^3\\).\n\n\\includegraphics[width=106px]{consolidation-edc22774e010d6115ec334c5.webp}\n\n(a) Find the height of the solid.\n\n(b) Find the total surface area of the solid.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-edc22774e010d6115ec334c5.webp"
@@ -144,7 +144,7 @@
  "C3B-07-S3-Q28": {
   "zh-HK": {
    "replaces": "consolidation-b02cbe7316397f536aebd3e3.webp",
-   "question": "圖中所示的立體由一個半球形及一個直立圓柱組成。該半球體的半徑是該圓柱的底半徑的五分之三。該圓柱的高和底半徑相等。該立體的體積是 \\(9152\\pi\\text{ cm}^3\\)。求該立體的總表面面積。\n\n\\includegraphics[width=104px]{consolidation-6b2bdb5e16ac00176f2fd01e.webp}",
+   "question": "圖中所示的立體由一個半球形及一個直立圓柱組成。該半球體的半徑是該圓柱的底半徑的五分之三。該圓柱的高和底半徑相等。該立體的體積是 \\(9152\\pi\\text{ cm}^3\\)。求該立體的總表面面積。\n\n\\includegraphics[width=104px]{consolidation-6b2bdb5e16ac00176f2fd01e.webp}\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-6b2bdb5e16ac00176f2fd01e.webp"
@@ -152,7 +152,7 @@
   },
   "en": {
    "replaces": "consolidation-5e6c75c7c779267893b3ce7e.webp",
-   "question": "In the figure, a solid is formed by a hemisphere and a right circular cylinder. The radius of the hemisphere is three-fifths the base radius of the circular cylinder. The height and the base radius of the circular cylinder are the same. The volume of the solid is \\(9152\\pi\\text{ cm}^3\\). Find the total surface area of the solid.\n\n\\includegraphics[width=104px]{consolidation-d00b20915f492badb23bb689.webp}",
+   "question": "In the figure, a solid is formed by a hemisphere and a right circular cylinder. The radius of the hemisphere is three-fifths the base radius of the circular cylinder. The height and the base radius of the circular cylinder are the same. The volume of the solid is \\(9152\\pi\\text{ cm}^3\\). Find the total surface area of the solid.\n\n\\includegraphics[width=104px]{consolidation-d00b20915f492badb23bb689.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-d00b20915f492badb23bb689.webp"

@@ -2,7 +2,7 @@
  "C2B-11-S2-Q31": {
   "zh-HK": {
    "replaces": "consolidation-3103104246a1860e0acf3e57.webp",
-   "question": "圖中，\\(AEDC\\) 是一個正方形。\\(B\\) 和 \\(F\\) 分別是 \\(AC\\) 和 \\(AE\\) 上的點，使 \\(AB = 1\\)、\\(BC = 7\\) 和 \\(AF = 3\\)。\\(BE\\) 與 \\(DF\\) 相交於 \\(G\\) 點。求 \\(\\angle EGD\\)。\n\n\\includegraphics[width=162px]{consolidation-e3e1967ff945110311640ee3.webp}",
+   "question": "圖中，\\(AEDC\\) 是一個正方形。\\(B\\) 和 \\(F\\) 分別是 \\(AC\\) 和 \\(AE\\) 上的點，使 \\(AB = 1\\)、\\(BC = 7\\) 和 \\(AF = 3\\)。\\(BE\\) 與 \\(DF\\) 相交於 \\(G\\) 點。求 \\(\\angle EGD\\)。\n\n\\includegraphics[width=162px]{consolidation-e3e1967ff945110311640ee3.webp}\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-e3e1967ff945110311640ee3.webp"
@@ -10,7 +10,7 @@
   },
   "en": {
    "replaces": "consolidation-a5b95a8cc59b6919f5fb3c34.webp",
-   "question": "In the figure, \\(AEDC\\) is a square. \\(B\\) and \\(F\\) are points lying on \\(AC\\) and \\(AE\\) respectively such that \\(AB = 1\\), \\(BC = 7\\) and \\(AF = 3\\). \\(BE\\) and \\(DF\\) intersect at point \\(G\\). Find \\(\\angle EGD\\).\n\n\\includegraphics[width=162px]{consolidation-73462a5198a3cf839faa9433.webp}",
+   "question": "In the figure, \\(AEDC\\) is a square. \\(B\\) and \\(F\\) are points lying on \\(AC\\) and \\(AE\\) respectively such that \\(AB = 1\\), \\(BC = 7\\) and \\(AF = 3\\). \\(BE\\) and \\(DF\\) intersect at point \\(G\\). Find \\(\\angle EGD\\).\n\n\\includegraphics[width=162px]{consolidation-73462a5198a3cf839faa9433.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-73462a5198a3cf839faa9433.webp"
@@ -20,7 +20,7 @@
  "C2B-11-S2-Q32": {
   "zh-HK": {
    "replaces": "consolidation-b47aac8dec8533f7e1d86b7e.webp",
-   "question": "圖中，\\(ABCE\\) 是一個正方形。\\(D\\) 和 \\(F\\) 分別是 \\(CE\\) 和 \\(AE\\) 上的點，使 \\(DE : CD = 1 : 2\\) 和 \\(EF : FA = 1 : 3\\)。\\(AD\\) 與 \\(BE\\) 相交於 \\(G\\) 點。求 \\(\\angle AGB\\)。\n\n\\includegraphics[width=174px]{consolidation-9ff3e25783bef98f30298ce2.webp}",
+   "question": "圖中，\\(ABCE\\) 是一個正方形。\\(D\\) 和 \\(F\\) 分別是 \\(CE\\) 和 \\(AE\\) 上的點，使 \\(DE : CD = 1 : 2\\) 和 \\(EF : FA = 1 : 3\\)。\\(AD\\) 與 \\(BE\\) 相交於 \\(G\\) 點。求 \\(\\angle AGB\\)。\n\n\\includegraphics[width=174px]{consolidation-9ff3e25783bef98f30298ce2.webp}\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-9ff3e25783bef98f30298ce2.webp"
@@ -28,7 +28,7 @@
   },
   "en": {
    "replaces": "consolidation-c4a7fa9d42ba07c21074c88a.webp",
-   "question": "In the figure, \\(ABCE\\) is a square. \\(D\\) and \\(F\\) are points lying on \\(CE\\) and \\(AE\\) respectively such that \\(DE : CD = 1 : 2\\) and \\(EF : FA = 1 : 3\\). \\(AD\\) and \\(BE\\) intersect at point \\(G\\). Find \\(\\angle AGB\\).\n\n\\includegraphics[width=171px]{consolidation-a1aa26376a920708ec792e8c.webp}",
+   "question": "In the figure, \\(ABCE\\) is a square. \\(D\\) and \\(F\\) are points lying on \\(CE\\) and \\(AE\\) respectively such that \\(DE : CD = 1 : 2\\) and \\(EF : FA = 1 : 3\\). \\(AD\\) and \\(BE\\) intersect at point \\(G\\). Find \\(\\angle AGB\\).\n\n\\includegraphics[width=171px]{consolidation-a1aa26376a920708ec792e8c.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-a1aa26376a920708ec792e8c.webp"
@@ -38,7 +38,7 @@
  "C2B-11-S2-Q33": {
   "zh-HK": {
    "replaces": "consolidation-9d53fe4deba744d9191d8265.webp",
-   "question": "圖中，\\(PQ \\parallel SR\\) 和 \\(PR = RS\\)。求\n\n\\includegraphics[width=203px]{consolidation-9a36be7b9b6cf74e481fafeb.webp}\n\n(a) \\(PR\\)；\n\n(b) 梯形 \\(PSRQ\\) 的面積。",
+   "question": "圖中，\\(PQ \\parallel SR\\) 和 \\(PR = RS\\)。求\n\n\\includegraphics[width=203px]{consolidation-9a36be7b9b6cf74e481fafeb.webp}\n\n(a) \\(PR\\)；\n\n(b) 梯形 \\(PSRQ\\) 的面積。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-9a36be7b9b6cf74e481fafeb.webp"
@@ -46,7 +46,7 @@
   },
   "en": {
    "replaces": "consolidation-56fe33bb1fb708f4ca57bfc3.webp",
-   "question": "In the figure, \\(PQ \\parallel SR\\) and \\(PR = RS\\). Find\n\n\\includegraphics[width=193px]{consolidation-8eee51b7a99358c90d31fd37.webp}\n\n(a) \\(PR\\),\n\n(b) the area of trapezium \\(PSRQ\\).",
+   "question": "In the figure, \\(PQ \\parallel SR\\) and \\(PR = RS\\). Find\n\n\\includegraphics[width=193px]{consolidation-8eee51b7a99358c90d31fd37.webp}\n\n(a) \\(PR\\),\n\n(b) the area of trapezium \\(PSRQ\\).\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-8eee51b7a99358c90d31fd37.webp"
@@ -74,7 +74,7 @@
  "C2B-11-S2-Q35": {
   "zh-HK": {
    "replaces": "consolidation-922c8145c2a637285f061097.webp",
-   "question": "圖中所示為一個邊長為 \\(5\\) cm 的正五邊形。\n\n\\includegraphics[width=166px]{consolidation-a6dc4fea4933cf6b69a43d8c.webp}\n\n(a) 求 \\(\\triangle OCD\\) 的面積。\n\n(b) 由此，或用其他方法，求該正五邊形的面積。",
+   "question": "圖中所示為一個邊長為 \\(5\\) cm 的正五邊形。\n\n\\includegraphics[width=166px]{consolidation-a6dc4fea4933cf6b69a43d8c.webp}\n\n(a) 求 \\(\\triangle OCD\\) 的面積。\n\n(b) 由此，或用其他方法，求該正五邊形的面積。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-a6dc4fea4933cf6b69a43d8c.webp"
@@ -82,7 +82,7 @@
   },
   "en": {
    "replaces": "consolidation-fd91ec6bb01800ed604403c3.webp",
-   "question": "The figure shows a regular pentagon of side \\(5\\) cm.\n\n\\includegraphics[width=166px]{consolidation-0e7d0ed53ce3e2e4d23d2e83.webp}\n\n(a) Find the area of \\(\\triangle OCD\\).\n\n(b) Hence, or otherwise, find the area of the regular pentagon.",
+   "question": "The figure shows a regular pentagon of side \\(5\\) cm.\n\n\\includegraphics[width=166px]{consolidation-0e7d0ed53ce3e2e4d23d2e83.webp}\n\n(a) Find the area of \\(\\triangle OCD\\).\n\n(b) Hence, or otherwise, find the area of the regular pentagon.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-0e7d0ed53ce3e2e4d23d2e83.webp"
@@ -92,7 +92,7 @@
  "C2B-11-S2-Q36": {
   "zh-HK": {
    "replaces": "consolidation-07a73fdb258505d9b7e80b54.webp",
-   "question": "\\(\\triangle ABC\\) 是一個等腰三角形，其中 \\(AB = AC\\)。設 \\(BC = x\\) 和 \\(\\angle ABC = \\angle ACB = \\theta\\)。\n\n(a) 以 \\(x\\) 和 \\(\\theta\\) 表示 \\(\\triangle ABC\\) 的周界。\n\n(b) 由此，或用其他方法，判斷以下哪一個三角形的周界較大。\n\n\\includegraphics[width=112px]{consolidation-e9b8a6bd3a86ef63ecdc5bdd.webp}\n\n\\includegraphics[width=206px]{consolidation-deaccf166af7e1e78c91d6a9.webp}",
+   "question": "\\(\\triangle ABC\\) 是一個等腰三角形，其中 \\(AB = AC\\)。設 \\(BC = x\\) 和 \\(\\angle ABC = \\angle ACB = \\theta\\)。\n\n(a) 以 \\(x\\) 和 \\(\\theta\\) 表示 \\(\\triangle ABC\\) 的周界。\n\n(b) 由此，或用其他方法，判斷以下哪一個三角形的周界較大。\n\n\\includegraphics[width=112px]{consolidation-e9b8a6bd3a86ef63ecdc5bdd.webp}\n\n\\includegraphics[width=206px]{consolidation-deaccf166af7e1e78c91d6a9.webp}\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-e9b8a6bd3a86ef63ecdc5bdd.webp",
@@ -101,7 +101,7 @@
   },
   "en": {
    "replaces": "consolidation-a739f2ea7b29d8096d9d2b5b.webp",
-   "question": "\\(\\triangle ABC\\) is an isosceles triangle with \\(AB = AC\\). Let \\(BC = x\\) and \\(\\angle ABC = \\angle ACB = \\theta\\).\n\n(a) Express the perimeter of \\(\\triangle ABC\\) in terms of \\(x\\) and \\(\\theta\\).\n\n(b) Hence, or otherwise, determine which of the following triangles has a greater perimeter.\n\n\\includegraphics[width=124px]{consolidation-593909fbbf98bce17fe6b515.webp}\n\n\\includegraphics[width=212px]{consolidation-3c2dc0df14196fcabfcf65ae.webp}",
+   "question": "\\(\\triangle ABC\\) is an isosceles triangle with \\(AB = AC\\). Let \\(BC = x\\) and \\(\\angle ABC = \\angle ACB = \\theta\\).\n\n(a) Express the perimeter of \\(\\triangle ABC\\) in terms of \\(x\\) and \\(\\theta\\).\n\n(b) Hence, or otherwise, determine which of the following triangles has a greater perimeter.\n\n\\includegraphics[width=124px]{consolidation-593909fbbf98bce17fe6b515.webp}\n\n\\includegraphics[width=212px]{consolidation-3c2dc0df14196fcabfcf65ae.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-593909fbbf98bce17fe6b515.webp",
@@ -112,13 +112,13 @@
  "C2B-11-S2-Q37": {
   "zh-HK": {
    "replaces": "consolidation-61b62b64845cb6e29cfa0afd.webp",
-   "question": "在 \\(\\triangle ABC\\) 中，\\(AB = AC = 4\\) 和 \\(BC = 6\\)。求 \\(\\triangle ABC\\) 中最大的內角的大小。",
+   "question": "在 \\(\\triangle ABC\\) 中，\\(AB = AC = 4\\) 和 \\(BC = 6\\)。求 \\(\\triangle ABC\\) 中最大的內角的大小。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": []
   },
   "en": {
    "replaces": "consolidation-8fb8b7fce79e7aa9d56394ec.webp",
-   "question": "In \\(\\triangle ABC\\), \\(AB = AC = 4\\) and \\(BC = 6\\). Find the size of the greatest interior angle of \\(\\triangle ABC\\).",
+   "question": "In \\(\\triangle ABC\\), \\(AB = AC = 4\\) and \\(BC = 6\\). Find the size of the greatest interior angle of \\(\\triangle ABC\\).\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }
@@ -140,13 +140,13 @@
  "C2B-11-S2-Q39": {
   "zh-HK": {
    "replaces": "consolidation-3e8fd506d915d2052365163f.webp",
-   "question": "在 \\(\\triangle ABC\\) 中，\\(AB = 65\\) cm、\\(BC = 97\\) cm 和 \\(AC = 72\\) cm。\\(P\\) 是 \\(BC\\) 上的一點，使 \\(\\angle APB = 48^\\circ\\)。求 \\(\\angle PAC\\)。",
+   "question": "在 \\(\\triangle ABC\\) 中，\\(AB = 65\\) cm、\\(BC = 97\\) cm 和 \\(AC = 72\\) cm。\\(P\\) 是 \\(BC\\) 上的一點，使 \\(\\angle APB = 48^\\circ\\)。求 \\(\\angle PAC\\)。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": []
   },
   "en": {
    "replaces": "consolidation-230546eeec5791d4dff3f3d9.webp",
-   "question": "In \\(\\triangle ABC\\), \\(AB = 65\\) cm, \\(BC = 97\\) cm and \\(AC = 72\\) cm. \\(P\\) is a point lying on \\(BC\\) such that \\(\\angle APB = 48^\\circ\\). Find \\(\\angle PAC\\).",
+   "question": "In \\(\\triangle ABC\\), \\(AB = 65\\) cm, \\(BC = 97\\) cm and \\(AC = 72\\) cm. \\(P\\) is a point lying on \\(BC\\) such that \\(\\angle APB = 48^\\circ\\). Find \\(\\angle PAC\\).\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }

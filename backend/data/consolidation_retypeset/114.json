@@ -112,7 +112,7 @@
  "C3B-07-S2-Q21": {
   "zh-HK": {
    "replaces": "consolidation-b010ae1dfea7f8c67cc659f6.webp",
-   "question": "圖中所示為一個底半徑是 \\(6\\text{ cm}\\) 的直立圓錐。該圓錐的總表面面積是 \\(90\\pi\\text{ cm}^2\\)。\n\n\\includegraphics[width=123px]{consolidation-ce8a3471c28b2827cf001958.webp}\n\n(a) 求該圓錐的斜高。\n\n(b) 求該圓錐的體積。",
+   "question": "圖中所示為一個底半徑是 \\(6\\text{ cm}\\) 的直立圓錐。該圓錐的總表面面積是 \\(90\\pi\\text{ cm}^2\\)。\n\n\\includegraphics[width=123px]{consolidation-ce8a3471c28b2827cf001958.webp}\n\n(a) 求該圓錐的斜高。\n\n(b) 求該圓錐的體積。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-ce8a3471c28b2827cf001958.webp"
@@ -120,7 +120,7 @@
   },
   "en": {
    "replaces": "consolidation-32974a21372fc5dcae39a593.webp",
-   "question": "The figure shows a right circular cone of base radius \\(6\\text{ cm}\\). The total surface area of the circular cone is \\(90\\pi\\text{ cm}^2\\).\n\n\\includegraphics[width=123px]{consolidation-97c23c984a9bfdcc947fdb5f.webp}\n\n(a) Find the slant height of the circular cone.\n\n(b) Find the volume of the circular cone.",
+   "question": "The figure shows a right circular cone of base radius \\(6\\text{ cm}\\). The total surface area of the circular cone is \\(90\\pi\\text{ cm}^2\\).\n\n\\includegraphics[width=123px]{consolidation-97c23c984a9bfdcc947fdb5f.webp}\n\n(a) Find the slant height of the circular cone.\n\n(b) Find the volume of the circular cone.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-97c23c984a9bfdcc947fdb5f.webp"
@@ -130,7 +130,7 @@
  "C3B-07-S2-Q22": {
   "zh-HK": {
    "replaces": "consolidation-7729682f96e7b14c0a20fd7b.webp",
-   "question": "圖中所示為一個斜高是 \\(1.2\\text{ m}\\) 的直立圓錐。該圓錐的曲面面積是 \\(0.6\\pi\\text{ m}^2\\)。求該圓錐的體積。\n\n\\includegraphics[width=144px]{consolidation-afac6f357bdd6f8fc133aa7b.webp}",
+   "question": "圖中所示為一個斜高是 \\(1.2\\text{ m}\\) 的直立圓錐。該圓錐的曲面面積是 \\(0.6\\pi\\text{ m}^2\\)。求該圓錐的體積。\n\n\\includegraphics[width=144px]{consolidation-afac6f357bdd6f8fc133aa7b.webp}\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-afac6f357bdd6f8fc133aa7b.webp"
@@ -138,7 +138,7 @@
   },
   "en": {
    "replaces": "consolidation-1f4b17f1a8b4898509aa6918.webp",
-   "question": "The figure shows a right circular cone of slant height \\(1.2\\text{ m}\\). The curved surface area of the circular cone is \\(0.6\\pi\\text{ m}^2\\). Find the volume of the circular cone.\n\n\\includegraphics[width=141px]{consolidation-72533059a26a749cde9ec94f.webp}",
+   "question": "The figure shows a right circular cone of slant height \\(1.2\\text{ m}\\). The curved surface area of the circular cone is \\(0.6\\pi\\text{ m}^2\\). Find the volume of the circular cone.\n\n\\includegraphics[width=141px]{consolidation-72533059a26a749cde9ec94f.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-72533059a26a749cde9ec94f.webp"
@@ -184,13 +184,13 @@
  "C3B-07-S2-Q25": {
   "zh-HK": {
    "replaces": "consolidation-9f57c28b14a4e8ed96e4d84e.webp",
-   "question": "一個直立圓錐的體積和高分別是 \\(96\\pi\\text{ cm}^3\\) 和 \\(8\\text{ cm}\\)。求該圓錐的總表面面積。",
+   "question": "一個直立圓錐的體積和高分別是 \\(96\\pi\\text{ cm}^3\\) 和 \\(8\\text{ cm}\\)。求該圓錐的總表面面積。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": []
   },
   "en": {
    "replaces": "consolidation-3514b4f73e4f173cda46a97b.webp",
-   "question": "The volume and the height of a right circular cone are \\(96\\pi\\text{ cm}^3\\) and \\(8\\text{ cm}\\) respectively. Find the total surface area of the circular cone.",
+   "question": "The volume and the height of a right circular cone are \\(96\\pi\\text{ cm}^3\\) and \\(8\\text{ cm}\\) respectively. Find the total surface area of the circular cone.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }

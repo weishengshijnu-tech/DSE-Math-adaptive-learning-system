@@ -74,7 +74,7 @@
  "C3B-08-S1-Q2": {
   "zh-HK": {
    "replaces": "consolidation-804cce2772aedc5587ad706f.webp",
-   "question": "\\includegraphics[width=218px]{consolidation-4e537ab31c7407785dad14f6.webp}\n\n圖中，一把長 \\(3\\text{ m}\\) 的梯子斜倚在一堵直立的牆壁上。梯子的底部 \\(B\\) 與牆壁的角落 \\(C\\) 之間的距離是 \\(1\\text{ m}\\)。求梯子與水平地面形成的 \\(\\theta\\) 角的大小。",
+   "question": "\\includegraphics[width=218px]{consolidation-4e537ab31c7407785dad14f6.webp}\n\n圖中，一把長 \\(3\\text{ m}\\) 的梯子斜倚在一堵直立的牆壁上。梯子的底部 \\(B\\) 與牆壁的角落 \\(C\\) 之間的距離是 \\(1\\text{ m}\\)。求梯子與水平地面形成的 \\(\\theta\\) 角的大小。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-4e537ab31c7407785dad14f6.webp"
@@ -82,7 +82,7 @@
   },
   "en": {
    "replaces": "consolidation-b4ae1835830978e332a0f221.webp",
-   "question": "\\includegraphics[width=218px]{consolidation-fa8592f8181c63eca5ce878d.webp}\n\nIn the figure, a ladder of length \\(3\\text{ m}\\) leans against a vertical wall. The bottom \\(B\\) of the ladder is \\(1\\text{ m}\\) away from the foot \\(C\\) of the wall. Find the angle \\(\\theta\\) that the ladder makes with the horizontal ground.",
+   "question": "\\includegraphics[width=218px]{consolidation-fa8592f8181c63eca5ce878d.webp}\n\nIn the figure, a ladder of length \\(3\\text{ m}\\) leans against a vertical wall. The bottom \\(B\\) of the ladder is \\(1\\text{ m}\\) away from the foot \\(C\\) of the wall. Find the angle \\(\\theta\\) that the ladder makes with the horizontal ground.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-fa8592f8181c63eca5ce878d.webp"

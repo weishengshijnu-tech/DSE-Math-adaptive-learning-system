@@ -10,7 +10,7 @@
  "C2B-12-S1-Q17": {
   "en": {
    "replaces": "consolidation-515d2d506f4fca782cb80d3c.webp",
-   "question": "In the figure, the perimeter of the semi-circle is \\(27\\) cm.\n\n\\includegraphics[width=105px]{consolidation-5121290cd06e9e7cfb8e0967.webp}\n\n(a) Let \\(r\\) cm be the radius of the semi-circle. Find the value of \\(r\\).\n\n(b) Find the area of the semi-circle.",
+   "question": "In the figure, the perimeter of the semi-circle is \\(27\\) cm.\n\n\\includegraphics[width=105px]{consolidation-5121290cd06e9e7cfb8e0967.webp}\n\n(a) Let \\(r\\) cm be the radius of the semi-circle. Find the value of \\(r\\).\n\n(b) Find the area of the semi-circle.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-5121290cd06e9e7cfb8e0967.webp"
@@ -20,7 +20,7 @@
  "C2B-12-S1-Q18": {
   "en": {
    "replaces": "consolidation-a6aff03645c76c7769cfa2bd.webp",
-   "question": "The figure shown consists of a semi-circle and a square. The perimeter of the figure is \\(68\\) cm.\n\n\\includegraphics[width=125px]{consolidation-a2bda6a0b0294afbbd18bd37.webp}\n\n(a) Let \\(d\\) cm be the length of a side of the square. Find the value of \\(d\\).\n\n(b) Find the area of the figure.",
+   "question": "The figure shown consists of a semi-circle and a square. The perimeter of the figure is \\(68\\) cm.\n\n\\includegraphics[width=125px]{consolidation-a2bda6a0b0294afbbd18bd37.webp}\n\n(a) Let \\(d\\) cm be the length of a side of the square. Find the value of \\(d\\).\n\n(b) Find the area of the figure.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-a2bda6a0b0294afbbd18bd37.webp"
@@ -38,7 +38,7 @@
  "C2B-12-S1-Q2": {
   "en": {
    "replaces": "consolidation-19abfa95655ebf8838ea0443.webp",
-   "question": "A piece of duct tape is just long enough to wrap around the table top of a circular table of diameter \\(150\\) cm twice.\n\n(a) Find the length of the piece of duct tape.\n\n(b) Find the area of the table top.",
+   "question": "A piece of duct tape is just long enough to wrap around the table top of a circular table of diameter \\(150\\) cm twice.\n\n(a) Find the length of the piece of duct tape.\n\n(b) Find the area of the table top.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }
@@ -46,7 +46,7 @@
  "C2B-12-S1-Q20": {
   "en": {
    "replaces": "consolidation-5d0017b17669cbf46830b2bd.webp",
-   "question": "The radius of a wheel of a truck is \\(0.7\\) m. If the wheel revolves \\(5\\) times per second, find the distance that the truck travels in a second.",
+   "question": "The radius of a wheel of a truck is \\(0.7\\) m. If the wheel revolves \\(5\\) times per second, find the distance that the truck travels in a second.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }
@@ -54,7 +54,7 @@
  "C2B-12-S1-Q21": {
   "en": {
    "replaces": "consolidation-222bc91d7ac25349a249f2d1.webp",
-   "question": "Find the perimeter and the area of the shaded region.\n\n\\includegraphics[width=113px]{consolidation-db5d7f096f201aac1a2ad21f.webp}",
+   "question": "Find the perimeter and the area of the shaded region.\n\n\\includegraphics[width=113px]{consolidation-db5d7f096f201aac1a2ad21f.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-db5d7f096f201aac1a2ad21f.webp"
@@ -64,7 +64,7 @@
  "C2B-12-S1-Q22": {
   "en": {
    "replaces": "consolidation-7a826579b0dc2bc97af98f1f.webp",
-   "question": "Find the perimeter and the area of the shaded region.\n\n\\includegraphics[width=158px]{consolidation-f5363e176adc431387fc0d08.webp}",
+   "question": "Find the perimeter and the area of the shaded region.\n\n\\includegraphics[width=158px]{consolidation-f5363e176adc431387fc0d08.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-f5363e176adc431387fc0d08.webp"
@@ -74,7 +74,7 @@
  "C2B-12-S1-Q23": {
   "en": {
    "replaces": "consolidation-29f76d491386f533e9786de2.webp",
-   "question": "Find the perimeter and the area of the shaded region.\n\n\\includegraphics[width=148px]{consolidation-82280ee050fd2691a3de5058.webp}",
+   "question": "Find the perimeter and the area of the shaded region.\n\n\\includegraphics[width=148px]{consolidation-82280ee050fd2691a3de5058.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-82280ee050fd2691a3de5058.webp"
@@ -84,7 +84,7 @@
  "C2B-12-S1-Q24": {
   "en": {
    "replaces": "consolidation-0c57bf0ad733238557521a50.webp",
-   "question": "The figure shown consists of a three-quarter circle and a square.\n\n\\includegraphics[width=98px]{consolidation-a58b0f2fcf4aceced252cabb.webp}\n\n(a) Find the length of a side of the square.\n\n(b) Find the perimeter of the figure.\n\n(c) Find the area of the figure.",
+   "question": "The figure shown consists of a three-quarter circle and a square.\n\n\\includegraphics[width=98px]{consolidation-a58b0f2fcf4aceced252cabb.webp}\n\n(a) Find the length of a side of the square.\n\n(b) Find the perimeter of the figure.\n\n(c) Find the area of the figure.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-a58b0f2fcf4aceced252cabb.webp"
@@ -94,7 +94,7 @@
  "C2B-12-S1-Q25": {
   "en": {
    "replaces": "consolidation-652dcbf69aa4a59500ded343.webp",
-   "question": "In the figure, \\(POR\\) is a diameter of the semi-circle. Find the area of the shaded region.\n\n\\includegraphics[width=157px]{consolidation-1e9160d2861806d5dcdf2fa2.webp}",
+   "question": "In the figure, \\(POR\\) is a diameter of the semi-circle. Find the area of the shaded region.\n\n\\includegraphics[width=157px]{consolidation-1e9160d2861806d5dcdf2fa2.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-1e9160d2861806d5dcdf2fa2.webp"
@@ -104,7 +104,7 @@
  "C2B-12-S1-Q26": {
   "en": {
    "replaces": "consolidation-a8ee1cbc390c22187c768a83.webp",
-   "question": "In the figure, \\(ABCD\\) is a rectangle. It is given that \\(BD\\) is a diameter of the circle. If \\(AB = 24\\) cm and \\(BC = 18\\) cm, find the area of the shaded region.\n\n\\includegraphics[width=110px]{consolidation-924c49543d1e09f84cc2281a.webp}",
+   "question": "In the figure, \\(ABCD\\) is a rectangle. It is given that \\(BD\\) is a diameter of the circle. If \\(AB = 24\\) cm and \\(BC = 18\\) cm, find the area of the shaded region.\n\n\\includegraphics[width=110px]{consolidation-924c49543d1e09f84cc2281a.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-924c49543d1e09f84cc2281a.webp"

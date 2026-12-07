@@ -2,7 +2,7 @@
  "C2B-09-S2-Q37": {
   "en": {
    "replaces": "consolidation-3b77943ac51a783b7ed0e393.webp",
-   "question": "In the figure, \\(PQRS\\) is a trapezium. It is given that \\(PS = 11\\) cm, \\(QR = 9\\) cm and \\(SR = 13\\) cm. Find the length of \\(QS\\).\n\n\\includegraphics[width=150px]{consolidation-33dd9bfaf2fbbfcffc633cb7.webp}",
+   "question": "In the figure, \\(PQRS\\) is a trapezium. It is given that \\(PS = 11\\) cm, \\(QR = 9\\) cm and \\(SR = 13\\) cm. Find the length of \\(QS\\).\n\n\\includegraphics[width=150px]{consolidation-33dd9bfaf2fbbfcffc633cb7.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-33dd9bfaf2fbbfcffc633cb7.webp"
@@ -12,7 +12,7 @@
  "C2B-09-S2-Q38": {
   "en": {
    "replaces": "consolidation-4c9336860f3b75152fe7d54d.webp",
-   "question": "In the figure, \\(ABCDEFGH\\) is a cuboid. It is given that \\(AF = 4\\) m, \\(AB = 12\\) m and \\(BC = 6\\) m. Find the perimeter of \\(\\triangle ACE\\).\n\n\\includegraphics[width=227px]{consolidation-47112871593601da59cbe9c4.webp}",
+   "question": "In the figure, \\(ABCDEFGH\\) is a cuboid. It is given that \\(AF = 4\\) m, \\(AB = 12\\) m and \\(BC = 6\\) m. Find the perimeter of \\(\\triangle ACE\\).\n\n\\includegraphics[width=227px]{consolidation-47112871593601da59cbe9c4.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-47112871593601da59cbe9c4.webp"
@@ -32,7 +32,7 @@
  "C2B-09-S2-Q4": {
   "en": {
    "replaces": "consolidation-ac02028285e0f2277bd71423.webp",
-   "question": "Find the unknown in the following triangle.\n\n\\includegraphics[width=168px]{consolidation-e618e2f0ddb85bf9d03ac9ab.webp}",
+   "question": "Find the unknown in the following triangle.\n\n\\includegraphics[width=168px]{consolidation-e618e2f0ddb85bf9d03ac9ab.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-e618e2f0ddb85bf9d03ac9ab.webp"
@@ -42,7 +42,7 @@
  "C2B-09-S2-Q40": {
   "en": {
    "replaces": "consolidation-7799af2498eb91a176df05bb.webp",
-   "question": "A wire of length \\(81\\) cm is bent into an isosceles right-angled triangle \\(PQR\\) as shown in the figure.\n\n\\includegraphics[width=108px]{consolidation-8e74e98e05d37ddb93dbcc2f.webp}\n\nFind the lengths of\n\n(a) \\(PQ\\),\n\n(b) \\(PR\\).",
+   "question": "A wire of length \\(81\\) cm is bent into an isosceles right-angled triangle \\(PQR\\) as shown in the figure.\n\n\\includegraphics[width=108px]{consolidation-8e74e98e05d37ddb93dbcc2f.webp}\n\nFind the lengths of\n\n(a) \\(PQ\\),\n\n(b) \\(PR\\).\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-8e74e98e05d37ddb93dbcc2f.webp"
@@ -52,7 +52,7 @@
  "C2B-09-S2-Q41": {
   "en": {
    "replaces": "consolidation-4ba6a27dff5b06f8dc8fae07.webp",
-   "question": "A wire of length \\(120\\) cm is bent into a right-angled triangle \\(ABC\\) as shown in the figure.\n\n\\includegraphics[width=105px]{consolidation-3dcbbe49c5fdfc6e3df57c44.webp}\n\nIt is given that \\(AB : BC = 12 : 7\\). Find the length of \\(AC\\).",
+   "question": "A wire of length \\(120\\) cm is bent into a right-angled triangle \\(ABC\\) as shown in the figure.\n\n\\includegraphics[width=105px]{consolidation-3dcbbe49c5fdfc6e3df57c44.webp}\n\nIt is given that \\(AB : BC = 12 : 7\\). Find the length of \\(AC\\).\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-3dcbbe49c5fdfc6e3df57c44.webp"
@@ -72,7 +72,7 @@
  "C2B-09-S2-Q43": {
   "en": {
    "replaces": "consolidation-13b4d67e597a1801b4f19a80.webp",
-   "question": "In the figure, \\(ABCD\\) is a rectangle. \\(E\\) is a point lying on \\(BC\\) such that \\(\\angle AED\\) is a right angle. If \\(AE = 12\\) cm and \\(DE = 35\\) cm.\n\n\\includegraphics[width=217px]{consolidation-ccb7f847769f9e89499a3bdb.webp}\n\nFind the lengths of\n\n(a) \\(AD\\),\n\n(b) \\(CD\\).",
+   "question": "In the figure, \\(ABCD\\) is a rectangle. \\(E\\) is a point lying on \\(BC\\) such that \\(\\angle AED\\) is a right angle. If \\(AE = 12\\) cm and \\(DE = 35\\) cm.\n\n\\includegraphics[width=217px]{consolidation-ccb7f847769f9e89499a3bdb.webp}\n\nFind the lengths of\n\n(a) \\(AD\\),\n\n(b) \\(CD\\).\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-ccb7f847769f9e89499a3bdb.webp"
@@ -82,7 +82,7 @@
  "C2B-09-S2-Q44": {
   "en": {
    "replaces": "consolidation-1c880548b7c179bd1fb47828.webp",
-   "question": "In the figure, \\(ABCD\\) is a square. A circle of the largest size is drawn inside the square. If \\(AC = \\sqrt{500}\\) cm, find the area of the shaded region.\n\n\\includegraphics[width=131px]{consolidation-81964971de19c6f55107c396.webp}",
+   "question": "In the figure, \\(ABCD\\) is a square. A circle of the largest size is drawn inside the square. If \\(AC = \\sqrt{500}\\) cm, find the area of the shaded region.\n\n\\includegraphics[width=131px]{consolidation-81964971de19c6f55107c396.webp}\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-81964971de19c6f55107c396.webp"

@@ -20,7 +20,7 @@
  "C2B-11-S1-Q17": {
   "zh-HK": {
    "replaces": "consolidation-f0474579c2794e8894382096.webp",
-   "question": "求 \\(a\\)（準確至三位有效數字）。\n\n\\includegraphics[width=172px]{consolidation-ad9ebe212358e9b316944816.webp}",
+   "question": "圖中，\\(AB = a\\)。求 \\(a\\)（準確至三位有效數字）。\n\n\\includegraphics[width=172px]{consolidation-ad9ebe212358e9b316944816.webp}",
    "options": null,
    "figures": [
     "consolidation-ad9ebe212358e9b316944816.webp"
@@ -28,7 +28,7 @@
   },
   "en": {
    "replaces": "consolidation-2da9043db47a1ae87ff63b13.webp",
-   "question": "Find \\(a\\) (correct to 3 significant figures).\n\n\\includegraphics[width=177px]{consolidation-4869bab956403bd5a7927399.webp}",
+   "question": "In the figure, \\(AB = a\\). Find \\(a\\) (correct to 3 significant figures).\n\n\\includegraphics[width=177px]{consolidation-4869bab956403bd5a7927399.webp}",
    "options": null,
    "figures": [
     "consolidation-4869bab956403bd5a7927399.webp"
@@ -38,7 +38,7 @@
  "C2B-11-S1-Q18": {
   "zh-HK": {
    "replaces": "consolidation-b99af6b300c36fbac5698aa7.webp",
-   "question": "求 \\(x\\) 和 \\(y\\)。\n\n\\includegraphics[width=117px]{consolidation-ea2818dce089b0bb742e5ce0.webp}",
+   "question": "圖中，\\(AB = x\\)，\\(BC = y\\)。求 \\(x\\) 和 \\(y\\)。\n\n\\includegraphics[width=117px]{consolidation-ea2818dce089b0bb742e5ce0.webp}",
    "options": null,
    "figures": [
     "consolidation-ea2818dce089b0bb742e5ce0.webp"
@@ -46,7 +46,7 @@
   },
   "en": {
    "replaces": "consolidation-7b8430d796b8c854ff103006.webp",
-   "question": "Find \\(x\\) and \\(y\\).\n\n\\includegraphics[width=115px]{consolidation-93fb2aa61a209f72a720bc5d.webp}",
+   "question": "In the figure, \\(AB = x\\) and \\(BC = y\\). Find \\(x\\) and \\(y\\).\n\n\\includegraphics[width=115px]{consolidation-93fb2aa61a209f72a720bc5d.webp}",
    "options": null,
    "figures": [
     "consolidation-93fb2aa61a209f72a720bc5d.webp"
@@ -56,7 +56,7 @@
  "C2B-11-S1-Q19": {
   "zh-HK": {
    "replaces": "consolidation-ab53bdf86e794b69458b4565.webp",
-   "question": "求 \\(a\\) 和 \\(b\\)。\n\n\\includegraphics[width=155px]{consolidation-d65cc46e5c490f0faeff54d2.webp}",
+   "question": "圖中，\\(AB = a\\)。求 \\(a\\) 和 \\(b\\)。\n\n\\includegraphics[width=155px]{consolidation-d65cc46e5c490f0faeff54d2.webp}",
    "options": null,
    "figures": [
     "consolidation-d65cc46e5c490f0faeff54d2.webp"
@@ -64,7 +64,7 @@
   },
   "en": {
    "replaces": "consolidation-94ce1c34926e51b7a8535414.webp",
-   "question": "Find \\(a\\) and \\(b\\).\n\n\\includegraphics[width=157px]{consolidation-f8cac5bdbfb91a353d08921a.webp}",
+   "question": "In the figure, \\(AB = a\\). Find \\(a\\) and \\(b\\).\n\n\\includegraphics[width=157px]{consolidation-f8cac5bdbfb91a353d08921a.webp}",
    "options": null,
    "figures": [
     "consolidation-f8cac5bdbfb91a353d08921a.webp"
@@ -92,7 +92,7 @@
  "C2B-11-S1-Q20": {
   "zh-HK": {
    "replaces": "consolidation-c2457dc2d5c8aaa3ca51851e.webp",
-   "question": "求 \\(a\\) 和 \\(b\\)。\n\n\\includegraphics[width=182px]{consolidation-9db80bc245a3249a2afcf76d.webp}",
+   "question": "圖中，\\(AC = b\\)。求 \\(a\\) 和 \\(b\\)。\n\n\\includegraphics[width=182px]{consolidation-9db80bc245a3249a2afcf76d.webp}",
    "options": null,
    "figures": [
     "consolidation-9db80bc245a3249a2afcf76d.webp"
@@ -100,7 +100,7 @@
   },
   "en": {
    "replaces": "consolidation-171c46a536bc041bcb989325.webp",
-   "question": "Find \\(a\\) and \\(b\\).\n\n\\includegraphics[width=181px]{consolidation-14de290bf7126a29236be5c7.webp}",
+   "question": "In the figure, \\(AC = b\\). Find \\(a\\) and \\(b\\).\n\n\\includegraphics[width=181px]{consolidation-14de290bf7126a29236be5c7.webp}",
    "options": null,
    "figures": [
     "consolidation-14de290bf7126a29236be5c7.webp"

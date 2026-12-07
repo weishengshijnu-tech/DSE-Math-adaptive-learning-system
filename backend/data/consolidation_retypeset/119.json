@@ -90,13 +90,13 @@
  "C3B-07-S3-Q34": {
   "zh-HK": {
    "replaces": "consolidation-c2462b8db5ab3e4abeb2565d.webp",
-   "question": "把一個球形切兩刀，分成 \\(4\\) 等份。若該球形的體積是 \\(288\\pi\\text{ cm}^3\\)，求每份的總表面面積。",
+   "question": "把一個球形切兩刀，分成 \\(4\\) 等份。若該球形的體積是 \\(288\\pi\\text{ cm}^3\\)，求每份的總表面面積。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": []
   },
   "en": {
    "replaces": "consolidation-6be9b5f518f507e66a00922d.webp",
-   "question": "A sphere is divided into \\(4\\) equal parts by two straight cuts. If the volume of the sphere is \\(288\\pi\\text{ cm}^3\\), find the total surface area of each part.",
+   "question": "A sphere is divided into \\(4\\) equal parts by two straight cuts. If the volume of the sphere is \\(288\\pi\\text{ cm}^3\\), find the total surface area of each part.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }
@@ -104,13 +104,13 @@
  "C3B-07-S3-Q35": {
   "zh-HK": {
    "replaces": "consolidation-892efb2423eaf9d806145ce2.webp",
-   "question": "一個較大的球形的表面面積是三個半徑為 \\(7\\text{ cm}\\) 的較小球形的表面面積之和。\n\n(a) 求較大的球形的半徑，答案以根式表示。\n\n(b) 求該四個球形的體積之和。",
+   "question": "一個較大的球形的表面面積是三個半徑為 \\(7\\text{ cm}\\) 的較小球形的表面面積之和。\n\n(a) 求較大的球形的半徑，答案以根式表示。\n\n(b) 求該四個球形的體積之和。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": []
   },
   "en": {
    "replaces": "consolidation-537818352739c1386798b33c.webp",
-   "question": "The surface area of a larger sphere is the sum of the surface areas of three smaller spheres of radii \\(7\\text{ cm}\\).\n\n(a) Find the radius of the larger sphere in surd form.\n\n(b) Find the sum of the volumes of the four spheres.",
+   "question": "The surface area of a larger sphere is the sum of the surface areas of three smaller spheres of radii \\(7\\text{ cm}\\).\n\n(a) Find the radius of the larger sphere in surd form.\n\n(b) Find the sum of the volumes of the four spheres.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }
@@ -118,13 +118,13 @@
  "C3B-07-S3-Q36": {
   "zh-HK": {
    "replaces": "consolidation-3ee85449bc5d545156ac55da.webp",
-   "question": "把一個底半徑是 \\(24\\text{ cm}\\) 和高是 \\(32\\text{ cm}\\) 的實心金屬直立圓錐熔化，並重鑄成一個實心直立圓柱和一個實心球形。該圓柱的底半徑和該球形的半徑都是 \\(8\\text{ cm}\\)。\n\n(a) 求該圓柱的高。\n\n(b) 求總表面面積的百分變化。",
+   "question": "把一個底半徑是 \\(24\\text{ cm}\\) 和高是 \\(32\\text{ cm}\\) 的實心金屬直立圓錐熔化，並重鑄成一個實心直立圓柱和一個實心球形。該圓柱的底半徑和該球形的半徑都是 \\(8\\text{ cm}\\)。\n\n(a) 求該圓柱的高。\n\n(b) 求總表面面積的百分變化。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": []
   },
   "en": {
    "replaces": "consolidation-cb5a42e31940408bfdf54d4b.webp",
-   "question": "A solid metal right circular cone of base radius \\(24\\text{ cm}\\) and height \\(32\\text{ cm}\\) is melted and recast into a solid right circular cylinder and a solid sphere. The base radius of the circular cylinder and the radius of the sphere are \\(8\\text{ cm}\\).\n\n(a) Find the height of the circular cylinder.\n\n(b) Find the percentage change in the total surface area.",
+   "question": "A solid metal right circular cone of base radius \\(24\\text{ cm}\\) and height \\(32\\text{ cm}\\) is melted and recast into a solid right circular cylinder and a solid sphere. The base radius of the circular cylinder and the radius of the sphere are \\(8\\text{ cm}\\).\n\n(a) Find the height of the circular cylinder.\n\n(b) Find the percentage change in the total surface area.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": []
   }
@@ -150,7 +150,7 @@
  "C3B-07-S3-Q38": {
   "zh-HK": {
    "replaces": "consolidation-386bcef59b8aea2fc27a85c9.webp",
-   "question": "圖中，從一個實心半球形中移去一個倒置的直立角錐 \\(VABCD\\)。已知該角錐的底 \\(ABCD\\) 是一個正方形，且內切於半球形的底，而該角錐的頂點 \\(V\\) 位於半球形的表面之上。該角錐底部的邊長是 \\(15\\text{ cm}\\)。\n\n\\includegraphics[width=158px]{consolidation-58ebcf338559945e7e32c829.webp}\n\n(a) 求該半球體的半徑。\n\n(b) 求餘下立體的體積。\n\n(c) 求餘下立體的總表面面積。",
+   "question": "圖中，從一個實心半球形中移去一個倒置的直立角錐 \\(VABCD\\)。已知該角錐的底 \\(ABCD\\) 是一個正方形，且內切於半球形的底，而該角錐的頂點 \\(V\\) 位於半球形的表面之上。該角錐底部的邊長是 \\(15\\text{ cm}\\)。\n\n\\includegraphics[width=158px]{consolidation-58ebcf338559945e7e32c829.webp}\n\n(a) 求該半球體的半徑。\n\n(b) 求餘下立體的體積。\n\n(c) 求餘下立體的總表面面積。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-58ebcf338559945e7e32c829.webp"
@@ -158,7 +158,7 @@
   },
   "en": {
    "replaces": "consolidation-17e5b9cd8757b82808e206e5.webp",
-   "question": "In the figure, an inverted right pyramid \\(VABCD\\) is removed from a solid hemisphere. It is given that the square base \\(ABCD\\) of the pyramid is inscribed in the base of the hemisphere and the vertex \\(V\\) lies on the surface of the hemisphere. The length of a side of the base of the pyramid is \\(15\\text{ cm}\\).\n\n\\includegraphics[width=160px]{consolidation-8576134fab65f735934e5886.webp}\n\n(a) Find the radius of the hemisphere.\n\n(b) Find the volume of the remaining solid.\n\n(c) Find the total surface area of the remaining solid.",
+   "question": "In the figure, an inverted right pyramid \\(VABCD\\) is removed from a solid hemisphere. It is given that the square base \\(ABCD\\) of the pyramid is inscribed in the base of the hemisphere and the vertex \\(V\\) lies on the surface of the hemisphere. The length of a side of the base of the pyramid is \\(15\\text{ cm}\\).\n\n\\includegraphics[width=160px]{consolidation-8576134fab65f735934e5886.webp}\n\n(a) Find the radius of the hemisphere.\n\n(b) Find the volume of the remaining solid.\n\n(c) Find the total surface area of the remaining solid.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-8576134fab65f735934e5886.webp"

@@ -30,7 +30,7 @@
  "C3B-08-S1-Q3": {
   "zh-HK": {
    "replaces": "consolidation-1d18d31060b27ecab5badf2d.webp",
-   "question": "\\includegraphics[width=163px]{consolidation-9d61606e2d247341b03c8dfe.webp}\n\n圖中，\\(PQ\\) 是一根位於水平地面上的直立柱子。\\(R\\) 是地面上的一點，它與柱子的底部 \\(Q\\) 之間的距離是 \\(2.5\\text{ m}\\)。工人用一條鐵線把柱子的頂部 \\(P\\) 連接到 \\(R\\)。求柱子的高度。",
+   "question": "\\includegraphics[width=163px]{consolidation-9d61606e2d247341b03c8dfe.webp}\n\n圖中，\\(PQ\\) 是一根位於水平地面上的直立柱子。\\(R\\) 是地面上的一點，它與柱子的底部 \\(Q\\) 之間的距離是 \\(2.5\\text{ m}\\)。工人用一條鐵線把柱子的頂部 \\(P\\) 連接到 \\(R\\)。求柱子的高度。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-9d61606e2d247341b03c8dfe.webp"
@@ -38,7 +38,7 @@
   },
   "en": {
    "replaces": "consolidation-f4fd2b7e8828f4df6e6adc41.webp",
-   "question": "\\includegraphics[width=167px]{consolidation-b2611ba57c65ee39f18be772.webp}\n\nIn the figure, \\(PQ\\) is a vertical pole standing on a horizontal ground. \\(R\\) is a point on the ground \\(2.5\\text{ m}\\) away from the foot \\(Q\\) of the pole. A wire is used to connect the top \\(P\\) of the pole to \\(R\\). Find the height of the pole.",
+   "question": "\\includegraphics[width=167px]{consolidation-b2611ba57c65ee39f18be772.webp}\n\nIn the figure, \\(PQ\\) is a vertical pole standing on a horizontal ground. \\(R\\) is a point on the ground \\(2.5\\text{ m}\\) away from the foot \\(Q\\) of the pole. A wire is used to connect the top \\(P\\) of the pole to \\(R\\). Find the height of the pole.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-b2611ba57c65ee39f18be772.webp"
@@ -48,7 +48,7 @@
  "C3B-08-S1-Q4": {
   "zh-HK": {
    "replaces": "consolidation-23ab259299d8cd0743b66fdb.webp",
-   "question": "\\includegraphics[width=156px]{consolidation-48e79b2460e11aaf8f47ac0e.webp}\n\n圖中，\\(AB\\) 是一根位於水平地面上的直立柱子。用一條長 \\(250\\text{ cm}\\) 的繩子把一個飄浮在空中的氣球 \\(C\\) 連接到柱子的底部 \\(B\\)。已知繩子保持拉緊的狀態，並與柱子成 \\(28^\\circ\\) 角。求氣球離地面的高度。",
+   "question": "\\includegraphics[width=156px]{consolidation-48e79b2460e11aaf8f47ac0e.webp}\n\n圖中，\\(AB\\) 是一根位於水平地面上的直立柱子。用一條長 \\(250\\text{ cm}\\) 的繩子把一個飄浮在空中的氣球 \\(C\\) 連接到柱子的底部 \\(B\\)。已知繩子保持拉緊的狀態，並與柱子成 \\(28^\\circ\\) 角。求氣球離地面的高度。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-48e79b2460e11aaf8f47ac0e.webp"
@@ -56,7 +56,7 @@
   },
   "en": {
    "replaces": "consolidation-9e408a2aac781901b10b4d28.webp",
-   "question": "\\includegraphics[width=163px]{consolidation-e77fdfea4a9f273077fb29cc.webp}\n\nIn the figure, \\(AB\\) is a vertical post standing on a horizontal ground. A balloon \\(C\\) is floating in the air and it is tied to the bottom \\(B\\) of the post by a string of length \\(250\\text{ cm}\\). It is given that the string is taut and it makes an angle of \\(28^\\circ\\) with the post. Find the height of the balloon above the ground.",
+   "question": "\\includegraphics[width=163px]{consolidation-e77fdfea4a9f273077fb29cc.webp}\n\nIn the figure, \\(AB\\) is a vertical post standing on a horizontal ground. A balloon \\(C\\) is floating in the air and it is tied to the bottom \\(B\\) of the post by a string of length \\(250\\text{ cm}\\). It is given that the string is taut and it makes an angle of \\(28^\\circ\\) with the post. Find the height of the balloon above the ground.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-e77fdfea4a9f273077fb29cc.webp"
@@ -66,7 +66,7 @@
  "C3B-08-S1-Q5": {
   "zh-HK": {
    "replaces": "consolidation-b0d44393aa3712de667e4973.webp",
-   "question": "\\includegraphics[width=154px]{consolidation-d4530a01ff82ea998c8821a5.webp}\n\n圖中所示為一根位於水平地面上的直立柱子 \\(AB\\)。太陽光線與水平地面成 \\(55^\\circ\\) 角，而柱子在地上的影子長 \\(17\\text{ m}\\)。求柱子的高度。",
+   "question": "\\includegraphics[width=154px]{consolidation-d4530a01ff82ea998c8821a5.webp}\n\n圖中所示為一根位於水平地面上的直立柱子 \\(AB\\)。太陽光線與水平地面成 \\(55^\\circ\\) 角，而柱子在地上的影子長 \\(17\\text{ m}\\)。求柱子的高度。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-d4530a01ff82ea998c8821a5.webp"
@@ -74,7 +74,7 @@
   },
   "en": {
    "replaces": "consolidation-7eaba9e473568f5dea4d9a3c.webp",
-   "question": "\\includegraphics[width=154px]{consolidation-c96104e3bd3dac9253d162e2.webp}\n\nThe figure shows a vertical pole \\(AB\\) standing on a horizontal ground. The sun ray makes an angle of \\(55^\\circ\\) with the horizontal ground and the pole casts a shadow of \\(17\\text{ m}\\) on the ground. Find the height of the pole.",
+   "question": "\\includegraphics[width=154px]{consolidation-c96104e3bd3dac9253d162e2.webp}\n\nThe figure shows a vertical pole \\(AB\\) standing on a horizontal ground. The sun ray makes an angle of \\(55^\\circ\\) with the horizontal ground and the pole casts a shadow of \\(17\\text{ m}\\) on the ground. Find the height of the pole.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-c96104e3bd3dac9253d162e2.webp"
@@ -84,7 +84,7 @@
  "C3B-08-S1-Q6": {
   "zh-HK": {
    "replaces": "consolidation-79c9863c97a142c12152d105.webp",
-   "question": "\\includegraphics[width=132px]{consolidation-8646f2ad1bd98b5f45c53189.webp}\n\n圖中所示為一個掛牆書架的底板 \\(PQ\\)。該底板固定於一堵直立牆壁的 \\(P\\) 點上，並以一條長 \\(20\\text{ cm}\\) 的鐵線 \\(QR\\) 繫至牆壁上的一點 \\(R\\)，其中 \\(R\\) 位於 \\(P\\) 的上方。若鐵線與牆壁成 \\(58^\\circ\\) 角，求底板 \\(PQ\\) 的闊度。",
+   "question": "\\includegraphics[width=132px]{consolidation-8646f2ad1bd98b5f45c53189.webp}\n\n圖中所示為一個掛牆書架的底板 \\(PQ\\)。該底板固定於一堵直立牆壁的 \\(P\\) 點上，並以一條長 \\(20\\text{ cm}\\) 的鐵線 \\(QR\\) 繫至牆壁上的一點 \\(R\\)，其中 \\(R\\) 位於 \\(P\\) 的上方。若鐵線與牆壁成 \\(58^\\circ\\) 角，求底板 \\(PQ\\) 的闊度。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-8646f2ad1bd98b5f45c53189.webp"
@@ -92,7 +92,7 @@
   },
   "en": {
    "replaces": "consolidation-c0a7b6a24761defec4debcf9.webp",
-   "question": "\\includegraphics[width=136px]{consolidation-c3582f2a1680caee355220ec.webp}\n\nThe figure shows a shelf board \\(PQ\\) fixed to a vertical wall at \\(P\\) by a wire \\(QR\\) of length \\(20\\text{ cm}\\), where \\(R\\) is a point above \\(P\\) on the wall. If the wire makes an angle of \\(58^\\circ\\) with the wall, find the width \\(PQ\\) of the shelf board.",
+   "question": "\\includegraphics[width=136px]{consolidation-c3582f2a1680caee355220ec.webp}\n\nThe figure shows a shelf board \\(PQ\\) fixed to a vertical wall at \\(P\\) by a wire \\(QR\\) of length \\(20\\text{ cm}\\), where \\(R\\) is a point above \\(P\\) on the wall. If the wire makes an angle of \\(58^\\circ\\) with the wall, find the width \\(PQ\\) of the shelf board.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-c3582f2a1680caee355220ec.webp"
@@ -102,7 +102,7 @@
  "C3B-08-S1-Q7": {
   "zh-HK": {
    "replaces": "consolidation-46b42f60cfdcfab124794753.webp",
-   "question": "\\includegraphics[width=167px]{consolidation-6dc9e810eb874f1f04845e70.webp}\n\n圖中，\\(AB\\) 是一根放置在水平地面上，長 \\(75\\text{ cm}\\) 的棍子。用一條鐵線繫著棍子的端點 \\(B\\)，並把棍子拉起，使 \\(B\\) 移至 \\(C\\)。棍子與地面成 \\(56^\\circ\\) 角。求 \\(C\\) 離水平地面的高度。",
+   "question": "\\includegraphics[width=167px]{consolidation-6dc9e810eb874f1f04845e70.webp}\n\n圖中，\\(AB\\) 是一根放置在水平地面上，長 \\(75\\text{ cm}\\) 的棍子。用一條鐵線繫著棍子的端點 \\(B\\)，並把棍子拉起，使 \\(B\\) 移至 \\(C\\)。棍子與地面成 \\(56^\\circ\\) 角。求 \\(C\\) 離水平地面的高度。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-6dc9e810eb874f1f04845e70.webp"
@@ -110,7 +110,7 @@
   },
   "en": {
    "replaces": "consolidation-c2bb443f7878d4edb07d7aea.webp",
-   "question": "\\includegraphics[width=181px]{consolidation-3b4aff3b17c961ec1199371f.webp}\n\nIn the figure, \\(AB\\) is a stick of length \\(75\\text{ cm}\\) and it is placed on a horizontal ground. The stick is hoisted by a wire fixed at endpoint \\(B\\). The wire is pulled up and \\(B\\) moves to \\(C\\). After that, the stick makes an angle of \\(56^\\circ\\) with the horizontal ground. Find the height of \\(C\\) above the horizontal ground.",
+   "question": "\\includegraphics[width=181px]{consolidation-3b4aff3b17c961ec1199371f.webp}\n\nIn the figure, \\(AB\\) is a stick of length \\(75\\text{ cm}\\) and it is placed on a horizontal ground. The stick is hoisted by a wire fixed at endpoint \\(B\\). The wire is pulled up and \\(B\\) moves to \\(C\\). After that, the stick makes an angle of \\(56^\\circ\\) with the horizontal ground. Find the height of \\(C\\) above the horizontal ground.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-3b4aff3b17c961ec1199371f.webp"
@@ -120,7 +120,7 @@
  "C3B-08-S1-Q8": {
   "zh-HK": {
    "replaces": "consolidation-2bbe42f6f7a631f00a525e0f.webp",
-   "question": "\\includegraphics[width=181px]{consolidation-47ff26a981f36e1e3f5368d6.webp}\n\n一間房子的前門有四個高度均是 \\(13\\text{ cm}\\) 的梯級。工人把一塊直的木板放置於地面與梯級之間，造成一個斜道。斜道與水平地面成 \\(27^\\circ\\) 角。為安全起見，置於梯級頂部的木板留有額外 \\(12\\text{ cm}\\) 的長度。求木板的長度。",
+   "question": "\\includegraphics[width=181px]{consolidation-47ff26a981f36e1e3f5368d6.webp}\n\n一間房子的前門有四個高度均是 \\(13\\text{ cm}\\) 的梯級。工人把一塊直的木板放置於地面與梯級之間，造成一個斜道。斜道與水平地面成 \\(27^\\circ\\) 角。為安全起見，置於梯級頂部的木板留有額外 \\(12\\text{ cm}\\) 的長度。求木板的長度。\n\n（如有需要，答案準確至三位有效數字。）",
    "options": null,
    "figures": [
     "consolidation-47ff26a981f36e1e3f5368d6.webp"
@@ -128,7 +128,7 @@
   },
   "en": {
    "replaces": "consolidation-1deaf55a82ed31809c02f06c.webp",
-   "question": "\\includegraphics[width=182px]{consolidation-7edd059e8b7cd7f5de621f84.webp}\n\nThere are four stair steps of uniform height \\(13\\text{ cm}\\) at the front door of a house. A straight plank is placed to bridge the horizontal ground and the top of the stairs to make a ramp. The ramp makes an angle of \\(27^\\circ\\) with the horizontal ground. For safety reason, an excess length of \\(12\\text{ cm}\\) of the plank is allowed at the top of the stair. Find the length of the plank.",
+   "question": "\\includegraphics[width=182px]{consolidation-7edd059e8b7cd7f5de621f84.webp}\n\nThere are four stair steps of uniform height \\(13\\text{ cm}\\) at the front door of a house. A straight plank is placed to bridge the horizontal ground and the top of the stairs to make a ramp. The ramp makes an angle of \\(27^\\circ\\) with the horizontal ground. For safety reason, an excess length of \\(12\\text{ cm}\\) of the plank is allowed at the top of the stair. Find the length of the plank.\n\n(Give the answers correct to 3 significant figures if necessary.)",
    "options": null,
    "figures": [
     "consolidation-7edd059e8b7cd7f5de621f84.webp"
