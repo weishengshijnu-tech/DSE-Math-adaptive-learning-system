@@ -153,7 +153,6 @@ const KnowledgeMap = {
                         <span class="c360-ch" :class="{ 'c360-ch-code': !topic.chapter }">{{ topic.chapter || topic.code }}</span>
                         <span class="c360-name">
                             <span class="c360-name-main">{{ topicName(topic) }}</span>
-                            <span v-if="lang !== 'en'" class="c360-name-en">{{ topic.name_en }}</span>
                             <span v-if="topic.note && lang !== 'en'" class="c360-note">{{ topic.note }}</span>
                         </span>
                         <span class="c360-progress">
