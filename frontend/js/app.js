@@ -22,7 +22,7 @@ const App = {
                 <button v-if="previousView" class="btn btn-ghost nav-back" @click="goBack" :title="t('back')">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
                 </button>
-                <h1 class="logo" @click="goHome">{{ t('title') }}</h1>
+                <h1 class="logo" @click="goCourses">{{ t('title') }}</h1>
                 <button class="btn btn-ghost nav-toggle" @click="menuOpen = !menuOpen"
                         :aria-expanded="menuOpen" :aria-label="t('menu')">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
@@ -31,7 +31,7 @@ const App = {
                     <button class="btn btn-ghost" @click="toggleLang" title="語言">
                         {{ lang === 'zh-HK' ? 'EN' : '中文' }}
                     </button>
-                    <button class="btn btn-ghost" @click="goHome">
+                    <button class="btn btn-ghost" @click="goCourses">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
                         {{ t('mapTitle') }}
                     </button>
@@ -425,6 +425,16 @@ const App = {
             }
         }
 
+        // The header's home buttons go to the course tiles, leaving any course page (#junior / #senior / #consolidation);
+        // after a quiz, goHome keeps the student on their course page.
+        function goCourses() {
+            if (location.hash) {
+                history.pushState(null, '', location.pathname + location.search);
+                window.dispatchEvent(new HashChangeEvent('hashchange'));
+            }
+            return goHome();
+        }
+
         async function goHome() {
             previousView.value = null;
             currentView.value = 'map';
@@ -469,7 +479,7 @@ const App = {
             topics, currentSession, sessionQuestions, currentQuestionIndex,
             answeredQuestions, loadingNext, sessionResult, lang, currentUser,
             startQuiz, startMock, submitMock, submitAnswer, nextQuestion, prevQuestion, goToQuestion, finishSession, goHome, retryQuiz, retryWrong, continuePractice, loadTopics,
-            toggleLang, goDashboard, goUpload, goStudents, goQuestionBank, goBack, t,
+            toggleLang, goDashboard, goUpload, goStudents, goQuestionBank, goBack, goCourses, t,
             onLogin, doLogout, showAccount, menuOpen, onPasswordChanged,
         };
     },

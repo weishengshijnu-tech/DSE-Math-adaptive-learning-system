@@ -1,6 +1,13 @@
 /**
  * KnowledgeMap component — shows the DAG of topics with unlock status
  */
+const MAP_COURSES = [
+    { key: 'junior', glyph: '∑', grade: 'courseGradeJunior', title: 'courseJuniorTitle', desc: 'courseJuniorDesc' },
+    { key: 'senior', glyph: '∫', grade: 'courseGradeSenior', title: 'courseSeniorTitle', desc: 'courseSeniorDesc' },
+    { key: 'consolidation', glyph: '360', grade: 'courseGradeJunior', title: 'courseConsolidationTitle', desc: 'courseConsolidationDesc' },
+];
+const MAP_SECTIONS = MAP_COURSES.map(c => c.key);
+
 const KnowledgeMap = {
     name: 'KnowledgeMap',
     props: ['topics', 'lang'],
@@ -15,12 +22,39 @@ const KnowledgeMap = {
             pace,             // 'start' = 標準（資訊量最大）| 'easy' = 熱身（約 80% 答對）
             mockPapers: null, // { questions, minutes, years: [{ year, done }] }
             mockYear: 'mixed',
+            section: MAP_SECTIONS.includes(location.hash.slice(1)) ? location.hash.slice(1) : null,
         };
     },
     template: `
         <div class="knowledge-map">
+            <!-- Landing: one tile per course -->
+            <template v-if="!section">
             <div class="map-header">
                 <h2>{{ t('mapTitle') }}</h2>
+                <p>{{ t('mapLandingSub') }}</p>
+            </div>
+            <div class="course-tiles">
+                <button v-for="c in courses" :key="c.key" class="course-tile" :class="'course-' + c.key" @click="openSection(c.key)">
+                    <span class="course-glyph" aria-hidden="true">{{ c.glyph }}</span>
+                    <span class="course-grade">{{ t(c.grade) }}</span>
+                    <span class="course-title">{{ t(c.title) }}</span>
+                    <span class="course-desc">{{ t(c.desc) }}</span>
+                    <span class="course-stats">
+                        <span><strong>{{ c.topics }}</strong>{{ t('courseTopics') }}</span>
+                        <span><strong>{{ c.done }}</strong> / {{ c.total }} {{ t('courseQuestions') }}</span>
+                        <span><strong>{{ c.mastery }}%</strong>{{ t('mastery') }}</span>
+                    </span>
+                    <span class="course-bar"><span :style="{ width: bankPct(c.done, c.total) + '%' }"></span></span>
+                    <span class="course-go">{{ t('courseEnter') }} <span aria-hidden="true">→</span></span>
+                </button>
+            </div>
+            </template>
+
+            <template v-else>
+            <button class="course-back" @click="openSection(null)"><span aria-hidden="true">←</span> {{ t('courseAll') }}</button>
+            <div class="map-header course-header" :class="'course-' + section">
+                <span class="course-grade">{{ t(currentCourse.grade) }}</span>
+                <h2>{{ t(currentCourse.title) }}</h2>
                 <p>{{ t('mapSubtitle') }}</p>
             </div>
 
@@ -65,7 +99,7 @@ const KnowledgeMap = {
             </div>
 
             <!-- Timed mock paper -->
-            <div v-if="mockPapers" class="mock-entry">
+            <div v-if="mockPapers && section === 'senior'" class="mock-entry">
                 <div>
                     <div class="mock-entry-title">{{ t('mockTitle') }}</div>
                     <div class="mock-entry-sub">{{ t('mockSub', { n: mockPapers.questions, m: mockPapers.minutes }) }}</div>
@@ -81,11 +115,7 @@ const KnowledgeMap = {
                 </div>
             </div>
 
-            <div v-for="stg in stages" :key="stg.key" class="stage-section" :class="'stage-' + stg.key">
-            <div class="stage-header">
-                <h2 class="stage-title">{{ stageTitle(stg.key) }}</h2>
-                <span v-if="stg.key !== 'consolidation'" class="stage-sub">{{ stageSub(stg.key) }}</span>
-            </div>
+            <div v-for="stg in stages.filter(x => x.key === section)" :key="stg.key" class="stage-section" :class="'stage-' + stg.key">
             <component v-for="mod in stg.modules" :key="mod.name" :is="stg.key === 'consolidation' ? 'details' : 'div'" class="module-section">
                 <component :is="stg.key === 'consolidation' ? 'summary' : 'div'" class="module-header">
                     <h3 class="module-title">{{ stg.key === 'consolidation' ? t('consolidationVolume', { volume: mod.name }) : mod.name }}</h3>
@@ -149,6 +179,7 @@ const KnowledgeMap = {
                 </div>
             </component>
             </div>
+            </template>
         </div>
     `,
     computed: {
@@ -167,8 +198,18 @@ const KnowledgeMap = {
                 }))
                 .filter(s => s.modules.length);
         },
+        courses() {
+            return MAP_COURSES.map(c => {
+                const topics = this.topics.filter(x => x.stage === c.key);
+                const { done, total } = this.bankCounts(topics);
+                return { ...c, topics: topics.length, done, total, mastery: this.moduleMastery(topics) };
+            });
+        },
+        currentCourse() {
+            return MAP_COURSES.find(c => c.key === this.section) || MAP_COURSES[0];
+        },
         reviewTopics() {
-            return this.topics.filter(x => x.review_due > 0);
+            return this.topics.filter(x => x.review_due > 0 && (!this.section || x.stage === this.section));
         },
         reviewTotal() {
             return this.reviewTopics.reduce((s, x) => s + x.review_due, 0);
@@ -180,6 +221,16 @@ const KnowledgeMap = {
             return this.questionCount;
         },
     },
+    created() {
+        this.onHash = () => {
+            const h = location.hash.slice(1);
+            this.section = MAP_SECTIONS.includes(h) ? h : null;
+        };
+        window.addEventListener('hashchange', this.onHash);
+    },
+    beforeUnmount() {
+        window.removeEventListener('hashchange', this.onHash);
+    },
     async mounted() {
         try {
             this.mockPapers = await API.getMockPapers();
@@ -188,6 +239,13 @@ const KnowledgeMap = {
         }
     },
     methods: {
+        // Each course is its own page (#junior, #senior, #consolidation), so the browser back button works
+        openSection(key) {
+            if (key) location.hash = key;
+            else history.pushState(null, '', location.pathname + location.search);
+            this.section = key;
+            window.scrollTo({ top: 0 });
+        },
         setPace(p) {
             this.pace = p;
             try { localStorage.setItem('dse-pace', p); } catch (e) { /* ignore */ }
@@ -211,12 +269,6 @@ const KnowledgeMap = {
             if (topic.answers_to_pass == null) return t('passFar', { p });
             if (!topic.scored_count) return t('passFresh', { n: topic.answers_to_pass });
             return t('passNeed', { p, n: topic.answers_to_pass });
-        },
-        stageTitle(key) {
-            return t(STAGE_TITLES[key]);
-        },
-        stageSub(key) {
-            return t(key === 'junior' ? 'stageJuniorSub' : 'stageSeniorSub');
         },
         topicName(topic) {
             return this.lang === 'en' ? topic.name_en : topic.name;
