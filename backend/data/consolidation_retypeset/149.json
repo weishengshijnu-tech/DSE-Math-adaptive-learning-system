@@ -1,0 +1,224 @@
+{
+ "C3B-09-S5-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-bf0fbb13e85fe3ed56ca96f6.webp",
+   "question": "已知點 \\(A\\) 和 \\(B\\) 的坐標分別是 \\((-6, 5)\\) 和 \\((24, -5)\\)。線段 \\(AB\\) 與 \\(y\\) 軸相交於點 \\(M\\)。求 \\(AM : MB\\)。",
+   "options": {
+    "A": "\\(1 : 1\\)",
+    "B": "\\(1 : 4\\)",
+    "C": "\\(1 : 5\\)",
+    "D": "\\(3 : 2\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-99be132fa89c08d197690808.webp",
+   "question": "The coordinates of points \\(A\\) and \\(B\\) are \\((-6, 5)\\) and \\((24, -5)\\) respectively. The line segment \\(AB\\) intersects the \\(y\\)-axis at point \\(M\\). Find \\(AM : MB\\).",
+   "options": {
+    "A": "\\(1 : 1\\)",
+    "B": "\\(1 : 4\\)",
+    "C": "\\(1 : 5\\)",
+    "D": "\\(3 : 2\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S5-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-1a5b9b00348f2c1dbc2d11da.webp",
+   "question": "已知 \\(M(-10, 7)\\) 是線段 \\(PQ\\) 上的一點。若 \\(PM : MQ = 4 : 9\\)，下列何者是 \\(P\\) 和 \\(Q\\) 的坐標可能值？",
+   "options": {
+    "A": "\\(P(-14, 15)\\) 和 \\(Q(8, -2)\\)",
+    "B": "\\(P(-22, -1)\\) 和 \\(Q(8, 34)\\)",
+    "C": "\\(P(-19, -11)\\) 和 \\(Q(-6, 15)\\)",
+    "D": "\\(P(-18, -1)\\) 和 \\(Q(8, 25)\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-ceb67891f485cb379ac06f05.webp",
+   "question": "\\(M(-10, 7)\\) is a point on the line segment \\(PQ\\). Which of the following are the possible coordinates of \\(P\\) and \\(Q\\) if \\(PM : MQ = 4 : 9\\)?",
+   "options": {
+    "A": "\\(P(-14, 15)\\) and \\(Q(8, -2)\\)",
+    "B": "\\(P(-22, -1)\\) and \\(Q(8, 34)\\)",
+    "C": "\\(P(-19, -11)\\) and \\(Q(-6, 15)\\)",
+    "D": "\\(P(-18, -1)\\) and \\(Q(8, 25)\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S5-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-d1a51d4a63a9f1bb09b42d0b.webp",
+   "question": "\\(A(-22, -8)\\) 和 \\(B(-4, 4)\\) 是兩點。\\(P\\) 是 \\(AB\\) 的延線上的一點，使 \\(AB : BP = 2 : 1\\)。\\(P\\) 的坐標是",
+   "options": {
+    "A": "\\((-16, -4)\\)",
+    "B": "\\((-10, 0)\\)",
+    "C": "\\((5, 10)\\)",
+    "D": "\\((32, 28)\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-ab079de5064c9f1c7607a8d4.webp",
+   "question": "\\(A(-22, -8)\\) and \\(B(-4, 4)\\) are two points. \\(P\\) is a point on \\(AB\\) produced such that \\(AB : BP = 2 : 1\\). The coordinates of \\(P\\) are",
+   "options": {
+    "A": "\\((-16, -4)\\)",
+    "B": "\\((-10, 0)\\)",
+    "C": "\\((5, 10)\\)",
+    "D": "\\((32, 28)\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S5-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-df9429642b3d8a87a949102b.webp",
+   "question": "以下各題中，\\(P\\) 是連接 \\(A\\) 和 \\(B\\) 兩點的線段上的一點，並按所給的比把該線段內分。求 \\(P\\) 的坐標。\n\n\\(AP : PB = 3 : 2\\)\n\n\\includegraphics[width=217px]{consolidation-69ec706fab62ac5798b9455c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-69ec706fab62ac5798b9455c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-366edba064858bc4251b9a35.webp",
+   "question": "In each of the following, \\(P\\) is a point lying on the line segment joining points \\(A\\) and \\(B\\) in the given ratio. Find the coordinates of \\(P\\).\n\n\\(AP : PB = 3 : 2\\)\n\n\\includegraphics[width=217px]{consolidation-586400a055c0993f01e2cd27.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-586400a055c0993f01e2cd27.webp"
+   ]
+  }
+ },
+ "C3B-09-S5-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-04da4ac5683ec160ff27fe7f.webp",
+   "question": "\\(P(-2, h)\\) 是連接 \\(A(h, k)\\) 和 \\(B(2k, 5)\\) 兩點的線段上的一點。若 \\(AP : PB = 5 : 2\\)，則 \\(k =\\)",
+   "options": {
+    "A": "\\(-3\\)",
+    "B": "\\(-2\\)",
+    "C": "\\(2\\)",
+    "D": "\\(3\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-6e2d5693211a8c342f96702f.webp",
+   "question": "\\(P(-2, h)\\) is a point lying on the line segment joining the points \\(A(h, k)\\) and \\(B(2k, 5)\\). If \\(AP : PB = 5 : 2\\), then \\(k =\\)",
+   "options": {
+    "A": "\\(-3\\)",
+    "B": "\\(-2\\)",
+    "C": "\\(2\\)",
+    "D": "\\(3\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S5-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-9071a13e8ba99a51a36059d2.webp",
+   "question": "以下各題中，\\(P\\) 是連接 \\(A\\) 和 \\(B\\) 兩點的線段上的一點，並按所給的比把該線段內分。求 \\(P\\) 的坐標。\n\n\\(AP : PB = 5 : 6\\)\n\n\\includegraphics[width=108px]{consolidation-39358a95a59345ea6f1a83c1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-39358a95a59345ea6f1a83c1.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9c3febf7895a899563d42406.webp",
+   "question": "In each of the following, \\(P\\) is a point lying on the line segment joining points \\(A\\) and \\(B\\) in the given ratio. Find the coordinates of \\(P\\).\n\n\\(AP : PB = 5 : 6\\)\n\n\\includegraphics[width=108px]{consolidation-925876bab979ed3106aed5e5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-925876bab979ed3106aed5e5.webp"
+   ]
+  }
+ },
+ "C3B-09-S5-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-325524e0e19e34786e112847.webp",
+   "question": "以下各題中，\\(P\\) 是連接 \\(A\\) 和 \\(B\\) 兩點的線段上的一點，並按所給的比把該線段內分。求 \\(B\\) 的坐標。\n\n\\(AP : PB = 1 : 2\\)\n\n\\includegraphics[width=196px]{consolidation-8aedaa972bcbd5d8ef823d1c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8aedaa972bcbd5d8ef823d1c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-44cd5574f1ff512d7bb88e7d.webp",
+   "question": "In each of the following, \\(P\\) is a point lying on the line segment joining points \\(A\\) and \\(B\\) in the given ratio. Find the coordinates of \\(B\\).\n\n\\(AP : PB = 1 : 2\\)\n\n\\includegraphics[width=196px]{consolidation-48bca9563bc1567228142994.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-48bca9563bc1567228142994.webp"
+   ]
+  }
+ },
+ "C3B-09-S5-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-ff56216a1cb2be2ff07c99a8.webp",
+   "question": "以下各題中，\\(P\\) 是連接 \\(A\\) 和 \\(B\\) 兩點的線段上的一點，並按所給的比把該線段內分。求 \\(B\\) 的坐標。\n\n\\(AP : PB = 7 : 1\\)\n\n\\includegraphics[width=245px]{consolidation-a0234a6edeb0fe6b389d2ec7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a0234a6edeb0fe6b389d2ec7.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2ae3494d9a0b6f5a039843e8.webp",
+   "question": "In each of the following, \\(P\\) is a point lying on the line segment joining points \\(A\\) and \\(B\\) in the given ratio. Find the coordinates of \\(B\\).\n\n\\(AP : PB = 7 : 1\\)\n\n\\includegraphics[width=245px]{consolidation-a4d88b18a6661671c562fa1c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a4d88b18a6661671c562fa1c.webp"
+   ]
+  }
+ },
+ "C3B-09-S5-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-b8ad74ca64488f98ba0ef66d.webp",
+   "question": "以下各題中，\\(P\\) 是連接 \\(A\\) 和 \\(B\\) 兩點的線段上的一點，並按所給的比把該線段內分。求 \\(B\\) 的坐標。\n\n\\(AP : PB = 4 : 7\\)\n\n\\includegraphics[width=214px]{consolidation-10a046ab63f3c579624e28f5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-10a046ab63f3c579624e28f5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2275120eb3b7d75099dfce26.webp",
+   "question": "In each of the following, \\(P\\) is a point lying on the line segment joining points \\(A\\) and \\(B\\) in the given ratio. Find the coordinates of \\(B\\).\n\n\\(AP : PB = 4 : 7\\)\n\n\\includegraphics[width=214px]{consolidation-8626cbc335cfc7102a8bf66e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8626cbc335cfc7102a8bf66e.webp"
+   ]
+  }
+ },
+ "C3B-09-S5-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-a18b71e058de3b83ed8ce403.webp",
+   "question": "以下各題中，\\(P\\) 是連接 \\(A\\) 和 \\(B\\) 兩點的線段上的一點，並按所給的比把該線段內分。求 \\(B\\) 的坐標。\n\n\\(AP : PB = 5 : 3\\)\n\n\\includegraphics[width=144px]{consolidation-7a71abccb2c182839f388239.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7a71abccb2c182839f388239.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-4060b909cd220ce91b57cb9e.webp",
+   "question": "In each of the following, \\(P\\) is a point lying on the line segment joining points \\(A\\) and \\(B\\) in the given ratio. Find the coordinates of \\(B\\).\n\n\\(AP : PB = 5 : 3\\)\n\n\\includegraphics[width=144px]{consolidation-6d43e14f5cffbaa61550723e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6d43e14f5cffbaa61550723e.webp"
+   ]
+  }
+ },
+ "C3B-09-S6-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-febc15c6e5357c5544391c59.webp",
+   "question": "圖中，\\(C\\) 和 \\(D\\) 分別是 \\(OA\\) 和 \\(OB\\) 的中點。證明 \\(AB = 2CD\\)。\n\n\\includegraphics[width=138px]{consolidation-bba7034afbd5ae0e12aee425.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-bba7034afbd5ae0e12aee425.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d621814ea0946428184b6207.webp",
+   "question": "In the figure, \\(C\\) and \\(D\\) are the mid-points of \\(OA\\) and \\(OB\\) respectively. Prove that \\(AB = 2CD\\).\n\n\\includegraphics[width=146px]{consolidation-5157613b49edd91f7f1e6496.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5157613b49edd91f7f1e6496.webp"
+   ]
+  }
+ }
+}

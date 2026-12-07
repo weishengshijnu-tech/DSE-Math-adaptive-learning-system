@@ -1,0 +1,210 @@
+{
+ "MIF2e-2A-1.3-S1-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-b8308126d92bbe30f7927a8f.webp",
+   "question": "圖中，\\(ABCD \\sim PQRS\\)。求 \\(x\\) 和 \\(y\\)。\n\n\\includegraphics[width=308px]{consolidation-5554260aa5123090cd298d8d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5554260aa5123090cd298d8d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ff94acaae6f6bce6a8002a95.webp",
+   "question": "In the figure, \\(ABCD \\sim PQRS\\). Find \\(x\\) and \\(y\\).\n\n\\includegraphics[width=308px]{consolidation-74c5d908adf8b51aa8a1ff3c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-74c5d908adf8b51aa8a1ff3c.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.3-S1-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-91b631f8dcadf1780cf0eb2c.webp",
+   "question": "圖中，\\(ABCD\\) 與 \\(GFEH\\) 是相似四邊形。求 \\(x\\) 和 \\(y\\)。\n\n\\includegraphics[width=292px]{consolidation-4bdc13ce0703bc2f76ee9c02.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4bdc13ce0703bc2f76ee9c02.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-dc449d4d377015e75c798fd5.webp",
+   "question": "In the figure, quadrilaterals \\(ABCD\\) and \\(GFEH\\) are similar. Find \\(x\\) and \\(y\\).\n\n\\includegraphics[width=292px]{consolidation-b547b8550ecfbceab3fc3a74.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b547b8550ecfbceab3fc3a74.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.3-S1-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-aa95b0ec59f6ba270dbc17e8.webp",
+   "question": "圖中，\\(ABCD\\) 與 \\(RSPQ\\) 是相似四邊形。求 \\(x\\) 和 \\(y\\)。\n\n\\includegraphics[width=280px]{consolidation-027bf80bd14a6dc9a4f4cc7e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-027bf80bd14a6dc9a4f4cc7e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-eacbd492967f99b1bfa69701.webp",
+   "question": "In the figure, quadrilaterals \\(ABCD\\) and \\(RSPQ\\) are similar. Find \\(x\\) and \\(y\\).\n\n\\includegraphics[width=280px]{consolidation-1c54627d555bfbd83cd8eca0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1c54627d555bfbd83cd8eca0.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.3-S1-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-1764abf691cfa0c611832b6b.webp",
+   "question": "圖中所示為兩個五邊形。若 \\(ABCDE \\sim TPQRS\\)，求 \\(x\\)、\\(y\\) 和 \\(z\\)。\n\n\\includegraphics[width=345px]{consolidation-d531a2809aba9f7e6d1585f5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d531a2809aba9f7e6d1585f5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5ad22290f9d7d7f6cff5c981.webp",
+   "question": "The figure shows two pentagons. If \\(ABCDE \\sim TPQRS\\), find \\(x\\), \\(y\\) and \\(z\\).\n\n\\includegraphics[width=345px]{consolidation-69b555b44c5c9a1f81fbda6a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-69b555b44c5c9a1f81fbda6a.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.3-S1-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-51bb8e47bbc67dadd7f368d4.webp",
+   "question": "下列各題所示為一對相似圖形。試以「\\(\\sim\\)」描述相似圖形之間的關係。\n\n\\includegraphics[width=360px]{consolidation-48dd84a023cd825eca89da4a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-48dd84a023cd825eca89da4a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-44c0af8ebe7258ad22236794.webp",
+   "question": "Each of the following shows a pair of similar figures. Describe the relation between the similar figures using ‘\\(\\sim\\)’.\n\n\\includegraphics[width=271px]{consolidation-f28ec207a06ef0a99a008471.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f28ec207a06ef0a99a008471.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.3-S1-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-659b1824d9779aeddec03751.webp",
+   "question": "下列各題所示為一對相似圖形。試以「\\(\\sim\\)」描述相似圖形之間的關係。\n\n\\includegraphics[width=322px]{consolidation-1746a19be654213c10882587.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1746a19be654213c10882587.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-19d8f4b113cf83b9e02052b8.webp",
+   "question": "Each of the following shows a pair of similar figures. Describe the relation between the similar figures using ‘\\(\\sim\\)’.\n\n\\includegraphics[width=242px]{consolidation-26de070ce232c2df68fc46d4.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-26de070ce232c2df68fc46d4.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.3-S1-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-7548042d372e1a07453b8cd2.webp",
+   "question": "下列各題所示為一對相似圖形。試以「\\(\\sim\\)」描述相似圖形之間的關係。\n\n\\includegraphics[width=355px]{consolidation-38be9a8c49b52fe66bae6983.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-38be9a8c49b52fe66bae6983.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-95c077d85e073c53ae552c49.webp",
+   "question": "Each of the following shows a pair of similar figures. Describe the relation between the similar figures using ‘\\(\\sim\\)’.\n\n\\includegraphics[width=277px]{consolidation-95c4f2f195b845a0c6b1f7f7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-95c4f2f195b845a0c6b1f7f7.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.3-S1-Q5": {
+  "en": {
+   "replaces": "consolidation-8b7de7697218c20100e51647.webp",
+   "question": "Find the unknowns in each of the following pairs of similar figures.\n\n\\includegraphics[width=339px]{consolidation-59ecc9ce9304d1346d2b66af.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-59ecc9ce9304d1346d2b66af.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.3-S1-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-28691ad59c8a18cb4113b942.webp",
+   "question": "求下列各對相似圖形中的未知量。\n\n\\includegraphics[width=576px]{consolidation-2041558aa36de344fdade693.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2041558aa36de344fdade693.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-cecc25b711d9fc4a0d96f910.webp",
+   "question": "Find the unknowns in each of the following pairs of similar figures.\n\n\\includegraphics[width=364px]{consolidation-409711af5c9a4fd9f2da4d8d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-409711af5c9a4fd9f2da4d8d.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.3-S1-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-3ed3e9ad6f143c480ce4c70c.webp",
+   "question": "求下列各對相似圖形中的未知量。\n\n\\includegraphics[width=574px]{consolidation-9172f79431972f92ae73e424.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9172f79431972f92ae73e424.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-6d75915b3aae279dff43dcc0.webp",
+   "question": "Find the unknowns in each of the following pairs of similar figures.\n\n\\includegraphics[width=411px]{consolidation-064ff89f106b25352524e2a9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-064ff89f106b25352524e2a9.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.3-S1-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-f26c111046dbc4531639966f.webp",
+   "question": "求下列各對相似圖形中的未知量。\n\n\\includegraphics[width=535px]{consolidation-4dba341fff20cbeb3e8b9001.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4dba341fff20cbeb3e8b9001.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-621cc5f53bab3e35c2493e88.webp",
+   "question": "Find the unknowns in each of the following pairs of similar figures.\n\n\\includegraphics[width=328px]{consolidation-d13ca2545f9958c05b4f3a89.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d13ca2545f9958c05b4f3a89.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.3-S1-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-24e15582c8856b1ebcee872c.webp",
+   "question": "圖中，\\(ABCD\\) 與 \\(PQRS\\) 是相似四邊形。求 \\(x\\) 和 \\(y\\)。\n\n\\includegraphics[width=302px]{consolidation-6039942868228a9dc421c980.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6039942868228a9dc421c980.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-edc82e7d04b5075e39aa71ab.webp",
+   "question": "In the figure, quadrilaterals \\(ABCD\\) and \\(PQRS\\) are similar. Find \\(x\\) and \\(y\\).\n\n\\includegraphics[width=302px]{consolidation-4ccdbde7895490485494199e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4ccdbde7895490485494199e.webp"
+   ]
+  }
+ }
+}

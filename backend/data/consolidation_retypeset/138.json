@@ -1,0 +1,182 @@
+{
+ "C3B-09-S1-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-910e840f0363733f351e9473.webp",
+   "question": "以下各題中，求 \\(AB\\) 的長度。（準確至三位有效數字）\n\n\\includegraphics[width=197px]{consolidation-23f43e3afbcac40c1032fd32.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-23f43e3afbcac40c1032fd32.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-04592552bf3232aedb82e34f.webp",
+   "question": "In each of the following, find the length of \\(AB\\). (Give the answer correct to 3 significant figures.)\n\n\\includegraphics[width=194px]{consolidation-b7b6d36fead70c26f212be3b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b7b6d36fead70c26f212be3b.webp"
+   ]
+  }
+ },
+ "C3B-09-S2-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-a50845d73aeeac4a77a7d258.webp",
+   "question": "以下各題中，求通過所給的兩點的直線的斜率。\n\n(a) \\(A(-1, 2)\\)、\\(B(3, 6)\\)\n\n(b) \\(P(-4, 12)\\)、\\(Q(2, 12)\\)\n\n(c) \\(R(-7, 4)\\)、\\(S(5, -4)\\)\n\n(d) \\(M(5, -7)\\)、\\(N(-4, 11)\\)\n\n(e) \\(X(-13, 3)\\)、\\(Y(-6, 9)\\)\n\n(f) \\(J\\left(\\dfrac{8}{3}, -\\dfrac{13}{5}\\right)\\)、\\(K\\left(\\dfrac{1}{6}, -\\dfrac{1}{10}\\right)\\)",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-448dbadeb6dc00d356427179.webp",
+   "question": "In each of the following, find the slope of the straight line passing through the two given points.\n\n(a) \\(A(-1, 2)\\), \\(B(3, 6)\\)\n\n(b) \\(P(-4, 12)\\), \\(Q(2, 12)\\)\n\n(c) \\(R(-7, 4)\\), \\(S(5, -4)\\)\n\n(d) \\(M(5, -7)\\), \\(N(-4, 11)\\)\n\n(e) \\(X(-13, 3)\\), \\(Y(-6, 9)\\)\n\n(f) \\(J\\left(\\dfrac{8}{3}, -\\dfrac{13}{5}\\right)\\), \\(K\\left(\\dfrac{1}{6}, -\\dfrac{1}{10}\\right)\\)",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S2-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-ecc363a0a3e133b562b36bf9.webp",
+   "question": "若通過一點 \\((12, 4)\\) 的直線 \\(L\\) 的斜率是 \\(-\\dfrac{1}{2}\\)，求 \\(L\\) 的 \\(x\\) 軸截距和 \\(y\\) 軸截距。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-2b3a1bbf322f615328b70a62.webp",
+   "question": "If the slope of straight line \\(L\\) passing through the point \\((12, 4)\\) is \\(-\\dfrac{1}{2}\\), find the \\(x\\)-intercept and the \\(y\\)-intercept of \\(L\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S2-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-89c08439e39190cbdc569284.webp",
+   "question": "已知直線 \\(L\\) 的斜率是 \\(-\\dfrac{7}{3}\\)。若 \\(J(-3, 11)\\) 是 \\(L\\) 上的一點，而 \\(L\\) 與 \\(y\\) 軸相交於 \\(K\\) 點，求 \\(K\\) 的坐標。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-ef891849516eec04599a02fa.webp",
+   "question": "The slope of straight line \\(L\\) is \\(-\\dfrac{7}{3}\\). If \\(J(-3, 11)\\) is a point lying on \\(L\\) and \\(L\\) cuts the \\(y\\)-axis at point \\(K\\), find the coordinates of \\(K\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S2-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-dbc9fd0541826de6748322fc.webp",
+   "question": "已知直線 \\(L\\) 的斜率和 \\(x\\) 軸截距分別是 \\(-2\\) 和 \\(-18\\)。某人宣稱 \\(L\\) 的 \\(y\\) 軸截距是正數。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-6d9c903f1790ff0397bc4359.webp",
+   "question": "It is given that the slope and the \\(x\\)-intercept of straight line \\(L\\) are \\(-2\\) and \\(-18\\) respectively. Someone claims that the \\(y\\)-intercept of \\(L\\) is positive. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S2-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-95829f64bcd45fd5818203d8.webp",
+   "question": "證明 \\(A(-6, 2)\\)、\\(B(-2, 3)\\) 和 \\(C(6, 5)\\) 三點共線。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-8bd89bf936a7555a9504d593.webp",
+   "question": "Prove that the three points \\(A(-6, 2)\\), \\(B(-2, 3)\\) and \\(C(6, 5)\\) are collinear.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S2-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-8b26b50528d9bbe522cf1bb6.webp",
+   "question": "證明 \\(P(7, 5)\\)、\\(Q(13, -3)\\) 和 \\(R(16, -7)\\) 三點共線。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-d6c106ed9719d9b756d1f606.webp",
+   "question": "Prove that the three points \\(P(7, 5)\\), \\(Q(13, -3)\\) and \\(R(16, -7)\\) are collinear.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S2-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-de7a6e38613c5100a0c2b9ff.webp",
+   "question": "\\(L(15, 1)\\)、\\(M(6, -3)\\) 和 \\(N(-21, -16)\\) 三點是否共線？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-26a9f9a7ab0906a264a87c05.webp",
+   "question": "Are the three points \\(L(15, 1)\\), \\(M(6, -3)\\) and \\(N(-21, -16)\\) collinear? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S2-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-d6849e25fcff1af35d71e3cc.webp",
+   "question": "已知 \\(A\\) 和 \\(B\\) 兩點的坐標分別是 \\((5, 7)\\) 和 \\((-1, -5)\\)。\n\n(a) 求 \\(AB\\) 的斜率。\n\n(b) 若 \\(C(2, c)\\) 是 \\(AB\\) 上的一點，其中 \\(c\\) 是常數，求 \\(C\\) 的坐標。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-92bc8dc317a3a311573a1364.webp",
+   "question": "The coordinates of points \\(A\\) and \\(B\\) are \\((5, 7)\\) and \\((-1, -5)\\) respectively.\n\n(a) Find the slope of \\(AB\\).\n\n(b) \\(C(2, c)\\) is a point lying on \\(AB\\), where \\(c\\) is a constant. Find the coordinates of \\(C\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S2-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-d7bd60b95a8d0303faa13ad4.webp",
+   "question": "已知 \\(P\\) 和 \\(Q\\) 兩點的坐標分別是 \\((9, -1)\\) 和 \\((4, 1)\\)。\n\n(a) 求 \\(PQ\\) 的斜率。\n\n(b) 若 \\(R(r, 5)\\) 是 \\(PQ\\) 上的一點，其中 \\(r\\) 是常數，求 \\(R\\) 的坐標。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-17d92bddf6911e2d4fd2dd2b.webp",
+   "question": "The coordinates of points \\(P\\) and \\(Q\\) are \\((9, -1)\\) and \\((4, 1)\\) respectively.\n\n(a) Find the slope of \\(PQ\\).\n\n(b) \\(R(r, 5)\\) is a point lying on \\(PQ\\), where \\(r\\) is a constant. Find the coordinates of \\(R\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S2-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-c68c4ae0a62eb3dcda56de94.webp",
+   "question": "\\includegraphics[width=215px]{consolidation-ae072d4552be3e1158d53be6.webp}\n\n圖中，\\(L\\) 是直角坐標平面上的一條直線。\n\n(a) 求 \\(L\\) 的斜率。\n\n(b) 已知 \\(H(h, -1)\\) 和 \\(K(3, k)\\) 是 \\(L\\) 上的兩點，其中 \\(h\\) 和 \\(k\\) 是常數。求 \\(h\\) 和 \\(k\\) 的值。",
+   "options": null,
+   "figures": [
+    "consolidation-ae072d4552be3e1158d53be6.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-81411856e39b773491829ad5.webp",
+   "question": "\\includegraphics[width=211px]{consolidation-e58c373402ddae6acd180892.webp}\n\nThe figure shows a straight line \\(L\\) on the rectangular coordinate plane.\n\n(a) Find the slope of \\(L\\).\n\n(b) \\(H(h, -1)\\) and \\(K(3, k)\\) are points lying on \\(L\\), where \\(h\\) and \\(k\\) are constants. Find the values of \\(h\\) and \\(k\\).",
+   "options": null,
+   "figures": [
+    "consolidation-e58c373402ddae6acd180892.webp"
+   ]
+  }
+ },
+ "C3B-09-S2-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-f3c88273f5f03149503d8ed2.webp",
+   "question": "\\includegraphics[width=143px]{consolidation-dab601569085ce5ad5c4d643.webp}\n\n圖中，\\(L\\) 是直角坐標平面上的一條斜率為 \\(\\dfrac{5}{4}\\) 的直線。已知 \\(L\\) 通過點 \\(A(-12, 10)\\)，且分別與 \\(x\\) 軸和 \\(y\\) 軸相交於點 \\(P\\) 和 \\(Q\\)。把原點記為 \\(O\\)。求 \\(\\triangle OPQ\\) 的面積。",
+   "options": null,
+   "figures": [
+    "consolidation-dab601569085ce5ad5c4d643.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8ff0f361810e895d9642009d.webp",
+   "question": "\\includegraphics[width=138px]{consolidation-39f397bff049eb542a1a07b9.webp}\n\nThe figure shows a straight line \\(L\\) of slope \\(\\dfrac{5}{4}\\) on the rectangular coordinate plane. \\(L\\) passes through the point \\(A(-12, 10)\\), and cuts the \\(x\\)-axis and the \\(y\\)-axis at the points \\(P\\) and \\(Q\\) respectively. Denote the origin by \\(O\\). Find the area of \\(\\triangle OPQ\\).",
+   "options": null,
+   "figures": [
+    "consolidation-39f397bff049eb542a1a07b9.webp"
+   ]
+  }
+ }
+}

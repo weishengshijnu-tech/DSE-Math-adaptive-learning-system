@@ -1,0 +1,218 @@
+{
+ "C3A-04-S3-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-8242b3e0a46aec4785483923.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。\\(F\\) 是 \\(BC\\) 上的一點，使 \\(AB \\parallel EF\\)。求 \\(BF : AD\\)。\n\n\\includegraphics[width=160px]{consolidation-16ab33a03e989f5b65e2c8c6.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-16ab33a03e989f5b65e2c8c6.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-abab84409eb357f0680a7a4a.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(AC\\) and \\(BD\\) intersect at point \\(E\\). \\(F\\) is a point lying on \\(BC\\) such that \\(AB \\parallel EF\\). Find \\(BF : AD\\).\n\n\\includegraphics[width=160px]{consolidation-ab23db5218dc1b979a7a400f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ab23db5218dc1b979a7a400f.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-d7db304494cabb9479942e2b.webp",
+   "question": "圖中，\\(C\\) 是 \\(BD\\) 上的點，使 \\(AB = BC = CD\\)。\\(E\\) 是 \\(AD\\) 的中點。\\(F\\) 是 \\(AC\\) 上的點，使 \\(BF\\) 平分 \\(\\angle ABC\\)。求 \\(FE : BD\\)。\n\n\\includegraphics[width=161px]{consolidation-208836e48fe91fea8656f88d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-208836e48fe91fea8656f88d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9e1d7201024ba88f92b2243a.webp",
+   "question": "In the figure, \\(C\\) is a point lying on \\(BD\\) such that \\(AB = BC = CD\\). \\(E\\) is the mid-point of \\(AD\\). \\(F\\) is a point lying on \\(AC\\) such that \\(BF\\) bisects \\(\\angle ABC\\). Find \\(FE : BD\\).\n\n\\includegraphics[width=161px]{consolidation-68b1a63de10c742622b5df48.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-68b1a63de10c742622b5df48.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-4f166b03ea93fd68d379f1f5.webp",
+   "question": "圖中，\\(CDEF\\) 是一個平行四邊形。延長 \\(EF\\) 至 \\(A\\) 點，使 \\(AF = EF\\)。\\(CE\\) 與 \\(DF\\) 相交於 \\(G\\) 點。\\(AD\\) 與 \\(CF\\) 和 \\(CE\\) 分別相交於 \\(B\\) 點和 \\(H\\) 點。求 \\(BG : CD\\)。\n\n\\includegraphics[width=168px]{consolidation-badf810eaed86513316a4dc9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-badf810eaed86513316a4dc9.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-6564deaf92186885da216d7c.webp",
+   "question": "In the figure, \\(CDEF\\) is a parallelogram. \\(EF\\) is produced to point \\(A\\) such that \\(AF = EF\\). \\(CE\\) and \\(DF\\) intersect at point \\(G\\). \\(AD\\) cuts \\(CF\\) and \\(CE\\) at points \\(B\\) and \\(H\\) respectively. Find \\(BG : CD\\).\n\n\\includegraphics[width=168px]{consolidation-9676e404b095474e810945b1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9676e404b095474e810945b1.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-d2eb4766289086e821a7441a.webp",
+   "question": "圖中，\\(B\\) 和 \\(C\\) 分別是 \\(AD\\) 和 \\(AE\\) 的中點。\\(F\\) 是 \\(DE\\) 上的一點。\\(AF\\) 與 \\(BC\\) 相交於 \\(G\\) 點。\n\n\\includegraphics[width=130px]{consolidation-4fab0020aa1c95f81d54b309.webp}\n\n(a) 證明 \\(AG = FG\\)。\n\n(b) 若 \\(CG = 4\\)，利用 (a) 部的結果，求 \\(EF\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-4fab0020aa1c95f81d54b309.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-edb47269ea3870375b901c5e.webp",
+   "question": "In the figure, \\(B\\) and \\(C\\) are the mid-points of \\(AD\\) and \\(AE\\) respectively. \\(F\\) is a point lying on \\(DE\\). \\(AF\\) and \\(BC\\) intersect at point \\(G\\).\n\n\\includegraphics[width=130px]{consolidation-82775f245d635da2a4a25b4e.webp}\n\n(a) Prove that \\(AG = FG\\).\n\n(b) If \\(CG = 4\\), using the result in (a), find \\(EF\\).",
+   "options": null,
+   "figures": [
+    "consolidation-82775f245d635da2a4a25b4e.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-013a0d0b7d86eeb121e90bd5.webp",
+   "question": "以下各題中，求未知量。\n\n\\includegraphics[width=139px]{consolidation-2f950489520487e868ce5fb0.webp}\n\n\\(ABC\\) 和 \\(EDC\\) 都是直線。",
+   "options": null,
+   "figures": [
+    "consolidation-2f950489520487e868ce5fb0.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-03959e3dc75cbe752c4716e4.webp",
+   "question": "In each of the following, find the unknown(s).\n\n\\includegraphics[width=136px]{consolidation-73eabf9d26f3d9b0750a4083.webp}\n\n\\(ABC\\) and \\(EDC\\) are straight lines.",
+   "options": null,
+   "figures": [
+    "consolidation-73eabf9d26f3d9b0750a4083.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-3eca8a678aab95b8a17ad520.webp",
+   "question": "圖中，\\(D\\) 和 \\(E\\) 分別是 \\(AB\\) 和 \\(AC\\) 的中點。\\(BE\\) 與 \\(CD\\) 相交於 \\(F\\) 點。\n\n\\includegraphics[width=113px]{consolidation-10e9ed1301d56aaaa95cfcc7.webp}\n\n證明 \\(\\triangle DEF \\sim \\triangle CBF\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-10e9ed1301d56aaaa95cfcc7.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2c10a3cf7780544cfd4fb843.webp",
+   "question": "In the figure, \\(D\\) and \\(E\\) are the mid-points of \\(AB\\) and \\(AC\\) respectively. \\(BE\\) and \\(CD\\) intersect at point \\(F\\).\n\n\\includegraphics[width=113px]{consolidation-835e75711f1b61b54f787126.webp}\n\nProve that \\(\\triangle DEF \\sim \\triangle CBF\\).",
+   "options": null,
+   "figures": [
+    "consolidation-835e75711f1b61b54f787126.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-0bd6beb52199a51b678e371a.webp",
+   "question": "圖中，\\(D\\)、\\(E\\) 和 \\(F\\) 分別是 \\(AB\\)、\\(BC\\) 和 \\(AC\\) 的中點。\n\n\\includegraphics[width=133px]{consolidation-263f8d47fdec2ecf5d633713.webp}\n\n證明 \\(DECF\\) 是一個平行四邊形。",
+   "options": null,
+   "figures": [
+    "consolidation-263f8d47fdec2ecf5d633713.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-277ac0e2ed62806012c38cef.webp",
+   "question": "In the figure, \\(D\\), \\(E\\) and \\(F\\) are the mid-points of \\(AB\\), \\(BC\\) and \\(AC\\) respectively.\n\n\\includegraphics[width=133px]{consolidation-629a8c34cce0202bc3a9fb7a.webp}\n\nProve that \\(DECF\\) is a parallelogram.",
+   "options": null,
+   "figures": [
+    "consolidation-629a8c34cce0202bc3a9fb7a.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-11ef49738559173bea91fc78.webp",
+   "question": "圖中，\\(AC\\) 與 \\(BD\\) 相交於 \\(F\\) 點，使 \\(AF = CF\\)。\\(E\\) 是 \\(AB\\) 的中點。若 \\(AD \\parallel EF\\)，證明 \\(ABCD\\) 是一個平行四邊形。\n\n\\includegraphics[width=161px]{consolidation-9d576e624df6342c4c05d323.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9d576e624df6342c4c05d323.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1da811c6a912dbdbd1c49e4f.webp",
+   "question": "In the figure, \\(AC\\) and \\(BD\\) intersect at point \\(F\\) such that \\(AF = CF\\). \\(E\\) is the mid-point of \\(AB\\). If \\(AD \\parallel EF\\), prove that \\(ABCD\\) is a parallelogram.\n\n\\includegraphics[width=161px]{consolidation-695e6fbb3d341f880f8e7ea8.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-695e6fbb3d341f880f8e7ea8.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-1a3baee5d9e24323eeab4dc5.webp",
+   "question": "圖中，\\(ABCD\\) 是一個四邊形。\\(E\\)、\\(F\\)、\\(G\\) 和 \\(H\\) 分別是 \\(AB\\)、\\(BC\\)、\\(CD\\) 和 \\(DA\\) 的中點。證明 \\(\\triangle EFH \\cong \\triangle GHF\\)。\n\n\\includegraphics[width=182px]{consolidation-8c15252066ea79fc37c2bae6.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8c15252066ea79fc37c2bae6.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-6734e7990f74de2694f2bf10.webp",
+   "question": "In the figure, \\(ABCD\\) is a quadrilateral. \\(E\\), \\(F\\), \\(G\\) and \\(H\\) are the mid-points of \\(AB\\), \\(BC\\), \\(CD\\) and \\(DA\\) respectively. Prove that \\(\\triangle EFH \\cong \\triangle GHF\\).\n\n\\includegraphics[width=182px]{consolidation-edf6ac098113a7679803162e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-edf6ac098113a7679803162e.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-8ce0d56a547e245d11d8e1ed.webp",
+   "question": "圖中，\\(B\\) 和 \\(E\\) 分別是 \\(AC\\) 和 \\(AD\\) 的中點。\\(BD\\) 與 \\(CE\\) 相交於 \\(O\\) 點。\\(F\\) 和 \\(G\\) 分別是 \\(OC\\) 和 \\(OD\\) 的中點。證明 \\(BFGE\\) 是一個平行四邊形。\n\n\\includegraphics[width=127px]{consolidation-95851afda508e806a74be7be.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-95851afda508e806a74be7be.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-07336a635328d2efff7db38d.webp",
+   "question": "In the figure, \\(B\\) and \\(E\\) are the mid-points of \\(AC\\) and \\(AD\\) respectively. \\(BD\\) and \\(CE\\) intersect at point \\(O\\). \\(F\\) and \\(G\\) are the mid-points of \\(OC\\) and \\(OD\\) respectively. Prove that \\(BFGE\\) is a parallelogram.\n\n\\includegraphics[width=127px]{consolidation-796323b4da666fe285f24e31.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-796323b4da666fe285f24e31.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-a23fc2fab41922306d10e591.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(AC\\) 與 \\(BD\\) 相交於 \\(G\\) 點。\\(F\\) 是 \\(AD\\) 的中點。\\(E\\) 是 \\(AB\\) 上的一點，使 \\(EG \\parallel BC\\)。\\(BF\\) 與 \\(EG\\) 相交於 \\(H\\) 點。\n\n\\includegraphics[width=159px]{consolidation-43a489121500072e1b5a76ac.webp}\n\n(a) 證明 \\(AEGF\\) 是一個平行四邊形。\n\n(b) \\(H\\) 是否 \\(EG\\) 的中點？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-43a489121500072e1b5a76ac.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8f1cd4a3d35ec6686d6f5293.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(AC\\) and \\(BD\\) intersect at point \\(G\\). \\(F\\) is the mid-point of \\(AD\\). \\(E\\) is a point lying on \\(AB\\) such that \\(EG \\parallel BC\\). \\(BF\\) and \\(EG\\) intersect at point \\(H\\).\n\n\\includegraphics[width=163px]{consolidation-0247ab5ed5ae0e2b7cda5110.webp}\n\n(a) Prove that \\(AEGF\\) is a parallelogram.\n\n(b) Is \\(H\\) the mid-point of \\(EG\\)? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-0247ab5ed5ae0e2b7cda5110.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-365fec9ce4936b6c4c47d0fc.webp",
+   "question": "圖中，\\(D\\)、\\(E\\) 和 \\(F\\) 分別是 \\(AB\\)、\\(BC\\) 和 \\(AC\\) 的中點。\n\n\\includegraphics[width=155px]{consolidation-357a3a01c880436a8d630541.webp}\n\n利用兩個不同的方法，證明 \\(\\triangle ABC \\sim \\triangle EFD\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-357a3a01c880436a8d630541.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-aa035417029ab85c02eb3482.webp",
+   "question": "In the figure, \\(D\\), \\(E\\) and \\(F\\) are the mid-points of \\(AB\\), \\(BC\\) and \\(AC\\) respectively.\n\n\\includegraphics[width=155px]{consolidation-5db11566400f97df0e58f1b9.webp}\n\nUse two different methods to prove that \\(\\triangle ABC \\sim \\triangle EFD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-5db11566400f97df0e58f1b9.webp"
+   ]
+  }
+ }
+}

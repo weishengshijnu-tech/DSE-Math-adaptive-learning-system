@@ -1,0 +1,220 @@
+{
+ "MIF2e-2B-9.1-S2-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-0b74b123d7c64ceac295f2ed.webp",
+   "question": "右圖顯示 \\(3x - 5y = -4\\) 的圖像。\n\n\\includegraphics[width=304px]{consolidation-994145e0420cce4fe7b15fd8.webp}\n\n(a) 該圖像與 \\(x\\) 軸會相交於 \\((-1,\\,0)\\) 嗎？試解釋你的答案。\n\n(b) 求下列各情況中的未知數。\n\n(i) 該圖像通過點 \\(C(c,\\,2)\\)。\n\n(ii) 該圖像通過點 \\(D(-3,\\,d)\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-994145e0420cce4fe7b15fd8.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-778e68e49221f2a7e594206a.webp",
+   "question": "The figure shows the graph of \\(3x - 5y = -4\\).\n\n\\includegraphics[width=305px]{consolidation-9ce9dd371a2fa8c48c5e1fb0.webp}\n\n(a) Does the graph cut the \\(x\\)-axis at \\((-1,\\,0)\\)? Explain your answer.\n\n(b) Find the unknown in each of the following cases.\n\n(i) The graph passes through the point \\(C(c,\\,2)\\).\n\n(ii) The graph passes through the point \\(D(-3,\\,d)\\).",
+   "options": null,
+   "figures": [
+    "consolidation-9ce9dd371a2fa8c48c5e1fb0.webp"
+   ]
+  }
+ },
+ "MIF2e-2B-9.1-S2-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-7e66bfa2fea4650f364dac62.webp",
+   "question": "右圖顯示 \\(x - 4y = 6\\) 的圖像。\\(A\\) 是圖像上的一點。\n\n\\includegraphics[width=212px]{consolidation-df206400df7b17a0ebdbdb40.webp}\n\n(a) 求 \\(A\\) 的 \\(x\\) 坐標。\n\n(b) 該圖像與 \\(x\\) 軸相交於 \\(B\\)。求 \\(B\\) 的坐標。",
+   "options": null,
+   "figures": [
+    "consolidation-df206400df7b17a0ebdbdb40.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9c28c3f21c1a93189f38ad75.webp",
+   "question": "The figure shows the graph of \\(x - 4y = 6\\). \\(A\\) is a point on the graph.\n\n\\includegraphics[width=212px]{consolidation-9a6eebb3f9758ec3253d026d.webp}\n\n(a) Find the \\(x\\)-coordinate of \\(A\\).\n\n(b) The graph cuts the \\(x\\)-axis at \\(B\\). Find the coordinates of \\(B\\).",
+   "options": null,
+   "figures": [
+    "consolidation-9a6eebb3f9758ec3253d026d.webp"
+   ]
+  }
+ },
+ "MIF2e-2B-9.1-S2-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-59eefa83ba6dbf238f6c2f73.webp",
+   "question": "右圖顯示 \\(2x - y - 9 = 0\\) 的圖像。\\(M\\) 是圖像上的一點。\n\n\\includegraphics[width=187px]{consolidation-44fa077e25882dffac3348f6.webp}\n\n(a) 求 \\(M\\) 的 \\(y\\) 坐標。\n\n(b) 該圖像與 \\(y\\) 軸相交於 \\(N\\)。求 \\(N\\) 的坐標。",
+   "options": null,
+   "figures": [
+    "consolidation-44fa077e25882dffac3348f6.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3b37350b30671ee347be7cbe.webp",
+   "question": "The figure shows the graph of \\(2x - y - 9 = 0\\). \\(M\\) is a point on the graph.\n\n\\includegraphics[width=187px]{consolidation-0a3b5cd0c4ed377fefd188ac.webp}\n\n(a) Find the \\(y\\)-coordinate of \\(M\\).\n\n(b) The graph cuts the \\(y\\)-axis at \\(N\\). Find the coordinates of \\(N\\).",
+   "options": null,
+   "figures": [
+    "consolidation-0a3b5cd0c4ed377fefd188ac.webp"
+   ]
+  }
+ },
+ "MIF2e-2B-9.1-TM-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-0f9fe81eddc4845e1d5a028c.webp",
+   "question": "圖中，\\(2x - y + k = 0\\) 的圖像通過點 \\(A(-2,\\,1)\\)。\n\n\\includegraphics[width=211px]{consolidation-e60ca367f645886e4b9c70c9.webp}\n\n(a) 求 \\(k\\) 的值。\n\n(b) 假設該圖像與 \\(x\\) 軸相交於點 \\(B\\)。\\(O\\) 與 \\(B\\) 之間的距離會小於 \\(3\\) 嗎？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-e60ca367f645886e4b9c70c9.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c365cb4d5ecd1868df286834.webp",
+   "question": "In the figure, the graph of \\(2x - y + k = 0\\) passes through the point \\(A(-2,\\,1)\\).\n\n\\includegraphics[width=211px]{consolidation-a767630c3541cc7650b2361b.webp}\n\n(a) Find the value of \\(k\\).\n\n(b) Suppose that the graph cuts the \\(x\\)-axis at the point \\(B\\). Is the distance between \\(O\\) and \\(B\\) less than \\(3\\)? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-a767630c3541cc7650b2361b.webp"
+   ]
+  }
+ },
+ "MIF2e-2B-9.1-TM-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-925a55a9cdf524ca56291c02.webp",
+   "question": "圖中，\\(x - y = 1\\) 的圖像通過點 \\(A(a,\\,2)\\)，且與 \\(x\\) 軸相交於點 \\(B\\)。\n\n\\includegraphics[width=177px]{consolidation-5a4d1db5a9dcfd186240809a.webp}\n\n(a) 求 \\(a\\) 的值。\n\n(b) 求 \\(B\\) 的坐標。\n\n(c) 求 \\(\\triangle ABC\\) 的面積。",
+   "options": null,
+   "figures": [
+    "consolidation-5a4d1db5a9dcfd186240809a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e93cd6d2238e9f856c4a8425.webp",
+   "question": "In the figure, the graph of \\(x - y = 1\\) passes through the point \\(A(a,\\,2)\\) and cuts the \\(x\\)-axis at the point \\(B\\).\n\n\\includegraphics[width=182px]{consolidation-2a077c749633fb744adda50b.webp}\n\n(a) Find the value of \\(a\\).\n\n(b) Find the coordinates of \\(B\\).\n\n(c) Find the area of \\(\\triangle ABC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-2a077c749633fb744adda50b.webp"
+   ]
+  }
+ },
+ "MIF2e-2B-9.1-TM-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-cef1f19bf890866e68a3f75a.webp",
+   "question": "圖中，\\(x - 2y = 10\\) 的圖像分別與 \\(x\\) 軸和 \\(y\\) 軸相交於點 \\(A\\) 和點 \\(B\\)。\n\n\\includegraphics[width=194px]{consolidation-194773691988c38ec9f3d9dd.webp}\n\n(a) 求 \\(A\\) 和 \\(B\\) 的坐標。\n\n(b) 求 \\(\\triangle OAB\\) 的面積。",
+   "options": null,
+   "figures": [
+    "consolidation-194773691988c38ec9f3d9dd.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-6daa58f84dff2cca95367d1e.webp",
+   "question": "In the figure, the graph of \\(x - 2y = 10\\) cuts the \\(x\\)-axis and the \\(y\\)-axis at points \\(A\\) and \\(B\\) respectively.\n\n\\includegraphics[width=195px]{consolidation-b68573869eadacc1febed6bf.webp}\n\n(a) Find the coordinates of \\(A\\) and \\(B\\).\n\n(b) Find the area of \\(\\triangle OAB\\).",
+   "options": null,
+   "figures": [
+    "consolidation-b68573869eadacc1febed6bf.webp"
+   ]
+  }
+ },
+ "MIF2e-2B-9.1-TM-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-4999f40461eda0b419e06186.webp",
+   "question": "圖中，\\(2x + 3y + 15 = 0\\) 的圖像通過點 \\(P(-3,\\,p)\\)，且與 \\(y\\) 軸相交於點 \\(Q\\)。\n\n\\includegraphics[width=230px]{consolidation-df65e31deb804ede60319e85.webp}\n\n(a) 求 \\(p\\) 的值。\n\n(b) 求 \\(Q\\) 的坐標。\n\n(c) 求梯形 \\(PQOR\\) 的面積。",
+   "options": null,
+   "figures": [
+    "consolidation-df65e31deb804ede60319e85.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a3ebca082625ea877b6931b7.webp",
+   "question": "In the figure, the graph of \\(2x + 3y + 15 = 0\\) passes through the point \\(P(-3,\\,p)\\) and cuts the \\(y\\)-axis at the point \\(Q\\).\n\n\\includegraphics[width=228px]{consolidation-205a4ef0aeaeafa1a136ab58.webp}\n\n(a) Find the value of \\(p\\).\n\n(b) Find the coordinates of \\(Q\\).\n\n(c) Find the area of trapezium \\(PQOR\\).",
+   "options": null,
+   "figures": [
+    "consolidation-205a4ef0aeaeafa1a136ab58.webp"
+   ]
+  }
+ },
+ "MIF2e-2B-9.2-MC-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-f7adbeaa6b9212e6f6a60747.webp",
+   "question": "圖中，聯立方程 \\(\\begin{cases}x - 3y + 4 = 0\\\\y = mx + 3\\end{cases}\\) 的圖像相交於 \\(x\\) 軸上的點 \\(A\\)。求 \\(m\\) 的值。\n\n\\includegraphics[width=496px]{consolidation-a61e1426affa92042e427b58.webp}",
+   "options": {
+    "A": "\\(-4\\)",
+    "B": "\\(-3\\)",
+    "C": "\\(\\frac{3}{4}\\)",
+    "D": "\\(\\frac{4}{3}\\)"
+   },
+   "figures": [
+    "consolidation-a61e1426affa92042e427b58.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8cc3a48382ad0c33d1e79820.webp",
+   "question": "In the figure, the graphs of the simultaneous equations \\(\\begin{cases}x - 3y + 4 = 0\\\\y = mx + 3\\end{cases}\\) intersect at the point \\(A\\) on the \\(x\\)-axis. Find the value of \\(m\\).\n\n\\includegraphics[width=493px]{consolidation-de719c4c8813d0099df63fef.webp}",
+   "options": {
+    "A": "\\(-4\\)",
+    "B": "\\(-3\\)",
+    "C": "\\(\\frac{3}{4}\\)",
+    "D": "\\(\\frac{4}{3}\\)"
+   },
+   "figures": [
+    "consolidation-de719c4c8813d0099df63fef.webp"
+   ]
+  }
+ },
+ "MIF2e-2B-9.2-S1-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-81ef9b5a8bff62118ce78430.webp",
+   "question": "下列各題中，根據所給圖像寫出聯立方程的解。\n\n\\[\\begin{cases}-x + y = 6\\\\2x + 3y = -12\\end{cases}\\]\n\n\\includegraphics[width=486px]{consolidation-602a77d553e9aad7ff95f257.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-602a77d553e9aad7ff95f257.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-35f912e6ce17d75c3e6d0ee8.webp",
+   "question": "In each of the following, write down the solution of the simultaneous equations according to the given figure.\n\n\\[\\begin{cases}-x + y = 6\\\\2x + 3y = -12\\end{cases}\\]\n\n\\includegraphics[width=333px]{consolidation-296774a87ba70ae6eeb198c4.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-296774a87ba70ae6eeb198c4.webp"
+   ]
+  }
+ },
+ "MIF2e-2B-9.2-S1-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-078723bf8576ae8e4080b868.webp",
+   "question": "下列各題中，根據所給圖像寫出聯立方程的解。\n\n\\[\\begin{cases}3x - 4y = 12\\\\3x - y + 6 = 0\\end{cases}\\]\n\n\\includegraphics[width=489px]{consolidation-a92cdb5fb729d517cf85070d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a92cdb5fb729d517cf85070d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5a035559527b7baed6e54673.webp",
+   "question": "In each of the following, write down the solution of the simultaneous equations according to the given figure.\n\n\\[\\begin{cases}3x - 4y = 12\\\\3x - y + 6 = 0\\end{cases}\\]\n\n\\includegraphics[width=333px]{consolidation-19dcdb7ae10ebf79f3ae429e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-19dcdb7ae10ebf79f3ae429e.webp"
+   ]
+  }
+ },
+ "MIF2e-2B-9.2-TM-Q11": {
+  "en": {
+   "replaces": "consolidation-fd2d941fd37698e694bcb083.webp",
+   "question": "In the figure, the graphs of the simultaneous equations \\(\\begin{cases}x + y = k\\\\x - 4y - 16 = 0\\end{cases}\\) intersect at the point \\(A\\) on the \\(y\\)-axis.\n\n\\includegraphics[width=197px]{consolidation-9cea34e7166c58c2325960f3.webp}\n\n(a) Find the coordinates of \\(A\\).\n\n(b) Hence, find the value of \\(k\\).",
+   "options": null,
+   "figures": [
+    "consolidation-9cea34e7166c58c2325960f3.webp"
+   ]
+  }
+ },
+ "MIF2e-2B-9.2-TM-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-ca139675c39ff37e85203c9f.webp",
+   "question": "圖中，聯立方程 \\(\\begin{cases}x - 3y + k = 0\\\\2x + y - 16 = 0\\end{cases}\\) 的圖像相交於點 \\(P(6,\\,a)\\)。\n\n\\includegraphics[width=263px]{consolidation-7b0138f811550d50595b4e28.webp}\n\n(a) 求 \\(a\\) 和 \\(k\\) 的值。\n\n(b) 已知 \\(x - 3y + k = 0\\) 的圖像與 \\(x\\) 軸相交於點 \\(Q\\)。求 \\(\\triangle PQR\\) 的面積。",
+   "options": null,
+   "figures": [
+    "consolidation-7b0138f811550d50595b4e28.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-fc94ef037f9c245d9eafe86b.webp",
+   "question": "In the figure, the graphs of the simultaneous equations \\(\\begin{cases}x - 3y + k = 0\\\\2x + y - 16 = 0\\end{cases}\\) intersect at the point \\(P(6,\\,a)\\).\n\n\\includegraphics[width=261px]{consolidation-c1a926fa8b5928b98bea5da9.webp}\n\n(a) Find the values of \\(a\\) and \\(k\\).\n\n(b) It is given that the graph of \\(x - 3y + k = 0\\) cuts the \\(x\\)-axis at the point \\(Q\\). Find the area of \\(\\triangle PQR\\).",
+   "options": null,
+   "figures": [
+    "consolidation-c1a926fa8b5928b98bea5da9.webp"
+   ]
+  }
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "C3B-09-S1-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-65928be55fc89ff62373df03.webp",
+   "question": "已知 \\(A\\) 和 \\(B\\) 兩點的坐標分別是 \\((h, -6)\\) 和 \\((12, 22)\\)，其中 \\(h\\) 是常數。若 \\(AB = 35\\) 單位，求 \\(A\\) 點的坐標的可取值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-9aebce3e91e7331ef05c5b60.webp",
+   "question": "The coordinates of points \\(A\\) and \\(B\\) are \\((h, -6)\\) and \\((12, 22)\\) respectively, where \\(h\\) is a constant. If \\(AB = 35\\) units, find all possible coordinates of \\(A\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S1-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-bddcd69d29cb38ba531accc9.webp",
+   "question": "已知 \\(M\\) 和 \\(N\\) 兩點的坐標分別是 \\((-9, k)\\) 和 \\((27, -5)\\)，其中 \\(k\\) 是常數。若 \\(MN = 39\\) 單位，求 \\(M\\) 點的坐標的可取值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-cf334a79234de4daa88fccdf.webp",
+   "question": "The coordinates of points \\(M\\) and \\(N\\) are \\((-9, k)\\) and \\((27, -5)\\) respectively, where \\(k\\) is a constant. If \\(MN = 39\\) units, find all possible coordinates of \\(M\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S1-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-4a15cdbdf6479ca1245d92ad.webp",
+   "question": "已知 \\(\\triangle PQR\\) 的頂點的坐標分別是 \\((5, 1)\\)、\\((1, 4)\\) 和 \\((1, -7)\\)。\n\n\\textbf{(a)}\\quad \\(\\triangle PQR\\) 的哪一條邊最長？試解釋你的答案。\n\n\\textbf{(b)}\\quad \\(\\triangle PQR\\) 是否一個直角三角形？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-2bf07d927917339e05a3936e.webp",
+   "question": "It is given that the coordinates of the vertices of \\(\\triangle PQR\\) are \\((5, 1)\\), \\((1, 4)\\) and \\((1, -7)\\) respectively.\n\n\\textbf{(a)}\\quad Which side of \\(\\triangle PQR\\) is the longest? Explain your answer.\n\n\\textbf{(b)}\\quad Is \\(\\triangle PQR\\) a right-angled triangle? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S1-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-440d65075e4407b67c1c06f1.webp",
+   "question": "圖中，\\(TUVW\\) 是一個平行四邊形。\\(T\\) 和 \\(U\\) 兩點的坐標分別是 \\((-65, 0)\\) 和 \\((0, u)\\)，其中 \\(u\\) 是負常數。已知 \\(W\\) 點位於正 \\(x\\) 軸上，而 \\(U\\) 點位於負 \\(y\\) 軸上，使 \\(UT = UW\\)。\n\n\\includegraphics[width=225px]{consolidation-ba338e4aeae3e2517c53f092.webp}\n\n\\textbf{(a)}\\quad 求 \\(W\\) 的坐標。\n\n\\textbf{(b)}\\quad 若平行四邊形 \\(TUVW\\) 的周界是 \\(454\\) 單位，求 \\(u\\) 的值。",
+   "options": null,
+   "figures": [
+    "consolidation-ba338e4aeae3e2517c53f092.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8bdd6dcf8c5ddc4a690b7387.webp",
+   "question": "In the figure, \\(TUVW\\) is a parallelogram. The coordinates of points \\(T\\) and \\(U\\) are \\((-65, 0)\\) and \\((0, u)\\) respectively, where \\(u\\) is a negative constant. It is given that \\(W\\) lies on the positive \\(x\\)-axis and point \\(U\\) lies on the negative \\(y\\)-axis such that \\(UT = UW\\).\n\n\\includegraphics[width=225px]{consolidation-60d99f0640ccfc13ab240132.webp}\n\n\\textbf{(a)}\\quad Find the coordinates of \\(W\\).\n\n\\textbf{(b)}\\quad If the perimeter of parallelogram \\(TUVW\\) is \\(454\\) units, find the value of \\(u\\).",
+   "options": null,
+   "figures": [
+    "consolidation-60d99f0640ccfc13ab240132.webp"
+   ]
+  }
+ },
+ "C3B-09-S1-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-392b81e927548bfcfa52bf51.webp",
+   "question": "圖中，\\(OABC\\) 是一個菱形，其中 \\(B\\) 的坐標是 \\((-18, 12)\\)。已知 \\(A\\) 點位於負 \\(x\\) 軸上。求 \\(A\\) 和 \\(C\\) 的坐標。\n\n\\includegraphics[width=182px]{consolidation-c2dd49738fffdc3f78c676fe.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c2dd49738fffdc3f78c676fe.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-dbb5eee680c471776a5a1b6a.webp",
+   "question": "In the figure, \\(OABC\\) is a rhombus where the coordinates of \\(B\\) are \\((-18, 12)\\). It is given that \\(A\\) lies on the negative \\(x\\)-axis. Find the coordinates of \\(A\\) and \\(C\\).\n\n\\includegraphics[width=181px]{consolidation-8020905873a506e59105b39d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8020905873a506e59105b39d.webp"
+   ]
+  }
+ },
+ "C3B-09-S1-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-bf76db5e9f850239bb6865d0.webp",
+   "question": "圖中，\\(OLMN\\) 是一個平行四邊形，其中 \\(L\\) 點的坐標是 \\((8, -36)\\)。已知 \\(N\\) 點位於正 \\(x\\) 軸上，使 \\(LN = LM\\)。\n\n\\includegraphics[width=206px]{consolidation-b361a2b201c64f69beb34053.webp}\n\n\\textbf{(a)}\\quad 求 \\(M\\) 和 \\(N\\) 的坐標。\n\n\\textbf{(b)}\\quad 求平行四邊形 \\(OLMN\\) 的面積。",
+   "options": null,
+   "figures": [
+    "consolidation-b361a2b201c64f69beb34053.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-483eeef2a1db260be652c257.webp",
+   "question": "In the figure, \\(OLMN\\) is a parallelogram where the coordinates of point \\(L\\) are \\((8, -36)\\). It is given that \\(N\\) lies on the positive \\(x\\)-axis such that \\(LN = LM\\).\n\n\\includegraphics[width=206px]{consolidation-29e2f6f097476627f0e5526e.webp}\n\n\\textbf{(a)}\\quad Find the coordinates of \\(M\\) and \\(N\\).\n\n\\textbf{(b)}\\quad Find the area of parallelogram \\(OLMN\\).",
+   "options": null,
+   "figures": [
+    "consolidation-29e2f6f097476627f0e5526e.webp"
+   ]
+  }
+ },
+ "C3B-09-S1-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-3ea20f27df64234db3fb82a2.webp",
+   "question": "已知 \\(A\\) 點的坐標是 \\((-25, -5)\\)，而 \\(B\\) 點位於負 \\(x\\) 軸上。若 \\(B\\) 與 \\(A\\) 和原點 \\(O\\) 等距，求\n\n\\textbf{(a)}\\quad \\(B\\) 的坐標；\n\n\\textbf{(b)}\\quad \\(\\triangle OAB\\) 的面積。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-8bbaa63117fd66fa1cd71319.webp",
+   "question": "The coordinates of point \\(A\\) are \\((-25, -5)\\) and \\(B\\) is a point lying on the negative \\(x\\)-axis. If \\(B\\) is equidistant from \\(A\\) and the origin \\(O\\), find\n\n\\textbf{(a)}\\quad the coordinates of \\(B\\);\n\n\\textbf{(b)}\\quad the area of \\(\\triangle OAB\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S1-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-cd237683895b895061b0e518.webp",
+   "question": "圖中，\\(HIJK\\) 是一個正方形。\\(H\\) 和 \\(J\\) 的坐標分別是 \\((-2, 1)\\) 和 \\((10, 7)\\)，求 \\(HIJK\\) 的面積。\n\n\\includegraphics[width=192px]{consolidation-df172c80dcd3ea0245662a78.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-df172c80dcd3ea0245662a78.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-dd2baa0b26e8a1a01a990238.webp",
+   "question": "In the figure, \\(HIJK\\) is a square. The coordinates of \\(H\\) and \\(J\\) are \\((-2, 1)\\) and \\((10, 7)\\) respectively. Find the area of \\(HIJK\\).\n\n\\includegraphics[width=196px]{consolidation-93dfd3a3e768ad19b79bc099.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-93dfd3a3e768ad19b79bc099.webp"
+   ]
+  }
+ },
+ "C3B-09-S1-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-29a1a57723a5c13dafbbe364.webp",
+   "question": "圖中，\\(ABCD\\) 是一個菱形。\\(A\\) 和 \\(C\\) 的坐標分別是 \\((3, 7)\\) 和 \\((7, 4)\\)。若 \\(ABCD\\) 的周界是 \\(26\\) 單位，求 \\(ABCD\\) 的面積。\n\n\\includegraphics[width=173px]{consolidation-c667a814cd65374b1f82e545.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c667a814cd65374b1f82e545.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b50a61194f4fd1e65737ac1a.webp",
+   "question": "In the figure, \\(ABCD\\) is a rhombus. The coordinates of \\(A\\) and \\(C\\) are \\((3, 7)\\) and \\((7, 4)\\) respectively. If the perimeter of \\(ABCD\\) is \\(26\\) units, find the area of \\(ABCD\\).\n\n\\includegraphics[width=172px]{consolidation-221135b19372487c7369ed6b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-221135b19372487c7369ed6b.webp"
+   ]
+  }
+ },
+ "C3B-09-S1-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-aedda7c002c5ebe48c66075a.webp",
+   "question": "圖中，\\(TUV\\) 是一個三角形，其中 \\(UV\\) 與 \\(x\\) 軸平行。\\(T\\) 和 \\(V\\) 的坐標分別是 \\((1, 4)\\) 和 \\((8.2, 1)\\)。已知 \\(TU = 5\\) 單位。\n\n\\includegraphics[width=207px]{consolidation-15de6d80739b5f3807be834c.webp}\n\n\\textbf{(a)}\\quad 求 \\(U\\) 的坐標。\n\n\\textbf{(b)} \\textbf{(i)}\\quad 求 \\(\\triangle TUV\\) 的面積。\n\n\\textbf{(ii)}\\quad 某人宣稱 \\(U\\) 和 \\(TV\\) 之間的最短距離小於 \\(1.5\\) 單位。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-15de6d80739b5f3807be834c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7ee439fb07905afa6fd146c3.webp",
+   "question": "In the figure, \\(TUV\\) is a triangle, where \\(UV\\) is parallel to the \\(x\\)-axis. The coordinates of \\(T\\) and \\(V\\) are \\((1, 4)\\) and \\((8.2, 1)\\) respectively. It is given that \\(TU = 5\\) units.\n\n\\includegraphics[width=221px]{consolidation-fb1853ba0c358a246b76c486.webp}\n\n\\textbf{(a)}\\quad Find the coordinates of \\(U\\).\n\n\\textbf{(b)} \\textbf{(i)}\\quad Find the area of \\(\\triangle TUV\\).\n\n\\textbf{(ii)}\\quad Someone claims that the shortest distance between \\(U\\) and \\(TV\\) is shorter than \\(1.5\\) units. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-fb1853ba0c358a246b76c486.webp"
+   ]
+  }
+ },
+ "C3B-09-S1-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-a1b58f06404307784561fdf7.webp",
+   "question": "已知 \\(A\\) 和 \\(B\\) 兩點的坐標分別是 \\((-5, -2)\\) 和 \\((4, 5)\\)。以 \\(B\\) 為圓心，\\(AB\\) 為半徑畫圓。判斷以下各點是位於圓內、圓外還是圓上。\n\n\\textbf{(a)}\\quad \\(C(-9, 4)\\)\n\n\\textbf{(b)}\\quad \\(D(13, 12)\\)\n\n\\textbf{(c)}\\quad \\(E(-3, -4)\\)\n\n\\textbf{(d)}\\quad \\(F(12, -3)\\)",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-5fb293adcbf4de83aa926b1b.webp",
+   "question": "The coordinates of points \\(A\\) and \\(B\\) are \\((-5, -2)\\) and \\((4, 5)\\) respectively. A circle is drawn with \\(B\\) as the centre and \\(AB\\) as the radius. Determine whether each of the following points lies inside, outside or on the circle.\n\n\\textbf{(a)}\\quad \\(C(-9, 4)\\)\n\n\\textbf{(b)}\\quad \\(D(13, 12)\\)\n\n\\textbf{(c)}\\quad \\(E(-3, -4)\\)\n\n\\textbf{(d)}\\quad \\(F(12, -3)\\)",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S1-Q32": {
+  "zh-HK": {
+   "replaces": "consolidation-86acb2728ff23304ad4ba38f.webp",
+   "question": "已知 \\(A\\) 和 \\(B\\) 兩點的坐標分別是 \\((1, 7)\\) 和 \\((5, 3)\\)。把 \\(A\\) 繞原點 \\(O\\) 按逆時針方向旋轉 \\(90^\\circ\\) 至 \\(A'\\)。把 \\(B\\) 繞原點 \\(O\\) 按順時針方向旋轉 \\(90^\\circ\\) 至 \\(B'\\)。\n\n\\textbf{(a)}\\quad 求 \\(A'\\) 和 \\(B'\\) 的坐標。\n\n\\textbf{(b)}\\quad 家瑤宣稱四邊形 \\(AA'BB'\\) 的周界大於 \\(36\\) 單位。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-eb06ad253cb44b23b6bba2c9.webp",
+   "question": "The coordinates of points \\(A\\) and \\(B\\) are \\((1, 7)\\) and \\((5, 3)\\) respectively. \\(A\\) is rotated anti-clockwise about the origin \\(O\\) through \\(90^\\circ\\) to \\(A'\\). \\(B\\) is rotated clockwise about \\(O\\) through \\(90^\\circ\\) to \\(B'\\).\n\n\\textbf{(a)}\\quad Find the coordinates of \\(A'\\) and \\(B'\\).\n\n\\textbf{(b)}\\quad Doris claims that the perimeter of quadrilateral \\(AA'BB'\\) is greater than \\(36\\) units. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ }
+}

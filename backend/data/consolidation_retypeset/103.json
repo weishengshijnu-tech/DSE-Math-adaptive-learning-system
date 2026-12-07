@@ -1,0 +1,122 @@
+{
+ "C3A-06-S1-Q1": {
+  "en": {
+   "replaces": "consolidation-07fb807a89a6e74097a217f8.webp",
+   "question": "\\includegraphics[width=162px]{consolidation-2e147123a853a44496348e7b.webp}\n\nIn the figure, \\(D\\) is a point lying on \\(AB\\) such that \\(CD\\) is a median of \\(\\triangle ABC\\). If \\(AB = BC\\), \\(AC = 14 \\text{ cm}\\) and \\(AD = 9 \\text{ cm}\\), find the perimeter of \\(\\triangle ABC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-2e147123a853a44496348e7b.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q10": {
+  "en": {
+   "replaces": "consolidation-0b2de1241a63c5032f7f31d9.webp",
+   "question": "\\includegraphics[width=174px]{consolidation-cf1e2d79551eea6e018a564b.webp}\n\nIn the figure, \\(D\\) is a point lying on \\(BC\\) such that \\(AD\\) is an altitude of \\(\\triangle ABC\\). If \\(AB\\) is an altitude of \\(\\triangle ABC\\), prove that \\(\\angle ACB = \\angle BAD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-cf1e2d79551eea6e018a564b.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q11": {
+  "en": {
+   "replaces": "consolidation-7dc1621b1a7f39e1305f0d83.webp",
+   "question": "\\includegraphics[width=180px]{consolidation-eecfb2429bf1570062c5d621.webp}\n\nIn the figure, \\(D\\) is a point lying on \\(BC\\) such that \\(AD\\) is a median of \\(\\triangle ABC\\). It is given that \\(\\angle ABD = \\angle BAD\\). Prove that \\(AB\\) is an altitude of \\(\\triangle ABC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-eecfb2429bf1570062c5d621.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q12": {
+  "en": {
+   "replaces": "consolidation-de961308c8d6a7f587ba3d4e.webp",
+   "question": "\\includegraphics[width=157px]{consolidation-6044ed4189c93a119fa66f35.webp}\n\nIn the figure, \\(AD \\parallel BC\\) and \\(AD = CD\\).\n\n(a) Prove that \\(AC\\) is the angle bisector of \\(\\angle BCD\\).\n\n(b) If \\(\\angle ADC = 112^\\circ\\) and \\(\\angle BAC = 56^\\circ\\), find \\(\\angle ABC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-6044ed4189c93a119fa66f35.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q13": {
+  "en": {
+   "replaces": "consolidation-27389be10337671bdef870cd.webp",
+   "question": "\\includegraphics[width=101px]{consolidation-96084dbbd109446d3a35b524.webp}\n\nIn the figure, \\(\\triangle ABC\\) is a right-angled triangle with \\(\\angle ACB = 90^\\circ\\). \\(D\\) is a point lying on \\(AB\\) such that \\(\\triangle BDC\\) is an equilateral triangle. Is \\(CD\\) a median of \\(\\triangle ABC\\)? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-96084dbbd109446d3a35b524.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q14": {
+  "en": {
+   "replaces": "consolidation-cd87174c6c6f3c174982cbcf.webp",
+   "question": "\\includegraphics[width=201px]{consolidation-b61787d85b4fe80261a02e66.webp}\n\nIn the figure, \\(D\\) is a point lying on \\(AC\\) such that \\(BD\\) is the angle bisector of \\(\\angle ABC\\). It is given that \\(AC = BC\\) and \\(BD = CD\\). Prove that \\(\\triangle ABD\\) is an isosceles triangle.",
+   "options": null,
+   "figures": [
+    "consolidation-b61787d85b4fe80261a02e66.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q15": {
+  "en": {
+   "replaces": "consolidation-4ec0008bc930f28be8262df6.webp",
+   "question": "\\includegraphics[width=139px]{consolidation-cb5073ec73f652f673ee33a8.webp}\n\nIn the figure, \\(AC\\) and \\(DF\\) intersect at \\(E\\). \\(B\\) is a point lying on \\(DF\\) such that \\(BE = DE\\) and \\(AD \\parallel BC\\).\n\n(a) Prove that \\(\\triangle AED \\cong \\triangle CEB\\).\n\n(b) Prove that \\(EF\\) is a median of \\(\\triangle AFC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-cb5073ec73f652f673ee33a8.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q16": {
+  "en": {
+   "replaces": "consolidation-4e0b1acf2784ab8c24b998fa.webp",
+   "question": "\\includegraphics[width=162px]{consolidation-84db624bdd4caa0c96d97fdd.webp}\n\nIn the figure, \\(D\\) is a point lying on \\(AC\\) such that \\(BD\\) is the angle bisector of \\(\\angle ABC\\). It is given that \\(\\angle ADB = \\angle CDB\\). Prove that \\(BD\\) is the perpendicular bisector of \\(AC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-84db624bdd4caa0c96d97fdd.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q17": {
+  "en": {
+   "replaces": "consolidation-12721936bb80ebabaeb2fbee.webp",
+   "question": "\\includegraphics[width=180px]{consolidation-87016d855ad767abd46e5b8d.webp}\n\nIn the figure, \\(D\\) is a point lying on \\(AB\\) such that \\(CD\\) is the angle bisector of \\(\\angle ACB\\). \\(E\\) is a point lying on \\(BC\\) such that \\(AE\\) is an altitude of \\(\\triangle ABC\\). \\(AE\\) and \\(CD\\) intersect at \\(F\\). It is given that \\(\\angle ABC = 57^\\circ\\) and \\(\\angle AFC = 124^\\circ\\). Find \\(\\angle BAC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-87016d855ad767abd46e5b8d.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q18": {
+  "en": {
+   "replaces": "consolidation-c391213bab1597f4c670e443.webp",
+   "question": "\\includegraphics[width=178px]{consolidation-adabe041c76b58f465d06dc9.webp}\n\nIn the figure, \\(D\\) is a point lying on \\(AB\\) such that \\(CD\\) is the angle bisector of \\(\\angle ACB\\). \\(E\\) is a point lying on \\(BC\\) such that \\(\\angle BDE = 46^\\circ\\). If \\(\\angle ACD = 37^\\circ\\) and \\(\\angle BAC = 62^\\circ\\), is \\(DE\\) an altitude of \\(\\triangle BCD\\)? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-adabe041c76b58f465d06dc9.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q19": {
+  "en": {
+   "replaces": "consolidation-60899b160d7a8b46b4c9694d.webp",
+   "question": "\\includegraphics[width=183px]{consolidation-62055feeae49e58031625e11.webp}\n\nIn the figure, \\(AD\\) and \\(BD\\) are the angle bisectors of \\(\\angle BAC\\) and \\(\\angle ABC\\) respectively. If \\(\\angle ACB = 48^\\circ\\), find \\(\\angle ADB\\).",
+   "options": null,
+   "figures": [
+    "consolidation-62055feeae49e58031625e11.webp"
+   ]
+  }
+ },
+ "C3A-06-S1-Q2": {
+  "en": {
+   "replaces": "consolidation-f3846633a9147b65027f86dc.webp",
+   "question": "\\includegraphics[width=177px]{consolidation-5be5d448116167d68cf28153.webp}\n\nIn the figure, \\(D\\) is a point lying on \\(AC\\) such that \\(BD\\) is a median of \\(\\triangle ABC\\). It is given that the perimeter of \\(\\triangle ABC\\) is \\(33 \\text{ cm}\\). If \\(AC = BC\\) and \\(AB = 15 \\text{ cm}\\), find \\(AD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-5be5d448116167d68cf28153.webp"
+   ]
+  }
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "MIF2e-2A-1.2-S2-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-b3f3e5e288870da7f06890d3.webp",
+   "question": "圖中，\\(ADC\\) 和 \\(BEC\\) 都是直線。寫出一對相似三角形的名稱，並說明理由。\n\n\\includegraphics[width=242px]{consolidation-e0c51262a3ed1d2c06a3d0d8.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e0c51262a3ed1d2c06a3d0d8.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a7cc89dc3229e9b78ff410c1.webp",
+   "question": "In the figure, \\(ADC\\) and \\(BEC\\) are straight lines. Name a pair of similar triangles and give reasons.\n\n\\includegraphics[width=254px]{consolidation-88061d89aff98f8be64576c8.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-88061d89aff98f8be64576c8.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S2-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-2b8927da03a665effa1ed353.webp",
+   "question": "圖中，\\(ABC\\) 和 \\(CDE\\) 都是直線。\\(AD\\) 與 \\(EB\\) 相交於 \\(F\\)。\n\n\\includegraphics[width=159px]{consolidation-3dd89a25997defca817bf31a.webp}\n\n(a) \\(\\triangle ACD\\) 與 \\(\\triangle ECB\\) 是否相似？若是，試說明理由。\n\n(b) \\(\\triangle ABF\\) 與 \\(\\triangle EDF\\) 是否相似？若是，試說明理由。",
+   "options": null,
+   "figures": [
+    "consolidation-3dd89a25997defca817bf31a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5522b4c8ca1142b84e23e600.webp",
+   "question": "In the figure, \\(ABC\\) and \\(CDE\\) are straight lines. \\(AD\\) and \\(EB\\) intersect at \\(F\\).\n\n\\includegraphics[width=159px]{consolidation-cebdeef0bccc6ee28b7ee821.webp}\n\n(a) Are \\(\\triangle ACD\\) and \\(\\triangle ECB\\) similar? If they are, give reasons.\n\n(b) Are \\(\\triangle ABF\\) and \\(\\triangle EDF\\) similar? If they are, give reasons.",
+   "options": null,
+   "figures": [
+    "consolidation-cebdeef0bccc6ee28b7ee821.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S2-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-5537dae49a03960807f9ece5.webp",
+   "question": "圖中，\\(ABC\\) 和 \\(CDE\\) 都是直線。\\(AD\\) 與 \\(EB\\) 相交於 \\(F\\)。\\(\\angle CBE = \\angle CDA = 73^\\circ\\) 及 \\(AC \\perp CE\\)。判斷 \\(\\triangle ABF\\) 與 \\(\\triangle EDF\\) 是否相似，並說明理由。\n\n\\includegraphics[width=175px]{consolidation-3ecd2c59ca8ab3983099544e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3ecd2c59ca8ab3983099544e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-652b2787cf2a86f44dc2a31b.webp",
+   "question": "In the figure, \\(ABC\\) and \\(CDE\\) are straight lines. \\(AD\\) and \\(EB\\) intersect at \\(F\\). \\(\\angle CBE = \\angle CDA = 73^\\circ\\) and \\(AC \\perp CE\\). Determine whether \\(\\triangle ABF\\) and \\(\\triangle EDF\\) are similar. Give reasons.\n\n\\includegraphics[width=175px]{consolidation-9cd406c7f7b8b5976c2fa2f7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9cd406c7f7b8b5976c2fa2f7.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S2-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-b8ca3c3894f0098a8ea3cc64.webp",
+   "question": "圖中，\\(ADC\\) 和 \\(BEC\\) 都是直線。\\(\\angle ADB = 102^\\circ\\)、\\(\\angle BAD = 50^\\circ\\)、\\(\\angle BED = 78^\\circ\\) 及 \\(\\angle CDE = 26^\\circ\\)。寫出一對相似三角形的名稱，並說明理由。\n\n\\includegraphics[width=138px]{consolidation-6d8bce0cd96365a2df5f4cd6.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6d8bce0cd96365a2df5f4cd6.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-579d86f73aa443209fb13a8d.webp",
+   "question": "In the figure, \\(ADC\\) and \\(BEC\\) are straight lines. \\(\\angle ADB = 102^\\circ\\), \\(\\angle BAD = 50^\\circ\\), \\(\\angle BED = 78^\\circ\\) and \\(\\angle CDE = 26^\\circ\\). Name a pair of similar triangles and give reasons.\n\n\\includegraphics[width=138px]{consolidation-8cd9f711981895f4a9050821.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8cd9f711981895f4a9050821.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S2-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-bde57c206b8d9b4f5fd674e9.webp",
+   "question": "圖中，\\(PR\\) 與 \\(SQ\\) 相交於 \\(T\\)。\\(\\angle PQR = \\angle QRS\\)。\\(PQ = 25\\)、\\(QR = 15\\) 及 \\(SR = 9\\)。\n\n\\includegraphics[width=189px]{consolidation-b3563dd5b5a35bb804022d27.webp}\n\n(a) 判斷 \\(\\triangle PQR\\) 與 \\(\\triangle QRS\\) 是否相似，並說明理由。\n\n(b) 判斷 \\(\\triangle PQR\\) 與 \\(\\triangle QTR\\) 是否相似，並說明理由。",
+   "options": null,
+   "figures": [
+    "consolidation-b3563dd5b5a35bb804022d27.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ac6bc1fb7d72e122f769ea7b.webp",
+   "question": "In the figure, \\(PR\\) and \\(SQ\\) intersect at \\(T\\). \\(\\angle PQR = \\angle QRS\\). \\(PQ = 25\\), \\(QR = 15\\) and \\(SR = 9\\).\n\n\\includegraphics[width=189px]{consolidation-0c86a542e22bc40d2812cde2.webp}\n\n(a) Determine whether \\(\\triangle PQR\\) and \\(\\triangle QRS\\) are similar. Give reasons.\n\n(b) Determine whether \\(\\triangle PQR\\) and \\(\\triangle QTR\\) are similar. Give reasons.",
+   "options": null,
+   "figures": [
+    "consolidation-0c86a542e22bc40d2812cde2.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S2-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-ee6ba8367824ee75f9cec489.webp",
+   "question": "下列各題中，寫出一對相似三角形的名稱，並說明理由。\n\n\\includegraphics[width=370px]{consolidation-2e4fa3952965bf2272bad903.webp}\n\n\\(PRS\\) 和 \\(QRT\\) 都是直線。",
+   "options": null,
+   "figures": [
+    "consolidation-2e4fa3952965bf2272bad903.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-75448f52668eca61d805ea42.webp",
+   "question": "In each of the following, name a pair of similar triangles and give reasons.\n\n\\includegraphics[width=322px]{consolidation-884c785f8c6b637a56d5dd7b.webp}\n\n\\(PRS\\) and \\(QRT\\) are straight lines.",
+   "options": null,
+   "figures": [
+    "consolidation-884c785f8c6b637a56d5dd7b.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S2-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-73d2031c92be515117be0bfb.webp",
+   "question": "下列各題中，寫出一對相似三角形的名稱，並說明理由。\n\n\\includegraphics[width=329px]{consolidation-507cdd0c0821c5c758654877.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-507cdd0c0821c5c758654877.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e9a08d0d07fcd8603d0d67bb.webp",
+   "question": "In each of the following, name a pair of similar triangles and give reasons.\n\n\\includegraphics[width=285px]{consolidation-0b1887fc954be96303e9719f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0b1887fc954be96303e9719f.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S2-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-a846f911f2a2b34d54b63d16.webp",
+   "question": "下列各題中，寫出一對相似三角形的名稱，並說明理由。\n\n\\includegraphics[width=247px]{consolidation-98fd5da2b5e3ddbc73520fbd.webp}\n\n\\(PQR\\) 和 \\(PTS\\) 都是直線。",
+   "options": null,
+   "figures": [
+    "consolidation-98fd5da2b5e3ddbc73520fbd.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7bf9daf8c9284eec7db66ed1.webp",
+   "question": "In each of the following, name a pair of similar triangles and give reasons.\n\n\\includegraphics[width=212px]{consolidation-e19a39762b7a267d3ac0bcc4.webp}\n\n\\(PQR\\) and \\(PTS\\) are straight lines.",
+   "options": null,
+   "figures": [
+    "consolidation-e19a39762b7a267d3ac0bcc4.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S2-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-ea76143bf4139f7eba8c09cc.webp",
+   "question": "下列各題中，寫出一對相似三角形的名稱，並說明理由。\n\n\\includegraphics[width=193px]{consolidation-8de283ee0f6da64dc9dd676d.webp}\n\n\\(BED\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-8de283ee0f6da64dc9dd676d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1ec0ee093267984761e9cbbe.webp",
+   "question": "In each of the following, name a pair of similar triangles and give reasons.\n\n\\includegraphics[width=168px]{consolidation-756de9be4a1d6d5259e30cd2.webp}\n\n\\(BED\\) is a straight line.",
+   "options": null,
+   "figures": [
+    "consolidation-756de9be4a1d6d5259e30cd2.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S2-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-9c11170df9c53b99a9fd660a.webp",
+   "question": "下列各題中，寫出一對相似三角形的名稱，並說明理由。\n\n\\includegraphics[width=312px]{consolidation-d380c4034140a4bec3b9ce4a.webp}\n\n\\(BCD\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-d380c4034140a4bec3b9ce4a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-bae834e009cbe1f07f0ced88.webp",
+   "question": "In each of the following, name a pair of similar triangles and give reasons.\n\n\\includegraphics[width=268px]{consolidation-a306445cf897261c8aaf8810.webp}\n\n\\(BCD\\) is a straight line.",
+   "options": null,
+   "figures": [
+    "consolidation-a306445cf897261c8aaf8810.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S2-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-9d8a19877be1867c400b1514.webp",
+   "question": "下列各題中，寫出一對相似三角形的名稱，並說明理由。\n\n\\includegraphics[width=255px]{consolidation-456f750dc645f7b650290da3.webp}\n\n\\(PTR\\) 和 \\(QTS\\) 都是直線。",
+   "options": null,
+   "figures": [
+    "consolidation-456f750dc645f7b650290da3.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-baf5d59d7e8c3690a8ff4183.webp",
+   "question": "In each of the following, name a pair of similar triangles and give reasons.\n\n\\includegraphics[width=220px]{consolidation-c20153e8fb09727f02b908e1.webp}\n\n\\(PTR\\) and \\(QTS\\) are straight lines.",
+   "options": null,
+   "figures": [
+    "consolidation-c20153e8fb09727f02b908e1.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S2-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-da91ea6ae22252d13f68c46a.webp",
+   "question": "下列各題中，寫出一對相似三角形的名稱，並說明理由。\n\n\\includegraphics[width=317px]{consolidation-b6be08306cc4a2c8570d5bc3.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b6be08306cc4a2c8570d5bc3.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-33f309e27fe018101a5f08b7.webp",
+   "question": "In each of the following, name a pair of similar triangles and give reasons.\n\n\\includegraphics[width=273px]{consolidation-702b197357f97fadb30cdf1e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-702b197357f97fadb30cdf1e.webp"
+   ]
+  }
+ }
+}

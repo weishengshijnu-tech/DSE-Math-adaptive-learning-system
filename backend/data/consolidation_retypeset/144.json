@@ -1,0 +1,252 @@
+{
+ "C3B-09-S3-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-eb7d7960a8b6b435912f297a.webp",
+   "question": "以下各題中，對於所給的四點，證明 \\(PQ \\perp RS\\)。\n\n(a) \\(P(-7, 4)\\)、\\(Q(-10, -5)\\)、\\(R(4, 6)\\)、\\(S(13, 3)\\)\n\n(b) \\(P(-22, 6)\\)、\\(Q(-7, -4)\\)、\\(R(-13, 0)\\)、\\(S(1, 21)\\)\n\n(c) \\(P(21, 38)\\)、\\(Q(-19, 13)\\)、\\(R(-16, -1)\\)、\\(S(9, -41)\\)\n\n(d) \\(P(-5m, 2n)\\)、\\(Q(-m, -6n)\\)、\\(R(-8n, -5m)\\)、\\(S(4n, m)\\)，其中 \\(m\\) 和 \\(n\\) 是非零常數。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-85583ab18174f11769c8f926.webp",
+   "question": "For each of the following four given points, prove that \\(PQ \\perp RS\\).\n\n(a) \\(P(-7, 4)\\), \\(Q(-10, -5)\\), \\(R(4, 6)\\), \\(S(13, 3)\\)\n\n(b) \\(P(-22, 6)\\), \\(Q(-7, -4)\\), \\(R(-13, 0)\\), \\(S(1, 21)\\)\n\n(c) \\(P(21, 38)\\), \\(Q(-19, 13)\\), \\(R(-16, -1)\\), \\(S(9, -41)\\)\n\n(d) \\(P(-5m, 2n)\\), \\(Q(-m, -6n)\\), \\(R(-8n, -5m)\\), \\(S(4n, m)\\), where \\(m\\) and \\(n\\) are non-zero constants.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q40": {
+  "zh-HK": {
+   "replaces": "consolidation-24780e96fdab543648a42454.webp",
+   "question": "下列哪一組點對於 \\(AB \\parallel CD\\) 正確？",
+   "options": {
+    "A": "\\(A(-2, 8)\\)、\\(B(3, 5)\\)、\\(C(-4, 10)\\) 和 \\(D(7, 4)\\)",
+    "B": "\\(A(3, 4)\\)、\\(B(-4, -5)\\)、\\(C(14, 6)\\) 和 \\(D(0, -12)\\)",
+    "C": "\\(A(-4, 3)\\)、\\(B(1, 2)\\)、\\(C(-3, -2)\\) 和 \\(D(-1, 8)\\)",
+    "D": "\\(A(-16, 6)\\)、\\(B(-17, -3)\\)、\\(C(5, 12)\\) 和 \\(D(7, -6)\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-f0196861cb80fe1a0e70332f.webp",
+   "question": "Which of the following sets of points is correct for \\(AB \\parallel CD\\)?",
+   "options": {
+    "A": "\\(A(-2, 8)\\), \\(B(3, 5)\\), \\(C(-4, 10)\\) and \\(D(7, 4)\\)",
+    "B": "\\(A(3, 4)\\), \\(B(-4, -5)\\), \\(C(14, 6)\\) and \\(D(0, -12)\\)",
+    "C": "\\(A(-4, 3)\\), \\(B(1, 2)\\), \\(C(-3, -2)\\) and \\(D(-1, 8)\\)",
+    "D": "\\(A(-16, 6)\\), \\(B(-17, -3)\\), \\(C(5, 12)\\) and \\(D(7, -6)\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q41": {
+  "zh-HK": {
+   "replaces": "consolidation-52034cbac1d8a2ce3ef9a87b.webp",
+   "question": "下列哪一組點對於 \\(KL \\perp MN\\) 正確？",
+   "options": {
+    "A": "\\(K(-10, 5)\\)、\\(L(-7, -3)\\)、\\(M(-5, 1)\\) 和 \\(N(4, 6)\\)",
+    "B": "\\(K(1, 2)\\)、\\(L(9, 1)\\)、\\(M(3, 5)\\) 和 \\(N(19, 3)\\)",
+    "C": "\\(K(20, 11)\\)、\\(L(19, 6)\\)、\\(M(-4, 5)\\) 和 \\(N(-29, 0)\\)",
+    "D": "\\(K(5, 11)\\)、\\(L(-1, -3)\\)、\\(M(-7, -17)\\) 和 \\(N(14, -26)\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-59760f0379c1362347a7959b.webp",
+   "question": "Which of the following sets of points is correct for \\(KL \\perp MN\\)?",
+   "options": {
+    "A": "\\(K(-10, 5)\\), \\(L(-7, -3)\\), \\(M(-5, 1)\\) and \\(N(4, 6)\\)",
+    "B": "\\(K(1, 2)\\), \\(L(9, 1)\\), \\(M(3, 5)\\) and \\(N(19, 3)\\)",
+    "C": "\\(K(20, 11)\\), \\(L(19, 6)\\), \\(M(-4, 5)\\) and \\(N(-29, 0)\\)",
+    "D": "\\(K(5, 11)\\), \\(L(-1, -3)\\), \\(M(-7, -17)\\) and \\(N(14, -26)\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q42": {
+  "zh-HK": {
+   "replaces": "consolidation-4cdaa784a0ee28c97b524d5d.webp",
+   "question": "已知點 \\(P(-5, 2)\\)、\\(Q(-8, -4)\\)、\\(R(4, -2)\\) 和 \\(S\\) 是平行四邊形 \\(PQRS\\) 的頂點。求 \\(S\\) 的坐標。",
+   "options": {
+    "A": "\\((6, 4)\\)",
+    "B": "\\((7, 4)\\)",
+    "C": "\\((7, 5)\\)",
+    "D": "\\((8, 5)\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-7cd0bc39497a14d67fdb4a71.webp",
+   "question": "It is given that the points \\(P(-5, 2)\\), \\(Q(-8, -4)\\), \\(R(4, -2)\\) and \\(S\\) are the vertices of parallelogram \\(PQRS\\). Find the coordinates of \\(S\\).",
+   "options": {
+    "A": "\\((6, 4)\\)",
+    "B": "\\((7, 4)\\)",
+    "C": "\\((7, 5)\\)",
+    "D": "\\((8, 5)\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q43": {
+  "zh-HK": {
+   "replaces": "consolidation-0c4c94eb1a78fd57092755cc.webp",
+   "question": "\\includegraphics[width=216px]{consolidation-de6825b68f85294eb084cf5f.webp}\n\n圖中，若 \\(AC \\parallel DE\\)，則 \\(\\triangle ABC\\) 的面積是",
+   "options": {
+    "A": "88 平方單位",
+    "B": "80 平方單位",
+    "C": "44 平方單位",
+    "D": "40 平方單位"
+   },
+   "figures": [
+    "consolidation-de6825b68f85294eb084cf5f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-58be75fc8c7f8b2e21d76670.webp",
+   "question": "\\includegraphics[width=216px]{consolidation-d0ad1ec3af065c5abd8f9993.webp}\n\nIn the figure, if \\(AC \\parallel DE\\), then the area of \\(\\triangle ABC\\) is",
+   "options": {
+    "A": "88 sq. units",
+    "B": "80 sq. units",
+    "C": "44 sq. units",
+    "D": "40 sq. units"
+   },
+   "figures": [
+    "consolidation-d0ad1ec3af065c5abd8f9993.webp"
+   ]
+  }
+ },
+ "C3B-09-S3-Q44": {
+  "zh-HK": {
+   "replaces": "consolidation-ecb71dde73234e95bcecd915.webp",
+   "question": "點 \\(A(-20, 30)\\)、\\(B(-30, -25)\\) 和 \\(C(40, -15)\\) 是 \\(\\triangle ABC\\) 的頂點。\\(AC\\) 與 \\(y\\) 軸相交於 \\(D\\)。下列何者正確？\n\nI. \\(BD\\) 是 \\(\\triangle ABC\\) 的一條高線。\n\nII. \\(\\triangle ABC\\) 的面積是 1875 平方單位。\n\nIII. \\(\\angle ACB = 45^\\circ\\)",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-cdc0c8e2c2e5d53142536251.webp",
+   "question": "The points \\(A(-20, 30)\\), \\(B(-30, -25)\\) and \\(C(40, -15)\\) are the vertices of \\(\\triangle ABC\\). \\(AC\\) cuts the \\(y\\)-axis at \\(D\\).\n\nWhich of the following statements are true?\n\nI. \\(BD\\) is an altitude of \\(\\triangle ABC\\).\n\nII. The area of \\(\\triangle ABC\\) is 1875 sq. units.\n\nIII. \\(\\angle ACB = 45^\\circ\\)",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-b2a8d5a27d6c1bd9c93a44fc.webp",
+   "question": "以下各題中，判斷 \\(L_5\\) 是否平行於 \\(L_6\\)。\n\n(a)\n\n\\includegraphics[width=220px]{consolidation-62c465a3870b25c5dfbec047.webp}\n\n(b)\n\n\\includegraphics[width=238px]{consolidation-3e4033362e620d276c95ca91.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-62c465a3870b25c5dfbec047.webp",
+    "consolidation-3e4033362e620d276c95ca91.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a264f23b88a3c25571956a3e.webp",
+   "question": "In each of the following, determine whether \\(L_5 \\parallel L_6\\) holds.\n\n(a)\n\n\\includegraphics[width=220px]{consolidation-29076719cbe4f822af31b30c.webp}\n\n(b)\n\n\\includegraphics[width=245px]{consolidation-444a1012312bee209010f4be.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-29076719cbe4f822af31b30c.webp",
+    "consolidation-444a1012312bee209010f4be.webp"
+   ]
+  }
+ },
+ "C3B-09-S3-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-97ba501175b151668df5f0b5.webp",
+   "question": "以下各題中，判斷 \\(L_7\\) 是否垂直於 \\(L_8\\)。\n\n(a)\n\n\\includegraphics[width=234px]{consolidation-f857633904d1250213e13647.webp}\n\n(b)\n\n\\includegraphics[width=192px]{consolidation-48bb85eb0a8ce49c7c56ccf5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f857633904d1250213e13647.webp",
+    "consolidation-48bb85eb0a8ce49c7c56ccf5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2fcf6989a389615e092d38ee.webp",
+   "question": "In each of the following, determine whether \\(L_7 \\perp L_8\\) holds.\n\n(a)\n\n\\includegraphics[width=234px]{consolidation-3e551a4ed3d5bfc05281519f.webp}\n\n(b)\n\n\\includegraphics[width=195px]{consolidation-6509982ede6241d76b7d141c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3e551a4ed3d5bfc05281519f.webp",
+    "consolidation-6509982ede6241d76b7d141c.webp"
+   ]
+  }
+ },
+ "C3B-09-S3-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-ef1943973335c03e5cd4d8e2.webp",
+   "question": "以下各題中，\\(AB \\parallel CD\\)。求 \\(C\\) 的坐標。\n\n(a)\n\n\\includegraphics[width=210px]{consolidation-a02f27d12f634d063a6604a5.webp}\n\n(b)\n\n\\includegraphics[width=243px]{consolidation-201a4d8de3156b35d91fd81b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a02f27d12f634d063a6604a5.webp",
+    "consolidation-201a4d8de3156b35d91fd81b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0cbb6cb16f08a44fe9855679.webp",
+   "question": "In each of the following, \\(AB \\parallel CD\\). Find the coordinates of \\(C\\).\n\n(a)\n\n\\includegraphics[width=210px]{consolidation-b5ab0680da1227349234e83c.webp}\n\n(b)\n\n\\includegraphics[width=245px]{consolidation-cf7b6e1fb4e028df95e980fb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b5ab0680da1227349234e83c.webp",
+    "consolidation-cf7b6e1fb4e028df95e980fb.webp"
+   ]
+  }
+ },
+ "C3B-09-S3-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-41371641febb8814d84ac357.webp",
+   "question": "以下各題中，\\(PQ \\perp RS\\)。求 \\(S\\) 的坐標。\n\n(a)\n\n\\includegraphics[width=248px]{consolidation-7101ba71c91bb605b36f1333.webp}\n\n(b)\n\n\\includegraphics[width=293px]{consolidation-c85644c1a2faf1d2f8bada47.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7101ba71c91bb605b36f1333.webp",
+    "consolidation-c85644c1a2faf1d2f8bada47.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-4434534176bbd243cabb74a4.webp",
+   "question": "In each of the following, \\(PQ \\perp RS\\). Find the coordinates of \\(S\\).\n\n(a)\n\n\\includegraphics[width=248px]{consolidation-be5697a12ac4b0ee363ac39a.webp}\n\n(b)\n\n\\includegraphics[width=293px]{consolidation-953d49bbcd1266cf9ce838ad.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-be5697a12ac4b0ee363ac39a.webp",
+    "consolidation-953d49bbcd1266cf9ce838ad.webp"
+   ]
+  }
+ },
+ "C3B-09-S3-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-81388a374cf123c7fb1d53f2.webp",
+   "question": "已知點 \\(E\\)、\\(F\\)、\\(G\\) 和 \\(H\\) 的坐標分別是 \\((1, 2)\\)、\\((f, -1)\\)、\\((-8, 5)\\) 和 \\((7, -4)\\)，其中 \\(f\\) 是常數。若 \\(EF \\parallel GH\\)，求 \\(f\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-44e8efb6970398e3524cb22a.webp",
+   "question": "The coordinates of points \\(E\\), \\(F\\), \\(G\\) and \\(H\\) are \\((1, 2)\\), \\((f, -1)\\), \\((-8, 5)\\) and \\((7, -4)\\) respectively, where \\(f\\) is a constant. If \\(EF \\parallel GH\\), find the value of \\(f\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S4-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-974ccd07c6c142f1d0202652.webp",
+   "question": "以下各題中，\\(M\\) 是線段 \\(AB\\) 的中點。求 \\(M\\) 的坐標。\n\n\\includegraphics[width=227px]{consolidation-be1c33072b0c7cd228f769ce.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-be1c33072b0c7cd228f769ce.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-10a418186beebb72c697e17f.webp",
+   "question": "In each of the following, \\(M\\) is the mid-point of the line segment \\(AB\\). Find the coordinates of \\(M\\).\n\n\\includegraphics[width=224px]{consolidation-3cb567c788498736c9c68777.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3cb567c788498736c9c68777.webp"
+   ]
+  }
+ }
+}

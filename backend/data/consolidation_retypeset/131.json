@@ -1,0 +1,240 @@
+{
+ "C3B-08-S3-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-4f004db30928ac8f034f26dc.webp",
+   "question": "圖中所示為位於同一個水平地面上的一幢直立建築物 \\(AB\\) 和一間商店 \\(MN\\)。已知由 \\(A\\) 測得商店 \\(MN\\) 的頂部 \\(M\\) 的俯角是 \\(36^\\circ\\)，而由 \\(M\\) 測得建築物 \\(AB\\) 的底部的俯角是 \\(16^\\circ\\)。若建築物 \\(AB\\) 的高度是 \\(25\\text{ m}\\)，求商店 \\(MN\\) 的高度。\n\n\\includegraphics[width=174px]{consolidation-9040900a714ab5860a0879c9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9040900a714ab5860a0879c9.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-fce075854e0afc11d0f4b91f.webp",
+   "question": "The figure shows a vertical building \\(AB\\) and a shop \\(MN\\) standing on the same horizontal ground. It is given that the angle of depression of the top \\(M\\) of the shop \\(MN\\) from \\(A\\) is \\(36^\\circ\\) while the angle of depression of the bottom \\(B\\) of the building \\(AB\\) from \\(M\\) is \\(16^\\circ\\). If the height of the building \\(AB\\) is \\(25\\text{ m}\\), find the height of the shop \\(MN\\).\n\n\\includegraphics[width=174px]{consolidation-caaa17e5e00f68936ea20f10.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-caaa17e5e00f68936ea20f10.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-39dfbc602c680964da21a3a2.webp",
+   "question": "圖中，\\(PQ\\) 是一盆高 \\(28\\text{ cm}\\) 的盆栽，它被放在一張桌子 \\(QR\\) 的桌面上。\\(R\\) 是水平地面上的一點，它位於 \\(Q\\) 的正下方。已知 \\(P\\)、\\(Q\\) 和 \\(R\\) 位於同一條直線上。\\(A\\) 是在同一個水平地面上的另外一點，使由 \\(A\\) 測得 \\(P\\) 和 \\(Q\\) 的仰角分別是 \\(34^\\circ\\) 和 \\(22^\\circ\\)。求桌子 \\(QR\\) 的高度。\n\n\\includegraphics[width=149px]{consolidation-16c85db32af8a4e4012abd89.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-16c85db32af8a4e4012abd89.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f3d622d26a2cd9af7af71595.webp",
+   "question": "In the figure, \\(PQ\\) is a potted plant of height \\(28\\text{ cm}\\) and it is placed on the top of a table \\(QR\\). \\(R\\) is a point lying on the horizontal ground which is vertically below \\(Q\\). It is given that \\(P\\), \\(Q\\) and \\(R\\) lie on a straight line. \\(A\\) is another point on the same horizontal ground such that the angles of elevation of \\(P\\) and \\(Q\\) from \\(A\\) are \\(34^\\circ\\) and \\(22^\\circ\\) respectively. Find the height of the table \\(QR\\).\n\n\\includegraphics[width=163px]{consolidation-350cf03df0f98409650a54a9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-350cf03df0f98409650a54a9.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-482c3aaed3447a09c91f3350.webp",
+   "question": "\\(AB\\) 和 \\(CD\\) 是兩幢相距 \\(55\\text{ m}\\) 的直立建築物。\\(A\\) 和 \\(C\\) 是兩幢建築物的頂部。由 \\(B\\) 測得 \\(C\\) 的仰角是 \\(50^\\circ\\)，而由 \\(A\\) 測得 \\(D\\) 的俯角是 \\(56^\\circ\\)。求由 \\(C\\) 測得 \\(A\\) 的仰角。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-b25511536d8a3d0be64767fc.webp",
+   "question": "\\(AB\\) and \\(CD\\) are two vertical buildings \\(55\\text{ m}\\) apart. \\(A\\) and \\(C\\) are the tops of the buildings. The angle of elevation of \\(C\\) from \\(B\\) is \\(50^\\circ\\) and the angle of depression of \\(D\\) from \\(A\\) is \\(56^\\circ\\). Find the angle of elevation of \\(A\\) from \\(C\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-08-S3-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-47fa32b66f1bcee8aadbc535.webp",
+   "question": "圖中，\\(PQ\\) 是水平地面上一幢直立的建築物。\\(A\\) 是 \\(PQ\\) 上的一點，使 \\(3PA = AQ\\)。\\(S\\) 是與 \\(Q\\) 在同一個水平地面上的一點，使由 \\(A\\) 測得 \\(S\\) 的俯角是 \\(37^\\circ\\)。求由 \\(P\\) 測得 \\(S\\) 的俯角。\n\n\\includegraphics[width=164px]{consolidation-468207d52cad1fd439bda8aa.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-468207d52cad1fd439bda8aa.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2826aab9bc276f8babf03f20.webp",
+   "question": "In the figure, \\(PQ\\) is a vertical building standing on the horizontal ground. \\(A\\) is a point on \\(PQ\\) such that \\(3PA = AQ\\). \\(S\\) is a point on the same horizontal ground as \\(Q\\) such that the angle of depression of \\(S\\) from \\(A\\) is \\(37^\\circ\\). Find the angle of depression of \\(S\\) from \\(P\\).\n\n\\includegraphics[width=171px]{consolidation-3705d5d9174e8fb2ccb67c1c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3705d5d9174e8fb2ccb67c1c.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-ee9651cef2fdaa1f881dfa93.webp",
+   "question": "一根直立柱子 \\(AB\\) 和一塊廣告板 \\(PQ\\) 在同一個水平地面上。\\(A\\) 是柱子的頂部，而 \\(P\\) 是廣告板的頂部。柱子的高是 \\(5\\text{ m}\\)。已知由 \\(P\\) 測得 \\(A\\) 的仰角和 \\(B\\) 的俯角分別是 \\(44^\\circ\\) 和 \\(17^\\circ\\)。若把廣告板 \\(PQ\\) 移離柱子 \\(1.8\\text{ m}\\)，並把廣告板的新位置標記為 \\(P'Q'\\)，求由 \\(P'\\) 測得 \\(A\\) 的仰角。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-f368db991ecc5fd88d7a1ea8.webp",
+   "question": "\\(AB\\) is a vertical pillar and \\(PQ\\) is a billboard standing on the same horizontal ground. \\(A\\) is the top of the pillar and \\(P\\) is the top of the billboard. The height of the pillar is \\(5\\text{ m}\\). It is given that the angle of elevation of \\(A\\) and the angle of depression of \\(B\\) from \\(P\\) are \\(44^\\circ\\) and \\(17^\\circ\\) respectively. If the billboard \\(PQ\\) is moved \\(1.8\\text{ m}\\) away from the pillar and the new position of the billboard is denoted by \\(P'Q'\\), find the angle of elevation of \\(A\\) from \\(P'\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-08-S3-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-7b4301992b9dcd7dbd1d7b28.webp",
+   "question": "圖中，\\(ABDC\\) 是一輛巴士，\\(RS\\) 是一堵直立的牆壁。\\(B\\)、\\(D\\) 和 \\(S\\) 位於同一條直線上。由 \\(B\\) 和 \\(D\\) 測得 \\(R\\) 的仰角分別是 \\(44^\\circ\\) 和 \\(60^\\circ\\)。已知 \\(RB = 21\\text{ m}\\)。\n\n(a) 求牆壁 \\(RS\\) 的高度。\n\n(b) 求 \\(B\\) 與 \\(D\\) 之間的距離。\n\n(c) 若由 \\(R\\) 測得 \\(A\\) 的俯角是 \\(37^\\circ\\)，求巴士 \\(ABDC\\) 中 \\(AB\\) 的高度。\n\n\\includegraphics[width=175px]{consolidation-b967279c7a2ee05135bf085d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b967279c7a2ee05135bf085d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e51c752b0a6d4e37423ac6a2.webp",
+   "question": "In the figure, \\(ABDC\\) is a bus, \\(RS\\) is a vertical wall. \\(B\\), \\(D\\) and \\(S\\) lie on a straight line. The angles of elevation of \\(R\\) from \\(B\\) and \\(D\\) are \\(44^\\circ\\) and \\(60^\\circ\\) respectively. It is given that \\(RB = 21\\text{ m}\\).\n\n(a) Find the height of wall \\(RS\\).\n\n(b) Find the distance between \\(B\\) and \\(D\\).\n\n(c) If the angle of depression of \\(A\\) from \\(R\\) is \\(37^\\circ\\), find the height \\(AB\\) of the bus.\n\n\\includegraphics[width=174px]{consolidation-347488f646e83cb01bae2c24.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-347488f646e83cb01bae2c24.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-76fae6d1555e9d0f0904c794.webp",
+   "question": "圖中，一幢位於水平地面上的直立建築物投射在地上的影子的長度是 \\(80\\text{ m}\\)。若建築物的高度是 \\(100\\text{ m}\\)，求太陽的仰角 \\(\\theta\\)。\n\n\\includegraphics[width=144px]{consolidation-eac4fb03b67d24e27f2f2c3d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-eac4fb03b67d24e27f2f2c3d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d8188d44a847ffd126147dd2.webp",
+   "question": "In the figure, the shadow cast by a vertical building on a horizontal ground is \\(80\\text{ m}\\) long. If the height of the building is \\(100\\text{ m}\\), find the angle of elevation \\(\\theta\\) of the sun.\n\n\\includegraphics[width=140px]{consolidation-ece8fc4fd5aefdaeeb9839ee.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ece8fc4fd5aefdaeeb9839ee.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-ff0d5e2c657b95a993b8a169.webp",
+   "question": "圖中，\\(AB\\) 是一段斜率為 \\(1:4\\) 的斜路。\\(MN\\) 是一根直立柱子，其中 \\(B\\) 和 \\(N\\) 在同一個水平地面上。\\(M\\)、\\(N\\)、\\(A\\) 和 \\(B\\) 位於同一個鉛垂面上。\\(A\\) 在水平地面之上 \\(1.7\\text{ m}\\) 的位置。由 \\(A\\) 和 \\(B\\) 測得 \\(M\\) 的仰角分別是 \\(28^\\circ\\) 和 \\(50^\\circ\\)。求 \\(MN\\) 的高度。\n\n\\includegraphics[width=175px]{consolidation-b58c4233732866db3d0d47d1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b58c4233732866db3d0d47d1.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0706ca8c763b02a5d836ffcf.webp",
+   "question": "In the figure, \\(AB\\) is a section of an inclined straight road of gradient \\(1:4\\). \\(MN\\) is a vertical pole, where \\(B\\) and \\(N\\) lie on the same horizontal ground. \\(M\\), \\(N\\), \\(A\\) and \\(B\\) lie on the same vertical plane. \\(A\\) is \\(1.7\\text{ m}\\) above the horizontal ground. The angles of elevation of \\(M\\) from \\(A\\) and \\(B\\) are \\(28^\\circ\\) and \\(50^\\circ\\) respectively. Find the height of \\(MN\\).\n\n\\includegraphics[width=171px]{consolidation-bc891f594bda48d1c3eefb25.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-bc891f594bda48d1c3eefb25.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-7e59b327bb12ace5fc354bfd.webp",
+   "question": "圖中所示為一個在空中飄浮的氣球 \\(B\\)，它被兩條繩索 \\(BP\\) 和 \\(BQ\\) 固定，其中 \\(P\\) 和 \\(Q\\) 位於同一個水平地面上，且相距 \\(230\\text{ cm}\\)。由 \\(B\\) 測得 \\(P\\) 和 \\(Q\\) 的俯角分別是 \\(38^\\circ\\) 和 \\(67^\\circ\\)。\n\n(a) 求繩索 \\(BP\\) 的長度。\n\n(b) 繩索 \\(BQ\\) 被剪斷。氣球 \\(B\\) 上升至 \\(B'\\) 使 \\(B'P\\) 垂直於水平地面，如圖所示。假設當氣球移向 \\(B'\\) 時，繩索 \\(BP\\) 保持拉緊，求氣球移動的距離。\n\n\\includegraphics[width=159px]{consolidation-6df645289c1a705a71da3ab1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6df645289c1a705a71da3ab1.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-16fc713d1c0b848d1a13d12e.webp",
+   "question": "The figure shows a balloon \\(B\\) floating in the air and it is secured by two ropes \\(BP\\) and \\(BQ\\), where \\(P\\) and \\(Q\\) are \\(230\\text{ cm}\\) apart on the same horizontal ground. The angles of depression of \\(P\\) and \\(Q\\) from \\(B\\) are \\(38^\\circ\\) and \\(67^\\circ\\) respectively.\n\n(a) Find the length of the rope \\(BP\\).\n\n(b) The rope \\(BQ\\) is cut. The balloon \\(B\\) rises to \\(B'\\) such that \\(B'P\\) is perpendicular to the horizontal ground as shown in the figure. Suppose that the rope \\(BP\\) remains taut when the balloon is moving to \\(B'\\), find the distance that the balloon has moved.\n\n\\includegraphics[width=159px]{consolidation-fff14bfa2ccbd42246f535c9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-fff14bfa2ccbd42246f535c9.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q32": {
+  "zh-HK": {
+   "replaces": "consolidation-488217f76207b474db78050c.webp",
+   "question": "圖中，一張直立桌子 \\(AB\\) 和一隻兔子 \\(R\\) 在同一個水平地面上。該桌子的高度是 \\(1\\text{ m}\\)，而 \\(B\\) 與 \\(R\\) 相距 \\(1.3\\text{ m}\\)，由 \\(R\\) 測得 \\(A\\) 的仰角是\n\n\\includegraphics[width=161px]{consolidation-84fca729c1c7f128efb18c1b.webp}",
+   "options": {
+    "A": "\\(37.6^\\circ\\)（準確至三位有效數字）。",
+    "B": "\\(39.7^\\circ\\)（準確至三位有效數字）。",
+    "C": "\\(50.3^\\circ\\)（準確至三位有效數字）。",
+    "D": "\\(52.4^\\circ\\)（準確至三位有效數字）。"
+   },
+   "figures": [
+    "consolidation-84fca729c1c7f128efb18c1b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-645a59118521836b95cd4dbb.webp",
+   "question": "In the figure, \\(AB\\) is a vertical table and a rabbit is standing at \\(R\\) on the same horizontal ground. The table is \\(1\\text{ m}\\) tall and \\(B\\) is \\(1.3\\text{ m}\\) apart from \\(R\\). The angle of elevation of \\(A\\) from \\(R\\) is\n\n\\includegraphics[width=159px]{consolidation-09fdd616ca5cd5ae521fa500.webp}",
+   "options": {
+    "A": "\\(37.6^\\circ\\), cor. to 3 sig. fig.",
+    "B": "\\(39.7^\\circ\\), cor. to 3 sig. fig.",
+    "C": "\\(50.3^\\circ\\), cor. to 3 sig. fig.",
+    "D": "\\(52.4^\\circ\\), cor. to 3 sig. fig."
+   },
+   "figures": [
+    "consolidation-09fdd616ca5cd5ae521fa500.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-df55bc0ae7349243ae6f8d46.webp",
+   "question": "圖中，\\(PQ\\) 是一堵位於水平地面上直立的牆壁，它的高度是 \\(5.2\\text{ m}\\)。\\(A\\) 是與 \\(Q\\) 位於同一個水平地面上的一點。已知由 \\(A\\) 測得 \\(P\\) 的仰角是 \\(66^\\circ\\)，求 \\(A\\) 與 \\(Q\\) 之間的距離。\n\n\\includegraphics[width=158px]{consolidation-7bbc4d7359ff208546e815bd.webp}",
+   "options": {
+    "A": "\\(2.12\\text{ m}\\)（準確至三位有效數字）",
+    "B": "\\(2.32\\text{ m}\\)（準確至三位有效數字）",
+    "C": "\\(4.75\\text{ m}\\)（準確至三位有效數字）",
+    "D": "\\(5.69\\text{ m}\\)（準確至三位有效數字）"
+   },
+   "figures": [
+    "consolidation-7bbc4d7359ff208546e815bd.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f6a6555773c9dad7cbde355c.webp",
+   "question": "In the figure, \\(PQ\\) is a vertical wall of \\(5.2\\text{ m}\\) standing on a horizontal ground. \\(A\\) is a point lying on the same horizontal ground as \\(Q\\). It is given that the angle of elevation of \\(P\\) from \\(A\\) is \\(66^\\circ\\). Find the distance between \\(A\\) and \\(Q\\).\n\n\\includegraphics[width=161px]{consolidation-09f6bc607bfa4e387fdfb27d.webp}",
+   "options": {
+    "A": "\\(2.12\\text{ m}\\), cor. to 3 sig. fig.",
+    "B": "\\(2.32\\text{ m}\\), cor. to 3 sig. fig.",
+    "C": "\\(4.75\\text{ m}\\), cor. to 3 sig. fig.",
+    "D": "\\(5.69\\text{ m}\\), cor. to 3 sig. fig."
+   },
+   "figures": [
+    "consolidation-09f6bc607bfa4e387fdfb27d.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q34": {
+  "zh-HK": {
+   "replaces": "consolidation-4ec6e833cd7dec7e3ab1f4aa.webp",
+   "question": "圖中，\\(AB\\) 和 \\(CD\\) 是兩幢位於同一個水平地面上的直立建築物，它們相距 \\(225\\text{ m}\\)。\\(AB\\) 和 \\(CD\\) 的高度分別是 \\(109\\text{ m}\\) 和 \\(140\\text{ m}\\)。求由 \\(C\\) 測得 \\(A\\) 的俯角。\n\n\\includegraphics[width=175px]{consolidation-a6e48c9b7b498be25cdee6d5.webp}",
+   "options": {
+    "A": "\\(6.46^\\circ\\)（準確至三位有效數字）",
+    "B": "\\(6.89^\\circ\\)（準確至三位有效數字）",
+    "C": "\\(7.02^\\circ\\)（準確至三位有效數字）",
+    "D": "\\(7.84^\\circ\\)（準確至三位有效數字）"
+   },
+   "figures": [
+    "consolidation-a6e48c9b7b498be25cdee6d5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-59106d9d9136558d8889e416.webp",
+   "question": "In the figure, \\(AB\\) and \\(CD\\) are two vertical buildings \\(225\\text{ m}\\) apart standing on the same horizontal ground. The heights of \\(AB\\) and \\(CD\\) are \\(109\\text{ m}\\) and \\(140\\text{ m}\\) respectively. Find the angle of depression of \\(A\\) from \\(C\\).\n\n\\includegraphics[width=175px]{consolidation-93c0969b23a2af14b0c6fd40.webp}",
+   "options": {
+    "A": "\\(6.46^\\circ\\), cor. to 3 sig. fig.",
+    "B": "\\(6.89^\\circ\\), cor. to 3 sig. fig.",
+    "C": "\\(7.02^\\circ\\), cor. to 3 sig. fig.",
+    "D": "\\(7.84^\\circ\\), cor. to 3 sig. fig."
+   },
+   "figures": [
+    "consolidation-93c0969b23a2af14b0c6fd40.webp"
+   ]
+  }
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "C3B-09-S4-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-17ca07b4acbf75d094b56cfe.webp",
+   "question": "\\(P(-2, -8)\\) 和 \\(Q(10, 0)\\) 是線段 \\(PQ\\) 的端點。已知 \\(L\\) 是 \\(PQ\\) 的垂直平分線。求 \\(L\\) 的 \\(y\\) 軸截距。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-367d5e2ef7638cecf056b5ee.webp",
+   "question": "\\(P(-2, -8)\\) and \\(Q(10, 0)\\) are the end-points of the line segment \\(PQ\\). It is given that \\(L\\) is the perpendicular bisector of \\(PQ\\). Find the \\(y\\)-intercept of \\(L\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S4-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-d2ba6283ea38ee33884fcff1.webp",
+   "question": "\\(C\\) 是在直角坐標平面上的一個圓。\\(P(1, -4)\\) 和 \\(Q(7, 4)\\) 是 \\(C\\) 的一條直徑的端點。\n\n(a) 求 \\(C\\) 的圓心的坐標。\n\n(b) 已知 \\(C\\) 與 \\(y\\) 軸相交於點 \\(M\\) 和 \\(N\\)。求 \\(MN\\) 的長度。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-f93f91c2a8bee550616591ce.webp",
+   "question": "\\(C\\) is a circle on the rectangular coordinate plane. \\(P(1, -4)\\) and \\(Q(7, 4)\\) are the end-points of a diameter of \\(C\\).\n\n(a) Find the coordinates of the centre of \\(C\\).\n\n(b) \\(C\\) cuts the \\(y\\)-axis at two points \\(M\\) and \\(N\\). Find the length of \\(MN\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S4-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-e0412d81976a53dbcd852316.webp",
+   "question": "已知一個三角形的三條邊的中點的坐標分別是 \\((4, 0)\\)、\\((6, 8)\\) 和 \\((8, 4)\\)。求該三角形的頂點的坐標。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-aee7a800dbb37bb3eb1736d4.webp",
+   "question": "It is given that the mid-points of the sides of a triangle are \\((4, 0)\\), \\((6, 8)\\) and \\((8, 4)\\) respectively. Find the coordinates of the vertices of the triangle.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S4-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-026fea4280bec92149697e8d.webp",
+   "question": "已知一個三角形的兩個頂點的坐標分別是 \\((-20, 13)\\) 和 \\((18, -25)\\)。若該三角形的外心的坐標是 \\((h, -16)\\)，求 \\(h\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-bfcf6b5298ec82aef276b343.webp",
+   "question": "The coordinates of the two vertices of a triangle are \\((-20, 13)\\) and \\((18, -25)\\) respectively. If the coordinates of the circumcentre of the triangle are \\((h, -16)\\), find the value of \\(h\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S4-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-389e42a04cce09bebf156406.webp",
+   "question": "中點為 \\(M(2, -11)\\) 的線段的端點是",
+   "options": {
+    "A": "\\(P(0, 6)\\) 和 \\(Q(4, 16)\\)。",
+    "B": "\\(R(-6, 7)\\) 和 \\(S(2, 15)\\)。",
+    "C": "\\(T(-5, -14)\\) 和 \\(U(9, -8)\\)。",
+    "D": "\\(V(3, -3)\\) 和 \\(W(-7, -19)\\)。"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-e62f9fd73eec5990d10253fd.webp",
+   "question": "\\(M(2, -11)\\) is the mid-point of the line segment with end-points",
+   "options": {
+    "A": "\\(P(0, 6)\\) and \\(Q(4, 16)\\).",
+    "B": "\\(R(-6, 7)\\) and \\(S(2, 15)\\).",
+    "C": "\\(T(-5, -14)\\) and \\(U(9, -8)\\).",
+    "D": "\\(V(3, -3)\\) and \\(W(-7, -19)\\)."
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S4-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-b539f0cd62a532012e9b7665.webp",
+   "question": "把 \\(D(3, a)\\) 繞原點 \\(O\\) 按順時針方向旋轉 \\(90^\\circ\\) 至 \\(D'\\)。若 \\(DD'\\) 的斜率是 \\(-2\\)，則 \\(DD'\\) 的中點的坐標是",
+   "options": {
+    "A": "\\((3, 6)\\)。",
+    "B": "\\((6, 3)\\)。",
+    "C": "\\((-3, -6)\\)。",
+    "D": "\\((-6, -3)\\)。"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-9d37261640bda5e579153817.webp",
+   "question": "\\(D(3, a)\\) is rotated clockwise about the origin \\(O\\) through \\(90^\\circ\\) to \\(D'\\). If the slope of \\(DD'\\) is \\(-2\\), the coordinates of the mid-point of \\(DD'\\) are",
+   "options": {
+    "A": "\\((3, 6)\\).",
+    "B": "\\((6, 3)\\).",
+    "C": "\\((-3, -6)\\).",
+    "D": "\\((-6, -3)\\)."
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S4-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-02cf9f4aac435d50c6144514.webp",
+   "question": "已知點 \\(H\\) 和 \\(K\\) 的坐標分別是 \\((h, -8)\\) 和 \\((11, k)\\)。若 \\(HK\\) 的中點的坐標是 \\((1, -5)\\)，則 \\(k =\\)",
+   "options": {
+    "A": "\\(-9\\)。",
+    "B": "\\(-2\\)。",
+    "C": "\\(2\\)。",
+    "D": "\\(9\\)。"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-92de559d59f8b9b83ee40f75.webp",
+   "question": "The coordinates of the points \\(H\\) and \\(K\\) are \\((h, -8)\\) and \\((11, k)\\) respectively. If the coordinates of the mid-point of \\(HK\\) are \\((1, -5)\\), then \\(k =\\)",
+   "options": {
+    "A": "\\(-9\\).",
+    "B": "\\(-2\\).",
+    "C": "\\(2\\).",
+    "D": "\\(9\\)."
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S4-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-2c4994809f1922a968c2861a.webp",
+   "question": "下列何者對於點 \\(E(-10, 1)\\)、\\(F(2, -3)\\)、\\(G(-5, -4)\\) 和 \\(H(-1, 8)\\) 正確？\n\nI. \\(EF \\perp HG\\)\n\nII. \\(GH\\) 平分 \\(EF\\)。\n\nIII. \\(EF\\) 平分 \\(GH\\)。",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-85aa78cbe88cb02770c15d16.webp",
+   "question": "Which of the following about the points \\(E(-10, 1)\\), \\(F(2, -3)\\), \\(G(-5, -4)\\) and \\(H(-1, 8)\\) are true?\n\nI. \\(EF \\perp HG\\)\n\nII. \\(GH\\) bisects \\(EF\\).\n\nIII. \\(EF\\) bisects \\(GH\\).",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+    "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+    "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+    "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S4-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-364879926d0e92c8ccb736b2.webp",
+   "question": "設原點為 \\(O\\)。若點 \\(P\\) 和 \\(Q\\) 的坐標分別是 \\((-12, 0)\\) 和 \\((-12, 22)\\)，則 \\(\\triangle OPQ\\) 的外心的坐標是",
+   "options": {
+    "A": "\\((-6, 11)\\)。",
+    "B": "\\((-6, 22)\\)。",
+    "C": "\\((-12, 11)\\)。",
+    "D": "\\((-12, 22)\\)。"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-92904760aeba4531d35eceaf.webp",
+   "question": "Let \\(O\\) be the origin. If the coordinates of the points \\(P\\) and \\(Q\\) are \\((-12, 0)\\) and \\((-12, 22)\\) respectively, then the coordinates of the circumcentre of \\(\\triangle OPQ\\) are",
+   "options": {
+    "A": "\\((-6, 11)\\).",
+    "B": "\\((-6, 22)\\).",
+    "C": "\\((-12, 11)\\).",
+    "D": "\\((-12, 22)\\)."
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S4-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-7b15312391aa42ff34037300.webp",
+   "question": "以下各題中，\\(M\\) 是線段 \\(AB\\) 的中點。求 \\(M\\) 的坐標。\n\n\\includegraphics[width=214px]{consolidation-05f66b966258bfe28d689262.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-05f66b966258bfe28d689262.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-04c223a1e0421777508b75eb.webp",
+   "question": "In each of the following, \\(M\\) is the mid-point of the line segment \\(AB\\). Find the coordinates of \\(M\\).\n\n\\includegraphics[width=214px]{consolidation-fed599b571aa23af8640dc71.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-fed599b571aa23af8640dc71.webp"
+   ]
+  }
+ },
+ "C3B-09-S4-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-3a847aa1a0d926bbe17e4a5d.webp",
+   "question": "設原點為 \\(O\\)。已知 \\(A\\) 和 \\(B\\) 的坐標分別是 \\((16, 0)\\) 和 \\((8, 24)\\)。下列何者對於 \\(\\triangle OAB\\) 正確？\n\nI. 它是一個等腰三角形。\n\nII. 點 \\(A\\) 對 \\(OB\\) 的中線垂直於點 \\(O\\) 對 \\(AB\\) 的中線。\n\nIII. 形心的坐標是 \\((8, 8)\\)。",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-13299c7f1cb7d50fcff611f4.webp",
+   "question": "Let \\(O\\) be the origin. It is given that the coordinates of \\(A\\) and \\(B\\) are \\((16, 0)\\) and \\((8, 24)\\) respectively. Which of the following about \\(\\triangle OAB\\) are true?\n\nI. It is an isosceles triangle.\n\nII. The median of \\(A\\) to \\(OB\\) is perpendicular to the median of \\(O\\) to \\(AB\\).\n\nIII. The coordinates of the centroid are \\((8, 8)\\).",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+    "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+    "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+    "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S4-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-7fdb6d930a1495e1cb62348a.webp",
+   "question": "以下各題中，\\(M\\) 是線段 \\(AB\\) 的中點。求 \\(M\\) 的坐標。\n\n\\includegraphics[width=178px]{consolidation-7eeeed845c242535fe448054.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7eeeed845c242535fe448054.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-caeece3daa06c0148e48ca26.webp",
+   "question": "In each of the following, \\(M\\) is the mid-point of the line segment \\(AB\\). Find the coordinates of \\(M\\).\n\n\\includegraphics[width=178px]{consolidation-3029204dab21796111e20ca1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3029204dab21796111e20ca1.webp"
+   ]
+  }
+ }
+}

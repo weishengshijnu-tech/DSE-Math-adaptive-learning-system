@@ -1,0 +1,240 @@
+{
+ "C3B-08-S2-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-fc3a02d45a900486e825ac20.webp",
+   "question": "嘉朗由 \\(A\\) 點開始，沿一條斜率為 \\(10^\\circ\\) 的路徑走上坡至 \\(B\\) 點，他所移動的水平距離是 \\(500\\text{ m}\\)。然後，他沿另一條斜率為 \\(1 : 4\\) 的路徑走上坡至山頂 \\(P\\)，他所移動的水平距離是 \\(1400\\text{ m}\\)。已知 \\(A\\)、\\(B\\) 和 \\(P\\) 位於同一個鉛垂面上。\n\n(a) 求嘉朗由 \\(A\\) 移動至 \\(P\\) 的鉛垂距離。\n\n(b) 求連接 \\(A\\) 至 \\(P\\) 的直線的傾角。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-a30ae46b2ce31773576a33bc.webp",
+   "question": "Kelvin started from point \\(A\\), walked up a straight path with inclination of \\(10^\\circ\\) and travelled a horizontal distance of \\(500\\text{ m}\\) to point \\(B\\). Then he took another path of gradient \\(1 : 4\\) and travelled a horizontal distance of \\(1400\\text{ m}\\) to the peak \\(P\\). It is given that \\(A\\), \\(B\\) and \\(P\\) lie in the same vertical plane.\n\n(a) Find the vertical distance that Kelvin travelled from \\(A\\) to \\(P\\).\n\n(b) Find the inclination of a straight line joining \\(A\\) and \\(P\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-08-S2-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-6c193d38f2c14238f4fe4387.webp",
+   "question": "\\includegraphics[width=202px]{consolidation-c316f94f676fa4a8145ef254.webp}\n\n圖中，\\(AB\\) 和 \\(BC\\) 是兩條筆直的斜路。已知 \\(A\\)、\\(B\\) 和 \\(C\\) 位於同一個鉛垂面上。該兩條斜路所覆蓋的總水平距離和總鉛垂距離分別是 \\(170\\text{ m}\\) 和 \\(100\\text{ m}\\)。若 \\(BC\\) 的傾角是 \\(10^\\circ\\)，而它的長度是 \\(80\\text{ m}\\)，求 \\(AB\\) 的傾角。",
+   "options": null,
+   "figures": [
+    "consolidation-c316f94f676fa4a8145ef254.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9367f508cc87cdde74a35291.webp",
+   "question": "\\includegraphics[width=202px]{consolidation-0611034210e4df63ab343fe1.webp}\n\nIn the figure, \\(AB\\) and \\(BC\\) are two straight inclined roads. It is given that \\(A\\), \\(B\\) and \\(C\\) lie in the same vertical plane. The total horizontal distance and the total vertical distance covered by these two roads are \\(170\\text{ m}\\) and \\(100\\text{ m}\\) respectively. If the inclination of \\(BC\\) is \\(10^\\circ\\) and its length is \\(80\\text{ m}\\), find the inclination of \\(AB\\).",
+   "options": null,
+   "figures": [
+    "consolidation-0611034210e4df63ab343fe1.webp"
+   ]
+  }
+ },
+ "C3B-08-S2-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-60aab63569cd877252641a07.webp",
+   "question": "\\includegraphics[width=350px]{consolidation-ab4344889dde692ac1d8d12c.webp}\n\n圖中所示為一條水平的行人隧道 \\(BC\\)。已知 \\(BC\\) 位於海平面以下 \\(4\\text{ m}\\) 的位置、\\(D\\) 位於海平面上，而 \\(A\\) 位於海平面以下 \\(1\\text{ m}\\) 的位置。\\(AB\\) 和 \\(CD\\) 的斜率分別是 \\(1 : 3\\) 和 \\(1 : 2\\)。\n\n(a) 健誠經該隧道由 \\(A\\) 步行至 \\(D\\)。求他所行走的總距離。\n\n(b) 在隧道的上方有一條筆直的路徑連接 \\(A\\) 和 \\(D\\)。\n\n(i) 求該路徑的長度。\n\n(ii) 求該路徑的傾角。",
+   "options": null,
+   "figures": [
+    "consolidation-ab4344889dde692ac1d8d12c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-69ec7671eb524a540f967cda.webp",
+   "question": "\\includegraphics[width=357px]{consolidation-69fbc67b3414170ee59e8ef7.webp}\n\nThe figure shows a horizontal pedestrian tunnel \\(BC\\) which is \\(4\\text{ m}\\) below the sea level. \\(D\\) is at the sea level and \\(A\\) is \\(1\\text{ m}\\) below the sea level. The gradients of \\(AB\\) and \\(CD\\) are \\(1 : 3\\) and \\(1 : 2\\) respectively.\n\n(a) Vincent walks from \\(A\\) to \\(D\\) through the tunnel. Find the total distance that he walks.\n\n(b) There is a straight track joining \\(A\\) and \\(D\\) above the tunnel.\n\n(i) Find the length of the track.\n\n(ii) Find the inclination of the track.",
+   "options": null,
+   "figures": [
+    "consolidation-69fbc67b3414170ee59e8ef7.webp"
+   ]
+  }
+ },
+ "C3B-08-S2-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-462d21edecd8cc76c96979c1.webp",
+   "question": "求以下各題中 \\(AB\\) 的傾角。\n\n\\includegraphics[width=203px]{consolidation-767bee5d4d6081f53532f48a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-767bee5d4d6081f53532f48a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-805f648c777f59cc74750224.webp",
+   "question": "Find the inclination of \\(AB\\) in each of the following.\n\n\\includegraphics[width=203px]{consolidation-c63ba0afd9267538abcab300.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c63ba0afd9267538abcab300.webp"
+   ]
+  }
+ },
+ "C3B-08-S2-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-ed0674ac4422e4dbeae7ce66.webp",
+   "question": "在\\underline{香港}，道路的斜率會以 \\(1 : n\\) 的形式在路牌上顯示。然而，在某些國家，斜率會以百分數來表示，例如 \\(1 : 20\\) 會寫成 \\(5\\%\\,(=\\frac{1}{20}\\times 100\\%)\\)。\n\n(a) 若一條道路的斜率是 \\(1 : 10\\)，以百分數表示該斜率。\n\n(b) 若一條道路的斜率為 \\(4\\%\\)，以 \\(1 : n\\) 的形式表示該斜率。\n\n(c) 若一條道路的傾角為 \\(5^\\circ\\)，以百分數表示該斜率。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-040fc8ce43d5b52f294d528e.webp",
+   "question": "In Hong Kong, gradients of roads are expressed in the form \\(1 : n\\). However, in some countries, gradients are expressed as percentages, e.g. a gradient of \\(1 : 20\\) is expressed as \\(5\\%\\,(=\\frac{1}{20}\\times 100\\%)\\).\n\n(a) If the gradient of a road is \\(1 : 10\\), express the gradient in percentage.\n\n(b) If the gradient of a road is \\(4\\%\\), express the gradient in the form \\(1 : n\\).\n\n(c) If the inclination of a road is \\(5^\\circ\\), express the gradient in percentage.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-08-S2-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-56c7777cb045775e348330ee.webp",
+   "question": "\\includegraphics[width=196px]{consolidation-4da95e4aaefd5968573f9790.webp}\n\n圖中所示為一幅等高線地圖。\\(AB\\) 是一條連接 \\(A\\) 和 \\(B\\) 的直路。已知 \\(AB\\) 的斜率是 \\(1 : 30\\)。\n\n(a) 求 \\(A\\) 與 \\(B\\) 之間的實際水平距離。（答案以 \\(\\text{m}\\) 表示。）\n\n(b) 量度 \\(AB\\) 在地圖上的長度。\n\n(c) 求這幅地圖的比例尺，答案以 \\(1 : x\\) 的形式表示。",
+   "options": null,
+   "figures": [
+    "consolidation-4da95e4aaefd5968573f9790.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-01d4adfb16296429aa542f53.webp",
+   "question": "\\includegraphics[width=196px]{consolidation-dd238d0331259e94b60f3184.webp}\n\nThe figure shows a contour map. \\(AB\\) is a straight path connecting \\(A\\) and \\(B\\). It is given that the gradient of \\(AB\\) is \\(1 : 30\\).\n\n(a) Find the actual horizontal distance between \\(A\\) and \\(B\\) in \\(\\text{m}\\).\n\n(b) Measure the length of \\(AB\\) on the map.\n\n(c) Find the scale of this map in the form \\(1 : x\\).",
+   "options": null,
+   "figures": [
+    "consolidation-dd238d0331259e94b60f3184.webp"
+   ]
+  }
+ },
+ "C3B-08-S2-Q32": {
+  "zh-HK": {
+   "replaces": "consolidation-7078a10220ee6a8c19b47b58.webp",
+   "question": "\\includegraphics[width=186px]{consolidation-349b5a6f53ce995107056b27.webp}\n\n圖中，等高線地圖的比例尺是 \\(1 : 5000\\)。在 \\(T\\)、\\(A\\) 和 \\(B\\) 各有一座高塔，它們的高度分別是 \\(70\\text{ m}\\)、\\(50\\text{ m}\\) 和 \\(40\\text{ m}\\)。纜索 \\(W_1\\) 被用作連接塔 \\(T\\) 的頂部和塔 \\(A\\) 的頂部，而纜索 \\(W_2\\) 被用作連接塔 \\(T\\) 的頂部和塔 \\(B\\) 的頂部。\\(TA\\) 和 \\(TB\\) 在地圖上量得的長度分別是 \\(1\\text{ cm}\\) 和 \\(1.6\\text{ cm}\\)。\n\n(a) 求纜索 \\(W_1\\) 和 \\(W_2\\) 的總長度。\n\n(b) 纜索 \\(W_1\\) 與 \\(W_2\\) 哪條較傾斜？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-349b5a6f53ce995107056b27.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-87a10dc878d8211196c53744.webp",
+   "question": "\\includegraphics[width=186px]{consolidation-b9d2392ce3017035678ad7b6.webp}\n\nThe figure shows a contour map with a scale of \\(1 : 5000\\). There are three towers of heights \\(70\\text{ m}\\), \\(50\\text{ m}\\) and \\(40\\text{ m}\\) built at \\(T\\), \\(A\\) and \\(B\\) respectively. Wire \\(W_1\\) is used to connect the top of tower built at \\(T\\) to the top of tower built at \\(A\\) while wire \\(W_2\\) is used to connect the top of tower built at \\(T\\) to the top of tower built at \\(B\\). The lengths of \\(TA\\) and \\(TB\\) on the map are measured as \\(1\\text{ cm}\\) and \\(1.6\\text{ cm}\\) respectively.\n\n(a) Find the total length of wires \\(W_1\\) and \\(W_2\\).\n\n(b) Which wire, \\(W_1\\) or \\(W_2\\), is steeper? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-b9d2392ce3017035678ad7b6.webp"
+   ]
+  }
+ },
+ "C3B-08-S2-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-9d86a6b488523c2cdaa11ea2.webp",
+   "question": "\\includegraphics[width=155px]{consolidation-9c2414640bb25d4d57d8f95d.webp}\n\n圖中，等高線地圖的比例尺是 \\(1 : 100\\,000\\)。\\underline{子豪}以平均速率 \\(4\\text{ km/h}\\) 由 \\(A\\) 步行至 \\(B\\)，然後以平均速率 \\(3.5\\text{ km/h}\\) 由 \\(B\\) 步行至 \\(C\\)。\\underline{子豪}是否以小於 \\(0.5\\) 小時的時間由 \\(A\\) 步行至 \\(C\\)？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-9c2414640bb25d4d57d8f95d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-46f8bec531ecfa3beceb19f5.webp",
+   "question": "\\includegraphics[width=155px]{consolidation-d7dd81c2afba8c34abd8eb75.webp}\n\nThe figure shows a contour map with a scale of \\(1 : 100\\,000\\). Oscar is walking at a constant speed of \\(4\\text{ km/h}\\) from \\(A\\) to \\(B\\) and \\(3.5\\text{ km/h}\\) from \\(B\\) to \\(C\\). Does Oscar take less than \\(0.5\\) hours to walk from \\(A\\) to \\(C\\)? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-d7dd81c2afba8c34abd8eb75.webp"
+   ]
+  }
+ },
+ "C3B-08-S2-Q34": {
+  "zh-HK": {
+   "replaces": "consolidation-b3d386307c358c79793d333b.webp",
+   "question": "\\includegraphics[width=233px]{consolidation-fc4df3f5909ff16fe390b44f.webp}\n\n圖中，\\(AB\\) 是一條斜路。\\(C\\) 點位於 \\(A\\) 的正下方，且 \\(C\\) 與 \\(B\\) 位於同一個水平地面上。已知該斜路的斜率是 \\(1 : 4\\)，且 \\(AC = 5\\text{ km}\\)。\\(R\\)、\\(S\\) 和 \\(T\\) 分別是 \\(AC\\)、\\(AB\\) 和 \\(CB\\) 上的點。\\(R\\) 和 \\(S\\) 位於同一個水平面上，而 \\(T\\) 位於 \\(S\\) 的正下方。\\underline{子健}站在 \\(S\\) 的位置上。假設 \\(RS = ST\\)。\n\n(a) 求\\underline{子健}與 \\(A\\) 點之間的水平距離。\n\n(b) \\underline{子健}駕車由 \\(S\\) 駛至 \\(B\\)。若該車程所需的時間不多於 \\(20\\) 分鐘，求汽車的平均速率的最小值，答案以 \\(\\text{km/h}\\) 表示。",
+   "options": null,
+   "figures": [
+    "consolidation-fc4df3f5909ff16fe390b44f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-80f03b9e3b0be2010e9a0253.webp",
+   "question": "\\includegraphics[width=233px]{consolidation-72abbc9574842e19fe607be6.webp}\n\nIn the figure, \\(AB\\) is an inclined road. \\(C\\) is a point vertically below \\(A\\) and at the same horizontal level as \\(B\\). It is given that the gradient of the road is \\(1 : 4\\) and \\(AC = 5\\text{ km}\\). \\(R\\), \\(S\\) and \\(T\\) are points lying on \\(AC\\), \\(AB\\) and \\(CB\\) respectively. \\(R\\) and \\(S\\) are at the same horizontal level and \\(T\\) is vertically below \\(S\\). Louis is standing at \\(S\\). Suppose \\(RS = ST\\).\n\n(a) Find the horizontal distance between Louis and point \\(A\\).\n\n(b) Louis drives a car to travel from \\(S\\) to \\(B\\). If the journey takes not more than \\(20\\) minutes, find the minimum average speed of the car in \\(\\text{km/h}\\).",
+   "options": null,
+   "figures": [
+    "consolidation-72abbc9574842e19fe607be6.webp"
+   ]
+  }
+ },
+ "C3B-08-S2-Q35": {
+  "zh-HK": {
+   "replaces": "consolidation-6cdab58d6121f079411af985.webp",
+   "question": "\\includegraphics[width=155px]{consolidation-a10370abbc2083b25bacf9f4.webp}\n\n圖中，求道路 \\(AB\\) 的斜率。",
+   "options": {
+    "A": "\\(\\frac{3}{5}\\)",
+    "B": "\\(\\frac{4}{5}\\)",
+    "C": "\\(\\frac{3}{4}\\)",
+    "D": "\\(\\frac{4}{3}\\)"
+   },
+   "figures": [
+    "consolidation-a10370abbc2083b25bacf9f4.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c485426da1734a353c95f164.webp",
+   "question": "\\includegraphics[width=164px]{consolidation-c04d8bb0cc0f41979a9f2729.webp}\n\nIn the figure, find the gradient of the road \\(AB\\).",
+   "options": {
+    "A": "\\(\\frac{3}{5}\\)",
+    "B": "\\(\\frac{4}{5}\\)",
+    "C": "\\(\\frac{3}{4}\\)",
+    "D": "\\(\\frac{4}{3}\\)"
+   },
+   "figures": [
+    "consolidation-c04d8bb0cc0f41979a9f2729.webp"
+   ]
+  }
+ },
+ "C3B-08-S2-Q36": {
+  "zh-HK": {
+   "replaces": "consolidation-ca388e2e47c61967411f5afd.webp",
+   "question": "\\includegraphics[width=233px]{consolidation-29783cd133396252dfa9239d.webp}\n\n圖中，\\(AB\\) 是一條拉緊的纜索，它連接兩座鉛垂的塔的頂部，兩座塔的高度分別是 \\(125\\text{ m}\\) 和 \\(150\\text{ m}\\)。已知纜索的傾角是 \\(16^\\circ\\)。求纜索 \\(AB\\) 的長度，答案須準確至三位有效數字。",
+   "options": {
+    "A": "\\(79.8\\text{ m}\\)",
+    "B": "\\(87.1\\text{ m}\\)",
+    "C": "\\(90.7\\text{ m}\\)",
+    "D": "\\(95.4\\text{ m}\\)"
+   },
+   "figures": [
+    "consolidation-29783cd133396252dfa9239d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-aa95cef98b58ed150f378b13.webp",
+   "question": "\\includegraphics[width=240px]{consolidation-fc85deb3aecce6ed51a75354.webp}\n\nIn the figure, \\(AB\\) is a taut cable connecting the tops of two vertical towers of heights \\(125\\text{ m}\\) and \\(150\\text{ m}\\). It is given that the inclination of the cable is \\(16^\\circ\\). Find the length of the cable \\(AB\\) correct to \\(3\\) significant figures.",
+   "options": {
+    "A": "\\(79.8\\text{ m}\\)",
+    "B": "\\(87.1\\text{ m}\\)",
+    "C": "\\(90.7\\text{ m}\\)",
+    "D": "\\(95.4\\text{ m}\\)"
+   },
+   "figures": [
+    "consolidation-fc85deb3aecce6ed51a75354.webp"
+   ]
+  }
+ },
+ "C3B-08-S2-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-d3abf1b19bc97a61f396f202.webp",
+   "question": "\\includegraphics[width=203px]{consolidation-6a18ffbe872cd5301a271faf.webp}\n\n圖中，等高線地圖的比例尺是 \\(1 : 10\\,000\\)。一條筆直的路徑 \\(AB\\) 在地圖上量得的長度是 \\(1.8\\text{ cm}\\)。路徑 \\(AB\\) 的傾角是",
+   "options": {
+    "A": "\\(25.9^\\circ\\)（準確至三位有效數字）。",
+    "B": "\\(33.6^\\circ\\)（準確至三位有效數字）。",
+    "C": "\\(39.8^\\circ\\)（準確至三位有效數字）。",
+    "D": "\\(56.4^\\circ\\)（準確至三位有效數字）。"
+   },
+   "figures": [
+    "consolidation-6a18ffbe872cd5301a271faf.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e7625be373731d1c0aa1bc6f.webp",
+   "question": "\\includegraphics[width=203px]{consolidation-a2bff0c61cd87aa4dc276bc4.webp}\n\nThe figure shows a contour map with a scale of \\(1 : 10\\,000\\). The straight trail \\(AB\\) on the map is measured as \\(1.8\\text{ cm}\\). The inclination of the trail \\(AB\\) is",
+   "options": {
+    "A": "\\(25.9^\\circ\\), cor. to 3 sig. fig.",
+    "B": "\\(33.6^\\circ\\), cor. to 3 sig. fig.",
+    "C": "\\(39.8^\\circ\\), cor. to 3 sig. fig.",
+    "D": "\\(56.4^\\circ\\), cor. to 3 sig. fig."
+   },
+   "figures": [
+    "consolidation-a2bff0c61cd87aa4dc276bc4.webp"
+   ]
+  }
+ }
+}

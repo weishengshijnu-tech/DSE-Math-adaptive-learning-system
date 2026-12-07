@@ -1,0 +1,180 @@
+{
+ "C3B-09-S2-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-eefc6287b8d337b680ca7023.webp",
+   "question": "若通過一點 \\((-15, 4)\\) 的直線 \\(L\\) 的斜率是 \\(-\\dfrac{1}{7}\\)，求 \\(L\\) 的 \\(x\\) 軸截距。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-7756e12ddea0761b5331c523.webp",
+   "question": "If the slope of straight line \\(L\\) passing through the point \\((-15, 4)\\) is \\(-\\dfrac{1}{7}\\), find the \\(x\\)-intercept of \\(L\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S2-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-7d8394f58d28bafd3fae4322.webp",
+   "question": "已知通過點 \\((k, 12)\\) 的直線 \\(L\\) 的斜率是 \\(\\dfrac{4}{3}\\)，其中 \\(k\\) 是非零常數。求 \\(L\\) 的 \\(x\\) 軸截距，答案以 \\(k\\) 表示。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-f68e0714d9f0887aded15622.webp",
+   "question": "It is given that the slope of straight line \\(L\\) passing through \\((k, 12)\\) is \\(\\dfrac{4}{3}\\), where \\(k\\) is a non-zero constant. Find the \\(x\\)-intercept of \\(L\\) in terms of \\(k\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S2-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-432a991cc9e3f08019efd19e.webp",
+   "question": "圖中，直線 \\(L\\) 的斜率是 \\(\\dfrac{4}{5}\\)。\n\n\\includegraphics[width=241px]{consolidation-a0482d0516b943a583ad7434.webp}\n\n求 \\(L\\) 的 \\(x\\) 軸截距和 \\(y\\) 軸截距。",
+   "options": null,
+   "figures": [
+    "consolidation-a0482d0516b943a583ad7434.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-6602b21511780be61bf9c3b7.webp",
+   "question": "In the figure, the slope of straight line \\(L\\) is \\(\\dfrac{4}{5}\\).\n\n\\includegraphics[width=240px]{consolidation-1259db06cb65402a8127d9e6.webp}\n\nFind the \\(x\\)-intercept and the \\(y\\)-intercept of \\(L\\).",
+   "options": null,
+   "figures": [
+    "consolidation-1259db06cb65402a8127d9e6.webp"
+   ]
+  }
+ },
+ "C3B-09-S3-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-62e56353ebec34b126a24fd3.webp",
+   "question": "以下各題中，求 \\(L_2\\) 的斜率。\n\n(a)\n\n\\includegraphics[width=162px]{consolidation-70439711a5e13bdce41da4ae.webp}\n\n(b)\n\n\\includegraphics[width=134px]{consolidation-a28182400570f2c427aa7b05.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-70439711a5e13bdce41da4ae.webp",
+    "consolidation-a28182400570f2c427aa7b05.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-23cd2d80f350a6b80a4da3ee.webp",
+   "question": "For each of the following, find the slope of \\(L_2\\).\n\n(a)\n\n\\includegraphics[width=162px]{consolidation-e8af201fadc4467f2a69b5fe.webp}\n\n(b)\n\n\\includegraphics[width=134px]{consolidation-db82e411ee620aee5c3e8979.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e8af201fadc4467f2a69b5fe.webp",
+    "consolidation-db82e411ee620aee5c3e8979.webp"
+   ]
+  }
+ },
+ "C3B-09-S3-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-04117018df77a5007ee4e41d.webp",
+   "question": "已知點 \\(T\\)、\\(U\\)、\\(V\\) 和 \\(W\\) 的坐標分別是 \\((-34, -1)\\)、\\((6, 4)\\)、\\((v, 7)\\) 和 \\((-43, 0)\\)，其中 \\(v\\) 是常數。若 \\(TU \\parallel VW\\)，求 \\(v\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-1cd1fb29d9053780b16d80e4.webp",
+   "question": "The coordinates of points \\(T\\), \\(U\\), \\(V\\) and \\(W\\) are \\((-34, -1)\\), \\((6, 4)\\), \\((v, 7)\\) and \\((-43, 0)\\) respectively, where \\(v\\) is a constant. If \\(TU \\parallel VW\\), find the value of \\(v\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-fd0d1f8491d831b454a2b64d.webp",
+   "question": "已知點 \\(P\\)、\\(Q\\)、\\(R\\) 和 \\(S\\) 的坐標分別是 \\((k - 8, k - 2)\\)、\\((2, 2k + 1)\\)、\\((-5, -1)\\) 和 \\((7, 13)\\)，其中 \\(k\\) 是常數。若 \\(PQ \\parallel RS\\)，求 \\(k\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-c1a77fcbb56fe240de3e8857.webp",
+   "question": "The coordinates of points \\(P\\), \\(Q\\), \\(R\\) and \\(S\\) are \\((k - 8, k - 2)\\), \\((2, 2k + 1)\\), \\((-5, -1)\\) and \\((7, 13)\\) respectively, where \\(k\\) is a constant. If \\(PQ \\parallel RS\\), find the value of \\(k\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-306876216f5b6f873e18bd70.webp",
+   "question": "已知點 \\(A\\)、\\(B\\)、\\(C\\) 和 \\(D\\) 的坐標分別是 \\((5, -13)\\)、\\((3, b)\\)、\\((-5, 6)\\) 和 \\((-4, 8)\\)，其中 \\(b\\) 是常數。若 \\(AB \\perp CD\\)，求 \\(b\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-1f6e3a35d672dd466560dae4.webp",
+   "question": "The coordinates of points \\(A\\), \\(B\\), \\(C\\) and \\(D\\) are \\((5, -13)\\), \\((3, b)\\), \\((-5, 6)\\) and \\((-4, 8)\\) respectively, where \\(b\\) is a constant. If \\(AB \\perp CD\\), find the value of \\(b\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-d301c5f463ee7f93b34dfa6a.webp",
+   "question": "已知點 \\(K\\)、\\(L\\)、\\(M\\) 和 \\(N\\) 的坐標分別是 \\((-9, 1)\\)、\\((6, -2)\\)、\\((11, 12)\\) 和 \\((n, 2)\\)，其中 \\(n\\) 是常數。若 \\(KL \\perp MN\\)，求 \\(n\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-f952de3d9248550250df71ec.webp",
+   "question": "The coordinates of points \\(K\\), \\(L\\), \\(M\\) and \\(N\\) are \\((-9, 1)\\), \\((6, -2)\\), \\((11, 12)\\) and \\((n, 2)\\) respectively, where \\(n\\) is a constant. If \\(KL \\perp MN\\), find the value of \\(n\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-cb1234fb35d8521fd2c63e5e.webp",
+   "question": "已知點 \\(H\\)、\\(I\\)、\\(J\\) 和 \\(K\\) 的坐標分別是 \\((a, 4)\\)、\\((3, 5)\\)、\\((-4, 2)\\) 和 \\((-3, 2a + 6)\\)，其中 \\(a\\) 是常數。若 \\(HI \\perp JK\\)，求 \\(a\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-f00280e450c03b3a332f54a1.webp",
+   "question": "The coordinates of points \\(H\\), \\(I\\), \\(J\\) and \\(K\\) are \\((a, 4)\\), \\((3, 5)\\), \\((-4, 2)\\) and \\((-3, 2a + 6)\\) respectively, where \\(a\\) is a constant. If \\(HI \\perp JK\\), find the value of \\(a\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-8656d7fdbb23bf530be084e4.webp",
+   "question": "已知點 \\(A\\)、\\(B\\)、\\(C\\) 和 \\(D\\) 的坐標分別是 \\((5, 1)\\)、\\((14, 4)\\)、\\((4, -3)\\) 和 \\((7, d)\\)，其中 \\(d\\) 是常數。求 \\(d\\) 的值，若：\n\n(a) \\(AB \\parallel CD\\)，\n\n(b) \\(AB \\perp CD\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-4071f0c6e03802a480cab85f.webp",
+   "question": "The coordinates of points \\(A\\), \\(B\\), \\(C\\) and \\(D\\) are \\((5, 1)\\), \\((14, 4)\\), \\((4, -3)\\) and \\((7, d)\\) respectively, where \\(d\\) is a constant. Find the value of \\(d\\) if\n\n(a) \\(AB \\parallel CD\\),\n\n(b) \\(AB \\perp CD\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-a7114f4aa859391b1497e74e.webp",
+   "question": "已知點 \\(P\\)、\\(Q\\)、\\(R\\) 和 \\(S\\) 的坐標分別是 \\((8, k)\\)、\\((k, -2)\\)、\\((-5, 1)\\) 和 \\((-8, -1)\\)，其中 \\(k\\) 是常數。在以下的情況中，求 \\(k\\) 的值。\n\n(a) \\(PQ \\parallel RS\\)\n\n(b) \\(PQ \\perp RS\\)",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-1b7ccd2d8ad3b54a1a946e6b.webp",
+   "question": "The coordinates of points \\(P\\), \\(Q\\), \\(R\\) and \\(S\\) are \\((8, k)\\), \\((k, -2)\\), \\((-5, 1)\\) and \\((-8, -1)\\) respectively, where \\(k\\) is a constant. Find the value of \\(k\\) if\n\n(a) \\(PQ \\parallel RS\\),\n\n(b) \\(PQ \\perp RS\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-246a2bc52719b5d7d59958c9.webp",
+   "question": "已知 \\(P(7, 2)\\)、\\(Q(-5, -2)\\) 和 \\(R(11, -10)\\) 是 \\(\\triangle PQR\\) 的頂點。\\(\\triangle PQR\\) 是否一個直角三角形？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-1d370601ebdbc09e832fbbd8.webp",
+   "question": "It is given that \\(P(7, 2)\\), \\(Q(-5, -2)\\) and \\(R(11, -10)\\) are the vertices of \\(\\triangle PQR\\). Is \\(\\triangle PQR\\) a right-angled triangle? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ }
+}

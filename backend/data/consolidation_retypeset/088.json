@@ -1,0 +1,290 @@
+{
+ "C3A-04-S1-Q44": {
+  "zh-HK": {
+   "replaces": "consolidation-771d8842dd4ee6744696112a.webp",
+   "question": "考慮一個平行四邊形 \\(CDEF\\)。下列何者必為正確？\n\nI. \\(CD = EF\\)\n\nII. \\(\\angle D = \\angle F\\)\n\nIII. \\(CE = DF\\)",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-83f728ea8a5a8ed53701a160.webp",
+   "question": "Consider a parallelogram \\(CDEF\\). Which of the following must be true?\n\nI. \\(CD = EF\\)\n\nII. \\(\\angle D = \\angle F\\)\n\nIII. \\(CE = DF\\)",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": []
+  }
+ },
+ "C3A-04-S1-Q45": {
+  "zh-HK": {
+   "replaces": "consolidation-ed746160c2720e08a84a6446.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。延長 \\(BC\\) 至 \\(E\\) 點，使 \\(DE = DC\\)。若 \\(\\angle BAD = 114^\\circ\\)，則 \\(x =\\)\n\n\\includegraphics[width=204px]{consolidation-3e4e75ad4f6b8cfc27e3cd57.webp}",
+   "options": {
+    "A": "\\(48^\\circ\\)。",
+    "B": "\\(52^\\circ\\)。",
+    "C": "\\(57^\\circ\\)。",
+    "D": "\\(66^\\circ\\)。"
+   },
+   "figures": [
+    "consolidation-3e4e75ad4f6b8cfc27e3cd57.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-60c5e91c976a0e58c33942fe.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(BC\\) is produced to point \\(E\\) such that \\(DE = DC\\). If \\(\\angle BAD = 114^\\circ\\), then \\(x =\\)\n\n\\includegraphics[width=204px]{consolidation-f6e765de8cfd802d1c44acf0.webp}",
+   "options": {
+    "A": "\\(48^\\circ\\).",
+    "B": "\\(52^\\circ\\).",
+    "C": "\\(57^\\circ\\).",
+    "D": "\\(66^\\circ\\)."
+   },
+   "figures": [
+    "consolidation-f6e765de8cfd802d1c44acf0.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q46": {
+  "zh-HK": {
+   "replaces": "consolidation-4051079f456fe80875f5a6d8.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點，使 \\(AC \\perp BD\\)。若 \\(BC = 15\\) 和 \\(DE = 12\\)，則 \\(AC =\\)\n\n\\includegraphics[width=200px]{consolidation-e94476abf28adadd097047f7.webp}",
+   "options": {
+    "A": "\\(8\\)。",
+    "B": "\\(9\\)。",
+    "C": "\\(16\\)。",
+    "D": "\\(18\\)。"
+   },
+   "figures": [
+    "consolidation-e94476abf28adadd097047f7.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5833e7f13ad024412ac95964.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(AC\\) and \\(BD\\) intersect at point \\(E\\) such that \\(AC \\perp BD\\). If \\(BC = 15\\) and \\(DE = 12\\), then \\(AC =\\)\n\n\\includegraphics[width=206px]{consolidation-87ce84ec8fdb67e761fba288.webp}",
+   "options": {
+    "A": "\\(8\\).",
+    "B": "\\(9\\).",
+    "C": "\\(16\\).",
+    "D": "\\(18\\)."
+   },
+   "figures": [
+    "consolidation-87ce84ec8fdb67e761fba288.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q47": {
+  "zh-HK": {
+   "replaces": "consolidation-dd08772e6c14b61fc7145f02.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 是 \\(BC\\) 上的一點，使 \\(AE\\) 平分 \\(\\angle BAD\\)。若 \\(AD = 9\\) 和 \\(CD = 7\\)，則 \\(CE =\\)\n\n\\includegraphics[width=197px]{consolidation-dd44a0dad5c7bba763f4612d.webp}",
+   "options": {
+    "A": "\\(1\\)。",
+    "B": "\\(2\\)。",
+    "C": "\\(3\\)。",
+    "D": "\\(4\\)。"
+   },
+   "figures": [
+    "consolidation-dd44a0dad5c7bba763f4612d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-359351276ff99c7e5648bac6.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(E\\) is a point lying on \\(BC\\) such that \\(AE\\) bisects \\(\\angle BAD\\). If \\(AD = 9\\) and \\(CD = 7\\), then \\(CE =\\)\n\n\\includegraphics[width=197px]{consolidation-3d4936595e22c4199112c0cb.webp}",
+   "options": {
+    "A": "\\(1\\).",
+    "B": "\\(2\\).",
+    "C": "\\(3\\).",
+    "D": "\\(4\\)."
+   },
+   "figures": [
+    "consolidation-3d4936595e22c4199112c0cb.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q48": {
+  "zh-HK": {
+   "replaces": "consolidation-f9f40af1478469617be32555.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 是 \\(BC\\) 上的一點，使 \\(BE : EC = 2 : 3\\)。若 \\(\\triangle ABE\\) 的面積是 \\(6\\ \\mathrm{cm}^2\\)，則 \\(\\triangle AED\\) 的面積是\n\n\\includegraphics[width=200px]{consolidation-faeb4e21eb81d3821f6720ba.webp}",
+   "options": {
+    "A": "\\(9\\ \\mathrm{cm}^2\\)。",
+    "B": "\\(10\\ \\mathrm{cm}^2\\)。",
+    "C": "\\(15\\ \\mathrm{cm}^2\\)。",
+    "D": "\\(18\\ \\mathrm{cm}^2\\)。"
+   },
+   "figures": [
+    "consolidation-faeb4e21eb81d3821f6720ba.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c392c7b55f5f9d28670e2f05.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(E\\) is a point lying on \\(BC\\) such that \\(BE : EC = 2 : 3\\). If the area of \\(\\triangle ABE\\) is \\(6\\ \\mathrm{cm}^2\\), then the area of \\(\\triangle AED\\) is\n\n\\includegraphics[width=200px]{consolidation-7d6546f8ec18f78689f652dd.webp}",
+   "options": {
+    "A": "\\(9\\ \\mathrm{cm}^2\\).",
+    "B": "\\(10\\ \\mathrm{cm}^2\\).",
+    "C": "\\(15\\ \\mathrm{cm}^2\\).",
+    "D": "\\(18\\ \\mathrm{cm}^2\\)."
+   },
+   "figures": [
+    "consolidation-7d6546f8ec18f78689f652dd.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q49": {
+  "zh-HK": {
+   "replaces": "consolidation-664093a64201bf40852e0ce7.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 是 \\(CD\\) 的中點。\\(AC\\) 與 \\(BE\\) 相交於 \\(F\\) 點。若 \\(\\triangle CEF\\) 的面積是 \\(4\\ \\mathrm{cm}^2\\)，則四邊形 \\(AFED\\) 的面積是\n\n\\includegraphics[width=176px]{consolidation-1597c2254465f7736ebcb85e.webp}",
+   "options": {
+    "A": "\\(16\\ \\mathrm{cm}^2\\)。",
+    "B": "\\(18\\ \\mathrm{cm}^2\\)。",
+    "C": "\\(20\\ \\mathrm{cm}^2\\)。",
+    "D": "\\(24\\ \\mathrm{cm}^2\\)。"
+   },
+   "figures": [
+    "consolidation-1597c2254465f7736ebcb85e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5108a06d37a4b1bf10149a5c.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(E\\) is the mid-point of \\(CD\\). \\(AC\\) and \\(BE\\) intersect at point \\(F\\). If the area of \\(\\triangle CEF\\) is \\(4\\ \\mathrm{cm}^2\\), then the area of the quadrilateral \\(AFED\\) is\n\n\\includegraphics[width=176px]{consolidation-0313bbd8cb5233f06e9ca3a6.webp}",
+   "options": {
+    "A": "\\(16\\ \\mathrm{cm}^2\\).",
+    "B": "\\(18\\ \\mathrm{cm}^2\\).",
+    "C": "\\(20\\ \\mathrm{cm}^2\\).",
+    "D": "\\(24\\ \\mathrm{cm}^2\\)."
+   },
+   "figures": [
+    "consolidation-0313bbd8cb5233f06e9ca3a6.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-b05ca0d657e0315ed3f8efb3.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個平行四邊形。求未知量。\n\n\\includegraphics[width=182px]{consolidation-7cd14a1666d8afba92457f1a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7cd14a1666d8afba92457f1a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2120a1b212382bab5d8c399d.webp",
+   "question": "In each of the following, \\(ABCD\\) is a parallelogram. Find the unknown(s).\n\n\\includegraphics[width=192px]{consolidation-96e9478b2b9799b67de84083.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-96e9478b2b9799b67de84083.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q50": {
+  "zh-HK": {
+   "replaces": "consolidation-4eb5eafba4a18c89262ff736.webp",
+   "question": "已知 \\(ABCD\\) 是一個四邊形，其中 \\(AD \\parallel BC\\)。下列哪些條件可用來證明 \\(ABCD\\) 是一個平行四邊形？\n\nI. \\(AB \\parallel DC\\)\n\nII. \\(AD = BC\\)\n\nIII. \\(AB = AD\\)",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-bc7fbf07ad2cd4ae81dbc29c.webp",
+   "question": "It is given that \\(ABCD\\) is a quadrilateral with \\(AD \\parallel BC\\). Which of the following conditions are useful to prove that \\(ABCD\\) is a parallelogram?\n\nI. \\(AB \\parallel DC\\)\n\nII. \\(AD = BC\\)\n\nIII. \\(AB = AD\\)",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": []
+  }
+ },
+ "C3A-04-S1-Q51": {
+  "zh-HK": {
+   "replaces": "consolidation-dc1d58362b39d07d2cd2dae6.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(P\\) 和 \\(Q\\) 分別是 \\(AB\\) 和 \\(CD\\) 的中點。\\(BQ\\) 與 \\(PC\\) 相交於 \\(R\\) 點。\\(AQ\\) 與 \\(DP\\) 相交於 \\(S\\) 點。下列何者必為平行四邊形？\n\n\\includegraphics[width=186px]{consolidation-18e5cfadd665238ca00a56f5.webp}\n\nI. \\(APCQ\\)\n\nII. \\(DPRQ\\)\n\nIII. \\(PRQS\\)",
+   "options": {
+    "A": "只有 I 及 II",
+    "B": "只有 I 及 III",
+    "C": "只有 II 及 III",
+    "D": "I、II 及 III"
+   },
+   "figures": [
+    "consolidation-18e5cfadd665238ca00a56f5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-526621fb97e168b7d616c538.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(P\\) and \\(Q\\) are the mid-points of \\(AB\\) and \\(CD\\) respectively. \\(BQ\\) and \\(PC\\) intersect at point \\(R\\). \\(AQ\\) and \\(DP\\) intersect at point \\(S\\). Which of the following must be parallelograms?\n\n\\includegraphics[width=186px]{consolidation-184977b6142b36a7e5da5226.webp}\n\nI. \\(APCQ\\)\n\nII. \\(DPRQ\\)\n\nIII. \\(PRQS\\)",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "II and III only",
+    "D": "I, II and III"
+   },
+   "figures": [
+    "consolidation-184977b6142b36a7e5da5226.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-11ba7756dc9ea42446b36cb5.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個平行四邊形。求未知量。\n\n\\includegraphics[width=180px]{consolidation-aa0971c1632abe23b661e6d3.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-aa0971c1632abe23b661e6d3.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2fade3a70c3a9a032d05af05.webp",
+   "question": "In each of the following, \\(ABCD\\) is a parallelogram. Find the unknown(s).\n\n\\includegraphics[width=180px]{consolidation-5d6e146607ec78b4248c15ad.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5d6e146607ec78b4248c15ad.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-ab972ad4fba7801db9741f58.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個平行四邊形。求未知量。\n\n\\includegraphics[width=186px]{consolidation-e2794c7f96f72288933688a6.webp}\n\n\\(BEC\\) 是一條直線。",
+   "options": null,
+   "figures": [
+    "consolidation-e2794c7f96f72288933688a6.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-6b911c8ff380ad18e06ea14e.webp",
+   "question": "In each of the following, \\(ABCD\\) is a parallelogram. Find the unknown(s).\n\n\\includegraphics[width=186px]{consolidation-d845bdbfe7ccf2e10a97decc.webp}\n\n\\(BEC\\) is a straight line.",
+   "options": null,
+   "figures": [
+    "consolidation-d845bdbfe7ccf2e10a97decc.webp"
+   ]
+  }
+ },
+ "C3A-04-S1-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-c4621404642c39f40712b876.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個平行四邊形。求未知量。\n\n\\includegraphics[width=127px]{consolidation-37dc1a43324f3214abc14011.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-37dc1a43324f3214abc14011.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-13c28b532bc6d69f10becceb.webp",
+   "question": "In each of the following, \\(ABCD\\) is a parallelogram. Find the unknown(s).\n\n\\includegraphics[width=127px]{consolidation-f4ae5e5bddec6f456a811f1d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f4ae5e5bddec6f456a811f1d.webp"
+   ]
+  }
+ }
+}

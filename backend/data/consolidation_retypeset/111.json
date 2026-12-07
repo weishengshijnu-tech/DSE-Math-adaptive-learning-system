@@ -1,0 +1,202 @@
+{
+ "C3B-07-S1-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-560f3fdaaaefaaa92218b73f.webp",
+   "question": "一個直立角錐的底是一個邊長為 \\(10\\mathrm{\\ cm}\\) 的正方形。該角錐的總表面面積是 \\(360\\mathrm{\\ cm}^2\\)。\n\n\\textbf{(a)} 求每個側面的面積。\n\n\\textbf{(b)} 求該角錐的高。\n\n\\textbf{(c)} 求該角錐的體積。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-f1e2662232ef8d11e8d7a1f8.webp",
+   "question": "The base of a right pyramid is a square of side \\(10\\mathrm{\\ cm}\\). The total surface area of the pyramid is \\(360\\mathrm{\\ cm}^2\\).\n\n\\textbf{(a)} Find the area of each lateral face.\n\n\\textbf{(b)} Find the height of the pyramid.\n\n\\textbf{(c)} Find the volume of the pyramid.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S1-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-972f7eafec19dc13286c6b80.webp",
+   "question": "圖中，一個長方體形水箱內盛了一些水。\n\n\\includegraphics[width=105px]{consolidation-eac63b5a3866bd822ef8dc5a.webp}\n\n把四個大小相同的實心金屬直立角錐完全浸沒在水裏，且沒有水溢出水箱外。每個角錐的高均為 \\(3\\mathrm{\\ cm}\\)，其底都是一個邊長為 \\(5\\mathrm{\\ cm}\\) 的正方形。求水位上升的高度。",
+   "options": null,
+   "figures": [
+    "consolidation-eac63b5a3866bd822ef8dc5a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-fcbef8f5b293d8f45e4563a5.webp",
+   "question": "In the figure, a rectangular tank contains some water.\n\n\\includegraphics[width=105px]{consolidation-ef8c11b9b710d5d0ad090b7f.webp}\n\nFour identical solid metal right pyramids are totally immersed in water and no water overflows. The height of each pyramid is \\(3\\mathrm{\\ cm}\\) and the base of each pyramid is a square of side \\(5\\mathrm{\\ cm}\\). Find the rise in water level.",
+   "options": null,
+   "figures": [
+    "consolidation-ef8c11b9b710d5d0ad090b7f.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-97e788268e7488e4b0d2dfc0.webp",
+   "question": "把一個底面積是 \\(240\\mathrm{\\ cm}^2\\) 和高是 \\(6\\mathrm{\\ cm}\\) 的實心金屬直立角柱熔化，並重鑄成兩個大小相同且高均為 \\(15\\mathrm{\\ cm}\\) 的實心直立角錐。若各新鑄角錐的底都是正方形，求各新鑄角錐的底的邊長。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-a484547f35a68f706acb73ba.webp",
+   "question": "A solid metal right prism of base area \\(240\\mathrm{\\ cm}^2\\) and height \\(6\\mathrm{\\ cm}\\) is melted and recast into two identical solid right pyramids of height \\(15\\mathrm{\\ cm}\\). If the base of each pyramid is a square, find the length of a side of the base of each pyramid.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S1-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-6deb39e82c1ed02b8e40e962.webp",
+   "question": "圖中，長方體形水箱和角錐的底都是邊長為 \\(16\\mathrm{\\ cm}\\) 的正方形。\n\n\\includegraphics[width=243px]{consolidation-05646078e1a39ca9216149d5.webp}\n\n該角錐的高是 \\(15\\mathrm{\\ cm}\\)，且其體積是水箱內的水的 \\(\\dfrac{2}{5}\\)。若把角錐浸沒在水裏，且沒有水溢出水箱外，水位新的高度是多少？",
+   "options": null,
+   "figures": [
+    "consolidation-05646078e1a39ca9216149d5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0ad37ce9b67e6bab835a045e.webp",
+   "question": "In the figure, the bases of the rectangular tank and pyramid are squares of side \\(16\\mathrm{\\ cm}\\).\n\n\\includegraphics[width=245px]{consolidation-b1e02f13858cfef61d36e38e.webp}\n\nThe height of the pyramid is \\(15\\mathrm{\\ cm}\\) and the volume of the pyramid is \\(\\dfrac{2}{5}\\) of the water in the tank. If the pyramid is immersed in water and no water overflows, what is the new water level?",
+   "options": null,
+   "figures": [
+    "consolidation-b1e02f13858cfef61d36e38e.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-6a3cd91874719a4c8a111279.webp",
+   "question": "圖中的容器是一個高 \\(12\\mathrm{\\ cm}\\) 的倒置直立角錐 \\(VABCD\\)。\n\n\\includegraphics[width=164px]{consolidation-35c8cde3dea8c81f95e66f2b.webp}\n\n它的底是一個長方形。已知 \\(VA = 13\\mathrm{\\ cm}\\) 和 \\(AD = 6\\mathrm{\\ cm}\\)。\n\n\\textbf{(a)} 求 \\(AB\\) 的長度。\n\n\\textbf{(b)} 假設該容器被鉛垂放置。若把體積為 \\(200\\mathrm{\\ cm}^3\\) 的水倒進該容器內，水會溢出嗎？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-35c8cde3dea8c81f95e66f2b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-385109149dae418219c904c4.webp",
+   "question": "The figure shows a container in the shape of an inverted right pyramid \\(VABCD\\) of height \\(12\\mathrm{\\ cm}\\).\n\n\\includegraphics[width=165px]{consolidation-4953bdb231c4d4195b88b27e.webp}\n\nIts base is a rectangle. It is found that \\(VA = 13\\mathrm{\\ cm}\\) and \\(AD = 6\\mathrm{\\ cm}\\).\n\n\\textbf{(a)} Find the length of \\(AB\\).\n\n\\textbf{(b)} Suppose that the container is held vertically. If water of volume \\(200\\mathrm{\\ cm}^3\\) is poured into the container, will the water overflow? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-4953bdb231c4d4195b88b27e.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-bcc2cd9276de37ad1ba797d8.webp",
+   "question": "圖中所示的立體由兩個相同的直立角錐所組成。\n\n\\includegraphics[width=141px]{consolidation-eae59ce20ef782bb3e749c26.webp}\n\n每個角錐的底都是一個邊長為 \\(8\\mathrm{\\ cm}\\) 的正方形，該立體的體積是 \\(128\\mathrm{\\ cm}^3\\)。\n\n\\textbf{(a)} 求該立體的高。\n\n\\textbf{(b)} 求該立體的總表面面積。",
+   "options": null,
+   "figures": [
+    "consolidation-eae59ce20ef782bb3e749c26.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-817ca4872300998e841bb813.webp",
+   "question": "The figure shows a solid consisting of two identical right pyramids.\n\n\\includegraphics[width=144px]{consolidation-cc4f9b935cc33f661030bbbf.webp}\n\nThe base of each pyramid is a square of side \\(8\\mathrm{\\ cm}\\) and the volume of the solid is \\(128\\mathrm{\\ cm}^3\\).\n\n\\textbf{(a)} Find the height of the solid.\n\n\\textbf{(b)} Find the total surface area of the solid.",
+   "options": null,
+   "figures": [
+    "consolidation-cc4f9b935cc33f661030bbbf.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-e91066c62074658175fd0f2b.webp",
+   "question": "若一個角錐的底面積和高分別是 \\(30\\mathrm{\\ cm}^2\\) 和 \\(6\\mathrm{\\ cm}\\)，求該角錐的體積。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-32e886748fc6d7613618cebf.webp",
+   "question": "If the base area and the height of a pyramid are \\(30\\mathrm{\\ cm}^2\\) and \\(6\\mathrm{\\ cm}\\) respectively, find the volume of the pyramid.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S1-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-ef406e6bb10cdf9c92ae5d2d.webp",
+   "question": "圖中所示為一個角錐 \\(VABC\\)。\n\n\\includegraphics[width=157px]{consolidation-e336a19ef18ab54f892c317d.webp}\n\n\\(\\angle VBA = \\angle VBC = \\angle BAC = 90^\\circ\\) 和 \\(VB = AB = AC = 20\\mathrm{\\ cm}\\)。\n\n\\textbf{(a)} 證明 \\(\\triangle VAC \\cong \\triangle CBV\\)。\n\n\\textbf{(b)} 求該角錐的總表面面積。",
+   "options": null,
+   "figures": [
+    "consolidation-e336a19ef18ab54f892c317d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-bf5b09f12045c65ef2f6aa85.webp",
+   "question": "The figure shows a pyramid \\(VABC\\).\n\n\\includegraphics[width=160px]{consolidation-cc5e4c7d1eafc8188d41ccfb.webp}\n\n\\(\\angle VBA = \\angle VBC = \\angle BAC = 90^\\circ\\) and \\(VB = AB = AC = 20\\mathrm{\\ cm}\\).\n\n\\textbf{(a)} Prove that \\(\\triangle VAC \\cong \\triangle CBV\\).\n\n\\textbf{(b)} Find the total surface area of the pyramid.",
+   "options": null,
+   "figures": [
+    "consolidation-cc5e4c7d1eafc8188d41ccfb.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-f44ef7a17db762d54b9f47f9.webp",
+   "question": "圖中所示為一個邊長為 \\(9\\mathrm{\\ cm}\\) 的正方體 \\(ABCDEFGH\\)。\n\n\\includegraphics[width=156px]{consolidation-6e0842afe725afb96dbf486d.webp}\n\n\\(EA \\perp AB\\) 和 \\(EC \\perp BC\\)。\n\n\\textbf{(a)} 求角錐 \\(ABCDE\\) 的體積。\n\n\\textbf{(b)} 求角錐 \\(ABCDE\\) 的總表面面積。",
+   "options": null,
+   "figures": [
+    "consolidation-6e0842afe725afb96dbf486d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-970d3166870043018c263c9e.webp",
+   "question": "The figure shows a cube \\(ABCDEFGH\\) of side \\(9\\mathrm{\\ cm}\\).\n\n\\includegraphics[width=156px]{consolidation-f85b3ce04f47ca3f9a65c02f.webp}\n\n\\(EA \\perp AB\\) and \\(EC \\perp BC\\).\n\n\\textbf{(a)} Find the volume of the pyramid \\(ABCDE\\).\n\n\\textbf{(b)} Find the total surface area of the pyramid \\(ABCDE\\).",
+   "options": null,
+   "figures": [
+    "consolidation-f85b3ce04f47ca3f9a65c02f.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q32": {
+  "zh-HK": {
+   "replaces": "consolidation-5db2151a19ef10a39fb56ca7.webp",
+   "question": "圖中所示為一個直立平截頭體 \\(ABCDPQRS\\)。\n\n\\includegraphics[width=168px]{consolidation-30ab95039f44a85d6a5d5837.webp}\n\n該平截頭體的上底和下底都是正方形，它們的邊長分別是 \\(5\\mathrm{\\ cm}\\) 和 \\(15\\mathrm{\\ cm}\\)。角錐 \\(VPQRS\\) 的高是 \\(6\\mathrm{\\ cm}\\)。\n\n\\textbf{(a)} 求該平截頭體的高。\n\n\\textbf{(b)} 求該平截頭體的體積。",
+   "options": null,
+   "figures": [
+    "consolidation-30ab95039f44a85d6a5d5837.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-808430220b865b59edd099c1.webp",
+   "question": "The figure shows a right frustum \\(ABCDPQRS\\).\n\n\\includegraphics[width=159px]{consolidation-f3c3eae7c7097a9f08c4648c.webp}\n\nThe upper base and the lower base of the frustum are squares of sides \\(5\\mathrm{\\ cm}\\) and \\(15\\mathrm{\\ cm}\\) respectively. The height of the pyramid \\(VPQRS\\) is \\(6\\mathrm{\\ cm}\\).\n\n\\textbf{(a)} Find the height of the frustum.\n\n\\textbf{(b)} Find the volume of the frustum.",
+   "options": null,
+   "figures": [
+    "consolidation-f3c3eae7c7097a9f08c4648c.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-fa08c390b85cfe90117ecac4.webp",
+   "question": "圖中，直立平截頭體 \\(ABCDEFGH\\) 的上底和下底都是長方形。\n\n\\includegraphics[width=197px]{consolidation-f5d32609bbf0e41c134b2783.webp}\n\n已知 \\(AB = 15\\mathrm{\\ cm}\\)、\\(BC = 6\\mathrm{\\ cm}\\)、\\(FG = 10\\mathrm{\\ cm}\\) 和 \\(GH = 4\\mathrm{\\ cm}\\)。若該平截頭體的高是 \\(5\\mathrm{\\ cm}\\)，求該平截頭體的體積。",
+   "options": null,
+   "figures": [
+    "consolidation-f5d32609bbf0e41c134b2783.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ec3aa0734aa2a925faf64b26.webp",
+   "question": "In the figure, the upper base and the lower base of the right frustum \\(ABCDEFGH\\) are rectangles.\n\n\\includegraphics[width=197px]{consolidation-526884664b7793394174b169.webp}\n\nGiven that \\(AB = 15\\mathrm{\\ cm}\\), \\(BC = 6\\mathrm{\\ cm}\\), \\(FG = 10\\mathrm{\\ cm}\\) and \\(GH = 4\\mathrm{\\ cm}\\). If the height of the frustum is \\(5\\mathrm{\\ cm}\\), find the volume of the frustum.",
+   "options": null,
+   "figures": [
+    "consolidation-526884664b7793394174b169.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q34": {
+  "zh-HK": {
+   "replaces": "consolidation-5acef8e7c002f36615562047.webp",
+   "question": "一個實心金屬角錐的底是一個長和闊分別是 \\(9\\mathrm{\\ cm}\\) 和 \\(8\\mathrm{\\ cm}\\) 的長方形。把該角錐熔化，並重鑄成一個底是正方形的實心角錐。新鑄角錐的高是原來的兩倍。求新鑄角錐的底的邊長。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-f33e07f5646a6275777b5fec.webp",
+   "question": "The length and the width of the rectangular base of a solid metal pyramid are \\(9\\mathrm{\\ cm}\\) and \\(8\\mathrm{\\ cm}\\) respectively. The pyramid is melted and recast into another solid pyramid with a square base. The height of the new pyramid is twice that of the original one. Find the length of a side of the base of the new pyramid.",
+   "options": null,
+   "figures": []
+  }
+ }
+}

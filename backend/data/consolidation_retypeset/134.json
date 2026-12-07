@@ -1,0 +1,260 @@
+{
+ "C3B-08-S4-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-60cb23bee963780905d32c34.webp",
+   "question": "兩艘輪船 \\(P\\) 和 \\(Q\\) 離開碼頭 \\(O\\)，並分別沿 \\(\\mathrm{N}35^\\circ\\mathrm{W}\\) 的方向和正西方航行。經過一段時間後，由 \\(Q\\) 測得 \\(P\\) 的羅盤方位角是 \\(\\mathrm{N}17^\\circ\\mathrm{E}\\)，而輪船 \\(Q\\) 與 \\(O\\) 相距 \\(107\\,\\mathrm{km}\\)。\\(A\\) 是海上的一座燈塔，使 \\(A\\) 是 \\(\\triangle OPQ\\) 的內心。在輪船 \\(Q\\) 的航程中，求它與 \\(A\\) 之間的最短距離。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-eb7a76034d01985fa1610928.webp",
+   "question": "Two ships \\(P\\) and \\(Q\\) leave a pier \\(O\\) and sail in the direction \\(\\mathrm{N}35^\\circ\\mathrm{W}\\) and due west respectively. After some time, the compass bearing of \\(P\\) from \\(Q\\) is \\(\\mathrm{N}17^\\circ\\mathrm{E}\\) and ship \\(Q\\) is \\(107\\,\\mathrm{km}\\) apart from \\(O\\). \\(A\\) is a lighthouse in the sea such that \\(A\\) is the incentre of \\(\\triangle OPQ\\). Find the shortest distance between \\(A\\) and the route of the ship \\(Q\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-08-S4-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-c15521c0e9f9889f7484e391.webp",
+   "question": "若由 \\(B\\) 測得 \\(A\\) 的真方位角是 \\(214^\\circ\\)，則由 \\(B\\) 測得 \\(A\\) 的羅盤方位角是",
+   "options": {
+    "A": "\\(\\mathrm{N}34^\\circ\\mathrm{W}\\)。",
+    "B": "\\(\\mathrm{N}56^\\circ\\mathrm{W}\\)。",
+    "C": "\\(\\mathrm{S}34^\\circ\\mathrm{W}\\)。",
+    "D": "\\(\\mathrm{S}56^\\circ\\mathrm{W}\\)。"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-21c48696752de7d98eb58fa6.webp",
+   "question": "If the true bearing of \\(A\\) from \\(B\\) is \\(214^\\circ\\), then the compass bearing of \\(A\\) from \\(B\\) is",
+   "options": {
+    "A": "\\(\\mathrm{N}34^\\circ\\mathrm{W}\\).",
+    "B": "\\(\\mathrm{N}56^\\circ\\mathrm{W}\\).",
+    "C": "\\(\\mathrm{S}34^\\circ\\mathrm{W}\\).",
+    "D": "\\(\\mathrm{S}56^\\circ\\mathrm{W}\\)."
+   },
+   "figures": []
+  }
+ },
+ "C3B-08-S4-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-5330114993c350e26f43999b.webp",
+   "question": "圖中，\\(P\\)、\\(Q\\) 和 \\(R\\) 是位於同一個水平面上的三點。\\(P\\) 在 \\(R\\) 的正西方，由 \\(R\\) 測得 \\(Q\\) 的羅盤方位角是 \\(\\mathrm{N}57^\\circ\\mathrm{W}\\)，而 \\(PQ \\perp QR\\)。由 \\(P\\) 測得 \\(Q\\) 的真方位角是\n\n\\includegraphics[width=172px]{consolidation-89f7840dac35426787914a01.webp}",
+   "options": {
+    "A": "\\(033^\\circ\\)。",
+    "B": "\\(057^\\circ\\)。",
+    "C": "\\(303^\\circ\\)。",
+    "D": "\\(327^\\circ\\)。"
+   },
+   "figures": [
+    "consolidation-89f7840dac35426787914a01.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a4c8483025da645f8bf3ac96.webp",
+   "question": "In the figure, \\(P\\), \\(Q\\) and \\(R\\) are three points lying on the same horizontal plane. \\(P\\) is due west of \\(R\\), the compass bearing of \\(Q\\) from \\(R\\) is \\(\\mathrm{N}57^\\circ\\mathrm{W}\\) and \\(PQ \\perp QR\\). The true bearing of \\(Q\\) from \\(P\\) is\n\n\\includegraphics[width=175px]{consolidation-18455a11f24216c8a973a6a1.webp}",
+   "options": {
+    "A": "\\(033^\\circ\\).",
+    "B": "\\(057^\\circ\\).",
+    "C": "\\(303^\\circ\\).",
+    "D": "\\(327^\\circ\\)."
+   },
+   "figures": [
+    "consolidation-18455a11f24216c8a973a6a1.webp"
+   ]
+  }
+ },
+ "C3B-08-S4-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-13523ad0b2edf4057cc0f614.webp",
+   "question": "圖中，\\(P\\)、\\(Q\\) 和 \\(R\\) 位於同一個水平面上。由 \\(P\\) 測得 \\(Q\\) 和 \\(R\\) 的真方位角分別是 \\(080^\\circ\\) 和 \\(105^\\circ\\)。已知 \\(\\angle PQR = 95^\\circ\\)。由 \\(R\\) 測得 \\(P\\) 的真方位角是\n\n\\includegraphics[width=214px]{consolidation-288d82886fb70a2e1a57b65a.webp}",
+   "options": {
+    "A": "\\(185^\\circ\\)。",
+    "B": "\\(280^\\circ\\)。",
+    "C": "\\(330^\\circ\\)。",
+    "D": "\\(345^\\circ\\)。"
+   },
+   "figures": [
+    "consolidation-288d82886fb70a2e1a57b65a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1f303d71b23883cd54a8b2c9.webp",
+   "question": "In the figure, \\(P\\), \\(Q\\) and \\(R\\) lie on the same horizontal ground. The true bearings of \\(Q\\) and \\(R\\) from \\(P\\) are \\(080^\\circ\\) and \\(105^\\circ\\) respectively. It is given that \\(\\angle PQR = 95^\\circ\\). The true bearing of \\(P\\) from \\(R\\) is\n\n\\includegraphics[width=210px]{consolidation-9673b56dd37e80ee5f984b06.webp}",
+   "options": {
+    "A": "\\(185^\\circ\\).",
+    "B": "\\(280^\\circ\\).",
+    "C": "\\(330^\\circ\\).",
+    "D": "\\(345^\\circ\\)."
+   },
+   "figures": [
+    "consolidation-9673b56dd37e80ee5f984b06.webp"
+   ]
+  }
+ },
+ "C3B-08-S4-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-fefa0caaac79664b531c09b9.webp",
+   "question": "圖中，\\(A\\)、\\(B\\) 和 \\(C\\) 位於同一個水平面上。已知 \\(C\\) 在 \\(B\\) 的西南方，且 \\(AB = BC = AC = 31\\,\\mathrm{m}\\)。以下何者必為正確？\n\n\\includegraphics[width=112px]{consolidation-728b889f2e0167b185078846.webp}\n\nI. 由 \\(B\\) 測得 \\(A\\) 的真方位角是 \\(285^\\circ\\)。\n\nII. 由 \\(C\\) 測得 \\(A\\) 的真方位角是 \\(345^\\circ\\)。\n\nIII. 由 \\(A\\) 測得 \\(C\\) 的真方位角是 \\(135^\\circ\\)。",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-728b889f2e0167b185078846.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f9561bb5f5a2a27c5a94b550.webp",
+   "question": "In the figure, \\(A\\), \\(B\\) and \\(C\\) lie on the same horizontal ground. It is given that \\(C\\) is due south-west of \\(B\\) and \\(AB = BC = AC = 31\\,\\mathrm{m}\\). Which of the following must be true?\n\n\\includegraphics[width=112px]{consolidation-8dc7c3bd8d4831beb7ce9cb0.webp}\n\nI. The true bearing of \\(A\\) from \\(B\\) is \\(285^\\circ\\).\n\nII. The true bearing of \\(A\\) from \\(C\\) is \\(345^\\circ\\).\n\nIII. The true bearing of \\(C\\) from \\(A\\) is \\(135^\\circ\\).",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+    "B": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+    "C": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+    "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-8dc7c3bd8d4831beb7ce9cb0.webp"
+   ]
+  }
+ },
+ "C3B-08-S4-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-35dd36d98670e845da275e71.webp",
+   "question": "圖中，\\(A\\)、\\(B\\) 和 \\(C\\) 位於同一個水平面上。由 \\(A\\) 測得 \\(B\\) 和 \\(C\\) 的羅盤方位角分別是 \\(\\mathrm{N}47^\\circ\\mathrm{E}\\) 和 \\(\\mathrm{S}40^\\circ\\mathrm{E}\\)，而 \\(C\\) 在 \\(B\\) 的正南方 \\(12\\,\\mathrm{km}\\) 處。求 \\(A\\) 與 \\(B\\) 之間的距離，答案須準確至三位有效數字。\n\n\\includegraphics[width=124px]{consolidation-bb0cdacdeac6f570f62de59c.webp}",
+   "options": {
+    "A": "\\(5.65\\,\\mathrm{km}\\)。",
+    "B": "\\(7.72\\,\\mathrm{km}\\)。",
+    "C": "\\(7.83\\,\\mathrm{km}\\)。",
+    "D": "\\(8.90\\,\\mathrm{km}\\)。"
+   },
+   "figures": [
+    "consolidation-bb0cdacdeac6f570f62de59c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-31b2c4e02b48116caec65a35.webp",
+   "question": "In the figure, \\(A\\), \\(B\\) and \\(C\\) lie on the same horizontal plane. The compass bearings of \\(B\\) and \\(C\\) from \\(A\\) are \\(\\mathrm{N}47^\\circ\\mathrm{E}\\) and \\(\\mathrm{S}40^\\circ\\mathrm{E}\\) respectively and \\(C\\) is \\(12\\,\\mathrm{km}\\) due south of \\(B\\). Find the distance between \\(A\\) and \\(B\\) correct to 3 significant figures.\n\n\\includegraphics[width=124px]{consolidation-8f21d82d33db1f7dfa5357d9.webp}",
+   "options": {
+    "A": "\\(5.65\\,\\mathrm{km}\\).",
+    "B": "\\(7.72\\,\\mathrm{km}\\).",
+    "C": "\\(7.83\\,\\mathrm{km}\\).",
+    "D": "\\(8.90\\,\\mathrm{km}\\)."
+   },
+   "figures": [
+    "consolidation-8f21d82d33db1f7dfa5357d9.webp"
+   ]
+  }
+ },
+ "C3B-08-S4-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-091ee50fc1f82d577f65f2e0.webp",
+   "question": "求圖中由 \\(A\\) 測得 \\(B\\) 的真方位角。\n\n\\includegraphics[width=62px]{consolidation-e59b52eb06a74a2df0e0a240.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e59b52eb06a74a2df0e0a240.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3f538aafd204e7651d055788.webp",
+   "question": "In the figure, find the true bearing of \\(B\\) from \\(A\\).\n\n\\includegraphics[width=62px]{consolidation-25e8f2935d0d2e614d63af51.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-25e8f2935d0d2e614d63af51.webp"
+   ]
+  }
+ },
+ "C3B-08-S4-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-26efa8adb640472921b56867.webp",
+   "question": "求圖中由 \\(B\\) 測得 \\(A\\) 的真方位角和羅盤方位角。\n\n（答案須準確至最接近的度。）\n\n\\includegraphics[width=150px]{consolidation-aa47c6dc41e16bdf8780cdcc.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-aa47c6dc41e16bdf8780cdcc.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c7c0b3b5637fb17d39a14ac0.webp",
+   "question": "In the figure, find the true bearing and the compass bearing of \\(A\\) from \\(B\\).\n\n(Give the answer correct to the nearest degree.)\n\n\\includegraphics[width=147px]{consolidation-acdc712d056da581e9151b9b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-acdc712d056da581e9151b9b.webp"
+   ]
+  }
+ },
+ "C3B-08-S4-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-7ce54050d9b43ba11162254a.webp",
+   "question": "圖中，\\(AB \\perp BC\\)。求以下各題中所測得的真方位角和羅盤方位角。\n\n\\includegraphics[width=126px]{consolidation-d3dfba80b7bf67f8e0439586.webp}\n\n(a) 由 \\(C\\) 測 \\(A\\)\n\n(b) 由 \\(B\\) 測 \\(C\\)",
+   "options": null,
+   "figures": [
+    "consolidation-d3dfba80b7bf67f8e0439586.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-cf0c01fe2cda7790ca9b4e87.webp",
+   "question": "In the figure, \\(AB \\perp BC\\). Find the true bearings and the compass bearings of\n\n\\includegraphics[width=121px]{consolidation-38de59f2a9daf68f70e00a53.webp}\n\n(a) \\(A\\) from \\(C\\),\n\n(b) \\(C\\) from \\(B\\).",
+   "options": null,
+   "figures": [
+    "consolidation-38de59f2a9daf68f70e00a53.webp"
+   ]
+  }
+ },
+ "C3B-08-S4-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-c313235ccebb58600dca89f0.webp",
+   "question": "圖中，\\(AB = BC = AC\\)。求以下各題中所測得的真方位角和羅盤方位角。\n\n\\includegraphics[width=105px]{consolidation-71fd5532c2e62dd83ad5e463.webp}\n\n(a) 由 \\(C\\) 測 \\(B\\)\n\n(b) 由 \\(B\\) 測 \\(A\\)\n\n(c) 由 \\(A\\) 測 \\(C\\)",
+   "options": null,
+   "figures": [
+    "consolidation-71fd5532c2e62dd83ad5e463.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-100d056f21fff7cc6dfc21b4.webp",
+   "question": "In the figure, \\(AB = BC = AC\\). Find the true bearings and the compass bearings of\n\n\\includegraphics[width=108px]{consolidation-3bfd1f7a961862d3e6e2df61.webp}\n\n(a) \\(B\\) from \\(C\\),\n\n(b) \\(A\\) from \\(B\\),\n\n(c) \\(C\\) from \\(A\\).",
+   "options": null,
+   "figures": [
+    "consolidation-3bfd1f7a961862d3e6e2df61.webp"
+   ]
+  }
+ },
+ "C3B-08-S4-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-7b3bfbf26c850cb6bfb03499.webp",
+   "question": "圖中，\\(A\\) 位於 \\(O\\) 的正北方，兩點相距 \\(91\\,\\mathrm{m}\\)。由 \\(O\\) 測得 \\(B\\) 的羅盤方位角是 \\(\\mathrm{N}69^\\circ\\mathrm{W}\\)。若 \\(B\\) 位於 \\(A\\) 的正西方，求\n\n\\includegraphics[width=141px]{consolidation-80c81bc6612b32061cdc4890.webp}\n\n(a) \\(B\\) 與 \\(O\\) 之間的距離；\n\n(b) 由 \\(B\\) 測得 \\(O\\) 的真方位角。",
+   "options": null,
+   "figures": [
+    "consolidation-80c81bc6612b32061cdc4890.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a72e4dd65c731600e1779d17.webp",
+   "question": "In the figure, \\(A\\) is \\(91\\,\\mathrm{m}\\) due north of \\(O\\) and the compass bearing of \\(B\\) from \\(O\\) is \\(\\mathrm{N}69^\\circ\\mathrm{W}\\). If \\(B\\) is due west of \\(A\\), find\n\n\\includegraphics[width=141px]{consolidation-f3e638dac4dbaeffb1efb47d.webp}\n\n(a) the distance between \\(B\\) and \\(O\\),\n\n(b) the true bearing of \\(O\\) from \\(B\\).",
+   "options": null,
+   "figures": [
+    "consolidation-f3e638dac4dbaeffb1efb47d.webp"
+   ]
+  }
+ },
+ "C3B-08-S4-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-ac84c468d3146865eee600c4.webp",
+   "question": "圖中，\\(B\\) 位於 \\(A\\) 的正西方，兩點相距 \\(12\\,\\mathrm{m}\\)，而 \\(C\\) 位於 \\(B\\) 的正南方，兩點相距 \\(9\\,\\mathrm{m}\\)。求\n\n\\includegraphics[width=146px]{consolidation-9309e5c82d785180cb02b07d.webp}\n\n(a) \\(A\\) 與 \\(C\\) 之間的距離；\n\n(b) 由 \\(C\\) 測得 \\(A\\) 的羅盤方位角。\n\n（答案須準確至最接近的度。）",
+   "options": null,
+   "figures": [
+    "consolidation-9309e5c82d785180cb02b07d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c678340ba492958b00c20eaf.webp",
+   "question": "In the figure, \\(B\\) is \\(12\\,\\mathrm{m}\\) due west of \\(A\\) and \\(C\\) is \\(9\\,\\mathrm{m}\\) due south of \\(B\\). Find\n\n\\includegraphics[width=146px]{consolidation-4d65828f3c84adbf3f7f06b6.webp}\n\n(a) the distance between \\(A\\) and \\(C\\),\n\n(b) the compass bearing of \\(A\\) from \\(C\\).\n\n(Give the answer correct to the nearest degree.)",
+   "options": null,
+   "figures": [
+    "consolidation-4d65828f3c84adbf3f7f06b6.webp"
+   ]
+  }
+ }
+}

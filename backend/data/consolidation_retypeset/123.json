@@ -1,0 +1,240 @@
+{
+ "C3B-07-S4-Q32": {
+  "zh-HK": {
+   "replaces": "consolidation-ff74c721410970abd0d63aac.webp",
+   "question": "把一個高 \\(16\\ \\mathrm{cm}\\) 的倒置直立圓錐形器皿鉛垂放置，器皿內盛了 \\(900\\ \\mathrm{cm}^3\\) 的水，而水深是 \\(14\\ \\mathrm{cm}\\)。若隨後把一個半徑是 \\(5\\ \\mathrm{cm}\\) 的實心金屬球形放進該器皿內，且該球形完全浸沒在水裏，水會否溢出？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-8b94681cd1212fcefdcd35fc.webp",
+   "question": "An inverted right circular conical container of height \\(16\\ \\mathrm{cm}\\) is held vertically. The container contains \\(900\\ \\mathrm{cm}^3\\) of water and the depth of water is \\(14\\ \\mathrm{cm}\\). If a solid metal sphere of radius \\(5\\ \\mathrm{cm}\\) is put into the container and the sphere is totally immersed in water, will the water overflow? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-07d3e4033090cc9f23ba95cc.webp",
+   "question": "把一個半徑是 \\(18\\ \\mathrm{cm}\\) 的實心金屬半球形熔化，並重鑄成兩個相似的實心直立圓錐。較小的圓錐的底面積與較大的圓錐的底面積之比是 \\(1 : 4\\)。\n\n(a) 求較小的圓錐的體積，答案以 \\(\\pi\\) 表示。\n\n(b) 若較小的圓錐的高是 \\(9\\ \\mathrm{cm}\\)，求較大的圓錐的曲面面積，答案以 \\(\\pi\\) 表示。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-773e72912ea4593e27e44882.webp",
+   "question": "A solid metal hemisphere of radius \\(18\\ \\mathrm{cm}\\) is melted and recast into two similar solid right circular cones. The ratio of the base area of the smaller circular cone to that of the larger circular cone is \\(1 : 4\\).\n\n(a) Find the volume of the smaller circular cone in terms of \\(\\pi\\).\n\n(b) If the height of the smaller circular cone is \\(9\\ \\mathrm{cm}\\), find the curved surface area of the larger circular cone in terms of \\(\\pi\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q34": {
+  "zh-HK": {
+   "replaces": "consolidation-9ed1470970bc982c31143e26.webp",
+   "question": "把三個大小相同的實心金屬直立圓錐熔化，並重鑄成 24 個大小相同且高均為 \\(6\\ \\mathrm{cm}\\) 的較小實心直立圓錐。已知較大的圓錐的底面積是較小的圓錐的 5 倍。\n\n(a) 求較大的圓錐的高。\n\n(b) \\underline{俊傑}宣稱較小的圓錐與較大的圓錐是相似立體圖形。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-fba1750f28e4fe0f8ca81579.webp",
+   "question": "Three identical solid metal right circular cones are melted and recast into 24 smaller identical solid right circular cones of height \\(6\\ \\mathrm{cm}\\). It is given that the base area of a larger circular cone is 5 times that of a smaller one.\n\n(a) Find the height of a larger circular cone.\n\n(b) Tim claims that the smaller circular cones and the larger circular cones are similar. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q35": {
+  "zh-HK": {
+   "replaces": "consolidation-a5f292bc1e055e6c7cb3c6df.webp",
+   "question": "兩個實心半球形的總表面面積之和是 \\(675\\pi\\ \\mathrm{cm}^2\\)。假設較小的半球形的半徑與較大的半球形的半徑之比是 \\(3 : 4\\)。求該兩個半球形的總體積，答案以 \\(\\pi\\) 表示。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-6593bb673b20c3181c6771ec.webp",
+   "question": "The sum of the total surface areas of two solid hemispheres is \\(675\\pi\\ \\mathrm{cm}^2\\). Suppose that the ratio of the radius of the smaller hemisphere to that of the larger hemisphere is \\(3 : 4\\). Find the total volume of the two hemispheres in terms of \\(\\pi\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q36": {
+  "zh-HK": {
+   "replaces": "consolidation-81b98a1a907d4fd804f082aa.webp",
+   "question": "圖中，一個倒置直立圓錐被一個平行於其底的平面分成 \\(A\\) 和 \\(B\\) 兩部分，使 \\(A\\) 和 \\(B\\) 的體積相等。\n\n\\includegraphics[width=266px]{consolidation-ec4b677d66b57a0233cc6226.webp}\n\n(a) 若 \\(A\\) 的高 \\(:\\) \\(B\\) 的高 \\(= n : 1\\)，求 \\(n\\)，答案以根式表示。\n\n(b) 假設 \\(B\\) 的曲面面積是 \\(28\\pi\\ \\mathrm{cm}^2\\)。某人宣稱原來的圓錐的曲面面積大於 \\(140\\ \\mathrm{cm}^2\\)。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-ec4b677d66b57a0233cc6226.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b341343a62a5283d8b6176e0.webp",
+   "question": "In the figure, an inverted right circular cone is divided into two parts \\(A\\) and \\(B\\) by a plane parallel to the base such that the volumes of \\(A\\) and \\(B\\) are equal.\n\n\\includegraphics[width=266px]{consolidation-5d565195394f660b60e60363.webp}\n\n(a) If height of \\(A\\) : height of \\(B = n : 1\\), find \\(n\\) in surd form.\n\n(b) Suppose that the curved surface area of \\(B\\) is \\(28\\pi\\ \\mathrm{cm}^2\\). Someone claims that the curved surface area of the original circular cone exceeds \\(140\\ \\mathrm{cm}^2\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-5d565195394f660b60e60363.webp"
+   ]
+  }
+ },
+ "C3B-07-S4-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-7c9448e94c5e11f36b33b4f4.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 是 \\(CD\\) 上的一點，使 \\(CE : ED = 1 : 2\\)。\\(AD\\) 的延線與 \\(BE\\) 的延線相交於 \\(F\\) 點。\\(AC\\) 與 \\(BE\\) 相交於 \\(G\\) 點。假設 \\(\\triangle DEF\\) 的面積是 \\(32\\ \\mathrm{cm}^2\\)。\n\n\\includegraphics[width=192px]{consolidation-feac99244f077fa95ef9567c.webp}\n\n(a) 求 \\(\\triangle CEG\\) 的面積。\n\n(b) 求四邊形 \\(ADEG\\) 的面積。",
+   "options": null,
+   "figures": [
+    "consolidation-feac99244f077fa95ef9567c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2a903aa0fcd1cb658b456639.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(E\\) is a point lying on \\(CD\\) such that \\(CE : ED = 1 : 2\\). \\(AD\\) produced and \\(BE\\) produced meet at point \\(F\\). \\(AC\\) cuts \\(BE\\) at point \\(G\\). Suppose that the area of \\(\\triangle DEF\\) is \\(32\\ \\mathrm{cm}^2\\).\n\n\\includegraphics[width=196px]{consolidation-fc6b0f548406833750254df5.webp}\n\n(a) Find the area of \\(\\triangle CEG\\).\n\n(b) Find the area of quadrilateral \\(ADEG\\).",
+   "options": null,
+   "figures": [
+    "consolidation-fc6b0f548406833750254df5.webp"
+   ]
+  }
+ },
+ "C3B-07-S4-Q38": {
+  "zh-HK": {
+   "replaces": "consolidation-10434beaec88133a3dd5087d.webp",
+   "question": "兩個相似立體的總表面面積之比是 \\(64 : 81\\)。若較小的立體的體積是 \\(640\\ \\mathrm{cm}^3\\)，求較大的立體的體積。",
+   "options": {
+    "A": "\\(911.25\\ \\mathrm{cm}^3\\)",
+    "B": "\\(1440\\ \\mathrm{cm}^3\\)",
+    "C": "\\(2160\\ \\mathrm{cm}^3\\)",
+    "D": "\\(7290\\ \\mathrm{cm}^3\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-c0e9642579b44514e5b24ee2.webp",
+   "question": "The total surface areas of two similar solids are in the ratio \\(64 : 81\\). If the volume of the smaller solid is \\(640\\ \\mathrm{cm}^3\\), find the volume of the larger solid.",
+   "options": {
+    "A": "\\(911.25\\ \\mathrm{cm}^3\\)",
+    "B": "\\(1440\\ \\mathrm{cm}^3\\)",
+    "C": "\\(2160\\ \\mathrm{cm}^3\\)",
+    "D": "\\(7290\\ \\mathrm{cm}^3\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q39": {
+  "zh-HK": {
+   "replaces": "consolidation-b1e713ca836fc7eefc714a0a.webp",
+   "question": "若一個半球形底部的圓周增加了 50\\%，則該半球形的曲面面積增加了",
+   "options": {
+    "A": "25\\%。",
+    "B": "50\\%。",
+    "C": "125\\%。",
+    "D": "225\\%。"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-7c316b428040e30d7ec18469.webp",
+   "question": "If the base circumference of a hemisphere is increased by 50\\%, then the curved surface area of the hemisphere is increased by",
+   "options": {
+    "A": "25\\%.",
+    "B": "50\\%.",
+    "C": "125\\%.",
+    "D": "225\\%."
+   },
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-ed997c9cc67c5fd75912bd55.webp",
+   "question": "考慮兩個相似立體圖形。較小與較大的立體圖形的對應邊的長度之比是 \\(2 : 3\\)。若較大的立體圖形的體積是 \\(81\\ \\mathrm{cm}^3\\)，求較小的立體圖形的體積。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-1a529b9679a073f24d5a363a.webp",
+   "question": "Consider two similar solids. The ratio of the length of a side of the smaller solid to the length of the corresponding side of the larger solid is \\(2 : 3\\). If the volume of the larger solid is \\(81\\ \\mathrm{cm}^3\\), find the volume of the smaller solid.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q40": {
+  "zh-HK": {
+   "replaces": "consolidation-4e9e760cbc8b0f026da2c3ff.webp",
+   "question": "圖中，\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。\\(\\triangle ABE\\)、\\(\\triangle ADE\\) 和 \\(\\triangle BCE\\) 的面積分別是 \\(81\\ \\mathrm{cm}^2\\)、\\(36\\ \\mathrm{cm}^2\\) 和 \\(144\\ \\mathrm{cm}^2\\)。求 \\(\\triangle CDE\\) 的面積。\n\n\\includegraphics[width=176px]{consolidation-4e748a47a60918d39774775b.webp}",
+   "options": {
+    "A": "\\(49\\ \\mathrm{cm}^2\\)",
+    "B": "\\(64\\ \\mathrm{cm}^2\\)",
+    "C": "\\(72\\ \\mathrm{cm}^2\\)",
+    "D": "\\(81\\ \\mathrm{cm}^2\\)"
+   },
+   "figures": [
+    "consolidation-4e748a47a60918d39774775b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d74699a1b9b9376c2a192a07.webp",
+   "question": "In the figure, \\(AC\\) and \\(BD\\) intersect at \\(E\\). The areas of \\(\\triangle ABE\\), \\(\\triangle ADE\\) and \\(\\triangle BCE\\) are \\(81\\ \\mathrm{cm}^2\\), \\(36\\ \\mathrm{cm}^2\\) and \\(144\\ \\mathrm{cm}^2\\) respectively. Find the area of \\(\\triangle CDE\\).\n\n\\includegraphics[width=178px]{consolidation-4818109b778a987325e35781.webp}",
+   "options": {
+    "A": "\\(49\\ \\mathrm{cm}^2\\)",
+    "B": "\\(64\\ \\mathrm{cm}^2\\)",
+    "C": "\\(72\\ \\mathrm{cm}^2\\)",
+    "D": "\\(81\\ \\mathrm{cm}^2\\)"
+   },
+   "figures": [
+    "consolidation-4818109b778a987325e35781.webp"
+   ]
+  }
+ },
+ "C3B-07-S4-Q41": {
+  "zh-HK": {
+   "replaces": "consolidation-3cea1ef8978f3401e2eac54d.webp",
+   "question": "圖中，\\(S\\) 和 \\(T\\) 分別是 \\(AB\\) 和 \\(AC\\) 上的點，使 \\(\\triangle ABC \\sim \\triangle ATS\\)。\\(AC : AS = 4 : 3\\)。若 \\(\\triangle ATS\\) 的面積是 \\(144\\ \\mathrm{cm}^2\\)，求四邊形 \\(BCTS\\) 的面積。\n\n\\includegraphics[width=191px]{consolidation-3018c191dea3e61853d2a7f4.webp}",
+   "options": {
+    "A": "\\(48\\ \\mathrm{cm}^2\\)",
+    "B": "\\(108\\ \\mathrm{cm}^2\\)",
+    "C": "\\(112\\ \\mathrm{cm}^2\\)",
+    "D": "\\(256\\ \\mathrm{cm}^2\\)"
+   },
+   "figures": [
+    "consolidation-3018c191dea3e61853d2a7f4.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f63ba8f368f572ffc16b6c19.webp",
+   "question": "In the figure, \\(S\\) and \\(T\\) are points lying on \\(AB\\) and \\(AC\\) respectively such that \\(\\triangle ABC \\sim \\triangle ATS\\). \\(AC : AS = 4 : 3\\). If the area of \\(\\triangle ATS\\) is \\(144\\ \\mathrm{cm}^2\\), find the area of quadrilateral \\(BCTS\\).\n\n\\includegraphics[width=191px]{consolidation-22b7e88e0f6bcd5cdfe4ab37.webp}",
+   "options": {
+    "A": "\\(48\\ \\mathrm{cm}^2\\)",
+    "B": "\\(108\\ \\mathrm{cm}^2\\)",
+    "C": "\\(112\\ \\mathrm{cm}^2\\)",
+    "D": "\\(256\\ \\mathrm{cm}^2\\)"
+   },
+   "figures": [
+    "consolidation-22b7e88e0f6bcd5cdfe4ab37.webp"
+   ]
+  }
+ },
+ "C3B-07-S4-Q42": {
+  "zh-HK": {
+   "replaces": "consolidation-b0bf8c72a2ec6c05d29b297f.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形。\\(M\\) 是 \\(AD\\) 上的一點，使 \\(AM : MD = 1 : 2\\)。\\(AC\\) 與 \\(BM\\) 相交於 \\(N\\) 點。若四邊形 \\(CDMN\\) 的面積是 \\(143\\ \\mathrm{cm}^2\\)，求 \\(\\triangle ABN\\) 的面積。\n\n\\includegraphics[width=112px]{consolidation-f93eeeed396365016cd16e6d.webp}",
+   "options": {
+    "A": "\\(26\\ \\mathrm{cm}^2\\)",
+    "B": "\\(33\\ \\mathrm{cm}^2\\)",
+    "C": "\\(36\\ \\mathrm{cm}^2\\)",
+    "D": "\\(39\\ \\mathrm{cm}^2\\)"
+   },
+   "figures": [
+    "consolidation-f93eeeed396365016cd16e6d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-aef4941b85a1dc4a6b4fd28a.webp",
+   "question": "In the figure, \\(ABCD\\) is a square. \\(M\\) is a point lying on \\(AD\\) such that \\(AM : MD = 1 : 2\\). \\(AC\\) and \\(BM\\) intersect at point \\(N\\). If the area of quadrilateral \\(CDMN\\) is \\(143\\ \\mathrm{cm}^2\\), find the area of \\(\\triangle ABN\\).\n\n\\includegraphics[width=102px]{consolidation-1570a2aac10c33e04bb35bba.webp}",
+   "options": {
+    "A": "\\(26\\ \\mathrm{cm}^2\\)",
+    "B": "\\(33\\ \\mathrm{cm}^2\\)",
+    "C": "\\(36\\ \\mathrm{cm}^2\\)",
+    "D": "\\(39\\ \\mathrm{cm}^2\\)"
+   },
+   "figures": [
+    "consolidation-1570a2aac10c33e04bb35bba.webp"
+   ]
+  }
+ }
+}

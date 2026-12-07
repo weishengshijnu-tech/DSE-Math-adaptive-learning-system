@@ -1,0 +1,218 @@
+{
+ "MIF2e-2A-1.2-S1-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-82744dc039d16a4b0f43bddf.webp",
+   "question": "判斷以下哪兩個三角形相似，並說明理由。\n\n\\includegraphics[width=607px]{consolidation-9e6b2e7f8b6a88d2eea9c718.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9e6b2e7f8b6a88d2eea9c718.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f0984c70ce5a43594aa05516.webp",
+   "question": "In each of the following, determine which two of the triangles are similar. Give reasons.\n\n\\includegraphics[width=513px]{consolidation-46074a96ec888ab3b2e7454d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-46074a96ec888ab3b2e7454d.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S1-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-b48fe95dfd0dee83bf068a87.webp",
+   "question": "判斷以下哪兩個三角形相似，並說明理由。\n\n\\includegraphics[width=614px]{consolidation-a6a31f7479845ab5aafac617.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a6a31f7479845ab5aafac617.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-02faf177880275eaeaf27bfb.webp",
+   "question": "In each of the following, determine which two of the triangles are similar. Give reasons.\n\n\\includegraphics[width=501px]{consolidation-ddfdd1a1be01ea08c7ae04b2.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ddfdd1a1be01ea08c7ae04b2.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S1-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-68fdde370a7910dbc0a129b1.webp",
+   "question": "下列各題中，寫出一對相似三角形的名稱，並說明理由。\n\n\\includegraphics[width=409px]{consolidation-ea8ed0bbfd8ba1ad943cd417.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ea8ed0bbfd8ba1ad943cd417.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5c70c5cc544de66571f42f42.webp",
+   "question": "In each of the following, name a pair of similar triangles and give reasons.\n\n\\includegraphics[width=356px]{consolidation-7e705247090d61622d6d9677.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7e705247090d61622d6d9677.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S1-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-f4762c728e7ec229b9e0c85a.webp",
+   "question": "下列各題中，寫出一對相似三角形的名稱，並說明理由。\n\n\\includegraphics[width=359px]{consolidation-7635ca8e36fe27da375af91a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7635ca8e36fe27da375af91a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d3c8bc60412c111409d118db.webp",
+   "question": "In each of the following, name a pair of similar triangles and give reasons.\n\n\\includegraphics[width=308px]{consolidation-433b58cfed0287111270f347.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-433b58cfed0287111270f347.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S1-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-488307bb14ca8b24ed4af759.webp",
+   "question": "下列各題中，寫出一對相似三角形的名稱，並說明理由。\n\n\\includegraphics[width=416px]{consolidation-9ca5f7da15139e94a1db68b4.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9ca5f7da15139e94a1db68b4.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5322f2691e90a1295480feb7.webp",
+   "question": "In each of the following, name a pair of similar triangles and give reasons.\n\n\\includegraphics[width=358px]{consolidation-d2ea852de1b07abec44242b8.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d2ea852de1b07abec44242b8.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S1-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-fcfadad0f8dc3a30dd9aeaa7.webp",
+   "question": "下列各題中，寫出一對相似三角形的名稱，並說明理由。\n\n\\includegraphics[width=409px]{consolidation-e7ea84baeb1171bcd2b3b955.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e7ea84baeb1171bcd2b3b955.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-fde1a161fb2c0a859406921f.webp",
+   "question": "In each of the following, name a pair of similar triangles and give reasons.\n\n\\includegraphics[width=351px]{consolidation-242953775d90ae85137c5bda.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-242953775d90ae85137c5bda.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S1-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-45a2f7d802fdcf05b37ffea5.webp",
+   "question": "判斷以下各對三角形是否相似。若是，試說明理由。\n\n\\includegraphics[width=395px]{consolidation-3f8bca916e19eb095849e25f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3f8bca916e19eb095849e25f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-cda95f62f76911bcf6e770bc.webp",
+   "question": "Determine whether each of the following pairs of triangles are similar. If they are, give reasons.\n\n\\includegraphics[width=261px]{consolidation-803721c4ee91d33b06ee018d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-803721c4ee91d33b06ee018d.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S1-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-6ab9101a26bb201656fd764f.webp",
+   "question": "判斷以下各對三角形是否相似。若是，試說明理由。\n\n\\includegraphics[width=412px]{consolidation-708bf9b6fe4976746877847d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-708bf9b6fe4976746877847d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a3ec6a3c71826875d25cd7b1.webp",
+   "question": "Determine whether each of the following pairs of triangles are similar. If they are, give reasons.\n\n\\includegraphics[width=268px]{consolidation-e921023fbbb8f765e508aefc.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e921023fbbb8f765e508aefc.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S1-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-d106f3162437446467a7ec70.webp",
+   "question": "判斷以下各對三角形是否相似。若是，試說明理由。\n\n\\includegraphics[width=440px]{consolidation-3e69935cf4dd56aba0eda7d8.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3e69935cf4dd56aba0eda7d8.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8dd1fde5bdeaa712ca0188df.webp",
+   "question": "Determine whether each of the following pairs of triangles are similar. If they are, give reasons.\n\n\\includegraphics[width=299px]{consolidation-c4282c5daca140b0fb5c0407.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c4282c5daca140b0fb5c0407.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S2-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-40aa26fd9881820b0dd2c401.webp",
+   "question": "下列各題中，寫出一對相似三角形的名稱，並說明理由。\n\n\\includegraphics[width=267px]{consolidation-7a18ae6c167c8ef0390a2218.webp}\n\n\\(ABC\\) 和 \\(DEB\\) 都是直線。",
+   "options": null,
+   "figures": [
+    "consolidation-7a18ae6c167c8ef0390a2218.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d88cfd5b134ff2bf8ec69e42.webp",
+   "question": "In each of the following, name a pair of similar triangles and give reasons.\n\n\\includegraphics[width=232px]{consolidation-f3f1d413dc702510602f8267.webp}\n\n\\(ABC\\) and \\(DEB\\) are straight lines.",
+   "options": null,
+   "figures": [
+    "consolidation-f3f1d413dc702510602f8267.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S2-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-fe5d6bfa22ec574e981164e6.webp",
+   "question": "下列各題中，寫出一對相似三角形的名稱，並說明理由。\n\n\\includegraphics[width=304px]{consolidation-f8b2481820ed577a5b47eeeb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f8b2481820ed577a5b47eeeb.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-67bc7f089a75e708da263c57.webp",
+   "question": "In each of the following, name a pair of similar triangles and give reasons.\n\n\\includegraphics[width=271px]{consolidation-50c76ece416f7967b2a17c19.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-50c76ece416f7967b2a17c19.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S2-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-172bbeeab626315213ab6552.webp",
+   "question": "圖中，\\(PSQ\\) 是一條直線。寫出一對相似三角形的名稱，並說明理由。\n\n\\includegraphics[width=173px]{consolidation-7e1dbca670abcb2aa651b2df.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7e1dbca670abcb2aa651b2df.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d6b228c6f616b2a37b30ee6a.webp",
+   "question": "In the figure, \\(PSQ\\) is a straight line. Name a pair of similar triangles and give reasons.\n\n\\includegraphics[width=172px]{consolidation-2cbf5fc33c07b24acf8b7acb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2cbf5fc33c07b24acf8b7acb.webp"
+   ]
+  }
+ }
+}

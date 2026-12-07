@@ -1,0 +1,178 @@
+{
+ "C3B-08-S4-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-76f5f994ff89c3c25aaca205.webp",
+   "question": "船 \\(P\\) 和船 \\(Q\\) 同時離開碼頭 \\(A\\)。船 \\(P\\) 沿正北方以固定的速率 \\(15\\,\\mathrm{km/h}\\) 航行。船 \\(Q\\) 沿正東方以固定的速率 \\(19\\,\\mathrm{km/h}\\) 航行。經過三小時後，求\n\n\\textbf{(a)}\\quad 船 \\(P\\) 與船 \\(Q\\) 之間的距離；\n\n\\textbf{(b)}\\quad 由 \\(Q\\) 測得 \\(P\\) 的真方位角。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-4080eb8e87dc91d68f4dbc9e.webp",
+   "question": "Ship \\(P\\) and ship \\(Q\\) leave the pier \\(A\\) at the same time. Ship \\(P\\) sails due north at a constant speed of \\(15\\,\\mathrm{km/h}\\). Ship \\(Q\\) sails due east at a constant speed of \\(19\\,\\mathrm{km/h}\\). After \\(3\\) hours, find\n\n\\textbf{(a)}\\quad the distance between the ships \\(P\\) and \\(Q\\);\n\n\\textbf{(b)}\\quad the true bearing of \\(P\\) from \\(Q\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S1-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-e859e6c25f8972dd3e4019a0.webp",
+   "question": "以下各題中，求 \\(AB\\) 的長度。\n\n\\includegraphics[width=254px]{consolidation-df8e90126737ff87d82abf7d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-df8e90126737ff87d82abf7d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3dce4e15f8856241d98951d8.webp",
+   "question": "In each of the following, find the length of \\(AB\\).\n\n\\includegraphics[width=252px]{consolidation-a5ea7ea0fe5a2222dcf60d19.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a5ea7ea0fe5a2222dcf60d19.webp"
+   ]
+  }
+ },
+ "C3B-09-S1-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-8f6a9c07daf208e7dbc1791a.webp",
+   "question": "已知 \\(J\\)、\\(K\\) 和 \\(L\\) 三點的坐標分別是 \\((-3, 1)\\)、\\((4, 3)\\) 和 \\((2, -3)\\)。\\(JK\\)、\\(JL\\) 和 \\(KL\\) 三條線段中哪一條最短？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-1816112c8913e1806512246b.webp",
+   "question": "The coordinates of points \\(J\\), \\(K\\), and \\(L\\) are \\((-3, 1)\\), \\((4, 3)\\) and \\((2, -3)\\) respectively. Which line segment, \\(JK\\), \\(JL\\) or \\(KL\\), is the shortest? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S1-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-d89b14e812f2a921a0f20560.webp",
+   "question": "已知 \\(A\\)、\\(B\\) 和 \\(C\\) 三點的坐標分別是 \\((-2, 9)\\)、\\((2, -1)\\) 和 \\((-10, 0)\\)。\\underline{思凝}宣稱 \\(\\triangle ABC\\) 是一個等邊三角形。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-be989a6ef8f23cf4180bf4a6.webp",
+   "question": "The coordinates of points \\(A\\), \\(B\\) and \\(C\\) are \\((-2, 9)\\), \\((2, -1)\\) and \\((-10, 0)\\) respectively. Sally claims that \\(\\triangle ABC\\) is an equilateral triangle. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S1-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-80d04947cb10793c9edba638.webp",
+   "question": "已知 \\(P(8, -15)\\)、\\(Q(12, -12)\\)、\\(R\\) 和原點 \\(O\\) 是一個平行四邊形的頂點。求平行四邊形 \\(OPQR\\) 的周界。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-0ebf0aaa2072c865ed266933.webp",
+   "question": "The points \\(P(8, -15)\\), \\(Q(12, -12)\\), \\(R\\) and the origin \\(O\\) are the vertices of a parallelogram. Find the perimeter of the parallelogram \\(OPQR\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S1-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-70d7466b20e99201272e2635.webp",
+   "question": "已知 \\(A(5, 9)\\)、\\(B(-25, 5)\\)、\\(C\\) 和 \\(D(12, -6)\\) 是一個長方形的頂點。某人宣稱 \\(ABCD\\) 的面積大於 \\(560\\) 平方單位。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-98fb4f386487cfbc2191c66d.webp",
+   "question": "\\(A(5, 9)\\), \\(B(-25, 5)\\), \\(C\\) and \\(D(12, -6)\\) are the vertices of a rectangle. Someone claims that the area of \\(ABCD\\) is greater than \\(560\\) sq. units. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S1-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-7a278e4f727dbd37119ced44.webp",
+   "question": "證明圖中所示的 \\(ABCD\\) 是一個菱形。\n\n\\includegraphics[width=210px]{consolidation-86111d425f48702863d74864.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-86111d425f48702863d74864.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c51394306f9c1b22fee10a4f.webp",
+   "question": "Prove that \\(ABCD\\) as shown is a rhombus.\n\n\\includegraphics[width=213px]{consolidation-a9d9fb7bd801c9dba535e59d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a9d9fb7bd801c9dba535e59d.webp"
+   ]
+  }
+ },
+ "C3B-09-S1-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-e8938d9d6855a83b6d487705.webp",
+   "question": "已知 \\(M\\) 和 \\(N\\) 兩點的坐標分別是 \\((0, 18k)\\) 和 \\((28k, -27k)\\)，其中 \\(k\\) 是正常數。求 \\(MN\\) 的長度，答案以 \\(k\\) 表示。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-a965f054dfe05a21c885eba8.webp",
+   "question": "The coordinates of points \\(M\\) and \\(N\\) are \\((0, 18k)\\) and \\((28k, -27k)\\) respectively, where \\(k\\) is a positive constant. Find the length of \\(MN\\) in terms of \\(k\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S1-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-322830ac270bb0af54b1dd0c.webp",
+   "question": "已知 \\(R\\) 和 \\(S\\) 兩點的坐標分別是 \\((37k, -21k)\\) 和 \\((21k, 42k)\\)，其中 \\(k\\) 是正常數。求 \\(RS\\) 的長度，答案以 \\(k\\) 表示。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-77278809d80100c07438ff55.webp",
+   "question": "The coordinates of points \\(R\\) and \\(S\\) are \\((37k, -21k)\\) and \\((21k, 42k)\\) respectively, where \\(k\\) is a positive constant. Find the length of \\(RS\\) in terms of \\(k\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S1-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-5c57bdf32c8e617b65ffbcd7.webp",
+   "question": "已知 \\(P\\) 和 \\(Q\\) 兩點的坐標分別是 \\((-5k, 35)\\) 和 \\((9k, 11)\\)，其中 \\(k\\) 是常數。若 \\(PQ = 25\\) 單位，求 \\(k\\) 的所有可取值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-74dafee243f7020a9ea99ba2.webp",
+   "question": "The coordinates of points \\(P\\) and \\(Q\\) are \\((-5k, 35)\\) and \\((9k, 11)\\) respectively, where \\(k\\) is a constant. If \\(PQ = 25\\) units, find all possible values of \\(k\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S1-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-5ecc67b47a7752a5feada69c.webp",
+   "question": "已知 \\(E\\) 和 \\(F\\) 兩點的坐標分別是 \\((4, -k)\\) 和 \\((-7, 3k)\\)，其中 \\(k\\) 是常數。若 \\(EF = \\sqrt{153}\\) 單位，求 \\(k\\) 的所有可取值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-d13ce0a99a5c7b9711b51ee5.webp",
+   "question": "The coordinates of points \\(E\\) and \\(F\\) are \\((4, -k)\\) and \\((-7, 3k)\\) respectively, where \\(k\\) is a constant. If \\(EF = \\sqrt{153}\\) units, find all possible values of \\(k\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S1-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-d4d40f73c7439cb85e33e6bd.webp",
+   "question": "已知 \\(W(-k, 2)\\)、\\(X(3k, 11)\\)、\\(Y\\) 和 \\(Z\\) 是一個正方形的頂點，其中 \\(k\\) 是常數。若正方形 \\(WXYZ\\) 的面積是 \\(145\\) 平方單位，求 \\(k\\) 的所有可取值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-5c290116d8a2760158d575e4.webp",
+   "question": "The points \\(W(-k, 2)\\), \\(X(3k, 11)\\), \\(Y\\) and \\(Z\\) are the vertices of a square, where \\(k\\) is a constant. If the area of the square \\(WXYZ\\) is \\(145\\) sq. units, find all possible values of \\(k\\).",
+   "options": null,
+   "figures": []
+  }
+ }
+}

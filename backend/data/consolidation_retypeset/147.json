@@ -1,0 +1,180 @@
+{
+ "C3B-09-S4-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-4bb8e90879255e9aef113f34.webp",
+   "question": "以下各題中，\\(M\\) 是線段 \\(PQ\\) 的中點。求 \\(Q\\) 的坐標。\n\n\\includegraphics[width=175px]{consolidation-46ae672194e4b22d5ab38528.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-46ae672194e4b22d5ab38528.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-381a3a14d16165f2e71beb94.webp",
+   "question": "In each of the following, \\(M\\) is the mid-point of the line segment \\(PQ\\). Find the coordinates of \\(Q\\).\n\n\\includegraphics[width=172px]{consolidation-09161f62c94ba08160abd4b9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-09161f62c94ba08160abd4b9.webp"
+   ]
+  }
+ },
+ "C3B-09-S4-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-3f10940e5d62f1bade346776.webp",
+   "question": "以下各題中，\\(M\\) 是線段 \\(PQ\\) 的中點。求 \\(Q\\) 的坐標。\n\n\\includegraphics[width=168px]{consolidation-e67b4d88e213c29a2ff17b0e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e67b4d88e213c29a2ff17b0e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-eebf30576bb1989a46fd5d89.webp",
+   "question": "In each of the following, \\(M\\) is the mid-point of the line segment \\(PQ\\). Find the coordinates of \\(Q\\).\n\n\\includegraphics[width=175px]{consolidation-e98d1bbd2fa0e3d0aa453997.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e98d1bbd2fa0e3d0aa453997.webp"
+   ]
+  }
+ },
+ "C3B-09-S4-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-da71fc87f293f3d601250a19.webp",
+   "question": "以下各題中，\\(M\\) 是線段 \\(PQ\\) 的中點。求 \\(Q\\) 的坐標。\n\n\\includegraphics[width=126px]{consolidation-d6ee3f154a746779ca49541d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d6ee3f154a746779ca49541d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0faab70d20a251636f3f25aa.webp",
+   "question": "In each of the following, \\(M\\) is the mid-point of the line segment \\(PQ\\). Find the coordinates of \\(Q\\).\n\n\\includegraphics[width=130px]{consolidation-dc0cf32b5fb4f8a15529ae77.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-dc0cf32b5fb4f8a15529ae77.webp"
+   ]
+  }
+ },
+ "C3B-09-S4-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-6aea044120b7fba6cacae82f.webp",
+   "question": "以下各題中，\\(M\\) 是線段 \\(PQ\\) 的中點。求 \\(Q\\) 的坐標。\n\n\\includegraphics[width=232px]{consolidation-03dec917cf1d991fc74880eb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-03dec917cf1d991fc74880eb.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-00071b1014a4129dbc8a272f.webp",
+   "question": "In each of the following, \\(M\\) is the mid-point of the line segment \\(PQ\\). Find the coordinates of \\(Q\\).\n\n\\includegraphics[width=234px]{consolidation-c087f6b91a7b99b654c8efe8.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c087f6b91a7b99b654c8efe8.webp"
+   ]
+  }
+ },
+ "C3B-09-S5-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-4935ab49321c8eacacb1319b.webp",
+   "question": "以下各題中，\\(P\\) 是連接 \\(A\\) 和 \\(B\\) 兩點的線段上的一點，並按所給的比把該線段內分。求 \\(P\\) 的坐標。\n\n\\(AP : PB = 1 : 3\\)\n\n\\includegraphics[width=175px]{consolidation-f19fc878134318ac5e432bd7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f19fc878134318ac5e432bd7.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-01dee065f1e66526e9930a32.webp",
+   "question": "In each of the following, \\(P\\) is a point lying on the line segment joining points \\(A\\) and \\(B\\) in the given ratio. Find the coordinates of \\(P\\).\n\n\\(AP : PB = 1 : 3\\)\n\n\\includegraphics[width=175px]{consolidation-e67f742591a599d6aaf76ea8.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e67f742591a599d6aaf76ea8.webp"
+   ]
+  }
+ },
+ "C3B-09-S5-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-2ed3537bdb815823245ae46c.webp",
+   "question": "以下各題中，\\(P\\) 是連接 \\(C\\) 和 \\(D\\) 兩點的線段上的一點，並按所給的比把該線段內分。求 \\(D\\) 的坐標。\n\n(a) \\(C(18, -5), P(11, -3), CP : PD = 1 : 3\\)\n\n(b) \\(C(-11, -3), P(-2, -6), CP : PD = 3 : 2\\)\n\n(c) \\(C(31, 15), P(3, 8), CP : PD = 7 : 6\\)\n\n(d) \\(C(-19, 16), P(33, -49), CP : PD = 13 : 9\\)",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-1d1098f732bd838a038cdec1.webp",
+   "question": "In each of the following, \\(P\\) is a point lying on the line segment joining points \\(C\\) and \\(D\\) in the given ratio. Find the coordinates of \\(D\\).\n\n(a) \\(C(18, -5), P(11, -3), CP : PD = 1 : 3\\)\n\n(b) \\(C(-11, -3), P(-2, -6), CP : PD = 3 : 2\\)\n\n(c) \\(C(31, 15), P(3, 8), CP : PD = 7 : 6\\)\n\n(d) \\(C(-19, 16), P(33, -49), CP : PD = 13 : 9\\)",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S5-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-b160116dc17263078f857689.webp",
+   "question": "把 \\(A(-6, 15)\\) 繞原點 \\(O\\) 按順時針方向旋轉 \\(270^\\circ\\) 至 \\(B\\)。\\(P\\) 是線段 \\(AB\\) 上的一點使 \\(AP : PB = 2 : 1\\)。求 \\(P\\) 的坐標。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-93c9640e0a51584f3f148757.webp",
+   "question": "\\(A(-6, 15)\\) is rotated clockwise about the origin \\(O\\) through \\(270^\\circ\\) to \\(B\\). \\(P\\) is a point lying on the line segment \\(AB\\) such that \\(AP : PB = 2 : 1\\). Find the coordinates of \\(P\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S5-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-8d7cd8bd2d50dfe8bae63d67.webp",
+   "question": "\\(PQRS\\) 是一線段，其中 \\(PQ : QR : RS = 1 : 3 : 2\\)。已知 \\(P\\) 和 \\(S\\) 的坐標分別是 \\((-15, 8)\\) 和 \\((9, -4)\\)。求 \\(Q\\) 的坐標。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-726819fd24b015d3542288b8.webp",
+   "question": "\\(PQRS\\) is a line segment, where \\(PQ : QR : RS = 1 : 3 : 2\\). It is given that the coordinates of \\(P\\) and \\(S\\) are \\((-15, 8)\\) and \\((9, -4)\\) respectively. Find the coordinates of \\(Q\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S5-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-2ce38b68469e8585e6968b16.webp",
+   "question": "圖中，線段 \\(CD\\) 與 \\(y\\) 軸相交於點 \\(P\\)。\n\n\\includegraphics[width=154px]{consolidation-ba49792649c031931e030b0d.webp}\n\n(a) 求 \\(CP : PD\\)。\n\n(b) 求 \\(P\\) 的坐標。",
+   "options": null,
+   "figures": [
+    "consolidation-ba49792649c031931e030b0d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b4ff7125e18e2b0d13b23619.webp",
+   "question": "In the figure, the line segment \\(CD\\) cuts the \\(y\\)-axis at point \\(P\\).\n\n\\includegraphics[width=154px]{consolidation-2060f2a65c8b9f64055bce20.webp}\n\n(a) Find \\(CP : PD\\).\n\n(b) Find the coordinates of \\(P\\).",
+   "options": null,
+   "figures": [
+    "consolidation-2060f2a65c8b9f64055bce20.webp"
+   ]
+  }
+ },
+ "C3B-09-S5-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-6f24112f9407f5c27294857c.webp",
+   "question": "已知點 \\(A\\) 和 \\(B\\) 的坐標分別是 \\((-10, -8)\\) 和 \\((8, 19)\\)。\\(T(t, 4)\\) 是線段 \\(AB\\) 上的一點，其中 \\(t\\) 是常數。\n\n(a) 求 \\(AT : TB\\)。\n\n(b) 求 \\(t\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-733b3863b6de91adab67ba39.webp",
+   "question": "The coordinates of points \\(A\\) and \\(B\\) are \\((-10, -8)\\) and \\((8, 19)\\) respectively. \\(T(t, 4)\\) is a point lying on the line segment \\(AB\\), where \\(t\\) is a constant.\n\n(a) Find \\(AT : TB\\).\n\n(b) Find the value of \\(t\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S5-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-e517baab22d1332796753f5a.webp",
+   "question": "已知點 \\(Q\\) 和 \\(R\\) 的坐標分別是 \\((-9, 8)\\) 和 \\((13, -3)\\)。線段 \\(QR\\) 與 \\(x\\) 軸相交於點 \\(P\\)。\n\n(a) 求 \\(QP : PR\\)。\n\n(b) 求 \\(P\\) 的坐標。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-f3e8c3bab784a9b628bf244c.webp",
+   "question": "The coordinates of points \\(Q\\) and \\(R\\) are \\((-9, 8)\\) and \\((13, -3)\\) respectively. The line segment \\(QR\\) cuts the \\(x\\)-axis at point \\(P\\).\n\n(a) Find \\(QP : PR\\).\n\n(b) Find the coordinates of \\(P\\).",
+   "options": null,
+   "figures": []
+  }
+ }
+}

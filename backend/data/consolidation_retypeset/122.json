@@ -1,0 +1,210 @@
+{
+ "C3B-07-S4-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-ca849c0444a2beab8d853c3d.webp",
+   "question": "圖中，\\(D\\) 是 \\(BC\\) 上的一點，使 \\(\\angle BAD = \\angle ACB\\)。已知 \\(AC : AD = 4 : 3\\)。求 \\(BD : DC\\)。\n\n\\includegraphics[width=160px]{consolidation-b8a3a1b4d26727ad1b326a81.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b8a3a1b4d26727ad1b326a81.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8404ad1ed923956ccf7c78ac.webp",
+   "question": "In the figure, \\(D\\) is a point lying on \\(BC\\) such that \\(\\angle BAD = \\angle ACB\\). It is given that \\(AC : AD = 4 : 3\\). Find \\(BD : DC\\).\n\n\\includegraphics[width=158px]{consolidation-66815b59ed66d897e156bc4e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-66815b59ed66d897e156bc4e.webp"
+   ]
+  }
+ },
+ "C3B-07-S4-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-1d5349bfa6dea79f8c7e921e.webp",
+   "question": "圖中，\\(ABCD\\) 和 \\(DEFG\\) 都是直線。已知 \\(AG \\parallel BF \\parallel CE\\) 和 \\(AB = BC = CD\\)。求 \\(ABFG\\) 的面積 \\(:\\) \\(\\triangle BCEF\\) 的面積。\n\n\\includegraphics[width=140px]{consolidation-5dc5c5b08af9eb64986ea26a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5dc5c5b08af9eb64986ea26a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-fb12aa44dbcd364bbfd54f2e.webp",
+   "question": "In the figure, \\(ABCD\\) and \\(DEFG\\) are straight lines. It is given that \\(AG \\parallel BF \\parallel CE\\) and \\(AB = BC = CD\\). Find area of \\(ABFG\\) : area of \\(\\triangle BCEF\\).\n\n\\includegraphics[width=148px]{consolidation-db996b05b640b5739aafab71.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-db996b05b640b5739aafab71.webp"
+   ]
+  }
+ },
+ "C3B-07-S4-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-42756fb412ef5638b2198362.webp",
+   "question": "圖中，\\(C\\) 和 \\(E\\) 是 \\(AG\\) 上的點，而 \\(D\\) 和 \\(F\\) 是 \\(BG\\) 上的點。已知 \\(AB \\parallel CD \\parallel EF\\) 和 \\(ABDC\\) 的面積 \\(:\\) \\(CDFE\\) 的面積 \\(:\\) \\(\\triangle EFG\\) 的面積 \\(= 24 : 21 : 4\\)。求 \\(AC : CE : EG\\)。\n\n\\includegraphics[width=153px]{consolidation-ae4e1f8f0f3266c6634a53cb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ae4e1f8f0f3266c6634a53cb.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e1813a2f9d776ad6a2bfbcda.webp",
+   "question": "In the figure, \\(C\\) and \\(E\\) are points lying on \\(AG\\) while \\(D\\) and \\(F\\) are points lying on \\(BG\\). It is given that \\(AB \\parallel CD \\parallel EF\\) and area of \\(ABDC\\) : area of \\(CDFE\\) : area of \\(\\triangle EFG = 24 : 21 : 4\\). Find \\(AC : CE : EG\\).\n\n\\includegraphics[width=152px]{consolidation-7b5a0ed805febe36171f39ee.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7b5a0ed805febe36171f39ee.webp"
+   ]
+  }
+ },
+ "C3B-07-S4-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-0bb00591995692008472b788.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形。\\(M\\) 是 \\(BC\\) 上的一點，使 \\(BM : MC = 3 : 1\\)。\\(AM\\) 與 \\(BD\\) 相交於 \\(N\\) 點。若 \\(\\triangle ANB\\) 的面積是 \\(27\\ \\mathrm{cm}^2\\)，求四邊形 \\(CDNM\\) 的面積。\n\n\\includegraphics[width=101px]{consolidation-4103476dd9450a81c6d82bce.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4103476dd9450a81c6d82bce.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9b1726af3346d6904ce7cee9.webp",
+   "question": "In the figure, \\(ABCD\\) is a square. \\(M\\) is a point lying on \\(BC\\) such that \\(BM : MC = 3 : 1\\). \\(AM\\) and \\(BD\\) intersect at point \\(N\\). If the area of \\(\\triangle ANB\\) is \\(27\\ \\mathrm{cm}^2\\), find the area of quadrilateral \\(CDNM\\).\n\n\\includegraphics[width=106px]{consolidation-6f8900861cf5bb689a1fd40b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6f8900861cf5bb689a1fd40b.webp"
+   ]
+  }
+ },
+ "C3B-07-S4-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-9a5102410c61cc7dd2399847.webp",
+   "question": "圖中，\\(ABCD\\) 是一個梯形，其中 \\(AD \\parallel BC\\) 和 \\(AD : BC = 3 : 4\\)。\\(M\\) 是 \\(BC\\) 的中點。\\(AM\\) 與 \\(BD\\) 相交於 \\(N\\) 點。已知 \\(\\triangle ADN\\) 的面積是 \\(45\\ \\mathrm{cm}^2\\)。\n\n\\includegraphics[width=154px]{consolidation-9b99e3296c9e910ca99d5545.webp}\n\n(a) 求 \\(\\triangle BMN\\) 的面積。\n\n(b) 求四邊形 \\(CDNM\\) 的面積。",
+   "options": null,
+   "figures": [
+    "consolidation-9b99e3296c9e910ca99d5545.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-bf36fb2234b9520eb48d6b20.webp",
+   "question": "In the figure, \\(ABCD\\) is a trapezium with \\(AD \\parallel BC\\) and \\(AD : BC = 3 : 4\\). \\(M\\) is the mid-point of \\(BC\\). \\(AM\\) and \\(BD\\) intersect at point \\(N\\). It is given that the area of \\(\\triangle ADN\\) is \\(45\\ \\mathrm{cm}^2\\).\n\n\\includegraphics[width=148px]{consolidation-09ca354b4eb597856cb1bc82.webp}\n\n(a) Find the area of \\(\\triangle BMN\\).\n\n(b) Find the area of quadrilateral \\(CDNM\\).",
+   "options": null,
+   "figures": [
+    "consolidation-09ca354b4eb597856cb1bc82.webp"
+   ]
+  }
+ },
+ "C3B-07-S4-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-441f2459e5200a40905788f3.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(M\\) 和 \\(N\\) 分別是 \\(AD\\) 和 \\(BC\\) 上的點，使 \\(AM = 2MD\\) 和 \\(BN = NC\\)。\\(AN\\) 與 \\(BM\\) 相交於 \\(O\\) 點。假設 \\(\\triangle BNO\\) 的面積是 \\(13.5\\ \\mathrm{cm}^2\\)。\n\n\\includegraphics[width=161px]{consolidation-e7bf6cf69e329fc6d325477c.webp}\n\n(a) 求 \\(\\triangle AMO\\) 的面積。\n\n(b) 求四邊形 \\(CDMN\\) 的面積。",
+   "options": null,
+   "figures": [
+    "consolidation-e7bf6cf69e329fc6d325477c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-cb15e843d740c5a35ca21509.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(M\\) and \\(N\\) are points lying on \\(AD\\) and \\(BC\\) respectively such that \\(AM = 2MD\\) and \\(BN = NC\\). \\(AN\\) and \\(BM\\) intersect at point \\(O\\). Suppose that the area of \\(\\triangle BNO\\) is \\(13.5\\ \\mathrm{cm}^2\\).\n\n\\includegraphics[width=161px]{consolidation-cf26fb54e2f3645dec43cd9f.webp}\n\n(a) Find the area of \\(\\triangle AMO\\).\n\n(b) Find the area of quadrilateral \\(CDMN\\).",
+   "options": null,
+   "figures": [
+    "consolidation-cf26fb54e2f3645dec43cd9f.webp"
+   ]
+  }
+ },
+ "C3B-07-S4-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-10129a2e136b2789e5829953.webp",
+   "question": "圖中所示為一個直立平截頭體 \\(ABCDEF\\)。角錐 \\(VABC\\) 的體積是 \\(80\\ \\mathrm{cm}^3\\) 和 \\(\\dfrac{\\triangle ABC\\text{ 的面積}}{\\triangle EFD\\text{ 的面積}}=\\dfrac{4}{9}\\)。求平截頭體 \\(ABCDEF\\) 的體積。\n\n\\includegraphics[width=103px]{consolidation-1fc30b975c1d9910c20ad0b4.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1fc30b975c1d9910c20ad0b4.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b986c87be0ab95760d76aa40.webp",
+   "question": "The figure shows a right frustum \\(ABCDEF\\). The volume of the pyramid \\(VABC\\) is \\(80\\ \\mathrm{cm}^3\\) and \\(\\dfrac{\\text{area of }\\triangle ABC}{\\text{area of }\\triangle EFD}=\\dfrac{4}{9}\\). Find the volume of the frustum \\(ABCDEF\\).\n\n\\includegraphics[width=118px]{consolidation-8a8d2bbcb72473cd94396279.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8a8d2bbcb72473cd94396279.webp"
+   ]
+  }
+ },
+ "C3B-07-S4-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-cb2dacc8442cf2d2939faa4c.webp",
+   "question": "圖中，一個直立截頭體被一個平行於其底的平面分成 \\(A\\) 和 \\(B\\) 兩部分，使 \\(A\\) 和 \\(B\\) 是相似立體圖形。已知 \\(A\\) 和 \\(B\\) 的體積分別是 \\(168\\pi\\ \\mathrm{cm}^3\\) 和 \\(1344\\pi\\ \\mathrm{cm}^3\\)。若 \\(A\\) 的上底半徑是 \\(4\\ \\mathrm{cm}\\)，求 \\(B\\) 的下底半徑。\n\n\\includegraphics[width=281px]{consolidation-c263e5ae4dac41f0987d5a05.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c263e5ae4dac41f0987d5a05.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-bc0343d600955de01ce9b5bb.webp",
+   "question": "In the figure, a right frustum is divided into two parts \\(A\\) and \\(B\\) by a plane parallel to the base such that \\(A\\) and \\(B\\) are similar solids. It is given that the volumes of \\(A\\) and \\(B\\) are \\(168\\pi\\ \\mathrm{cm}^3\\) and \\(1344\\pi\\ \\mathrm{cm}^3\\) respectively. If the upper base radius of \\(A\\) is \\(4\\ \\mathrm{cm}\\), find the lower base radius of \\(B\\).\n\n\\includegraphics[width=281px]{consolidation-3543889c0a7e0de2e163abfa.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3543889c0a7e0de2e163abfa.webp"
+   ]
+  }
+ },
+ "C3B-07-S4-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-e024aadbbab944e297888a08.webp",
+   "question": "圖中，一個高 \\(20\\ \\mathrm{cm}\\) 的立體由兩個相似直立圓錐組成。該兩個圓錐的體積分別是 \\(96\\pi\\ \\mathrm{cm}^3\\) 和 \\(324\\pi\\ \\mathrm{cm}^3\\)。\n\n\\includegraphics[width=160px]{consolidation-b783ff600bb967cb1409d105.webp}\n\n(a) 求較大的圓錐的高。\n\n(b) 求該立體的總表面面積，答案以 \\(\\pi\\) 表示。",
+   "options": null,
+   "figures": [
+    "consolidation-b783ff600bb967cb1409d105.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b7d6b355eb47c50eabbed25a.webp",
+   "question": "In the figure, a solid of height \\(20\\ \\mathrm{cm}\\) consists of two similar right circular cones. The volumes of the two circular cones are \\(96\\pi\\ \\mathrm{cm}^3\\) and \\(324\\pi\\ \\mathrm{cm}^3\\) respectively.\n\n\\includegraphics[width=160px]{consolidation-b96c4b9c523f54060c92dec2.webp}\n\n(a) Find the height of the larger circular cone.\n\n(b) Find the total surface area of the solid in terms of \\(\\pi\\).",
+   "options": null,
+   "figures": [
+    "consolidation-b96c4b9c523f54060c92dec2.webp"
+   ]
+  }
+ },
+ "C3B-07-S4-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-5906f4ef85f91acd4d31bfac.webp",
+   "question": "兩個相似圓柱的總表面面積之比是 \\(25 : 36\\)。\n\n(a) 求小圓柱的高與大圓柱的高之比。\n\n(b) 求小圓柱的體積與大圓柱的體積之比。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-0c00aaff164f92622b0ccfe6.webp",
+   "question": "The total surface areas of two similar circular cylinders are in the ratio \\(25 : 36\\).\n\n(a) Find the ratio of the height of the smaller circular cylinder to that of the larger circular cylinder.\n\n(b) Find the ratio of the volume of the smaller circular cylinder to that of the larger circular cylinder.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-59dcc6a3f3644fc4f8195957.webp",
+   "question": "一個鉛垂放置的倒置直立角錐形器皿內盛了一些水。假設該器皿內有 \\(\\dfrac{49}{100}\\) 的側面被浸濕。\n\n(a) 求水的體積與該器皿的容量之比。\n\n(b) 若該器皿內水的體積是 \\(445.9\\ \\mathrm{cm}^3\\)，需要加多少水才可使水深是該器皿高度的 \\(\\dfrac{9}{10}\\)？",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-41222be17582d4f43aa5e5e5.webp",
+   "question": "A vessel containing some water is in the shape of an inverted right pyramid and is held vertically. Suppose that \\(\\dfrac{49}{100}\\) of all lateral faces inside the vessel is wet.\n\n(a) Find the ratio of the volume of water to the capacity of the vessel.\n\n(b) If the volume of water in the vessel is \\(445.9\\ \\mathrm{cm}^3\\), find the volume of water that should be poured into the vessel so that the depth of water will be \\(\\dfrac{9}{10}\\) the height of the vessel.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-daf6c2c58dc1a476104ff17f.webp",
+   "question": "圖中，直立角錐 \\(VABCD\\) 被平行於其底的平面 \\(FGHE\\) 及 \\(KLIJ\\) 分割成三部分。\\(ABCD\\)、\\(FGHE\\) 和 \\(KLIJ\\) 的面積之比是 \\(49 : 36 : 16\\)。\n\n\\includegraphics[width=194px]{consolidation-bceffcb30134466772ad4226.webp}\n\n(a) 求 \\(AF : FK : KV\\)。\n\n(b) 若平截頭體 \\(EFGHIJKL\\) 的體積是 \\(30.4\\ \\mathrm{cm}^3\\)，求平截頭體 \\(ABCDEFGH\\) 的體積。\n\n(c) 平截頭體 \\(ABCDEFGH\\) 和 \\(EFGHIJKL\\) 是否相似立體圖形？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-bceffcb30134466772ad4226.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0e1bf4f252cd12565070f11b.webp",
+   "question": "In the figure, the right pyramid \\(VABCD\\) is cut by the planes \\(FGHE\\) and \\(KLIJ\\) parallel to the base into three parts. The areas of \\(ABCD\\), \\(FGHE\\) and \\(KLIJ\\) are in the ratio \\(49 : 36 : 16\\).\n\n\\includegraphics[width=202px]{consolidation-3918ef490d404aab7e047dcf.webp}\n\n(a) Find \\(AF : FK : KV\\).\n\n(b) If the volume of frustum \\(EFGHIJKL\\) is \\(30.4\\ \\mathrm{cm}^3\\), find the volume of frustum \\(ABCDEFGH\\).\n\n(c) Are the frustums \\(ABCDEFGH\\) and \\(EFGHIJKL\\) similar? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-3918ef490d404aab7e047dcf.webp"
+   ]
+  }
+ }
+}

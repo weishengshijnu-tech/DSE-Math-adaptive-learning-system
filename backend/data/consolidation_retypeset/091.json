@@ -1,0 +1,218 @@
+{
+ "C3A-04-S2-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-cf2f1940bbfb1af4d8439969.webp",
+   "question": "\\includegraphics[width=136px]{consolidation-7e2a33a8579559e1f0b665eb.webp}\n\n圖中，\\(ABCD\\) 是一個長方形。\\(E\\) 是 \\(BC\\) 上的一點。\\(BD\\) 與 \\(AE\\) 和 \\(AC\\) 分別相交於 \\(F\\) 點和 \\(G\\) 點。已知 \\(\\angle ADB = 32^\\circ\\) 和 \\(AE \\perp BD\\)。求 \\(\\angle FAG\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-7e2a33a8579559e1f0b665eb.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-471077af6f651958f6221880.webp",
+   "question": "\\includegraphics[width=136px]{consolidation-4fffad6227b2570cf8fd4d08.webp}\n\nIn the figure, \\(ABCD\\) is a rectangle. \\(E\\) is a point lying on \\(BC\\). \\(BD\\) cuts \\(AE\\) and \\(AC\\) at points \\(F\\) and \\(G\\) respectively. It is given that \\(\\angle ADB = 32^\\circ\\) and \\(AE \\perp BD\\). Find \\(\\angle FAG\\).",
+   "options": null,
+   "figures": [
+    "consolidation-4fffad6227b2570cf8fd4d08.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-1badcf358b092afdd0054217.webp",
+   "question": "\\includegraphics[width=153px]{consolidation-23cbc69a0ff66b2140774a36.webp}\n\n圖中，\\(C\\) 和 \\(F\\) 分別是 \\(BD\\) 和 \\(AE\\) 上的點。已知 \\(ABCE\\) 是一個菱形和 \\(FCDE\\) 是一個正方形。求 \\(\\angle ACF\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-23cbc69a0ff66b2140774a36.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-09268024b019e806c395ea24.webp",
+   "question": "\\includegraphics[width=154px]{consolidation-e7e8e19e0313be0b637b1ebb.webp}\n\nIn the figure, \\(C\\) and \\(F\\) are points lying on \\(BD\\) and \\(AE\\) respectively. It is given that \\(ABCE\\) is a rhombus and \\(FCDE\\) is a square. Find \\(\\angle ACF\\).",
+   "options": null,
+   "figures": [
+    "consolidation-e7e8e19e0313be0b637b1ebb.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q32": {
+  "zh-HK": {
+   "replaces": "consolidation-f673c691883aa4a5a5bff50b.webp",
+   "question": "\\includegraphics[width=148px]{consolidation-36fcb6aa833f118f56588b4c.webp}\n\n圖中，\\(ABCD\\) 是一個菱形和 \\(BEFC\\) 是一個正方形。已知 \\(\\angle BAD = 134^\\circ\\)。求 \\(\\angle ADF\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-36fcb6aa833f118f56588b4c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1d951019a4be7750787e124d.webp",
+   "question": "\\includegraphics[width=148px]{consolidation-66e92650a55eb15009b60145.webp}\n\nIn the figure, \\(ABCD\\) is a rhombus and \\(BEFC\\) is a square. It is given that \\(\\angle BAD = 134^\\circ\\). Find \\(\\angle ADF\\).",
+   "options": null,
+   "figures": [
+    "consolidation-66e92650a55eb15009b60145.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-f0bceac4804445ccb0b8e365.webp",
+   "question": "\\includegraphics[width=150px]{consolidation-b26c3399642021a8ef10daa0.webp}\n\n圖中，\\(F\\) 是 \\(AD\\) 上的一點。\\(E\\) 和 \\(G\\) 分別是 \\(BC\\) 和 \\(BE\\) 的中點。已知 \\(ABEF\\) 是一個長方形和 \\(FGCD\\) 是一個菱形。若 \\(CD = 15\\ \\text{cm}\\)，求四邊形 \\(ABCD\\) 的面積，答案須準確至三位有效數字。",
+   "options": null,
+   "figures": [
+    "consolidation-b26c3399642021a8ef10daa0.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-cd7ef1c38f234da58a69728c.webp",
+   "question": "\\includegraphics[width=150px]{consolidation-0303a848ab1c94c59e251253.webp}\n\nIn the figure, \\(F\\) is a point lying on \\(AD\\). \\(E\\) and \\(G\\) are the mid-points of \\(BC\\) and \\(BE\\) respectively. It is given that \\(ABEF\\) is a rectangle and \\(FGCD\\) is a rhombus. If \\(CD = 15\\ \\text{cm}\\), find the area of quadrilateral \\(ABCD\\) correct to 3 significant figures.",
+   "options": null,
+   "figures": [
+    "consolidation-0303a848ab1c94c59e251253.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q34": {
+  "zh-HK": {
+   "replaces": "consolidation-7e3b5170780918215bd5db1f.webp",
+   "question": "\\includegraphics[width=185px]{consolidation-83e941835f0a75c46abb2c16.webp}\n\n圖中，\\(ABCD\\) 是一個正方形和 \\(CEFD\\) 是一個菱形。\\(CF\\) 與 \\(DE\\) 相交於 \\(G\\) 點。已知 \\(CF = 16\\ \\text{cm}\\) 和 \\(DE = 30\\ \\text{cm}\\)。求正方形 \\(ABCD\\) 的面積。",
+   "options": null,
+   "figures": [
+    "consolidation-83e941835f0a75c46abb2c16.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0f9754a6163a087a15ce0c8d.webp",
+   "question": "\\includegraphics[width=189px]{consolidation-d9cf8e68fe72ae40a40b5f17.webp}\n\nIn the figure, \\(ABCD\\) is a square and \\(CEFD\\) is a rhombus. \\(CF\\) and \\(DE\\) intersect at point \\(G\\). It is given that \\(CF = 16\\ \\text{cm}\\) and \\(DE = 30\\ \\text{cm}\\). Find the area of square \\(ABCD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-d9cf8e68fe72ae40a40b5f17.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q35": {
+  "zh-HK": {
+   "replaces": "consolidation-192371c134f7af9603363160.webp",
+   "question": "\\includegraphics[width=177px]{consolidation-d4e45bc78dbeafaa54087895.webp}\n\n圖中，\\(EBCD\\) 是一個正方形。\\(F\\) 是 \\(CD\\) 上的一點，使 \\(ABFE\\) 是一個菱形。\n\n(a) 證明 \\(\\triangle EDF \\cong \\triangle BCF\\)。\n\n(b) 若 \\(\\angle BFC = 68^\\circ\\)，利用 (a) 部的結果，求 \\(\\angle EAB\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-d4e45bc78dbeafaa54087895.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-54bbf6e64ae6ec21b07d4fd0.webp",
+   "question": "\\includegraphics[width=177px]{consolidation-343dca33c24025e5b6f02f0b.webp}\n\nIn the figure, \\(EBCD\\) is a square. \\(F\\) is a point lying on \\(CD\\) such that \\(ABFE\\) is a rhombus.\n\n(a) Prove that \\(\\triangle EDF \\cong \\triangle BCF\\).\n\n(b) If \\(\\angle BFC = 68^\\circ\\), using the result in (a), find \\(\\angle EAB\\).",
+   "options": null,
+   "figures": [
+    "consolidation-343dca33c24025e5b6f02f0b.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q36": {
+  "zh-HK": {
+   "replaces": "consolidation-9e1a9d7edb84c57c161e0e6a.webp",
+   "question": "\\includegraphics[width=144px]{consolidation-0f7079aa3e5d9ac163d162cb.webp}\n\n圖中，\\(ABCD\\) 和 \\(BEFD\\) 都是正方形。\n\n(a) 證明 \\(\\triangle ABE \\cong \\triangle ADF\\)。\n\n(b) 若 \\(\\angle AEF = 72^\\circ\\)，利用 (a) 部的結果，求 \\(\\angle EAF\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-0f7079aa3e5d9ac163d162cb.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b62e0f98432780aa7ff679e7.webp",
+   "question": "\\includegraphics[width=144px]{consolidation-0e5b0c62caabedd57a28b0bb.webp}\n\nIn the figure, \\(ABCD\\) and \\(BEFD\\) are squares.\n\n(a) Prove that \\(\\triangle ABE \\cong \\triangle ADF\\).\n\n(b) If \\(\\angle AEF = 72^\\circ\\), using the result in (a), find \\(\\angle EAF\\).",
+   "options": null,
+   "figures": [
+    "consolidation-0e5b0c62caabedd57a28b0bb.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-b9e8c8cfc29f6258f651d423.webp",
+   "question": "\\includegraphics[width=150px]{consolidation-2778df3c2e212bc9b4620c25.webp}\n\n圖中，\\(ABCD\\) 是一個長方形。\\(E\\) 是 \\(AD\\) 上的一點。\\(BD\\) 與 \\(CE\\) 和 \\(AC\\) 分別相交於 \\(F\\) 點和 \\(G\\) 點。已知 \\(DF = GF\\)。\n\n(a) 證明 \\(\\triangle BCF \\sim \\triangle DEF\\)。\n\n(b) 利用 (a) 部的結果，求 \\(AE : DE\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-2778df3c2e212bc9b4620c25.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c58dbb2053ac788277d0b134.webp",
+   "question": "\\includegraphics[width=150px]{consolidation-d6d2c3f9a41c9e74266fcee8.webp}\n\nIn the figure, \\(ABCD\\) is a rectangle. \\(E\\) is a point lying on \\(AD\\). \\(BD\\) cuts \\(CE\\) and \\(AC\\) at points \\(F\\) and \\(G\\) respectively. It is given that \\(DF = GF\\).\n\n(a) Prove that \\(\\triangle BCF \\sim \\triangle DEF\\).\n\n(b) Using the result in (a), find \\(AE : DE\\).",
+   "options": null,
+   "figures": [
+    "consolidation-d6d2c3f9a41c9e74266fcee8.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q38": {
+  "zh-HK": {
+   "replaces": "consolidation-71f5c5c2568da5a908cf54c2.webp",
+   "question": "\\includegraphics[width=117px]{consolidation-5079c3231520aa31cb25c486.webp}\n\n圖中，\\(ABCD\\) 是一個菱形。\\(E\\) 是 \\(AD\\) 的中點。\\(AC\\) 與 \\(BE\\) 相交於 \\(F\\) 點。\n\n(a) 證明 \\(\\triangle AEF \\sim \\triangle CBF\\)。\n\n(b) \\underline{家瑤}宣稱 \\(\\triangle ABF\\) 和 \\(\\triangle CEF\\) 的面積相等。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-5079c3231520aa31cb25c486.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0ba072e4ee2f3204134c84e3.webp",
+   "question": "\\includegraphics[width=117px]{consolidation-318b2180a1c50d82fc35a01f.webp}\n\nIn the figure, \\(ABCD\\) is a rhombus. \\(E\\) is the mid-point of \\(AD\\). \\(AC\\) and \\(BE\\) intersect at point \\(F\\).\n\n(a) Prove that \\(\\triangle AEF \\sim \\triangle CBF\\).\n\n(b) Doris claims that the areas of \\(\\triangle ABF\\) and \\(\\triangle CEF\\) are the same. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-318b2180a1c50d82fc35a01f.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q39": {
+  "zh-HK": {
+   "replaces": "consolidation-c3e59753635556b505da0405.webp",
+   "question": "\\includegraphics[width=166px]{consolidation-3b00a9fa0ec35608d41091b1.webp}\n\n圖中，\\(ABCD\\) 和 \\(DEFG\\) 是兩個完全相同的長方形。\\(AE\\) 與 \\(CD\\) 相交於 \\(H\\) 點，而 \\(CG\\) 與 \\(DE\\) 相交於 \\(I\\) 點。\n\n(a) 證明 \\(\\triangle ADE \\cong \\triangle GDC\\)。\n\n(b) \\underline{柏言}宣稱 \\(\\angle AHC = \\angle GIE\\)。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-3b00a9fa0ec35608d41091b1.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8ead892a68e92942869f7b11.webp",
+   "question": "\\includegraphics[width=166px]{consolidation-12ab2feb0c0435f958ceb6af.webp}\n\nIn the figure, \\(ABCD\\) and \\(DEFG\\) are two identical rectangles. \\(AE\\) and \\(CD\\) intersect at point \\(H\\) while \\(CG\\) and \\(DE\\) intersect at point \\(I\\).\n\n(a) Prove that \\(\\triangle ADE \\cong \\triangle GDC\\).\n\n(b) Ivan claims that \\(\\angle AHC = \\angle GIE\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-12ab2feb0c0435f958ceb6af.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-a096faf193e7b8a66f35ee9e.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個菱形。求未知量。\n\n\\includegraphics[width=144px]{consolidation-bd045763ebd701be73d3aa6e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-bd045763ebd701be73d3aa6e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-da135ad1c8c402cf92e33edb.webp",
+   "question": "In each of the following, \\(ABCD\\) is a rhombus. Find the unknown(s).\n\n\\includegraphics[width=140px]{consolidation-a37145fa0702610756f295bb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a37145fa0702610756f295bb.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q40": {
+  "zh-HK": {
+   "replaces": "consolidation-bb36977467ae90ada513a6af.webp",
+   "question": "\\includegraphics[width=108px]{consolidation-c6b4884d90ac02c324c6a3ff.webp}\n\n圖中，\\(ABCD\\) 是一個菱形。\\(E\\) 和 \\(F\\) 分別是 \\(AB\\) 和 \\(BC\\) 的中點。\\(AF\\) 與 \\(CE\\) 相交於 \\(G\\) 點。\n\n(a) 證明 \\(\\triangle ABF \\cong \\triangle CBE\\)。\n\n(b) 連接 \\(AC\\)。\\(\\triangle AGC\\) 是否一個等腰三角形？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-c6b4884d90ac02c324c6a3ff.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-84b598291994adacdee08e70.webp",
+   "question": "\\includegraphics[width=108px]{consolidation-fa904cca37f49d57051c16f2.webp}\n\nIn the figure, \\(ABCD\\) is a rhombus. \\(E\\) and \\(F\\) are the mid-points of \\(AB\\) and \\(BC\\) respectively. \\(AF\\) and \\(CE\\) intersect at point \\(G\\).\n\n(a) Prove that \\(\\triangle ABF \\cong \\triangle CBE\\).\n\n(b) Join \\(AC\\). Is \\(\\triangle AGC\\) an isosceles triangle? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-fa904cca37f49d57051c16f2.webp"
+   ]
+  }
+ }
+}

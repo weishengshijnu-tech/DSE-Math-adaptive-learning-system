@@ -1,0 +1,214 @@
+{
+ "C3A-05-S2-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-6da7600ba1ea8455f641edbd.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 和 \\(F\\) 分別是 \\(AD\\) 和 \\(BC\\) 上的點，使 \\(CE\\) 平分 \\(\\angle BCD\\) 和 \\(AF\\) 平分 \\(\\angle BAD\\)。證明 \\(AE = CF\\)。\n\n\\includegraphics[width=164px]{consolidation-4a67848b7024dd64347170b2.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4a67848b7024dd64347170b2.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-57b2e78aa939374c0da35574.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(E\\) and \\(F\\) are points lying on \\(AD\\) and \\(BC\\) respectively such that \\(CE\\) bisects \\(\\angle BCD\\) and \\(AF\\) bisects \\(\\angle BAD\\). Prove that \\(AE = CF\\).\n\n\\includegraphics[width=189px]{consolidation-0007ab21d70e1f54b709948e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0007ab21d70e1f54b709948e.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-56c4e36cce3073883b742205.webp",
+   "question": "已知 \\(ABCD\\) 是一個菱形。\\(E\\) 和 \\(F\\) 分別是 \\(AB\\) 和 \\(AD\\) 的中點。\\underline{俊軒宣稱} \\(EF \\perp AC\\)。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-45be747d0747a9e2867e278d.webp",
+   "question": "It is given that \\(ABCD\\) is a rhombus. \\(E\\) and \\(F\\) are the mid-points of \\(AB\\) and \\(AD\\) respectively. Jason claims that \\(EF \\perp AC\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3A-05-S2-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-f13906042eb568710c87cad1.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形。\\(E\\) 和 \\(F\\) 是 \\(BD\\) 上的點，使 \\(AECF\\) 是一個菱形。證明 \\(\\angle BAF = \\angle DAE\\)。\n\n\\includegraphics[width=160px]{consolidation-b42a3dc3a2555c305616be64.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b42a3dc3a2555c305616be64.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-05139da6ced266eae23714bf.webp",
+   "question": "In the figure, \\(ABCD\\) is a square. \\(E\\) and \\(F\\) are points lying on \\(BD\\) such that \\(AECF\\) is a rhombus. Prove that \\(\\angle BAF = \\angle DAE\\).\n\n\\includegraphics[width=158px]{consolidation-7d0dae3c9369dbddecd2f9c7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7d0dae3c9369dbddecd2f9c7.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-a88f864ebdd0142906252a66.webp",
+   "question": "圖中，\\(AHG\\) 是一條直線。\\(ABCH\\) 和 \\(EFGH\\) 都是平行四邊形。\\(CDEH\\) 是一個菱形。\\underline{家瑤宣稱} \\(a + b + c = 180^\\circ\\)。你是否同意？試解釋你的答案。\n\n\\includegraphics[width=209px]{consolidation-cf30637496c295a30f9bcdfc.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-cf30637496c295a30f9bcdfc.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-982f68f8adb61640a084aef4.webp",
+   "question": "In the figure, \\(AHG\\) is a straight line. \\(ABCH\\) and \\(EFGH\\) are parallelograms. \\(CDEH\\) is a rhombus. Doris claims that \\(a + b + c = 180^\\circ\\). Do you agree? Explain your answer.\n\n\\includegraphics[width=207px]{consolidation-b1c2c144614318a9470cddfb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b1c2c144614318a9470cddfb.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-8aac6e2369f49d03683a63f6.webp",
+   "question": "圖中，\\(ABCD\\) 是一個菱形。分別延長 \\(DC\\) 和 \\(BC\\) 至 \\(E\\) 點和 \\(F\\) 點，使 \\(\\angle ABE = \\angle ADF\\)。\n\n(a) 證明 \\(\\angle EBD = \\angle FDB\\)。\n\n(b) 證明 \\(BE = DF\\)。\n\n\\includegraphics[width=192px]{consolidation-05bb67388a6cbd35df18c30e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-05bb67388a6cbd35df18c30e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-bfdd5d023c776032c7ba4896.webp",
+   "question": "In the figure, \\(ABCD\\) is a rhombus. \\(DC\\) and \\(BC\\) are produced to points \\(E\\) and \\(F\\) respectively such that \\(\\angle ABE = \\angle ADF\\).\n\n(a) Prove that \\(\\angle EBD = \\angle FDB\\).\n\n(b) Prove that \\(BE = DF\\).\n\n\\includegraphics[width=192px]{consolidation-22583b64f967512a30b2c301.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-22583b64f967512a30b2c301.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-d38c6e1227d311add5ec1712.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形。\\(\\triangle AED\\) 是一個等腰三角形，其中 \\(AE = DE\\)。若 \\(AB = BE\\)，證明\n\n(a) \\(\\triangle ABE \\cong \\triangle DCE\\)；\n\n(b) \\(\\triangle BCE\\) 是一個等邊三角形。\n\n\\includegraphics[width=144px]{consolidation-e37b5113d4ea13ad4dc70572.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e37b5113d4ea13ad4dc70572.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-208f000fca279ed09245dcba.webp",
+   "question": "In the figure, \\(ABCD\\) is a square. \\(\\triangle AED\\) is an isosceles triangle with \\(AE = DE\\). If \\(AB = BE\\), prove that\n\n(a) \\(\\triangle ABE \\cong \\triangle DCE\\),\n\n(b) \\(\\triangle BCE\\) is an equilateral triangle.\n\n\\includegraphics[width=144px]{consolidation-e8fd7d8c949dfd703d626cbb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e8fd7d8c949dfd703d626cbb.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-67acee5a148a124eadd7f62a.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形。它的對角線 \\(AC\\) 與 \\(BD\\) 相交於 \\(O\\) 點。\\(E\\) 是 \\(OC\\) 上的一點。\\(F\\) 是 \\(BE\\) 上的一點，使 \\(AF \\perp BE\\)。\\(AF\\) 與 \\(BD\\) 相交於 \\(G\\) 點。\n\n(a) 證明 \\(\\angle AGO = \\angle BEO\\)。\n\n(b) 證明 \\(AG = BE\\)。\n\n\\includegraphics[width=174px]{consolidation-2d00a7e0b07b802dad64e6b5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2d00a7e0b07b802dad64e6b5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0fb3ff26ff98e9c000915d7c.webp",
+   "question": "In the figure, \\(ABCD\\) is a square. Its diagonals \\(AC\\) and \\(BD\\) intersect at \\(O\\). \\(E\\) is a point lying on \\(OC\\). \\(F\\) is a point lying on \\(BE\\) such that \\(AF \\perp BE\\). \\(AF\\) cuts \\(BD\\) at point \\(G\\).\n\n(a) Prove that \\(\\angle AGO = \\angle BEO\\).\n\n(b) Prove that \\(AG = BE\\).\n\n\\includegraphics[width=174px]{consolidation-4d1c7d330177273d55aa519d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4d1c7d330177273d55aa519d.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-2c5007a2cbcb3d46efad0a64.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形。\\(E\\) 和 \\(F\\) 分別是 \\(BC\\) 和 \\(CD\\) 上的點，使 \\(GECF\\) 是一個正方形。\n\n(a) 證明 \\(BE = DF\\)。\n\n(b) 證明 \\(\\angle EAG = \\angle FAG\\)。\n\n\\includegraphics[width=153px]{consolidation-5a7d645ce24b6bd31cfb958d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5a7d645ce24b6bd31cfb958d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-13096e06322760f0578f6438.webp",
+   "question": "In the figure, \\(ABCD\\) is a square. \\(E\\) and \\(F\\) are points lying on \\(BC\\) and \\(CD\\) respectively such that \\(GECF\\) is a square.\n\n(a) Prove that \\(BE = DF\\).\n\n(b) Prove that \\(\\angle EAG = \\angle FAG\\).\n\n\\includegraphics[width=167px]{consolidation-ac88a935949c360d1b84b32e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ac88a935949c360d1b84b32e.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-59086899efde81bac858bda2.webp",
+   "question": "圖中，\\(ABCD\\) 和 \\(EFBG\\) 都是正方形。\\(AHF\\)、\\(AGB\\)、\\(EHG\\) 和 \\(FBC\\) 都是直線。\n\n(a) 證明 \\(\\triangle AFB \\cong \\triangle CGB\\)。\n\n(b) 證明 \\(\\triangle EFH \\sim \\triangle BCG\\)。\n\n\\includegraphics[width=182px]{consolidation-80ddd55c3fe845afc350057b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-80ddd55c3fe845afc350057b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-940e1a58aaa7cdd1b559c414.webp",
+   "question": "In the figure, \\(ABCD\\) and \\(EFBG\\) are squares. \\(AHF\\), \\(AGB\\), \\(EHG\\) and \\(FBC\\) are straight lines.\n\n(a) Prove that \\(\\triangle AFB \\cong \\triangle CGB\\).\n\n(b) Prove that \\(\\triangle EFH \\sim \\triangle BCG\\).\n\n\\includegraphics[width=182px]{consolidation-2b2f8b6c037fcbaaff986697.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2b2f8b6c037fcbaaff986697.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-30a737f9081f435f38c96d1c.webp",
+   "question": "圖中，\\(ABCD\\) 是一個菱形。\\(AC\\) 與 \\(BE\\) 相交於 \\(F\\) 點。證明 \\(x + y = z\\)。\n\n\\includegraphics[width=252px]{consolidation-74bcd50b5e9690eaf160538c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-74bcd50b5e9690eaf160538c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1f49078b77f9013e0a8e3bf2.webp",
+   "question": "In the figure, \\(ABCD\\) is a rhombus. \\(AC\\) and \\(BE\\) intersect at point \\(F\\). Prove that \\(x + y = z\\).\n\n\\includegraphics[width=252px]{consolidation-9c5e6269b74a7fc37ac00bc4.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9c5e6269b74a7fc37ac00bc4.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-706f6a79d9c63aca0cc6ea40.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。延長 \\(DA\\) 至 \\(E\\) 點，使 \\(AE : AD = 2 : 3\\)。\\(AB\\) 與 \\(CE\\) 相交於 \\(F\\) 點。\n\n(a) 證明 \\(\\triangle AEF \\sim \\triangle BCF\\)。\n\n(b) \\underline{子蓁宣稱} \\(BF : CD = 2 : 3\\)。你是否同意？試解釋你的答案。\n\n\\includegraphics[width=140px]{consolidation-6a385e710c471d375aa9a944.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6a385e710c471d375aa9a944.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-25954dbc80c4f4bc138a8f35.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(DA\\) is produced to point \\(E\\) such that \\(AE : AD = 2 : 3\\). \\(AB\\) and \\(CE\\) intersect at point \\(F\\).\n\n(a) Prove that \\(\\triangle AEF \\sim \\triangle BCF\\).\n\n(b) Cara claims that \\(BF : CD = 2 : 3\\). Do you agree? Explain your answer.\n\n\\includegraphics[width=140px]{consolidation-40723816952961d2e0878a06.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-40723816952961d2e0878a06.webp"
+   ]
+  }
+ },
+ "C3A-05-S2-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-56e9def7d9dd16aa3523ce9d.webp",
+   "question": "圖中，\\(ABCD\\) 是一個平行四邊形。\\(E\\) 和 \\(F\\) 分別是 \\(AB\\) 和 \\(AD\\) 上的點，使 \\(EF \\parallel BD\\) 和 \\(AF : DF = 1 : 3\\)。\\(CE\\) 與 \\(BD\\) 相交於 \\(G\\) 點。\n\n(a) 證明 \\(\\triangle AEF \\sim \\triangle ABD\\)。\n\n(b) \\underline{凱嵐宣稱} \\(EG : CE = 3 : 7\\)。你是否同意？試解釋你的答案。\n\n\\includegraphics[width=234px]{consolidation-3737fbe1aac9e8d048bd4e79.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3737fbe1aac9e8d048bd4e79.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b3506e14fdff7c661a677352.webp",
+   "question": "In the figure, \\(ABCD\\) is a parallelogram. \\(E\\) and \\(F\\) are points lying on \\(AB\\) and \\(AD\\) respectively such that \\(EF \\parallel BD\\) and \\(AF : DF = 1 : 3\\). \\(CE\\) and \\(BD\\) intersect at point \\(G\\).\n\n(a) Prove that \\(\\triangle AEF \\sim \\triangle ABD\\).\n\n(b) Fiona claims that \\(EG : CE = 3 : 7\\). Do you agree? Explain your answer.\n\n\\includegraphics[width=213px]{consolidation-ac6a0d7c7dce0d6f3b5e02f9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ac6a0d7c7dce0d6f3b5e02f9.webp"
+   ]
+  }
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "C3B-07-S4-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-d2d238e8b879f314e0575353.webp",
+   "question": "兩個相似六邊形的面積之比是 \\(4 : 9\\)。若較大的六邊形的周界是 \\(234\\ \\mathrm{cm}\\)，求較小的六邊形的周界。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-c4ae52b04f051d0f23c2846a.webp",
+   "question": "The areas of two similar hexagons are in the ratio \\(4 : 9\\). If the perimeter of the larger hexagon is \\(234\\ \\mathrm{cm}\\), find the perimeter of the smaller hexagon.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-8e5f953f713bdc994dc23d8b.webp",
+   "question": "兩個相似立體圖形的體積之比是 \\(8 : 125\\)。若較小的立體圖形的高是 \\(12\\ \\mathrm{cm}\\)，求較大的立體圖形的高。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-4f9f0c5a720810e7e1a74b9d.webp",
+   "question": "The volumes of two similar solids are in the ratio \\(8 : 125\\). If the height of the smaller solid is \\(12\\ \\mathrm{cm}\\), find the height of the larger solid.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-54edac878823e035ee8204f9.webp",
+   "question": "某地圖的比例尺是 \\(1 : 5000\\)。若某個小島在該地圖上的面積是 \\(120\\ \\mathrm{cm}^2\\)，求該小島的實際面積，答案以 \\(\\mathrm{m}^2\\) 為單位。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-1875a4d7b210ade9eaa35028.webp",
+   "question": "The scale of a map is \\(1 : 5000\\). If the area of an island on the map is \\(120\\ \\mathrm{cm}^2\\), find the actual area of the island in \\(\\mathrm{m}^2\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-74526c225bc4a0825666d216.webp",
+   "question": "某辦公室的實際面積是 \\(990\\ \\mathrm{m}^2\\)。若該辦公室在某平面圖上的面積是 \\(110\\ \\mathrm{cm}^2\\)，求該平面圖的比例尺，答案以 \\(1 : n\\) 的形式表示。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-7234f7ddf133e3928a2a8821.webp",
+   "question": "The actual area of an office is \\(990\\ \\mathrm{m}^2\\). If the area of the office on a plan is \\(110\\ \\mathrm{cm}^2\\), find the scale of the plan in the form \\(1 : n\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S4-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-866b1368c22cccc529bbe18c.webp",
+   "question": "圖中，\\(S\\) 和 \\(T\\) 分別是 \\(AB\\) 和 \\(AC\\) 上的點，使 \\(ST \\parallel BC\\)。\n\n\\includegraphics[width=105px]{consolidation-d8c3068a497283d7ca6529ce.webp}\n\n(a) 證明 \\(\\triangle AST \\sim \\triangle ABC\\)。\n\n(b) 若 \\(\\triangle AST\\) 和四邊形 \\(STCB\\) 的面積分別是 \\(72\\ \\mathrm{cm}^2\\) 和 \\(128\\ \\mathrm{cm}^2\\)，求 \\(ST\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-d8c3068a497283d7ca6529ce.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-436a0509277ff79735e29c81.webp",
+   "question": "In the figure, \\(S\\) and \\(T\\) are points lying on \\(AB\\) and \\(AC\\) respectively such that \\(ST \\parallel BC\\).\n\n\\includegraphics[width=105px]{consolidation-d6e892af437e83884ad9123b.webp}\n\n(a) Prove that \\(\\triangle AST \\sim \\triangle ABC\\).\n\n(b) If the areas of \\(\\triangle AST\\) and quadrilateral \\(STCB\\) are \\(72\\ \\mathrm{cm}^2\\) and \\(128\\ \\mathrm{cm}^2\\) respectively, find \\(ST\\).",
+   "options": null,
+   "figures": [
+    "consolidation-d6e892af437e83884ad9123b.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-082ffb3e06302b33c59e37e6.webp",
+   "question": "圖中，一根高 \\(4\\ \\mathrm{m}\\) 的直立柱子 \\(AB\\) 位於水平地面上。工人用一條鐵線把柱子的頂部 \\(A\\) 連接到位於同一個水平地面上的 \\(C\\) 點。求鐵線 \\(AC\\) 的長度。\n\n\\includegraphics[width=154px]{consolidation-b0e0bdda02d14c1e9c0a2d71.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b0e0bdda02d14c1e9c0a2d71.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-56a32c299ab3852fae89cdd9.webp",
+   "question": "In the figure, \\(AB\\) is a vertical post of height \\(4\\ \\mathrm{m}\\) standing on a horizontal ground. A wire is used to connect the top \\(A\\) of the post to a point \\(C\\) on the ground. Find the length of the wire \\(AC\\).\n\n\\includegraphics[width=172px]{consolidation-0fe76cac3b48ee52d0839e91.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0fe76cac3b48ee52d0839e91.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-3dea2c798ccf7c33210243f5.webp",
+   "question": "圖中，\\(A\\)、\\(B\\) 和 \\(C\\) 是位於同一個水平面上的三間房子。已知房子 \\(A\\) 與房子 \\(B\\) 之間的距離是 \\(200\\ \\mathrm{m}\\)。求房子 \\(B\\) 與房子 \\(C\\) 之間的距離。\n\n\\includegraphics[width=167px]{consolidation-f1d82520dc49759ef5f7929c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f1d82520dc49759ef5f7929c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0f9ef5d230e62804f4fec4d9.webp",
+   "question": "In the figure, \\(A\\), \\(B\\) and \\(C\\) are three houses on the same horizontal ground. It is given that the distance between house \\(A\\) and house \\(B\\) is \\(200\\ \\mathrm{m}\\). Find the distance between \\(B\\) and \\(C\\).\n\n\\includegraphics[width=167px]{consolidation-4077cb7b1c0fb87eba05673e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4077cb7b1c0fb87eba05673e.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-3b57d9db2935cee2db1a670e.webp",
+   "question": "圖中，\\(AB\\) 是位於水平地面上堵高 \\(4\\ \\mathrm{m}\\) 的直立牆壁。\\(P\\) 和 \\(Q\\) 是水平地面上的兩點，使 \\(P\\)、\\(B\\) 和 \\(Q\\) 位於同一條直線上。工人用一條鐵線由 \\(P\\) 經 \\(A\\) 連接至 \\(Q\\)。若 \\(PA\\) 和 \\(AQ\\) 維持拉緊的狀態，求鐵線的長度。\n\n\\includegraphics[width=175px]{consolidation-591ab2a7cfb0500745c08c45.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-591ab2a7cfb0500745c08c45.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ef243ab59404a1e82b93e5c5.webp",
+   "question": "In the figure, \\(AB\\) is a vertical wall of height \\(4\\ \\mathrm{m}\\) standing on a horizontal ground. \\(P\\) and \\(Q\\) are two points on the horizontal ground such that \\(P\\), \\(B\\) and \\(Q\\) lie on the same straight line. A wire connects \\(P\\) to \\(Q\\) passing through \\(A\\). If \\(PA\\) and \\(AQ\\) remain taut, find the length of the wire.\n\n\\includegraphics[width=178px]{consolidation-088a6d314c6196e7669c6141.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-088a6d314c6196e7669c6141.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-4852b2c312643762d8ef9afb.webp",
+   "question": "圖中，\\(P\\) 和 \\(Q\\) 是位於水平地面上相距 \\(3\\ \\mathrm{m}\\) 的兩點。\\(A\\) 是一個飄浮在空中的氣球，工人用兩條繩索 \\(AP\\) 和 \\(AQ\\) 固定該氣球。若 \\(\\angle APQ = 46^\\circ\\)、\\(\\angle AQP = 40^\\circ\\)，而 \\(A\\)、\\(P\\) 和 \\(Q\\) 位於同一個鉛垂面上，求 \\(A\\) 與水平地面之間的垂直距離。\n\n\\includegraphics[width=189px]{consolidation-cacb63a50aa8127547c217d9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-cacb63a50aa8127547c217d9.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-feb561a61d5ae1bbc2390eb5.webp",
+   "question": "In the figure, \\(P\\) and \\(Q\\) are two points \\(3\\ \\mathrm{m}\\) apart on a horizontal ground. \\(A\\) is a balloon floating in the air and it is secured by two ropes \\(AP\\) and \\(AQ\\). If \\(\\angle APQ = 46^\\circ\\), \\(\\angle AQP = 40^\\circ\\) and \\(A\\), \\(P\\) and \\(Q\\) lie on the same vertical plane, find the vertical distance between \\(A\\) and the horizontal ground.\n\n\\includegraphics[width=185px]{consolidation-19fa0eb4170c465ca2116c91.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-19fa0eb4170c465ca2116c91.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-fbb8b4c689585ea53a066159.webp",
+   "question": "圖中，\\(BD\\) 是水平地面上一根直立的柱子。工人用兩條鐵線分別連接柱子的頂部 \\(B\\) 至水平地面上的 \\(A\\) 和 \\(C\\) 兩點。\\(ADC\\) 是一條直線。若 \\(\\angle BAC = 47^\\circ\\)、\\(AB = 4\\ \\mathrm{m}\\) 和 \\(BC = 3\\ \\mathrm{m}\\)，求 \\(A\\) 與 \\(C\\) 之間的距離。\n\n\\includegraphics[width=187px]{consolidation-79f3fa20c0f8da2361ed0801.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-79f3fa20c0f8da2361ed0801.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-32a48de15728f27da787d732.webp",
+   "question": "In the figure, \\(BD\\) is a vertical pole standing on a horizontal ground. Two wires are used to join the top \\(B\\) of the pole to two points \\(A\\) and \\(C\\) on the same horizontal ground. \\(ADC\\) is a straight line. If \\(\\angle BAC = 47^\\circ\\), \\(AB = 4\\ \\mathrm{m}\\) and \\(BC = 3\\ \\mathrm{m}\\), find the distance between \\(A\\) and \\(C\\).\n\n\\includegraphics[width=196px]{consolidation-30f973421be27703a6ba8412.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-30f973421be27703a6ba8412.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-2cf6a5c97a81765f63c0ba9b.webp",
+   "question": "圖中，\\(A\\)、\\(B\\) 和 \\(C\\) 是位於同一個水平面上的三間商店。三間商店分別由 \\(AB\\)、\\(BC\\) 和 \\(CA\\) 三條直路連接。已知道路 \\(AB\\) 的長度是 \\(5\\ \\mathrm{km}\\)。若 \\(\\angle ABC = 73^\\circ\\) 和 \\(\\angle ACB = 40^\\circ\\)，求道路 \\(BC\\) 的長度。\n\n\\includegraphics[width=178px]{consolidation-834dbf66a1ea08bcd8996d00.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-834dbf66a1ea08bcd8996d00.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7e2d3eaf56daa36144422a35.webp",
+   "question": "In the figure, \\(A\\), \\(B\\) and \\(C\\) are three shops on the same horizontal ground. The shops are connected by straight roads \\(AB\\), \\(BC\\) and \\(CA\\). It is given that the length of road \\(AB\\) is \\(5\\ \\mathrm{km}\\). If \\(\\angle ABC = 73^\\circ\\) and \\(\\angle ACB = 40^\\circ\\), find the length of the road \\(BC\\).\n\n\\includegraphics[width=172px]{consolidation-759f669e135b842ed297de04.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-759f669e135b842ed297de04.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-2a7377a5d8d36c41d307a1c2.webp",
+   "question": "圖中所示為一個半徑是 \\(20\\ \\mathrm{m}\\) 的摩天輪。剛開始時，一個車廂位於其最低位置 \\(P\\)。當摩天輪順時針轉動 \\(84^\\circ\\) 後，該車廂位於位置 \\(Q\\)。求 \\(h\\) 的值。\n\n\\includegraphics[width=186px]{consolidation-a997336a0a704a43d7ee85ed.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a997336a0a704a43d7ee85ed.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a5871b184c9dcc0aee1c4c69.webp",
+   "question": "The figure shows a Ferris wheel of radius \\(20\\ \\mathrm{m}\\). At the beginning, a cabin is at the lowest position \\(P\\). After the Ferris wheel rotates \\(84^\\circ\\) in clockwise direction, the cabin is at position \\(Q\\). Find \\(h\\).\n\n\\includegraphics[width=172px]{consolidation-ae175fd7fc8298c71f9ae64e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ae175fd7fc8298c71f9ae64e.webp"
+   ]
+  }
+ }
+}

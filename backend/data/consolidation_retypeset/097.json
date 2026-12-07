@@ -1,0 +1,218 @@
+{
+ "C3A-05-S1-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-6452901680932fdea9005a8d.webp",
+   "question": "圖中，\\(AB \\parallel CD \\parallel EF\\)。證明 \\(x = y + z\\)。\n\n\\includegraphics[width=191px]{consolidation-3be5768aa2729e9545740460.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3be5768aa2729e9545740460.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-793a5e51b897d2c6c5193623.webp",
+   "question": "In the figure, \\(AB \\parallel CD \\parallel EF\\). Prove that \\(x = y + z\\).\n\n\\includegraphics[width=191px]{consolidation-f07d05e80a376f92ef426102.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f07d05e80a376f92ef426102.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-ca28c5c0131cd8124f451cce.webp",
+   "question": "圖中，\\(AOE\\) 是一條直線。若 \\(a + c = 90^\\circ\\)，證明 \\(b = 90^\\circ - d\\)。\n\n\\includegraphics[width=192px]{consolidation-c455161578afadfb79e2925d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c455161578afadfb79e2925d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f1a9fa4644183160aa6c227c.webp",
+   "question": "In the figure, \\(AOE\\) is a straight line. If \\(a + c = 90^\\circ\\), prove that \\(b = 90^\\circ - d\\).\n\n\\includegraphics[width=192px]{consolidation-ea31a730dec2bda721a199ae.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ea31a730dec2bda721a199ae.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-0712749e30c2c83900a127c4.webp",
+   "question": "圖中，\\(AB\\) 平行於 \\(ED\\)。證明 \\(x - z = y\\)。\n\n\\includegraphics[width=175px]{consolidation-0554ba3b747cfdc9e4eb9e5d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0554ba3b747cfdc9e4eb9e5d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3d6f5698c406c91ac333666e.webp",
+   "question": "In the figure, \\(AB\\) is parallel to \\(ED\\). Prove that \\(x - z = y\\).\n\n\\includegraphics[width=175px]{consolidation-7504cf1afce444c1dcaaa958.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7504cf1afce444c1dcaaa958.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-740d28b957b46118405037e8.webp",
+   "question": "圖中，\\(AB \\parallel DE\\) 和 \\(BC \\parallel EF\\)。證明 \\(x = y\\)。\n\n\\includegraphics[width=165px]{consolidation-be86e8050b8c60344b06c886.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-be86e8050b8c60344b06c886.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-045833c8d3f5a5e6648cce6f.webp",
+   "question": "In the figure, \\(AB \\parallel DE\\) and \\(BC \\parallel EF\\). Prove that \\(x = y\\).\n\n\\includegraphics[width=165px]{consolidation-766ff7856db0877595fe58b2.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-766ff7856db0877595fe58b2.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-d100cbd6d1eb71fc219fee70.webp",
+   "question": "圖中，\\(E\\) 是 \\(AD\\) 上的一點，使 \\(\\triangle ABD \\cong \\triangle BEC\\)。證明 \\(AD \\parallel BC\\)。\n\n\\includegraphics[width=182px]{consolidation-d1e3cfad5b49d5ab4931c6c5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d1e3cfad5b49d5ab4931c6c5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c16251fa9a2c7a105289baec.webp",
+   "question": "In the figure, \\(E\\) is a point lying on \\(AD\\) such that \\(\\triangle ABD \\cong \\triangle BEC\\). Prove that \\(AD \\parallel BC\\).\n\n\\includegraphics[width=182px]{consolidation-c08c97b230c8feaeff50f687.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c08c97b230c8feaeff50f687.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-bb62debb09748f071d04128a.webp",
+   "question": "圖中，\\(D\\) 和 \\(E\\) 分別是 \\(AB\\) 和 \\(BC\\) 上的點。\\(AE\\) 與 \\(CD\\) 相交於 \\(F\\) 點。已知 \\(BD = BE\\) 和 \\(\\angle ADC = \\angle CEA = 90^\\circ\\)。\n\n\\includegraphics[width=212px]{consolidation-67559a778419b12cb17a9f0b.webp}\n\n\\textbf{(a)}\\quad 證明 \\(\\triangle ABE \\cong \\triangle CBD\\)。\n\n\\textbf{(b)}\\quad 證明 \\(AD = CE\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-67559a778419b12cb17a9f0b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8e3d80da8fc8305f8e78a632.webp",
+   "question": "In the figure, \\(D\\) and \\(E\\) are points lying on \\(AB\\) and \\(BC\\) respectively. \\(AE\\) and \\(CD\\) intersect at point \\(F\\). It is given that \\(BD = BE\\) and \\(\\angle ADC = \\angle CEA = 90^\\circ\\).\n\n\\includegraphics[width=212px]{consolidation-4455024e0892d37c41800d44.webp}\n\n\\textbf{(a)}\\quad Prove that \\(\\triangle ABE \\cong \\triangle CBD\\).\n\n\\textbf{(b)}\\quad Prove that \\(AD = CE\\).",
+   "options": null,
+   "figures": [
+    "consolidation-4455024e0892d37c41800d44.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-ca6dc20a8cfa80c74d5facfc.webp",
+   "question": "圖中，\\(AEC\\) 和 \\(BCD\\) 都是直線。已知 \\(\\triangle BCE\\) 是一個等邊三角形，而 \\(\\triangle ABC \\cong \\triangle DEB\\)。\n\n\\includegraphics[width=170px]{consolidation-356c47d3922e7153020149b9.webp}\n\n\\textbf{(a)}\\quad 證明 \\(\\angle ABE = \\angle DEC\\)。\n\n\\textbf{(b)}\\quad 證明 \\(\\triangle ABE \\cong \\triangle DEC\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-356c47d3922e7153020149b9.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1bad613904b316184d76844e.webp",
+   "question": "In the figure, \\(AEC\\) and \\(BCD\\) are straight lines. It is given that \\(\\triangle BCE\\) is an equilateral triangle and \\(\\triangle ABC \\cong \\triangle DEB\\).\n\n\\includegraphics[width=170px]{consolidation-741dc34ff0fac4387e153b6a.webp}\n\n\\textbf{(a)}\\quad Prove that \\(\\angle ABE = \\angle DEC\\).\n\n\\textbf{(b)}\\quad Prove that \\(\\triangle ABE \\cong \\triangle DEC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-741dc34ff0fac4387e153b6a.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-18edd5d0cfaea5c1447b6448.webp",
+   "question": "圖中，\\(E\\) 和 \\(F\\) 都是 \\(BC\\) 上的點。\\(AF\\) 與 \\(DE\\) 相交於 \\(G\\) 點。已知 \\(AG = DG\\)、\\(BE = CF\\) 和 \\(EG = FG\\)。證明 \\(\\triangle ABF \\cong \\triangle DCE\\)。\n\n\\includegraphics[width=175px]{consolidation-d516ce64176ca7a53cff1c40.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d516ce64176ca7a53cff1c40.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5f0a69e937c09445bea65b97.webp",
+   "question": "In the figure, \\(E\\) and \\(F\\) are points lying on \\(BC\\). \\(AF\\) and \\(DE\\) intersect at point \\(G\\). It is given that \\(AG = DG\\), \\(BE = CF\\) and \\(EG = FG\\). Prove that \\(\\triangle ABF \\cong \\triangle DCE\\).\n\n\\includegraphics[width=172px]{consolidation-352cf0b029f83361f440ae68.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-352cf0b029f83361f440ae68.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-991de4409c10305f8dcdcf3e.webp",
+   "question": "圖中，\\(C\\) 是 \\(BD\\) 上的一點。\\(AC\\) 與 \\(BE\\) 相交於 \\(F\\) 點。已知 \\(AB = DE\\)、\\(AC = BD\\)、\\(AB \\perp BD\\) 和 \\(BE \\perp DE\\)。\n\n\\includegraphics[width=218px]{consolidation-f652459780f6b2513cc9081f.webp}\n\n\\textbf{(a)}\\quad 證明 \\(\\triangle ABC \\cong \\triangle DEB\\)。\n\n\\textbf{(b)}\\quad 證明 \\(\\triangle ABF\\) 是一個等腰三角形。",
+   "options": null,
+   "figures": [
+    "consolidation-f652459780f6b2513cc9081f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b15440b5d7270c596f78ccf2.webp",
+   "question": "In the figure, \\(C\\) is a point lying on \\(BD\\). \\(AC\\) and \\(BE\\) intersect at point \\(F\\). It is given that \\(AB = DE\\), \\(AC = BD\\), \\(AB \\perp BD\\) and \\(BE \\perp DE\\).\n\n\\includegraphics[width=218px]{consolidation-f656a24dbd5dc3a9508671fb.webp}\n\n\\textbf{(a)}\\quad Prove that \\(\\triangle ABC \\cong \\triangle DEB\\).\n\n\\textbf{(b)}\\quad Prove that \\(\\triangle ABF\\) is an isosceles triangle.",
+   "options": null,
+   "figures": [
+    "consolidation-f656a24dbd5dc3a9508671fb.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-b45948100aead43a73bfb784.webp",
+   "question": "圖中，\\(B\\) 是 \\(AC\\) 上的一點和 \\(BD = CD\\)。延長 \\(DB\\) 至 \\(E\\) 點，使 \\(\\angle AEB = \\angle ADC\\)。證明 \\(\\triangle AEB \\sim \\triangle ADC\\)。\n\n\\includegraphics[width=242px]{consolidation-432954b31e8ce468e4b64092.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-432954b31e8ce468e4b64092.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5d44ff5ff50ccd44f692ad6d.webp",
+   "question": "In the figure, \\(B\\) is a point lying on \\(AC\\) and \\(BD = CD\\). \\(DB\\) is produced to point \\(E\\) such that \\(\\angle AEB = \\angle ADC\\). Prove that \\(\\triangle AEB \\sim \\triangle ADC\\).\n\n\\includegraphics[width=242px]{consolidation-c042edf85785436f8fc5017d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c042edf85785436f8fc5017d.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-d455bd3ff4662deb4ae47c19.webp",
+   "question": "圖中，\\(D\\) 和 \\(E\\) 分別是 \\(BC\\) 和 \\(AC\\) 上的點。已知 \\(\\angle ABD = \\angle ADE = \\angle DCE\\)。證明 \\(\\triangle ABD \\sim \\triangle DCE\\)。\n\n\\includegraphics[width=220px]{consolidation-232c1393b08f6ad2fd2b9393.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-232c1393b08f6ad2fd2b9393.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b93d8fe0bbba017607f92471.webp",
+   "question": "In the figure, \\(D\\) and \\(E\\) are points lying on \\(BC\\) and \\(AC\\) respectively. It is given that \\(\\angle ABD = \\angle ADE = \\angle DCE\\). Prove that \\(\\triangle ABD \\sim \\triangle DCE\\).\n\n\\includegraphics[width=220px]{consolidation-9c6d69b51623bcb8864ad674.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9c6d69b51623bcb8864ad674.webp"
+   ]
+  }
+ },
+ "C3A-05-S1-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-c2050982a6e5644ad483004b.webp",
+   "question": "圖中，\\(AC\\) 與 \\(BD\\) 相交於 \\(F\\) 點。\\(E\\) 是 \\(CD\\) 上的一點，使 \\(AD \\parallel FE\\)。已知 \\(\\triangle ABF \\sim \\triangle CDF\\)。\n\n\\includegraphics[width=189px]{consolidation-50373f4317c8c688c3ab119a.webp}\n\n\\textbf{(a)}\\quad 證明 \\(\\triangle ABD \\sim \\triangle EDF\\)。\n\n\\textbf{(b)}\\quad 證明 \\(AB \\times EF = AD \\times ED\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-50373f4317c8c688c3ab119a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-fb30e0b9b745a7f185234d8e.webp",
+   "question": "In the figure, \\(AC\\) and \\(BD\\) intersect at point \\(F\\). \\(E\\) is a point lying on \\(CD\\) such that \\(AD \\parallel FE\\). It is given that \\(\\triangle ABF \\sim \\triangle CDF\\).\n\n\\includegraphics[width=187px]{consolidation-2c68ff1219e0e29d26d295d9.webp}\n\n\\textbf{(a)}\\quad Prove that \\(\\triangle ABD \\sim \\triangle EDF\\).\n\n\\textbf{(b)}\\quad Prove that \\(AB \\times EF = AD \\times ED\\).",
+   "options": null,
+   "figures": [
+    "consolidation-2c68ff1219e0e29d26d295d9.webp"
+   ]
+  }
+ }
+}

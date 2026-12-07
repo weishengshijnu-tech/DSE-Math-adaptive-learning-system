@@ -1,0 +1,234 @@
+{
+ "C3B-09-S2-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-640e233cbdd73db149e7553a.webp",
+   "question": "\\(A\\)、\\(B\\)、\\(C\\) 和 \\(D\\) 是直角坐標平面上的四邊形 \\(ABCD\\) 的頂點，其中 \\(B\\) 位於象限 \\(II\\)。\\(A\\) 和 \\(C\\) 的坐標分別是 \\((-1, 4)\\) 和 \\((-1, -7)\\)，而 \\(B\\) 的 \\(y\\) 坐標是 \\(1\\)。已知 \\(\\triangle ABC\\) 的面積是 \\(22\\) 平方單位。\n\n(a) 求 \\(B\\) 的坐標。\n\n(b) 已知 \\(\\triangle ABC \\cong \\triangle ADC\\)。某人宣稱 \\(AB\\) 和 \\(CD\\) 的斜率相等。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-5b971cbf133abcc053b080d9.webp",
+   "question": "The points \\(A\\), \\(B\\), \\(C\\) and \\(D\\) are the vertices of quadrilateral \\(ABCD\\) on a rectangular coordinate plane, where \\(B\\) lies in quadrant \\(II\\). The coordinates of \\(A\\) and \\(C\\) are \\((-1, 4)\\) and \\((-1, -7)\\) respectively, and the \\(y\\)-coordinate of \\(B\\) is \\(1\\). It is given that the area of \\(\\triangle ABC\\) is \\(22\\) sq. units.\n\n(a) Find the coordinates of \\(B\\).\n\n(b) It is given that \\(\\triangle ABC \\cong \\triangle ADC\\). Someone claims that the slopes of \\(AB\\) and \\(CD\\) are equal. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S2-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-df90addf3c41485b3f1a75b6.webp",
+   "question": "點 \\(A(-4, 1)\\)、\\(B(6, -4)\\) 和 \\(C(8, 10)\\) 是 \\(\\triangle ABC\\) 的頂點。\\(AC\\) 與 \\(y\\) 軸相交於 \\(D\\) 點。已知 \\(BD\\) 的斜率是 \\(-\\dfrac{4}{3}\\)。\n\n(a) 求 \\(D\\) 的坐標。\n\n(b) \\(BD\\) 是否 \\(\\triangle ABC\\) 的一條高線？試解釋你的答案。\n\n(c) 求 \\(\\triangle ABC\\) 的面積。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-bd96103f550783766e9eee77.webp",
+   "question": "The points \\(A(-4, 1)\\), \\(B(6, -4)\\) and \\(C(8, 10)\\) are the vertices of \\(\\triangle ABC\\). \\(AC\\) cuts the \\(y\\)-axis at point \\(D\\). It is given that the slope of \\(BD\\) is \\(-\\dfrac{4}{3}\\).\n\n(a) Find the coordinates of \\(D\\).\n\n(b) Is \\(BD\\) an altitude of \\(\\triangle ABC\\)? Explain your answer.\n\n(c) Find the area of \\(\\triangle ABC\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S2-Q32": {
+  "zh-HK": {
+   "replaces": "consolidation-8c068ec362b0eab1f076f705.webp",
+   "question": "點 \\(A(9, 10)\\)、\\(B(-7, 0)\\) 和 \\(C\\) 是 \\(\\triangle ABC\\) 的頂點，其中 \\(C\\) 位於 \\(x\\) 軸上。已知 \\(AB\\) 的斜率是 \\(AC\\) 的一半。\n\n(a) 求 \\(C\\) 的坐標。\n\n(b) \\(D\\) 是 \\(BC\\) 上的一點使 \\(\\triangle ACD\\) 的面積是 \\(\\triangle ABC\\) 的一半。求 \\(AD\\) 的斜率。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-e9f7e50450bc8fa6e40dc30c.webp",
+   "question": "Points \\(A(9, 10)\\), \\(B(-7, 0)\\) and \\(C\\) are the vertices of \\(\\triangle ABC\\), where \\(C\\) lies on the \\(x\\)-axis. It is given that the slope of \\(AB\\) is half of the slope of \\(AC\\).\n\n(a) Find the coordinates of \\(C\\).\n\n(b) \\(D\\) is a point on \\(BC\\) such that the area of \\(\\triangle ACD\\) is half of the area of \\(\\triangle ABC\\). Find the slope of \\(AD\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S2-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-0aa891f46dd4f550d76137fa.webp",
+   "question": "把 \\(A(2, 6)\\) 繞原點 \\(O\\) 按逆時針方向旋轉 \\(90^\\circ\\) 至 \\(A'\\)。\\(AA'\\) 的斜率是",
+   "options": {
+    "A": "\\(-3\\)",
+    "B": "\\(-\\dfrac{1}{3}\\)",
+    "C": "\\(\\dfrac{1}{2}\\)",
+    "D": "\\(2\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-68cd68ec007fd6c5fadd7471.webp",
+   "question": "\\(A(2, 6)\\) is rotated anti-clockwise about the origin \\(O\\) through \\(90^\\circ\\) to \\(A'\\). The slope of \\(AA'\\) is",
+   "options": {
+    "A": "\\(-3\\)",
+    "B": "\\(-\\dfrac{1}{3}\\)",
+    "C": "\\(\\dfrac{1}{2}\\)",
+    "D": "\\(2\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S2-Q34": {
+  "zh-HK": {
+   "replaces": "consolidation-3a32b76d015f4adc28fe060e.webp",
+   "question": "已知直線 \\(L\\) 的斜率是 \\(\\dfrac{5}{3}\\)。下列何者是 \\(L\\) 的 \\(x\\) 軸截距和 \\(y\\) 軸截距的可取值？",
+   "options": {
+    "A": "\\(x\\) 軸截距 \\(= 25\\)，\\(y\\) 軸截距 \\(= 15\\)",
+    "B": "\\(x\\) 軸截距 \\(= 39\\)，\\(y\\) 軸截距 \\(= -65\\)",
+    "C": "\\(x\\) 軸截距 \\(= -15\\)，\\(y\\) 軸截距 \\(= 9\\)",
+    "D": "\\(x\\) 軸截距 \\(= 21\\)，\\(y\\) 軸截距 \\(= 35\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-35360ad92fdf52cbbd1d881d.webp",
+   "question": "It is given that the slope of a straight line \\(L\\) is \\(\\dfrac{5}{3}\\). Which of the following may be the \\(x\\)-intercept and the \\(y\\)-intercept of \\(L\\)?",
+   "options": {
+    "A": "\\(x\\)-intercept \\(= 25\\), \\(y\\)-intercept \\(= 15\\)",
+    "B": "\\(x\\)-intercept \\(= 39\\), \\(y\\)-intercept \\(= -65\\)",
+    "C": "\\(x\\)-intercept \\(= -15\\), \\(y\\)-intercept \\(= 9\\)",
+    "D": "\\(x\\)-intercept \\(= 21\\), \\(y\\)-intercept \\(= 35\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S2-Q35": {
+  "zh-HK": {
+   "replaces": "consolidation-3766ab67e56057b97cb5651a.webp",
+   "question": "下列哪組點共線？\n\n\\(I.\\) \\((-2, -6)\\)、\\((1, 3)\\) 和 \\((3, 9)\\)\n\n\\(II.\\) \\((3, 5)\\)、\\((6, 1)\\) 和 \\((10, -4)\\)\n\n\\(III.\\) \\((2, -3)\\)、\\((-5, -1)\\) 和 \\((-26, 5)\\)",
+   "options": {
+    "A": "只有 \\(I\\)",
+    "B": "只有 \\(II\\)",
+    "C": "只有 \\(I\\) 及 \\(III\\)",
+    "D": "只有 \\(II\\) 及 \\(III\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-242e1319d46f6279747abd6b.webp",
+   "question": "Which of the following sets of points is/are collinear?\n\n\\(I.\\) \\((-2, -6)\\), \\((1, 3)\\) and \\((3, 9)\\)\n\n\\(II.\\) \\((3, 5)\\), \\((6, 1)\\) and \\((10, -4)\\)\n\n\\(III.\\) \\((2, -3)\\), \\((-5, -1)\\) and \\((-26, 5)\\)",
+   "options": {
+    "A": "\\(I\\) only",
+    "B": "\\(II\\) only",
+    "C": "\\(I\\) and \\(III\\) only",
+    "D": "\\(II\\) and \\(III\\) only"
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S2-Q36": {
+  "zh-HK": {
+   "replaces": "consolidation-66c40ca777b64acbfb4ff3c7.webp",
+   "question": "若點 \\((-32, -5)\\)、\\((-12, k)\\) 和 \\((28, 19)\\) 位於同一直線上，則 \\(k =\\)",
+   "options": {
+    "A": "\\(-2\\)",
+    "B": "\\(3\\)",
+    "C": "\\(7\\)",
+    "D": "\\(14\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-b12693c4053460bc76bce795.webp",
+   "question": "If the points \\((-32, -5)\\), \\((-12, k)\\) and \\((28, 19)\\) lie on the same straight line, then \\(k =\\)",
+   "options": {
+    "A": "\\(-2\\)",
+    "B": "\\(3\\)",
+    "C": "\\(7\\)",
+    "D": "\\(14\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S2-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-b5a1229049e465228c20aaf2.webp",
+   "question": "已知直線 \\(L\\) 通過點 \\((4, -10)\\) 和 \\((-8, -25)\\)。\\(L\\) 的 \\(x\\) 軸截距是",
+   "options": {
+    "A": "\\(-15\\)",
+    "B": "\\(-4\\)",
+    "C": "\\(2\\)",
+    "D": "\\(12\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-60d1a639e6f6caef2f28b043.webp",
+   "question": "It is given that a straight line \\(L\\) passes through the points \\((4, -10)\\) and \\((-8, -25)\\). The \\(x\\)-intercept of \\(L\\) is",
+   "options": {
+    "A": "\\(-15\\)",
+    "B": "\\(-4\\)",
+    "C": "\\(2\\)",
+    "D": "\\(12\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S2-Q38": {
+  "zh-HK": {
+   "replaces": "consolidation-705b976165374058cd369b6d.webp",
+   "question": "圖中，\\(AC\\) 和 \\(BC\\) 的斜率分別是 \\(-\\dfrac{1}{2}\\) 和 \\(\\dfrac{1}{3}\\)。\n\n\\includegraphics[width=200px]{consolidation-53a971a8d44eed60787ef594.webp}\n\n求 \\(\\triangle ABC\\) 的面積。",
+   "options": {
+    "A": "\\(135\\) 平方單位",
+    "B": "\\(162\\) 平方單位",
+    "C": "\\(270\\) 平方單位",
+    "D": "\\(324\\) 平方單位"
+   },
+   "figures": [
+    "consolidation-53a971a8d44eed60787ef594.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5ae36505fcd64b93b76ca381.webp",
+   "question": "In the figure, the slopes of \\(AC\\) and \\(BC\\) are \\(-\\dfrac{1}{2}\\) and \\(\\dfrac{1}{3}\\) respectively.\n\n\\includegraphics[width=201px]{consolidation-6e42090e3303c936807203a4.webp}\n\nFind the area of \\(\\triangle ABC\\).",
+   "options": {
+    "A": "\\(135\\) sq. units",
+    "B": "\\(162\\) sq. units",
+    "C": "\\(270\\) sq. units",
+    "D": "\\(324\\) sq. units"
+   },
+   "figures": [
+    "consolidation-6e42090e3303c936807203a4.webp"
+   ]
+  }
+ },
+ "C3B-09-S2-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-724bc43ed7b6a826f59e31bf.webp",
+   "question": "已知 \\(A\\) 和 \\(B\\) 兩點的坐標分別是 \\((4, 17)\\) 和 \\((2b, 5)\\)，其中 \\(b\\) 是常數。若 \\(AB\\) 的斜率是 \\(\\dfrac{2}{3}\\)，求 \\(b\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-2a8ec083d0474ea7aee24ea8.webp",
+   "question": "The coordinates of points \\(A\\) and \\(B\\) are \\((4, 17)\\) and \\((2b, 5)\\) respectively, where \\(b\\) is a constant. If the slope of \\(AB\\) is \\(\\dfrac{2}{3}\\), find the value of \\(b\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S2-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-3e2db27c6fd1a2b18193e08a.webp",
+   "question": "已知 \\(P\\) 和 \\(Q\\) 兩點的坐標分別是 \\((11, -3p)\\) 和 \\((-2p, 9)\\)，其中 \\(p\\) 是常數。若 \\(PQ\\) 的斜率是 \\(-\\dfrac{8}{7}\\)，求 \\(p\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-9f129251f0b581efe108d1ed.webp",
+   "question": "The coordinates of points \\(P\\) and \\(Q\\) are \\((11, -3p)\\) and \\((-2p, 9)\\) respectively, where \\(p\\) is a constant. If the slope of \\(PQ\\) is \\(-\\dfrac{8}{7}\\), find the value of \\(p\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S2-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-ea7f74e006c802781800a710.webp",
+   "question": "若通過一點 \\((-1, -3)\\) 的直線 \\(L\\) 的斜率是 \\(-3\\)，求 \\(L\\) 的 \\(y\\) 軸截距。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-f5f6292e883a3feb8652e826.webp",
+   "question": "If the slope of straight line \\(L\\) passing through the point \\((-1, -3)\\) is \\(-3\\), find the \\(y\\)-intercept of \\(L\\).",
+   "options": null,
+   "figures": []
+  }
+ }
+}

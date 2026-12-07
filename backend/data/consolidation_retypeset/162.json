@@ -1,0 +1,92 @@
+{
+ "MIF2e-2B-9.3-TM-Q45": {
+  "zh-HK": {
+   "replaces": "consolidation-e892a5fd5d67bb13e504369d.webp",
+   "question": "求圖中交點 \\(B\\) 的坐標。\n\n\\includegraphics[width=182px]{consolidation-4278c8856c3fa840cb3aa827.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4278c8856c3fa840cb3aa827.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3199adeb88626380ddf8601c.webp",
+   "question": "Find the coordinates of the point of intersection \\(B\\) in the figure.\n\n\\includegraphics[width=186px]{consolidation-4ba1ef56fe70e3d4fbc9c2d8.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4ba1ef56fe70e3d4fbc9c2d8.webp"
+   ]
+  }
+ },
+ "MIF2e-2B-9.4-S1-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-9377530e994fb8c2bb427a6e.webp",
+   "question": "圖中所示為一個梯形。梯形的上底為 \\(x\\ \\mathrm{cm}\\)，下底為 \\(y\\ \\mathrm{cm}\\) 及高為 \\(7\\ \\mathrm{cm}\\)。已知下底較上底的兩倍少 \\(3\\ \\mathrm{cm}\\)。若該梯形的面積為 \\(84\\ \\mathrm{cm}^2\\)，求 \\(x\\) 和 \\(y\\) 的值。\n\n\\includegraphics[width=130px]{consolidation-c6e7b715c593319ae43d3848.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c6e7b715c593319ae43d3848.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d9a2d6ff626eb93be971f189.webp",
+   "question": "The figure shows a trapezium with upper base \\(x\\ \\mathrm{cm}\\), lower base \\(y\\ \\mathrm{cm}\\) and height \\(7\\ \\mathrm{cm}\\). The lower base is \\(3\\ \\mathrm{cm}\\) less than two times the upper base. If the area of the trapezium is \\(84\\ \\mathrm{cm}^2\\), find the values of \\(x\\) and \\(y\\).\n\n\\includegraphics[width=126px]{consolidation-6000fb404729b3fab3c0acce.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6000fb404729b3fab3c0acce.webp"
+   ]
+  }
+ },
+ "MIF2e-2B-9.4-S1-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-143e0015fd6acfa222032f2a.webp",
+   "question": "圖中所示為一個三角形和一個長方形。該三角形的周界為 \\(30\\ \\mathrm{cm}\\)，而該長方形的周界為 \\(34\\ \\mathrm{cm}\\)。求 \\(x\\) 和 \\(y\\) 的值。\n\n\\includegraphics[width=417px]{consolidation-55358782a5c3a08a01f00bd4.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-55358782a5c3a08a01f00bd4.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5e10906a94801801e0a9b4f9.webp",
+   "question": "The figure shows a triangle and a rectangle. The perimeter of the triangle is \\(30\\ \\mathrm{cm}\\) while the perimeter of the rectangle is \\(34\\ \\mathrm{cm}\\). Find the values of \\(x\\) and \\(y\\).\n\n\\includegraphics[width=425px]{consolidation-66131d5ab56c9f03c88b8151.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-66131d5ab56c9f03c88b8151.webp"
+   ]
+  }
+ },
+ "MIF2e-2B-9.4-S2-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-5951d90dab9e147a720d95bd.webp",
+   "question": "圖中，\\(\\triangle ABC\\) 是一個等邊三角形。\n\n\\includegraphics[width=189px]{consolidation-b8b0639e2735b881ac0289a4.webp}\n\n(a) 求 \\(x\\) 和 \\(y\\) 的值。\n\n(b) 求 \\(\\triangle ABC\\) 的周界。",
+   "options": null,
+   "figures": [
+    "consolidation-b8b0639e2735b881ac0289a4.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2084371a9f224acd24e72fc6.webp",
+   "question": "In the figure, \\(\\triangle ABC\\) is an equilateral triangle.\n\n\\includegraphics[width=185px]{consolidation-edc229cace81fcd281afaf85.webp}\n\n(a) Find the values of \\(x\\) and \\(y\\).\n\n(b) Find the perimeter of \\(\\triangle ABC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-edc229cace81fcd281afaf85.webp"
+   ]
+  }
+ },
+ "MIF2e-2B-9.4-TM-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-b610114214d5e5148f82b40e.webp",
+   "question": "圖中，長方形的周界是 \\(46\\ \\mathrm{cm}\\)。若該長方形的長度增加 \\(20\\%\\) 及闊度增加 \\(50\\%\\)，則新長方形的周界將會是 \\(60\\ \\mathrm{cm}\\)。求 \\(x\\) 和 \\(y\\) 的值。\n\n\\includegraphics[width=147px]{consolidation-e2fc47406937a6d02dc23cca.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e2fc47406937a6d02dc23cca.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-767093bea53ca63786d6cedf.webp",
+   "question": "In the figure, the perimeter of the rectangle is \\(46\\ \\mathrm{cm}\\). If the length of the rectangle is increased by \\(20\\%\\) and the width of the rectangle is increased by \\(50\\%\\), then the perimeter of the new rectangle formed will be \\(60\\ \\mathrm{cm}\\). Find the values of \\(x\\) and \\(y\\).\n\n\\includegraphics[width=146px]{consolidation-38aafff8a62b6320684ea60d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-38aafff8a62b6320684ea60d.webp"
+   ]
+  }
+ }
+}

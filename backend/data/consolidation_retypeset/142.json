@@ -1,0 +1,176 @@
+{
+ "C3B-09-S3-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-c558318f9741ede31aa75539.webp",
+   "question": "已知 \\(A(0, 25)\\)、\\(B(0, -12)\\)、\\(C(60, -27)\\) 和 \\(D(36, 16)\\) 是四邊形 \\(ABCD\\) 的頂點。某人宣稱 \\(ABCD\\) 是一個梯形。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-9949ddf8c80827b2a664addd.webp",
+   "question": "It is given that \\(A(0, 25)\\), \\(B(0, -12)\\), \\(C(60, -27)\\) and \\(D(36, 16)\\) are the vertices of quadrilateral \\(ABCD\\). Someone claims that \\(ABCD\\) is a trapezium. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-27b6a6268cfcdc587c574367.webp",
+   "question": "圖中，\\(L_1 \\parallel L_2\\)。\n\n\\includegraphics[width=195px]{consolidation-ee16a7110abecd4c1aee1820.webp}\n\n(a) 求 \\(L_2\\) 的斜率。\n\n(b) 求 \\(L_2\\) 的 \\(x\\) 軸截距和 \\(y\\) 軸截距。",
+   "options": null,
+   "figures": [
+    "consolidation-ee16a7110abecd4c1aee1820.webp"
+   ]
+  }
+ },
+ "C3B-09-S3-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-d8ec3e69f3a7956be36e5d3b.webp",
+   "question": "以下各題中，求 \\(L_4\\) 的斜率。\n\n(a)\n\n\\includegraphics[width=270px]{consolidation-afa711c7ac98efda2de1800c.webp}\n\n(b)\n\n\\includegraphics[width=220px]{consolidation-4e7e8e8629e4a357558f062e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-afa711c7ac98efda2de1800c.webp",
+    "consolidation-4e7e8e8629e4a357558f062e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-092e3888a55df5b1d3b7ecb2.webp",
+   "question": "In each of the following, find the slope of \\(L_4\\).\n\n(a)\n\n\\includegraphics[width=270px]{consolidation-9b26cfbd4bceba21be40cc0d.webp}\n\n(b)\n\n\\includegraphics[width=220px]{consolidation-4d6664199995a377d4bbeb74.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9b26cfbd4bceba21be40cc0d.webp",
+    "consolidation-4d6664199995a377d4bbeb74.webp"
+   ]
+  }
+ },
+ "C3B-09-S3-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-1b4c304d035d222e558adb93.webp",
+   "question": "圖中，\\(L_1 \\perp L_2\\)。\n\n\\includegraphics[width=191px]{consolidation-8bb5f20521ae88b43103e675.webp}\n\n求 \\(L_2\\) 的 \\(x\\) 軸截距和 \\(y\\) 軸截距。",
+   "options": null,
+   "figures": [
+    "consolidation-8bb5f20521ae88b43103e675.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-23127a5d0440f08a0d1bcae8.webp",
+   "question": "In the figure, \\(L_1 \\perp L_2\\).\n\n\\includegraphics[width=191px]{consolidation-a3d3bb7640f1135424348056.webp}\n\nFind the \\(x\\)-intercept and the \\(y\\)-intercept of \\(L_2\\).",
+   "options": null,
+   "figures": [
+    "consolidation-a3d3bb7640f1135424348056.webp"
+   ]
+  }
+ },
+ "C3B-09-S3-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-5b937451058f31d4849c0ba8.webp",
+   "question": "已知點 \\(A\\) 和 \\(B\\) 的坐標分別是 \\((-1, 6)\\) 和 \\((3, -10)\\)。\\(C\\) 是 \\(y\\) 軸上的一點使 \\(OA \\parallel BC\\)，其中 \\(O\\) 是原點。求 \\(C\\) 的坐標。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-e01e556923593822f6454f0c.webp",
+   "question": "The coordinates of points \\(A\\) and \\(B\\) are \\((-1, 6)\\) and \\((3, -10)\\) respectively. \\(C\\) is a point lying on the \\(y\\)-axis such that \\(OA \\parallel BC\\), where \\(O\\) is the origin. Find the coordinates of \\(C\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-6fb87b4c366acab8e82c9238.webp",
+   "question": "已知點 \\(D\\)、\\(E\\) 和 \\(F\\) 的坐標分別是 \\((13, 10)\\)、\\((-3, 14)\\) 和 \\((-12, -8)\\)。\\(G\\) 是 \\(x\\) 軸上的一點使 \\(DE \\perp FG\\)。求 \\(G\\) 的坐標。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-03f4fb9d38359342f6e9a21a.webp",
+   "question": "The coordinates of points \\(D\\), \\(E\\) and \\(F\\) are \\((13, 10)\\), \\((-3, 14)\\) and \\((-12, -8)\\) respectively. \\(G\\) is a point lying on the \\(x\\)-axis such that \\(DE \\perp FG\\). Find the coordinates of \\(G\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-da13a17dd87c966bf9c6f797.webp",
+   "question": "已知 \\(MN\\) 是在直角坐標平面上的一條長度為 \\(52\\) 單位的線段。已知 \\(M\\) 的坐標是 \\((-48, 5)\\)，而 \\(N\\) 位於 \\(y\\) 軸上。\n\n(a) 求 \\(N\\) 的坐標。\n\n(b) 求 \\(MN\\) 的斜率。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-9af56501ae673331dcf37e91.webp",
+   "question": "\\(MN\\) is a line segment of length \\(52\\) units on a rectangular coordinate plane. It is given that the coordinates of \\(M\\) are \\((-48, 5)\\) and \\(N\\) lies on the \\(y\\)-axis.\n\n(a) Find the coordinates of \\(N\\).\n\n(b) Find the slope(s) of \\(MN\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-54dc72aface739eca49de13c.webp",
+   "question": "已知點 \\(A\\)、\\(B\\)、\\(C\\) 和 \\(D\\) 的坐標分別是 \\((-6, -6)\\)、\\((-11, h)\\)、\\((-3, 6)\\) 和 \\((k, -1)\\)，其中 \\(h\\) 和 \\(k\\) 是常數。已知 \\(BC\\) 和 \\(CD\\) 的斜率分別是 \\(\\dfrac{1}{2}\\) 和 \\(-1\\)。\n\n(a) 求 \\(h\\) 和 \\(k\\) 的值。\n\n(b) \\(ABCD\\) 是否一個平行四邊形？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-2443cadffcfb964c26661bf2.webp",
+   "question": "The coordinates of points \\(A\\), \\(B\\), \\(C\\) and \\(D\\) are \\((-6, -6)\\), \\((-11, h)\\), \\((-3, 6)\\) and \\((k, -1)\\) respectively, where \\(h\\) and \\(k\\) are constants. It is given that the slopes of \\(BC\\) and \\(CD\\) are \\(\\dfrac{1}{2}\\) and \\(-1\\) respectively.\n\n(a) Find the values of \\(h\\) and \\(k\\).\n\n(b) Is \\(ABCD\\) a parallelogram? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-7d5e717a4eadd808ba93127d.webp",
+   "question": "已知點 \\(H\\)、\\(I\\)、\\(J\\) 和 \\(K\\) 的坐標分別是 \\((8, 11)\\)、\\((-4, 7)\\)、\\((0, -5)\\) 和 \\((12, -1)\\)。\n\n(a) 證明 \\(HIJK\\) 是一個平行四邊形。\n\n(b) \\(HIJK\\) 是否一個菱形？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-31dcd9c7a7c3368cafa3d839.webp",
+   "question": "The coordinates of points \\(H\\), \\(I\\), \\(J\\) and \\(K\\) are \\((8, 11)\\), \\((-4, 7)\\), \\((0, -5)\\) and \\((12, -1)\\) respectively.\n\n(a) Prove that \\(HIJK\\) is a parallelogram.\n\n(b) Is \\(HIJK\\) a rhombus? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-f76c69190f49cf6e1513642a.webp",
+   "question": "已知點 \\(P\\)、\\(Q\\)、\\(R\\) 和 \\(S\\) 的坐標分別是 \\((p, 7)\\)、\\((0, 4)\\)、\\((2, -6)\\) 和 \\((17, -3)\\)，其中 \\(p\\) 是常數。已知 \\(PQ \\parallel SR\\)。\n\n(a) 求 \\(p\\) 的值。\n\n(b) \\underline{天浩}宣稱 \\(PQRS\\) 是一個長方形。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-a4a17866da3010cb8276e0b6.webp",
+   "question": "The coordinates of points \\(P\\), \\(Q\\), \\(R\\) and \\(S\\) are \\((p, 7)\\), \\((0, 4)\\), \\((2, -6)\\) and \\((17, -3)\\) respectively, where \\(p\\) is a constant. It is given that \\(PQ \\parallel SR\\).\n\n(a) Find the value of \\(p\\).\n\n(b) Martin claims that \\(PQRS\\) is a rectangle. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-37fabb7aa43c6cceae70607e.webp",
+   "question": "已知點 \\(A\\)、\\(B\\)、\\(C\\) 和 \\(D\\) 的坐標分別是 \\((-5, -5)\\)、\\((3, -11)\\)、\\((9, -3)\\) 和 \\((-2, -1)\\)。\n\n(a) 證明 \\(ABCD\\) 是一個直角梯形。\n\n(b) 求 \\(ABCD\\) 的面積。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-8adce4623a3175e85c6ebb18.webp",
+   "question": "The coordinates of points \\(A\\), \\(B\\), \\(C\\) and \\(D\\) are \\((-5, -5)\\), \\((3, -11)\\), \\((9, -3)\\) and \\((-2, -1)\\) respectively.\n\n(a) Prove that \\(ABCD\\) is a right-angled trapezium.\n\n(b) Find the area of \\(ABCD\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q28": {
+  "zh-HK": {
+   "replaces": "consolidation-774eae3dbd44cdcaeadc6fa7.webp",
+   "question": "已知點 \\(A\\)、\\(B\\)、\\(C\\) 和 \\(D\\) 的坐標分別是 \\((-1, 1)\\)、\\((-3, -6)\\)、\\((4, -8)\\) 和 \\((6, -1)\\)。證明 \\(ABCD\\) 是一個正方形。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-9cc07553936ea35b2540cebf.webp",
+   "question": "The coordinates of points \\(A\\), \\(B\\), \\(C\\) and \\(D\\) are \\((-1, 1)\\), \\((-3, -6)\\), \\((4, -8)\\) and \\((6, -1)\\) respectively. Prove that \\(ABCD\\) is a square.",
+   "options": null,
+   "figures": []
+  }
+ }
+}

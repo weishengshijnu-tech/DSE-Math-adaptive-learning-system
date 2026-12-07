@@ -1,0 +1,202 @@
+{
+ "C3B-08-S3-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-42d4469a100c5ba7602e0e4c.webp",
+   "question": "圖中，\\(PQ\\) 和 \\(RS\\) 是兩根位於同一個水平地面上的直立柱子。\\(PQ\\) 和 \\(RS\\) 的高度分別是 \\(8\\text{ m}\\) 和 \\(5\\text{ m}\\)，而由 \\(Q\\) 測得 \\(R\\) 的仰角是 \\(25^\\circ\\)。求由 \\(R\\) 測得 \\(P\\) 的仰角。\n\n\\includegraphics[width=178px]{consolidation-d56278cf4349e52f9d92810b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d56278cf4349e52f9d92810b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-800b4cc8e0609ac82c71141b.webp",
+   "question": "In the figure, \\(PQ\\) and \\(RS\\) are two vertical poles on a horizontal ground. The heights of \\(PQ\\) and \\(RS\\) are \\(8\\text{ m}\\) and \\(5\\text{ m}\\) respectively and the angle of elevation of \\(R\\) from \\(Q\\) is \\(25^\\circ\\). Find the angle of elevation of \\(P\\) from \\(R\\).\n\n\\includegraphics[width=189px]{consolidation-705f8d67fffb9c967dc32f95.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-705f8d67fffb9c967dc32f95.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-c97fdc37f2bb9c989194028a.webp",
+   "question": "\\(AB\\) 和 \\(RS\\) 是兩幢位於同一個水平地面上的建築物。\\(AB\\) 和 \\(RS\\) 的高度分別是 \\(79\\text{ m}\\) 和 \\(104\\text{ m}\\)。若由建築物 \\(AB\\) 的頂部 \\(A\\) 測得建築物 \\(RS\\) 的底部 \\(S\\) 的俯角是 \\(36^\\circ\\)，求由 \\(A\\) 測得 \\(R\\) 的仰角。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-401cc8a4c9d61676919b8a7d.webp",
+   "question": "\\(AB\\) and \\(RS\\) are two buildings standing on the same horizontal ground. The heights of \\(AB\\) and \\(RS\\) are \\(79\\text{ m}\\) and \\(104\\text{ m}\\) respectively. If the angle of depression of the bottom \\(S\\) of the building \\(RS\\) from the top \\(A\\) of the building \\(AB\\) is \\(36^\\circ\\), find the angle of elevation of \\(R\\) from \\(A\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-08-S3-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-ec2ed54ff83cea6aba4e07bc.webp",
+   "question": "圖中，\\(AB\\) 和 \\(CD\\) 是兩幢位於同一個水平地面上的建築物，兩者相距 \\(92\\text{ m}\\)，而建築物 \\(CD\\) 的高度是 \\(79\\text{ m}\\)。由 \\(A\\) 測得 \\(C\\) 的俯角是 \\(15^\\circ\\)。\n\n\\includegraphics[width=192px]{consolidation-c8833e77aed25dd0817b8cb8.webp}\n\n(a) 求建築物 \\(AB\\) 的高度。\n\n(b) 求由 \\(A\\) 測得 \\(D\\) 的俯角。",
+   "options": null,
+   "figures": [
+    "consolidation-c8833e77aed25dd0817b8cb8.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a691a8078bc3ec23ef8144f5.webp",
+   "question": "In the figure, \\(AB\\) and \\(CD\\) are two buildings standing on the same horizontal ground. The buildings are \\(92\\text{ m}\\) apart and the height of the building \\(CD\\) is \\(79\\text{ m}\\). The angle of depression of \\(C\\) from \\(A\\) is \\(15^\\circ\\).\n\n\\includegraphics[width=192px]{consolidation-b51df6533bce8c92bb1f3790.webp}\n\n(a) Find the height of the building \\(AB\\).\n\n(b) Find the angle of depression of \\(D\\) from \\(A\\).",
+   "options": null,
+   "figures": [
+    "consolidation-b51df6533bce8c92bb1f3790.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-e87bf5cdf8cb2fbed297de85.webp",
+   "question": "圖中，\\underline{曉晴}正看着一棵位於水平地面上直立的樹 \\(RS\\)。由\\underline{曉晴}測得樹的底部 \\(S\\) 和頂部 \\(R\\) 的俯角和仰角分別是 \\(16^\\circ\\) 和 \\(32^\\circ\\)。若\\underline{曉晴}的眼睛距離水平地面 \\(1.6\\text{ m}\\)，求樹 \\(RS\\) 的高度。\n\n\\includegraphics[width=157px]{consolidation-c9701bd0d977d0685340578f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c9701bd0d977d0685340578f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a501b84acce0dd12feef76e8.webp",
+   "question": "In the figure, Nicole is looking at a vertical tree \\(RS\\) standing on a horizontal ground. The angle of depression of the bottom \\(S\\) and the angle of elevation of the top \\(R\\) from Nicole are \\(16^\\circ\\) and \\(32^\\circ\\) respectively. If Nicole's eye level is \\(1.6\\text{ m}\\) above the horizontal ground, find the height of the tree \\(RS\\).\n\n\\includegraphics[width=171px]{consolidation-3b6f4ee737fa3e12714f889c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3b6f4ee737fa3e12714f889c.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-336f454167bfdecb09240ec6.webp",
+   "question": "圖中，\\(AB\\) 和 \\(PQ\\) 是兩幢位於同一個水平地面上的建築物，它們相距 \\(90\\text{ m}\\)。由 \\(P\\) 測得 \\(A\\) 的俯角和由 \\(B\\) 測得 \\(P\\) 的仰角分別是 \\(19^\\circ\\) 和 \\(48^\\circ\\)。求以下建築物的高度。\n\n\\includegraphics[width=174px]{consolidation-cc0635c57d76fc988994b9b5.webp}\n\n(a) \\(PQ\\)\n\n(b) \\(AB\\)",
+   "options": null,
+   "figures": [
+    "consolidation-cc0635c57d76fc988994b9b5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5ac76c34eb5db21724d69110.webp",
+   "question": "In the figure, \\(AB\\) and \\(PQ\\) are two buildings on the same horizontal ground. The buildings are \\(90\\text{ m}\\) apart. The angle of depression of \\(A\\) from \\(P\\) and the angle of elevation of \\(P\\) from \\(B\\) are \\(19^\\circ\\) and \\(48^\\circ\\) respectively.\n\n\\includegraphics[width=141px]{consolidation-f8655b4a44e87a670d08c999.webp}\n\nFind the heights of\n\n(a) the building \\(PQ\\),\n\n(b) the building \\(AB\\).",
+   "options": null,
+   "figures": [
+    "consolidation-f8655b4a44e87a670d08c999.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-7897e0cefc43a5d96cf121e1.webp",
+   "question": "圖中，桌子 \\(BC\\) 位於水平地面上，桌子的頂部放了一個玩具機械人 \\(AB\\)。桌子 \\(BC\\) 的高度是 \\(0.5\\text{ m}\\)。已知 \\(A\\)、\\(B\\) 和 \\(C\\) 位於同一條直線上。\\(P\\) 是水平地面上的一點，使由 \\(P\\) 測得 \\(A\\) 和 \\(B\\) 的仰角分別是 \\(37^\\circ\\) 和 \\(21^\\circ\\)。求機械人 \\(AB\\) 的高度。（答案以 \\(\\text{cm}\\) 為單位。）\n\n\\includegraphics[width=211px]{consolidation-4cfaec7756ccacf194e45d53.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4cfaec7756ccacf194e45d53.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-68a6f406c7b9ed1e5ea5e527.webp",
+   "question": "In the figure, a toy robot \\(AB\\) is placed on a table \\(BC\\) standing on a horizontal ground. The height of the table \\(BC\\) is \\(0.5\\text{ m}\\). It is given that \\(A\\), \\(B\\) and \\(C\\) lie on a straight line. \\(P\\) is a point on the horizontal ground such that the angles of elevation of \\(A\\) and \\(B\\) from \\(P\\) are \\(37^\\circ\\) and \\(21^\\circ\\) respectively. Find the height of the robot \\(AB\\) in \\(\\text{cm}\\).\n\n\\includegraphics[width=195px]{consolidation-5283b5449164cc63fb7edac7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5283b5449164cc63fb7edac7.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-36fdaae93ffe3ea34ecf00e0.webp",
+   "question": "圖中，\\(PQ\\) 是一棵位於水平地面上直立的樹。\\(R\\) 和 \\(S\\) 是與 \\(Q\\) 在同一個水平地面上的兩點。\\(Q\\)、\\(R\\) 和 \\(S\\) 位於同一條直線上。由 \\(R\\) 和 \\(S\\) 測得 \\(P\\) 的仰角分別是 \\(45^\\circ\\) 和 \\(22^\\circ\\)。若 \\(R\\) 與 \\(S\\) 之間的距離是 \\(8\\text{ m}\\)，求樹 \\(PQ\\) 的高度。\n\n\\includegraphics[width=167px]{consolidation-43fb1fae7482fbceaa0ece08.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-43fb1fae7482fbceaa0ece08.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-a2a387b13f3ec19fffb5b0a5.webp",
+   "question": "圖中，一隻在天空中的小鳥 \\(B\\) 正看着一隻在水平地面上的小狗 \\(D\\)。若小鳥距離水平地面 \\(15\\text{ m}\\)，而小狗與小鳥之間的水平距離是 \\(10\\text{ m}\\)，求由小鳥測得小狗的俯角。\n\n\\includegraphics[width=181px]{consolidation-d2c3515574bdd141fe5b812a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d2c3515574bdd141fe5b812a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b1539aa750b9bc054e924634.webp",
+   "question": "In the figure, a bird \\(B\\) in the sky is looking at a dog \\(D\\) on a horizontal ground. If the bird is \\(15\\text{ m}\\) above the horizontal ground and the dog is at a horizontal distance of \\(10\\text{ m}\\) from the bird, find the angle of depression of the dog from the bird.\n\n\\includegraphics[width=181px]{consolidation-08152972f4b5180f628133bd.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-08152972f4b5180f628133bd.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-a67b7d1a65fac6b75c752cea.webp",
+   "question": "圖中所示為一幢位於水平地面上的教堂 \\(AB\\)。\\(P\\) 和 \\(Q\\) 是與 \\(B\\) 在同一個水平地面上的兩點。\\(P\\)、\\(B\\) 和 \\(Q\\) 位於同一條直線上。由 \\(A\\) 測得 \\(P\\) 和 \\(Q\\) 的俯角分別是 \\(28^\\circ\\) 和 \\(49^\\circ\\)。若 \\(P\\) 與 \\(Q\\) 相距 \\(55\\text{ m}\\)，求教堂 \\(AB\\) 的高度。\n\n\\includegraphics[width=167px]{consolidation-9539d28388546a0f8ee04e0e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9539d28388546a0f8ee04e0e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a25854be95524225867aae9b.webp",
+   "question": "The figure shows a church \\(AB\\) standing on a horizontal ground. \\(P\\) and \\(Q\\) are two points lying on the same horizontal ground as \\(B\\). \\(P\\), \\(B\\) and \\(Q\\) lie on a straight line. The angles of depression of \\(P\\) and \\(Q\\) from \\(A\\) are \\(28^\\circ\\) and \\(49^\\circ\\) respectively. If the distance between \\(P\\) and \\(Q\\) is \\(55\\text{ m}\\), find the height of the church \\(AB\\).\n\n\\includegraphics[width=171px]{consolidation-f07c72e32cbc0248b9b61e84.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f07c72e32cbc0248b9b61e84.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-5f5e1548979cf166abc62c1a.webp",
+   "question": "圖中，\\(PQ\\) 是一棵位於水平地面上直立的樹，而 \\(B\\) 是天空中的一隻小鳥。由小鳥測得樹的頂部 \\(P\\) 和底部 \\(Q\\) 的俯角分別是 \\(17^\\circ\\) 和 \\(42^\\circ\\)。若樹的高度是 \\(7.6\\text{ m}\\)，求小鳥與水平地面的距離。\n\n\\includegraphics[width=161px]{consolidation-271aac1ca355377438bfa832.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-271aac1ca355377438bfa832.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-216749371031ab84164d8f5e.webp",
+   "question": "In the figure, \\(PQ\\) is a vertical tree standing on a horizontal ground and \\(B\\) is a bird in the sky. The angles of depression of the top \\(P\\) and the bottom \\(Q\\) of the tree from the bird are \\(17^\\circ\\) and \\(42^\\circ\\) respectively. If the height of the tree is \\(7.6\\text{ m}\\), find the height of the bird \\(B\\) above the horizontal ground.\n\n\\includegraphics[width=155px]{consolidation-06460b1360c50139c4e8cf98.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-06460b1360c50139c4e8cf98.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-5751fbb4467a8e9e2de13ce0.webp",
+   "question": "圖中，\\(AB\\) 和 \\(CD\\) 是兩根位於水平地面上完全相同的直立旗杆。\\(P\\) 是位於連接兩根旗杆的底部 \\(B\\) 和 \\(D\\) 的直線上的一點。已知兩根旗杆相距 \\(13\\text{ m}\\)。若由 \\(P\\) 測得兩根旗杆的頂部 \\(A\\) 和 \\(C\\) 的仰角分別是 \\(29^\\circ\\) 和 \\(51^\\circ\\)，求旗杆 \\(AB\\) 的高度。\n\n\\includegraphics[width=164px]{consolidation-06640c3725b012bd5a99e4be.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-06640c3725b012bd5a99e4be.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f2dce26adadd9de1d7be939e.webp",
+   "question": "In the figure, \\(AB\\) and \\(CD\\) are two identical vertical flagpoles standing on a horizontal ground. \\(P\\) is a point lying on the straight line joining the bottoms \\(B\\) and \\(D\\) of the two flagpoles. It is given that the two flagpoles are \\(13\\text{ m}\\) apart. If the angles of elevation of the tops \\(A\\) and \\(C\\) of the two flagpoles from \\(P\\) are \\(29^\\circ\\) and \\(51^\\circ\\) respectively, find the height of flagpole \\(AB\\).\n\n\\includegraphics[width=166px]{consolidation-249e0617c219e9b4f47a120f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-249e0617c219e9b4f47a120f.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-73dfc8c908052a918199b35a.webp",
+   "question": "\\(AB\\) 和 \\(PQ\\) 是兩幢位於同一個水平地面上的直立建築物。\\(A\\) 和 \\(P\\) 是兩幢建築物的頂部。已知建築物 \\(AB\\) 的高度是 \\(138\\text{ m}\\)。若由 \\(P\\) 測得 \\(A\\) 的仰角和由 \\(P\\) 測得 \\(B\\) 的俯角分別是 \\(28^\\circ\\) 和 \\(55^\\circ\\)，求建築物 \\(PQ\\) 的高度。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-07493890aeab49eb3f40a732.webp",
+   "question": "\\(AB\\) and \\(PQ\\) are two vertical buildings standing on the same horizontal ground. \\(A\\) and \\(P\\) are the tops of the buildings. It is given that the height of building \\(AB\\) is \\(138\\text{ m}\\). If the angle of elevation of \\(A\\) from \\(P\\) and the angle of depression of \\(B\\) from \\(P\\) are \\(28^\\circ\\) and \\(55^\\circ\\) respectively, find the height of the building \\(PQ\\).",
+   "options": null,
+   "figures": []
+  }
+ }
+}

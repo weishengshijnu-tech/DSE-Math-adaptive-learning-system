@@ -1,0 +1,256 @@
+{
+ "MIF2e-2A-1.2-S2-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-7d93d82fc32f9337006daa1c.webp",
+   "question": "下列各題中，寫出一對相似三角形的名稱，並說明理由。\n\\includegraphics[width=266px]{consolidation-408aa09acd3b4c5d58c5d4fc.webp}\n\\(ADC\\) 和 \\(BEC\\) 都是直線。",
+   "options": null,
+   "figures": [
+    "consolidation-408aa09acd3b4c5d58c5d4fc.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-95b954af8dcb0a550e65386c.webp",
+   "question": "In each of the following, name a pair of similar triangles and give reasons.\n\\includegraphics[width=229px]{consolidation-920d2df9a738bb5cb3de5bc0.webp}\n\\(ADC\\) and \\(BEC\\) are straight lines.",
+   "options": null,
+   "figures": [
+    "consolidation-920d2df9a738bb5cb3de5bc0.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-TM-Q17": {
+  "en": {
+   "replaces": "consolidation-a2103adc083bafc61c9043f8.webp",
+   "question": "In the figure, \\(BCD\\) is a straight line.\n\\includegraphics[width=176px]{consolidation-35db5d19103a4a34c9b223e0.webp}\n(a) Name two triangles that are similar to \\(\\triangle ABD\\). Give reasons.\n(b) Find \\(AD\\) and \\(CD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-35db5d19103a4a34c9b223e0.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-TM-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-ad538602b4c25bd4677be226.webp",
+   "question": "圖中，\\(ABC\\) 和 \\(ADE\\) 都是直線。\n\\includegraphics[width=183px]{consolidation-affa026b7749f17716b4cd38.webp}\n(a) 寫出一對相似三角形的名稱，並說明理由。\n(b) 求 \\(x\\) 和 \\(y\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-affa026b7749f17716b4cd38.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-71685baf1cebf48676abe992.webp",
+   "question": "In the figure, \\(ABC\\) and \\(ADE\\) are straight lines.\n\\includegraphics[width=192px]{consolidation-2b28a689e218640826c6d23b.webp}\n(a) Name a pair of similar triangles and give reasons.\n(b) Find \\(x\\) and \\(y\\).",
+   "options": null,
+   "figures": [
+    "consolidation-2b28a689e218640826c6d23b.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-TM-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-62e6d439887a4fad39a9d6a4.webp",
+   "question": "圖中，\\(AED\\) 和 \\(BCD\\) 都是直線。\n\\includegraphics[width=185px]{consolidation-45afe1787de88ff3ac8b35df.webp}\n(a) 寫出一對相似三角形的名稱，並說明理由。\n(b) 求 \\(x\\)。\n(c) \\underline{子悠}宣稱四邊形 \\(ABCE\\) 的面積是 \\(\\triangle ABD\\) 的面積的 \\(\\frac{5}{9}\\)。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-45afe1787de88ff3ac8b35df.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3f5bca048c7fec9e4cfcbbf1.webp",
+   "question": "In the figure, \\(AED\\) and \\(BCD\\) are straight lines.\n\\includegraphics[width=185px]{consolidation-7408cbdb8f722fe34ac0c9dc.webp}\n(a) Name a pair of similar triangles and give reasons.\n(b) Find \\(x\\).\n(c) Sara claims that the area of quadrilateral \\(ABCE\\) is \\(\\frac{5}{9}\\) of the area of \\(\\triangle ABD\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-7408cbdb8f722fe34ac0c9dc.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-TM-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-2fe718de0f8d191b72ae9540.webp",
+   "question": "圖中，\\(ACD\\) 和 \\(AFB\\) 都是直線。\\(BC\\) 與 \\(DF\\) 相交於 \\(E\\)。\n\\includegraphics[width=174px]{consolidation-8cb69e1f0f50b18a9c49e2f1.webp}\n若 \\(\\triangle ABC \\sim \\triangle ADF\\)，判斷 \\(\\triangle BEF\\) 與 \\(\\triangle DEC\\) 是否相似，並說明理由。",
+   "options": null,
+   "figures": [
+    "consolidation-8cb69e1f0f50b18a9c49e2f1.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9e8adf14e8e4eec399348310.webp",
+   "question": "In the figure, \\(ACD\\) and \\(AFB\\) are straight lines. \\(BC\\) and \\(DF\\) intersect at \\(E\\).\n\\includegraphics[width=170px]{consolidation-f486ac856746c6b5d645eae4.webp}\nIf \\(\\triangle ABC \\sim \\triangle ADF\\), determine whether \\(\\triangle BEF\\) and \\(\\triangle DEC\\) are similar. Give reasons.",
+   "options": null,
+   "figures": [
+    "consolidation-f486ac856746c6b5d645eae4.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-TM-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-2094f4c93738f9208c323171.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形。\\(F\\) 是 \\(CD\\) 上的一點。\\(AC\\) 與 \\(BF\\) 相交於 \\(E\\)。\n\\includegraphics[width=129px]{consolidation-3ea77bc202c344d03cb1c2b7.webp}\n判斷 \\(\\triangle ABE\\) 與 \\(\\triangle CFE\\) 是否相似，並說明理由。",
+   "options": null,
+   "figures": [
+    "consolidation-3ea77bc202c344d03cb1c2b7.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-51c6ac9758523ad4d3fb9b04.webp",
+   "question": "In the figure, \\(ABCD\\) is a square. \\(F\\) is a point on \\(CD\\). \\(AC\\) and \\(BF\\) intersect at \\(E\\).\n\\includegraphics[width=129px]{consolidation-b08f79cc01ea6dc50066a797.webp}\nDetermine whether \\(\\triangle ABE\\) and \\(\\triangle CFE\\) are similar. Give reasons.",
+   "options": null,
+   "figures": [
+    "consolidation-b08f79cc01ea6dc50066a797.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-TM-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-7be93851b7666b5a37b75365.webp",
+   "question": "圖中，\\(BCDE\\) 是一個平行四邊形。\\(F\\) 是 \\(BE\\) 上的一點。\\(CB\\) 的延線與 \\(DF\\) 的延線相交於 \\(A\\)。\n\\includegraphics[width=168px]{consolidation-a9d073f4f5d621299e30c5ed.webp}\n(a) 判斷 \\(\\triangle ABF\\) 與 \\(\\triangle DEF\\) 是否相似，並說明理由。\n(b) 若 \\(AB : BC = 3 : 2\\)，求 \\(BF : FE\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-a9d073f4f5d621299e30c5ed.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9cc85185303964516dbb127d.webp",
+   "question": "In the figure, \\(BCDE\\) is a parallelogram. \\(F\\) is a point on \\(BE\\). \\(CB\\) and \\(DF\\) are produced to meet at \\(A\\).\n\\includegraphics[width=170px]{consolidation-49f14ca4dba73e1bbe30d0f1.webp}\n(a) Determine whether \\(\\triangle ABF\\) and \\(\\triangle DEF\\) are similar. Give reasons.\n(b) If \\(AB : BC = 3 : 2\\), find \\(BF : FE\\).",
+   "options": null,
+   "figures": [
+    "consolidation-49f14ca4dba73e1bbe30d0f1.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.3-MC-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-2377a1e59a0bd2370fe3536d.webp",
+   "question": "圖中，\\(BEFC\\) 是一條直線，\\(ABCD \\sim HEFG\\)。求 \\(x\\)。\n\\includegraphics[width=310px]{consolidation-178730759e10a374da03cdf5.webp}",
+   "options": {
+    "A": "\\(3\\)",
+    "B": "\\(3.5\\)",
+    "C": "\\(4\\)",
+    "D": "\\(4.5\\)"
+   },
+   "figures": [
+    "consolidation-178730759e10a374da03cdf5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-25abe7c276c477080413de53.webp",
+   "question": "In the figure, \\(BEFC\\) is a straight line. \\(ABCD \\sim HEFG\\). Find \\(x\\).\n\\includegraphics[width=394px]{consolidation-7aa8102377349a758c762cd7.webp}",
+   "options": {
+    "A": "\\(3\\)",
+    "B": "\\(3.5\\)",
+    "C": "\\(4\\)",
+    "D": "\\(4.5\\)"
+   },
+   "figures": [
+    "consolidation-7aa8102377349a758c762cd7.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.3-MC-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-907acf48cd9036ae8cdf9834.webp",
+   "question": "圖中，\\(AHI\\)、\\(BCDE\\) 和 \\(GHC\\) 都是直線。長方形 \\(ABDI\\) 與長方形 \\(FGCE\\) 相似。求 \\(HCDI\\) 的面積。\n\\includegraphics[width=367px]{consolidation-100745c370179b914e38ae5b.webp}",
+   "options": {
+    "A": "\\(16\\)",
+    "B": "\\(24\\)",
+    "C": "\\(32\\)",
+    "D": "\\(40\\)"
+   },
+   "figures": [
+    "consolidation-100745c370179b914e38ae5b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8bee2135621452c69aa7f31f.webp",
+   "question": "In the figure, \\(AHI\\), \\(BCDE\\) and \\(GHC\\) are straight lines. Rectangles \\(ABDI\\) and \\(FGCE\\) are similar. Find the area of \\(HCDI\\).\n\\includegraphics[width=364px]{consolidation-2769b5a4388ba0314d017f49.webp}",
+   "options": {
+    "A": "\\(16\\)",
+    "B": "\\(24\\)",
+    "C": "\\(32\\)",
+    "D": "\\(40\\)"
+   },
+   "figures": [
+    "consolidation-2769b5a4388ba0314d017f49.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.3-MC-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-39c57e1684d7ec2903942409.webp",
+   "question": "求下列各對相似圖形中的未知量。\n下列哪一對圖形不是相似圖形？",
+   "options": {
+    "A": "\\includegraphics[width=338px]{consolidation-2329752381b2d75fd66a7ef2.webp}",
+    "B": "\\includegraphics[width=338px]{consolidation-881a1f2fe259ba58ddb82247.webp}",
+    "C": "\\includegraphics[width=404px]{consolidation-44595d434ed489887c203aa0.webp}",
+    "D": "\\includegraphics[width=329px]{consolidation-ab6232aaec5201d486c1fc25.webp}"
+   },
+   "figures": [
+    "consolidation-2329752381b2d75fd66a7ef2.webp",
+    "consolidation-881a1f2fe259ba58ddb82247.webp",
+    "consolidation-44595d434ed489887c203aa0.webp",
+    "consolidation-ab6232aaec5201d486c1fc25.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b71e427b19ae6d8f87624aea.webp",
+   "question": "Find the unknowns in each of the following pairs of similar figures.\nWhich of the following pairs of figures are not similar?",
+   "options": {
+    "A": "\\includegraphics[width=216px]{consolidation-7c35632e1101fc9732b5d05d.webp}",
+    "B": "\\includegraphics[width=218px]{consolidation-2052c97bc7f2b832fa47b707.webp}",
+    "C": "\\includegraphics[width=251px]{consolidation-573484fc242199a1711086f3.webp}",
+    "D": "\\includegraphics[width=205px]{consolidation-8fb10e16e316d43185ed6859.webp}"
+   },
+   "figures": [
+    "consolidation-7c35632e1101fc9732b5d05d.webp",
+    "consolidation-2052c97bc7f2b832fa47b707.webp",
+    "consolidation-573484fc242199a1711086f3.webp",
+    "consolidation-8fb10e16e316d43185ed6859.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.3-MC-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-afcde2a4cc4278e0774898a2.webp",
+   "question": "圖中所示為兩個相似圖形 \\(A\\) 和 \\(B\\)。求 \\(x\\)。\n\\includegraphics[width=593px]{consolidation-c1070c81dbaeaa72375832ab.webp}",
+   "options": {
+    "A": "\\(5.5\\)",
+    "B": "\\(6\\)",
+    "C": "\\(6.5\\)",
+    "D": "\\(7\\)"
+   },
+   "figures": [
+    "consolidation-c1070c81dbaeaa72375832ab.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-13167025271d1b1c3b35c76b.webp",
+   "question": "The figure shows two similar figures \\(A\\) and \\(B\\). Find \\(x\\).\n\\includegraphics[width=580px]{consolidation-663147ecd6fbe7457270653f.webp}",
+   "options": {
+    "A": "\\(5.5\\)",
+    "B": "\\(6\\)",
+    "C": "\\(6.5\\)",
+    "D": "\\(7\\)"
+   },
+   "figures": [
+    "consolidation-663147ecd6fbe7457270653f.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.3-S1-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-9b1a45426511bde7646a9239.webp",
+   "question": "下列各題所示為一對相似圖形。試以「\\(\\sim\\)」描述相似圖形之間的關係。\n\\includegraphics[width=329px]{consolidation-55daeafd138ca3fbe8493944.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-55daeafd138ca3fbe8493944.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-db8b86b27eaf9263daabf380.webp",
+   "question": "Each of the following shows a pair of similar figures. Describe the relation between the similar figures using ‘\\(\\sim\\)’.\n\\includegraphics[width=247px]{consolidation-cf81c3d8fe8fda0db3da329d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-cf81c3d8fe8fda0db3da329d.webp"
+   ]
+  }
+ }
+}

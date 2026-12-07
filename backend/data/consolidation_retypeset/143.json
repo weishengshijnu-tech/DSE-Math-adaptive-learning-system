@@ -1,0 +1,184 @@
+{
+ "C3B-09-S3-Q29": {
+  "zh-HK": {
+   "replaces": "consolidation-ba13826e4a3e675b50653bbc.webp",
+   "question": "圖中，點 \\(L\\) 和 \\(M\\) 的坐標分別是 \\((-5, 11)\\) 和 \\((-11, 1)\\)。已知 \\(N\\) 是 \\(y\\) 軸上的一點使 \\(MN\\) 的斜率是 \\(\\dfrac{7}{11}\\)。\n\n\\includegraphics[width=158px]{consolidation-45350de0b2dd635e4c7331bb.webp}\n\n(a) 求 \\(N\\) 的坐標。\n\n(b) 證明 \\(\\triangle LMN\\) 是一個直角三角形。",
+   "options": null,
+   "figures": [
+    "consolidation-45350de0b2dd635e4c7331bb.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5d1c745dffe7bfabfe73c726.webp",
+   "question": "In the figure, the coordinates of points \\(L\\) and \\(M\\) are \\((-5, 11)\\) and \\((-11, 1)\\) respectively. \\(N\\) is a point lying on the \\(y\\)-axis such that the slope of \\(MN\\) is \\(\\dfrac{7}{11}\\).\n\n\\includegraphics[width=144px]{consolidation-2cfb9d981191affdaa6b0143.webp}\n\n(a) Find the coordinates of \\(N\\).\n\n(b) Prove that \\(\\triangle LMN\\) is a right-angled triangle.",
+   "options": null,
+   "figures": [
+    "consolidation-2cfb9d981191affdaa6b0143.webp"
+   ]
+  }
+ },
+ "C3B-09-S3-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-a733e286332770c380e0028a.webp",
+   "question": "以下各題中，對於所給的四點，證明 \\(AB \\parallel CD\\)。\n\n(a) \\(A(-1, 1)\\)、\\(B(3, -1)\\)、\\(C(-5, 4)\\)、\\(D(5, -1)\\)\n\n(b) \\(A(1, 3)\\)、\\(B(5, -13)\\)、\\(C(0, 1)\\)、\\(D(-2, 9)\\)\n\n(c) \\(A(18, 2)\\)、\\(B(9, -3)\\)、\\(C(12, -2)\\)、\\(D(-15, -17)\\)\n\n(d) \\(A(-7a, -b)\\)、\\(B(11a, -9b)\\)、\\(C(-9a, 5b)\\)、\\(D(18a, -7b)\\)，其中 \\(a\\) 和 \\(b\\) 是非零常數。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-7cab26f00ab968007c6abb71.webp",
+   "question": "For each of the following four given points, prove that \\(AB \\parallel CD\\).\n\n(a) \\(A(-1, 1)\\), \\(B(3, -1)\\), \\(C(-5, 4)\\), \\(D(5, -1)\\)\n\n(b) \\(A(1, 3)\\), \\(B(5, -13)\\), \\(C(0, 1)\\), \\(D(-2, 9)\\)\n\n(c) \\(A(18, 2)\\), \\(B(9, -3)\\), \\(C(12, -2)\\), \\(D(-15, -17)\\)\n\n(d) \\(A(-7a, -b)\\), \\(B(11a, -9b)\\), \\(C(-9a, 5b)\\), \\(D(18a, -7b)\\), where \\(a\\) and \\(b\\) are non-zero constants.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q30": {
+  "zh-HK": {
+   "replaces": "consolidation-2bd0e849ab4a29dc94f9badf.webp",
+   "question": "已知點 \\(D\\)、\\(E\\) 和 \\(F\\) 的坐標分別是 \\((10, 4)\\)、\\((8, e)\\) 和 \\((f, 3)\\)，其中 \\(e\\) 和 \\(f\\) 是常數。已知 \\(\\angle DEF = 90^\\circ\\) 和 \\(EF\\) 的斜率是 \\(-\\dfrac{1}{3}\\)。\n\n(a) 求 \\(e\\) 和 \\(f\\) 的值。\n\n(b) 求 \\(\\triangle DEF\\) 的面積。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-701086f1cfa8d31ffcdba107.webp",
+   "question": "The coordinates of points \\(D\\), \\(E\\) and \\(F\\) are \\((10, 4)\\), \\((8, e)\\) and \\((f, 3)\\) respectively, where \\(e\\) and \\(f\\) are constants.\n\nIt is given that \\(\\angle DEF = 90^\\circ\\) and the slope of \\(EF\\) is \\(-\\dfrac{1}{3}\\).\n\n(a) Find the values of \\(e\\) and \\(f\\).\n\n(b) Find the area of \\(\\triangle DEF\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q31": {
+  "zh-HK": {
+   "replaces": "consolidation-0205a088337ee838c7047f68.webp",
+   "question": "已知點 \\(T\\)、\\(U\\)、\\(V\\) 和 \\(W\\) 的坐標分別是 \\((1, 4)\\)、\\((-8, -3)\\)、\\((7, 0)\\) 和 \\((w, -1)\\)，其中 \\(w\\) 是常數。\\(W\\) 是連接 \\(U\\) 和 \\(V\\) 的直線上的一點。\n\n(a) 求 \\(w\\) 的值。\n\n(b) 證明 \\(TW \\perp UV\\)。\n\n(c) 求 \\(\\triangle TUV\\) 的面積。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-707ed531350d91a16acfddfe.webp",
+   "question": "The coordinates of points \\(T\\), \\(U\\), \\(V\\) and \\(W\\) are \\((1, 4)\\), \\((-8, -3)\\), \\((7, 0)\\) and \\((w, -1)\\) respectively, where \\(w\\) is a constant. \\(W\\) is a point lying on the straight line joining \\(U\\) and \\(V\\).\n\n(a) Find the value of \\(w\\).\n\n(b) Prove that \\(TW \\perp UV\\).\n\n(c) Find the area of \\(\\triangle TUV\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q32": {
+  "zh-HK": {
+   "replaces": "consolidation-0377a9f2fabdbab6e30d99b0.webp",
+   "question": "已知點 \\(P\\)、\\(Q\\)、\\(R\\) 和 \\(S\\) 的坐標分別是 \\((-3, 10)\\)、\\((q, 6)\\)、\\((-4, -2)\\) 和 \\((-9, -5)\\)，其中 \\(q\\) 是常數。\\(PS\\) 與 \\(x\\) 軸相交於點 \\(T\\) 且 \\(PQ \\parallel TR\\)。\n\n(a) (i) 求 \\(T\\) 的坐標。\n\n(ii) 由此，求 \\(q\\) 的值。\n\n(b) \\(QT\\) 是否平行於 \\(RS\\)？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-4756b4b14f56e1d7316b57cd.webp",
+   "question": "The coordinates of points \\(P\\), \\(Q\\), \\(R\\) and \\(S\\) are \\((-3, 10)\\), \\((q, 6)\\), \\((-4, -2)\\) and \\((-9, -5)\\) respectively, where \\(q\\) is a constant. \\(PS\\) cuts the \\(x\\)-axis at point \\(T\\) and \\(PQ \\parallel TR\\).\n\n(a) (i) Find the coordinates of \\(T\\).\n\n(ii) Hence, find the value of \\(q\\).\n\n(b) Is \\(QT\\) parallel to \\(RS\\)? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-f446eaa06ef06840151fa045.webp",
+   "question": "已知點 \\(C\\)、\\(D\\) 和 \\(E\\) 的坐標分別是 \\((4, 4)\\)、\\((-8, -5)\\) 和 \\((-3, 5)\\)。\\(L\\) 是一條通過 \\(E\\) 且垂直於 \\(CD\\) 的直線。\n\n(a) 求 \\(L\\) 的斜率。\n\n(b) 已知 \\(L\\) 與 \\(y\\) 軸相交於點 \\(F\\)。某人宣稱 \\(\\triangle CEF\\) 是一個等腰三角形。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-c82040ce5a0564c851d83d70.webp",
+   "question": "The coordinates of points \\(C\\), \\(D\\) and \\(E\\) are \\((4, 4)\\), \\((-8, -5)\\) and \\((-3, 5)\\) respectively. \\(L\\) is a straight line passing through \\(E\\) and perpendicular to \\(CD\\).\n\n(a) Find the slope of \\(L\\).\n\n(b) \\(L\\) cuts the \\(y\\)-axis at point \\(F\\). Someone claims that \\(\\triangle CEF\\) is an isosceles triangle. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q34": {
+  "zh-HK": {
+   "replaces": "consolidation-21017ded98e45af76a38de53.webp",
+   "question": "直線 \\(L\\) 分別與 \\(x\\) 軸和 \\(y\\) 軸相交於點 \\(A(80, 0)\\) 和 \\(B(0, 64)\\)。已知 \\(C\\) 是 \\(y\\) 軸上的一點使 \\(\\triangle ABC\\) 的垂心的 \\(x\\) 坐標是 \\(24\\)。求 \\(C\\) 的 \\(y\\) 坐標。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-886f0d80a9a64d1b738db2cf.webp",
+   "question": "The straight line \\(L\\) cuts the \\(x\\)-axis and the \\(y\\)-axis at points \\(A(80, 0)\\) and \\(B(0, 64)\\) respectively. \\(C\\) is a point lying on the \\(y\\)-axis such that the \\(x\\)-coordinate of the orthocentre of \\(\\triangle ABC\\) is \\(24\\). Find the \\(y\\)-coordinate of \\(C\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q35": {
+  "zh-HK": {
+   "replaces": "consolidation-03f77d62dcddd4e035f19bd7.webp",
+   "question": "\\(P(18, 0)\\)、\\(Q(-36, 0)\\) 和 \\(R(4, -20)\\) 是 \\(\\triangle PQR\\) 的頂點。求 \\(\\triangle PQR\\) 的垂心的坐標。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-26fe7ddccc34bbb1058116b4.webp",
+   "question": "\\(P(18, 0)\\), \\(Q(-36, 0)\\) and \\(R(4, -20)\\) are the vertices of \\(\\triangle PQR\\). Find the coordinates of the orthocentre of \\(\\triangle PQR\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q36": {
+  "zh-HK": {
+   "replaces": "consolidation-29b0af0f46c2c95d18cfe523.webp",
+   "question": "圖中，\\(C\\) 是 \\(AB\\) 上的一點使 \\(\\angle AOC = \\angle OBC\\)。\n\n\\includegraphics[width=158px]{consolidation-16ff102016554921d8f7f039.webp}\n\n求 \\(OC\\) 的斜率。",
+   "options": null,
+   "figures": [
+    "consolidation-16ff102016554921d8f7f039.webp"
+   ]
+  }
+ },
+ "C3B-09-S3-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-efa300eff2c5e272b1175b9d.webp",
+   "question": "圖中，\\(OABC\\) 是一個正方形。\\(A\\) 的坐標是 \\((a, b)\\)，其中 \\(a\\) 和 \\(b\\) 是正整數且 \\(a > b\\)。\n\n\\includegraphics[width=167px]{consolidation-f6aaa5fbde791e9def328390.webp}\n\n(a) 求 \\(C\\) 的坐標，答案以 \\(a\\) 和 \\(b\\) 表示。\n\n(b) 若 \\(OABC\\) 的面積是 29 平方單位，求 \\(OB\\) 和 \\(AC\\) 的斜率。",
+   "options": null,
+   "figures": [
+    "consolidation-f6aaa5fbde791e9def328390.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-980c6ac741c83edff0f21b10.webp",
+   "question": "In the figure, \\(OABC\\) is a square. The coordinates of \\(A\\) are \\((a, b)\\), where \\(a\\) and \\(b\\) are positive integers and \\(a > b\\).\n\n\\includegraphics[width=165px]{consolidation-f9b83c63cb4368307c10640c.webp}\n\n(a) Find the coordinates of \\(C\\) in terms of \\(a\\) and \\(b\\).\n\n(b) If the area of \\(OABC\\) is 29 sq. units, find the slopes of \\(OB\\) and \\(AC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-f9b83c63cb4368307c10640c.webp"
+   ]
+  }
+ },
+ "C3B-09-S3-Q38": {
+  "zh-HK": {
+   "replaces": "consolidation-82956fc5bc37df5e8e656904.webp",
+   "question": "把原點記為 \\(O\\)。點 \\(A(20, -15)\\)、\\(B\\) 和 \\(O\\) 是 \\(\\triangle OAB\\) 的頂點。已知 \\(\\triangle OAB\\) 的垂心的坐標是 \\((15, -5)\\)。\n\n(a) 求 \\(B\\) 的坐標。\n\n(b) \\(\\triangle OAB\\) 是否一個鈍角三角形？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-d632a9df05b23fbede300c20.webp",
+   "question": "Denote the origin by \\(O\\). The points \\(A(20, -15)\\), \\(B\\) and \\(O\\) are the vertices of \\(\\triangle OAB\\). It is given that the coordinates of the orthocentre of \\(\\triangle OAB\\) are \\((15, -5)\\).\n\n(a) Find the coordinates of \\(B\\).\n\n(b) Is \\(\\triangle OAB\\) an obtuse-angled triangle? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S3-Q39": {
+  "zh-HK": {
+   "replaces": "consolidation-f0733759112ee5b70a606c96.webp",
+   "question": "把 \\(E(9, 27)\\) 繞原點 \\(O\\) 按順時針方向旋轉 \\(180^\\circ\\) 至 \\(E'\\)。若直線 \\(L\\) 垂直於 \\(EE'\\)，則 \\(L\\) 的斜率是",
+   "options": {
+    "A": "\\(-3\\)",
+    "B": "\\(-\\dfrac{1}{3}\\)",
+    "C": "\\(\\dfrac{1}{3}\\)",
+    "D": "\\(3\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-bce8bba885acd716f75c6500.webp",
+   "question": "\\(E(9, 27)\\) is rotated clockwise about the origin \\(O\\) through \\(180^\\circ\\) to \\(E'\\). If the straight line \\(L\\) is perpendicular to \\(EE'\\), then the slope of \\(L\\) is",
+   "options": {
+    "A": "\\(-3\\)",
+    "B": "\\(-\\dfrac{1}{3}\\)",
+    "C": "\\(\\dfrac{1}{3}\\)",
+    "D": "\\(3\\)"
+   },
+   "figures": []
+  }
+ }
+}

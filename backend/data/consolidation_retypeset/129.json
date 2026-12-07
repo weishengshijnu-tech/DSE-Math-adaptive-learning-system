@@ -1,0 +1,200 @@
+{
+ "C3B-08-S2-Q38": {
+  "zh-HK": {
+   "replaces": "consolidation-e09dd292dc61caa819da4650.webp",
+   "question": "\\includegraphics[width=214px]{consolidation-1839828c3341c5c755947577.webp}\n\n圖中，\\(RS\\) 是一條筆直的路徑，它的傾角是 \\(14^\\circ\\)，而 \\(R\\) 與 \\(S\\) 之間的水平距離是 \\(100\\text{ m}\\)。\\(ST\\) 是另一條長 \\(70\\text{ m}\\) 的筆直路徑，它的斜率是 \\(\\frac{1}{6}\\)。若 \\(R\\)、\\(S\\) 和 \\(T\\) 位於同一個鉛垂面上，求連接 \\(R\\) 和 \\(T\\) 的直線的傾角，答案須準確至三位有效數字。",
+   "options": {
+    "A": "\\(9.46^\\circ\\)",
+    "B": "\\(11.7^\\circ\\)",
+    "C": "\\(12.2^\\circ\\)",
+    "D": "\\(28.5^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-1839828c3341c5c755947577.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e01ca05be39f4b0e56d80154.webp",
+   "question": "\\includegraphics[width=214px]{consolidation-6aeff4eb717cf30e0b37d8c6.webp}\n\nIn the figure, \\(RS\\) is a straight path with an inclination of \\(14^\\circ\\) and the horizontal distance between \\(R\\) and \\(S\\) is \\(100\\text{ m}\\). \\(ST\\) is another straight path of length \\(70\\text{ m}\\) and the gradient of the path is \\(\\frac{1}{6}\\). If \\(R\\), \\(S\\) and \\(T\\) lie on the same vertical plane, find the inclination of the straight line joining \\(R\\) and \\(T\\), correct to \\(3\\) significant figures.",
+   "options": {
+    "A": "\\(9.46^\\circ\\)",
+    "B": "\\(11.7^\\circ\\)",
+    "C": "\\(12.2^\\circ\\)",
+    "D": "\\(28.5^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-6aeff4eb717cf30e0b37d8c6.webp"
+   ]
+  }
+ },
+ "C3B-08-S2-Q39": {
+  "zh-HK": {
+   "replaces": "consolidation-438bc4116b926cc377a8f652.webp",
+   "question": "\\includegraphics[width=215px]{consolidation-18cdb0ba6415012245d2152d.webp}\n\n圖中，等高線地圖的比例尺是 \\(1 : 50\\,000\\)。若在地圖上量得直線 \\(AB\\) 和 \\(CD\\) 的長度分別是 \\(1.7\\text{ cm}\\) 和 \\(1.2\\text{ cm}\\)，以下何者必為正確？\n\nI. \\(CD\\) 的斜率是 \\(1 : 15\\)。\n\nII. \\(AB\\) 的斜角是 \\(4.04^\\circ\\)（準確至三位有效數字）。\n\nIII. \\(AB\\) 比 \\(CD\\) 傾斜。",
+   "options": {
+    "A": "只有 \\(\\text{I}\\) 及 \\(\\text{II}\\)",
+    "B": "只有 \\(\\text{I}\\) 及 \\(\\text{III}\\)",
+    "C": "只有 \\(\\text{II}\\) 及 \\(\\text{III}\\)",
+    "D": "\\(\\text{I}\\)、\\(\\text{II}\\) 及 \\(\\text{III}\\)"
+   },
+   "figures": [
+    "consolidation-18cdb0ba6415012245d2152d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ff841d6526a643bb95b6fb1d.webp",
+   "question": "\\includegraphics[width=215px]{consolidation-b4c0cafa8b8b7bbf5b4ede62.webp}\n\nThe figure shows a contour map with a scale of \\(1 : 50\\,000\\). If the measured lengths of straight paths \\(AB\\) and \\(CD\\) are \\(1.7\\text{ cm}\\) and \\(1.2\\text{ cm}\\) respectively, which of the following must be true?\n\nI. The gradient of \\(CD\\) is \\(1 : 15\\).\n\nII. The inclination of \\(AB\\) is \\(4.04^\\circ\\) correct to \\(3\\) significant figures.\n\nIII. \\(AB\\) is steeper than \\(CD\\).",
+   "options": {
+    "A": "\\(\\text{I}\\) and \\(\\text{II}\\) only",
+    "B": "\\(\\text{I}\\) and \\(\\text{III}\\) only",
+    "C": "\\(\\text{II}\\) and \\(\\text{III}\\) only",
+    "D": "\\(\\text{I}\\), \\(\\text{II}\\) and \\(\\text{III}\\)"
+   },
+   "figures": [
+    "consolidation-b4c0cafa8b8b7bbf5b4ede62.webp"
+   ]
+  }
+ },
+ "C3B-08-S2-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-b6f9ff698fcb687ece8d5347.webp",
+   "question": "求以下各題中 \\(AB\\) 的斜率，答案以 \\(1 : n\\) 的形式表示，其中 \\(n\\) 須準確至最接近的整數。\n\n\\includegraphics[width=182px]{consolidation-db39425f1a7bfac387afbbe3.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-db39425f1a7bfac387afbbe3.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8c2abd0c66e9455adddf4976.webp",
+   "question": "Find the gradient of \\(AB\\) in each of the following in the form \\(1 : n\\), where \\(n\\) is correct to the nearest integer.\n\n\\includegraphics[width=189px]{consolidation-b447291569de4390b7d5cf64.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b447291569de4390b7d5cf64.webp"
+   ]
+  }
+ },
+ "C3B-08-S2-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-ca6311419e29f17ad9512e32.webp",
+   "question": "求以下各題中 \\(AB\\) 的斜率，答案以 \\(1 : n\\) 的形式表示，其中 \\(n\\) 須準確至最接近的整數。\n\n\\includegraphics[width=147px]{consolidation-2da925c4088cf42caf7cd5ef.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2da925c4088cf42caf7cd5ef.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ae62fbc47de5a68b020758dc.webp",
+   "question": "Find the gradient of \\(AB\\) in each of the following in the form \\(1 : n\\), where \\(n\\) is correct to the nearest integer.\n\n\\includegraphics[width=147px]{consolidation-2257aea1973ac4cd42d89d15.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2257aea1973ac4cd42d89d15.webp"
+   ]
+  }
+ },
+ "C3B-08-S2-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-fcd62e157a614f55fd17fa76.webp",
+   "question": "求以下各題中 \\(AB\\) 的斜率，答案以 \\(1 : n\\) 的形式表示，其中 \\(n\\) 須準確至最接近的整數。\n\n\\includegraphics[width=178px]{consolidation-1695120ac045c189aaac244e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1695120ac045c189aaac244e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8716d8d4ef32fa6aa989204d.webp",
+   "question": "Find the gradient of \\(AB\\) in each of the following in the form \\(1 : n\\), where \\(n\\) is correct to the nearest integer.\n\n\\includegraphics[width=178px]{consolidation-7caf4d6d56daa732c124f13d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7caf4d6d56daa732c124f13d.webp"
+   ]
+  }
+ },
+ "C3B-08-S2-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-6ae26ae99efb4d8e788a5b27.webp",
+   "question": "俊淇沿一條斜率是 \\(1 : 10\\) 的筆直斜路駕車上坡。他所移動的鉛垂距離是 \\(35\\text{ m}\\)。求他所移動的水平距離。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-ab93da5956958c3b01652ac9.webp",
+   "question": "Jeffrey drove up an inclined road of gradient \\(1\\text{ in }10\\). He travelled a vertical distance of \\(35\\text{ m}\\). Find the horizontal distance he travelled.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-08-S2-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-9d862ae4b8bfc274e7bd84fd.webp",
+   "question": "已知一條道路的傾角是 \\(8^\\circ\\)。求該道路的斜率，答案以 \\(1 : n\\) 的形式表示，其中 \\(n\\) 須準確至最接近的整數。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-5a8139cdad2c6f02509bc5b5.webp",
+   "question": "The inclination of a road is \\(8^\\circ\\). Find the gradient of the road in the form \\(1 : n\\), where \\(n\\) is correct to the nearest integer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-08-S2-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-6b3488d2cb6dfd63f278e264.webp",
+   "question": "已知一條道路的斜率是 \\(1 : 16\\)。求該道路的傾角。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-4dd1ed7fc9b819c725abee9f.webp",
+   "question": "The gradient of a road is \\(1\\text{ in }16\\). Find the inclination of the road.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-08-S3-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-3a6c475d2bc315651ae3a8f5.webp",
+   "question": "\\includegraphics[width=160px]{consolidation-f39c04adb448cf5feea71c82.webp}\n\n圖中，一隻躺在水平地面上的老鼠 \\(A\\) 正看着放於架子頂部 \\(P\\) 的芝士，而架子的高度是 \\(0.7\\text{ m}\\)。若芝士與老鼠之間的水平距離是 \\(1\\text{ m}\\)，求由老鼠測得芝士的仰角。",
+   "options": null,
+   "figures": [
+    "consolidation-f39c04adb448cf5feea71c82.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a089cbbe48ed276c309a3c5b.webp",
+   "question": "\\includegraphics[width=159px]{consolidation-86dba3b8efae95786d9c9374.webp}\n\nIn the figure, a mouse \\(A\\) lying on a horizontal ground is looking at a piece of cheese on the top \\(P\\) of a shelf of height \\(0.7\\text{ m}\\). If the cheese is at a horizontal distance of \\(1\\text{ m}\\) from the mouse, find the angle of elevation of the cheese from the mouse.",
+   "options": null,
+   "figures": [
+    "consolidation-86dba3b8efae95786d9c9374.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-8397b4fc1d3d172f468291c4.webp",
+   "question": "\\includegraphics[width=200px]{consolidation-a7add8c6016c299e67654618.webp}\n\n圖中所示為一個深 \\(4\\text{ m}\\) 的乾涸游泳池。游泳池底部上的一點 \\(A\\) 與天空中的小鳥的水平距離是 \\(3\\text{ m}\\)。若由 \\(A\\) 測得 \\(B\\) 的仰角是 \\(71^\\circ\\)，求天空中的小鳥與水平地面的距離。",
+   "options": null,
+   "figures": [
+    "consolidation-a7add8c6016c299e67654618.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-fa38e6ffc526e61ab85c29ab.webp",
+   "question": "\\includegraphics[width=238px]{consolidation-d5c9e55dbf5293353f9ee109.webp}\n\nThe figure shows an empty swimming pool of depth \\(4\\text{ m}\\). The horizontal distance between a point \\(A\\) at the bottom of the swimming pool and a bird \\(B\\) in the sky is \\(3\\text{ m}\\). If the angle of elevation of \\(B\\) from \\(A\\) is \\(71^\\circ\\), find the height of the bird in the sky above the horizontal ground.",
+   "options": null,
+   "figures": [
+    "consolidation-d5c9e55dbf5293353f9ee109.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-bd564ab278c0433d896d374d.webp",
+   "question": "\\includegraphics[width=215px]{consolidation-79d4b46905cd625db303711d.webp}\n\n圖中，\\(AB\\) 是水平地面上的一間商店。\\(P\\) 是在同一個水平地面上的一點，使 \\(P\\) 與 \\(B\\) 之間的水平距離是 \\(8\\text{ m}\\)。\\(C\\) 是 \\(AB\\) 上的一點，使 \\(AC = 1\\text{ m}\\)。已知由 \\(P\\) 測得 \\(A\\) 的仰角是 \\(28^\\circ\\)。\n\n(a) 求 \\(AB\\) 的高度。\n\n(b) 求由 \\(P\\) 測得 \\(C\\) 的仰角。",
+   "options": null,
+   "figures": [
+    "consolidation-79d4b46905cd625db303711d.webp"
+   ]
+  }
+ }
+}

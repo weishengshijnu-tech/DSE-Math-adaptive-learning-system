@@ -1,0 +1,244 @@
+{
+ "C3B-07-S1-Q35": {
+  "zh-HK": {
+   "replaces": "consolidation-290972ac4c566ec65d1e121b.webp",
+   "question": "一個實心金屬直立角錐的底是一個邊長為 \\(12\\mathrm{\\ cm}\\) 的正方形。把該角錐熔化，並重鑄成 3 個較小且大小相同的實心角錐。每個較小角錐的底都是正方形，且其底的邊長和高都是 \\(6\\mathrm{\\ cm}\\)。求原來角錐的總表面面積。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-e2d0d5e7bc1240096b134fa0.webp",
+   "question": "The base of a solid metal right pyramid is a square of side \\(12\\mathrm{\\ cm}\\). The pyramid is melted and recast into 3 smaller identical solid pyramids. The base of each smaller pyramid is a square. The length of a side of the base and the height of the smaller pyramid are both \\(6\\mathrm{\\ cm}\\). Find the total surface area of the original pyramid.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S1-Q36": {
+  "zh-HK": {
+   "replaces": "consolidation-4659d2f893a14b64f4755029.webp",
+   "question": "一個邊長為 \\(3\\mathrm{\\ m}\\) 的正方體形水箱內盛了一些水。把一個角錐放進水箱內，該角錐的底是一個邊長為 \\(2\\mathrm{\\ m}\\) 的正方形。該角錐完全浸沒在水裏，而水箱內的水剛滿。若該角錐的高是 \\(1.5\\mathrm{\\ m}\\)，求水箱內水的體積。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-f5b7f0cc1158e232f2857444.webp",
+   "question": "A cubical tank of side \\(3\\mathrm{\\ m}\\) contains some water. A pyramid with a square base of side \\(2\\mathrm{\\ m}\\) is put into the tank. The pyramid is totally immersed in water and the tank is fully filled with water. If the height of the pyramid is \\(1.5\\mathrm{\\ m}\\), find the volume of water in the tank.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S1-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-7e0e7e5a3a2ca82e13ebc140.webp",
+   "question": "圖中的容器是一個倒置直立角錐 \\(VABCD\\)。\n\n\\includegraphics[width=167px]{consolidation-b8d33f4be1d1db68846f1e6f.webp}\n\n它的底 \\(ABCD\\) 是一個正方形，它的高是 \\(8\\mathrm{\\ cm}\\)。容器內盛了 \\(162\\mathrm{\\ cm}^3\\) 的水。容器內的水面 \\(EFGH\\) 是一個邊長為 \\(9\\mathrm{\\ cm}\\) 的正方形。\n\n\\textbf{(a)} 求該容器內的水深。\n\n\\textbf{(b)} 求該容器被浸濕的表面面積。\n\n\\textbf{(c)} 若把一塊體積為 \\(200\\mathrm{\\ cm}^3\\) 的石塊放進容器內，而該石塊完全浸沒在水裏，水會溢出嗎？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-b8d33f4be1d1db68846f1e6f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-77184a5e2f7cb8f0f1f76eee.webp",
+   "question": "The figure shows a container in the shape of an inverted right pyramid \\(VABCD\\).\n\n\\includegraphics[width=170px]{consolidation-c62190cfd3a9f0990aa1773f.webp}\n\nIts base \\(ABCD\\) is a square and its height is \\(8\\mathrm{\\ cm}\\). The container holds \\(162\\mathrm{\\ cm}^3\\) of water. The water surface \\(EFGH\\) in the container is in the shape of a square of side \\(9\\mathrm{\\ cm}\\).\n\n\\textbf{(a)} Find the depth of water in the container.\n\n\\textbf{(b)} Find the area of the wet surface of the container.\n\n\\textbf{(c)} If a stone of volume \\(200\\mathrm{\\ cm}^3\\) is put into the container and the stone is totally immersed in water, will the water overflow? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-c62190cfd3a9f0990aa1773f.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q38": {
+  "zh-HK": {
+   "replaces": "consolidation-b628263c4c031a7de8565909.webp",
+   "question": "圖中，一個立體由一個直立角錐和一個長方體組成，其公共底是一個長 \\(7\\mathrm{\\ cm}\\) 和闊 \\(5\\mathrm{\\ cm}\\) 的長方形。\n\n\\includegraphics[width=102px]{consolidation-568fdd25c27d1f342c112b0a.webp}\n\n該立體的高和體積分別是 \\(12\\mathrm{\\ cm}\\) 和 \\(280\\mathrm{\\ cm}^3\\)。\n\n\\textbf{(a)} 求該角錐的高。\n\n\\textbf{(b)} 某人宣稱該立體的總表面面積超過 \\(260\\mathrm{\\ cm}^2\\)。該宣稱是否正確？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-568fdd25c27d1f342c112b0a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0a84b9f84835a5883d6e8c70.webp",
+   "question": "In the figure, a solid consists of a right pyramid and a cuboid with a common base which is a rectangle of length \\(7\\mathrm{\\ cm}\\) and width \\(5\\mathrm{\\ cm}\\).\n\n\\includegraphics[width=106px]{consolidation-d35a376c042a8f5323a8684b.webp}\n\nThe height and the volume of the solid are \\(12\\mathrm{\\ cm}\\) and \\(280\\mathrm{\\ cm}^3\\) respectively.\n\n\\textbf{(a)} Find the height of the pyramid.\n\n\\textbf{(b)} Someone claims that the total surface area of the solid exceeds \\(260\\mathrm{\\ cm}^2\\). Is the claim correct? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-d35a376c042a8f5323a8684b.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q39": {
+  "zh-HK": {
+   "replaces": "consolidation-c857fc1dab4145513e8e2923.webp",
+   "question": "圖中所示為一個四面體 \\(ABCD\\)。\n\n\\includegraphics[width=184px]{consolidation-48d50543f61327d8514ca24f.webp}\n\n已知 \\(AB = 8\\mathrm{\\ cm}\\)、\\(AD = 6\\mathrm{\\ cm}\\)、\\(CD = 4\\mathrm{\\ cm}\\) 和 \\(\\angle ADC = \\angle BAC = \\angle BAD = \\angle BDC = 90^\\circ\\)。\n\n\\textbf{(a)} 求該四面體的體積。\n\n\\textbf{(b)} 若以 \\(\\triangle BCD\\) 為四面體的底，求該四面體的高。",
+   "options": null,
+   "figures": [
+    "consolidation-48d50543f61327d8514ca24f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-dd3bf24a8b735672653b9ffb.webp",
+   "question": "The figure shows a tetrahedron \\(ABCD\\).\n\n\\includegraphics[width=192px]{consolidation-438a36e4c935eaca726596c7.webp}\n\nIt is given that \\(AB = 8\\mathrm{\\ cm}\\), \\(AD = 6\\mathrm{\\ cm}\\), \\(CD = 4\\mathrm{\\ cm}\\) and \\(\\angle ADC = \\angle BAC = \\angle BAD = \\angle BDC = 90^\\circ\\).\n\n\\textbf{(a)} Find the volume of the tetrahedron.\n\n\\textbf{(b)} Find the height of the tetrahedron with \\(\\triangle BCD\\) as the base.",
+   "options": null,
+   "figures": [
+    "consolidation-438a36e4c935eaca726596c7.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-4780cc476097b8019dd36796.webp",
+   "question": "一個角錐的高是 \\(4\\mathrm{\\ cm}\\)。它的底是一個邊長為 \\(3\\mathrm{\\ cm}\\) 的正方形。求該角錐的體積。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-58587629c98ae116673a98d2.webp",
+   "question": "The height of a pyramid is \\(4\\mathrm{\\ cm}\\). Its base is a square of side \\(3\\mathrm{\\ cm}\\). Find the volume of the pyramid.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S1-Q40": {
+  "zh-HK": {
+   "replaces": "consolidation-f22be8ae056ce2216b74b7d9.webp",
+   "question": "圖中所示為一個形狀為平截頭體的容器，它是由一個高 \\(27\\mathrm{\\ cm}\\) 的倒置直立角錐切去其下方的部分而成。\n\n\\includegraphics[width=140px]{consolidation-42be834458cc5aff1f3c06c7.webp}\n\n原來角錐的底是一個邊長為 \\(18\\mathrm{\\ cm}\\) 的正方形。該容器的高是 \\(12\\mathrm{\\ cm}\\)。把該容器放置在水平桌子上，隨後把水倒入該容器內。已知容器內的水深是 \\(9\\mathrm{\\ cm}\\)。\n\n\\textbf{(a)} 求該容器內水的體積。\n\n\\textbf{(b)} 某人宣稱該容器被浸濕的表面面積小於 \\(600\\mathrm{\\ cm}^2\\)。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-42be834458cc5aff1f3c06c7.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b547fabafa8a9e9be031d707.webp",
+   "question": "The figure shows a container in the shape of a frustum which is made by cutting off the lower part of an inverted right pyramid of height \\(27\\mathrm{\\ cm}\\).\n\n\\includegraphics[width=140px]{consolidation-4f28f259899d7a6362595faa.webp}\n\nThe base of the original pyramid is a square of side \\(18\\mathrm{\\ cm}\\). The height of the container is \\(12\\mathrm{\\ cm}\\). The container is placed on a horizontal table and then some water is poured into the container. It is found that the depth of water in the container is \\(9\\mathrm{\\ cm}\\).\n\n\\textbf{(a)} Find the volume of water in the container.\n\n\\textbf{(b)} Someone claims that the area of the wet surface of the container is less than \\(600\\mathrm{\\ cm}^2\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-4f28f259899d7a6362595faa.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q41": {
+  "zh-HK": {
+   "replaces": "consolidation-abb64511be29b3ec84893ba4.webp",
+   "question": "圖中，\\(ABCDEFGH\\) 是一個長方體。\n\n\\includegraphics[width=218px]{consolidation-d6c60f50ce793332eae9f137.webp}\n\n求該長方體的體積與角錐 \\(DBCHG\\) 的體積之比。",
+   "options": {
+    "A": "\\(3:1\\)",
+    "B": "\\(6:1\\)",
+    "C": "\\(9:1\\)",
+    "D": "\\(12:1\\)"
+   },
+   "figures": [
+    "consolidation-d6c60f50ce793332eae9f137.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-000abbe2461236f1b746fecd.webp",
+   "question": "In the figure, \\(ABCDEFGH\\) is a cuboid.\n\n\\includegraphics[width=218px]{consolidation-49784aadd18563d36ecad224.webp}\n\nFind the ratio of the volume of the cuboid to the volume of pyramid \\(DBCHG\\).",
+   "options": {
+    "A": "\\(3:1\\)",
+    "B": "\\(6:1\\)",
+    "C": "\\(9:1\\)",
+    "D": "\\(12:1\\)"
+   },
+   "figures": [
+    "consolidation-49784aadd18563d36ecad224.webp"
+   ]
+  }
+ },
+ "C3B-07-S1-Q42": {
+  "zh-HK": {
+   "replaces": "consolidation-cc4307dfaf5aed943674fe1c.webp",
+   "question": "一個實心金屬角錐的底是一個邊長為 \\(6\\mathrm{\\ cm}\\) 的正方形。現把該金屬角錐熔化，並重鑄成 9 個較小的實心角錐，而它們的大小相同且高均為 \\(3\\mathrm{\\ cm}\\)。若每個較小角錐的底都是邊長為 \\(4\\mathrm{\\ cm}\\) 的正方形，求原來角錐的高。",
+   "options": {
+    "A": "\\(\\dfrac{4}{3}\\mathrm{\\ cm}\\)",
+    "B": "\\(4\\mathrm{\\ cm}\\)",
+    "C": "\\(12\\mathrm{\\ cm}\\)",
+    "D": "\\(36\\mathrm{\\ cm}\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-077dac00a6fb665b87ef3268.webp",
+   "question": "A solid metal pyramid with a square base of side \\(6\\mathrm{\\ cm}\\) is melted and recast into 9 smaller identical solid pyramids of height \\(3\\mathrm{\\ cm}\\). If the base of each smaller pyramid is a square of side \\(4\\mathrm{\\ cm}\\), find the height of the original pyramid.",
+   "options": {
+    "A": "\\(\\dfrac{4}{3}\\mathrm{\\ cm}\\)",
+    "B": "\\(4\\mathrm{\\ cm}\\)",
+    "C": "\\(12\\mathrm{\\ cm}\\)",
+    "D": "\\(36\\mathrm{\\ cm}\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3B-07-S1-Q43": {
+  "zh-HK": {
+   "replaces": "consolidation-f86b8e737dc63ae2d5dccbea.webp",
+   "question": "若一個角錐的底面積增加 \\(30\\%\\) 和高減少 \\(10\\%\\)，求該角錐的體積的百分變化。",
+   "options": {
+    "A": "\\(+3\\%\\)",
+    "B": "\\(+17\\%\\)",
+    "C": "\\(+20\\%\\)",
+    "D": "\\(+52.1\\%\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-742d97bb9c1a827f0d7575c4.webp",
+   "question": "If the area of the base of a pyramid is increased by \\(30\\%\\) and its height is decreased by \\(10\\%\\), find the percentage change in the volume of the pyramid.",
+   "options": {
+    "A": "\\(+3\\%\\)",
+    "B": "\\(+17\\%\\)",
+    "C": "\\(+20\\%\\)",
+    "D": "\\(+52.1\\%\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3B-07-S1-Q44": {
+  "zh-HK": {
+   "replaces": "consolidation-2d67a8b07b325e1d15ec96a0.webp",
+   "question": "一個直立角錐的底是一個邊長為 \\(10\\mathrm{\\ cm}\\) 的正方形。若該角錐的高是 \\(12\\mathrm{\\ cm}\\)，求該角錐的總表面面積。",
+   "options": {
+    "A": "\\(340\\mathrm{\\ cm}^2\\)",
+    "B": "\\(360\\mathrm{\\ cm}^2\\)",
+    "C": "\\(380\\mathrm{\\ cm}^2\\)",
+    "D": "\\(400\\mathrm{\\ cm}^2\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-8d6f6c0c053a7a87d61c6edb.webp",
+   "question": "The base of a right pyramid is a square of side \\(10\\mathrm{\\ cm}\\). If the height of the pyramid is \\(12\\mathrm{\\ cm}\\), find the total surface area of the pyramid.",
+   "options": {
+    "A": "\\(340\\mathrm{\\ cm}^2\\)",
+    "B": "\\(360\\mathrm{\\ cm}^2\\)",
+    "C": "\\(380\\mathrm{\\ cm}^2\\)",
+    "D": "\\(400\\mathrm{\\ cm}^2\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3B-07-S1-Q45": {
+  "zh-HK": {
+   "replaces": "consolidation-dfa860fe8ca2674e1a007180.webp",
+   "question": "圖中所示為一個角錐 \\(ABCD\\)，其中 \\(\\angle ABC = \\angle ABD = \\angle CBD = 90^\\circ\\)。\n\n\\includegraphics[width=140px]{consolidation-74708f091f6807823dd6e82b.webp}\n\n已知 \\(\\triangle ABC\\)、\\(\\triangle ABD\\) 和 \\(\\triangle BCD\\) 的面積分別是 \\(12\\mathrm{\\ cm}^2\\)、\\(15\\mathrm{\\ cm}^2\\) 和 \\(10\\mathrm{\\ cm}^2\\)。求該角錐的體積。",
+   "options": {
+    "A": "\\(20\\mathrm{\\ cm}^3\\)",
+    "B": "\\(40\\mathrm{\\ cm}^3\\)",
+    "C": "\\(60\\mathrm{\\ cm}^3\\)",
+    "D": "\\(120\\mathrm{\\ cm}^3\\)"
+   },
+   "figures": [
+    "consolidation-74708f091f6807823dd6e82b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-068a376d939d63d740f8d1ee.webp",
+   "question": "The figure shows a pyramid \\(ABCD\\), where \\(\\angle ABC = \\angle ABD = \\angle CBD = 90^\\circ\\).\n\n\\includegraphics[width=139px]{consolidation-bb247e86fc6aecaa0933b72f.webp}\n\nIt is given that the areas of \\(\\triangle ABC\\), \\(\\triangle ABD\\) and \\(\\triangle BCD\\) are \\(12\\mathrm{\\ cm}^2\\), \\(15\\mathrm{\\ cm}^2\\) and \\(10\\mathrm{\\ cm}^2\\) respectively. Find the volume of the pyramid.",
+   "options": {
+    "A": "\\(20\\mathrm{\\ cm}^3\\)",
+    "B": "\\(40\\mathrm{\\ cm}^3\\)",
+    "C": "\\(60\\mathrm{\\ cm}^3\\)",
+    "D": "\\(120\\mathrm{\\ cm}^3\\)"
+   },
+   "figures": [
+    "consolidation-bb247e86fc6aecaa0933b72f.webp"
+   ]
+  }
+ }
+}

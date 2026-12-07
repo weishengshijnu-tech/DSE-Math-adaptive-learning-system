@@ -1,0 +1,278 @@
+{
+ "MIF2e-2A-1.1-TM-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-b0f42cf4fc3bad378af230ff.webp",
+   "question": "圖中，\\(ABC\\) 和 \\(CDE\\) 都是直線。\\(\\triangle BCD\\) 的面積是 \\(60\\ \\mathrm{cm}^2\\) 及 \\(\\triangle AEC \\sim \\triangle BDC\\)。\n\n\\includegraphics[width=198px]{consolidation-ba84599fb9fe342ea3e82576.webp}\n\n(a) 求 \\(BD\\)。\n\n(b) 求 \\(ED\\)。\n\n(c) 求陰影區域的面積。",
+   "options": null,
+   "figures": [
+    "consolidation-ba84599fb9fe342ea3e82576.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7b86b6fa3932fb0838a77dd1.webp",
+   "question": "In the figure, \\(ABC\\) and \\(CDE\\) are straight lines. The area of \\(\\triangle BCD\\) is \\(60\\ \\mathrm{cm}^2\\) and \\(\\triangle AEC \\sim \\triangle BDC\\).\n\n\\includegraphics[width=198px]{consolidation-58829da587d499b76c069fde.webp}\n\n(a) Find \\(BD\\).\n\n(b) Find \\(ED\\).\n\n(c) Find the area of the shaded region.",
+   "options": null,
+   "figures": [
+    "consolidation-58829da587d499b76c069fde.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-TM-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-44a9eaa9391b4fb6af181b28.webp",
+   "question": "\\includegraphics[width=281px]{consolidation-e7f6aff170bb5aed317c53d5.webp}\n\n圖中，\\(\\triangle ABD \\sim \\triangle DBC\\)。\\(AB = CD = 12\\)、\\(AD = 8\\)、\\(\\angle BAD = 127^\\circ\\) 及 \\(\\angle BCD = 32^\\circ\\)。求\n\n(a) \\(BC\\)，\n\n(b) \\(\\angle ABC\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-e7f6aff170bb5aed317c53d5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-cea454c79d06955af2a7f714.webp",
+   "question": "\\includegraphics[width=281px]{consolidation-7a834d4744c324bb7849f4e1.webp}\n\nIn the figure, \\(\\triangle ABD \\sim \\triangle DBC\\). \\(AB = CD = 12\\), \\(AD = 8\\), \\(\\angle BAD = 127^\\circ\\) and \\(\\angle BCD = 32^\\circ\\). Find\n\n(a) \\(BC\\),\n\n(b) \\(\\angle ABC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-7a834d4744c324bb7849f4e1.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-TM-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-4d90aec7d727be4c3562f633.webp",
+   "question": "圖中，\\(\\triangle PQR \\sim \\triangle RPS\\)。\\(PS\\) 與 \\(RQ\\) 相交於 \\(T\\)。\\(\\angle PQR = 56^\\circ\\) 及 \\(\\angle PRQ = 38^\\circ\\)。\n\n\\includegraphics[width=233px]{consolidation-d58869278ac578fc20db7640.webp}\n\n(a) 求 \\(\\angle QRS\\)。\n\n(b) 求 \\(\\angle QTS\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-d58869278ac578fc20db7640.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3f2aa25db24abd3d1bed73d2.webp",
+   "question": "In the figure, \\(\\triangle PQR \\sim \\triangle RPS\\). \\(PS\\) and \\(RQ\\) intersect at \\(T\\). \\(\\angle PQR = 56^\\circ\\) and \\(\\angle PRQ = 38^\\circ\\).\n\n\\includegraphics[width=233px]{consolidation-bbb9f6430f3d4a0ad44f9a8e.webp}\n\n(a) Find \\(\\angle QRS\\).\n\n(b) Find \\(\\angle QTS\\).",
+   "options": null,
+   "figures": [
+    "consolidation-bbb9f6430f3d4a0ad44f9a8e.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-TM-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-44491eab19c2f4d93e63d194.webp",
+   "question": "圖中，\\(BCD\\) 是一條直線。\\(\\triangle ABC \\sim \\triangle CDE\\)。\\(\\angle BAC = 48^\\circ\\) 及 \\(\\angle CDE = 90^\\circ\\)。\n\n\\includegraphics[width=219px]{consolidation-f0b62b6868917002404e3a17.webp}\n\n(a) 求 \\(\\angle ACB\\) 和 \\(\\angle DCE\\)。\n\n(b) \\(AC\\) 是否垂直於 \\(EC\\)？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-f0b62b6868917002404e3a17.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-69273fe071fd1cfeb90274f9.webp",
+   "question": "In the figure, \\(BCD\\) is a straight line. \\(\\triangle ABC \\sim \\triangle CDE\\), \\(\\angle BAC = 48^\\circ\\) and \\(\\angle CDE = 90^\\circ\\).\n\n\\includegraphics[width=219px]{consolidation-e8bd1e8b070832c604904109.webp}\n\n(a) Find \\(\\angle ACB\\) and \\(\\angle DCE\\).\n\n(b) Is \\(AC\\) perpendicular to \\(EC\\)? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-e8bd1e8b070832c604904109.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-MC-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-2531edff1fee6194f79e6567.webp",
+   "question": "下列哪對三角形相似？\n\n\\(\\mathrm{I}.\\)\n\n\\includegraphics[width=385px]{consolidation-547c6e10827b4b99c49db316.webp}\n\n\\(\\mathrm{II}.\\)\n\n\\includegraphics[width=408px]{consolidation-c3b61b7b98470f54d51d81c1.webp}\n\n\\(\\mathrm{III}.\\)\n\n\\includegraphics[width=469px]{consolidation-5b16e24c0b18c16412212cf5.webp}",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\)",
+    "B": "只有 \\(\\mathrm{II}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-547c6e10827b4b99c49db316.webp",
+    "consolidation-c3b61b7b98470f54d51d81c1.webp",
+    "consolidation-5b16e24c0b18c16412212cf5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9b5d7d7d7f6ce378e927473f.webp",
+   "question": "Which of the following pairs of triangles is/are similar?\n\n\\(\\mathrm{I}.\\)\n\n\\includegraphics[width=351px]{consolidation-f062f95f3d1d7f5675a1ecde.webp}\n\n\\(\\mathrm{II}.\\)\n\n\\includegraphics[width=373px]{consolidation-6b88fadc3f91e6a0fa00ce06.webp}\n\n\\(\\mathrm{III}.\\)\n\n\\includegraphics[width=402px]{consolidation-2bc078c9182ee87064a7e989.webp}",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) only",
+    "B": "\\(\\mathrm{II}\\) only",
+    "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+    "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-f062f95f3d1d7f5675a1ecde.webp",
+    "consolidation-6b88fadc3f91e6a0fa00ce06.webp",
+    "consolidation-2bc078c9182ee87064a7e989.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-MC-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-d1c78067ebd51ccf952f70a0.webp",
+   "question": "\\includegraphics[width=368px]{consolidation-b2e9e51f716f18fcc37527d9.webp}\n\n以下哪些三角形與上圖中 \\(\\triangle ABC\\) 必為相似？\n\n\\(\\mathrm{I}.\\)\n\n\\includegraphics[width=332px]{consolidation-690074ae727623e2900f4f69.webp}\n\n\\(\\mathrm{II}.\\)\n\n\\includegraphics[width=332px]{consolidation-b70802880bfbdec538ef0962.webp}\n\n\\(\\mathrm{III}.\\)\n\n\\includegraphics[width=332px]{consolidation-fd945bb0ac2532d602bf8fee.webp}",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-b2e9e51f716f18fcc37527d9.webp",
+    "consolidation-690074ae727623e2900f4f69.webp",
+    "consolidation-b70802880bfbdec538ef0962.webp",
+    "consolidation-fd945bb0ac2532d602bf8fee.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8dbaad8d27a3e54c2c844ec0.webp",
+   "question": "\\includegraphics[width=336px]{consolidation-9fe8c1e6b04426d1c5957675.webp}\n\nWhich of the following triangles must be similar to \\(\\triangle ABC\\) as shown above?\n\n\\(\\mathrm{I}.\\)\n\n\\includegraphics[width=301px]{consolidation-b01f975ac5c7aaa105de5c58.webp}\n\n\\(\\mathrm{II}.\\)\n\n\\includegraphics[width=301px]{consolidation-ce3cfa2f0da8938baa3ced4c.webp}\n\n\\(\\mathrm{III}.\\)\n\n\\includegraphics[width=301px]{consolidation-1fa36cd82862329fb8f9c8ec.webp}",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+    "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+    "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+    "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-9fe8c1e6b04426d1c5957675.webp",
+    "consolidation-b01f975ac5c7aaa105de5c58.webp",
+    "consolidation-ce3cfa2f0da8938baa3ced4c.webp",
+    "consolidation-1fa36cd82862329fb8f9c8ec.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-MC-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-b396eda9304d46d9ed2ee514.webp",
+   "question": "圖中，\\(BCD\\) 是一條直線及 \\(\\angle BAC = \\angle ADC\\)。\n\n\\includegraphics[width=369px]{consolidation-c91b125c35861f544c7daef7.webp}\n\n下列何者必為正確？",
+   "options": {
+    "A": "\\(\\triangle ABC \\sim \\triangle ACD\\)",
+    "B": "\\(\\triangle ABC \\sim \\triangle DBA\\)",
+    "C": "\\(\\triangle ACD \\sim \\triangle BAD\\)",
+    "D": "\\(\\triangle ACD \\sim \\triangle CBA\\)"
+   },
+   "figures": [
+    "consolidation-c91b125c35861f544c7daef7.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-723cae7d9b0f43560bf9767f.webp",
+   "question": "In the figure, \\(BCD\\) is a straight line and \\(\\angle BAC = \\angle ADC\\).\n\n\\includegraphics[width=427px]{consolidation-72f4a5497e1993f28cb43e06.webp}\n\nWhich of the following must be true?",
+   "options": {
+    "A": "\\(\\triangle ABC \\sim \\triangle ACD\\)",
+    "B": "\\(\\triangle ABC \\sim \\triangle DBA\\)",
+    "C": "\\(\\triangle ACD \\sim \\triangle BAD\\)",
+    "D": "\\(\\triangle ACD \\sim \\triangle CBA\\)"
+   },
+   "figures": [
+    "consolidation-72f4a5497e1993f28cb43e06.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-MC-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-85e252494c1f22661eb1a689.webp",
+   "question": "圖中，\\(BCF\\) 是一條直線。求 \\(\\angle ACF\\)。\n\n\\includegraphics[width=435px]{consolidation-ed53dc6f97b0829445be65db.webp}",
+   "options": {
+    "A": "\\(118^\\circ\\)",
+    "B": "\\(124^\\circ\\)",
+    "C": "\\(140^\\circ\\)",
+    "D": "\\(152^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-ed53dc6f97b0829445be65db.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-520ba3f58f97f067ae96e747.webp",
+   "question": "In the figure, \\(BCF\\) is a straight line. Find \\(\\angle ACF\\).\n\n\\includegraphics[width=436px]{consolidation-98b611cbed974d8bd52921cb.webp}",
+   "options": {
+    "A": "\\(118^\\circ\\)",
+    "B": "\\(124^\\circ\\)",
+    "C": "\\(140^\\circ\\)",
+    "D": "\\(152^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-98b611cbed974d8bd52921cb.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-MC-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-192ade82e386348ad02188fa.webp",
+   "question": "圖中，\\(PQR\\) 是一條直線及 \\(\\angle PSQ = \\angle PRS\\)。\\(PQ = 18\\) 及 \\(PS = 24\\)。求 \\(QR\\)。\n\n\\includegraphics[width=280px]{consolidation-9801abce29177f67fb75dc4d.webp}",
+   "options": {
+    "A": "\\(14\\)",
+    "B": "\\(15\\)",
+    "C": "\\(16\\)",
+    "D": "\\(17\\)"
+   },
+   "figures": [
+    "consolidation-9801abce29177f67fb75dc4d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-40c08aa1daa73e8fcb8dd407.webp",
+   "question": "In the figure, \\(PQR\\) is a straight line and \\(\\angle PSQ = \\angle PRS\\). \\(PQ = 18\\) and \\(PS = 24\\). Find \\(QR\\).\n\n\\includegraphics[width=280px]{consolidation-7c24138e1a5a68f3b681ba5d.webp}",
+   "options": {
+    "A": "\\(14\\)",
+    "B": "\\(15\\)",
+    "C": "\\(16\\)",
+    "D": "\\(17\\)"
+   },
+   "figures": [
+    "consolidation-7c24138e1a5a68f3b681ba5d.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S1-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-73e0fe5e3a5d64475131a193.webp",
+   "question": "下列各題中，寫出一對相似三角形的名稱，並說明理由。\n\n\\includegraphics[width=392px]{consolidation-cbf2ba573af43d5703747846.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-cbf2ba573af43d5703747846.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-278576a6c637ad3507d30488.webp",
+   "question": "In each of the following, name a pair of similar triangles and give reasons.\n\n\\includegraphics[width=332px]{consolidation-dfcb67eb290571a2cd21705a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-dfcb67eb290571a2cd21705a.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S1-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-5446f6750f3a2860fc6fa032.webp",
+   "question": "判斷以下各對三角形是否相似。若是，試說明理由。\n\n\\includegraphics[width=499px]{consolidation-fb0509c7640ecf7a2115b303.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-fb0509c7640ecf7a2115b303.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7aa4d4eba368a333c575d55b.webp",
+   "question": "Determine whether each of the following pairs of triangles are similar. If they are, give reasons.\n\n\\includegraphics[width=325px]{consolidation-c2727af4d363528fae90cdd3.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c2727af4d363528fae90cdd3.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.2-S1-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-002853973f5be0fb68b08650.webp",
+   "question": "判斷以下各對三角形是否相似。若是，試說明理由。\n\n\\includegraphics[width=377px]{consolidation-c821fb63fcf1d4afd3debb1f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c821fb63fcf1d4afd3debb1f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d38a8bfeb951cd133363e97c.webp",
+   "question": "Determine whether each of the following pairs of triangles are similar. If they are, give reasons.\n\n\\includegraphics[width=246px]{consolidation-3775add7154abdceb0f92f2d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3775add7154abdceb0f92f2d.webp"
+   ]
+  }
+ }
+}

@@ -1,0 +1,250 @@
+{
+ "C3B-09-S1-Q33": {
+  "zh-HK": {
+   "replaces": "consolidation-4f792a7402cbacb0592115bd.webp",
+   "question": "已知 \\(P\\) 和 \\(Q\\) 兩點的坐標分別是 \\((-5, -4)\\) 和 \\((6, 4)\\)。把 \\(P\\) 向上平移 \\(22\\) 單位至 \\(P'\\)。把 \\(Q\\) 沿 \\(x\\) 軸反射至 \\(Q'\\)。\n\n(a) 求 \\(P'Q'\\)。\n\n(b) 求 \\(\\cos\\angle PP'Q'\\)。\n\n（答案以根式表示。）",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-11a1be582a1e5e1af08d5f1a.webp",
+   "question": "The coordinates of points \\(P\\) and \\(Q\\) are \\((-5, -4)\\) and \\((6, 4)\\) respectively. \\(P\\) is translated upwards by \\(22\\) units to \\(P'\\). \\(Q\\) is reflected with respect to the \\(x\\)-axis to \\(Q'\\).\n\n(a) Find \\(P'Q'\\).\n\n(b) Find \\(\\cos\\angle PP'Q'\\).\n\n(Give your answers in surd form.)",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S1-Q34": {
+  "zh-HK": {
+   "replaces": "consolidation-4ae26109a7f39852e79f89c1.webp",
+   "question": "\\includegraphics[width=170px]{consolidation-a6a2b33ed2166810a0454c3a.webp}\n\n圖中所示為三角形 \\(ABC\\)。某人宣稱從頂點 \\(B\\) 的高線是 \\(\\triangle ABC\\) 的最短的高線。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-a6a2b33ed2166810a0454c3a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c62d3bed75c83565d9d8f05c.webp",
+   "question": "\\includegraphics[width=168px]{consolidation-f3a2c8731812b174e5d7cdca.webp}\n\nThe figure shows the triangle \\(ABC\\). Someone claims that the altitude from the vertex \\(B\\) is the shortest altitude of \\(\\triangle ABC\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-f3a2c8731812b174e5d7cdca.webp"
+   ]
+  }
+ },
+ "C3B-09-S1-Q35": {
+  "zh-HK": {
+   "replaces": "consolidation-1c20a69a67b2e67d04b5d982.webp",
+   "question": "已知 \\(I\\)、\\(J\\) 和 \\(K\\) 三點的坐標分別是 \\((-1, 5)\\)、\\((-7, 1)\\) 和 \\((-3, -4)\\)。寫出一點 \\(Q\\) 的坐標，使 \\(QI + QJ + QK < 17\\) 單位。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-c8debe773377dc770647204d.webp",
+   "question": "The coordinates of points \\(I\\), \\(J\\) and \\(K\\) are \\((-1, 5)\\), \\((-7, 1)\\) and \\((-3, -4)\\) respectively. Write down the coordinates of a point \\(Q\\) such that \\(QI + QJ + QK < 17\\) units.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S1-Q36": {
+  "zh-HK": {
+   "replaces": "consolidation-0e389739e215add19ae0c475.webp",
+   "question": "\\includegraphics[width=168px]{consolidation-6cbf2f850c7f31eafb662ab7.webp}\n\n圖中所示為面積為 \\(210\\) 平方單位的 \\(\\triangle CDE\\)。\\(F\\) 是 \\(CD\\) 上的一點使 \\(EF\\) 是 \\(\\triangle CDE\\) 的一條高線。已知 \\(D\\)、\\(E\\) 和 \\(F\\) 三點的坐標分別是 \\((10, 26)\\)、\\((-14, 19)\\) 和 \\((-2, 10)\\)。\n\n(a) 求 \\(CE\\)。\n\n(b) 某人宣稱 \\(E\\) 是 \\(\\triangle CDE\\) 的垂心。該宣稱是否正確？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-6cbf2f850c7f31eafb662ab7.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-25063469a4ac75d5a0a23256.webp",
+   "question": "\\includegraphics[width=168px]{consolidation-d2082a239807c35d01a82c39.webp}\n\nThe figure shows \\(\\triangle CDE\\) of area \\(210\\) square units. \\(F\\) is a point on \\(CD\\) such that \\(EF\\) is an altitude of \\(\\triangle CDE\\). It is given that the coordinates of \\(D\\), \\(E\\) and \\(F\\) are \\((10, 26)\\), \\((-14, 19)\\) and \\((-2, 10)\\) respectively.\n\n(a) Find \\(CE\\).\n\n(b) Someone claims that \\(E\\) is the orthocentre of \\(\\triangle CDE\\). Is the claim correct? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-d2082a239807c35d01a82c39.webp"
+   ]
+  }
+ },
+ "C3B-09-S1-Q37": {
+  "zh-HK": {
+   "replaces": "consolidation-8da4f45c9bbb17649f7dbf62.webp",
+   "question": "\\(H\\) 和 \\(K(2, 1)\\) 是直角坐標平面上的兩點，使 \\(HK = 5\\) 單位。下列哪些是 \\(H\\) 點的坐標的可取值？\n\n\\(\\mathrm{I}.\\)\\quad \\((2, -4)\\)\n\n\\(\\mathrm{II}.\\)\\quad \\((6, 4)\\)\n\n\\(\\mathrm{III}.\\)\\quad \\((-1, -3)\\)",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-d689a39fa2c5072d596abbf3.webp",
+   "question": "\\(H\\) and \\(K(2, 1)\\) are two points on the rectangular coordinate plane such that \\(HK = 5\\) units. Which of the following are the possible coordinates of \\(H\\)?\n\n\\(\\mathrm{I}.\\)\\quad \\((2, -4)\\)\n\n\\(\\mathrm{II}.\\)\\quad \\((6, 4)\\)\n\n\\(\\mathrm{III}.\\)\\quad \\((-1, -3)\\)",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+    "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+    "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+    "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S1-Q38": {
+  "zh-HK": {
+   "replaces": "consolidation-e34466a26af1a0e74cac02ac.webp",
+   "question": "\\includegraphics[width=182px]{consolidation-e9f9431755b1678992123c1c.webp}\n\n圖中，\\(\\triangle PQR\\) 的周界是",
+   "options": {
+    "A": "\\(26\\) 單位。",
+    "B": "\\(41\\) 單位。",
+    "C": "\\(42\\) 單位。",
+    "D": "\\(84\\) 單位。"
+   },
+   "figures": [
+    "consolidation-e9f9431755b1678992123c1c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7576b704f4fd5d8ce0f11560.webp",
+   "question": "\\includegraphics[width=180px]{consolidation-dc5b7cde3221d7f95ee047e1.webp}\n\nIn the figure, the perimeter of \\(\\triangle PQR\\) is",
+   "options": {
+    "A": "\\(26\\) units.",
+    "B": "\\(41\\) units.",
+    "C": "\\(42\\) units.",
+    "D": "\\(84\\) units."
+   },
+   "figures": [
+    "consolidation-dc5b7cde3221d7f95ee047e1.webp"
+   ]
+  }
+ },
+ "C3B-09-S1-Q39": {
+  "zh-HK": {
+   "replaces": "consolidation-8d0da06c19cc63d0321bffd8.webp",
+   "question": "把 \\(P(-9, -6)\\) 繞原點 \\(O\\) 按逆時針方向旋轉 \\(180^\\circ\\) 至 \\(P'\\)。下列何者正確？\n\n\\(\\mathrm{I}.\\)\\quad \\(P'\\) 位於象限 \\(\\mathrm{I}\\)。\n\n\\(\\mathrm{II}.\\)\\quad \\(PP' = 6\\sqrt{13}\\) 單位\n\n\\(\\mathrm{III}.\\)\\quad \\(PP'\\) 通過原點 \\(O\\)。",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-5cf42efdf49d1395f130c6d7.webp",
+   "question": "\\(P(-9, -6)\\) is rotated anti-clockwise about the origin \\(O\\) through \\(180^\\circ\\) to \\(P'\\). Which of the following are true?\n\n\\(\\mathrm{I}.\\)\\quad \\(P'\\) lies in quadrant \\(\\mathrm{I}\\).\n\n\\(\\mathrm{II}.\\)\\quad \\(PP' = 6\\sqrt{13}\\) units\n\n\\(\\mathrm{III}.\\)\\quad \\(PP'\\) passes through the origin \\(O\\).",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+    "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+    "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+    "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S1-Q40": {
+  "zh-HK": {
+   "replaces": "consolidation-8195293c316c3d6be1b4a222.webp",
+   "question": "\\(A(1, 5)\\) 和 \\(B(-1, -7)\\) 是兩點。\\(C\\) 是位於 \\(x\\) 軸上的一點，使 \\(AC = BC\\)。求 \\(C\\) 的 \\(x\\) 坐標。",
+   "options": {
+    "A": "\\(-6\\)",
+    "B": "\\(-1\\)",
+    "C": "\\(0\\)",
+    "D": "\\(12\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-c200e716247679fdbe434d61.webp",
+   "question": "\\(A(1, 5)\\) and \\(B(-1, -7)\\) are two points. \\(C\\) is a point on the \\(x\\)-axis such that \\(AC = BC\\). Find the \\(x\\)-coordinate of \\(C\\).",
+   "options": {
+    "A": "\\(-6\\)",
+    "B": "\\(-1\\)",
+    "C": "\\(0\\)",
+    "D": "\\(12\\)"
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S1-Q41": {
+  "zh-HK": {
+   "replaces": "consolidation-cb19706685ec4dbe30c48654.webp",
+   "question": "若點 \\((0, 0)\\)、\\((0, -8)\\) 和 \\((k, -4)\\) 是一個等邊三角形的頂點，則 \\(k =\\)",
+   "options": {
+    "A": "\\(4\\)。",
+    "B": "\\(4\\sqrt{3}\\)。",
+    "C": "\\(4\\) 或 \\(-4\\)。",
+    "D": "\\(4\\sqrt{3}\\) 或 \\(-4\\sqrt{3}\\)。"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-f6990c8ed7262bbfb2a1d6e7.webp",
+   "question": "If the points \\((0, 0)\\), \\((0, -8)\\) and \\((k, -4)\\) are the vertices of an equilateral triangle, then \\(k =\\)",
+   "options": {
+    "A": "\\(4\\).",
+    "B": "\\(4\\sqrt{3}\\).",
+    "C": "\\(4\\) or \\(-4\\).",
+    "D": "\\(4\\sqrt{3}\\) or \\(-4\\sqrt{3}\\)."
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S1-Q42": {
+  "zh-HK": {
+   "replaces": "consolidation-7511eb73dc15fc2361b2427f.webp",
+   "question": "已知 \\((0, -3)\\) 是直角坐標平面上的圓 \\(C\\) 的圓心。若 \\(C\\) 的面積是 \\(85\\pi\\) 平方單位，下列哪些點位於 \\(C\\) 外？\n\n\\(\\mathrm{I}.\\)\\quad \\((8, 2)\\)\n\n\\(\\mathrm{II}.\\)\\quad \\((4, -11)\\)\n\n\\(\\mathrm{III}.\\)\\quad \\((-9, -6)\\)",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\)",
+    "B": "只有 \\(\\mathrm{II}\\)",
+    "C": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-9cf26bb1cfe281392e92ddc3.webp",
+   "question": "It is given that \\((0, -3)\\) is the centre of circle \\(C\\) on a rectangular coordinate plane. If the area of \\(C\\) is \\(85\\pi\\) sq. units, which of the following points lie(s) outside \\(C\\)?\n\n\\(\\mathrm{I}.\\)\\quad \\((8, 2)\\)\n\n\\(\\mathrm{II}.\\)\\quad \\((4, -11)\\)\n\n\\(\\mathrm{III}.\\)\\quad \\((-9, -6)\\)",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) only",
+    "B": "\\(\\mathrm{II}\\) only",
+    "C": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+    "D": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only"
+   },
+   "figures": []
+  }
+ },
+ "C3B-09-S1-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-64e0b27d35301ee2d22bc67f.webp",
+   "question": "以下各題中，求 \\(AB\\) 的長度。\n\n\\includegraphics[width=178px]{consolidation-22bdd0943700eaffd44ed174.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-22bdd0943700eaffd44ed174.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-85bd6751cb4a9376c7e02f02.webp",
+   "question": "In each of the following, find the length of \\(AB\\). (Give the answers correct to 3 significant figures if necessary.)\n\n\\includegraphics[width=178px]{consolidation-b1bcd2d66c5043e59e8c1018.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b1bcd2d66c5043e59e8c1018.webp"
+   ]
+  }
+ },
+ "C3B-09-S1-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-b8646ea85d06f7d54c4ebe25.webp",
+   "question": "以下各題中，求 \\(AB\\) 的長度。\n\n\\includegraphics[width=223px]{consolidation-cc15cdd500bdaff242ccaa3f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-cc15cdd500bdaff242ccaa3f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-bd5d24db87795f648ae6d4f4.webp",
+   "question": "In each of the following, find the length of \\(AB\\). (Give the answers correct to 3 significant figures if necessary.)\n\n\\includegraphics[width=216px]{consolidation-ffd81bad7fcfe770aa4003c9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ffd81bad7fcfe770aa4003c9.webp"
+   ]
+  }
+ }
+}

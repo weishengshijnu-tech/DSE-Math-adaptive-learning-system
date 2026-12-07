@@ -1,0 +1,220 @@
+{
+ "C3B-09-S6-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-b20c6e81bd4742c15e9692c5.webp",
+   "question": "圖中所示為正方形 \\(OPQR\\)。\\(A\\)、\\(B\\) 和 \\(C\\) 分別是 \\(OP\\)、\\(PQ\\) 和 \\(QR\\) 上的點使 \\(OA : AP = 1 : 5\\)、\\(PB : BQ = 5 : 7\\) 及 \\(QC : CR = 1 : 3\\)。引入一個直角坐標系統，使點 \\(O\\) 和 \\(R\\) 的坐標分別是 \\((0, 0)\\) 和 \\((r, 0)\\)，其中 \\(r\\) 是常數。證明 \\(AC \\perp BR\\)。\n\n\\includegraphics[width=151px]{consolidation-3e0f3ec76f374b83dedafbfa.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3e0f3ec76f374b83dedafbfa.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d2001553e872e8a52d75e82c.webp",
+   "question": "The figure shows a square \\(OPQR\\). \\(A\\), \\(B\\) and \\(C\\) are points lying on \\(OP\\), \\(PQ\\) and \\(QR\\) respectively such that \\(OA : AP = 1 : 5\\), \\(PB : BQ = 5 : 7\\) and \\(QC : CR = 1 : 3\\). A rectangular coordinate system is introduced so that the coordinates of points \\(O\\) and \\(R\\) are \\((0, 0)\\) and \\((r, 0)\\) respectively, where \\(r\\) is a constant. Prove that \\(AC \\perp BR\\).\n\n\\includegraphics[width=144px]{consolidation-01d6c44879002fd23f565ac7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-01d6c44879002fd23f565ac7.webp"
+   ]
+  }
+ },
+ "C3B-09-S6-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-86db9b29b5b8f576522d9702.webp",
+   "question": "圖中所示為一個以 \\(O\\) 為圓心及 \\(AB\\) 為弦的圓。\\(C\\) 是 \\(AB\\) 上的點使 \\(AC = CB\\)。引入一個直角坐標系統，使 \\(O\\) 和 \\(B\\) 的坐標分別是 \\((0, 0)\\) 和 \\((b, 0)\\)。證明 \\(OC \\perp AB\\)。\n\n\\includegraphics[width=133px]{consolidation-ad4e130b9b59dada945533b3.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ad4e130b9b59dada945533b3.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a4be2d7579ff0110e0401d91.webp",
+   "question": "The figure shows a circle centred at point \\(O\\) with \\(AB\\) as a chord. \\(C\\) is a point lying on \\(AB\\) such that \\(AC = CB\\). A rectangular coordinate system is introduced so that the coordinates of \\(O\\) and \\(B\\) are \\((0, 0)\\) and \\((b, 0)\\) respectively. Prove that \\(OC \\perp AB\\).\n\n\\includegraphics[width=126px]{consolidation-896f1121ef100a79951378dc.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-896f1121ef100a79951378dc.webp"
+   ]
+  }
+ },
+ "C3B-09-S6-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-7cf3328ec5134c888c8c3564.webp",
+   "question": "圖中所示為一個以 \\(O\\) 為圓心及 \\(EF\\) 和 \\(GH\\) 為弦的圓，其中 \\(EF < GH\\)。引入一個直角坐標系統，使 \\(O\\) 的坐標是 \\((0, 0)\\) 及 \\(EF\\) 和 \\(GH\\) 平行於 \\(x\\) 軸。證明 \\(EFHG\\) 是一個等腰梯形。\n\n\\includegraphics[width=122px]{consolidation-17edbe43989d1de468f40d79.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-17edbe43989d1de468f40d79.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-eee7fbeb8ec3c2297cc0f833.webp",
+   "question": "The figure shows a circle centred at point \\(O\\) with two chords \\(EF\\) and \\(GH\\), where \\(EF < GH\\). A rectangular coordinate system is introduced so that the coordinates of \\(O\\) are \\((0, 0)\\) and both \\(EF\\) and \\(GH\\) are parallel to the \\(x\\)-axis. Prove that \\(EFHG\\) is an isosceles trapezium.\n\n\\includegraphics[width=121px]{consolidation-10fdb32b87806158b5c2f9a0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-10fdb32b87806158b5c2f9a0.webp"
+   ]
+  }
+ },
+ "C3B-09-S6-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-37aaec2327ad2f2b1c916383.webp",
+   "question": "圖中，\\(OPQR\\) 是一個平行四邊形。\\(M\\) 和 \\(N\\) 分別是 \\(PQ\\) 和 \\(OR\\) 的中點。\n\n\\includegraphics[width=162px]{consolidation-270c80c419be7280ff9338d3.webp}\n\n(a) 以 \\(a\\)、\\(b\\) 和 \\(c\\) 表示 \\(Q\\) 的坐標。\n\n(b) 證明 \\(MR \\parallel PN\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-270c80c419be7280ff9338d3.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9287605a30242730c09ba859.webp",
+   "question": "In the figure, \\(OPQR\\) is a parallelogram. \\(M\\) and \\(N\\) are the mid-points of \\(PQ\\) and \\(OR\\) respectively.\n\n\\includegraphics[width=144px]{consolidation-619e486d05bbbbb2b5eb7464.webp}\n\n(a) Express the coordinates of \\(Q\\) in terms of \\(a\\), \\(b\\) and \\(c\\).\n\n(b) Prove that \\(MR \\parallel PN\\).",
+   "options": null,
+   "figures": [
+    "consolidation-619e486d05bbbbb2b5eb7464.webp"
+   ]
+  }
+ },
+ "C3B-09-S6-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-0fe7a63fa62b93a54addaf96.webp",
+   "question": "圖中，\\(OPQR\\) 是一個長方形。\\(PR\\) 與 \\(OQ\\) 相交於點 \\(S\\)。\n\n\\includegraphics[width=182px]{consolidation-24685b203e5da036b98375df.webp}\n\n證明 \\(\\triangle PQS\\) 是一個等腰三角形。",
+   "options": null,
+   "figures": [
+    "consolidation-24685b203e5da036b98375df.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0201f55ee679e5b003db0755.webp",
+   "question": "In the figure, \\(OPQR\\) is a rectangle. \\(PR\\) and \\(OQ\\) intersect at point \\(S\\).\n\n\\includegraphics[width=182px]{consolidation-216535992ada0e8339c433b3.webp}\n\nProve that \\(\\triangle PQS\\) is an isosceles triangle.",
+   "options": null,
+   "figures": [
+    "consolidation-216535992ada0e8339c433b3.webp"
+   ]
+  }
+ },
+ "C3B-09-S6-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-24fe4f2affdc7b7ab5c189c6.webp",
+   "question": "圖中，\\(OTUV\\) 是一個長方形。\\(B\\) 是 \\(VO\\) 上的點使 \\(VB : BO = 2 : 7\\)。\\(C\\) 是 \\(OT\\) 的中點。若 \\(t : v = 2 : 3\\)，證明 \\(BU \\perp CV\\)。\n\n\\includegraphics[width=158px]{consolidation-63442195ca1b55e12fda522d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-63442195ca1b55e12fda522d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-6ff4c9942b5bb8de42dd5e7e.webp",
+   "question": "In the figure, \\(OTUV\\) is a rectangle. \\(B\\) is a point on \\(VO\\) such that \\(VB : BO = 2 : 7\\). \\(C\\) is the mid-point of \\(OT\\). If \\(t : v = 2 : 3\\), prove that \\(BU \\perp CV\\).\n\n\\includegraphics[width=161px]{consolidation-3802cdf58d5b125b95c3e958.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3802cdf58d5b125b95c3e958.webp"
+   ]
+  }
+ },
+ "C3B-09-S6-Q5": {
+  "en": {
+   "replaces": "consolidation-7df3a79a8f8c17c57b3729bc.webp",
+   "question": "In the figure, \\(BM\\) is the perpendicular bisector of \\(OA\\), where \\(M\\) lies on the \\(x\\)-axis.\n\n\\includegraphics[width=162px]{consolidation-0f09d8939a96dbf5e8cca75f.webp}\n\nIt is given that the \\(y\\)-coordinate of \\(B\\) is \\(\\dfrac{\\sqrt{3}}{2}a\\). Prove that \\(\\triangle OAB\\) is an equilateral triangle.",
+   "options": null,
+   "figures": [
+    "consolidation-0f09d8939a96dbf5e8cca75f.webp"
+   ]
+  }
+ },
+ "C3B-09-S6-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-ace795d86b97687e6b9dcb1b.webp",
+   "question": "圖中，\\(OABC\\) 是一個正方形。\\(P\\)、\\(Q\\)、\\(R\\) 和 \\(S\\) 分別是 \\(AB\\)、\\(BC\\)、\\(CO\\) 和 \\(OA\\) 的中點。\n\n\\includegraphics[width=158px]{consolidation-fdaead5a6e6e1b7e6fe60f43.webp}\n\n證明 \\(PQRS\\) 是一個菱形。",
+   "options": null,
+   "figures": [
+    "consolidation-fdaead5a6e6e1b7e6fe60f43.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a7b828b830e73729acded3ae.webp",
+   "question": "In the figure, \\(OABC\\) is a square. \\(P\\), \\(Q\\), \\(R\\) and \\(S\\) are the mid-points of \\(AB\\), \\(BC\\), \\(CO\\) and \\(OA\\) respectively.\n\n\\includegraphics[width=170px]{consolidation-e56bae4ea6c7ba7cf35ce518.webp}\n\nProve that \\(PQRS\\) is a rhombus.",
+   "options": null,
+   "figures": [
+    "consolidation-e56bae4ea6c7ba7cf35ce518.webp"
+   ]
+  }
+ },
+ "C3B-09-S6-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-c26abdc83a6fa62a29b8ca29.webp",
+   "question": "圖中，原點 \\(O\\)、\\(A(k, k)\\) 和 \\(B(k, -k)\\) 是 \\(\\triangle OAB\\) 的頂點。\n\n\\includegraphics[width=118px]{consolidation-d14ff6f6e640d71a5ecc4f69.webp}\n\n(a) 證明 \\(\\triangle OAB\\) 是一個等腰直角三角形。\n\n(b) \\(x\\) 軸是否 \\(\\angle AOB\\) 的角平分線？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-d14ff6f6e640d71a5ecc4f69.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-dd1a00d08ae290b30c9d7746.webp",
+   "question": "In the figure, the origin \\(O\\), \\(A(k, k)\\) and \\(B(k, -k)\\) are the vertices of \\(\\triangle OAB\\).\n\n\\includegraphics[width=127px]{consolidation-52bd3170fc237a2f615e6c4c.webp}\n\n(a) Prove that \\(\\triangle OAB\\) is a right-angled isosceles triangle.\n\n(b) Is the \\(x\\)-axis the angle bisector of \\(\\angle AOB\\)? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-52bd3170fc237a2f615e6c4c.webp"
+   ]
+  }
+ },
+ "C3B-09-S6-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-d51a7e0fd7d6bf374d314565.webp",
+   "question": "圖中，\\(R\\) 是 \\(PQ\\) 的中點。\n\n\\includegraphics[width=155px]{consolidation-bb4c3ddd1422d24d8a5b8720.webp}\n\n證明 \\(\\triangle OPQ\\) 的外心位於 \\(OR\\) 上。",
+   "options": null,
+   "figures": [
+    "consolidation-bb4c3ddd1422d24d8a5b8720.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-632479315fee17e57bf76bbf.webp",
+   "question": "In the figure, \\(R\\) is the mid-point of \\(PQ\\).\n\n\\includegraphics[width=154px]{consolidation-aa7ff52fcdcebee4c1837698.webp}\n\nProve that the circumcentre of \\(\\triangle OPQ\\) lies on \\(OR\\).",
+   "options": null,
+   "figures": [
+    "consolidation-aa7ff52fcdcebee4c1837698.webp"
+   ]
+  }
+ },
+ "C3B-09-S6-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-9fa93f8262ea02f60e4896e5.webp",
+   "question": "圖中，\\(OABC\\) 是一個長方形。\n\n\\includegraphics[width=200px]{consolidation-dcd2912fefdb24b5ae816211.webp}\n\n\\(D\\)、\\(E\\)、\\(F\\) 和 \\(G\\) 分別是 \\(OA\\)、\\(AB\\)、\\(BC\\) 和 \\(CO\\) 上的點使 \\(OG : GC = BE : EA = 2 : 3\\)，及 \\(OD : DA = BF : FC = 3 : 8\\)。已知 \\(a : b = 11 : 10\\)。證明 \\(DEFG\\) 是一個長方形。",
+   "options": null,
+   "figures": [
+    "consolidation-dcd2912fefdb24b5ae816211.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-31dd28e1a9a53094c5c92f9e.webp",
+   "question": "In the figure, \\(OABC\\) is a rectangle.\n\n\\includegraphics[width=194px]{consolidation-71bb8b25f08188bda7bb01e5.webp}\n\n\\(D\\), \\(E\\), \\(F\\) and \\(G\\) are points lying on \\(OA\\), \\(AB\\), \\(BC\\) and \\(CO\\) respectively such that \\(OG : GC = BE : EA = 2 : 3\\) and \\(OD : DA = BF : FC = 3 : 8\\). It is given that \\(a : b = 11 : 10\\). Prove that \\(DEFG\\) is a rectangle.",
+   "options": null,
+   "figures": [
+    "consolidation-71bb8b25f08188bda7bb01e5.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-MC-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-adaf6544d8ab64d279329af3.webp",
+   "question": "以下所示為一對相似三角形。\n\n\\includegraphics[width=562px]{consolidation-c01eec1613e51db87cd5c0ae.webp}\n\n下列何者正確？",
+   "options": {
+    "A": "\\(\\triangle ABC \\sim \\triangle DEF\\)",
+    "B": "\\(\\triangle ABC \\sim \\triangle DFE\\)",
+    "C": "\\(\\triangle ABC \\sim \\triangle EDF\\)",
+    "D": "\\(\\triangle ABC \\sim \\triangle FDE\\)"
+   },
+   "figures": [
+    "consolidation-c01eec1613e51db87cd5c0ae.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0770e386770ee3a8e2c937af.webp",
+   "question": "The following shows a pair of similar triangles.\n\n\\includegraphics[width=554px]{consolidation-7110dbec50a63c29ac8129f0.webp}\n\nWhich of the following is true?",
+   "options": {
+    "A": "\\(\\triangle ABC \\sim \\triangle DEF\\)",
+    "B": "\\(\\triangle ABC \\sim \\triangle DFE\\)",
+    "C": "\\(\\triangle ABC \\sim \\triangle EDF\\)",
+    "D": "\\(\\triangle ABC \\sim \\triangle FDE\\)"
+   },
+   "figures": [
+    "consolidation-7110dbec50a63c29ac8129f0.webp"
+   ]
+  }
+ }
+}

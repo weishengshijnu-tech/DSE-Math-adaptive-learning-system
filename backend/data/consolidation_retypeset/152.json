@@ -1,0 +1,218 @@
+{
+ "MIF2e-2A-1.1-S1-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-d9cae8092297b1331c078eb9.webp",
+   "question": "圖中，\\(\\triangle ABC ∼ \\triangle DFE\\)。寫出 \\(BC\\) 的對應邊和 \\(\\angle A\\) 的對應角的名稱。\n\n\\includegraphics[width=286px]{consolidation-0ddf3de5b8666bca6d9c2d89.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0ddf3de5b8666bca6d9c2d89.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-dad8c57b4e555c3a05081427.webp",
+   "question": "In the figure, \\(\\triangle ABC \\sim \\triangle DFE\\). Name the corresponding side of \\(BC\\) and the corresponding angle of \\(\\angle A\\).\n\n\\includegraphics[width=286px]{consolidation-86bf45f0c0d157221cacd7fd.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-86bf45f0c0d157221cacd7fd.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S1-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-129aafc36d39c692134c7b89.webp",
+   "question": "下列各題所示為一對相似三角形。試以「∼」描述 \\(\\triangle ABC\\) 與另一個三角形之間的關係。\n\n\\includegraphics[width=255px]{consolidation-4f9327fae38b330135eef98d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4f9327fae38b330135eef98d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8a70c21a46cc51569d067035.webp",
+   "question": "Each of the following shows a pair of similar triangles. Describe the relation between \\(\\triangle ABC\\) and the other triangle using '∼'.\n\n\\includegraphics[width=233px]{consolidation-58362bff8237946a71141f7a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-58362bff8237946a71141f7a.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S1-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-fdd83a9cbdc22d2e042147c1.webp",
+   "question": "下列各題所示為一對相似三角形。試以「∼」描述 \\(\\triangle ABC\\) 與另一個三角形之間的關係。\n\n\\includegraphics[width=255px]{consolidation-78231fac46a1d10397aebbd0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-78231fac46a1d10397aebbd0.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a1fe0c729eb4d3ced0a8a478.webp",
+   "question": "Each of the following shows a pair of similar triangles. Describe the relation between \\(\\triangle ABC\\) and the other triangle using '∼'.\n\n\\includegraphics[width=243px]{consolidation-fc3e56c5ee5177c65a8ce9d9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-fc3e56c5ee5177c65a8ce9d9.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S1-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-215712b262ae5e7d52f6aad9.webp",
+   "question": "求下列各對相似三角形中的未知角。\n\n\\(\\triangle ABC ∼ \\triangle NLM\\)\n\n\\includegraphics[width=600px]{consolidation-08581d5e0471daeadb6f29b5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-08581d5e0471daeadb6f29b5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e531d83a395f8365d46f57b4.webp",
+   "question": "Find the unknown angles in each of the following pairs of similar triangles.\n\n\\(\\triangle ABC ∼ \\triangle NLM\\)\n\n\\includegraphics[width=361px]{consolidation-50e670dcc5e294d5a1145927.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-50e670dcc5e294d5a1145927.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S1-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-dba9d4762f8c86659efe4b39.webp",
+   "question": "求下列各對相似三角形中的未知角。\n\n\\(\\triangle ABC ∼ \\triangle XZY\\)\n\n\\includegraphics[width=577px]{consolidation-9d12b82f0c9ecf25b6433f06.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9d12b82f0c9ecf25b6433f06.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0a8e6ca428b6b80416f9b6e8.webp",
+   "question": "Find the unknown angles in each of the following pairs of similar triangles.\n\n\\(\\triangle ABC ∼ \\triangle XZY\\)\n\n\\includegraphics[width=366px]{consolidation-1d917a991eda7b1c932fe157.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1d917a991eda7b1c932fe157.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S1-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-23cd20c63d42f749dac445a3.webp",
+   "question": "求下列各對相似三角形中的未知邊。\n\n\\(\\triangle ABC ∼ \\triangle FDE\\)\n\n\\includegraphics[width=590px]{consolidation-09a3b664334a03438e9c294e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-09a3b664334a03438e9c294e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-867f53de0d9f705f3ba3f03e.webp",
+   "question": "Find the unknown sides in each of the following pairs of similar triangles.\n\n\\(\\triangle ABC ∼ \\triangle FDE\\)\n\n\\includegraphics[width=390px]{consolidation-eeeb961287219d608f7f52e1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-eeeb961287219d608f7f52e1.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S1-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-17d961012a5f3cc6587230c5.webp",
+   "question": "求下列各對相似三角形中的未知邊。\n\n\\(\\triangle ABC ∼ \\triangle QRP\\)\n\n\\includegraphics[width=605px]{consolidation-9f9bd22b3bd59a0a2cd009b4.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9f9bd22b3bd59a0a2cd009b4.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-6f6c760f2bd874d7ff471890.webp",
+   "question": "Find the unknown sides in each of the following pairs of similar triangles.\n\n\\(\\triangle ABC ∼ \\triangle QRP\\)\n\n\\includegraphics[width=419px]{consolidation-8ed0aba346d3d56d3afb6189.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8ed0aba346d3d56d3afb6189.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S1-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-d9ce9f3e3d1c3491ea03489c.webp",
+   "question": "求下列各對相似三角形中的未知量。\n\n\\(\\triangle ABC ∼ \\triangle DEF\\)\n\n\\includegraphics[width=505px]{consolidation-f14b6d03cd6d237a28ca5651.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f14b6d03cd6d237a28ca5651.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2c82abd29c3a6ce99e830b70.webp",
+   "question": "Find the unknowns in each of the following pairs of similar triangles.\n\n\\(\\triangle ABC ∼ \\triangle DEF\\)\n\n\\includegraphics[width=342px]{consolidation-be9afb6a3b15d2fc5fc8ffbc.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-be9afb6a3b15d2fc5fc8ffbc.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S2-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-53146540172a4b639af743bc.webp",
+   "question": "圖中，\\(ACE\\) 和 \\(BCD\\) 都是直線。\\(\\triangle ABC ∼ \\triangle DEC\\)。求 \\(AB\\)。\n\n\\includegraphics[width=224px]{consolidation-5979903369f9c4aa3eb03b5d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5979903369f9c4aa3eb03b5d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ae5e8166d93733d217618b85.webp",
+   "question": "In the figure, \\(ACE\\) and \\(BCD\\) are straight lines. \\(\\triangle ABC ∼ \\triangle DEC\\). Find \\(AB\\).\n\n\\includegraphics[width=224px]{consolidation-5e7a67a94d4200d9ee5c49b3.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5e7a67a94d4200d9ee5c49b3.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S2-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-109faf02c7fc663377e4ba6d.webp",
+   "question": "求下列各對相似三角形中的未知量。\n\n圖中，\\(ABC\\) 和 \\(AED\\) 都是直線。\\(\\triangle ABE ∼ \\triangle ACD\\)。\\(AB = 12\\)、\\(AE = 9\\)、\\(CD = 18\\) 及 \\(DE = 6\\)。求 \\(BC\\) 和 \\(BE\\)。\n\n\\includegraphics[width=169px]{consolidation-cf7d37c5a66297c6c8ccbdde.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-cf7d37c5a66297c6c8ccbdde.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-fbd2ad31df31bdc7d96d810a.webp",
+   "question": "Find the unknowns in each of the following pairs of similar triangles.\n\nIn the figure, \\(ABC\\) and \\(AED\\) are straight lines. \\(\\triangle ABE ∼ \\triangle ACD\\), \\(AB = 12\\), \\(AE = 9\\), \\(CD = 18\\) and \\(DE = 6\\). Find \\(BC\\) and \\(BE\\).\n\n\\includegraphics[width=169px]{consolidation-1841b6a3b402ed21f0cf220b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1841b6a3b402ed21f0cf220b.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S2-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-e33595eb0979c5522cfdbc53.webp",
+   "question": "求下列各對相似三角形中的未知量。\n\n圖中，\\(PQR\\) 和 \\(PTS\\) 都是直線。\\(\\triangle PTQ ∼ \\triangle PRS\\)。\\(PQ = QR = 15\\) 及 \\(PT = 10\\)。求 \\(ST\\)。\n\n\\includegraphics[width=184px]{consolidation-d1b7db4ab8d5550521488d0e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d1b7db4ab8d5550521488d0e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-4733a2dda8168476a4235e3d.webp",
+   "question": "Find the unknowns in each of the following pairs of similar triangles.\n\nIn the figure, \\(PQR\\) and \\(PTS\\) are straight lines. \\(\\triangle PTQ ∼ \\triangle PRS\\), \\(PQ = QR = 15\\) and \\(PT = 10\\). Find \\(ST\\).\n\n\\includegraphics[width=197px]{consolidation-c89d4cedd0dc4e904592901a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c89d4cedd0dc4e904592901a.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S2-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-1e1cc97a51fa842b36c2b5f1.webp",
+   "question": "求下列各對相似三角形中的未知量。\n\n圖中，\\(ABC\\)、\\(AFD\\)、\\(BFE\\) 和 \\(CDE\\) 都是直線。\\(\\triangle ACD ∼ \\triangle ECB\\)。\\(BC = 6\\)、\\(CD = 9\\) 及 \\(DE = 3\\)。求 \\(AB\\)。\n\n\\includegraphics[width=189px]{consolidation-2854775bd4c882dc0e92f216.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2854775bd4c882dc0e92f216.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-96634c14bab0f856a3a1a23d.webp",
+   "question": "Find the unknowns in each of the following pairs of similar triangles.\n\nIn the figure, \\(ABC\\), \\(AFD\\), \\(BFE\\) and \\(CDE\\) are straight lines. \\(\\triangle ACD ∼ \\triangle ECB\\), \\(BC = 6\\), \\(CD = 9\\) and \\(DE = 3\\). Find \\(AB\\).\n\n\\includegraphics[width=189px]{consolidation-437ff95d8f7b6c6f8fd07bb8.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-437ff95d8f7b6c6f8fd07bb8.webp"
+   ]
+  }
+ }
+}

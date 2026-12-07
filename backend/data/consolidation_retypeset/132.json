@@ -1,0 +1,234 @@
+{
+ "C3B-08-S3-Q35": {
+  "zh-HK": {
+   "replaces": "consolidation-5f7b65e010ff2e74873b460b.webp",
+   "question": "圖中，\\(PQ\\) 和 \\(RS\\) 是位於同一個水平地面上兩根直立的柱子。柱子 \\(PQ\\) 和 \\(RS\\) 的高度分別是 \\(11\\text{ m}\\) 和 \\(8\\text{ m}\\)。若由 \\(R\\) 測得 \\(P\\) 的仰角是 \\(8^\\circ\\)，由 \\(R\\) 測得 \\(Q\\) 的俯角是\n\n\\includegraphics[width=164px]{consolidation-a52758e96a9d4e0080b6be48.webp}",
+   "options": {
+    "A": "\\(5.8^\\circ\\)（準確至最接近的 \\(0.1^\\circ\\)）。",
+    "B": "\\(13.8^\\circ\\)（準確至最接近的 \\(0.1^\\circ\\)）。",
+    "C": "\\(20.5^\\circ\\)（準確至最接近的 \\(0.1^\\circ\\)）。",
+    "D": "\\(28.5^\\circ\\)（準確至最接近的 \\(0.1^\\circ\\)）。"
+   },
+   "figures": [
+    "consolidation-a52758e96a9d4e0080b6be48.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-926436baf94f68dbe07496de.webp",
+   "question": "In the figure, \\(PQ\\) and \\(RS\\) are two vertical poles standing on the same horizontal ground. The heights of poles \\(PQ\\) and \\(RS\\) are \\(11\\text{ m}\\) and \\(8\\text{ m}\\) respectively. If the angle of elevation of \\(P\\) from \\(R\\) is \\(8^\\circ\\), the angle of depression of \\(Q\\) from \\(R\\) is\n\n\\includegraphics[width=164px]{consolidation-cabdfe6895b086f8f77c96d7.webp}",
+   "options": {
+    "A": "\\(5.8^\\circ\\), cor. to the nearest \\(0.1^\\circ\\).",
+    "B": "\\(13.8^\\circ\\), cor. to the nearest \\(0.1^\\circ\\).",
+    "C": "\\(20.5^\\circ\\), cor. to the nearest \\(0.1^\\circ\\).",
+    "D": "\\(28.5^\\circ\\), cor. to the nearest \\(0.1^\\circ\\)."
+   },
+   "figures": [
+    "consolidation-cabdfe6895b086f8f77c96d7.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q36": {
+  "zh-HK": {
+   "replaces": "consolidation-722bb845666f495dab9676cf.webp",
+   "question": "圖中，\\(AB\\) 是一棵位於水平地面上直立的樹。由 \\(P\\) 和 \\(Q\\) 測得樹的頂部 \\(A\\) 的仰角分別是 \\(52^\\circ\\) 和 \\(30^\\circ\\)。\\(P\\)、\\(B\\) 和 \\(Q\\) 位於同一個水平地面的同一條直線上。若 \\(P\\) 與 \\(Q\\) 之間的距離是 \\(15\\text{ m}\\)，求樹 \\(AB\\) 的高度。\n\n\\includegraphics[width=168px]{consolidation-2a9107f107812aff4af4cc02.webp}",
+   "options": {
+    "A": "\\(5.63\\text{ m}\\)（準確至三位有效數字）",
+    "B": "\\(5.72\\text{ m}\\)（準確至三位有效數字）",
+    "C": "\\(5.97\\text{ m}\\)（準確至三位有效數字）",
+    "D": "\\(8.08\\text{ m}\\)（準確至三位有效數字）"
+   },
+   "figures": [
+    "consolidation-2a9107f107812aff4af4cc02.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-89ba69f64a3aa364c96ae417.webp",
+   "question": "In the figure, \\(AB\\) is a tree standing vertically on a horizontal ground. The angles of elevation of top \\(A\\) of the tree from \\(P\\) and \\(Q\\) are \\(52^\\circ\\) and \\(30^\\circ\\) respectively. \\(P\\), \\(B\\) and \\(Q\\) lie on a straight line on the horizontal ground. If the distance between \\(P\\) and \\(Q\\) is \\(15\\text{ m}\\), find the height of the tree \\(AB\\).\n\n\\includegraphics[width=173px]{consolidation-4ef327d7480f84b1d29d8172.webp}",
+   "options": {
+    "A": "\\(5.63\\text{ m}\\), cor. to 3 sig. fig.",
+    "B": "\\(5.72\\text{ m}\\), cor. to 3 sig. fig.",
+    "C": "\\(5.97\\text{ m}\\), cor. to 3 sig. fig.",
+    "D": "\\(8.08\\text{ m}\\), cor. to 3 sig. fig."
+   },
+   "figures": [
+    "consolidation-4ef327d7480f84b1d29d8172.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-b9061d4fadba1c2f8a3ca5c0.webp",
+   "question": "圖中，太陽的仰角是 \\(61^\\circ\\)。若一名男孩投射在地上的影子的長度是 \\(1\\text{ m}\\)，求該名男孩的身高。\n\n\\includegraphics[width=168px]{consolidation-209cf8f6453fc3954cce7870.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-209cf8f6453fc3954cce7870.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-81ddb9df13c79ca2140cd755.webp",
+   "question": "In the figure, the angle of elevation of the sun is \\(61^\\circ\\). If the length of the shadow cast by a boy is \\(1\\text{ m}\\), find the height of the boy.\n\n\\includegraphics[width=168px]{consolidation-7be80c592bafc2954701f80c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7be80c592bafc2954701f80c.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-ad7267db60ac918c2e6286ec.webp",
+   "question": "圖中所示為一幢高 \\(200\\text{ m}\\) 的建築物 \\(AB\\)。\\(B\\) 和 \\(P\\) 位於同一個水平地面上。若由 \\(P\\) 測得 \\(A\\) 的仰角是 \\(43^\\circ\\)，\\(P\\) 與 \\(B\\) 相距多遠？\n\n\\includegraphics[width=181px]{consolidation-442b9ec01574da46976e756d.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-442b9ec01574da46976e756d.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b17fa6446672b34d9078c33f.webp",
+   "question": "The figure shows a vertical building \\(AB\\) of height \\(200\\text{ m}\\). \\(B\\) and \\(P\\) lie on the same horizontal ground. If the angle of elevation of \\(A\\) from \\(P\\) is \\(43^\\circ\\), how far is \\(P\\) from \\(B\\)?\n\n\\includegraphics[width=184px]{consolidation-b2e91a3bba916b3c686f5c6f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b2e91a3bba916b3c686f5c6f.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-4cce7bf6b9d382fcef5fa486.webp",
+   "question": "圖中，\\(A\\) 是在水平地面上的一點，它與直立柱子 \\(RS\\) 相距 \\(6\\text{ m}\\)。若由 \\(R\\) 測得 \\(A\\) 的俯角是 \\(35^\\circ\\)，求柱子的高度。\n\n\\includegraphics[width=152px]{consolidation-3a1ad91c6e7cf6c2b5e69336.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3a1ad91c6e7cf6c2b5e69336.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3b26bbcd76b321db6e0799ca.webp",
+   "question": "In the figure, \\(A\\) is a point on a horizontal ground which is \\(6\\text{ m}\\) away from a vertical pole \\(RS\\). If the angle of depression of \\(A\\) from \\(R\\) is \\(35^\\circ\\), find the height of the pole.\n\n\\includegraphics[width=152px]{consolidation-e43e8c2a579eae586db83c87.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e43e8c2a579eae586db83c87.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-2d4c8a2cdf2de0496fa656e1.webp",
+   "question": "圖中，由落地燈 \\(PQ\\) 的頂部 \\(P\\) 測得水平地面上一個感應器 \\(A\\) 的俯角是 \\(49^\\circ\\)。若落地燈的高度是 \\(1.5\\text{ m}\\)，求落地燈與感應器之間的距離。（答案以 \\(\\text{cm}\\) 表示。）\n\n\\includegraphics[width=131px]{consolidation-928f9eb864813aebe8d701b5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-928f9eb864813aebe8d701b5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-fba9e3f8956279c2382572f4.webp",
+   "question": "In the figure, the angle of depression of a sensor \\(A\\) on a horizontal ground from the top \\(P\\) of a floor lamp \\(PQ\\) is \\(49^\\circ\\). If the height of the lamp is \\(1.5\\text{ m}\\), find the horizontal distance of the lamp from the sensor in \\(\\text{cm}\\).\n\n\\includegraphics[width=131px]{consolidation-8d6cedcb9faede6a0e57d2fe.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8d6cedcb9faede6a0e57d2fe.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-e6029711a44563f519c88020.webp",
+   "question": "圖中，一隻坐在櫃子頂部的小貓 \\(C\\) 正看著水平地面上的一個盤子 \\(A\\)。櫃子的高度是 \\(90\\text{ cm}\\)，而小貓的眼睛距離櫃子頂部 \\(25\\text{ cm}\\)。若由小貓測得盤子的俯角是 \\(49^\\circ\\)，求小貓與盤子之間的水平距離。\n\n\\includegraphics[width=158px]{consolidation-6ce9ef8848cb262bc3463ce9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6ce9ef8848cb262bc3463ce9.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5ee87cabafd1482ba81f19e2.webp",
+   "question": "In the figure, a cat \\(C\\) sitting on the top of a cabinet is looking at a dish \\(A\\) on a horizontal ground. The height of the cabinet is \\(90\\text{ cm}\\) and the eye level of the cat is \\(25\\text{ cm}\\) above the cabinet. If the angle of depression of the dish from the cat is \\(49^\\circ\\), find the horizontal distance of the cat from the dish.\n\n\\includegraphics[width=159px]{consolidation-49c311a3c7c45680423bc494.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-49c311a3c7c45680423bc494.webp"
+   ]
+  }
+ },
+ "C3B-08-S3-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-4cedbf2602d4e008167ad06e.webp",
+   "question": "圖中，\\(AB\\) 和 \\(PQ\\) 是兩幢位於同一個水平地面上的直立建築物，兩者相距 \\(100\\text{ m}\\)，而 \\(PQ\\) 的高度是 \\(90\\text{ m}\\)。若由 \\(A\\) 測得 \\(P\\) 的仰角是 \\(11^\\circ\\)，求建築物 \\(AB\\) 的高度。\n\n\\includegraphics[width=164px]{consolidation-5dc18688e3879d660d5b099b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5dc18688e3879d660d5b099b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-5da823d40ceff920b6a78f28.webp",
+   "question": "In the figure, \\(AB\\) and \\(PQ\\) are two vertical buildings standing on the same horizontal ground. The buildings are \\(100\\text{ m}\\) apart. The height of the building \\(PQ\\) is \\(90\\text{ m}\\). If the angle of elevation of \\(P\\) from \\(A\\) is \\(11^\\circ\\), find the height of the building \\(AB\\).\n\n\\includegraphics[width=164px]{consolidation-5dc224594051f204a46e9b17.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5dc224594051f204a46e9b17.webp"
+   ]
+  }
+ },
+ "C3B-08-S4-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-6b921c080848fb84e4cc7424.webp",
+   "question": "以下各題中，求由 \\(A\\) 測得 \\(B\\) 的真方位角。\n\n(a)\n\n\\includegraphics[width=77px]{consolidation-4e62f910dd1b4ac8ebd9916e.webp}\n\n(b)\n\n\\includegraphics[width=74px]{consolidation-344a52e5c3ac48f32d169a03.webp}\n\n(c)\n\n\\includegraphics[width=74px]{consolidation-83513694e5bd3ea70c3a5288.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4e62f910dd1b4ac8ebd9916e.webp",
+    "consolidation-344a52e5c3ac48f32d169a03.webp",
+    "consolidation-83513694e5bd3ea70c3a5288.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-91b9cd78f619dc989e0b4531.webp",
+   "question": "In each of the following, find the true bearing of \\(B\\) from \\(A\\).\n\n(a)\n\n\\includegraphics[width=77px]{consolidation-6e206c095b4617ef16612d93.webp}\n\n(b)\n\n\\includegraphics[width=77px]{consolidation-541394b8c195c482c3566891.webp}\n\n(c)\n\n\\includegraphics[width=70px]{consolidation-104352c535bef14219b08e7b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6e206c095b4617ef16612d93.webp",
+    "consolidation-541394b8c195c482c3566891.webp",
+    "consolidation-104352c535bef14219b08e7b.webp"
+   ]
+  }
+ },
+ "C3B-08-S4-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-7fa090daeae0de33e82004af.webp",
+   "question": "圖中，\\(A\\) 和 \\(B\\) 是兩輛在同一個水平面上的汽車。由一間商店 \\(O\\) 測得 \\(A\\) 和 \\(B\\) 的羅盤方位角分別是 \\(\\mathrm{N}48^\\circ\\mathrm{W}\\) 和 \\(\\mathrm{N}42^\\circ\\mathrm{E}\\)。若 \\(AO\\) 和 \\(BO\\) 的長度分別是 \\(600\\text{ m}\\) 和 \\(219\\text{ m}\\)，求\n\n(a) \\(A\\) 與 \\(B\\) 之間的距離；\n\n(b) 由 \\(A\\) 測得 \\(B\\) 的真方位角。\n\n\\includegraphics[width=133px]{consolidation-0091f0bad838c1f6f0af1e63.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0091f0bad838c1f6f0af1e63.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-85716c7e0ff15ca5fc1c8a47.webp",
+   "question": "In the figure, \\(A\\) and \\(B\\) are two cars on the same horizontal plane. The compass bearings of \\(A\\) and \\(B\\) from a shop \\(O\\) are \\(\\mathrm{N}48^\\circ\\mathrm{W}\\) and \\(\\mathrm{N}42^\\circ\\mathrm{E}\\) respectively. If the lengths of \\(AO\\) and \\(BO\\) are \\(600\\text{ m}\\) and \\(219\\text{ m}\\) respectively, find\n\n(a) the distance between \\(A\\) and \\(B\\),\n\n(b) the true bearing of \\(B\\) from \\(A\\).\n\n\\includegraphics[width=133px]{consolidation-c72c7bd5f28a52cb707a3064.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c72c7bd5f28a52cb707a3064.webp"
+   ]
+  }
+ },
+ "C3B-08-S4-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-3693e5eeb2509cb5310f9d3b.webp",
+   "question": "圖中，\\(O\\)、\\(P\\) 和 \\(Q\\) 是位於同一個水平面上的三點。由 \\(O\\) 測得 \\(P\\) 和 \\(Q\\) 的羅盤方位角分別是 \\(\\mathrm{N}59^\\circ\\mathrm{W}\\) 和 \\(\\mathrm{S}37^\\circ\\mathrm{W}\\)。若 \\(P\\) 和 \\(Q\\) 都與 \\(O\\) 相距 \\(134\\text{ m}\\)，求\n\n(a) \\(P\\) 與 \\(Q\\) 之間的距離；\n\n(b) 由 \\(P\\) 測得 \\(Q\\) 的真方位角。\n\n\\includegraphics[width=122px]{consolidation-9b7eb9dfe05bab6b9e48f6fb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9b7eb9dfe05bab6b9e48f6fb.webp"
+   ]
+  }
+ },
+ "C3B-08-S4-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-9eee6c7b5d9003ba3b9f0c40.webp",
+   "question": "在同一個水平面上，一隻小狗從 \\(A\\) 點出發，向西北方跑了 \\(17\\text{ m}\\) 到達 \\(B\\) 點。然後牠向正北方跑了 \\(17\\text{ m}\\) 到達 \\(C\\) 點。求由 \\(A\\) 測得 \\(C\\) 的真方位角。\n\n\\includegraphics[width=89px]{consolidation-091e234908e08f69296fc06a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-091e234908e08f69296fc06a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d7085ce0015961858619df5d.webp",
+   "question": "On a horizontal ground, a dog is at point \\(A\\) at first and it runs \\(17\\text{ m}\\) due north-west to a point \\(B\\). Then it runs \\(17\\text{ m}\\) due north to a point \\(C\\). Find the true bearing of \\(C\\) from \\(A\\).\n\n\\includegraphics[width=89px]{consolidation-eb7e1f997699bc6d3b566f6f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-eb7e1f997699bc6d3b566f6f.webp"
+   ]
+  }
+ }
+}

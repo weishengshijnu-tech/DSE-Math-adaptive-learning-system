@@ -1,0 +1,190 @@
+{
+ "C3B-07-S2-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-e26c0c4cf6303640dc99dcf6.webp",
+   "question": "一個直立圓錐的底半徑和體積分別是 \\(2\\text{ m}\\) 和 \\(12\\pi\\text{ m}^3\\)。求該圓錐的高。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-6b30478049bea26f97848135.webp",
+   "question": "The base radius and the volume of a right circular cone are \\(2\\text{ m}\\) and \\(12\\pi\\text{ m}^3\\) respectively. Find the height of the circular cone.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S2-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-f5cdce0673a91bac62d9a67e.webp",
+   "question": "一個圓錐的底直徑和體積分別是 \\(18\\text{ cm}\\) 和 \\(189\\pi\\text{ cm}^3\\)。求該圓錐的高。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-dc4858086c2bfa3eb408626a.webp",
+   "question": "The base diameter and the volume of a circular cone are \\(18\\text{ cm}\\) and \\(189\\pi\\text{ cm}^3\\) respectively. Find the height of the circular cone.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S2-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-0df456092511a77c4c207742.webp",
+   "question": "一個圓錐的高和體積分別是 \\(35\\text{ cm}\\) 和 \\(1680\\pi\\text{ cm}^3\\)。求該圓錐的底半徑。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-9cde515c2e7817f98aa595b1.webp",
+   "question": "The height and the volume of a circular cone are \\(35\\text{ cm}\\) and \\(1680\\pi\\text{ cm}^3\\) respectively. Find the base radius of the circular cone.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S3-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-51ce58ff0b062cf6d4cafef3.webp",
+   "question": "求以下各球形的體積和表面面積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=94px]{consolidation-2f459feed2861d1e52a5d9fe.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2f459feed2861d1e52a5d9fe.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e28a6d579727d9beec43b0bb.webp",
+   "question": "In each of the following, find the volume and the surface area of the sphere in terms of \\(\\pi\\).\n\n\\includegraphics[width=94px]{consolidation-a7006088be154a45e30ec77c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a7006088be154a45e30ec77c.webp"
+   ]
+  }
+ },
+ "C3B-07-S3-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-df598b71846bf1341149ada8.webp",
+   "question": "一個半球形的總表面面積是 \\(972\\pi\\text{ cm}^2\\)。求該半球形的半徑。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-9d3d17aa2fc0c4449c091c00.webp",
+   "question": "The total surface area of a hemisphere is \\(972\\pi\\text{ cm}^2\\). Find the radius of the hemisphere.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S3-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-93cb25d43271f51851161e47.webp",
+   "question": "圖中，一個半徑為 \\(9\\text{ cm}\\) 的實心球形剛好可完全放進一個直立圓柱形的容器內。求該容器剩餘的容量，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=66px]{consolidation-4cce681ee73a8117a966760c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4cce681ee73a8117a966760c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-70691388992ca2d30ac6df82.webp",
+   "question": "In the figure, a solid sphere of radius \\(9\\text{ cm}\\) just fits into a right circular cylindrical container. Find the remaining capacity of the container in terms of \\(\\pi\\).\n\n\\includegraphics[width=66px]{consolidation-9e37a4a32c655dd22dbee710.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9e37a4a32c655dd22dbee710.webp"
+   ]
+  }
+ },
+ "C3B-07-S3-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-6d7d75090971f01f41f1e271.webp",
+   "question": "圖中所示的立體由一個半球形及一個以正方形為底的長方體組成。半球形的直徑與長方體的正方形底部的邊長相等。求該立體的體積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=120px]{consolidation-46846b26612379d896769665.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-46846b26612379d896769665.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-95ed6a3caf9ce8bfb1361949.webp",
+   "question": "In the figure, a solid is formed by a hemisphere and a cuboid with a square base. The diameter of the hemisphere and the length of a side of the square base of the cuboid are the same. Find the volume of the solid in terms of \\(\\pi\\).\n\n\\includegraphics[width=120px]{consolidation-f6746a0a6f5c3dbc3dd860f0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f6746a0a6f5c3dbc3dd860f0.webp"
+   ]
+  }
+ },
+ "C3B-07-S3-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-064e0f695db93b5612f47e93.webp",
+   "question": "圖中所示的立體由一個半球形及一個倒置直立圓錐組成，它們有共同的底。求該立體的體積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=129px]{consolidation-b4798e97abf25cff7aaaf325.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b4798e97abf25cff7aaaf325.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8a1731ef3c90632944258626.webp",
+   "question": "In the figure, the solid consists of a hemisphere and an inverted right circular cone with the same base. Find the volume of the solid in terms of \\(\\pi\\).\n\n\\includegraphics[width=129px]{consolidation-8090d5f61ce8c7bdb2ee4df5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8090d5f61ce8c7bdb2ee4df5.webp"
+   ]
+  }
+ },
+ "C3B-07-S3-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-004aaf8150dc6246677767d4.webp",
+   "question": "圖中所示為一枝蠟筆，它是由一個半球形、一個直立圓柱和一個直立圓錐所組成，它們都有相同的底半徑。該圓柱和該圓錐的高分別是 \\(12\\text{ cm}\\) 和 \\(1.2\\text{ cm}\\)。該半球形的直徑是 \\(1\\text{ cm}\\)。求該蠟筆的總表面面積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=138px]{consolidation-1909bc05411d4f7eb00d21bc.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1909bc05411d4f7eb00d21bc.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8cff70c46c3116d29b338746.webp",
+   "question": "The figure shows a crayon which consists of a hemisphere, a right circular cylinder and a right circular cone with the same base radius. The heights of the circular cylinder and circular cone are \\(12\\text{ cm}\\) and \\(1.2\\text{ cm}\\) respectively. The diameter of the hemisphere is \\(1\\text{ cm}\\). Find the total surface area of the crayon in terms of \\(\\pi\\).\n\n\\includegraphics[width=138px]{consolidation-3be02ecb9dda07081fed94ec.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3be02ecb9dda07081fed94ec.webp"
+   ]
+  }
+ },
+ "C3B-07-S3-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-9fa30d5231271bf856944ea9.webp",
+   "question": "一個半徑為 \\(24\\text{ cm}\\) 的球形與一個高為 \\(72\\text{ cm}\\) 的圓柱的體積相等。求該圓柱的底半徑。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-ab5c76a5d1793979e190bcd3.webp",
+   "question": "The volumes of a sphere of radius \\(24\\text{ cm}\\) and a circular cylinder of height \\(72\\text{ cm}\\) are the same. Find the base radius of the circular cylinder.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S3-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-14a30dd0b33ffe47e8c8a78c.webp",
+   "question": "一個半徑為 \\(15\\text{ cm}\\) 的半球形與一個底半徑為 \\(25\\text{ cm}\\) 的圓錐的體積相等。求該圓錐的高。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-cb8562cbbcc510171e7623f7.webp",
+   "question": "The volumes of a hemisphere of radius \\(15\\text{ cm}\\) and a circular cone of base radius \\(25\\text{ cm}\\) are the same. Find the height of the circular cone.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S3-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-30d92e5e6e8df6cc75c3da3b.webp",
+   "question": "把一個半徑為 \\(r\\text{ cm}\\) 的實心球形切成兩個半球形。求總表面面積的百分增加。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-3ba17c8e1a8ff15f1070d445.webp",
+   "question": "A solid sphere of radius \\(r\\text{ cm}\\) is cut into two hemispheres. Find the percentage increase in the total surface area.",
+   "options": null,
+   "figures": []
+  }
+ }
+}

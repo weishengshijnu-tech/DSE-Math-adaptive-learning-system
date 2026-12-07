@@ -1,0 +1,190 @@
+{
+ "C3B-09-S5-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-aab5a93d1c1e994e206bb7a1.webp",
+   "question": "已知點 \\(C\\) 和 \\(D\\) 的坐標分別是 \\((7, -15)\\) 和 \\((d, 0)\\)，其中 \\(d\\) 是常數。\\(E(10, -6)\\) 是線段 \\(CD\\) 上的一點。\n\n(a) 求 \\(CE : ED\\)。\n\n(b) 求 \\(D\\) 的坐標。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-3b11ace64da3e54e1e43adbf.webp",
+   "question": "The coordinates of points \\(C\\) and \\(D\\) are \\((7, -15)\\) and \\((d, 0)\\) respectively, where \\(d\\) is a constant. \\(E(10, -6)\\) is a point lying on the line segment \\(CD\\).\n\n(a) Find \\(CE : ED\\).\n\n(b) Find the coordinates of \\(D\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S5-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-bcc0a3a08162b3032e08fa81.webp",
+   "question": "已知點 \\(A\\) 和 \\(B\\) 的坐標分別是 \\((-8, -7)\\) 和 \\((-2k, 0)\\)，其中 \\(k\\) 是常數。線段 \\(AB\\) 與 \\(y\\) 軸相交於點 \\(P(0, k)\\)。\n\n(a) 求 \\(AP : PB\\)。\n\n(b) 求點 \\(P\\) 和 \\(B\\) 的坐標。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-99418401f52d765520255042.webp",
+   "question": "The coordinates of points \\(A\\) and \\(B\\) are \\((-8, -7)\\) and \\((-2k, 0)\\) respectively, where \\(k\\) is a constant. The line segment \\(AB\\) cuts the \\(y\\)-axis at point \\(P(0, k)\\).\n\n(a) Find \\(AP : PB\\).\n\n(b) Find the coordinates of points \\(P\\) and \\(B\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S5-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-c91091b7b3d90881321fa48e.webp",
+   "question": "已知點 \\(A\\)、\\(B\\) 和 \\(C\\) 的坐標分別是 \\((-7, -7)\\)、\\((18, 3)\\) 和 \\((12, -11)\\)。\\(P\\) 是線段 \\(AB\\) 上的一點使 \\(AP : PB = 4 : 1\\)，且 \\(Q\\) 是線段 \\(BC\\) 的中點。\n\n(a) 求 \\(P\\) 和 \\(Q\\) 的坐標。\n\n(b) 證明 \\(AB \\perp PQ\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-cd4e4cafc4d48c27c11d4d5f.webp",
+   "question": "The coordinates of points \\(A\\), \\(B\\) and \\(C\\) are \\((-7, -7)\\), \\((18, 3)\\) and \\((12, -11)\\) respectively. \\(P\\) is a point lying on the line segment \\(AB\\) such that \\(AP : PB = 4 : 1\\), and \\(Q\\) is the mid-point of the line segment \\(BC\\).\n\n(a) Find the coordinates of \\(P\\) and \\(Q\\).\n\n(b) Prove that \\(AB \\perp PQ\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S5-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-e502added4966045e86f5b01.webp",
+   "question": "已知 \\(B\\) 和 \\(C\\) 是連接 \\(A(14, -6)\\) 和 \\(D(-10, 12)\\) 兩點的線段上的兩點使 \\(AB : BC : CD = 1 : 2 : 3\\)。求 \\(B\\) 和 \\(C\\) 的坐標。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-b4ae50bd243656e19e2970b9.webp",
+   "question": "It is given that \\(B\\) and \\(C\\) are two points lying on the line segment joining points \\(A(14, -6)\\) and \\(D(-10, 12)\\) such that \\(AB : BC : CD = 1 : 2 : 3\\). Find the coordinates of \\(B\\) and \\(C\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S5-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-25538d50c392aed541b100ff.webp",
+   "question": "以下各題中，\\(P\\) 是連接 \\(A\\) 和 \\(B\\) 兩點的線段上的一點，並按所給的比把該線段內分。求 \\(P\\) 的坐標。\n\n\\(AP : PB = 3 : 4\\)\n\n\\includegraphics[width=203px]{consolidation-7f4a0ffb4dcaa5ebc370ee29.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7f4a0ffb4dcaa5ebc370ee29.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9082c55e8265d13c2d62880c.webp",
+   "question": "In each of the following, \\(P\\) is a point lying on the line segment joining points \\(A\\) and \\(B\\) in the given ratio. Find the coordinates of \\(P\\).\n\n\\(AP : PB = 3 : 4\\)\n\n\\includegraphics[width=203px]{consolidation-4b8c18f90a64ffe99ef7e2d3.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-4b8c18f90a64ffe99ef7e2d3.webp"
+   ]
+  }
+ },
+ "C3B-09-S5-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-091b410011f99e442556f22a.webp",
+   "question": "\\(Q\\) 和 \\(R\\) 是連接 \\(P\\) 和 \\(S\\) 兩點的線段上的兩點使 \\(PQ : QR : RS = 2 : 5 : 3\\)。已知 \\(Q\\) 和 \\(S\\) 的坐標分別是 \\((-8, -5)\\) 和 \\((24, 3)\\)。求 \\(P\\) 和 \\(R\\) 的坐標。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-5995beb2db8af419f45cbe23.webp",
+   "question": "\\(Q\\) and \\(R\\) are two points lying on the line segment joining points \\(P\\) and \\(S\\) such that \\(PQ : QR : RS = 2 : 5 : 3\\). It is given that the coordinates of \\(Q\\) and \\(S\\) are \\((-8, -5)\\) and \\((24, 3)\\) respectively. Find the coordinates of \\(P\\) and \\(R\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S5-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-5a6c8839f98bea0579b46bee.webp",
+   "question": "圖中，點 \\(P\\) 和 \\(Q\\) 的坐標分別是 \\((-4, 6)\\) 和 \\((0, 10)\\)。\\(R\\) 是位於 \\(y\\) 軸上的一點使 \\(PR\\) 的中點 \\(M\\) 位於 \\(x\\) 軸上。\n\n\\includegraphics[width=98px]{consolidation-c50f4a5168cf9317b5e5158a.webp}\n\n(a) 求 \\(R\\) 和 \\(M\\) 的坐標。\n\n(b) \\(S\\) 是位於 \\(QM\\) 上的點使 \\(PS\\) 平行於 \\(x\\) 軸。求 \\(QS : SM\\)。\n\n(c) 求 \\(S\\) 的坐標。",
+   "options": null,
+   "figures": [
+    "consolidation-c50f4a5168cf9317b5e5158a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-de39940b919e9292e6fa4ba1.webp",
+   "question": "In the figure, the coordinates of points \\(P\\) and \\(Q\\) are \\((-4, 6)\\) and \\((0, 10)\\) respectively. \\(R\\) is a point lying on the \\(y\\)-axis such that the mid-point \\(M\\) of \\(PR\\) lies on the \\(x\\)-axis.\n\n\\includegraphics[width=108px]{consolidation-075f156797cbf9a640b0df4c.webp}\n\n(a) Find the coordinates of \\(R\\) and \\(M\\).\n\n(b) \\(S\\) is a point lying on \\(QM\\) such that \\(PS\\) is parallel to the \\(x\\)-axis. Find \\(QS : SM\\).\n\n(c) Find the coordinates of \\(S\\).",
+   "options": null,
+   "figures": [
+    "consolidation-075f156797cbf9a640b0df4c.webp"
+   ]
+  }
+ },
+ "C3B-09-S5-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-c11493341bb371168ae68c7c.webp",
+   "question": "已知連接 \\(A(-12, 16)\\) 和 \\(B(48, -14)\\) 兩點的線段分別與 \\(y\\) 軸和 \\(x\\) 軸相交於點 \\(M\\) 和 \\(N\\)。\n\n(a) 求 \\(M\\) 和 \\(N\\) 的坐標。\n\n(b) 由此，求 \\(AM : MN : NB\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-b09a6e3f0306b91ad39bc734.webp",
+   "question": "It is given that the line segment joining \\(A(-12, 16)\\) and \\(B(48, -14)\\) cuts the \\(y\\)-axis and the \\(x\\)-axis at points \\(M\\) and \\(N\\) respectively.\n\n(a) Find the coordinates of \\(M\\) and \\(N\\).\n\n(b) Hence, find \\(AM : MN : NB\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S5-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-18b81a37b40f16fff9e5ad15.webp",
+   "question": "已知點 \\(A\\)、\\(B\\)、\\(C\\) 和 \\(D\\) 的坐標分別是 \\((7, -10)\\)、\\((-2, -3)\\)、\\((-7, 11)\\) 和 \\((4, 1)\\)。\\(K\\) 是線段 \\(AC\\) 上的一點使 \\(AK : KC = 2 : 5\\)。\n\n\\includegraphics[width=140px]{consolidation-5a7fb36a8964e586a83517a0.webp}\n\n(a) 求 \\(K\\) 的坐標。\n\n(b) 證明 \\(\\triangle BKD\\) 是一個等腰三角形。\n\n(c) 若 \\(BD\\) 與 \\(AC\\) 相交於點 \\(E\\)，\n\n(i) 證明 \\(BE \\perp AC\\)，\n\n(ii) 求 \\(AE : EC\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-5a7fb36a8964e586a83517a0.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d6d7a997ee0b3aca681022f2.webp",
+   "question": "The coordinates of points \\(A\\), \\(B\\), \\(C\\) and \\(D\\) are \\((7, -10)\\), \\((-2, -3)\\), \\((-7, 11)\\) and \\((4, 1)\\) respectively. \\(K\\) is a point lying on the line segment \\(AC\\) such that \\(AK : KC = 2 : 5\\).\n\n\\includegraphics[width=140px]{consolidation-2596c9b0e98079f761eade32.webp}\n\n(a) Find the coordinates of \\(K\\).\n\n(b) Prove that \\(\\triangle BKD\\) is an isosceles triangle.\n\n(c) If \\(BD\\) intersects \\(AC\\) at point \\(E\\),\n\n(i) prove that \\(BE \\perp AC\\),\n\n(ii) find \\(AE : EC\\).",
+   "options": null,
+   "figures": [
+    "consolidation-2596c9b0e98079f761eade32.webp"
+   ]
+  }
+ },
+ "C3B-09-S5-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-f479fe9f5591c1621cd49ac8.webp",
+   "question": "\\(A(5, 10)\\)、\\(B\\) 和 \\(C(3, -8)\\) 是 \\(\\triangle ABC\\) 的頂點。已知 \\(G(-1, 2)\\) 是 \\(\\triangle ABC\\) 的形心。求 \\(B\\) 的坐標。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-0cef39bb3049c65390cb1dd5.webp",
+   "question": "\\(A(5, 10)\\), \\(B\\) and \\(C(3, -8)\\) are the vertices of \\(\\triangle ABC\\). \\(G(-1, 2)\\) is the centroid of \\(\\triangle ABC\\). Find the coordinates of \\(B\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S5-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-194ab3f7df449eb60ae842be.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形。\\(OD\\) 與 \\(AB\\) 相交於點 \\(E\\)。已知 \\(OA = OB = a\\)。\n\n\\includegraphics[width=192px]{consolidation-1a4b81409ba5f407fa0b73a5.webp}\n\n(a)(i) 以 \\(a\\) 表示 \\(D\\) 的坐標。\n\n(a)(ii) 求 \\(OE : ED\\)。\n\n(b) 若 \\(E\\) 的坐標是 \\((4, 2)\\)，求 \\(ABCD\\) 的面積。",
+   "options": null,
+   "figures": [
+    "consolidation-1a4b81409ba5f407fa0b73a5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0f31595a6e9b1c5e0a23f0f6.webp",
+   "question": "In the figure, \\(ABCD\\) is a square. \\(OD\\) and \\(AB\\) intersect at point \\(E\\). It is given that \\(OA = OB = a\\).\n\n\\includegraphics[width=189px]{consolidation-656a46aa110d495325e3f531.webp}\n\n(a)(i) Express the coordinates of \\(D\\) in terms of \\(a\\).\n\n(a)(ii) Find \\(OE : ED\\).\n\n(b) If the coordinates of \\(E\\) are \\((4, 2)\\), find the area of \\(ABCD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-656a46aa110d495325e3f531.webp"
+   ]
+  }
+ },
+ "C3B-09-S5-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-e5c580ccd649b9a0b66ed364.webp",
+   "question": "圖中，\\(PQRS\\) 是一個梯形，其中 \\(PQ \\parallel SR\\)，且 \\(R\\) 和 \\(S\\) 位於 \\(x\\) 軸上。已知 \\(P\\) 和 \\(S\\) 的坐標分別是 \\((-5, 7)\\) 和 \\(\\left(\\dfrac{1}{2}, 0\\right)\\)。\\(PR\\) 與 \\(QS\\) 相交於點 \\(T\\)。已知 \\(\\triangle PQT\\) 的面積與 \\(\\triangle RST\\) 的面積的比是 \\(4 : 25\\)。若點 \\(T\\) 的坐標是 \\((-2, 5)\\)，求 \\(Q\\) 和 \\(R\\) 的坐標。\n\n\\includegraphics[width=238px]{consolidation-767e25381f49c8ea1c828d7b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-767e25381f49c8ea1c828d7b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d38855493288af4a6f6f8f98.webp",
+   "question": "In the figure, \\(PQRS\\) is a trapezium, where \\(PQ \\parallel SR\\), and \\(R\\) and \\(S\\) lie on the \\(x\\)-axis. The coordinates of \\(P\\) and \\(S\\) are \\((-5, 7)\\) and \\(\\left(\\dfrac{1}{2}, 0\\right)\\) respectively. \\(PR\\) and \\(QS\\) intersect at \\(T\\). It is given that the ratio of the area of \\(\\triangle PQT\\) to the area of \\(\\triangle RST\\) is \\(4 : 25\\). If the coordinates of \\(T\\) are \\((-2, 5)\\), find the coordinates of \\(Q\\) and \\(R\\).\n\n\\includegraphics[width=230px]{consolidation-0608f63d86bc6ac29181e9b4.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0608f63d86bc6ac29181e9b4.webp"
+   ]
+  }
+ }
+}

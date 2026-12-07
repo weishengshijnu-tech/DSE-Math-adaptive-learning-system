@@ -1,0 +1,218 @@
+{
+ "MIF2e-2A-1.1-S2-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-db3e01c52d390cad3e708ce8.webp",
+   "question": "求下列各對相似三角形中的未知量。\n\n圖中，\\(ACD\\) 和 \\(BCE\\) 都是直線。\\(\\triangle ABC ∼ \\triangle DEC\\)。\\(AB = 8\\)、\\(DE = 12\\)、\\(AC = x\\) 及 \\(CD = x + 2\\)。求 \\(x\\)。\n\n\\includegraphics[width=220px]{consolidation-98ae0f80b82ec1ed176981dc.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-98ae0f80b82ec1ed176981dc.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-047018c88981518d191781b7.webp",
+   "question": "Find the unknowns in each of the following pairs of similar triangles.\n\nIn the figure, \\(ACD\\) and \\(BCE\\) are straight lines. \\(\\triangle ABC ∼ \\triangle DEC\\), \\(AB = 8\\), \\(DE = 12\\), \\(AC = x\\) and \\(CD = x + 2\\). Find \\(x\\).\n\n\\includegraphics[width=220px]{consolidation-ff0c0f14bf14f58d9b4e29c0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ff0c0f14bf14f58d9b4e29c0.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S2-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-2117b42552785fc0a79b9076.webp",
+   "question": "求下列各對相似三角形中的未知量。\n\n圖中，\\(ABC\\) 和 \\(CDE\\) 都是直線。\\(\\triangle ACE ∼ \\triangle BCD\\)。\\(AB = 3\\)、\\(BC = 15\\) 及 \\(DE = 4\\)。求 \\(CD\\)。\n\n\\includegraphics[width=229px]{consolidation-ac30dfeffa72549d4c8b10be.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ac30dfeffa72549d4c8b10be.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-580359c538921a00e10849fd.webp",
+   "question": "Find the unknowns in each of the following pairs of similar triangles.\n\nIn the figure, \\(ABC\\) and \\(CDE\\) are straight lines. \\(\\triangle ACE ∼ \\triangle BCD\\), \\(AB = 3\\), \\(BC = 15\\) and \\(DE = 4\\). Find \\(CD\\).\n\n\\includegraphics[width=233px]{consolidation-24d585974e3d655d7f0e5d69.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-24d585974e3d655d7f0e5d69.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S2-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-c1e4ec3190525788fcfa02ed.webp",
+   "question": "圖中，\\(\\triangle PQR ∼ \\triangle PRS\\)。求 \\(PQ\\) 和 \\(PS\\)。\n\n\\includegraphics[width=187px]{consolidation-8ab4c4d1c4af81312af0417b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8ab4c4d1c4af81312af0417b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-89f7234f1aa8e1652c8a1630.webp",
+   "question": "In the figure, \\(\\triangle PQR ∼ \\triangle PRS\\). Find \\(PQ\\) and \\(PS\\).\n\n\\includegraphics[width=191px]{consolidation-38250994decf0899cb4d9979.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-38250994decf0899cb4d9979.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S2-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-fb2a4ff8e19697bc54d16511.webp",
+   "question": "圖中，\\(BCE\\) 是一條直線。\\(\\triangle ABC ∼ \\triangle DEB\\)。求 \\(\\angle ABC\\) 和 \\(\\angle ACB\\)。\n\n\\includegraphics[width=193px]{consolidation-89b9d76bf2a5e66b5883e244.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-89b9d76bf2a5e66b5883e244.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a6bd9aa8efe316c76fe713d1.webp",
+   "question": "In the figure, \\(BCE\\) is a straight line. \\(\\triangle ABC ∼ \\triangle DEB\\). Find \\(\\angle ABC\\) and \\(\\angle ACB\\).\n\n\\includegraphics[width=197px]{consolidation-6383e7cc2835a2bade31cde7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6383e7cc2835a2bade31cde7.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S2-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-a92925924db6c06159979192.webp",
+   "question": "圖中，\\(\\triangle ABC ∼ \\triangle ACD\\)。求 \\(\\angle BAC\\)。\n\n\\includegraphics[width=206px]{consolidation-0ea75681ab8a4d5be23c46da.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0ea75681ab8a4d5be23c46da.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b32514f8cf78c2c28cca83b3.webp",
+   "question": "In the figure, \\(\\triangle ABC ∼ \\triangle ACD\\). Find \\(\\angle BAC\\).\n\n\\includegraphics[width=204px]{consolidation-aab9b61fe7954980fa5ea78c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-aab9b61fe7954980fa5ea78c.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S2-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-f4172a7ac65ef99da1cc940f.webp",
+   "question": "圖中，\\(CDB\\) 是一條直線及 \\(\\triangle ABD ∼ \\triangle CAD\\)。求 \\(BC\\)。\n\n\\includegraphics[width=219px]{consolidation-7b41700ae92174d06d710430.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7b41700ae92174d06d710430.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-30085de27a2ffb621645d31c.webp",
+   "question": "In the figure, \\(CDB\\) is a straight line and \\(\\triangle ABD ∼ \\triangle CAD\\). Find \\(BC\\).\n\n\\includegraphics[width=238px]{consolidation-9f6223480f5328670505c0d5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9f6223480f5328670505c0d5.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S2-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-0d61052adc29645cbee80710.webp",
+   "question": "圖中，\\(ADC\\) 是一條直線。\\(\\triangle ABC ∼ \\triangle DCE\\)。求 \\(\\angle ADE\\)。\n\n\\includegraphics[width=196px]{consolidation-eac7d7de9f7a206b32c40fbb.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-eac7d7de9f7a206b32c40fbb.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-dbeef8e61b7cdcb56614a836.webp",
+   "question": "In the figure, \\(ADC\\) is a straight line. \\(\\triangle ABC ∼ \\triangle DCE\\). Find \\(\\angle ADE\\).\n\n\\includegraphics[width=196px]{consolidation-acdfed8118e5b8376c57f8ee.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-acdfed8118e5b8376c57f8ee.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S2-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-06a5300261d9c501e0e5a115.webp",
+   "question": "圖中，\\(\\triangle SPR ∼ \\triangle PQR\\)。\n\n(a) 求 \\(PQ\\) 和 \\(RS\\)。\n\n(b) 求 \\(\\angle PRQ\\)。\n\n\\includegraphics[width=224px]{consolidation-74c695305c3ef2c4b26cafc0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-74c695305c3ef2c4b26cafc0.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ece1bce4c33a3c2e72bc0ac2.webp",
+   "question": "In the figure, \\(\\triangle SPR ∼ \\triangle PQR\\).\n\n(a) Find \\(PQ\\) and \\(RS\\).\n\n(b) Find \\(\\angle PRQ\\).\n\n\\includegraphics[width=224px]{consolidation-975ca0be7154ba9c3568f1f9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-975ca0be7154ba9c3568f1f9.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S2-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-149ffad9d1bd9a0f052dba61.webp",
+   "question": "圖中，\\(\\triangle ABC ∼ \\triangle DCA\\)。\n\n(a) 求 \\(AC\\) 和 \\(AD\\)。\n\n(b) 求 \\(\\angle BAD\\)。\n\n\\includegraphics[width=149px]{consolidation-c9699c9e6c98e536317b2b08.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c9699c9e6c98e536317b2b08.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7b8be1908e6f4c6cc1a75910.webp",
+   "question": "In the figure, \\(\\triangle ABC ∼ \\triangle DCA\\).\n\n(a) Find \\(AC\\) and \\(AD\\).\n\n(b) Find \\(\\angle BAD\\).\n\n\\includegraphics[width=149px]{consolidation-171ea7c34679a1e10a7b6cd0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-171ea7c34679a1e10a7b6cd0.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S2-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-2cf086a32caa7fe53116bfdd.webp",
+   "question": "求下列各對相似三角形中的未知量。\n\n圖中，\\(QRS\\) 是一條直線及 \\(\\triangle PQR ∼ \\triangle SPR\\)。\n\n(a) 求 \\(QS\\)。\n\n(b) 求 \\(\\angle PSR\\)。\n\n\\includegraphics[width=223px]{consolidation-9ed357b60aae32ad6db5e8f1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-9ed357b60aae32ad6db5e8f1.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-6f4c58a03e310b81cb21ce97.webp",
+   "question": "Find the unknowns in each of the following pairs of similar triangles.\n\nIn the figure, \\(QRS\\) is a straight line and \\(\\triangle PQR ∼ \\triangle SPR\\).\n\n(a) Find \\(QS\\).\n\n(b) Find \\(\\angle PSR\\).\n\n\\includegraphics[width=223px]{consolidation-f42c150fd83a1541a3763df7.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f42c150fd83a1541a3763df7.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-TM-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-d83396b457c7c4163e0e1acf.webp",
+   "question": "圖中，\\(\\triangle ABC ∼ \\triangle CBD\\)。求 \\(\\triangle BCD\\) 的周界。\n\n\\includegraphics[width=229px]{consolidation-ef750fd0651a40689f21b891.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ef750fd0651a40689f21b891.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-471817bbaf8f094353acf1f3.webp",
+   "question": "In the figure, \\(\\triangle ABC ∼ \\triangle CBD\\). Find the perimeter of \\(\\triangle BCD\\).\n\n\\includegraphics[width=236px]{consolidation-8bd521fc504ceb634ff484da.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8bd521fc504ceb634ff484da.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-TM-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-707f39069a8dce7a854949cb.webp",
+   "question": "圖中，\\(PTR\\) 和 \\(QTS\\) 都是直線。\\(\\triangle QRS\\) 的周界是 \\(34\\ \\mathrm{cm}\\) 及 \\(\\triangle PQR ∼ \\triangle QRS\\)。求 \\(\\triangle PQR\\) 的周界。\n\n\\includegraphics[width=268px]{consolidation-14ddd600e3e80223f1505d88.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-14ddd600e3e80223f1505d88.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-230539165e97eeca4344767f.webp",
+   "question": "In the figure, \\(PTR\\) and \\(QTS\\) are straight lines. The perimeter of \\(\\triangle QRS\\) is \\(34\\ \\mathrm{cm}\\) and \\(\\triangle PQR ∼ \\triangle QRS\\). Find the perimeter of \\(\\triangle PQR\\).\n\n\\includegraphics[width=259px]{consolidation-8444dd24cc544e603c0660d2.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8444dd24cc544e603c0660d2.webp"
+   ]
+  }
+ }
+}

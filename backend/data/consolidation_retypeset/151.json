@@ -1,0 +1,278 @@
+{
+ "MIF2e-2A-1.1-MC-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-7e9156c1c433769935f40f43.webp",
+   "question": "圖中，\\(\\triangle ABC \\sim \\triangle EFD\\)。求 \\(x\\) 和 \\(y\\)。\n\n\\includegraphics[width=631px]{consolidation-bb68d21b9bededbe9d193f51.webp}",
+   "options": {
+    "A": "\\(x = 3.6\\)，\\(y = 72^\\circ\\)",
+    "B": "\\(x = 3.6\\)，\\(y = 52^\\circ\\)",
+    "C": "\\(x = 2.5\\)，\\(y = 72^\\circ\\)",
+    "D": "\\(x = 2.5\\)，\\(y = 52^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-bb68d21b9bededbe9d193f51.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-da57a598d45192f77a21d389.webp",
+   "question": "In the figure, \\(\\triangle ABC \\sim \\triangle EFD\\). Find \\(x\\) and \\(y\\).\n\n\\includegraphics[width=594px]{consolidation-7d3d551d014e164af307ed53.webp}",
+   "options": {
+    "A": "\\(x = 3.6, y = 72^\\circ\\)",
+    "B": "\\(x = 3.6, y = 52^\\circ\\)",
+    "C": "\\(x = 2.5, y = 72^\\circ\\)",
+    "D": "\\(x = 2.5, y = 52^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-7d3d551d014e164af307ed53.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-MC-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-6870bef4377b456100aa3e14.webp",
+   "question": "圖中，\\(\\triangle ABC \\sim \\triangle QPR\\)。求 \\(\\angle Q\\)。\n\n\\includegraphics[width=523px]{consolidation-e3d31a29c91a48a0674575aa.webp}",
+   "options": {
+    "A": "\\(48^\\circ\\)",
+    "B": "\\(50^\\circ\\)",
+    "C": "\\(60^\\circ\\)",
+    "D": "\\(72^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-e3d31a29c91a48a0674575aa.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1c00b2b6c3f60cfc3ef8f7a5.webp",
+   "question": "In the figure, \\(\\triangle ABC \\sim \\triangle QPR\\). Find \\(\\angle Q\\).\n\n\\includegraphics[width=486px]{consolidation-307868b87ae3be6b013dfd09.webp}",
+   "options": {
+    "A": "\\(48^\\circ\\)",
+    "B": "\\(50^\\circ\\)",
+    "C": "\\(60^\\circ\\)",
+    "D": "\\(72^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-307868b87ae3be6b013dfd09.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-MC-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-9f4d8fbb0fb7de5907b1d41e.webp",
+   "question": "圖中，\\(\\triangle PRQ \\sim \\triangle ZYX\\)。下列何者正確？\n\n\\includegraphics[width=622px]{consolidation-2a37b97372b17803cd73a7e5.webp}\n\n\\(\\mathrm{I}\\). \\(\\dfrac{QR}{XY} = 2\\)\n\n\\(\\mathrm{II}\\). \\(\\angle P = \\angle Z\\)\n\n\\(\\mathrm{III}\\). \\(ZX = 12\\)",
+   "options": {
+    "A": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{II}\\)",
+    "B": "只有 \\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)",
+    "C": "只有 \\(\\mathrm{I}\\) 及 \\(\\mathrm{III}\\)",
+    "D": "\\(\\mathrm{I}\\)、\\(\\mathrm{II}\\) 及 \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-2a37b97372b17803cd73a7e5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-480c05584ea69c8f204ddfb4.webp",
+   "question": "In the figure, \\(\\triangle PRQ \\sim \\triangle ZYX\\). Which of the following are true?\n\n\\includegraphics[width=658px]{consolidation-7863ee8580590892ba0964ee.webp}\n\n\\(\\mathrm{I}\\). \\(\\dfrac{QR}{XY} = 2\\)\n\n\\(\\mathrm{II}\\). \\(\\angle P = \\angle Z\\)\n\n\\(\\mathrm{III}\\). \\(ZX = 12\\)",
+   "options": {
+    "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+    "B": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+    "C": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+    "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+   },
+   "figures": [
+    "consolidation-7863ee8580590892ba0964ee.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-MC-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-6ea16a4fe7492f8d040577fb.webp",
+   "question": "圖中，\\(BCD\\) 是一條直線及 \\(\\triangle ABC \\sim \\triangle DBA\\)。若 \\(\\angle ACD = 76^\\circ\\) 及 \\(\\angle ADC = 24^\\circ\\)，則 \\(\\angle ABD =\\)\n\n\\includegraphics[width=507px]{consolidation-edfc9d9d08db628431d15fbd.webp}",
+   "options": {
+    "A": "\\(48^\\circ\\)。",
+    "B": "\\(52^\\circ\\)。",
+    "C": "\\(76^\\circ\\)。",
+    "D": "\\(80^\\circ\\)。"
+   },
+   "figures": [
+    "consolidation-edfc9d9d08db628431d15fbd.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-036ff84b68b661acae9f4f2d.webp",
+   "question": "In the figure, \\(BCD\\) is a straight line and \\(\\triangle ABC \\sim \\triangle DBA\\). If \\(\\angle ACD = 76^\\circ\\) and \\(\\angle ADC = 24^\\circ\\), then \\(\\angle ABD =\\)\n\n\\includegraphics[width=563px]{consolidation-8a1fa739c0590ed5ece2735c.webp}",
+   "options": {
+    "A": "\\(48^\\circ\\).",
+    "B": "\\(52^\\circ\\).",
+    "C": "\\(76^\\circ\\).",
+    "D": "\\(80^\\circ\\)."
+   },
+   "figures": [
+    "consolidation-8a1fa739c0590ed5ece2735c.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-MC-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-07fb9a437d78b9985af819ba.webp",
+   "question": "圖中，\\(\\triangle PQR \\sim \\triangle PRS\\)。若 \\(\\angle PQR = 66^\\circ\\) 及 \\(\\angle RPS = 54^\\circ\\)，求 \\(\\angle QRS\\)。\n\n\\includegraphics[width=390px]{consolidation-948fd3881ad66eae9e1ca3c1.webp}",
+   "options": {
+    "A": "\\(60^\\circ\\)",
+    "B": "\\(114^\\circ\\)",
+    "C": "\\(120^\\circ\\)",
+    "D": "\\(126^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-948fd3881ad66eae9e1ca3c1.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-de1c395b38bb9447853a9e5f.webp",
+   "question": "In the figure, \\(\\triangle PQR \\sim \\triangle PRS\\). If \\(\\angle PQR = 66^\\circ\\) and \\(\\angle RPS = 54^\\circ\\), find \\(\\angle QRS\\).\n\n\\includegraphics[width=368px]{consolidation-e4bace4702bf809c0aa87654.webp}",
+   "options": {
+    "A": "\\(60^\\circ\\)",
+    "B": "\\(114^\\circ\\)",
+    "C": "\\(120^\\circ\\)",
+    "D": "\\(126^\\circ\\)"
+   },
+   "figures": [
+    "consolidation-e4bace4702bf809c0aa87654.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-MC-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-dbd609770456dc4427cfd3ba.webp",
+   "question": "圖中，\\(BECF\\) 是一條直線。\\(\\triangle ABC \\sim \\triangle DFE\\)。\\(AB = 12\\)、\\(CE = 7\\)、\\(CF = 5\\) 及 \\(DF = 9\\)。求 \\(BE\\)。\n\n\\includegraphics[width=485px]{consolidation-8c8cdc9a61bb90e2e0a22b08.webp}",
+   "options": {
+    "A": "\\(6\\)",
+    "B": "\\(9\\)",
+    "C": "\\(12\\)",
+    "D": "\\(16\\)"
+   },
+   "figures": [
+    "consolidation-8c8cdc9a61bb90e2e0a22b08.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ba231e50c29757d4a07bfb13.webp",
+   "question": "In the figure, \\(BECF\\) is a straight line. \\(\\triangle ABC \\sim \\triangle DFE\\). \\(AB = 12\\), \\(CE = 7\\), \\(CF = 5\\) and \\(DF = 9\\). Find \\(BE\\).\n\n\\includegraphics[width=495px]{consolidation-2918c6539bf4e21a99b1575d.webp}",
+   "options": {
+    "A": "\\(6\\)",
+    "B": "\\(9\\)",
+    "C": "\\(12\\)",
+    "D": "\\(16\\)"
+   },
+   "figures": [
+    "consolidation-2918c6539bf4e21a99b1575d.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S1-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-f26993fb302e49060e40e7c0.webp",
+   "question": "圖中，\\(\\triangle ABC \\sim \\triangle PRQ\\)。寫出 \\(AB\\) 的對應邊和 \\(\\angle C\\) 的對應角的名稱。\n\n\\includegraphics[width=258px]{consolidation-6ab9ed00c924b0cdaac82e2a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6ab9ed00c924b0cdaac82e2a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e0b941d2e175490c1274035f.webp",
+   "question": "In the figure, \\(\\triangle ABC \\sim \\triangle PRQ\\). Name the corresponding side of \\(AB\\) and the corresponding angle of \\(\\angle C\\).\n\n\\includegraphics[width=266px]{consolidation-cbef9e4f035d407c1e913f9f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-cbef9e4f035d407c1e913f9f.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S1-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-3e2ca89ebeb3d16946bc3e94.webp",
+   "question": "求下列各對相似三角形中的未知量。\n\n\\(\\triangle ABC \\sim \\triangle ZYX\\)\n\n\\includegraphics[width=609px]{consolidation-c36cca9acc718eede813e72a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c36cca9acc718eede813e72a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3421e4c2755ba967c2e2d2e7.webp",
+   "question": "Find the unknowns in each of the following pairs of similar triangles.\n\n\\(\\triangle ABC \\sim \\triangle ZYX\\)\n\n\\includegraphics[width=329px]{consolidation-8920a42b64295a0ef6eb988a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8920a42b64295a0ef6eb988a.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S1-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-35b079bb14eadf9c0d945259.webp",
+   "question": "求下列各對相似三角形中的未知量。\n\n\\(\\triangle ABC \\sim \\triangle RPQ\\)\n\n\\includegraphics[width=615px]{consolidation-79a53c2c7a9dff859aaf9d79.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-79a53c2c7a9dff859aaf9d79.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c51d2cb9b08ece900d99b0ec.webp",
+   "question": "Find the unknowns in each of the following pairs of similar triangles.\n\n\\(\\triangle ABC \\sim \\triangle RPQ\\)\n\n\\includegraphics[width=411px]{consolidation-bb1d4f07680b98d6ec7db53e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-bb1d4f07680b98d6ec7db53e.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S1-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-c040b1a6c2eed2b0717c88d6.webp",
+   "question": "求下列各對相似三角形中的未知量。\n\n\\(\\triangle ABC \\sim \\triangle FED\\)\n\n\\includegraphics[width=606px]{consolidation-e578f2079f4895e3a6a4768e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e578f2079f4895e3a6a4768e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3487e45d4c16d46461d57ed5.webp",
+   "question": "Find the unknowns in each of the following pairs of similar triangles.\n\n\\(\\triangle ABC \\sim \\triangle FED\\)\n\n\\includegraphics[width=405px]{consolidation-c7dfea1cbf2f8a2541da856e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c7dfea1cbf2f8a2541da856e.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S1-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-8bc90f1fb126451799f3b3f9.webp",
+   "question": "求下列各對相似三角形中的未知量。\n\n\\(\\triangle ABC \\sim \\triangle NLM\\)\n\n\\includegraphics[width=603px]{consolidation-a3490092f0663c6d82474afc.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a3490092f0663c6d82474afc.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-fdda8acf289c9dd38ec560a0.webp",
+   "question": "Find the unknowns in each of the following pairs of similar triangles.\n\n\\(\\triangle ABC \\sim \\triangle NLM\\)\n\n\\includegraphics[width=403px]{consolidation-21dc8d4fb34055e80a2361ca.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-21dc8d4fb34055e80a2361ca.webp"
+   ]
+  }
+ },
+ "MIF2e-2A-1.1-S1-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-25d3d52fc2e014392106cbc8.webp",
+   "question": "求下列各對相似三角形中的未知量。\n\n\\(\\triangle ABC \\sim \\triangle QPR\\)\n\n\\includegraphics[width=605px]{consolidation-45901619327bb61a1af35544.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-45901619327bb61a1af35544.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-595e6c23ed6289e28209d01f.webp",
+   "question": "Find the unknowns in each of the following pairs of similar triangles.\n\n\\(\\triangle ABC \\sim \\triangle QPR\\)\n\n\\includegraphics[width=404px]{consolidation-0f475a620dfbc60cc56c51b1.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-0f475a620dfbc60cc56c51b1.webp"
+   ]
+  }
+ }
+}

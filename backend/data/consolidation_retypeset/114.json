@@ -1,0 +1,198 @@
+{
+ "C3B-07-S2-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-8d1d9e88bc123c053c0dd9a6.webp",
+   "question": "一個直立圓錐的底直徑是 \\(7\\text{ m}\\)，它的高是 \\(12\\text{ m}\\)。求該圓錐的總表面面積，答案以 \\(\\pi\\) 表示。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-30f6dd3427a62a7084ea316e.webp",
+   "question": "The base diameter of a right circular cone is \\(7\\text{ m}\\) and its height is \\(12\\text{ m}\\). Find the total surface area of the circular cone in terms of \\(\\pi\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S2-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-28af41ceb87ae137d415abdf.webp",
+   "question": "一個直立圓錐底部的圓周是 \\(18\\pi\\text{ cm}\\)，它的高是 \\(40\\text{ cm}\\)。求該圓錐的總表面面積，答案以 \\(\\pi\\) 表示。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-3d10454fefb02c660c1d9f9c.webp",
+   "question": "The base circumference of a right circular cone is \\(18\\pi\\text{ cm}\\) and its height is \\(40\\text{ cm}\\). Find the total surface area of the circular cone in terms of \\(\\pi\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S2-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-37b39c3788573386342749ed.webp",
+   "question": "一個直立圓錐的曲面面積和底半徑分別是 \\(65\\pi\\text{ m}^2\\) 和 \\(5\\text{ m}\\)。求該圓錐的高。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-0b383b1e18e8e733792b5f5c.webp",
+   "question": "The curved surface area and the base radius of a right circular cone are \\(65\\pi\\text{ m}^2\\) and \\(5\\text{ m}\\) respectively. Find the height of the circular cone.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S2-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-32a6783ad2d0d631260cab5c.webp",
+   "question": "一個直立圓錐的總表面面積和曲面面積分別是 \\(1296\\pi\\text{ cm}^2\\) 和 \\(1040\\pi\\text{ cm}^2\\)。\n\n(a) 求該圓錐的底半徑。\n\n(b) 求該圓錐的高。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-8efdc5b5afbc0f6fcf7c33f1.webp",
+   "question": "The total surface area and the curved surface area of a right circular cone are \\(1296\\pi\\text{ cm}^2\\) and \\(1040\\pi\\text{ cm}^2\\) respectively.\n\n(a) Find the base radius of the circular cone.\n\n(b) Find the height of the circular cone.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-07-S2-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-2ce8af079ce735f1d7265990.webp",
+   "question": "圖中所示為一個直立平截頭體 \\(ABCD\\)。該平截頭體上底和下底的半徑分別是 \\(8\\text{ cm}\\) 和 \\(12\\text{ cm}\\)。已知 \\(VN = 18\\text{ cm}\\) 和 \\(VM = 27\\text{ cm}\\)。求該平截頭體的體積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=210px]{consolidation-8d4ed0f4ef04c23e55d1e714.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8d4ed0f4ef04c23e55d1e714.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e3d7259e571132555fa2bab3.webp",
+   "question": "The figure shows a right frustum \\(ABCD\\). The radii of the upper base and the lower base of the frustum are \\(8\\text{ cm}\\) and \\(12\\text{ cm}\\) respectively. It is given that \\(VN = 18\\text{ cm}\\) and \\(VM = 27\\text{ cm}\\). Find the volume of the frustum in terms of \\(\\pi\\).\n\n\\includegraphics[width=200px]{consolidation-5395a725eed022cec9ab60ff.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5395a725eed022cec9ab60ff.webp"
+   ]
+  }
+ },
+ "C3B-07-S2-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-403cdaa608a60cc671f9a631.webp",
+   "question": "求以下各直立圓錐的體積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=155px]{consolidation-f071406574ce91e470c7394f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f071406574ce91e470c7394f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0fc924ffed9cf011962373e5.webp",
+   "question": "Find the volume of each of the following right circular cones in terms of \\(\\pi\\).\n\n\\includegraphics[width=155px]{consolidation-1e1ddf88d0358046a7aa5a30.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1e1ddf88d0358046a7aa5a30.webp"
+   ]
+  }
+ },
+ "C3B-07-S2-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-e968ab95b5374f9fa49ba388.webp",
+   "question": "圖中所示為一個直立平截頭體 \\(PQRS\\)。該平截頭體上底和下底的半徑分別是 \\(21\\text{ m}\\) 和 \\(15\\text{ m}\\)。已知 \\(VN = 30\\text{ m}\\) 和 \\(MN = 12\\text{ m}\\)。求該平截頭體的體積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=210px]{consolidation-33dee612173a2db982e5c33b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-33dee612173a2db982e5c33b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8dd4e1d68ba97b242dd92fe8.webp",
+   "question": "The figure shows a right frustum \\(PQRS\\). The radii of the upper base and the lower base of the frustum are \\(21\\text{ m}\\) and \\(15\\text{ m}\\) respectively. It is given that \\(VN = 30\\text{ m}\\) and \\(MN = 12\\text{ m}\\). Find the volume of the frustum in terms of \\(\\pi\\).\n\n\\includegraphics[width=210px]{consolidation-a5dfc6b15d204604a1fe137e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-a5dfc6b15d204604a1fe137e.webp"
+   ]
+  }
+ },
+ "C3B-07-S2-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-b010ae1dfea7f8c67cc659f6.webp",
+   "question": "圖中所示為一個底半徑是 \\(6\\text{ cm}\\) 的直立圓錐。該圓錐的總表面面積是 \\(90\\pi\\text{ cm}^2\\)。\n\n\\includegraphics[width=123px]{consolidation-ce8a3471c28b2827cf001958.webp}\n\n(a) 求該圓錐的斜高。\n\n(b) 求該圓錐的體積。",
+   "options": null,
+   "figures": [
+    "consolidation-ce8a3471c28b2827cf001958.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-32974a21372fc5dcae39a593.webp",
+   "question": "The figure shows a right circular cone of base radius \\(6\\text{ cm}\\). The total surface area of the circular cone is \\(90\\pi\\text{ cm}^2\\).\n\n\\includegraphics[width=123px]{consolidation-97c23c984a9bfdcc947fdb5f.webp}\n\n(a) Find the slant height of the circular cone.\n\n(b) Find the volume of the circular cone.",
+   "options": null,
+   "figures": [
+    "consolidation-97c23c984a9bfdcc947fdb5f.webp"
+   ]
+  }
+ },
+ "C3B-07-S2-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-7729682f96e7b14c0a20fd7b.webp",
+   "question": "圖中所示為一個斜高是 \\(1.2\\text{ m}\\) 的直立圓錐。該圓錐的曲面面積是 \\(0.6\\pi\\text{ m}^2\\)。求該圓錐的體積。\n\n\\includegraphics[width=144px]{consolidation-afac6f357bdd6f8fc133aa7b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-afac6f357bdd6f8fc133aa7b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1f4b17f1a8b4898509aa6918.webp",
+   "question": "The figure shows a right circular cone of slant height \\(1.2\\text{ m}\\). The curved surface area of the circular cone is \\(0.6\\pi\\text{ m}^2\\). Find the volume of the circular cone.\n\n\\includegraphics[width=141px]{consolidation-72533059a26a749cde9ec94f.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-72533059a26a749cde9ec94f.webp"
+   ]
+  }
+ },
+ "C3B-07-S2-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-9a1630e6b2838a4780848dfc.webp",
+   "question": "圖中，\\(\\triangle PQR\\) 是一個直角三角形，其中 \\(PR = 9.7\\text{ m}\\) 和 \\(QR = 6.5\\text{ m}\\)。三角形以 \\(QR\\) 為軸旋轉 \\(360^\\circ\\)，形成一個直立圓錐。\n\n\\includegraphics[width=116px]{consolidation-bc9929aca61b416aa6dec1d7.webp}\n\n(a) 求所形成的圓錐的底半徑。\n\n(b) 求所形成的圓錐的體積。",
+   "options": null,
+   "figures": [
+    "consolidation-bc9929aca61b416aa6dec1d7.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-af9e54762244cc34bffc72f5.webp",
+   "question": "In the figure, \\(\\triangle PQR\\) is a right-angled triangle with \\(PR = 9.7\\text{ m}\\) and \\(QR = 6.5\\text{ m}\\). The triangle is rotated about \\(QR\\) through \\(360^\\circ\\) to form a right circular cone.\n\n\\includegraphics[width=113px]{consolidation-234a506f0e68f089d9daef6f.webp}\n\n(a) Find the base radius of the circular cone formed.\n\n(b) Find the volume of the circular cone formed.",
+   "options": null,
+   "figures": [
+    "consolidation-234a506f0e68f089d9daef6f.webp"
+   ]
+  }
+ },
+ "C3B-07-S2-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-3aa2b807cac6e827f837f86e.webp",
+   "question": "圖中，\\(\\triangle ABC\\) 是一個直角三角形，其中 \\(AB = 12\\text{ cm}\\) 和 \\(BC = 11.9\\text{ cm}\\)。三角形以 \\(BC\\) 為軸旋轉 \\(360^\\circ\\)，形成一個直立圓錐。\n\n\\includegraphics[width=127px]{consolidation-a147be34beccca3db53a7394.webp}\n\n(a) 求所形成的圓錐的斜高。\n\n(b) 求所形成的圓錐的總表面面積，答案以 \\(\\pi\\) 表示。",
+   "options": null,
+   "figures": [
+    "consolidation-a147be34beccca3db53a7394.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-318dee68924d88a0848f8813.webp",
+   "question": "In the figure, \\(\\triangle ABC\\) is a right-angled triangle with \\(AB = 12\\text{ cm}\\) and \\(BC = 11.9\\text{ cm}\\). The triangle is rotated about \\(BC\\) through \\(360^\\circ\\) to form a right circular cone.\n\n\\includegraphics[width=127px]{consolidation-ff18474bd89cb6baaf31f516.webp}\n\n(a) Find the slant height of the circular cone formed.\n\n(b) Find the total surface area of the circular cone formed in terms of \\(\\pi\\).",
+   "options": null,
+   "figures": [
+    "consolidation-ff18474bd89cb6baaf31f516.webp"
+   ]
+  }
+ },
+ "C3B-07-S2-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-9f57c28b14a4e8ed96e4d84e.webp",
+   "question": "一個直立圓錐的體積和高分別是 \\(96\\pi\\text{ cm}^3\\) 和 \\(8\\text{ cm}\\)。求該圓錐的總表面面積。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-3514b4f73e4f173cda46a97b.webp",
+   "question": "The volume and the height of a right circular cone are \\(96\\pi\\text{ cm}^3\\) and \\(8\\text{ cm}\\) respectively. Find the total surface area of the circular cone.",
+   "options": null,
+   "figures": []
+  }
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "C3B-08-S1-Q27": {
+  "zh-HK": {
+   "replaces": "consolidation-b7490e54cd81ba4947fefb2e.webp",
+   "question": "\\includegraphics[width=144px]{consolidation-b63c4498fab96481d62d13f6.webp}\n\n圖中，一把長 \\(300\\text{ cm}\\) 的梯子 \\(AB\\) 斜倚在一堵直立的牆壁上，梯子與水平地面成 \\(70^\\circ\\) 角。如圖所示，梯子下滑至 \\(A'B'\\) 的新位置，而現在梯子與水平地面成 \\(40^\\circ\\) 角。求 \\(A\\) 與 \\(A'\\) 之間的距離，答案須準確至三位有效數字。",
+   "options": {
+    "A": "\\(74.3\\text{ cm}\\)",
+    "B": "\\(86.4\\text{ cm}\\)",
+    "C": "\\(89.1\\text{ cm}\\)",
+    "D": "\\(92.2\\text{ cm}\\)"
+   },
+   "figures": [
+    "consolidation-b63c4498fab96481d62d13f6.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c8dbc17de6d1acb182bf4d60.webp",
+   "question": "\\includegraphics[width=140px]{consolidation-a312dd19bfc80ae7009a8254.webp}\n\nIn the figure, a ladder \\(AB\\) of length \\(300\\text{ cm}\\) leans against a vertical wall and makes an angle of \\(70^\\circ\\) with the horizontal ground. The ladder slides down as shown to new position \\(A'B'\\) and makes an angle of \\(40^\\circ\\) with the horizontal ground. Find the distance between \\(A\\) and \\(A'\\) correct to \\(3\\) significant figures.",
+   "options": {
+    "A": "\\(74.3\\text{ cm}\\)",
+    "B": "\\(86.4\\text{ cm}\\)",
+    "C": "\\(89.1\\text{ cm}\\)",
+    "D": "\\(92.2\\text{ cm}\\)"
+   },
+   "figures": [
+    "consolidation-a312dd19bfc80ae7009a8254.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q3": {
+  "zh-HK": {
+   "replaces": "consolidation-1d18d31060b27ecab5badf2d.webp",
+   "question": "\\includegraphics[width=163px]{consolidation-9d61606e2d247341b03c8dfe.webp}\n\n圖中，\\(PQ\\) 是一根位於水平地面上的直立柱子。\\(R\\) 是地面上的一點，它與柱子的底部 \\(Q\\) 之間的距離是 \\(2.5\\text{ m}\\)。工人用一條鐵線把柱子的頂部 \\(P\\) 連接到 \\(R\\)。求柱子的高度。",
+   "options": null,
+   "figures": [
+    "consolidation-9d61606e2d247341b03c8dfe.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f4fd2b7e8828f4df6e6adc41.webp",
+   "question": "\\includegraphics[width=167px]{consolidation-b2611ba57c65ee39f18be772.webp}\n\nIn the figure, \\(PQ\\) is a vertical pole standing on a horizontal ground. \\(R\\) is a point on the ground \\(2.5\\text{ m}\\) away from the foot \\(Q\\) of the pole. A wire is used to connect the top \\(P\\) of the pole to \\(R\\). Find the height of the pole.",
+   "options": null,
+   "figures": [
+    "consolidation-b2611ba57c65ee39f18be772.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q4": {
+  "zh-HK": {
+   "replaces": "consolidation-23ab259299d8cd0743b66fdb.webp",
+   "question": "\\includegraphics[width=156px]{consolidation-48e79b2460e11aaf8f47ac0e.webp}\n\n圖中，\\(AB\\) 是一根位於水平地面上的直立柱子。用一條長 \\(250\\text{ cm}\\) 的繩子把一個飄浮在空中的氣球 \\(C\\) 連接到柱子的底部 \\(B\\)。已知繩子保持拉緊的狀態，並與柱子成 \\(28^\\circ\\) 角。求氣球離地面的高度。",
+   "options": null,
+   "figures": [
+    "consolidation-48e79b2460e11aaf8f47ac0e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9e408a2aac781901b10b4d28.webp",
+   "question": "\\includegraphics[width=163px]{consolidation-e77fdfea4a9f273077fb29cc.webp}\n\nIn the figure, \\(AB\\) is a vertical post standing on a horizontal ground. A balloon \\(C\\) is floating in the air and it is tied to the bottom \\(B\\) of the post by a string of length \\(250\\text{ cm}\\). It is given that the string is taut and it makes an angle of \\(28^\\circ\\) with the post. Find the height of the balloon above the ground.",
+   "options": null,
+   "figures": [
+    "consolidation-e77fdfea4a9f273077fb29cc.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q5": {
+  "zh-HK": {
+   "replaces": "consolidation-b0d44393aa3712de667e4973.webp",
+   "question": "\\includegraphics[width=154px]{consolidation-d4530a01ff82ea998c8821a5.webp}\n\n圖中所示為一根位於水平地面上的直立柱子 \\(AB\\)。太陽光線與水平地面成 \\(55^\\circ\\) 角，而柱子在地上的影子長 \\(17\\text{ m}\\)。求柱子的高度。",
+   "options": null,
+   "figures": [
+    "consolidation-d4530a01ff82ea998c8821a5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7eaba9e473568f5dea4d9a3c.webp",
+   "question": "\\includegraphics[width=154px]{consolidation-c96104e3bd3dac9253d162e2.webp}\n\nThe figure shows a vertical pole \\(AB\\) standing on a horizontal ground. The sun ray makes an angle of \\(55^\\circ\\) with the horizontal ground and the pole casts a shadow of \\(17\\text{ m}\\) on the ground. Find the height of the pole.",
+   "options": null,
+   "figures": [
+    "consolidation-c96104e3bd3dac9253d162e2.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-79c9863c97a142c12152d105.webp",
+   "question": "\\includegraphics[width=132px]{consolidation-8646f2ad1bd98b5f45c53189.webp}\n\n圖中所示為一個掛牆書架的底板 \\(PQ\\)。該底板固定於一堵直立牆壁的 \\(P\\) 點上，並以一條長 \\(20\\text{ cm}\\) 的鐵線 \\(QR\\) 繫至牆壁上的一點 \\(R\\)，其中 \\(R\\) 位於 \\(P\\) 的上方。若鐵線與牆壁成 \\(58^\\circ\\) 角，求底板 \\(PQ\\) 的闊度。",
+   "options": null,
+   "figures": [
+    "consolidation-8646f2ad1bd98b5f45c53189.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c0a7b6a24761defec4debcf9.webp",
+   "question": "\\includegraphics[width=136px]{consolidation-c3582f2a1680caee355220ec.webp}\n\nThe figure shows a shelf board \\(PQ\\) fixed to a vertical wall at \\(P\\) by a wire \\(QR\\) of length \\(20\\text{ cm}\\), where \\(R\\) is a point above \\(P\\) on the wall. If the wire makes an angle of \\(58^\\circ\\) with the wall, find the width \\(PQ\\) of the shelf board.",
+   "options": null,
+   "figures": [
+    "consolidation-c3582f2a1680caee355220ec.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-46b42f60cfdcfab124794753.webp",
+   "question": "\\includegraphics[width=167px]{consolidation-6dc9e810eb874f1f04845e70.webp}\n\n圖中，\\(AB\\) 是一根放置在水平地面上，長 \\(75\\text{ cm}\\) 的棍子。用一條鐵線繫著棍子的端點 \\(B\\)，並把棍子拉起，使 \\(B\\) 移至 \\(C\\)。棍子與地面成 \\(56^\\circ\\) 角。求 \\(C\\) 離水平地面的高度。",
+   "options": null,
+   "figures": [
+    "consolidation-6dc9e810eb874f1f04845e70.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c2bb443f7878d4edb07d7aea.webp",
+   "question": "\\includegraphics[width=181px]{consolidation-3b4aff3b17c961ec1199371f.webp}\n\nIn the figure, \\(AB\\) is a stick of length \\(75\\text{ cm}\\) and it is placed on a horizontal ground. The stick is hoisted by a wire fixed at endpoint \\(B\\). The wire is pulled up and \\(B\\) moves to \\(C\\). After that, the stick makes an angle of \\(56^\\circ\\) with the horizontal ground. Find the height of \\(C\\) above the horizontal ground.",
+   "options": null,
+   "figures": [
+    "consolidation-3b4aff3b17c961ec1199371f.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-2bbe42f6f7a631f00a525e0f.webp",
+   "question": "\\includegraphics[width=181px]{consolidation-47ff26a981f36e1e3f5368d6.webp}\n\n一間房子的前門有四個高度均是 \\(13\\text{ cm}\\) 的梯級。工人把一塊直的木板放置於地面與梯級之間，造成一個斜道。斜道與水平地面成 \\(27^\\circ\\) 角。為安全起見，置於梯級頂部的木板留有額外 \\(12\\text{ cm}\\) 的長度。求木板的長度。",
+   "options": null,
+   "figures": [
+    "consolidation-47ff26a981f36e1e3f5368d6.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1deaf55a82ed31809c02f06c.webp",
+   "question": "\\includegraphics[width=182px]{consolidation-7edd059e8b7cd7f5de621f84.webp}\n\nThere are four stair steps of uniform height \\(13\\text{ cm}\\) at the front door of a house. A straight plank is placed to bridge the horizontal ground and the top of the stairs to make a ramp. The ramp makes an angle of \\(27^\\circ\\) with the horizontal ground. For safety reason, an excess length of \\(12\\text{ cm}\\) of the plank is allowed at the top of the stair. Find the length of the plank.",
+   "options": null,
+   "figures": [
+    "consolidation-7edd059e8b7cd7f5de621f84.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-5b6447521a9364f2bbe73495.webp",
+   "question": "\\includegraphics[width=153px]{consolidation-d9c93f8968295fe18d6a63b0.webp}\n\n\\underline{俊樂}想在一個高 \\(20\\text{ cm}\\) 的梯級上放置一塊直的木板以供輪椅使用者使用。為安全起見，木板與地面所形成的角不能夠大於 \\(20^\\circ\\)。他宣稱使用一塊長 \\(50\\text{ cm}\\) 的木板便可。他是否正確？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-d9c93f8968295fe18d6a63b0.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-159b36f181f6e8e314495073.webp",
+   "question": "\\includegraphics[width=153px]{consolidation-84fe038f080b0d5af8053e0a.webp}\n\nAndy wants to place a straight plank to bridge the ground and a \\(20\\text{ cm}\\) height stair for wheelchair user. For safety reason, the plank should never make an angle greater than \\(20^\\circ\\) with the horizontal ground. He claims that a \\(50\\text{ cm}\\) straight plank can be used to bridge the ground and the stair. Is he correct? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-84fe038f080b0d5af8053e0a.webp"
+   ]
+  }
+ },
+ "C3B-08-S2-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-bbc88cfdab85df46dddf85f0.webp",
+   "question": "求以下各題中 \\(AB\\) 的傾角。\n\n\\includegraphics[width=172px]{consolidation-e672ecddadda6889a2858e4b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e672ecddadda6889a2858e4b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b5c5551386fa3051a2f0b626.webp",
+   "question": "Find the inclination of \\(AB\\) in each of the following.\n\n\\includegraphics[width=172px]{consolidation-c7e60a9807bda206e111c173.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-c7e60a9807bda206e111c173.webp"
+   ]
+  }
+ },
+ "C3B-08-S2-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-f4e8ed9ff3ddb75a8c0f58dd.webp",
+   "question": "\\includegraphics[width=226px]{consolidation-67336190859d200e9fb4e3f6.webp}\n\n圖中所示為一條斜路 \\(AB\\)。\n\n\\quad \\textbf{(a)} 求 \\(AB\\) 的斜率，答案以 \\(1 : n\\) 的形式表示。\n\n\\quad \\textbf{(b)} 求 \\(AB\\) 的傾角。",
+   "options": null,
+   "figures": [
+    "consolidation-67336190859d200e9fb4e3f6.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-30abad7f0173f65288c16fc7.webp",
+   "question": "\\includegraphics[width=223px]{consolidation-1c12deb9bbec83217ad13361.webp}\n\nThe figure shows an inclined road \\(AB\\).\n\n\\quad \\textbf{(a)} Find the gradient of \\(AB\\) in the form \\(1 : n\\).\n\n\\quad \\textbf{(b)} Find the inclination of \\(AB\\).",
+   "options": null,
+   "figures": [
+    "consolidation-1c12deb9bbec83217ad13361.webp"
+   ]
+  }
+ },
+ "C3B-08-S2-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-77038c4af34dc75e38e5049e.webp",
+   "question": "\\underline{偉聲}駕車沿一條道路上坡。他的汽車顯示他於該道路上所移動的距離是 \\(63\\text{ km}\\)。地圖則顯示他所移動的水平距離是 \\(58\\text{ km}\\)。該道路的傾角是多少？",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-764ecef6ff9a5964a0cc5576.webp",
+   "question": "Ryan drove up a road. His car measured that he had driven on the road for a distance of \\(63\\text{ km}\\). The map indicated that he had moved a horizontal distance of \\(58\\text{ km}\\). What is the inclination of the road?",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-08-S2-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-966db62ce7ea1707985c1d5a.webp",
+   "question": "一條高架鐵路某部分的軌跡由海平面上 \\(200\\text{ m}\\) 的位置往下走至海平面上 \\(170\\text{ m}\\) 的位置。若該段路軌的水平距離是 \\(360\\text{ m}\\)，求該段路軌的斜率，答案以分數形式表示，並須化至最簡分數。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-cfeb472b55ecc0551980b617.webp",
+   "question": "A section of an elevated railway track goes down from a vertical level of \\(200\\text{ m}\\) to \\(170\\text{ m}\\) above sea level. If the horizontal distance along this section of the track is \\(360\\text{ m}\\), find the gradient of this section of the track in the form of a fraction. (Give the answer in its simplest form.)",
+   "options": null,
+   "figures": []
+  }
+ }
+}

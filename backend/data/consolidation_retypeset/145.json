@@ -1,0 +1,186 @@
+{
+ "C3B-09-S4-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-79c11bdb9c8a47976aab31c5.webp",
+   "question": "以下各題中，\\(M\\) 是線段 \\(PQ\\) 的中點。求 \\(P\\) 的坐標。\n\n\\textbf{(a)}\\quad \\(M(7, -1)\\)，\\(Q(10, 6)\\)\n\n\\textbf{(b)}\\quad \\(M(0, 2)\\)，\\(Q(-5, 4)\\)\n\n\\textbf{(c)}\\quad \\(M(-3, 4)\\)，\\(Q(-10, -5)\\)\n\n\\textbf{(d)}\\quad \\(M(26, -13)\\)，\\(Q(-91, 65)\\)\n\n\\textbf{(e)}\\quad \\(M(0, 0)\\)，\\(Q(-12, 22)\\)\n\n\\textbf{(f)}\\quad \\(M(8, 8)\\)，\\(Q(-10, 16)\\)",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-4028e0723fcdc59d841060d4.webp",
+   "question": "In each of the following, \\(M\\) is the mid-point of the line segment \\(PQ\\). Find the coordinates of \\(P\\).\n\n\\textbf{(a)}\\quad \\(M(7, -1)\\), \\(Q(10, 6)\\)\n\n\\textbf{(b)}\\quad \\(M(0, 2)\\), \\(Q(-5, 4)\\)\n\n\\textbf{(c)}\\quad \\(M(-3, 4)\\), \\(Q(-10, -5)\\)\n\n\\textbf{(d)}\\quad \\(M(26, -13)\\), \\(Q(-91, 65)\\)\n\n\\textbf{(e)}\\quad \\(M(0, 0)\\), \\(Q(-12, 22)\\)\n\n\\textbf{(f)}\\quad \\(M(8, 8)\\), \\(Q(-10, 16)\\)",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S4-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-e0bc0277dbad0742bf7f400a.webp",
+   "question": "把 \\(A(7, -21)\\) 繞原點 \\(O\\) 按逆時針方向旋轉 \\(180^\\circ\\) 至 \\(B\\)。某人宣稱 \\(O\\) 是 \\(AB\\) 的中點。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-b9b7ef8739fe0fc3acc37fad.webp",
+   "question": "\\(A(7, -21)\\) is rotated anticlockwise about the origin \\(O\\) through \\(180^\\circ\\) to \\(B\\). Someone claims that \\(O\\) is the mid-point of \\(AB\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S4-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-4aaae0cae83e5b262c7a3307.webp",
+   "question": "點 \\(P(-10, -7)\\)、\\(Q\\) 和 \\(R(0, -3)\\) 位於同一直線上。已知 \\(Q\\) 是 \\(PR\\) 的中點。\n\n\\textbf{(a)}\\quad 求 \\(Q\\) 的坐標。\n\n\\textbf{(b)}\\quad 延長 \\(QR\\) 至點 \\(S\\) 使 \\(PQ : QR : RS = 1 : 1 : 1\\)。求 \\(S\\) 的坐標。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-d7033cb515543b03cccb4fa2.webp",
+   "question": "The points \\(P(-10, -7)\\), \\(Q\\) and \\(R(0, -3)\\) lie on a straight line. It is given that \\(Q\\) is the mid-point of \\(PR\\).\n\n\\textbf{(a)}\\quad Find the coordinates of \\(Q\\).\n\n\\textbf{(b)}\\quad \\(QR\\) is extended to a point \\(S\\) such that \\(PQ : QR : RS = 1 : 1 : 1\\). Find the coordinates of \\(S\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S4-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-dd75174a25a5c87c2049df2f.webp",
+   "question": "已知點 \\(A\\) 和 \\(B\\) 的坐標分別是 \\((-7, a)\\) 和 \\((b, 23)\\)，其中 \\(a\\) 和 \\(b\\) 是常數。\\(M(-3, 6)\\) 是線段 \\(AB\\) 的中點。求 \\(a\\) 和 \\(b\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-c2b752b60cbb4758638db4b3.webp",
+   "question": "The coordinates of points \\(A\\) and \\(B\\) are \\((-7, a)\\) and \\((b, 23)\\) respectively, where \\(a\\) and \\(b\\) are constants. \\(M(-3, 6)\\) is the mid-point of the line segment \\(AB\\). Find the values of \\(a\\) and \\(b\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S4-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-bd76965ac99f5c10197e3365.webp",
+   "question": "已知點 \\(U\\) 和 \\(V\\) 的坐標分別是 \\((7u, -5v)\\) 和 \\((2, -29)\\)，其中 \\(u\\) 和 \\(v\\) 是常數。\\(M(8, -7)\\) 是線段 \\(UV\\) 的中點。求 \\(u\\) 和 \\(v\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-81c78947a35041523b98143c.webp",
+   "question": "The coordinates of points \\(U\\) and \\(V\\) are \\((7u, -5v)\\) and \\((2, -29)\\) respectively, where \\(u\\) and \\(v\\) are constants. \\(M(8, -7)\\) is the mid-point of the line segment \\(UV\\). Find the values of \\(u\\) and \\(v\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S4-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-8e41331d58a0f876d92c1ce0.webp",
+   "question": "圖中，\\(HIJK\\) 是一個平行四邊形。它的兩條對角線 \\(HJ\\) 與 \\(IK\\) 相交於點 \\(M(-1, 2)\\)。點 \\(H\\) 和 \\(I\\) 的坐標分別是 \\((-4, 7)\\) 和 \\((-9, -1)\\)。求 \\(J\\) 和 \\(K\\) 的坐標。\n\n\\includegraphics[width=166px]{consolidation-aff758fd8843de34bb7eacee.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-aff758fd8843de34bb7eacee.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7ea39b2cfca5560c840ff7d7.webp",
+   "question": "In the figure, \\(HIJK\\) is a parallelogram. Its diagonals \\(HJ\\) and \\(IK\\) intersect at point \\(M(-1, 2)\\). The coordinates of points \\(H\\) and \\(I\\) are \\((-4, 7)\\) and \\((-9, -1)\\) respectively. Find the coordinates of \\(J\\) and \\(K\\).\n\n\\includegraphics[width=171px]{consolidation-b55bd31ddfca5a1ef74dbd4e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b55bd31ddfca5a1ef74dbd4e.webp"
+   ]
+  }
+ },
+ "C3B-09-S4-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-f70a59c3eb1c297d83a4b9bd.webp",
+   "question": "點 \\(A(-9, 7)\\)、\\(B(5h, 0)\\)、\\(C(-3, 1)\\) 和 \\(D(h, k)\\) 是菱形 \\(ABCD\\) 的頂點。它的兩條對角線 \\(AC\\) 與 \\(BD\\) 相交於點 \\(E\\)。\n\n\\textbf{(a)}\\quad 求 \\(E\\) 的坐標。\n\n\\textbf{(b)}\\quad 求 \\(h\\) 和 \\(k\\) 的值。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-1f879449b886fac59e72090b.webp",
+   "question": "The points \\(A(-9, 7)\\), \\(B(5h, 0)\\), \\(C(-3, 1)\\) and \\(D(h, k)\\) are the vertices of rhombus \\(ABCD\\). Its diagonals \\(AC\\) and \\(BD\\) intersect at point \\(E\\).\n\n\\textbf{(a)}\\quad Find the coordinates of \\(E\\).\n\n\\textbf{(b)}\\quad Find the values of \\(h\\) and \\(k\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S4-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-b116a39112bd8053d56f7a45.webp",
+   "question": "已知點 \\(A\\) 和 \\(B\\) 的坐標分別是 \\((-8, 3k)\\) 和 \\((12, 8k)\\)，其中 \\(k\\) 是常數。\\(M\\) 是線段 \\(AB\\) 的中點。若 \\(AB\\) 的斜率是 \\(-\\dfrac{1}{2}\\)，求 \\(M\\) 的坐標。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-c319de9ca5af5816c699f536.webp",
+   "question": "The coordinates of points \\(A\\) and \\(B\\) are \\((-8, 3k)\\) and \\((12, 8k)\\) respectively, where \\(k\\) is a constant. \\(M\\) is the mid-point of the line segment \\(AB\\). If the slope of \\(AB\\) is \\(-\\dfrac{1}{2}\\), find the coordinates of \\(M\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S4-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-2e7954104a9ac3ff867566c5.webp",
+   "question": "已知點 \\(R\\) 和 \\(S\\) 的坐標分別是 \\((k + 7, 3k - 4)\\) 和 \\((1 - 2k, k + 5)\\)，其中 \\(k\\) 是常數。\\(L\\) 是一條通過線段 \\(RS\\) 的中點 \\(M\\) 的直線，且 \\(L \\perp RS\\)。若 \\(L\\) 的斜率是 \\(5\\)，求 \\(M\\) 的坐標。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-b442c63b1a6715f808a6179b.webp",
+   "question": "The coordinates of points \\(R\\) and \\(S\\) are \\((k + 7, 3k - 4)\\) and \\((1 - 2k, k + 5)\\) respectively, where \\(k\\) is a constant. \\(L\\) is a straight line passing through the mid-point \\(M\\) of the line segment \\(RS\\), and \\(L \\perp RS\\). If the slope of \\(L\\) is \\(5\\), find the coordinates of \\(M\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-09-S4-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-4b77622443fa5bde00739f27.webp",
+   "question": "圖中，\\(HIJK\\) 是一個正方形。它的兩條對角線 \\(HJ\\) 與 \\(IK\\) 相交於點 \\(M\\)。已知點 \\(J\\) 和 \\(M\\) 的坐標分別是 \\((-5, 0)\\) 和 \\((0, -2)\\)，且 \\(HI\\) 的斜率是 \\(\\dfrac{3}{7}\\)。求 \\(H\\)、\\(I\\) 和 \\(K\\) 的坐標。\n\n\\includegraphics[width=168px]{consolidation-2de186eb19b0e803f9e689a9.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-2de186eb19b0e803f9e689a9.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3eb78d891c7c5350acf35d0c.webp",
+   "question": "In the figure, \\(HIJK\\) is a square. Its diagonals \\(HJ\\) and \\(IK\\) intersect at point \\(M\\). It is given that the coordinates of points \\(J\\) and \\(M\\) are \\((-5, 0)\\) and \\((0, -2)\\) respectively and the slope of \\(HI\\) is \\(\\dfrac{3}{7}\\). Find the coordinates of \\(H\\), \\(I\\) and \\(K\\).\n\n\\includegraphics[width=170px]{consolidation-3e3a588278caa086b8c257b0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-3e3a588278caa086b8c257b0.webp"
+   ]
+  }
+ },
+ "C3B-09-S4-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-9ace80c077400d624d104036.webp",
+   "question": "以下各題中，\\(M\\) 是線段 \\(AB\\) 的中點。求 \\(M\\) 的坐標。\n\n\\includegraphics[width=220px]{consolidation-8929f40b804c10de47fb2956.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-8929f40b804c10de47fb2956.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7a9b5ebc929248bb1d985231.webp",
+   "question": "In each of the following, \\(M\\) is the mid-point of the line segment \\(AB\\). Find the coordinates of \\(M\\).\n\n\\includegraphics[width=220px]{consolidation-256b354004c85b8435549269.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-256b354004c85b8435549269.webp"
+   ]
+  }
+ },
+ "C3B-09-S4-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-e502d2c3d9ae5006b7dc0107.webp",
+   "question": "圖中，\\(ABCD\\) 是一個長方形。它的兩條對角線 \\(AC\\) 與 \\(BD\\) 相交於點 \\(M\\)。已知點 \\(A\\) 和 \\(C\\) 的坐標分別是 \\((-4, -6)\\) 和 \\((14, 8)\\)，且 \\(AD\\) 的斜率是 \\(\\dfrac{1}{5}\\)。求 \\(M\\)、\\(B\\) 和 \\(D\\) 的坐標。\n\n\\includegraphics[width=231px]{consolidation-b6135432d1422817db67252e.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b6135432d1422817db67252e.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e58c7bc50455eb9ae2994c29.webp",
+   "question": "In the figure, \\(ABCD\\) is a rectangle. Its diagonals \\(AC\\) and \\(BD\\) intersect at point \\(M\\). It is given that the coordinates of points \\(A\\) and \\(C\\) are \\((-4, -6)\\) and \\((14, 8)\\) respectively and the slope of \\(AD\\) is \\(\\dfrac{1}{5}\\). Find the coordinates of \\(M\\), \\(B\\) and \\(D\\).\n\n\\includegraphics[width=231px]{consolidation-e2b91622f3c13aaa6cf6e939.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-e2b91622f3c13aaa6cf6e939.webp"
+   ]
+  }
+ }
+}

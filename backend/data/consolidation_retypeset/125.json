@@ -1,0 +1,268 @@
+{
+ "C3B-08-S1-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-ee7edbc2641952b56b8b34d9.webp",
+   "question": "\\includegraphics[width=493px]{consolidation-8a4530e22efdcc69aff62362.webp}\n\n圖 I 中，用來連接 \\(AB\\) 和 \\(CD\\) 兩根固定在地面上的直立柱子的彈簧 \\(AC\\) 長 \\(76\\text{ cm}\\)。如圖 II 所示，在該彈簧的中點 \\(M\\) 處懸掛一件重物後，彈簧的長度延伸了 \\(10\\text{ cm}\\)。求 \\(\\theta\\) 的值。",
+   "options": null,
+   "figures": [
+    "consolidation-8a4530e22efdcc69aff62362.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-ff4e2db41aa51ea91643e985.webp",
+   "question": "\\includegraphics[width=493px]{consolidation-1add33e0e21d6b17e653f949.webp}\n\nFigure I shows a spring \\(AC\\) of length \\(76\\text{ cm}\\) used to connect two fixed vertical poles \\(AB\\) and \\(CD\\). A star is hung at the mid-point \\(M\\) of the spring and the length of the spring is extended by \\(10\\text{ cm}\\), as shown in Figure II. Find \\(\\theta\\).",
+   "options": null,
+   "figures": [
+    "consolidation-1add33e0e21d6b17e653f949.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-1e291784549cd0a983cd68e9.webp",
+   "question": "\\includegraphics[width=149px]{consolidation-4c3294df60b7f974f815ba30.webp}\n\n\\(AB\\) 是一個長 \\(30\\text{ cm}\\) 的掛牆書架的底板，它固定於一堵直立牆壁的 \\(B\\) 點上。底板由一塊直的木板 \\(CD\\) 支撐著，其中 \\(C\\) 是牆壁上的一點，而 \\(D\\) 是底板上的一點。若 \\(AD : DB = 2 : 3\\)，而 \\(CD\\) 與牆壁成 \\(55^\\circ\\) 角，求木板 \\(CD\\) 的長度。",
+   "options": null,
+   "figures": [
+    "consolidation-4c3294df60b7f974f815ba30.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-29ceb0dbf469a11764cd1115.webp",
+   "question": "\\includegraphics[width=149px]{consolidation-15567c1626c119850f374a44.webp}\n\nIn the figure, \\(AB\\) is a shelf board of \\(30\\text{ cm}\\) long and it is fixed to a vertical wall at \\(B\\). The shelf board is supported by a plank, which is fixed from a point \\(C\\) on the wall to the point \\(D\\) on the shelf board. If \\(AD : DB = 2 : 3\\) and the plank \\(CD\\) makes an angle of \\(55^\\circ\\) with the wall, find the length of the plank \\(CD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-15567c1626c119850f374a44.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-c977f6f3e240b0bb3ba70b70.webp",
+   "question": "\\includegraphics[width=172px]{consolidation-b621011236c2a4209c630633.webp}\n\n\\underline{偉成}由 \\(PQ\\) 上的 \\(A\\) 點沿直線跑至 \\(RS\\) 上的 \\(B\\) 點，然後再沿直線跑至角落 \\(P\\)。若 \\(A\\) 與 \\(P\\) 相距 \\(12\\text{ m}\\)，且 \\(PB\\) 與 \\(PS\\) 成 \\(33^\\circ\\) 角，求\\underline{偉成}所跑的距離。",
+   "options": null,
+   "figures": [
+    "consolidation-b621011236c2a4209c630633.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-45e06f3ce67ddb056f5d067a.webp",
+   "question": "\\includegraphics[width=154px]{consolidation-94a74fc74457e205c286b974.webp}\n\nThe figure shows a rectangular basketball court \\(PQRS\\) of length \\(28\\text{ m}\\). John starts at a point \\(A\\) on \\(PQ\\) and runs in a straight path to a point \\(B\\) on \\(RS\\), then runs in a straight path to corner \\(P\\). If \\(A\\) is \\(12\\text{ m}\\) apart from \\(P\\) and \\(PB\\) makes an angle of \\(33^\\circ\\) with \\(PS\\), find the total distance that John has run.",
+   "options": null,
+   "figures": [
+    "consolidation-94a74fc74457e205c286b974.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-bd727c4230c2c0dc496cb413.webp",
+   "question": "\\includegraphics[width=184px]{consolidation-bfa75b69da2650a0c54514f6.webp}\n\n從一張長方形紙剪出一個四邊形 \\(PQRS\\)。已知 \\(\\angle SPQ = 32^\\circ\\)、\\(\\angle SRQ = 18^\\circ\\)、\\(PS = 8\\text{ cm}\\) 和 \\(PQ = 6\\text{ cm}\\)。求四邊形 \\(PQRS\\) 的面積。",
+   "options": null,
+   "figures": [
+    "consolidation-bfa75b69da2650a0c54514f6.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-cf2e4f79f544a82a2abc136a.webp",
+   "question": "\\includegraphics[width=192px]{consolidation-2cea3e77f9541e3433242164.webp}\n\nIn the figure, quadrilateral \\(PQRS\\) is cut out from a rectangular paper. It is given that \\(\\angle SPQ = 32^\\circ\\), \\(\\angle SRQ = 18^\\circ\\), \\(PS = 8\\text{ cm}\\) and \\(PQ = 6\\text{ cm}\\). Find the area of the quadrilateral \\(PQRS\\).",
+   "options": null,
+   "figures": [
+    "consolidation-2cea3e77f9541e3433242164.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-804cce2772aedc5587ad706f.webp",
+   "question": "\\includegraphics[width=218px]{consolidation-4e537ab31c7407785dad14f6.webp}\n\n圖中，一把長 \\(3\\text{ m}\\) 的梯子斜倚在一堵直立的牆壁上。梯子的底部 \\(B\\) 與牆壁的角落 \\(C\\) 之間的距離是 \\(1\\text{ m}\\)。求梯子與水平地面形成的 \\(\\theta\\) 角的大小。",
+   "options": null,
+   "figures": [
+    "consolidation-4e537ab31c7407785dad14f6.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b4ae1835830978e332a0f221.webp",
+   "question": "\\includegraphics[width=218px]{consolidation-fa8592f8181c63eca5ce878d.webp}\n\nIn the figure, a ladder of length \\(3\\text{ m}\\) leans against a vertical wall. The bottom \\(B\\) of the ladder is \\(1\\text{ m}\\) away from the foot \\(C\\) of the wall. Find the angle \\(\\theta\\) that the ladder makes with the horizontal ground.",
+   "options": null,
+   "figures": [
+    "consolidation-fa8592f8181c63eca5ce878d.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-4cdf3bd49a585e0dbe3e0563.webp",
+   "question": "\\includegraphics[width=206px]{consolidation-db7cb8020fc8ad2a6a7d0818.webp}\n\n圖中，\\(A\\)、\\(B\\) 和 \\(C\\) 是位於同一個水平面上的三個檢查點。志鋒於 \\(6:30\\text{ am}\\) 開始以平均速率 \\(20\\text{ km/h}\\) 由檢查點 \\(A\\) 騎單車至檢查點 \\(B\\)，並於 \\(7:00\\text{ am}\\) 到達檢查點 \\(B\\)。志鋒宣稱若他以平均速率 \\(18\\text{ km/h}\\) 由檢查點 \\(B\\) 騎單車至檢查點 \\(C\\)，他會於 \\(7:36\\text{ am}\\) 前到達檢查點 \\(C\\)。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-db7cb8020fc8ad2a6a7d0818.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d405e14d40f91710169f6311.webp",
+   "question": "\\includegraphics[width=196px]{consolidation-fffe1b485a7e4e8577342f6f.webp}\n\nIn the figure, \\(A\\), \\(B\\) and \\(C\\) are three checkpoints lying on the same horizontal ground. At \\(6:30\\text{ am}\\), Jason starts cycling from checkpoint \\(A\\) to checkpoint \\(B\\) at an average speed of \\(20\\text{ km/h}\\). He reached checkpoint \\(B\\) at \\(7:00\\text{ am}\\). He claims that if he cycles from checkpoint \\(B\\) to checkpoint \\(C\\) at an average speed of \\(18\\text{ km/h}\\), he will reach checkpoint \\(C\\) before \\(7:36\\text{ am}\\). Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-fffe1b485a7e4e8577342f6f.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-f37efee016a1238ecee9c80f.webp",
+   "question": "\\includegraphics[width=164px]{consolidation-1ba10d11c3e96afb1537bac3.webp}\n\n圖中所示為兩條完全相同的木棒 \\(AB\\) 和 \\(CD\\)。已知每條木棒的長度都是 \\(60\\text{ cm}\\)。\\(AB\\) 被平放在水平地面上，\\(CD\\) 則放在 \\(AB\\) 的中點上。剛開始時，木棒 \\(CD\\) 垂直於 \\(AB\\)。\n\n\\quad \\textbf{(a)} 求 \\(A\\) 與 \\(C\\) 之間的距離。\n\n\\quad \\textbf{(b)} 把木棒 \\(CD\\) 繞 \\(D\\) 點按順時針方向旋轉 \\(10^\\circ\\) 至 \\(C_1D\\)。\n\n\\quad\\quad \\textbf{(i)} 求 \\(A\\) 與 \\(C_1\\) 之間的距離。\n\n\\quad\\quad \\textbf{(ii)} 若把木棒 \\(C_1D\\) 繞 \\(D\\) 點按順時針方向旋轉 \\(24^\\circ\\) 至 \\(C_2D\\)，求 \\(B\\) 與 \\(C_2\\) 之間的距離。",
+   "options": null,
+   "figures": [
+    "consolidation-1ba10d11c3e96afb1537bac3.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3a8e6da8a4a7d8b82a1cc1be.webp",
+   "question": "\\includegraphics[width=152px]{consolidation-0a331ca16408e9cd8fba28c2.webp}\n\nThe figure shows two identical rods \\(AB\\) and \\(CD\\) each of length \\(60\\text{ cm}\\). \\(AB\\) is placed on a horizontal ground. \\(CD\\) is hinged at the mid-point of \\(AB\\). At the beginning, rod \\(CD\\) is perpendicular to \\(AB\\).\n\n\\quad \\textbf{(a)} Find the distance between \\(A\\) and \\(C\\).\n\n\\quad \\textbf{(b)} Rod \\(CD\\) is rotated clockwise about \\(D\\) through \\(10^\\circ\\) to \\(C_1D\\).\n\n\\quad\\quad \\textbf{(i)} Find the distance between \\(A\\) and \\(C_1\\).\n\n\\quad\\quad \\textbf{(ii)} If \\(C_1D\\) is rotated clockwise about \\(D\\) through \\(24^\\circ\\) to \\(C_2D\\), find the distance between \\(B\\) and \\(C_2\\).",
+   "options": null,
+   "figures": [
+    "consolidation-0a331ca16408e9cd8fba28c2.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-3d976677995f5c756726b1f6.webp",
+   "question": "\\includegraphics[width=188px]{consolidation-9eeac55b995bae58e1c9bb45.webp}\n\n圖中，\\(O\\)、\\(P\\) 和 \\(Q\\) 是位於公園內同一個水平面上的三個公共洗手間。已知 \\(\\angle POQ = 30^\\circ\\)、\\(\\angle PQO = 90^\\circ\\) 和 \\(OQ = 200\\text{ m}\\)。\\(O\\) 與 \\(P\\) 之間的距離是",
+   "options": {
+    "A": "\\(200\\sin 30^\\circ\\text{ m}\\)",
+    "B": "\\(200\\cos 30^\\circ\\text{ m}\\)",
+    "C": "\\(\\dfrac{200}{\\cos 30^\\circ}\\text{ m}\\)",
+    "D": "\\(\\dfrac{200}{\\sin 30^\\circ}\\text{ m}\\)"
+   },
+   "figures": [
+    "consolidation-9eeac55b995bae58e1c9bb45.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-21b76655a42d64b82bc120ec.webp",
+   "question": "\\includegraphics[width=170px]{consolidation-7dc1f7941c661b12aeb938d7.webp}\n\nIn the figure, \\(O\\), \\(P\\) and \\(Q\\) are three public toilet buildings on the same horizontal ground in a park. It is given that \\(\\angle POQ = 30^\\circ\\), \\(\\angle PQO = 90^\\circ\\) and \\(OQ = 200\\text{ m}\\). What is the distance between toilets \\(O\\) and \\(P\\)?",
+   "options": {
+    "A": "\\(200\\sin 30^\\circ\\text{ m}\\)",
+    "B": "\\(200\\cos 30^\\circ\\text{ m}\\)",
+    "C": "\\(\\dfrac{200}{\\cos 30^\\circ}\\text{ m}\\)",
+    "D": "\\(\\dfrac{200}{\\sin 30^\\circ}\\text{ m}\\)"
+   },
+   "figures": [
+    "consolidation-7dc1f7941c661b12aeb938d7.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-5c4a4f957baff401c85ea9fe.webp",
+   "question": "\\includegraphics[width=126px]{consolidation-ce1aad406b33ddeedc84f827.webp}\n\n圖中，\\(AB\\) 是一根位於水平地面上的直立柱子。工人用一條長 \\(2\\text{ m}\\) 的鐵線連接柱子的頂部 \\(A\\) 至地面上的 \\(C\\) 點，鐵線與地面成 \\(55^\\circ\\) 角。求柱子的高度，答案須準確至三位有效數字。",
+   "options": {
+    "A": "\\(1.15\\text{ m}\\)",
+    "B": "\\(1.64\\text{ m}\\)",
+    "C": "\\(2.44\\text{ m}\\)",
+    "D": "\\(3.49\\text{ m}\\)"
+   },
+   "figures": [
+    "consolidation-ce1aad406b33ddeedc84f827.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-6b16454786913c69b1891f77.webp",
+   "question": "\\includegraphics[width=133px]{consolidation-b3558a25a50f142e7fb53d97.webp}\n\nIn the figure, \\(AB\\) is a vertical pole standing on the horizontal ground. A wire of length \\(2\\text{ m}\\) is used to connect the top \\(A\\) of the pole to a point \\(C\\) on the ground. The wire makes an angle of \\(55^\\circ\\) with the ground. Find the height of the pole correct to \\(3\\) significant figures.",
+   "options": {
+    "A": "\\(1.15\\text{ m}\\)",
+    "B": "\\(1.64\\text{ m}\\)",
+    "C": "\\(2.44\\text{ m}\\)",
+    "D": "\\(3.49\\text{ m}\\)"
+   },
+   "figures": [
+    "consolidation-b3558a25a50f142e7fb53d97.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-9b0d4b1f59c4097a0ea92f4c.webp",
+   "question": "\\includegraphics[width=142px]{consolidation-7fc1a1ee919e5d0fd00a7c59.webp}\n\n圖中，\\(PQ\\) 是一根位於水平地面上的直立旗杆。太陽光線與水平地面成 \\(44^\\circ\\) 角，而旗杆在地面上的影子長 \\(5\\text{ m}\\)。求旗杆的高度，答案須準確至三位有效數字。",
+   "options": {
+    "A": "\\(3.47\\text{ m}\\)",
+    "B": "\\(3.60\\text{ m}\\)",
+    "C": "\\(4.20\\text{ m}\\)",
+    "D": "\\(4.83\\text{ m}\\)"
+   },
+   "figures": [
+    "consolidation-7fc1a1ee919e5d0fd00a7c59.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-38d3038366916db8c52cea19.webp",
+   "question": "\\includegraphics[width=163px]{consolidation-48b6aadf9e3d20afa8312218.webp}\n\nIn the figure, \\(PQ\\) is a vertical flag post standing on a horizontal ground. The sun ray makes an angle of \\(44^\\circ\\) with the horizontal ground and the post casts a shadow of \\(5\\text{ m}\\) on the ground. Find the height of the post correct to \\(3\\) significant figures.",
+   "options": {
+    "A": "\\(3.47\\text{ m}\\)",
+    "B": "\\(3.60\\text{ m}\\)",
+    "C": "\\(4.20\\text{ m}\\)",
+    "D": "\\(4.83\\text{ m}\\)"
+   },
+   "figures": [
+    "consolidation-48b6aadf9e3d20afa8312218.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-6c4b6d251ea71cbb57ae2690.webp",
+   "question": "\\includegraphics[width=133px]{consolidation-d6636f26028db1b6aca10ea5.webp}\n\n圖中，\\(A\\)、\\(B\\) 和 \\(C\\) 是位於同一個水平面上的三個小鎮。求小鎮 \\(A\\) 與小鎮 \\(C\\) 之間的距離，答案須準確至三位有效數字。",
+   "options": {
+    "A": "\\(9.97\\text{ km}\\)",
+    "B": "\\(10.1\\text{ km}\\)",
+    "C": "\\(11.2\\text{ km}\\)",
+    "D": "\\(11.5\\text{ km}\\)"
+   },
+   "figures": [
+    "consolidation-d6636f26028db1b6aca10ea5.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e7784277ae15cce681196442.webp",
+   "question": "\\includegraphics[width=126px]{consolidation-21346bda49cef11d8827e634.webp}\n\nIn the figure, \\(A\\), \\(B\\) and \\(C\\) are three towns on the same horizontal plane. Find the distance between town \\(A\\) and town \\(C\\) correct to \\(3\\) significant figures.",
+   "options": {
+    "A": "\\(9.97\\text{ km}\\)",
+    "B": "\\(10.1\\text{ km}\\)",
+    "C": "\\(11.2\\text{ km}\\)",
+    "D": "\\(11.5\\text{ km}\\)"
+   },
+   "figures": [
+    "consolidation-21346bda49cef11d8827e634.webp"
+   ]
+  }
+ },
+ "C3B-08-S1-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-15262d6107567c7461f4b5f5.webp",
+   "question": "\\includegraphics[width=190px]{consolidation-0de78bf8b8bdb9fac9afd0db.webp}\n\n圖中，\\(PQ\\) 是一根位於水平地面上的直立柱子。柱子的頂部 \\(P\\) 連接至地面上的 \\(R\\) 和 \\(S\\) 兩點。\\(QRS\\) 是一條直線。求 \\(R\\) 與 \\(S\\) 之間的距離，答案須準確至三位有效數字。",
+   "options": {
+    "A": "\\(12.9\\text{ m}\\)",
+    "B": "\\(15.7\\text{ m}\\)",
+    "C": "\\(24.3\\text{ m}\\)",
+    "D": "\\(45.7\\text{ m}\\)"
+   },
+   "figures": [
+    "consolidation-0de78bf8b8bdb9fac9afd0db.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b08222d5019c4413b88c4cef.webp",
+   "question": "\\includegraphics[width=200px]{consolidation-797e302783fadb07c7584a59.webp}\n\nIn the figure, \\(PQ\\) is a vertical pole standing on a horizontal ground. The top \\(P\\) of the pole is connected to two points \\(R\\) and \\(S\\) on the ground. \\(QRS\\) is a straight line. Find the distance between \\(R\\) and \\(S\\) correct to \\(3\\) significant figures.",
+   "options": {
+    "A": "\\(12.9\\text{ m}\\)",
+    "B": "\\(15.7\\text{ m}\\)",
+    "C": "\\(24.3\\text{ m}\\)",
+    "D": "\\(45.7\\text{ m}\\)"
+   },
+   "figures": [
+    "consolidation-797e302783fadb07c7584a59.webp"
+   ]
+  }
+ }
+}

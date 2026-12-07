@@ -1,0 +1,210 @@
+{
+ "C3B-08-S4-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-10fecd2883059445a4518249.webp",
+   "question": "圖中，\\(A\\)、\\(B\\) 和 \\(C\\) 是位於同一個水平面上的三間房子。\\(B\\) 和 \\(C\\) 分別與 \\(A\\) 等距。\\(B\\) 在 \\(A\\) 的正東方。若由 \\(A\\) 測得 \\(C\\) 的羅盤方位角是 \\(\\mathrm{S}46^\\circ\\mathrm{E}\\)，求由 \\(B\\) 測得 \\(C\\) 的真方位角。\n\n\\includegraphics[width=163px]{consolidation-7cafbbed994d8d851b41fb9b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7cafbbed994d8d851b41fb9b.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2738d012cb3fecf8938365e6.webp",
+   "question": "In the figure, \\(A\\), \\(B\\) and \\(C\\) are three houses on the same horizontal ground. \\(B\\) and \\(C\\) are equidistant from \\(A\\). \\(B\\) is due east of \\(A\\). If the compass bearing of \\(C\\) from \\(A\\) is \\(\\mathrm{S}46^\\circ\\mathrm{E}\\), find the true bearing of \\(C\\) from \\(B\\).\n\n\\includegraphics[width=165px]{consolidation-ffaccb2207e823881dd4ece2.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-ffaccb2207e823881dd4ece2.webp"
+   ]
+  }
+ },
+ "C3B-08-S4-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-1a6d70c361aa9429afd98678.webp",
+   "question": "圖中，兩輛巴士 \\(A\\) 和 \\(B\\) 均與巴士站 \\(O\\) 相距 \\(30\\text{ m}\\)。由 \\(O\\) 測得 \\(A\\) 和 \\(B\\) 的真方位角分別是 \\(124^\\circ\\) 和 \\(200^\\circ\\)。求\n\n\\includegraphics[width=169px]{consolidation-ba3263ecc6a202d3737bd112.webp}\n\n(a) 由 \\(A\\) 測得 \\(B\\) 的真方位角；\n\n(b) \\(A\\) 與 \\(B\\) 之間的距離。",
+   "options": null,
+   "figures": [
+    "consolidation-ba3263ecc6a202d3737bd112.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-b765731219978fb045d5d9a0.webp",
+   "question": "In the figure, two buses \\(A\\) and \\(B\\) are both \\(30\\text{ m}\\) from a bus stop \\(O\\). The true bearings of \\(A\\) and \\(B\\) from \\(O\\) are \\(124^\\circ\\) and \\(200^\\circ\\) respectively. Find\n\n\\includegraphics[width=183px]{consolidation-8068ddc024ae8ac294a0e1dc.webp}\n\n(a) the true bearing of \\(B\\) from \\(A\\),\n\n(b) the distance between \\(A\\) and \\(B\\).",
+   "options": null,
+   "figures": [
+    "consolidation-8068ddc024ae8ac294a0e1dc.webp"
+   ]
+  }
+ },
+ "C3B-08-S4-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-e2b9d0dff8f2510a36caa41b.webp",
+   "question": "\\(O\\)、\\(A\\) 和 \\(B\\) 是位於同一個水平面上的三點。\\(A\\) 在 \\(O\\) 的正西方，而由 \\(O\\) 測得 \\(B\\) 的羅盤方位角是 \\(\\mathrm{S}54^\\circ\\mathrm{W}\\)。已知 \\(AO = AB = 17\\text{ m}\\)。\n\n(a) 求由 \\(B\\) 測得 \\(A\\) 的羅盤方位角。\n\n(b) 求 \\(O\\) 與 \\(B\\) 之間的距離。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-5f682d2e02f0bb573a1a7272.webp",
+   "question": "\\(O\\), \\(A\\) and \\(B\\) are points on the same horizontal ground. \\(A\\) is due west of \\(O\\) and the compass bearing of \\(B\\) from \\(O\\) is \\(\\mathrm{S}54^\\circ\\mathrm{W}\\). It is given that \\(AO = AB = 17\\text{ m}\\).\n\n(a) Find the compass bearing of \\(A\\) from \\(B\\).\n\n(b) Find the distance between \\(O\\) and \\(B\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-08-S4-Q16": {
+  "zh-HK": {
+   "replaces": "consolidation-582a1ba810dec2ef47f177f1.webp",
+   "question": "圖中，\\(PQR\\) 是一個三角形的公園。由 \\(R\\) 測得 \\(Q\\) 的真方位角是 \\(252^\\circ\\)。\n\n\\includegraphics[width=155px]{consolidation-194606fb5b53dc82165288b3.webp}\n\n(a) 求由 \\(P\\) 測得 \\(Q\\) 的真方位角。\n\n(b) \\(M\\) 是公園的一個入口，位於 \\(Q\\) 和 \\(R\\) 的中點。求由 \\(P\\) 測得 \\(M\\) 的羅盤方位角。",
+   "options": null,
+   "figures": [
+    "consolidation-194606fb5b53dc82165288b3.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-bd38ce29425d4de76c1b1254.webp",
+   "question": "In the figure, \\(PQR\\) is a triangular park. The true bearing of \\(Q\\) from \\(R\\) is \\(252^\\circ\\).\n\n\\includegraphics[width=164px]{consolidation-b8ffa4486be6bc78753d365d.webp}\n\n(a) Find the true bearing of \\(Q\\) from \\(P\\).\n\n(b) \\(M\\) is the entrance of the park which is located at the midway between \\(Q\\) and \\(R\\). Find the compass bearing of \\(M\\) from \\(P\\).",
+   "options": null,
+   "figures": [
+    "consolidation-b8ffa4486be6bc78753d365d.webp"
+   ]
+  }
+ },
+ "C3B-08-S4-Q17": {
+  "zh-HK": {
+   "replaces": "consolidation-546b71ebd5f39fb17cce608b.webp",
+   "question": "圖中，\\(O\\)、\\(A\\) 和 \\(B\\) 是位於同一個水平面上的三個城市。城市 \\(A\\) 與城市 \\(O\\) 相距 \\(38\\text{ km}\\)。由城市 \\(O\\) 測得城市 \\(A\\) 和城市 \\(B\\) 的真方位角分別是 \\(024^\\circ\\) 和 \\(058^\\circ\\)。若城市 \\(B\\) 位於城市 \\(A\\) 的正東方，求城市 \\(A\\) 與城市 \\(B\\) 之間的距離。\n\n\\includegraphics[width=126px]{consolidation-88552ef166e29eb846ef1265.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-88552ef166e29eb846ef1265.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8b6fe70a9669a3c52aa2060e.webp",
+   "question": "In the figure, \\(O\\), \\(A\\) and \\(B\\) are three towns on a horizontal ground. Town \\(A\\) is \\(38\\text{ km}\\) away from town \\(O\\). The true bearings of the towns \\(A\\) and \\(B\\) from the town \\(O\\) are \\(024^\\circ\\) and \\(058^\\circ\\) respectively. If the town \\(B\\) is due east of the town \\(A\\), find the distance between the towns \\(A\\) and \\(B\\).\n\n\\includegraphics[width=132px]{consolidation-bb531ac75d5b6f10704c73c5.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-bb531ac75d5b6f10704c73c5.webp"
+   ]
+  }
+ },
+ "C3B-08-S4-Q18": {
+  "zh-HK": {
+   "replaces": "consolidation-601e580bdabadb1cd338ee33.webp",
+   "question": "圖中，子俊從他的學校 \\(A\\) 沿 \\(114^\\circ\\) 的方向走了 \\(420\\text{ m}\\) 到達他的家 \\(B\\)。\n\n\\includegraphics[width=127px]{consolidation-7e50bea787503c19b1acf157.webp}\n\n(a) 求由 \\(B\\) 測得 \\(A\\) 的真方位角。\n\n(b) \\(C\\) 是一間位於 \\(A\\) 的正南方和 \\(B\\) 的正西方的商店。假設子俊以固定的速率 \\(0.7\\text{ m/s}\\) 步行。他宣稱他能夠在 \\(14\\) 分鐘內從他的學校經過商店 \\(C\\) 步行至他的家。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-7e50bea787503c19b1acf157.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a222c12cab22613e5e4659d8.webp",
+   "question": "In the figure, Jerry walks from his school \\(A\\) in the direction \\(114^\\circ\\) for \\(420\\text{ m}\\) to his home \\(B\\).\n\n\\includegraphics[width=127px]{consolidation-5e2f6fc61c74947483387516.webp}\n\n(a) Find the true bearing of \\(A\\) from \\(B\\).\n\n(b) \\(C\\) is a shop due south of \\(A\\) and due west of \\(B\\). Suppose Jerry walks at a constant speed of \\(0.7\\text{ m/s}\\). He claims that he can walk from school to home passing through shop \\(C\\) within \\(14\\) minutes. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-5e2f6fc61c74947483387516.webp"
+   ]
+  }
+ },
+ "C3B-08-S4-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-c74870bea9b64a125c8ad84a.webp",
+   "question": "兩輛汽車同時離開停車場 \\(O\\)。一輛汽車沿 \\(\\mathrm{N}29^\\circ\\mathrm{W}\\) 的方向由 \\(O\\) 行駛 \\(149\\text{ m}\\) 至 \\(A\\) 點，而另一輛汽車則沿 \\(\\mathrm{S}43^\\circ\\mathrm{E}\\) 的方向由 \\(O\\) 行駛 \\(167\\text{ m}\\) 至 \\(B\\) 點。求\n\n\\includegraphics[width=108px]{consolidation-107b4a5856c33dbaa14d8cf8.webp}\n\n(a) \\(A\\) 與 \\(B\\) 之間的距離；\n\n(b) 由 \\(B\\) 測得 \\(A\\) 的羅盤方位角。\n\n（答案須準確至最接近的度。）",
+   "options": null,
+   "figures": [
+    "consolidation-107b4a5856c33dbaa14d8cf8.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-2ac2e8ec9bfc40bffd1ad729.webp",
+   "question": "Two cars leave the car park \\(O\\) at the same time. One car travels in the direction \\(\\mathrm{N}29^\\circ\\mathrm{W}\\) from \\(O\\) for \\(149\\text{ m}\\) to a point \\(A\\), while another car travels in the direction \\(\\mathrm{S}43^\\circ\\mathrm{E}\\) from \\(O\\) for \\(167\\text{ m}\\) to a point \\(B\\). Find\n\n\\includegraphics[width=122px]{consolidation-0df8d6405c467cd1d937a73b.webp}\n\n(a) the distance between \\(A\\) and \\(B\\),\n\n(b) the compass bearing of \\(A\\) from \\(B\\).\n\n(Give the answer correct to the nearest degree.)",
+   "options": null,
+   "figures": [
+    "consolidation-0df8d6405c467cd1d937a73b.webp"
+   ]
+  }
+ },
+ "C3B-08-S4-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-c418727eccc534fb2da7079b.webp",
+   "question": "以下各題中，求由 \\(A\\) 測得 \\(B\\) 的羅盤方位角。\n\n(a)\n\n\\includegraphics[width=103px]{consolidation-413b1c98f5730fde04378866.webp}\n\n(b)\n\n\\includegraphics[width=94px]{consolidation-54c685ef97b33acf850e45c9.webp}\n\n(c)\n\n\\includegraphics[width=97px]{consolidation-18a817cd00b33041b5679a7a.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-413b1c98f5730fde04378866.webp",
+    "consolidation-54c685ef97b33acf850e45c9.webp",
+    "consolidation-18a817cd00b33041b5679a7a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-29c49d39826bbfbc947c7d6b.webp",
+   "question": "In each of the following, find the compass bearing of \\(B\\) from \\(A\\).\n\n(a)\n\n\\includegraphics[width=105px]{consolidation-5370b5870ecf5c24d643f2bf.webp}\n\n(b)\n\n\\includegraphics[width=98px]{consolidation-6a9f06dd6eac386313379a0a.webp}\n\n(c)\n\n\\includegraphics[width=97px]{consolidation-ab428c81fc40875cfa7ec4aa.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5370b5870ecf5c24d643f2bf.webp",
+    "consolidation-6a9f06dd6eac386313379a0a.webp",
+    "consolidation-ab428c81fc40875cfa7ec4aa.webp"
+   ]
+  }
+ },
+ "C3B-08-S4-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-a7118e26441aab03585775e3.webp",
+   "question": "\\(P\\)、\\(Q\\) 和 \\(R\\) 是三棵位於同一個水平面上的樹。已知樹 \\(P\\) 位於樹 \\(Q\\) 的正北方 \\(68\\text{ m}\\) 處。另一棵樹 \\(R\\) 則位於樹 \\(Q\\) 的 \\(\\mathrm{N}20^\\circ\\mathrm{W}\\) 處。已知 \\(Q\\) 與 \\(R\\) 之間的距離是 \\(125\\text{ m}\\)。\\(R\\) 與 \\(Q\\) 哪一棵樹較接近 \\(P\\)？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-cbbf4268b237874465cb29f0.webp",
+   "question": "\\(P\\), \\(Q\\) and \\(R\\) are three trees lying on the same horizontal ground. It is given that a tree \\(P\\) is \\(68\\text{ m}\\) due north of tree \\(Q\\). Another tree \\(R\\) is in the direction \\(\\mathrm{N}20^\\circ\\mathrm{W}\\) from \\(Q\\). The distance between \\(Q\\) and \\(R\\) is \\(125\\text{ m}\\). Which tree, \\(R\\) or \\(Q\\), is closer to \\(P\\)? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-08-S4-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-cb8fc693747b1ee9d5ad6e59.webp",
+   "question": "圖中，一艘輪船 \\(C\\) 於 \\(13{:}00\\) 離開港口 \\(A\\)，並沿 \\(227^\\circ\\) 的方向以固定速率 \\(20\\text{ km/h}\\) 航行。由 \\(A\\) 測得小島 \\(B\\) 的方位是 \\(290^\\circ\\)，且它們相距 \\(14\\text{ km}\\)。\n\n\\includegraphics[width=141px]{consolidation-84c9279f0f3f2fd665bc8a9a.webp}\n\n(a) 在輪船 \\(C\\) 的航程中，求它與小島 \\(B\\) 之間的最短距離。\n\n(b) 輪船 \\(C\\) 會否於 \\(13{:}50\\) 前航行至小島 \\(B\\) 的正南方的位置？試解釋你的答案。",
+   "options": null,
+   "figures": [
+    "consolidation-84c9279f0f3f2fd665bc8a9a.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3e7594724233fd38c403699c.webp",
+   "question": "In the figure, a ship \\(C\\) leaves port \\(A\\) at \\(13{:}00\\) and sails in the direction \\(227^\\circ\\) at a constant speed of \\(20\\text{ km/h}\\). Island \\(B\\) is in the direction \\(290^\\circ\\) and at a distance of \\(14\\text{ km}\\) from port \\(A\\).\n\n\\includegraphics[width=141px]{consolidation-86b3f247f3fd237ef447ba49.webp}\n\n(a) Find the shortest distance of the ship \\(C\\) from the island \\(B\\) during its course.\n\n(b) Will the ship \\(C\\) be due south of the island \\(B\\) before \\(13{:}50\\)? Explain your answer.",
+   "options": null,
+   "figures": [
+    "consolidation-86b3f247f3fd237ef447ba49.webp"
+   ]
+  }
+ },
+ "C3B-08-S4-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-97e296f8c4a7540a728863c2.webp",
+   "question": "由小島 \\(P\\) 測得小島 \\(Q\\) 的方位是 \\(062^\\circ\\)，而兩個小島相距 \\(30\\text{ km}\\)。一艘輪船離開小島 \\(P\\)，並沿 \\(162^\\circ\\) 的方向以固定的速率 \\(12\\text{ km/h}\\) 航行。該輪船於 \\(2.5\\) 小時後抵達另一個小島 \\(R\\)。\n\n(a) 求 \\(Q\\) 與 \\(R\\) 之間的距離。\n\n(b) 求由 \\(R\\) 測得 \\(P\\) 的真方位角。\n\n(c) 該輪船抵達小島 \\(R\\) 後，它從小島 \\(R\\) 沿直線駛向小島 \\(Q\\)。在該輪船的航程中，求小島 \\(P\\) 與該輪船之間的最短距離。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-5af54e5d0ab64ff096d34b84.webp",
+   "question": "An island \\(Q\\) is \\(30\\text{ km}\\) from an island \\(P\\) and in the direction \\(062^\\circ\\) from \\(P\\). A ship leaves the island \\(P\\) and sails in the direction \\(162^\\circ\\) at a constant speed of \\(12\\text{ km/h}\\). The ship arrives at an island \\(R\\) after \\(2.5\\) hours.\n\n(a) Find the distance between \\(Q\\) and \\(R\\).\n\n(b) Find the true bearing of \\(P\\) from \\(R\\).\n\n(c) After the ship arrives at the island \\(R\\), it sails directly to the island \\(Q\\) from the island \\(R\\). Find the shortest distance of the ship from the island \\(P\\) during its course from the island \\(R\\) to the island \\(Q\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-08-S4-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-faa8dd04fafe2013f50417e2.webp",
+   "question": "如地圖所示，\\(A\\)、\\(B\\) 和 \\(C\\) 是海上的三個小島。\\(B\\) 在 \\(A\\) 的正北方 \\(25\\text{ km}\\) 處。由 \\(B\\) 測得 \\(C\\) 的方位是 \\(\\mathrm{S}76^\\circ\\mathrm{W}\\)，而由 \\(A\\) 測得 \\(C\\) 的方位是 \\(\\mathrm{N}52^\\circ\\mathrm{W}\\)。有另一個小島 \\(D\\)（沒有在地圖上顯示）在海上，使四個小島形成一個平行四邊形的四個頂點。假設小島 \\(C\\) 和 \\(D\\) 位於連接 \\(A\\) 和 \\(B\\) 的直線的同一方。\n\n\\includegraphics[width=189px]{consolidation-c85696ff04e25eaf276bddf9.webp}\n\n(a) 求 \\(D\\) 與 \\(A\\) 之間的距離的可取值。\n\n(b) 求由 \\(D\\) 測得 \\(A\\) 的羅盤方位角的可取值。\n\n（答案須準確至最接近的度。）",
+   "options": null,
+   "figures": [
+    "consolidation-c85696ff04e25eaf276bddf9.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-3341c072beebb414e366399e.webp",
+   "question": "On the map shown, \\(A\\), \\(B\\) and \\(C\\) are three islands in the sea. \\(B\\) is \\(25\\text{ km}\\) due north of \\(A\\). \\(C\\) is in the direction \\(\\mathrm{S}76^\\circ\\mathrm{W}\\) from \\(B\\) and \\(\\mathrm{N}52^\\circ\\mathrm{W}\\) from \\(A\\). There is another island \\(D\\) (which is not shown on the map) in the sea such that the four islands are the vertices of a parallelogram. Suppose that the islands \\(C\\) and \\(D\\) lie on the same side of the straight line joining \\(A\\) and \\(B\\).\n\n\\includegraphics[width=189px]{consolidation-563ef8100e1990c8ab97f156.webp}\n\n(a) Find the possible distances between \\(D\\) and \\(A\\).\n\n(b) Find the possible compass bearings of \\(A\\) from \\(D\\).\n\n(Give the answer correct to the nearest degree.)",
+   "options": null,
+   "figures": [
+    "consolidation-563ef8100e1990c8ab97f156.webp"
+   ]
+  }
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "C3B-08-S2-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-ead6ca2d55c5db02db12e4d9.webp",
+   "question": "一條道路的傾角是 \\(8^\\circ\\)。\\underline{芷晴}沿該道路騎單車上坡走了 \\(700\\text{ m}\\)。求她沿該道路騎單車所走的鉛垂距離，答案準確至最接近的 \\(\\text{m}\\)。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-fb0cc1989735f258ba7ff537.webp",
+   "question": "The inclination of a road is \\(8^\\circ\\). Cherry cycled up \\(700\\text{ m}\\) along this road. Find the vertical distance that she travelled correct to the nearest \\(\\text{m}\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-08-S2-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-f8a0da938914ea42186ebc4f.webp",
+   "question": "\\underline{卓瑩}從海平面上 \\(240\\text{ m}\\) 的一點開始，沿一條筆直的斜路騎單車上坡走了 \\(7\\text{ km}\\) 到達一個觀景台。若該斜路的傾角為 \\(6^\\circ\\)，求觀景台在海平面上的高度。（答案以 \\(\\text{m}\\) 為單位。）",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-3e041bb2ca9692b3830b92a4.webp",
+   "question": "Kary started at a point \\(240\\text{ m}\\) above the sea level and cycled up along a straight inclined trail for a distance of \\(7\\text{ km}\\) up to a scenic lookout. If the inclination of the trail is \\(6^\\circ\\), find the vertical distance of the scenic lookout above the sea level in \\(\\text{m}\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-08-S2-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-4cb4ce81825c37260a4cbe11.webp",
+   "question": "朗軒沿一條筆直的斜路往下行走。該斜路的傾角為 \\(9^\\circ\\)。若他所移動的鉛垂距離是 \\(85\\text{ m}\\)，求他沿該道路路面所行走的實際距離。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-5cfb5ef9ae304ec97c310f7b.webp",
+   "question": "Jason walks down along an inclined road. The inclination of the road is \\(9^\\circ\\). If he travels a vertical distance of \\(85\\text{ m}\\), find the distance that he walks along the road.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-08-S2-Q19": {
+  "zh-HK": {
+   "replaces": "consolidation-b234797a4884973ea0d3d774.webp",
+   "question": "圖中所示為電纜網絡的一部分，其中 \\(AB\\)、\\(BC\\) 和 \\(CD\\) 都是拉緊的電纜。求以下各電纜的傾角。\n\n\\includegraphics[width=260px]{consolidation-c0570f4d9c54c740f9d15350.webp}\n\n(a) \\(AB\\)\n\n(b) \\(BC\\)\n\n(c) \\(CD\\)",
+   "options": null,
+   "figures": [
+    "consolidation-c0570f4d9c54c740f9d15350.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-eb60dce4aa0e5cc9c64101da.webp",
+   "question": "The figure shows a network formed by cables \\(AB\\), \\(BC\\) and \\(CD\\). Assume that each of the cables in the network are taut, find the inclinations of the following cables.\n\n\\includegraphics[width=260px]{consolidation-c4021cdcfc6b1addd29d68d6.webp}\n\n(a) \\(AB\\)\n\n(b) \\(BC\\)\n\n(c) \\(CD\\)",
+   "options": null,
+   "figures": [
+    "consolidation-c4021cdcfc6b1addd29d68d6.webp"
+   ]
+  }
+ },
+ "C3B-08-S2-Q2": {
+  "zh-HK": {
+   "replaces": "consolidation-02dc23d5dd4293aedf06867f.webp",
+   "question": "求以下各題中 \\(AB\\) 的傾角。\n\n\\includegraphics[width=186px]{consolidation-1242db8775917247f333b019.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-1242db8775917247f333b019.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-f920a98da7eac851b4ff658d.webp",
+   "question": "Find the inclination of \\(AB\\) in each of the following.\n\n\\includegraphics[width=190px]{consolidation-6586e6a3984618ceb1e3fa09.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6586e6a3984618ceb1e3fa09.webp"
+   ]
+  }
+ },
+ "C3B-08-S2-Q20": {
+  "zh-HK": {
+   "replaces": "consolidation-3f2b2bb2eed5cc4ac2e1695c.webp",
+   "question": "圖中，\\(PQRS\\) 是一個平頂的小山坡的鉛垂截面。\\(PS\\) 和 \\(QR\\) 都是水平線，\\(QR\\) 的長度是 \\(50\\text{ m}\\)，而它位於 \\(PS\\) 上方 \\(4\\text{ m}\\) 的位置。若 \\(PQ\\) 和 \\(RS\\) 的傾角分別是 \\(5^\\circ\\) 和 \\(7^\\circ\\)，求 \\(PS\\) 的長度。\n\n\\includegraphics[width=413px]{consolidation-01444d1b9e822d07ab678d69.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-01444d1b9e822d07ab678d69.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-7544e2f268ffb078f0c2ce74.webp",
+   "question": "The figure shows a flat-topped platform \\(PQRS\\). \\(PS\\) and \\(QR\\) are both horizontal, the length of \\(QR\\) is \\(50\\text{ m}\\) and it is \\(4\\text{ m}\\) above \\(PS\\). If the inclination of \\(PQ\\) and \\(RS\\) are \\(5^\\circ\\) and \\(7^\\circ\\) respectively, find the length of \\(PS\\).\n\n\\includegraphics[width=410px]{consolidation-6f33b2c3de0ec1c36991e983.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-6f33b2c3de0ec1c36991e983.webp"
+   ]
+  }
+ },
+ "C3B-08-S2-Q21": {
+  "zh-HK": {
+   "replaces": "consolidation-7161b230ddf66e95b2fd13f0.webp",
+   "question": "\\underline{俊傑}沿一條斜率為 \\(1:6\\) 的斜路 \\(AB\\) 行走。然後，他沿一條水平的橋由 \\(B\\) 行至 \\(C\\)。\\(A\\)、\\(B\\) 和 \\(C\\) 位於同一個鉛垂面上。他所行走的總水平距離是 \\(130\\text{ m}\\)。求該橋的長度。\n\n\\includegraphics[width=220px]{consolidation-5e1d5fe568714817654486b0.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-5e1d5fe568714817654486b0.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-02d6284eda184aaa93855452.webp",
+   "question": "Tommy walks along an inclined road \\(AB\\) of gradient \\(1:6\\). Then he walks from \\(B\\) to \\(C\\) over a horizontal bridge. \\(A\\), \\(B\\) and \\(C\\) lie in the same vertical plane. The total horizontal distance that he had walked is \\(130\\text{ m}\\). Find the length of the bridge.\n\n\\includegraphics[width=217px]{consolidation-64b494c6317fdef06845e487.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-64b494c6317fdef06845e487.webp"
+   ]
+  }
+ },
+ "C3B-08-S2-Q22": {
+  "zh-HK": {
+   "replaces": "consolidation-f9b47bd603ada7702fad4da3.webp",
+   "question": "\\underline{頌然}沿一條筆直的道路 \\(AC\\) 向上行走，然後沿另一條筆直的道路 \\(CB\\) 向下行走。\\(A\\) 與 \\(B\\) 位於同一個水平面上。\\(C\\) 位於水平面上方 \\(110\\text{ m}\\) 的位置。已知道路 \\(AC\\) 長 \\(160\\text{ m}\\)，而道路 \\(CB\\) 長 \\(150\\text{ m}\\)。他宣稱道路 \\(CB\\) 的傾角較大。你是否同意？試解釋你的答案。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-0ed4cbffc643c2b15939b15e.webp",
+   "question": "Louis walks uphill along a straight path \\(AC\\) and then walks downhill along another straight path \\(CB\\). \\(A\\) and \\(B\\) are on the same horizontal ground. \\(C\\) is \\(110\\text{ m}\\) vertically above the horizontal ground. It is given that the path \\(AC\\) is \\(160\\text{ m}\\) long and the path \\(CB\\) is \\(150\\text{ m}\\) long. He claims that the path \\(CB\\) has a greater inclination. Do you agree? Explain your answer.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-08-S2-Q23": {
+  "zh-HK": {
+   "replaces": "consolidation-ddd17e51705f00d292945c54.webp",
+   "question": "一條道路的斜率是 \\(\\dfrac{1}{8}\\)。\n\n(a) 求該道路的傾角。\n\n(b) \\underline{詠瑤}沿該斜路所移動的水平距離是 \\(80\\text{ m}\\)。求她沿着該斜路所行走的實際距離。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-509d0310377c390c5a4d5e15.webp",
+   "question": "The gradient of a road is \\(\\dfrac{1}{8}\\).\n\n(a) Find the inclination of the road.\n\n(b) Amy travels a horizontal distance of \\(80\\text{ m}\\). Find the actual distance that she travels along the road.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-08-S2-Q24": {
+  "zh-HK": {
+   "replaces": "consolidation-574c7dad8075a74632b90a0f.webp",
+   "question": "家晴沿直路騎單車由 \\(P\\) 走到 \\(Q\\)，再由 \\(Q\\) 走到 \\(R\\)。\\(P\\)、\\(Q\\) 和 \\(R\\) 分別位於海平面之上 \\(20\\text{ m}\\)、\\(15\\text{ m}\\) 和 \\(12\\text{ m}\\) 的位置。若道路 \\(PQ\\) 和 \\(QR\\) 的斜率分別是 \\(1:6\\) 和 \\(1:8\\)，求兩條道路的總長度。",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-926e86fc380e8b94859e93df.webp",
+   "question": "Cindy cycled down along straight trails from \\(P\\) to \\(Q\\), and from \\(Q\\) to \\(R\\). \\(P\\), \\(Q\\) and \\(R\\) are \\(20\\text{ m}\\), \\(15\\text{ m}\\) and \\(12\\text{ m}\\) above the sea level respectively. If the gradient of the trails \\(PQ\\) and \\(QR\\) are \\(1:6\\) and \\(1:8\\) respectively, find the total length of the two trails.",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-08-S2-Q25": {
+  "zh-HK": {
+   "replaces": "consolidation-4c6572e49b7c62741b954fc7.webp",
+   "question": "一架纜索列車由 \\(A\\) 站沿斜路上坡至山頂 \\(P\\)。\\(A\\) 站在海平面之上 \\(130\\text{ m}\\) 的位置。已知路軌的斜率是 \\(\\dfrac{1}{4}\\)。若由 \\(A\\) 站至山頂 \\(P\\) 的路軌的長度是 \\(3\\text{ km}\\)，求山頂 \\(P\\) 在海平面之上的高度。（答案以 \\(\\text{m}\\) 為單位。）",
+   "options": null,
+   "figures": []
+  },
+  "en": {
+   "replaces": "consolidation-917a94e4f2790a4da45da6b0.webp",
+   "question": "A funicular train goes uphill along an inclined track from station \\(A\\) to peak \\(P\\). Station \\(A\\) is \\(130\\text{ m}\\) above the sea level. It is given that the gradient of the track is \\(\\dfrac{1}{4}\\). If the length of the track from station \\(A\\) to peak \\(P\\) is \\(3\\text{ km}\\), find the height of peak \\(P\\) above the sea level in \\(\\text{m}\\).",
+   "options": null,
+   "figures": []
+  }
+ },
+ "C3B-08-S2-Q26": {
+  "zh-HK": {
+   "replaces": "consolidation-6b561d03b2df8031515a86fc.webp",
+   "question": "\\underline{俊謙}沿筆直的路徑 \\(PQ\\) 和 \\(QR\\) 走上坡。已知 \\(PQ\\) 和 \\(QR\\) 的斜率分別是 \\(\\dfrac{1}{7}\\) 和 \\(\\dfrac{1}{5}\\)。路徑 \\(PQ\\) 和 \\(QR\\) 的長度分別是 \\(900\\text{ m}\\) 和 \\(1.2\\text{ km}\\)。已知 \\(P\\)、\\(Q\\) 和 \\(R\\) 位於同一個鉛垂面上。\n\n\\includegraphics[width=175px]{consolidation-ef0918b5bc0b6515490d3c7f.webp}\n\n(a) 求俊謙由 \\(P\\) 經 \\(Q\\) 行走到 \\(R\\) 所移動的鉛垂距離。（答案以 \\(\\text{m}\\) 為單位。）\n\n(b) 現打算興建一條由 \\(R\\) 通往 \\(A\\) 的新路徑，其中 \\(A\\) 與 \\(P\\) 位於同一個水平地面上。若 \\(A\\) 與 \\(R\\) 之間的距離是 \\(3\\text{ km}\\)，求這條新路徑 \\(RA\\) 的斜率，答案以 \\(\\dfrac{1}{n}\\) 的形式表示，其中 \\(n\\) 須準確至最接近的整數。",
+   "options": null,
+   "figures": [
+    "consolidation-ef0918b5bc0b6515490d3c7f.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-44cc088e7e0fa6f429bceebc.webp",
+   "question": "Ivan walks uphill along the straight hiking trails \\(PQ\\) and \\(QR\\). The gradients of the trails \\(PQ\\) and \\(QR\\) are \\(\\dfrac{1}{7}\\) and \\(\\dfrac{1}{5}\\) respectively. The lengths of the trails \\(PQ\\) and \\(QR\\) are \\(900\\text{ m}\\) and \\(1.2\\text{ km}\\) respectively. It is given that \\(P\\), \\(Q\\) and \\(R\\) lie on the same vertical plane.\n\n\\includegraphics[width=174px]{consolidation-b3849c987e997dd4e787ca63.webp}\n\n(a) Find the vertical distance travelled when Ivan walks from \\(P\\) to \\(R\\) through \\(Q\\) in \\(\\text{m}\\).\n\n(b) A new straight trail is to be constructed from \\(R\\) to \\(A\\) which is at the same horizontal level as \\(P\\). If the distance between \\(A\\) and \\(R\\) is \\(3\\text{ km}\\), find the gradient of this new trail \\(RA\\) in the form \\(\\dfrac{1}{n}\\), where \\(n\\) is correct to the nearest integer.",
+   "options": null,
+   "figures": [
+    "consolidation-b3849c987e997dd4e787ca63.webp"
+   ]
+  }
+ }
+}

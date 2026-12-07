@@ -1,0 +1,228 @@
+{
+ "C3A-04-S2-Q52": {
+  "zh-HK": {
+   "replaces": "consolidation-9981c11585c9175c024c67ba.webp",
+   "question": "圖中，\\(ABCD\\) 是一個正方形。\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。\\(F\\) 是 \\(BE\\) 上的一點。若 \\(EF = \\sqrt{3}\\) 和 \\(DE = 3\\)，則 \\(\\angle BFC =\\)\n\n\\includegraphics[width=125px]{consolidation-61ad29d9df88a0d049286743.webp}",
+   "options": {
+    "A": "\\(105^\\circ\\)。",
+    "B": "\\(115^\\circ\\)。",
+    "C": "\\(120^\\circ\\)。",
+    "D": "\\(135^\\circ\\)。"
+   },
+   "figures": [
+    "consolidation-61ad29d9df88a0d049286743.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-c9c983f9318b3349fa842fd4.webp",
+   "question": "In the figure, \\(ABCD\\) is a square. \\(AC\\) and \\(BD\\) intersect at point \\(E\\). \\(F\\) is a point lying on \\(BE\\). If \\(EF = \\sqrt{3}\\) and \\(DE = 3\\), then \\(\\angle BFC =\\)\n\n\\includegraphics[width=125px]{consolidation-3e21fd1481a0e0e4fb6449d1.webp}",
+   "options": {
+    "A": "\\(105^\\circ\\).",
+    "B": "\\(115^\\circ\\).",
+    "C": "\\(120^\\circ\\).",
+    "D": "\\(135^\\circ\\)."
+   },
+   "figures": [
+    "consolidation-3e21fd1481a0e0e4fb6449d1.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q6": {
+  "zh-HK": {
+   "replaces": "consolidation-5643e208e5632306e0f3d483.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個菱形。求未知量。\n\n\\includegraphics[width=155px]{consolidation-abd541d3b1e32273147fd2bd.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-abd541d3b1e32273147fd2bd.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-9b7b7be6309dbce013bcd236.webp",
+   "question": "In each of the following, \\(ABCD\\) is a rhombus. Find the unknown(s).\n\n\\includegraphics[width=155px]{consolidation-386d18365421cef25e662546.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-386d18365421cef25e662546.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q7": {
+  "zh-HK": {
+   "replaces": "consolidation-922e4a1b10e8b1f652e1e469.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個長方形。求未知量。\n\n\\includegraphics[width=141px]{consolidation-a75808c4ec5c43de11f149a0.webp}\n\n\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\) 點。",
+   "options": null,
+   "figures": [
+    "consolidation-a75808c4ec5c43de11f149a0.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d6edc768d80c80df25d68c68.webp",
+   "question": "In each of the following, \\(ABCD\\) is a rectangle. Find the unknown(s).\n\n\\includegraphics[width=154px]{consolidation-7c94e89d82f015b389ed5ac9.webp}\n\n\\(AC\\) and \\(BD\\) intersect at point \\(E\\).",
+   "options": null,
+   "figures": [
+    "consolidation-7c94e89d82f015b389ed5ac9.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q8": {
+  "zh-HK": {
+   "replaces": "consolidation-959e1f0f4d18cdd00b2adaaa.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個長方形。求未知量。\n\n\\includegraphics[width=92px]{consolidation-f901f6f81c1761eee1a8d93c.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-f901f6f81c1761eee1a8d93c.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-14f4e16c21dc0ece568baea0.webp",
+   "question": "In each of the following, \\(ABCD\\) is a rectangle. Find the unknown(s).\n\n\\includegraphics[width=92px]{consolidation-b3f40a98566d10d58bca3b83.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-b3f40a98566d10d58bca3b83.webp"
+   ]
+  }
+ },
+ "C3A-04-S2-Q9": {
+  "zh-HK": {
+   "replaces": "consolidation-5802e39e71ab32c0eecef32c.webp",
+   "question": "以下各題中，\\(ABCD\\) 是一個長方形。求未知量。\n\n\\includegraphics[width=154px]{consolidation-46c494c2244d69dcaa1a3461.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-46c494c2244d69dcaa1a3461.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8bb2b184306087e027d65218.webp",
+   "question": "In each of the following, \\(ABCD\\) is a rectangle. Find the unknown(s).\n\n\\includegraphics[width=154px]{consolidation-cf5a6936d8496b917470fa40.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-cf5a6936d8496b917470fa40.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q1": {
+  "zh-HK": {
+   "replaces": "consolidation-7881ba089aee98d9ac45a7c6.webp",
+   "question": "以下各題中，求未知量。\n\n\\includegraphics[width=144px]{consolidation-8b564e5236e95e58611f36ee.webp}\n\n\\(ABD\\) 和 \\(ACE\\) 都是直線。",
+   "options": null,
+   "figures": [
+    "consolidation-8b564e5236e95e58611f36ee.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-8d6a65d8732230e9ee62c200.webp",
+   "question": "In each of the following, find the unknown(s).\n\n\\includegraphics[width=140px]{consolidation-c2a831cdb8f84ca26a375a3b.webp}\n\n\\(ABD\\) and \\(ACE\\) are straight lines.",
+   "options": null,
+   "figures": [
+    "consolidation-c2a831cdb8f84ca26a375a3b.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q10": {
+  "zh-HK": {
+   "replaces": "consolidation-da1cfb130edb25d2b4504c99.webp",
+   "question": "圖中，\\(B\\) 和 \\(C\\) 分別是 \\(AD\\) 和 \\(AE\\) 的中點。求 \\(\\angle ACB\\)。\n\n\\includegraphics[width=143px]{consolidation-d66590cbe49d4cfee4092bd4.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-d66590cbe49d4cfee4092bd4.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-497f0549d866e66faa5c2615.webp",
+   "question": "In the figure, \\(B\\) and \\(C\\) are the mid-points of \\(AD\\) and \\(AE\\) respectively.\n\n\\includegraphics[width=143px]{consolidation-6955ddea9681a0d185b01789.webp}\n\nFind \\(\\angle ACB\\).",
+   "options": null,
+   "figures": [
+    "consolidation-6955ddea9681a0d185b01789.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q11": {
+  "zh-HK": {
+   "replaces": "consolidation-3999e35a11d142827e441345.webp",
+   "question": "圖中，\\(C\\) 是 \\(AE\\) 的中點。\\(D\\) 是 \\(AF\\) 和 \\(BE\\) 的中點。\n\n\\includegraphics[width=178px]{consolidation-370d6f92d6324ea5e941ddb3.webp}\n\n(a) 求 \\(CD\\)。\n\n(b) 求 \\(AB\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-370d6f92d6324ea5e941ddb3.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-d065f0a3f2d836d0b54abe72.webp",
+   "question": "In the figure, \\(C\\) is the mid-point of \\(AE\\). \\(D\\) is the mid-point of \\(AF\\) and \\(BE\\).\n\n\\includegraphics[width=178px]{consolidation-94b4345e8635bd88d93df994.webp}\n\n(a) Find \\(CD\\).\n\n(b) Find \\(AB\\).",
+   "options": null,
+   "figures": [
+    "consolidation-94b4345e8635bd88d93df994.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q12": {
+  "zh-HK": {
+   "replaces": "consolidation-6dc41cfaf0945930403bca70.webp",
+   "question": "圖中，\\(B\\) 和 \\(C\\) 分別是 \\(DE\\) 和 \\(DF\\) 的中點。\\(ABCD\\) 是一個菱形。\n\n\\includegraphics[width=158px]{consolidation-b0a2ee31c534cd27fc89c647.webp}\n\n求菱形 \\(ABCD\\) 的周界。",
+   "options": null,
+   "figures": [
+    "consolidation-b0a2ee31c534cd27fc89c647.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-0a8a133d4416229c3389197c.webp",
+   "question": "In the figure, \\(B\\) and \\(C\\) are the mid-points of \\(DE\\) and \\(DF\\) respectively. \\(ABCD\\) is a rhombus.\n\n\\includegraphics[width=158px]{consolidation-847a47b5d4f2b91ceb7d1a84.webp}\n\nFind the perimeter of the rhombus \\(ABCD\\).",
+   "options": null,
+   "figures": [
+    "consolidation-847a47b5d4f2b91ceb7d1a84.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q13": {
+  "zh-HK": {
+   "replaces": "consolidation-bda8ce6c8d06b0c39ad8e0a0.webp",
+   "question": "圖中，\\(B\\) 和 \\(G\\) 是 \\(AD\\) 上的點，使 \\(AG = BG = BD\\)。\\(F\\) 是 \\(BC\\) 的中點。\\(EFG\\) 是一條直線。已知 \\(BC \\parallel DE\\)。\n\n\\includegraphics[width=136px]{consolidation-5c11e55bd0455edd06b15c04.webp}\n\n(a) 求 \\(GF\\)。\n\n(b) 求 \\(EF\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-5c11e55bd0455edd06b15c04.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-a37226e5e6fe5eb16fe2afe6.webp",
+   "question": "In the figure, \\(B\\) and \\(G\\) are points lying on \\(AD\\) such that \\(AG = BG = BD\\). \\(F\\) is the mid-point of \\(BC\\). \\(EFG\\) is a straight line. It is given that \\(BC \\parallel DE\\).\n\n\\includegraphics[width=136px]{consolidation-4f004ad761a5bc956c78071f.webp}\n\n(a) Find \\(GF\\).\n\n(b) Find \\(EF\\).",
+   "options": null,
+   "figures": [
+    "consolidation-4f004ad761a5bc956c78071f.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q14": {
+  "zh-HK": {
+   "replaces": "consolidation-6278d465762a337c49fb2d32.webp",
+   "question": "圖中，\\(E\\)、\\(F\\) 和 \\(G\\) 分別是 \\(AC\\)、\\(BC\\) 和 \\(DE\\) 的中點。\\(ADB\\) 和 \\(DHF\\) 都是直線。已知 \\(GH \\parallel EF\\) 和 \\(AB = 24\\)。\n\n\\includegraphics[width=133px]{consolidation-0633801ef76d3dae5ceea3d2.webp}\n\n(a) 求 \\(EF\\)。\n\n(b) 求 \\(GH\\)。",
+   "options": null,
+   "figures": [
+    "consolidation-0633801ef76d3dae5ceea3d2.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-e09c164f77b9523bc08e530f.webp",
+   "question": "In the figure, \\(E\\), \\(F\\) and \\(G\\) are the mid-points of \\(AC\\), \\(BC\\) and \\(DE\\) respectively. \\(ADB\\) and \\(DHF\\) are straight lines. It is given that \\(GH \\parallel EF\\) and \\(AB = 24\\).\n\n\\includegraphics[width=133px]{consolidation-0ee091d330b4891261b3d6d2.webp}\n\n(a) Find \\(EF\\).\n\n(b) Find \\(GH\\).",
+   "options": null,
+   "figures": [
+    "consolidation-0ee091d330b4891261b3d6d2.webp"
+   ]
+  }
+ },
+ "C3A-04-S3-Q15": {
+  "zh-HK": {
+   "replaces": "consolidation-856397074d3f86b52df1a365.webp",
+   "question": "圖中，\\(AGFE\\)、\\(ABD\\)、\\(CBG\\) 和 \\(CDE\\) 都是直線。已知 \\(AG = FG = EF\\) 和 \\(CD = DE\\)。求 \\(BC : BG\\)。\n\n\\includegraphics[width=158px]{consolidation-293fa13195f085ff01fb8b40.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-293fa13195f085ff01fb8b40.webp"
+   ]
+  },
+  "en": {
+   "replaces": "consolidation-1b29c274240c5f68c865b67e.webp",
+   "question": "In the figure, \\(AGFE\\), \\(ABD\\), \\(CBG\\) and \\(CDE\\) are straight lines. It is given that \\(AG = FG = EF\\) and \\(CD = DE\\). Find \\(BC : BG\\).\n\n\\includegraphics[width=158px]{consolidation-7d1090ae523505b9138e1c4b.webp}",
+   "options": null,
+   "figures": [
+    "consolidation-7d1090ae523505b9138e1c4b.webp"
+   ]
+  }
+ }
+}
