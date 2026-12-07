@@ -7,6 +7,12 @@ const MAP_COURSES = [
     { key: 'consolidation', glyph: '360', grade: 'courseGradeJunior', title: 'courseConsolidationTitle', desc: 'courseConsolidationDesc' },
 ];
 const MAP_SECTIONS = MAP_COURSES.map(c => c.key);
+const MODULE_ZH = {
+    'Number & Algebra': '數與代數',
+    'Shape & Space': '度量、圖形與空間',
+    'Data Handling': '數據處理',
+    'Mock': '模擬試卷',
+};
 const LIST_SECTIONS = ['junior', 'senior', 'consolidation'];  // shown as module picker + topic list
 
 const KnowledgeMap = {
@@ -133,14 +139,14 @@ const KnowledgeMap = {
                 <div class="c360-books">
                     <button v-for="b in books" :key="b.name" class="c360-book" :class="{ active: b.name === activeBook.name }" @click="pickBook(b.name)">
                         <span class="c360-book-grade">{{ b.grade ? t(b.grade) : t('c360TopicCount', { n: b.topics.length }) }}</span>
-                        <span class="c360-book-name" :class="{ 'c360-book-name-long': b.name.length > 4 }">{{ b.name }}</span>
+                        <span class="c360-book-name" :class="{ 'c360-book-name-long': section !== 'consolidation' }">{{ moduleName(b.name) }}</span>
                         <span class="c360-book-count">{{ b.done }} / {{ b.total }}</span>
                         <span class="course-bar"><span :style="{ width: bankPct(b.done, b.total) + '%' }"></span></span>
                     </button>
                 </div>
                 <div v-if="activeBook.name" class="c360-panel">
                     <div class="c360-panel-head">
-                        <h3>{{ section === 'consolidation' ? t('consolidationVolume', { volume: activeBook.name }) : activeBook.name }}</h3>
+                        <h3>{{ section === 'consolidation' ? t('consolidationVolume', { volume: activeBook.name }) : moduleName(activeBook.name) }}</h3>
                         <span>{{ t(section === 'consolidation' ? 'c360BookSummary' : 'c360ModuleSummary', { n: activeBook.topics.length, done: activeBook.done, total: activeBook.total, m: activeBook.mastery }) }}</span>
                     </div>
                     <div v-for="topic in activeBook.topics" :key="topic.code" class="c360-row" :class="{ 'c360-row-empty': isEmpty(topic), 'c360-row-passed': topic.is_passed }">
@@ -272,6 +278,10 @@ const KnowledgeMap = {
         // 摸底中：估計還不穩（後驗 SD ≥ 0.5）時顯示區間而不是單一數字
         isRough(topic) {
             return topic.answered_count > 0 && topic.confidence !== 'high' && topic.mastery_high != null;
+        },
+        // Curriculum strands are stored in English; the Chinese UI shows the Hong Kong curriculum names
+        moduleName(name) {
+            return this.lang === 'en' ? name : (MODULE_ZH[name] || name);
         },
         topicName(topic) {
             return this.lang === 'en' ? topic.name_en : topic.name;
