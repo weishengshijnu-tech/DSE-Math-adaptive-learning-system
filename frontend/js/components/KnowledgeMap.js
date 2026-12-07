@@ -22,6 +22,7 @@ const KnowledgeMap = {
             pace,             // 'start' = 標準（資訊量最大）| 'easy' = 熱身（約 80% 答對）
             mockPapers: null, // { questions, minutes, years: [{ year, done }] }
             mockYear: 'mixed',
+            book: (() => { try { return localStorage.getItem('dse-360-book') || ''; } catch (e) { return ''; } })(),
             section: MAP_SECTIONS.includes(location.hash.slice(1)) ? location.hash.slice(1) : null,
         };
     },
@@ -126,10 +127,54 @@ const KnowledgeMap = {
                 </div>
             </div>
 
-            <div v-for="stg in stages.filter(x => x.key === section)" :key="stg.key" class="stage-section" :class="'stage-' + stg.key">
-            <component v-for="mod in stg.modules" :key="mod.name" :is="stg.key === 'consolidation' ? 'details' : 'div'" class="module-section">
-                <component :is="stg.key === 'consolidation' ? 'summary' : 'div'" class="module-header">
-                    <h3 class="module-title">{{ stg.key === 'consolidation' ? t('consolidationVolume', { volume: mod.name }) : mod.name }}</h3>
+            <!-- 360: pick a book, then its chapters as a list -->
+            <div v-if="section === 'consolidation'" class="c360">
+                <div class="c360-books">
+                    <button v-for="b in books" :key="b.name" class="c360-book" :class="{ active: b.name === activeBook.name }" @click="pickBook(b.name)">
+                        <span class="c360-book-grade">{{ t(b.grade) }}</span>
+                        <span class="c360-book-name">{{ b.name }}</span>
+                        <span class="c360-book-count">{{ b.done }} / {{ b.total }}</span>
+                        <span class="course-bar"><span :style="{ width: bankPct(b.done, b.total) + '%' }"></span></span>
+                    </button>
+                </div>
+                <div v-if="activeBook.name" class="c360-panel">
+                    <div class="c360-panel-head">
+                        <h3>{{ t('consolidationVolume', { volume: activeBook.name }) }}</h3>
+                        <span>{{ t('c360BookSummary', { n: activeBook.topics.length, done: activeBook.done, total: activeBook.total, m: activeBook.mastery }) }}</span>
+                    </div>
+                    <div v-for="topic in activeBook.topics" :key="topic.code" class="c360-row" :class="{ 'c360-row-empty': !topic.bank_total, 'c360-row-passed': topic.is_passed }">
+                        <span class="c360-ch">{{ topic.chapter }}</span>
+                        <span class="c360-name">
+                            <span class="c360-name-main">{{ topicName(topic) }}</span>
+                            <span v-if="lang !== 'en'" class="c360-name-en">{{ topic.name_en }}</span>
+                        </span>
+                        <span class="c360-progress">
+                            <template v-if="topic.bank_total">
+                                <span class="c360-progress-text">{{ t('bankProgress', { done: topic.bank_practiced || 0, total: topic.bank_total }) }}</span>
+                                <span class="course-bar"><span :style="{ width: bankPct(topic.bank_practiced, topic.bank_total) + '%' }"></span></span>
+                            </template>
+                        </span>
+                        <span class="c360-mastery">
+                            <template v-if="!topic.bank_total"></template>
+                            <span v-else-if="topic.is_passed" class="topic-badge badge-passed">{{ t('badgePassed') }}</span>
+                            <template v-else-if="topic.answered_count">{{ t('mastery') }} <strong>{{ (topic.mastery || 0).toFixed(0) }}%</strong></template>
+                            <template v-else>{{ t('mastery') }} {{ t('notMeasured') }}</template>
+                        </span>
+                        <span class="c360-actions">
+                            <button v-if="topic.review_due" class="btn btn-sm btn-outline" @click="$emit('start-quiz', topic.code, topic.review_due, 'review')">{{ t('reviewWrongBtn', { n: topic.review_due }) }}</button>
+                            <button v-if="topic.bank_total" class="btn btn-sm btn-primary c360-start" @click="$emit('start-quiz', topic.code, practiceCount(topic), pace)">
+                                {{ t(pace === 'easy' ? 'startWarmup' : 'startQuiz') }} ({{ practiceCount(topic) }})
+                            </button>
+                            <span v-else class="c360-none">{{ t('consolidationEmpty') }}</span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <div v-for="stg in stages.filter(x => x.key === section && x.key !== 'consolidation')" :key="stg.key" class="stage-section" :class="'stage-' + stg.key">
+            <div v-for="mod in stg.modules" :key="mod.name" class="module-section">
+                <div class="module-header">
+                    <h3 class="module-title">{{ mod.name }}</h3>
                     <div class="module-progress">
                         <span class="module-bank-label">{{ t('bankProgress', bankCounts(mod.topics)) }}</span>
                         <span class="module-mastery-label">{{ t('mastery') }} {{ moduleMastery(mod.topics) }}%</span>
@@ -138,7 +183,7 @@ const KnowledgeMap = {
                                 :style="{ width: moduleMastery(mod.topics) + '%' }"></div>
                         </div>
                     </div>
-                </component>
+                </div>
                 <div class="topic-grid">
                     <div
                         v-for="topic in mod.topics"
@@ -188,7 +233,7 @@ const KnowledgeMap = {
                         </button>
                     </div>
                 </div>
-            </component>
+            </div>
             </div>
             </template>
         </div>
@@ -215,6 +260,17 @@ const KnowledgeMap = {
                 const { done, total } = this.bankCounts(topics);
                 return { ...c, topics: topics.length, done, total, mastery: this.moduleMastery(topics) };
             });
+        },
+        books() {
+            const st = this.stages.find(x => x.key === 'consolidation');
+            return (st ? st.modules : []).map(m => {
+                const { done, total } = this.bankCounts(m.topics);
+                const grade = { 1: 'c360Grade1', 2: 'c360Grade2', 3: 'c360Grade3' }[m.name[0]] || 'courseGradeJunior';
+                return { name: m.name, topics: m.topics, done, total, grade, mastery: this.moduleMastery(m.topics) };
+            });
+        },
+        activeBook() {
+            return this.books.find(b => b.name === this.book) || this.books[0] || { topics: [] };
         },
         currentCourse() {
             return MAP_COURSES.find(c => c.key === this.section) || MAP_COURSES[0];
@@ -256,6 +312,10 @@ const KnowledgeMap = {
             else history.pushState(null, '', location.pathname + location.search);
             this.section = key;
             window.scrollTo({ top: 0 });
+        },
+        pickBook(name) {
+            this.book = name;
+            try { localStorage.setItem('dse-360-book', name); } catch (e) { /* ignore */ }
         },
         setPace(p) {
             this.pace = p;

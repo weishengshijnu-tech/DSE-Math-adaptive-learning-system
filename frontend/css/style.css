@@ -430,6 +430,93 @@ button.user-chip:hover { background: #cfe0ff; }
     .course-tiles { grid-template-columns: 1fr; gap: 16px; }
     .course-tile { min-height: 0; }
 }
+/* 360 page: book picker + chapter list */
+.c360 { --course: #b45309; --course-soft: #fffbeb; }
+.c360-books {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+}
+.c360-book {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    padding: 14px 16px 14px;
+    font: inherit;
+    text-align: left;
+    background: white;
+    border: 1px solid var(--gray-200);
+    border-radius: 14px;
+    cursor: pointer;
+    transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+.c360-book:hover { border-color: var(--course); transform: translateY(-2px); }
+.c360-book.active {
+    border-color: var(--course);
+    background: var(--course-soft);
+    box-shadow: 0 0 0 3px rgba(180, 83, 9, .12);
+}
+.c360-book-grade { font-size: .72rem; font-weight: 700; color: var(--course); letter-spacing: .05em; }
+.c360-book-name { font-size: 1.6rem; font-weight: 700; color: var(--gray-800); line-height: 1.1; }
+.c360-book-count { font-size: .78rem; color: var(--gray-500); margin-bottom: 4px; }
+.c360-panel {
+    background: white;
+    border: 1px solid var(--gray-200);
+    border-radius: 16px;
+    overflow: hidden;
+}
+.c360-panel-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 18px 22px;
+    border-bottom: 1px solid var(--gray-100);
+}
+.c360-panel-head h3 { margin: 0; font-size: 1.15rem; color: var(--course); }
+.c360-panel-head span { font-size: .85rem; color: var(--gray-500); }
+.c360-row {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1.6fr) minmax(0, 1fr) 120px auto;
+    align-items: center;
+    gap: 18px;
+    padding: 14px 22px;
+    border-bottom: 1px solid var(--gray-100);
+    transition: background .15s ease;
+}
+.c360-row:last-child { border-bottom: none; }
+.c360-row:hover { background: #fafaf9; }
+.c360-ch {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: var(--course-soft);
+    color: var(--course);
+    font-weight: 700;
+}
+.c360-name { display: flex; flex-direction: column; min-width: 0; }
+.c360-name-main { font-weight: 600; color: var(--gray-800); }
+.c360-name-en { font-size: .78rem; color: var(--gray-400); }
+.c360-progress { display: flex; flex-direction: column; gap: 6px; font-size: .8rem; color: var(--gray-500); }
+.c360-mastery { font-size: .8rem; color: var(--gray-500); }
+.c360-mastery strong { color: var(--gray-800); }
+.c360-actions { display: flex; gap: 8px; justify-content: flex-end; white-space: nowrap; }
+.c360-start { min-width: 120px; }
+.c360-none { font-size: .8rem; color: var(--gray-400); }
+.c360-row-empty .c360-ch { background: var(--gray-100); color: var(--gray-400); }
+.c360-row-empty .c360-name-main { color: var(--gray-400); }
+@media (max-width: 900px) {
+    .c360-books { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .c360-row { grid-template-columns: 36px minmax(0, 1fr) auto; gap: 10px 12px; padding: 14px 16px; }
+    .c360-progress { grid-column: 2 / -1; grid-row: 2; }
+    .c360-mastery { grid-column: 3; grid-row: 1; text-align: right; }
+    .c360-actions { grid-column: 2 / -1; justify-content: flex-start; }
+}
 .stage-section { margin-bottom: 32px; }
 .stage-header { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin: 24px 0 8px; padding-bottom: 8px; border-bottom: 2px solid var(--primary, #4f46e5); }
 .stage-title { margin: 0; font-size: 1.35rem; }
