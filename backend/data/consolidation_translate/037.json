@@ -1,0 +1,198 @@
+{
+ "C2B-09-S4-Q29": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(28 – 42)\n\\(4\\sqrt{3}+9\\sqrt{3}\\)",
+  "options": {},
+  "solution": "\\(13\\sqrt{3}\\)\n\n\\(4\\sqrt{3}+9\\sqrt{3}\\)\n=\\(13\\sqrt{3}\\)",
+  "reference_answer": "\\(13\\sqrt{3}\\)"
+ },
+ "C2B-09-S4-Q30": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(28 – 42)\n\\(\\frac{\\sqrt{63}}{4}+\\frac{\\sqrt{28}}{3}\\)",
+  "options": {},
+  "solution": "\\(\\frac{17\\sqrt{7}}{12}\\)\n\n\\(\\frac{\\sqrt{63}}{4}+\\frac{\\sqrt{28}}{3}\\)\n=\\(\\frac{\\sqrt{3^{2}\\times 7}}{4}+\\frac{\\sqrt{2^{2}\\times 7}}{3}\\)\n=\\(\\frac{\\sqrt{3^{2}}\\times \\sqrt{7}}{4}+\\frac{\\sqrt{2^{2}}\\times \\sqrt{7}}{3}\\)\n=\\(\\frac{3\\sqrt{7}}{4}+\\frac{2\\sqrt{7}}{3}\\)\n=\\(\\frac{3\\sqrt{7}}{4}\\times \\frac{3}{3}+\\frac{2\\sqrt{7}}{3}\\times \\frac{4}{4}\\)\n=\\(\\frac{9\\sqrt{7}+8\\sqrt{7}}{12}\\)\n=\\(\\frac{17\\sqrt{7}}{12}\\)",
+  "reference_answer": "\\(\\frac{17\\sqrt{7}}{12}\\)"
+ },
+ "C2B-09-S4-Q31": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(28 – 42)\n\\(\\frac{\\sqrt{20}}{7}+\\frac{\\sqrt{125}}{3}\\)",
+  "options": {},
+  "solution": "\\(\\frac{41\\sqrt{5}}{21}\\)\n\n\\(\\frac{\\sqrt{20}}{7}+\\frac{\\sqrt{125}}{3}\\)\n=\\(\\frac{\\sqrt{2^{2}\\times 5}}{7}+\\frac{\\sqrt{5^{2}\\times 5}}{3}\\)\n=\\(\\frac{\\sqrt{2^{2}}\\times \\sqrt{5}}{7}+\\frac{\\sqrt{5^{2}}\\times \\sqrt{5}}{3}\\)\n=\\(\\frac{2\\sqrt{5}}{7}+\\frac{5\\sqrt{5}}{3}\\)\n=\\(\\frac{2\\sqrt{5}}{7}\\times \\frac{3}{3}+\\frac{5\\sqrt{5}}{3}\\times \\frac{7}{7}\\)\n=\\(\\frac{6\\sqrt{5}+35\\sqrt{5}}{21}\\)\n=\\(\\frac{41\\sqrt{5}}{21}\\)",
+  "reference_answer": "\\(\\frac{41\\sqrt{5}}{21}\\)"
+ },
+ "C2B-09-S4-Q32": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(28 – 42)\n\\(\\sqrt{24}\\times \\sqrt{80}\\)",
+  "options": {},
+  "solution": "\\(8\\sqrt{30}\\)\n\n\\(\\sqrt{24}\\times \\sqrt{80}\\)\n=\\(\\sqrt{2^{2}\\times 6}\\times \\sqrt{2^{\\text{4}}\\times 5}\\)\n=\\(\\sqrt{2^{2}}\\times \\sqrt{6}\\times \\sqrt{(2^{\\text{2}})^{2}}\\times \\sqrt{5}\\)\n=\\(2\\times \\sqrt{6}\\times 2^{2}\\times \\sqrt{5}\\)\n=\\(8\\sqrt{30}\\)",
+  "reference_answer": "\\(8\\sqrt{30}\\)"
+ },
+ "C2B-09-S4-Q33": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(28 – 42)\n\\(-\\sqrt{75}\\times \\sqrt{48}\\)",
+  "options": {},
+  "solution": "\\(-60\\)\n\n\\(-\\sqrt{75}\\times \\sqrt{48}\\)\n=\\(-\\sqrt{5^{2}\\times 3}\\times \\sqrt{2^{4}\\times 3}\\)\n=\\(-\\sqrt{5^{2}}\\times \\sqrt{3}\\times \\sqrt{(2^{2})^{2}}\\times \\sqrt{3}\\)\n=\\(-5\\times \\sqrt{3}\\times 2^{2}\\times \\sqrt{3}\\)\n= –60",
+  "reference_answer": "\\(-60\\)"
+ },
+ "C2B-09-S4-Q34": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(28 – 42)\n\\(\\sqrt{2}(\\sqrt{56}-\\sqrt{14})\\)",
+  "options": {},
+  "solution": "\\(2\\sqrt{7}\\)\n\n\\(\\sqrt{2}(\\sqrt{56}-\\sqrt{14})\\)\n=\\(\\sqrt{2}(\\sqrt{2^{2}\\times 2\\times 7}-\\sqrt{2\\times 7})\\)\n=\\(\\sqrt{2}(\\sqrt{2^{2}}\\times \\sqrt{2}\\times \\sqrt{7}-\\sqrt{2}\\times \\sqrt{7})\\)\n=\\(2\\times 2\\times \\sqrt{7}-2\\times \\sqrt{7}\\)\n=\\(2\\sqrt{7}\\)",
+  "reference_answer": "\\(2\\sqrt{7}\\)"
+ },
+ "C2B-09-S4-Q35": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(28 – 42)\n\\(-\\sqrt{7}(\\sqrt{21}-\\sqrt{84})\\)",
+  "options": {},
+  "solution": "\\(7\\sqrt{3}\\)\n\n\\(-\\sqrt{7}(\\sqrt{21}-\\sqrt{84})\\)\n=\\(\\sqrt{7}(\\sqrt{84}-\\sqrt{21})\\)\n=\\(\\sqrt{7}(\\sqrt{2^{2}\\times 3\\times 7}-\\sqrt{3\\times 7})\\)\n=\\(\\sqrt{7}(\\sqrt{2^{2}}\\times \\sqrt{3}\\times \\sqrt{7}-\\sqrt{3}\\times \\sqrt{7})\\)\n=\\(2\\times 7\\times \\sqrt{3}-7\\times \\sqrt{3}\\)\n=\\(7\\sqrt{3}\\)",
+  "reference_answer": "\\(7\\sqrt{3}\\)"
+ },
+ "C2B-09-S4-Q36": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(28 – 42)\n\\((\\sqrt{7}+3)(\\sqrt{7}-3)\\)",
+  "options": {},
+  "solution": "\\(-2\\)\n\n\\((\\sqrt{7}+3)(\\sqrt{7}-3)\\)\n=\\((\\sqrt{7})^{2}-3^{2}\\)\n= 7 – 9\n= –2",
+  "reference_answer": "\\(-2\\)"
+ },
+ "C2B-09-S4-Q37": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(28 – 42)\n\\((-7+\\sqrt{11})(7+\\sqrt{11})\\)",
+  "options": {},
+  "solution": "\\(-38\\)\n\n\\((-7+\\sqrt{11})(7+\\sqrt{11})\\)\n=\\((\\sqrt{11}-7)(\\sqrt{11}+7)\\)\n=\\((\\sqrt{11})^{2}-7^{2}\\)\n= 11 – 49\n= –38",
+  "reference_answer": "\\(-38\\)"
+ },
+ "C2B-09-S4-Q38": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(28 – 42)\n\\((\\sqrt{20}+\\sqrt{5})^{2}\\)",
+  "options": {},
+  "solution": "\\(45\\)\n\n\\((\\sqrt{20}+\\sqrt{5})^{2}\\)\n=\\((\\sqrt{20})^{2}+2\\sqrt{20}\\sqrt{5}+(\\sqrt{5})^{2}\\)\n=\\(20+2\\times \\sqrt{2^{2}\\times 5}\\times \\sqrt{5}+5\\)\n=\\(20+2\\times \\sqrt{2^{2}}\\times \\sqrt{5}\\times \\sqrt{5}+5\\)\n= 20 + 2 × 2 × 5 + 5\n= 45",
+  "reference_answer": "\\(45\\)"
+ },
+ "C2B-09-S4-Q39": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(28 – 42)\n\\((\\sqrt{63}-\\sqrt{7})^{2}\\)",
+  "options": {},
+  "solution": "\\(28\\)\n\n\\((\\sqrt{63}-\\sqrt{7})^{2}\\)\n=\\((\\sqrt{63})^{2}-2\\sqrt{63}\\sqrt{7}+(\\sqrt{7})^{2}\\)\n=\\(63-2\\times \\sqrt{3^{2}\\times 7}\\times \\sqrt{7}+7\\)\n=\\(63-2\\times \\sqrt{3^{2}}\\times \\sqrt{7}\\times \\sqrt{7}+7\\)\n= 63 – 2 × 3 × 7 + 7\n= 28",
+  "reference_answer": "\\(28\\)"
+ },
+ "C2B-09-S4-Q40": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(28 – 42)\n\\(\\sqrt{8}-\\frac{3}{\\sqrt{8}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{5\\sqrt{2}}{4}\\)\n\n\\(\\sqrt{8}-\\frac{3}{\\sqrt{8}}\\)\n=\\(\\sqrt{8}\\times \\frac{8}{8}-\\frac{3}{\\sqrt{8}}\\times \\frac{\\sqrt{8}}{\\sqrt{8}}\\)\n=\\(\\frac{8\\sqrt{8}-3\\sqrt{8}}{8}\\)\n=\\(\\frac{5\\sqrt{2^{2}\\times 2}}{8}\\)\n=\\(\\frac{5\\times \\sqrt{2^{2}}\\times \\sqrt{2}}{8}\\)\n=\\(\\frac{10\\sqrt{2}}{8}\\)\n=\\(\\frac{5\\sqrt{2}}{4}\\)",
+  "reference_answer": "\\(\\frac{5\\sqrt{2}}{4}\\)"
+ },
+ "C2B-09-S4-Q41": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(28 – 42)\n\\(\\sqrt{6}-\\frac{6}{\\sqrt{6}}\\)",
+  "options": {},
+  "solution": "\\(0\\)\n\n\\(\\sqrt{6}-\\frac{6}{\\sqrt{6}}\\)\n=\\(\\sqrt{6}\\times \\frac{6}{6}-\\frac{6}{\\sqrt{6}}\\times \\frac{\\sqrt{6}}{\\sqrt{6}}\\)\n=\\(\\frac{6\\sqrt{6}-6\\sqrt{6}}{6}\\)\n= 0",
+  "reference_answer": "\\(0\\)"
+ },
+ "C2B-09-S4-Q42": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(28 – 42)\n\\(\\sqrt{24}+\\frac{10}{\\sqrt{6}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{11\\sqrt{6}}{3}\\)\n\n\\(\\sqrt{24}+\\frac{10}{\\sqrt{6}}\\)\n=\\(\\sqrt{24}\\times \\frac{6}{6}+\\frac{10}{\\sqrt{6}}\\times \\frac{\\sqrt{6}}{\\sqrt{6}}\\)\n=\\(\\frac{6\\sqrt{24}+10\\sqrt{6}}{6}\\)\n=\\(\\frac{6\\sqrt{2^{2}\\times 6}+10\\sqrt{6}}{6}\\)\n=\\(\\frac{6\\times \\sqrt{2^{2}}\\times \\sqrt{6}+10\\sqrt{6}}{6}\\)\n=\\(\\frac{12\\sqrt{6}+10\\sqrt{6}}{6}\\)\n=\\(\\frac{22\\sqrt{6}}{6}\\)\n=\\(\\frac{11\\sqrt{6}}{3}\\)",
+  "reference_answer": "\\(\\frac{11\\sqrt{6}}{3}\\)"
+ },
+ "C2B-09-S4-Q43": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(43 – 56)\n\\(\\sqrt{45}+\\sqrt{80}-\\sqrt{125}\\)",
+  "options": {},
+  "solution": "\\(2\\sqrt{5}\\)\n\n\\(\\sqrt{45}+\\sqrt{80}-\\sqrt{125}\\)\n=\\(\\sqrt{3^{2}\\times 5}+\\sqrt{(2^{2})^{2}\\times 5}-\\sqrt{5^{2}\\times 5}\\)\n=\\(\\sqrt{3^{2}}\\times \\sqrt{5}+\\sqrt{(2^{2})^{2}}\\times \\sqrt{5}-\\sqrt{5^{2}}\\times \\sqrt{5}\\)\n=\\(3\\sqrt{5}+4\\sqrt{5}-5\\sqrt{5}\\)\n=\\(2\\sqrt{5}\\)",
+  "reference_answer": "\\(2\\sqrt{5}\\)"
+ },
+ "C2B-09-S4-Q44": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(43 – 56)\n\\(\\sqrt{48}-8\\sqrt{12}+\\sqrt{75}\\)",
+  "options": {},
+  "solution": "\\(-7\\sqrt{3}\\)\n\n\\(\\sqrt{48}-8\\sqrt{12}+\\sqrt{75}\\)\n=\\(\\sqrt{(2^{2})^{2}\\times 3}-8\\sqrt{2^{2}\\times 3}+\\sqrt{5^{2}\\times 3}\\)\n=\\(\\sqrt{(2^{2})^{2}}\\times \\sqrt{3}-8\\times \\sqrt{2^{2}}\\times \\sqrt{3}+\\sqrt{5^{2}}\\times \\sqrt{3}\\)\n=\\(4\\sqrt{3}-16\\sqrt{3}+5\\sqrt{3}\\)\n=\\(-7\\sqrt{3}\\)",
+  "reference_answer": "\\(-7\\sqrt{3}\\)"
+ },
+ "C2B-09-S4-Q45": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(43 – 56)\n\\(\\frac{5\\sqrt{32}}{3}-\\frac{\\sqrt{18}}{12}-\\frac{\\sqrt{50}}{4}\\)",
+  "options": {},
+  "solution": "\\(\\frac{31\\sqrt{2}}{6}\\)\n\n\\(\\frac{5\\sqrt{32}}{3}-\\frac{\\sqrt{18}}{12}-\\frac{\\sqrt{50}}{4}\\)\n=\\(\\frac{5\\sqrt{(2^{2})^{2}\\times 2}}{3}-\\frac{\\sqrt{3^{2}\\times 2}}{12}-\\frac{\\sqrt{5^{2}\\times 2}}{4}\\)\n=\\(\\frac{5\\sqrt{(2^{2})^{2}}\\times \\sqrt{2}}{3}-\\frac{\\sqrt{3^{2}}\\times \\sqrt{2}}{12}-\\frac{\\sqrt{5^{2}}\\times \\sqrt{2}}{4}\\)\n=\\(\\frac{20\\sqrt{2}}{3}-\\frac{3\\sqrt{2}}{12}-\\frac{5\\sqrt{2}}{4}\\)\n=\\(\\frac{20\\sqrt{2}}{3}\\times \\frac{4}{4}-\\frac{3\\sqrt{2}}{12}-\\frac{5\\sqrt{2}}{4}\\times \\frac{3}{3}\\)\n=\\(\\frac{80\\sqrt{2}-3\\sqrt{2}-15\\sqrt{2}}{12}\\)\n=\\(\\frac{62\\sqrt{2}}{12}\\)\n=\\(\\frac{31\\sqrt{2}}{6}\\)",
+  "reference_answer": "\\(\\frac{31\\sqrt{2}}{6}\\)"
+ },
+ "C2B-09-S4-Q46": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(43 – 56)\n\\(\\frac{\\sqrt{44}}{4}+\\frac{9\\sqrt{99}}{2}-\\frac{\\sqrt{275}}{5}\\)",
+  "options": {},
+  "solution": "\\(13\\sqrt{11}\\)\n\n\\(\\frac{\\sqrt{44}}{4}+\\frac{9\\sqrt{99}}{2}-\\frac{\\sqrt{275}}{5}\\)\n=\\(\\frac{\\sqrt{2^{2}\\times 11}}{4}+\\frac{9\\sqrt{3^{2}\\times 11}}{2}-\\frac{\\sqrt{5^{2}\\times 11}}{5}\\)\n=\\(\\frac{\\sqrt{2^{2}}\\times \\sqrt{11}}{4}+\\frac{9\\times \\sqrt{3^{2}}\\times \\sqrt{11}}{2}-\\frac{\\sqrt{5^{2}}\\times \\sqrt{11}}{5}\\)\n=\\(\\frac{\\sqrt{11}}{2}+\\frac{27\\sqrt{11}}{2}-\\sqrt{11}\\)\n=\\(13\\sqrt{11}\\)",
+  "reference_answer": "\\(13\\sqrt{11}\\)"
+ },
+ "C2B-09-S4-Q47": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(43 – 56)\n\\(\\sqrt{18}\\times \\sqrt{6}\\times \\sqrt{108}\\)",
+  "options": {},
+  "solution": "\\(108\\)\n\n\\(\\sqrt{18}\\times \\sqrt{6}\\times \\sqrt{108}\\)\n=\\(\\sqrt{3^{2}\\times 2}\\times \\sqrt{2\\times 3}\\times \\sqrt{2^{2}\\times 3^{2}\\times 3}\\)\n=\\(\\sqrt{3^{2}}\\times \\sqrt{2}\\times \\sqrt{2}\\times \\sqrt{3}\\times \\sqrt{2^{2}}\\times \\sqrt{3^{2}}\\times \\sqrt{3}\\)\n=\\(3\\times \\sqrt{2}\\times \\sqrt{2}\\times \\sqrt{3}\\times 2\\times 3\\times \\sqrt{3}\\)\n= 108",
+  "reference_answer": "\\(108\\)"
+ },
+ "C2B-09-S4-Q48": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(43 – 56)\n\\(-\\sqrt{24}\\times \\sqrt{15}\\times \\sqrt{120}\\)",
+  "options": {},
+  "solution": "\\(-120\\sqrt{3}\\)\n\n\\(-\\sqrt{24}\\times \\sqrt{15}\\times \\sqrt{120}\\)\n=\\(-\\sqrt{2^{2}\\times 2\\times 3}\\times \\sqrt{3\\times 5}\\times \\sqrt{2^{2}\\times 2\\times 3\\times 5}\\)\n=\\(-\\sqrt{2^{2}}\\times \\sqrt{2}\\times \\sqrt{3}\\times \\sqrt{3}\\times \\sqrt{5}\\times \\sqrt{2^{2}}\\times \\sqrt{2}\\times \\sqrt{3}\\times \\sqrt{5}\\)\n=\\(-2\\times \\sqrt{2}\\times \\sqrt{3}\\times \\sqrt{3}\\times \\sqrt{5}\\times 2\\times \\sqrt{2}\\times \\sqrt{3}\\times \\sqrt{5}\\)\n=\\(-120\\sqrt{3}\\)",
+  "reference_answer": "\\(-120\\sqrt{3}\\)"
+ },
+ "C2B-09-S4-Q49": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(43 – 56)\n\\(\\frac{\\sqrt{15}\\times \\sqrt{21}}{\\sqrt{35}}\\)",
+  "options": {},
+  "solution": "\\(3\\)\n\n\\(\\frac{\\sqrt{15}\\times \\sqrt{21}}{\\sqrt{35}}\\)\n=\\(\\frac{\\sqrt{3\\times 5}\\times \\sqrt{3\\times 7}}{\\sqrt{5\\times 7}}\\)\n=\\(\\frac{\\sqrt{3}\\times \\sqrt{5}\\times \\sqrt{3}\\times \\sqrt{7}}{\\sqrt{5}\\times \\sqrt{7}}\\)\n=\\(\\sqrt{3}\\times \\sqrt{3}\\)\n= 3",
+  "reference_answer": "\\(3\\)"
+ },
+ "C2B-09-S4-Q50": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(43 – 56)\n\\(\\frac{\\sqrt{45}\\times \\sqrt{20}}{\\sqrt{50}}\\)",
+  "options": {},
+  "solution": "\\(3\\sqrt{2}\\)\n\n\\(\\frac{\\sqrt{45}\\times \\sqrt{20}}{\\sqrt{50}}\\)\n=\\(\\frac{\\sqrt{3^{2}\\times 5}\\times \\sqrt{2^{2}\\times 5}}{\\sqrt{5^{2}\\times 2}}\\)\n=\\(\\frac{\\sqrt{3^{2}}\\times \\sqrt{5}\\times \\sqrt{2^{2}}\\times \\sqrt{5}}{\\sqrt{5^{2}}\\times \\sqrt{2}}\\)\n=\\(\\frac{6}{\\sqrt{2}}\\)\n=\\(\\frac{6}{\\sqrt{2}}\\times \\frac{\\sqrt{2}}{\\sqrt{2}}\\)\n=\\(\\frac{6\\sqrt{2}}{2}\\)\n=\\(3\\sqrt{2}\\)",
+  "reference_answer": "\\(3\\sqrt{2}\\)"
+ },
+ "C2B-09-S4-Q51": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(43 – 56)\n\\(\\frac{\\sqrt{176}}{\\sqrt{52}\\times \\sqrt{11}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{2\\sqrt{13}}{13}\\)\n\n\\(\\frac{\\sqrt{176}}{\\sqrt{52}\\times \\sqrt{11}}\\)\n=\\(\\frac{\\sqrt{(2^{2})^{2}\\times 11}}{\\sqrt{2^{2}\\times 13}\\times \\sqrt{11}}\\)\n=\\(\\frac{\\sqrt{(2^{2})^{2}}\\times \\sqrt{11}}{\\sqrt{2^{2}}\\times \\sqrt{13}\\times \\sqrt{11}}\\)\n=\\(\\frac{4\\times \\sqrt{11}}{2\\times \\sqrt{13}\\times \\sqrt{11}}\\)\n=\\(\\frac{2}{\\sqrt{13}}\\)\n=\\(\\frac{2}{\\sqrt{13}}\\times \\frac{\\sqrt{13}}{\\sqrt{13}}\\)\n=\\(\\frac{2\\sqrt{13}}{13}\\)",
+  "reference_answer": "\\(\\frac{2\\sqrt{13}}{13}\\)"
+ },
+ "C2B-09-S4-Q52": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(43 – 56)\n\\(\\frac{\\sqrt{68}}{\\sqrt{8}\\times \\sqrt{17}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{\\sqrt{2}}{2}\\)\n\n\\(\\frac{\\sqrt{68}}{\\sqrt{8}\\times \\sqrt{17}}\\)\n=\\(\\frac{\\sqrt{2^{2}\\times 17}}{\\sqrt{2^{2}\\times 2}\\times \\sqrt{17}}\\)\n=\\(\\frac{\\sqrt{2^{2}}\\times \\sqrt{17}}{\\sqrt{2^{2}}\\times \\sqrt{2}\\times \\sqrt{17}}\\)\n=\\(\\frac{1}{\\sqrt{2}}\\)\n=\\(\\frac{1}{\\sqrt{2}}\\times \\frac{\\sqrt{2}}{\\sqrt{2}}\\)\n=\\(\\frac{\\sqrt{2}}{2}\\)",
+  "reference_answer": "\\(\\frac{\\sqrt{2}}{2}\\)"
+ },
+ "C2B-09-S4-Q53": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(43 – 56)\n\\(\\sqrt{28}(\\sqrt{14}-2\\sqrt{7}+2\\sqrt{2})\\)",
+  "options": {},
+  "solution": "\\(14\\sqrt{2}+4\\sqrt{14}-28\\)\n\n\\(\\sqrt{28}(\\sqrt{14}-2\\sqrt{7}+2\\sqrt{2})\\)\n=\\(\\sqrt{2^{2}\\times 7}(\\sqrt{2\\times 7}-2\\sqrt{7}+2\\sqrt{2})\\)\n=\\(\\sqrt{2^{2}}\\times \\sqrt{7}\\times (\\sqrt{2}\\times \\sqrt{7}-2\\sqrt{7}+2\\sqrt{2})\\)\n=\\(2\\times \\sqrt{7}\\times (\\sqrt{2}\\times \\sqrt{7}-2\\sqrt{7}+2\\sqrt{2})\\)\n=\\(14\\sqrt{2}-28+4\\sqrt{14}\\)\n=\\(14\\sqrt{2}+4\\sqrt{14}-28\\)",
+  "reference_answer": "\\(14\\sqrt{2}+4\\sqrt{14}-28\\)"
+ },
+ "C2B-09-S4-Q54": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(43 – 56)\n\\((\\sqrt{48}+\\sqrt{3})(\\sqrt{12}-\\sqrt{75})\\)",
+  "options": {},
+  "solution": "\\(-45\\)\n\n\\((\\sqrt{48}+\\sqrt{3})(\\sqrt{12}-\\sqrt{75})\\)\n=\\((\\sqrt{(\\text{2}^{\\text{2}})^{2}\\times 3}+\\sqrt{3})(\\sqrt{2^{2}\\times 3}-\\sqrt{5^{2}\\times 3})\\)\n=\\((\\sqrt{(2^{2})^{2}}\\times \\sqrt{3}+\\sqrt{3})(\\sqrt{2^{2}}\\times \\sqrt{3}-\\sqrt{5^{2}}\\times \\sqrt{3})\\)\n=\\((4\\sqrt{3}+\\sqrt{3})(2\\sqrt{3}-5\\sqrt{3})\\)\n=\\((5\\sqrt{3})(-3\\sqrt{3})\\)\n= –45",
+  "reference_answer": "\\(-45\\)"
+ },
+ "C2B-09-S4-Q55": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(43 – 56)\n\\(\\left( \\sqrt{3}+\\frac{3}{\\sqrt{3}} \\right)(\\sqrt{48}-\\sqrt{12})\\)",
+  "options": {},
+  "solution": "\\(12\\)\n\n\\(\\left( \\sqrt{3}+\\frac{3}{\\sqrt{3}} \\right)(\\sqrt{48}-\\sqrt{12})\\)\n=\\(\\left( \\sqrt{3}+\\frac{3}{\\sqrt{3}}\\times \\frac{\\sqrt{3}}{\\sqrt{3}} \\right)(\\sqrt{(2^{2})^{2}\\times 3}-\\sqrt{2^{2}\\times 3})\\)\n=\\((\\sqrt{3}+\\sqrt{3})(\\sqrt{(2^{2})^{2}}\\times \\sqrt{3}-\\sqrt{2^{2}}\\times \\sqrt{3})\\)\n=\\((2\\sqrt{3})(4\\sqrt{3}-2\\sqrt{3})\\)\n=\\((2\\sqrt{3})(2\\sqrt{3})\\)\n= 12",
+  "reference_answer": "\\(12\\)"
+ },
+ "C2B-09-S4-Q56": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(43 – 56)\n\\((\\sqrt{2}+\\sqrt{3}+\\sqrt{6})(\\sqrt{2}+\\sqrt{3}-\\sqrt{6})\\)",
+  "options": {},
+  "solution": "\\(2\\sqrt{6}-1\\)\n\n\\((\\sqrt{2}+\\sqrt{3}+\\sqrt{6})(\\sqrt{2}+\\sqrt{3}-\\sqrt{6})\\)\n=\\((\\sqrt{2}+\\sqrt{3})^{2}-(\\sqrt{6})^{2}\\)\n=\\((\\sqrt{2})^{2}+2\\sqrt{2}\\sqrt{3}+(\\sqrt{3})^{2}-6\\)\n=\\(2+2\\sqrt{6}+3-6\\)\n=\\(2\\sqrt{6}-1\\)",
+  "reference_answer": "\\(2\\sqrt{6}-1\\)"
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "C1A-01-S2-Q29": {
+  "language": "en",
+  "question": "What is the smallest non-zero number that is divisible by 2, 3, 4, 5, 6, 8, 9 and 10?",
+  "options": {},
+  "solution": "360",
+  "reference_answer": "\\(360\\)"
+ },
+ "C1A-01-S2-Q30": {
+  "language": "en",
+  "question": "(a) Find the prime factorisations of 28 and 42.\n(b) Suppose X is an integer that is divisible by both 28 and 42. Jason claims that X is also divisible by 84. Do you agree? Explain your answer.",
+  "options": {},
+  "solution": "(a) 28 = 2\\textsuperscript{2} × 7, 42 = 2 × 3 × 7\n(b) Agree\n\n\\(28=2^2\\times7,\\quad42=2\\times3\\times7\\)\n\n\\(\\operatorname{LCM}(28,42)=84\\)",
+  "reference_answer": "(a) \\(28=2^{2}\\times 7\\), \\(42=2\\times 3\\times 7\\)\n\n(b) Agree (\\(\\operatorname{LCM}(28,42)=84\\))"
+ },
+ "C1A-01-S2-Q31": {
+  "language": "en",
+  "question": "The length, width and height of a cuboid-shaped container are 450 cm, 300 cm and 250 cm respectively. A company plans to use this container to transport goods, and the goods will be packed in some identical cube-shaped cardboard boxes.\n(a) What is the maximum length of a side of each cardboard box?\n(b) If the length of a side of the cardboard boxes in (a) is halved, can the container be completely filled with the boxes without leaving any space? Explain your answer.",
+  "options": {},
+  "solution": "(a) 50 cm\n(b) Yes\n\n\\(\\gcd(450,300,250)=50,\\quad25\\mid450,300,250\\)",
+  "reference_answer": "(a) \\(50\\) cm\n\n(b) Yes (\\(25\\) divides \\(450\\), \\(300\\) and \\(250\\))"
+ },
+ "C1A-01-S2-Q32": {
+  "language": "en",
+  "question": "The following are the prime factorisations of two integers X and Y:\nX = a\\textsuperscript{3}bc\\textsuperscript{2} and Y = a\\textsuperscript{2}b\\textsuperscript{2}c\nwhere a, b and c are different prime numbers.\nIf the HCF and LCM of X and Y are 84 and 3528 respectively, find the value of abc.",
+  "options": {},
+  "solution": "42\n\n84 = 2\\textsuperscript{2} × 3 × 7\n3528 = 2\\textsuperscript{3} × 3\\textsuperscript{2} × 7\\textsuperscript{2}\n∵ HCF of X and Y = 84\na\\textsuperscript{2}bc = 2\\textsuperscript{2} × 3 × 7\nLCM of X and Y = 3528\na\\textsuperscript{3}b\\textsuperscript{2}c\\textsuperscript{2} = 2\\textsuperscript{3} × 3\\textsuperscript{2} × 7\\textsuperscript{2}\n∴ value of abc = 2 × 3 × 7\n= 42\n\n\\(abc=\\frac{\\operatorname{LCM}}{\\operatorname{HCF}}=\\frac{3528}{84}=42\\)",
+  "reference_answer": "\\(42\\)"
+ },
+ "C1A-01-S2-Q33": {
+  "language": "en",
+  "question": "The following are the prime factorisations of two integers P and Q:\nP = a\\textsuperscript{2}b\\textsuperscript{3}c and Q = a\\textsuperscript{3}b\\textsuperscript{2}d\nwhere a, b, c and d are different prime numbers.\nIf the HCF and LCM of P and Q are 36 and 7560 respectively, find two possible sets of values of P and Q.",
+  "options": {},
+  "solution": "P = 540, Q = 504 and P = 756, Q = 360\n\n\\(ab=6,\\quad cd=35\\)\n\n\\((P,Q)=(540,504),(756,360)\\)",
+  "reference_answer": "\\(P=540\\), \\(Q=504\\)\n\nor \\(P=756\\), \\(Q=360\\)"
+ },
+ "C1A-01-S2-Q34": {
+  "language": "en",
+  "question": "Which of the following is a prime number?",
+  "options": {
+   "A": "63",
+   "B": "77",
+   "C": "83",
+   "D": "91"
+  },
+  "solution": "C",
+  "reference_answer": null
+ },
+ "C1A-01-S2-Q35": {
+  "language": "en",
+  "question": "If 18 900 is expressed in the form of prime factorisation, we get",
+  "options": {
+   "A": "2\\textsuperscript{2} × 3\\textsuperscript{4} × 5\\textsuperscript{2}.",
+   "B": "2\\textsuperscript{2} × 3\\textsuperscript{3} × 5\\textsuperscript{2} × 7.",
+   "C": "2\\textsuperscript{3} × 3\\textsuperscript{4} × 5\\textsuperscript{2}.",
+   "D": "2\\textsuperscript{3} × 3\\textsuperscript{3} × 5\\textsuperscript{3} × 7."
+  },
+  "solution": "\\(B\\)\n\n\\(18900=2^{2}\\times 3^{3}\\times 5^{2}\\times 7\\)",
+  "reference_answer": null
+ },
+ "C1A-01-S2-Q36": {
+  "language": "en",
+  "question": "Which of the following is a common factor of 539, 847 and 882?",
+  "options": {
+   "A": "3",
+   "B": "7",
+   "C": "11",
+   "D": "17"
+  },
+  "solution": "B",
+  "reference_answer": null
+ },
+ "C1A-01-S2-Q37": {
+  "language": "en",
+  "question": "The HCF of 189, 294 and 378 is",
+  "options": {
+   "A": "3.",
+   "B": "7.",
+   "C": "3 × 7.",
+   "D": "7\\textsuperscript{2}."
+  },
+  "solution": "C\n\n\\(\\operatorname{HCF}=21\\)",
+  "reference_answer": null
+ },
+ "C1A-01-S2-Q38": {
+  "language": "en",
+  "question": "The LCM of 176, 484 and 792 is",
+  "options": {
+   "A": "2\\textsuperscript{2} × 11.",
+   "B": "2\\textsuperscript{3} × 3\\textsuperscript{2} × 11.",
+   "C": "2\\textsuperscript{4} × 11\\textsuperscript{2}.",
+   "D": "2\\textsuperscript{4} × 3\\textsuperscript{2} × 11\\textsuperscript{2}."
+  },
+  "solution": "D\n\n\\(\\operatorname{LCM}=17424\\)",
+  "reference_answer": null
+ },
+ "C1A-01-S2-Q39": {
+  "language": "en",
+  "question": "Find the HCF and LCM of 315 and 735.\nHCF LCM",
+  "options": {
+   "A": "3\\textsuperscript{2} × 5 3\\textsuperscript{2} × 5 × 7",
+   "B": "3\\textsuperscript{2} × 5 3\\textsuperscript{2} × 5 × 7\\textsuperscript{2}",
+   "C": "3 × 5 × 7 3\\textsuperscript{2} × 5 × 7",
+   "D": "3 × 5 × 7 3\\textsuperscript{2} × 5 × 7\\textsuperscript{2}"
+  },
+  "solution": "D",
+  "reference_answer": null
+ },
+ "C1A-01-S2-Q40": {
+  "language": "en",
+  "question": "Consider an integer P. It is given that 36 is a factor of P. Which of the following must be correct?\nI. 12 is a factor of P.\nII. 18 is a factor of P.\nIII. 24 is a factor of P.",
+  "options": {
+   "A": "I and II only",
+   "B": "I and III only",
+   "C": "II and III only",
+   "D": "I, II and III"
+  },
+  "solution": "A\n\n\\(\\text{True claims: }I,\\ II\\)",
+  "reference_answer": null
+ },
+ "C1A-01-S2-Q41": {
+  "language": "en",
+  "question": "Consider an integer Q. It is given that 6 and 8 are two factors of Q. Which of the following must be correct?\nI. 12 is a factor of Q.\nII. 24 is a factor of Q.\nIII. 48 is a factor of Q.",
+  "options": {
+   "A": "I and II only",
+   "B": "I and III only",
+   "C": "II and III only",
+   "D": "I, II and III"
+  },
+  "solution": "A\n\n\\(\\text{True claims: }I,\\ II\\)",
+  "reference_answer": null
+ },
+ "C1A-01-S2-Q42": {
+  "language": "en",
+  "question": "Consider a non-zero integer R. It is given that 8, 9, 15 and 24 are all factors of R. The smallest possible value of R is a",
+  "options": {
+   "A": "two-digit number.",
+   "B": "three-digit number.",
+   "C": "four-digit number.",
+   "D": "five-digit number."
+  },
+  "solution": "B\n\n\\(\\operatorname{LCM}=360\\)",
+  "reference_answer": null
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "C3A-02-S2-Q57": {
+  "language": "zh-HK",
+  "question": "0.000 000 003 08 =",
+  "options": {
+   "A": "3.08 × 10\\textsuperscript{–8}。",
+   "B": "3.08 × 10\\textsuperscript{–9}。",
+   "C": "3.8 × 10\\textsuperscript{–8}。",
+   "D": "3.8 × 10\\textsuperscript{–9}。"
+  },
+  "solution": "B",
+  "reference_answer": null
+ },
+ "C3A-02-S2-Q58": {
+  "language": "zh-HK",
+  "question": "4 × 10\\textsuperscript{9} × 2.5 × 10\\textsuperscript{–17} =",
+  "options": {
+   "A": "1 × 10\\textsuperscript{–7}。",
+   "B": "1 × 10\\textsuperscript{–8}。",
+   "C": "1 × 10\\textsuperscript{–25}。",
+   "D": "1 × 10\\textsuperscript{–26}。"
+  },
+  "solution": "A",
+  "reference_answer": null
+ },
+ "C3A-02-S2-Q59": {
+  "language": "zh-HK",
+  "question": "1.5 × 10\\textsuperscript{16} + 9 × 10\\textsuperscript{14} =",
+  "options": {
+   "A": "9.15 × 10\\textsuperscript{15}。",
+   "B": "1.509 × 10\\textsuperscript{16}。",
+   "C": "1.59 × 10\\textsuperscript{16}。",
+   "D": "1.05 × 10\\textsuperscript{17}。"
+  },
+  "solution": "C",
+  "reference_answer": null
+ },
+ "C3A-02-S2-Q60": {
+  "language": "zh-HK",
+  "question": "2 173 000 000 × 10\\textsuperscript{5} =",
+  "options": {
+   "A": "2.17 × 10\\textsuperscript{13}，準確至三位有效數字",
+   "B": "2.18 × 10\\textsuperscript{14}，準確至三位有效數字",
+   "C": "2.1 × 10\\textsuperscript{13}，準確至二位有效數字",
+   "D": "2.2 × 10\\textsuperscript{14}，準確至二位有效數字"
+  },
+  "solution": "D\n\n\\(2 173 000 000 \\times  10^{5} \\approx 2.2 \\times  10^{14}\\)",
+  "reference_answer": null
+ },
+ "C3A-02-S2-Q61": {
+  "language": "zh-HK",
+  "question": "0.000 000 094 45 × 10\\textsuperscript{–6} =",
+  "options": {
+   "A": "9.44 × 10\\textsuperscript{–14}，準確至三位有效數字",
+   "B": "9.45 × 10\\textsuperscript{–15}，準確至三位有效數字",
+   "C": "9.4 × 10\\textsuperscript{–14}，準確至二位有效數字",
+   "D": "9.5 × 10\\textsuperscript{–15}，準確至二位有效數字"
+  },
+  "solution": "C\n\n\\(0.000 000 094 45 \\times  10^{-6} \\approx 9.4 \\times  10^{-14}\\)",
+  "reference_answer": null
+ },
+ "C3A-02-S2-Q62": {
+  "language": "zh-HK",
+  "question": "下列哪一個數最大？",
+  "options": {
+   "A": "7.28 × 10\\textsuperscript{–7}",
+   "B": "2581.4 × 10\\textsuperscript{–11}",
+   "C": "0.000 318 × 10\\textsuperscript{–3}",
+   "D": "0.000 000 75"
+  },
+  "solution": "D\n\n\\(7.5\\times10^{-7}>7.28\\times10^{-7}>3.18\\times10^{-7}>2.5814\\times10^{-8}\\)",
+  "reference_answer": null
+ }
+}

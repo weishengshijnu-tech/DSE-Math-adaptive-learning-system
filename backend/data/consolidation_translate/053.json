@@ -1,0 +1,154 @@
+{
+ "C3A-02-S1-Q57": {
+  "language": "zh-HK",
+  "question": "試不用計算機計算下列各題。(55 – 60)\n16\\textsuperscript{–2000} · 64\\textsuperscript{1333}",
+  "options": {},
+  "solution": "\\(\\frac{1}{4}\\)\n\n\\(16^{-2000} \\cdot  64^{1333}=2^{-8000+7998}=\\frac{1}{4}\\)",
+  "reference_answer": "\\(\\frac{1}{4}\\)"
+ },
+ "C3A-02-S1-Q58": {
+  "language": "zh-HK",
+  "question": "試不用計算機計算下列各題。(55 – 60)\n\\(\\frac{2^{1025}}{8^{2048}}\\cdot 16^{1280}\\)",
+  "options": {},
+  "solution": "\\(2\\)\n\n\\(\\frac{2^{1025}}{8^{2048}}\\cdot 16^{1280}\\) = \\(\\frac{2^{1025}\\cdot (2^{4})^{1280}}{(2^{3})^{2048}}\\)\n= \\(\\frac{2^{1025+5120}}{2^{6144}}\\)\n= \\(\\frac{2^{6145}}{2^{6144}}\\)\n= 2\n\n\\(\\frac{2^{1025}}{8^{2048}}\\cdot 16^{1280}=2^{1025-6144+5120}=2\\)",
+  "reference_answer": "\\(2\\)"
+ },
+ "C3A-02-S1-Q59": {
+  "language": "zh-HK",
+  "question": "試不用計算機計算下列各題。(55 – 60)\n\\(4^{1010}\\cdot \\frac{7^{2019}}{14^{2020}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{1}{7}\\)\n\n\\(4^{1010}\\cdot \\frac{7^{2019}}{14^{2020}}=2^{2020-2020}7^{2019-2020}=\\frac{1}{7}\\)",
+  "reference_answer": "\\(\\frac{1}{7}\\)"
+ },
+ "C3A-02-S1-Q60": {
+  "language": "zh-HK",
+  "question": "試不用計算機計算下列各題。(55 – 60)\n\\(\\frac{4^{40}\\cdot 18^{1020}}{3^{2040}\\cdot 2^{1100}}\\)",
+  "options": {},
+  "solution": "\\(1\\)\n\n\\(\\frac{4^{40}\\cdot 18^{1020}}{3^{2040}\\cdot 2^{1100}}\\) = \\(\\frac{(2^{2})^{40}\\cdot (2\\cdot 3^{2})^{1020}}{3^{2040}\\cdot 2^{1100}}\\)\n= \\(\\frac{2^{80+1020}\\cdot 3^{2040}}{3^{2040}\\cdot 2^{1100}}\\)\n= \\(\\frac{2^{1100}}{2^{1100}}\\)\n= 1\n\n\\(\\frac{4^{40}\\cdot 18^{1020}}{3^{2040}\\cdot 2^{1100}}=2^{80+1020-1100}3^{2040-2040}=1\\)",
+  "reference_answer": "\\(1\\)"
+ },
+ "C3A-02-S1-Q61": {
+  "language": "zh-HK",
+  "question": "已知 2\\textsuperscript{n} = a 及 3\\textsuperscript{n} = b。試以 a 及 b 表示下列各項。\n(a) \\(\\frac{1}{12^{n}}\\) (b) 6\\textsuperscript{–2n + 1}",
+  "options": {},
+  "solution": "(a) \\(\\frac{1}{a^{2}b}\\) (b) \\(\\frac{6}{a^{2}b^{2}}\\)\n\n\\(\\frac{1}{a^{2} b}\\)\n\n\\(\\frac{6}{a^{2} b^{2}}\\)",
+  "reference_answer": "(a) \\(\\frac{1}{a^{2}b}\\)\n\n(b) \\(\\frac{6}{a^{2}b^{2}}\\)"
+ },
+ "C3A-02-S1-Q62": {
+  "language": "zh-HK",
+  "question": "若 \\(\\frac{2(xy)^{a}}{x^{-2b}y^{b}}\\) 與 x\\textsuperscript{5}y\\textsuperscript{–1} 是同類項，求 a 和 b 的值。",
+  "options": {},
+  "solution": "a = 1, b = 2\n\n\\(\\frac{2(xy)^a}{x^{-2b}y^b}=2x^{a+2b}y^{a-b}\\)\n\n\\(a+2b=5,\\quad a-b=-1\\Rightarrow a=1,\\ b=2\\)",
+  "reference_answer": "\\(a = 1\\), \\(b = 2\\)"
+ },
+ "C3A-02-S1-Q63": {
+  "language": "zh-HK",
+  "question": "嘉欣聲稱 3\\textsuperscript{1024 }> 6560\\textsuperscript{128}。你是否同意？試解釋你的答案。",
+  "options": {},
+  "solution": "同意\n\n\\(3^{1024}=\\left(3^8\\right)^{128}=6561^{128}>6560^{128}\\)",
+  "reference_answer": "同意"
+ },
+ "C3A-02-S1-Q64": {
+  "language": "zh-HK",
+  "question": "試不用計算機，把 4\\textsuperscript{444}, 3\\textsuperscript{888}, 16\\textsuperscript{166}, \\(\\frac{50^{660}}{5^{1320}}\\) 由小至大排列。",
+  "options": {},
+  "solution": "\\(\\frac{50^{660}}{5^{1320}}<16^{166}<4^{444}<3^{888}\\)\n\n\\(\\frac{50^{660}}{5^{1320}}<16^{166}<4^{444}<3^{888}\\)",
+  "reference_answer": "\\(\\frac{50^{660}}{5^{1320}}<16^{166}<4^{444}<3^{888}\\)"
+ },
+ "C3A-02-S1-Q65": {
+  "language": "zh-HK",
+  "question": "若 a ≠ 0，則 a\\textsuperscript{3} · a\\textsuperscript{–3} =",
+  "options": {
+   "A": "0。",
+   "B": "1。",
+   "C": "a。",
+   "D": "a\\textsuperscript{6}。"
+  },
+  "solution": "B\n\n\\(1\\)",
+  "reference_answer": null
+ },
+ "C3A-02-S1-Q66": {
+  "language": "zh-HK",
+  "question": "\\(\\frac{b^{2}b^{-3}}{b^{-6}}\\) =",
+  "options": {
+   "A": "1。",
+   "B": "b。",
+   "C": "b\\textsuperscript{5}。",
+   "D": "\\(\\frac{1}{b^{5}}\\)。"
+  },
+  "solution": "C",
+  "reference_answer": null
+ },
+ "C3A-02-S1-Q67": {
+  "language": "zh-HK",
+  "question": "\\(\\frac{10b}{(2b^{-3})^{-5}}\\) =",
+  "options": {
+   "A": "\\(\\frac{\\text{320}}{b^{14}}\\)。",
+   "B": "\\(\\frac{5}{b^{14}}\\)。",
+   "C": "320b\\textsuperscript{16}。",
+   "D": "5b\\textsuperscript{16}。"
+  },
+  "solution": "A",
+  "reference_answer": null
+ },
+ "C3A-02-S1-Q68": {
+  "language": "zh-HK",
+  "question": "\\(\\left( \\frac{x^{-2}y^{4}}{x^{5}} \\right)^{-2}\\) =",
+  "options": {
+   "A": "\\(\\frac{y^{8}}{x^{6}}\\)。",
+   "B": "x\\textsuperscript{14}y\\textsuperscript{8}。",
+   "C": "\\(\\frac{1}{x^{6}y^{8}}\\)。",
+   "D": "\\(\\frac{x^{14}}{y^{8}}\\)。"
+  },
+  "solution": "D",
+  "reference_answer": null
+ },
+ "C3A-02-S1-Q69": {
+  "language": "zh-HK",
+  "question": "\\((xy^{4})(x^{2}y^{-5})^{-3}\\) =",
+  "options": {
+   "A": "\\(\\frac{1}{x^{5}y^{11}}\\)。",
+   "B": "\\(\\frac{1}{x^{2}y^{11}}\\)。",
+   "C": "\\(\\frac{y^{19}}{x^{5}}\\)。",
+   "D": "\\(\\frac{y^{19}}{x^{2}}\\)。"
+  },
+  "solution": "C",
+  "reference_answer": null
+ },
+ "C3A-02-S1-Q70": {
+  "language": "zh-HK",
+  "question": "4\\textsuperscript{n + 1} · 8\\textsuperscript{n + 2} =",
+  "options": {
+   "A": "2\\textsuperscript{2n + 3}。",
+   "B": "2\\textsuperscript{5n + 3}。",
+   "C": "2\\textsuperscript{5n + 5}。",
+   "D": "2\\textsuperscript{5n + 8}。"
+  },
+  "solution": "D",
+  "reference_answer": null
+ },
+ "C3A-02-S1-Q71": {
+  "language": "zh-HK",
+  "question": "\\(\\frac{5^{2222}}{4^{-1111}}\\) =",
+  "options": {
+   "A": "10\\textsuperscript{1111}。",
+   "B": "10\\textsuperscript{2222}。",
+   "C": "10\\textsuperscript{3333}。",
+   "D": "20\\textsuperscript{1111}。"
+  },
+  "solution": "\\(B\\)",
+  "reference_answer": null
+ },
+ "C3A-02-S1-Q72": {
+  "language": "zh-HK",
+  "question": "下列何者最大？",
+  "options": {
+   "A": "25\\textsuperscript{111}",
+   "B": "15\\textsuperscript{222}",
+   "C": "7\\textsuperscript{333}",
+   "D": "3\\textsuperscript{444}"
+  },
+  "solution": "C\n\n\\(81<225<343,\\quad 25<343\\)\n\n\\(7^{333}=343^{111}>225^{111},\\ 81^{111},\\ 25^{111}\\)",
+  "reference_answer": null
+ }
+}

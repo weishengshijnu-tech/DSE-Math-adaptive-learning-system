@@ -1,0 +1,198 @@
+{
+ "C1A-01-S1-Q1": {
+  "language": "en",
+  "question": "Determine whether each of the following integers is divisible by 2.\n(a) 4542 (b) 45 423",
+  "options": {},
+  "solution": "(a) Yes (b) No",
+  "reference_answer": "(a) Yes\n\n(b) No"
+ },
+ "C1A-01-S1-Q2": {
+  "language": "en",
+  "question": "Determine whether each of the following integers is divisible by 5.\n(a) 8628 (b) 20 250",
+  "options": {},
+  "solution": "(a) No (b) Yes",
+  "reference_answer": "(a) No\n\n(b) Yes"
+ },
+ "C1A-01-S1-Q3": {
+  "language": "en",
+  "question": "Determine whether each of the following integers is divisible by 10.\n(a) 6485 (b) 73 820",
+  "options": {},
+  "solution": "(a) No (b) Yes",
+  "reference_answer": "(a) No\n\n(b) Yes"
+ },
+ "C1A-01-S1-Q4": {
+  "language": "en",
+  "question": "Determine whether each of the following integers is divisible by 3.\n(a) 2913 (b) 88 411",
+  "options": {},
+  "solution": "(a) Yes (b) No",
+  "reference_answer": "(a) Yes\n\n(b) No"
+ },
+ "C1A-01-S1-Q5": {
+  "language": "en",
+  "question": "Determine whether each of the following integers is divisible by 4.\n(a) 3628 (b) 52 042",
+  "options": {},
+  "solution": "(a) Yes (b) No",
+  "reference_answer": "(a) Yes\n\n(b) No"
+ },
+ "C1A-01-S1-Q6": {
+  "language": "en",
+  "question": "Determine whether each of the following integers is divisible by 8.\n(a) 6020 (b) 13 288",
+  "options": {},
+  "solution": "(a) No (b) Yes",
+  "reference_answer": "(a) No\n\n(b) Yes"
+ },
+ "C1A-01-S1-Q7": {
+  "language": "en",
+  "question": "Determine whether each of the following integers is divisible by 6.\n(a) 1236 (b) 48 064",
+  "options": {},
+  "solution": "(a) Yes (b) No",
+  "reference_answer": "(a) Yes\n\n(b) No"
+ },
+ "C1A-01-S1-Q8": {
+  "language": "en",
+  "question": "Determine whether each of the following integers is divisible by 9.\n(a) 8127 (b) 92 900",
+  "options": {},
+  "solution": "(a) Yes (b) No",
+  "reference_answer": "(a) Yes\n\n(b) No"
+ },
+ "C1A-01-S1-Q9": {
+  "language": "en",
+  "question": "Determine whether each of the following integers is divisible by both 4 and 5.\n(a) 1930 (b) 76 300",
+  "options": {},
+  "solution": "(a) No (b) Yes",
+  "reference_answer": "(a) No\n\n(b) Yes"
+ },
+ "C1A-01-S1-Q10": {
+  "language": "en",
+  "question": "Determine whether each of the following integers is divisible by both 3 and 8.\n(a) 7260 (b) 45 000",
+  "options": {},
+  "solution": "(a) No (b) Yes",
+  "reference_answer": "(a) No\n\n(b) Yes"
+ },
+ "C1A-01-S1-Q11": {
+  "language": "en",
+  "question": "Determine whether each of the following integers is divisible by both 2 and 9.\n(a) 5652 (b) 49 860",
+  "options": {},
+  "solution": "(a) Yes (b) Yes",
+  "reference_answer": "(a) Yes\n\n(b) Yes"
+ },
+ "C1A-01-S1-Q12": {
+  "language": "en",
+  "question": "Determine whether each of the following integers is divisible by both 5 and 6.\n(a) 3500 (b) 63 750",
+  "options": {},
+  "solution": "(a) No (b) Yes",
+  "reference_answer": "(a) No\n\n(b) Yes"
+ },
+ "C1A-01-S1-Q13": {
+  "language": "en",
+  "question": "Using the digits 0, 1, 2 and 3, form three 4-digit numbers that are divisible by 4.",
+  "options": {},
+  "solution": "1032, 1320, 3012, 3120 (any three)",
+  "reference_answer": "\\(1032\\), \\(1320\\), \\(3012\\), \\(3120\\) (any three)"
+ },
+ "C1A-01-S1-Q14": {
+  "language": "en",
+  "question": "Using the digits 1, 2, 8 and 9, form three 4-digit numbers that are divisible by 8.",
+  "options": {},
+  "solution": "1928, 8192, 8912, 9128 (any three)",
+  "reference_answer": "\\(1928\\), \\(8192\\), \\(8912\\), \\(9128\\) (any three)"
+ },
+ "C1A-01-S1-Q15": {
+  "language": "en",
+  "question": "Using the digits 2, 3, 7 and 9, form four 4-digit numbers that are divisible by 6.",
+  "options": {},
+  "solution": "3792, 3972, 7392, 7932, 9372, 9732 (any four)",
+  "reference_answer": "\\(3792\\), \\(3972\\), \\(7392\\), \\(7932\\), \\(9372\\), \\(9732\\) (any four)"
+ },
+ "C1A-01-S1-Q16": {
+  "language": "en",
+  "question": "Using the digits 0, 2, 8 and 8, form four 4-digit numbers that are divisible by 9.",
+  "options": {},
+  "solution": "2088, 2808, 2880, 8028, 8082, 8208, 8280, 8802, 8820 (any four)",
+  "reference_answer": "\\(2088\\), \\(2808\\), \\(2880\\), \\(8028\\), \\(8082\\), \\(8208\\), \\(8280\\), \\(8802\\), \\(8820\\) (any four)"
+ },
+ "C1A-01-S1-Q17": {
+  "language": "en",
+  "question": "Using the digits 0, 1, 4 and 7, form three 4-digit numbers that are divisible by both 3 and 4.",
+  "options": {},
+  "solution": "1704, 1740, 7104, 7140 (any three)",
+  "reference_answer": "\\(1704\\), \\(1740\\), \\(7104\\), \\(7140\\) (any three)"
+ },
+ "C1A-01-S1-Q18": {
+  "language": "en",
+  "question": "Using the digits 0, 5, 5 and 8, form four 4-digit numbers that are divisible by both 5 and 9.",
+  "options": {},
+  "solution": "5085, 5580, 5805, 5850, 8055, 8505, 8550\n(any four)",
+  "reference_answer": "\\(5085\\), \\(5580\\), \\(5805\\), \\(5850\\), \\(8055\\), \\(8505\\), \\(8550\\) (any four)"
+ },
+ "C1A-01-S1-Q19": {
+  "language": "en",
+  "question": "Determine whether each of the following integers is divisible by both 4 and 6.\n(a) 40 578 (b) 683 508",
+  "options": {},
+  "solution": "(a) No (b) Yes",
+  "reference_answer": "(a) No\n\n(b) Yes"
+ },
+ "C1A-01-S1-Q20": {
+  "language": "en",
+  "question": "Determine whether each of the following integers is divisible by both 4 and 9.\n(a) 13 600 (b) 572 004",
+  "options": {},
+  "solution": "(a) No (b) Yes",
+  "reference_answer": "(a) No\n\n(b) Yes"
+ },
+ "C1A-01-S1-Q21": {
+  "language": "en",
+  "question": "Determine whether each of the following integers is divisible by both 6 and 8.\n(a) 20 760 (b) 104 334",
+  "options": {},
+  "solution": "(a) Yes (b) No",
+  "reference_answer": "(a) Yes\n\n(b) No"
+ },
+ "C1A-01-S1-Q22": {
+  "language": "en",
+  "question": "Determine whether each of the following integers is divisible by both 8 and 9.\n(a) 66 528 (b) 217 720",
+  "options": {},
+  "solution": "(a) Yes (b) No",
+  "reference_answer": "(a) Yes\n\n(b) No"
+ },
+ "C1A-01-S1-Q23": {
+  "language": "en",
+  "question": "Using the digits 1, 2, 2 and 4, form all the 4-digit numbers that are divisible by both 4 and 6.",
+  "options": {},
+  "solution": "1224, 2124, 2412, 4212",
+  "reference_answer": "\\(1224\\), \\(2124\\), \\(2412\\), \\(4212\\)"
+ },
+ "C1A-01-S1-Q24": {
+  "language": "en",
+  "question": "Using the digits 0, 0, 3 and 6, form all the 4-digit numbers that are divisible by both 4 and 9.",
+  "options": {},
+  "solution": "3060, 3600, 6300",
+  "reference_answer": "\\(3060\\), \\(3600\\), \\(6300\\)"
+ },
+ "C1A-01-S1-Q25": {
+  "language": "en",
+  "question": "Using the digits 0, 4, 5 and 6, form three 4-digit numbers that are divisible by both 6 and 8.",
+  "options": {},
+  "solution": "4056, 4560, 5064, 5640, 6504 (any three)",
+  "reference_answer": "\\(4056\\), \\(4560\\), \\(5064\\), \\(5640\\), \\(6504\\) (any three)"
+ },
+ "C1A-01-S1-Q26": {
+  "language": "en",
+  "question": "Using the digits 3, 4, 5 and 6, form all the 4-digit numbers that are divisible by both 8 and 9.",
+  "options": {},
+  "solution": "3456, 4536",
+  "reference_answer": "\\(3456\\), \\(4536\\)"
+ },
+ "C1A-01-S1-Q27": {
+  "language": "en",
+  "question": "What is the least number that should be added to 1629 so that the sum is divisible by 4?",
+  "options": {},
+  "solution": "3\n\n∵ The last two digits of 1629 are 29.\n∴ 1629 is not divisible by 4.\nThe next multiple of 4 is 32.\n∴ The next multiple of 4 is 1632.\n∴ The required least number = 1632 – 1629 = 3",
+  "reference_answer": "\\(3\\)"
+ },
+ "C1A-01-S1-Q28": {
+  "language": "en",
+  "question": "What is the least number that should be subtracted from 4926 so that the difference is divisible by 8?",
+  "options": {},
+  "solution": "6\n\nThe last three digits of 4926 are 926.\nThe previous multiple of 8 is 920.\n∴ The previous multiple of 8 is 4920.\n∴ The required least number = 4926 – 4920 = 6",
+  "reference_answer": "\\(6\\)"
+ }
+}

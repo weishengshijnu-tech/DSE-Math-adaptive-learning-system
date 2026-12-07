@@ -1,0 +1,198 @@
+{
+ "C1A-03-S1-Q29": {
+  "language": "zh-HK",
+  "question": "下圖所示為一個梯形。試以代數式表示以下各項。\n(a) 梯形的周界。\n(b) 梯形的面積。\n\n\\includegraphics[width=235px]{ms-editable-9d40adb09ad63541bbae6569.svg}",
+  "options": {},
+  "solution": "(a) (2a + 5b) cm (b) \\(\\frac{5bh}{2}\\) cm\\textsuperscript{2}\n\n\\(a+2 \\times b+a+3 \\times b\\)\n\n\\((2 \\times b+3 \\times b) \\times h/2\\)",
+  "reference_answer": "(a) \\((2a+5b)\\) cm\n\n(b) \\(\\frac{5bh}{2}\\) cm\\(^{2}\\)"
+ },
+ "C1A-03-S1-Q30": {
+  "language": "zh-HK",
+  "question": "以代數式表示以下各項。(30 – 33)\n(a) 將2a與2b的和乘以a與b的積。\n(b) 將3x與y的積除以z的平方。",
+  "options": {},
+  "solution": "(a) ab(2a + 2b) (b) \\(\\frac{3xy}{z^{2}}\\)\n\n\\((2 \\times a+2 \\times b) \\times a \\times b\\)\n\n\\((3 \\times x \\times y)/z^{2}\\)",
+  "reference_answer": "(a) \\(ab(2a+2b)\\)\n\n(b) \\(\\frac{3xy}{z^{2}}\\)"
+ },
+ "C1A-03-S1-Q31": {
+  "language": "zh-HK",
+  "question": "以代數式表示以下各項。(30 – 33)\n(a) 將7a與b的積加上7a與b的和。\n(b) 從5x與y的和減去x與5y的和。",
+  "options": {},
+  "solution": "(a) (7a + b) + 7ab (b) (5x + y) – (x + 5y)\n\n\\((7 \\times a+b)+7 \\times a \\times b\\)\n\n\\((5 \\times x+y)-(x+5 \\times y)\\)",
+  "reference_answer": "(a) \\((7a+b)+7ab\\)\n\n(b) \\((5x+y)-(x+5y)\\)"
+ },
+ "C1A-03-S1-Q32": {
+  "language": "zh-HK",
+  "question": "以代數式表示以下各項。(30 – 33)\n(a) 將3a除以5b，然後將c的平方乘以所得的商。\n(b) 從2x減去x與8y的積，然後將5除以所得的差。",
+  "options": {},
+  "solution": "(a) \\(\\frac{3ac^{2}}{5b}\\) (b) \\(\\frac{5}{2x-8xy}\\)\n\n\\((3 \\times a/(5 \\times b)) \\times c^{2}\\)\n\n\\(5/(2 \\times x-x \\times 8 \\times y)\\)",
+  "reference_answer": "(a) \\(\\frac{3ac^{2}}{5b}\\)\n\n(b) \\(\\frac{5}{2x-8xy}\\)"
+ },
+ "C1A-03-S1-Q33": {
+  "language": "zh-HK",
+  "question": "以代數式表示以下各項。(30 – 33)\n(a) 將9a乘以b，然後從所得的積減去a的平方。\n(b) 將x加到y，然後將所得的和除以3x與y的和。",
+  "options": {},
+  "solution": "(a) 9ab – a\\textsuperscript{2} (b) \\(\\frac{y+x}{3x+y}\\)\n\n\\(9 \\times a \\times b-a^{2}\\)\n\n\\((y+x)/(3 \\times x+y)\\)",
+  "reference_answer": "(a) \\(9ab-a^{2}\\)\n\n(b) \\(\\frac{y+x}{3x+y}\\)"
+ },
+ "C1A-03-S1-Q34": {
+  "language": "zh-HK",
+  "question": "以文字式表示以下各項。(34 – 37)\n(a) 5ab(2 + a) (b) 6xy\\textsuperscript{k}",
+  "options": {},
+  "solution": "(a) 將5a與b的積乘以2與a的\n和。（或其他合理的答案）\n(b) 將y的k次方乘以6x。\n（或其他合理的答案）\n\n\\((5 \\times a \\times b) \\times (2+a)\\)\n\n\\(y^k \\times 6 \\times x\\)",
+  "reference_answer": "(a) 將\\(5a\\)與\\(b\\)的積乘以\\(2\\)與\\(a\\)的和。（或其他合理的答案）\n\n(b) 將\\(y\\)的\\(k\\)次方乘以\\(6x\\)。（或其他合理的答案）"
+ },
+ "C1A-03-S1-Q35": {
+  "language": "zh-HK",
+  "question": "以文字式表示以下各項。(34 – 37)\n(a) 4 × 3a – (3b + 4) (b) x\\textsuperscript{2} – (xy – 6x)",
+  "options": {},
+  "solution": "(a) 從4與3a的積減去3b與4的\n和。（或其他合理的答案）\n(b) 從x與y的積減去6x，然後從x的平方減去所得的差。\n（或其他合理的答案）\n\n\\(4 \\times 3 \\times a-(3 \\times b+4)\\)\n\n\\(x^{2}-(x \\times y-6 \\times x)\\)",
+  "reference_answer": "(a) 從\\(4\\)與\\(3a\\)的積減去\\(3b\\)與\\(4\\)的和。（或其他合理的答案）\n\n(b) 從\\(x\\)與\\(y\\)的積減去\\(6x\\)，然後從\\(x\\)的平方減去所得的差。（或其他合理的答案）"
+ },
+ "C1A-03-S1-Q36": {
+  "language": "zh-HK",
+  "question": "以文字式表示以下各項。(34 – 37)\n(a) \\(\\frac{c+1}{a-b}\\) (b) \\(\\frac{xy}{x+y}-1\\)",
+  "options": {},
+  "solution": "(a) 從a減去b，然後將c與1的和除以所得的差。（或其他合理的答案）\n(b) 將x與y的積除以x與y的和，然後從所得的商減去1。\n（或其他合理的答案）\n\n\\((c+1)/(a-b)\\)\n\n\\(x \\times y/(x+y)-1\\)",
+  "reference_answer": "(a) 從\\(a\\)減去\\(b\\)，然後將\\(c\\)與\\(1\\)的和除以所得的差。（或其他合理的答案）\n\n(b) 將\\(x\\)與\\(y\\)的積除以\\(x\\)與\\(y\\)的和，然後從所得的商減去\\(1\\)。（或其他合理的答案）"
+ },
+ "C1A-03-S1-Q37": {
+  "language": "zh-HK",
+  "question": "以文字式表示以下各項。(34 – 37)\n(a) \\(\\frac{(a+2b)(2a+b)}{3}\\) (b) \\(a^{3}-\\frac{b^{3}}{2a}\\)",
+  "options": {},
+  "solution": "(a) 將a與2b的和乘以2a與b的和，然後將所得的積除以3。\n（或其他合理的答案）\n(b) 將b的立方除以2a，然後從a的立方減去所得的商。\n（或其他合理的答案）\n\n\\((a+2 \\times b) \\times (2 \\times a+b)/3\\)\n\n\\(a^{3}-b^{3}/(2 \\times a)\\)",
+  "reference_answer": "(a) 將\\(a\\)與\\(2b\\)的和乘以\\(2a\\)與\\(b\\)的和，然後將所得的積除以\\(3\\)。（或其他合理的答案）\n\n(b) 將\\(b\\)的立方除以\\(2a\\)，然後從\\(a\\)的立方減去所得的商。（或其他合理的答案）"
+ },
+ "C1A-03-S1-Q38": {
+  "language": "zh-HK",
+  "question": "化簡以下各代數式。(38 – 45)\n(a) \\(5b - 4c + a - c + 2b\\)\n(b) \\(6 - 4b + 2a - b + 3a - 3\\)",
+  "options": {},
+  "solution": "(a) \\(a + 7b - 5c\\)\n(b) \\(5a - 5b + 3\\)",
+  "reference_answer": "(a) \\(a+7b-5c\\)\n\n(b) \\(5a-5b+3\\)"
+ },
+ "C1A-03-S1-Q39": {
+  "language": "zh-HK",
+  "question": "化簡以下各代數式。(38 – 45)\n(a) \\(7x^{2} - 3x + 5x - 1 + x^{2} - 2\\)\n(b) \\(-4y - 5y^{2} + xy - 2y^{2} - 5xy + y\\)",
+  "options": {},
+  "solution": "(a) \\(8x^{2} + 2x - 3\\)\n(b) \\(-7y^{2} - 4xy - 3y\\)",
+  "reference_answer": "(a) \\(8x^{2}+2x-3\\)\n\n(b) \\(-7y^{2}-4xy-3y\\)"
+ },
+ "C1A-03-S1-Q40": {
+  "language": "zh-HK",
+  "question": "化簡以下各代數式。(38 – 45)\n(a) \\(a - 4b - (a - 2a)\\)\n(b) \\(5a^{2} - (-2b - 3b) - 2a^{2}\\)",
+  "options": {},
+  "solution": "(a) \\(2a - 4b\\)\n(b) \\(3a^{2} + 5b\\)",
+  "reference_answer": "(a) \\(2a-4b\\)\n\n(b) \\(3a^{2}+5b\\)"
+ },
+ "C1A-03-S1-Q41": {
+  "language": "zh-HK",
+  "question": "化簡以下各代數式。(38 – 45)\n(a) \\(-(2x - 4x) - (3y - 7y)\\)\n(b) \\(-(3x^{2} + x^{2} - 6x^{2}) + (-y^{2} - 4y^{2})\\)",
+  "options": {},
+  "solution": "(a) \\(2x + 4y\\)\n(b) \\(2x^{2} - 5y^{2}\\)",
+  "reference_answer": "(a) \\(2x+4y\\)\n\n(b) \\(2x^{2}-5y^{2}\\)"
+ },
+ "C1A-03-S1-Q42": {
+  "language": "zh-HK",
+  "question": "化簡以下各代數式。(38 – 45)\n(a) \\(-3u \\times  4u \\div  3 - 2u\\)\n(b) \\(4u \\div  2 \\times  9v \\div  (3u) \\times  3\\)",
+  "options": {},
+  "solution": "(a) \\(-4u^{2} - 2u\\)\n(b) \\(18v\\)",
+  "reference_answer": "(a) \\(-4u^{2}-2u\\)\n\n(b) \\(18v\\)"
+ },
+ "C1A-03-S1-Q43": {
+  "language": "zh-HK",
+  "question": "化簡以下各代數式。(38 – 45)\n(a) \\(v^{2} - 3v \\times  2v + 4v^{2} - 6v\\)\n(b) \\(v - 5v^{2} \\times  3 - 6v^{2} \\times  4v + 2v\\)",
+  "options": {},
+  "solution": "(a) \\(-v^{2} - 6v\\)\n(b) \\(-24v^{3} - 15v^{2} + 3v\\)",
+  "reference_answer": "(a) \\(-v^{2}-6v\\)\n\n(b) \\(-24v^{3}-15v^{2}+3v\\)"
+ },
+ "C1A-03-S1-Q44": {
+  "language": "zh-HK",
+  "question": "化簡以下各代數式。(38 – 45)\n(a) \\(-w \\times  w + 4w^{2} - 2w \\times  3w\\)\n(b) \\(4w - 8w \\div  4 - 3w^{2} \\div  3 + w^{2}\\)",
+  "options": {},
+  "solution": "(a) \\(-3w^{2}\\)\n(b) \\(2w\\)",
+  "reference_answer": "(a) \\(-3w^{2}\\)\n\n(b) \\(2w\\)"
+ },
+ "C1A-03-S1-Q45": {
+  "language": "zh-HK",
+  "question": "化簡以下各代數式。(38 – 45)\n(a) \\((-2a + 8a) \\div  3 \\times  a - a^{2} + 3a\\)\n(b) \\(3b - (9b - 3b) \\times  4b - b^{2} + 5b\\)",
+  "options": {},
+  "solution": "(a) \\(a^{2} + 3a\\)\n(b) \\(-25b^{2} + 8b\\)",
+  "reference_answer": "(a) \\(a^{2}+3a\\)\n\n(b) \\(-25b^{2}+8b\\)"
+ },
+ "C1A-03-S1-Q46": {
+  "language": "zh-HK",
+  "question": "嘉莉有x本書。她把一半的書送給泳芯，然後買入y本新書。嘉莉現在有多少本書？",
+  "options": {},
+  "solution": "\\(\\frac{x}{2}+y\\)\n\n嘉莉現有的書本數目\n= x ÷ 2 + y\n= \\(\\frac{x}{2}+y\\)\n\n\\(x/2+y\\)",
+  "reference_answer": "\\(\\frac{x}{2}+y\\)"
+ },
+ "C1A-03-S1-Q47": {
+  "language": "zh-HK",
+  "question": "某籃球隊中，3名球員的年齡是m歲，而8名球員的年齡是n歲。該籃球隊球員的平均年齡是多少？",
+  "options": {},
+  "solution": "\\(\\frac{3m+8n}{11}\\)\n\n該籃球隊球員的平均年齡\n= (m × 3 + n × 8) ÷ 11\n= \\(\\frac{3m+8n}{11}\\)\n\n\\((3 \\times m+8 \\times n)/(3+8)\\)",
+  "reference_answer": "\\(\\frac{3m+8n}{11}\\)"
+ },
+ "C1A-03-S1-Q48": {
+  "language": "zh-HK",
+  "question": "雅達有\\$k。貝蒂比雅達多\\$80，而嘉娜比貝蒂少\\$20。求雅達、貝蒂和嘉娜共有的總金額。",
+  "options": {},
+  "solution": "\\$(3k + 140)\n\n\\(k+(k+80)+(k+80-20)\\)",
+  "reference_answer": "\\$\\(( 3k + 140 )\\)"
+ },
+ "C1A-03-S1-Q49": {
+  "language": "zh-HK",
+  "question": "羅伊父親的年齡是羅伊的4倍。若羅伊父親現在x歲，求羅伊3年前的年齡。",
+  "options": {},
+  "solution": "\\(\\frac{x}{4}-3\\)\n\n羅伊3年前的年齡\n= x ÷ 4 – 3\n= \\(\\frac{x}{4}-3\\)\n\n\\(x/4-3\\)",
+  "reference_answer": "\\(\\frac{x}{4}-3\\)歲"
+ },
+ "C1A-03-S1-Q50": {
+  "language": "zh-HK",
+  "question": "某校有y名學生，其中500名是男生。已知有300名女生戴眼鏡。求不戴眼鏡的女生人數。",
+  "options": {},
+  "solution": "y – 800\n\n不戴眼鏡的女生人數\n= y – 500 – 300\n= y – 800\n\n\\(y-500-300\\)",
+  "reference_answer": "\\(y-800\\)"
+ },
+ "C1A-03-S1-Q51": {
+  "language": "zh-HK",
+  "question": "一名水果商有p個蘋果。但她發現有12個蘋果已腐爛，不能出售。若她售出所有餘下的蘋果後得到收入\\$q，每個蘋果的售價是多少？",
+  "options": {},
+  "solution": "\\(\\$\\frac{q}{p-12}\\)\n\n\\(q/(p-12)\\)",
+  "reference_answer": "\\$\\(\\frac{q}{p-12}\\)"
+ },
+ "C1A-03-S1-Q52": {
+  "language": "zh-HK",
+  "question": "下圖所示為一個平行四邊形和一個三角形。露娜宣稱這兩個圖形的面積相同。你是否同意？試解釋你的答案。\n\n\\includegraphics[width=390px]{ms-editable-4d9c3c45074017f1703accd7.svg}",
+  "options": {},
+  "solution": "同意\n\n\\(A_{\\mathrm{parallelogram}}=xh,\\quad A_{\\mathrm{triangle}}=\\frac{x(2h)}{2}=xh\\)",
+  "reference_answer": "是的，我同意。\\(A_{\\mathrm{parallelogram}}=xh\\ \\mathrm{cm^2}\\)，而\\(A_{\\mathrm{triangle}}=\\frac{x(2h)}{2}=xh\\ \\mathrm{cm^2}\\)，所以兩個圖形的面積相同。"
+ },
+ "C1A-03-S1-Q53": {
+  "language": "zh-HK",
+  "question": "某單位的地板面積為60 m\\textsuperscript{2}，並完全鋪滿n塊相同的正方形地磚。\n(a) 求每塊正方形地磚的面積。\n(b) 若睡房地板的面積是x m\\textsuperscript{2}，需用多少塊正方形地磚來鋪滿整個睡房地板？",
+  "options": {},
+  "solution": "(a) \\(\\frac{60}{n}\\) m\\textsuperscript{2}\n(b) \\(\\frac{nx}{60}\\)\n\n\\(60/n\\)\n\n\\(x/(60/n)\\)",
+  "reference_answer": "(a) \\(\\frac{60}{n}\\ \\mathrm{m}^2\\)\n\n(b) \\(\\frac{nx}{60}\\)"
+ },
+ "C1A-03-S1-Q54": {
+  "language": "zh-HK",
+  "question": "每罐果仁含500 g果仁。若把h罐果仁平均分成每包100 g的果仁，可分成多少包？",
+  "options": {},
+  "solution": "5h\n\n可分成的包數\n= 500 × h ÷ 100\n= \\(\\frac{500h}{100}\\)\n= 5h\n\n\\(500 \\times h/100\\)",
+  "reference_answer": "\\(5h\\)"
+ },
+ "C1A-03-S1-Q55": {
+  "language": "zh-HK",
+  "question": "花拉單位的每月租金是\\$m。已知花拉每月都會先從薪金中儲起\\$5000，然後把餘下薪金的一半用來交租。求花拉的月薪。",
+  "options": {},
+  "solution": "\\$(2m + 5000)\n\n\\(5000+2 \\times m\\)",
+  "reference_answer": "\\$\\((2m + 5000)\\)"
+ },
+ "C1A-03-S1-Q56": {
+  "language": "zh-HK",
+  "question": "某測驗有n道題目。已知每答對一題得2分，而每答錯一題或漏答一題扣1分。\n(a) 若艾凡答對6題，求他所得的分數。\n(b) 若健答錯6題，求他所得的分數。\n就(b)而言，假設健回答了所有題目。",
+  "options": {},
+  "solution": "(a) [12 – (n – 6)]分或(18 – n)分\n(b) [2(n – 6) – 6]分或(2n – 18)分\n\n\\(2 \\times 6-(n-6)\\)\n\n\\(2 \\times (n-6)-6\\)",
+  "reference_answer": "(a) \\([12-(n-6)]\\)分或\\((18-n)\\)分\n\n(b) \\([2(n-6)-6]\\)分或\\((2n-18)\\)分"
+ }
+}

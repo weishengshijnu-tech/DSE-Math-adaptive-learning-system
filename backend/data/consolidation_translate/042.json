@@ -1,0 +1,198 @@
+{
+ "C2B-10-S2-Q1": {
+  "language": "en",
+  "question": "Find the unknown.\n\n\\includegraphics[width=107px]{consolidation-292be303adc47343f95c2b4a.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-2fa09c56fccb5210e0ec62eb.webp}",
+  "reference_answer": "\\(x = 120^\\circ\\)"
+ },
+ "C2B-10-S2-Q2": {
+  "language": "en",
+  "question": "Find the unknown.\n\n\\includegraphics[width=112px]{consolidation-305eacccbccc8e92abda46e0.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=318px]{consolidation-681559f533157c46546600ae.webp}",
+  "reference_answer": "\\(x = 80^\\circ\\)"
+ },
+ "C2B-10-S2-Q3": {
+  "language": "en",
+  "question": "In each of the following, find the unknown.\n\n\\includegraphics[width=126px]{consolidation-e59a9cb58d278d45af54c011.webp}\n\nFind \\(x\\).",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=318px]{consolidation-65ae291903398fef9a50fa06.webp}",
+  "reference_answer": "\\(x = 151^\\circ\\)"
+ },
+ "C2B-10-S2-Q4": {
+  "language": "en",
+  "question": "In each of the following, find the unknown.\n\n\\includegraphics[width=124px]{consolidation-ef80f59dc5c03c9a3d118bcf.webp}\n\nFind \\(x\\).",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=318px]{consolidation-8c4b0cf81a406d4388cdd958.webp}",
+  "reference_answer": "\\(x = 36^\\circ\\)"
+ },
+ "C2B-10-S2-Q5": {
+  "language": "en",
+  "question": "In each of the following, find the unknown.\n\n\\includegraphics[width=112px]{consolidation-69660de54abfae61b6e443aa.webp}\n\nFind \\(x\\).",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=318px]{consolidation-97e063679e25fc014ff09b83.webp}",
+  "reference_answer": "\\(x = 65^\\circ\\)"
+ },
+ "C2B-10-S2-Q6": {
+  "language": "en",
+  "question": "Find \\(x\\).\n\n\\includegraphics[width=154px]{consolidation-e4bd129a2c33e54784113713.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=318px]{consolidation-cd0a7c9485c0bad3742bcaaa.webp}",
+  "reference_answer": "\\(x = 75^\\circ\\)"
+ },
+ "C2B-10-S2-Q7": {
+  "language": "en",
+  "question": "Find \\(x\\).\n\n\\includegraphics[width=141px]{consolidation-2a34c4d0302cc69a06daaf3b.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-8277bc56ad71a902e855e5b8.webp}",
+  "reference_answer": "\\(x = 66^\\circ\\)"
+ },
+ "C2B-10-S2-Q8": {
+  "language": "en",
+  "question": "Find \\(x\\).\n\n\\includegraphics[width=166px]{consolidation-8aec77f86a2ea5b16e8c1ee6.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-337650631383212d61fc2ac3.webp}",
+  "reference_answer": "\\(x = 50^\\circ\\)"
+ },
+ "C2B-10-S2-Q9": {
+  "language": "en",
+  "question": "Find \\(x\\).\n\n\\includegraphics[width=150px]{consolidation-27cfa3fc4c9fd3bf49e4a456.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-8fff0bd84585a3093c81bec5.webp}",
+  "reference_answer": "\\(x = 103^\\circ\\)"
+ },
+ "C2B-10-S2-Q10": {
+  "language": "en",
+  "question": "Find the unknown.\n\n\\includegraphics[width=133px]{consolidation-debd456417aa98b338d276e6.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-0178d8ea67347bfbc1e6819c.webp}",
+  "reference_answer": "\\(x = 94^\\circ\\)"
+ },
+ "C2B-10-S2-Q11": {
+  "language": "en",
+  "question": "Find the unknown.\n\n\\includegraphics[width=159px]{consolidation-9791dd3c0d29a2c443d17158.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-85284e8d5b85069ee3abf2ea.webp}",
+  "reference_answer": "\\(x = 30^\\circ\\)"
+ },
+ "C2B-10-S2-Q12": {
+  "language": "en",
+  "question": "Find the unknown.\n\n\\includegraphics[width=172px]{consolidation-03f40356209261ce844c45c4.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-5244203782fbcd9d61a50d18.webp}",
+  "reference_answer": "\\(x = 45^\\circ\\)"
+ },
+ "C2B-10-S2-Q13": {
+  "language": "en",
+  "question": "Find the sum of the interior angles of a 15-sided polygon.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=318px]{consolidation-2dd9db638353b96cfd1705e8.webp}",
+  "reference_answer": "Sum of interior angles \\(= 2340^\\circ\\)"
+ },
+ "C2B-10-S2-Q14": {
+  "language": "en",
+  "question": "Find the sum of the interior angles of a concave 9-sided polygon.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=318px]{consolidation-1f434843cfe1879056f3cc9f.webp}",
+  "reference_answer": "Sum of interior angles \\(= 1260^\\circ\\)"
+ },
+ "C2B-10-S2-Q15": {
+  "language": "en",
+  "question": "Find the size of each interior angle of a regular 10-sided polygon.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=318px]{consolidation-f971472ce5c8446c84c42aed.webp}",
+  "reference_answer": "Each interior angle \\(= 144^\\circ\\)"
+ },
+ "C2B-10-S2-Q16": {
+  "language": "en",
+  "question": "Find the size of each exterior angle of a regular 18-sided polygon.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=324px]{consolidation-3c85115b00a77c338c038e27.webp}",
+  "reference_answer": "Each exterior angle \\(= 20^\\circ\\)"
+ },
+ "C2B-10-S2-Q17": {
+  "language": "en",
+  "question": "If each interior angle of a regular \\(n\\)-sided polygon is \\(157.5^\\circ\\), find \\(n\\).",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=318px]{consolidation-5b490db2b632cba1db81668f.webp}",
+  "reference_answer": "\\(n = 16\\)"
+ },
+ "C2B-10-S2-Q18": {
+  "language": "en",
+  "question": "If each exterior angle of a regular \\(n\\)-sided polygon is \\(18^\\circ\\), find \\(n\\).",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=299px]{consolidation-83ade90c39b4e4c67158d861.webp}",
+  "reference_answer": "\\(n = 20\\)"
+ },
+ "C2B-10-S2-Q19": {
+  "language": "en",
+  "question": "In a regular polygon, the size of each interior angle is \\(6.5\\) times that of each exterior angle. How many sides does the regular polygon have?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=299px]{consolidation-a18fcd852456323f4eecb40c.webp}",
+  "reference_answer": "The regular polygon has \\(15\\) sides."
+ },
+ "C2B-10-S2-Q20": {
+  "language": "en",
+  "question": "In a regular polygon, the size of each exterior angle is \\(\\frac{1}{11}\\) of that of each interior angle. How many sides does the regular polygon have?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=299px]{consolidation-0a38232eb55dca701cd4946f.webp}",
+  "reference_answer": "The regular polygon has \\(24\\) sides."
+ },
+ "C2B-10-S2-Q21": {
+  "language": "en",
+  "question": "In a regular polygon, each interior angle is \\(144^\\circ\\) greater than each exterior angle. How many sides does the regular polygon have?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-adaece74073ea4429221f937.webp}",
+  "reference_answer": "The regular polygon has \\(20\\) sides."
+ },
+ "C2B-10-S2-Q22": {
+  "language": "en",
+  "question": "In a regular polygon, each exterior angle is \\(160^\\circ\\) less than each interior angle. How many sides does the regular polygon have?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-cbacabcc385bebd3a1a9a880.webp}",
+  "reference_answer": "The regular polygon has \\(36\\) sides."
+ },
+ "C2B-10-S2-Q23": {
+  "language": "en",
+  "question": "Find the reflex angle \\(ABC\\) in the figure.\n\n\\includegraphics[width=161px]{consolidation-beeba2ec5ec417668d3e42e3.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-d54e9159d8ed0fd1fb50246b.webp}",
+  "reference_answer": "Reflex angle \\(ABC = 248^\\circ\\)"
+ },
+ "C2B-10-S2-Q24": {
+  "language": "en",
+  "question": "Find \\(\\angle AED\\) in the figure.\n\n\\includegraphics[width=144px]{consolidation-3b3313ecba8c87142e29bf5c.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-3eb3773db14ef40dda0ba8e8.webp}",
+  "reference_answer": "\\(\\angle AED = 110^\\circ\\)"
+ },
+ "C2B-10-S2-Q25": {
+  "language": "en",
+  "question": "In the figure, \\(DE = EF\\). Find \\(a\\) and \\(b\\).\n\n\\includegraphics[width=135px]{consolidation-db7c5d0cf61abaac91d092b9.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-d651019f760c0a742f159d02.webp}",
+  "reference_answer": "(a) \\(a = 116^\\circ\\)\n\n(b) \\(b = 32^\\circ\\)"
+ },
+ "C2B-10-S2-Q26": {
+  "language": "en",
+  "question": "In the figure, \\(F\\) is a point on \\(AE\\) such that \\(DE = EF\\). Find \\(x\\) and \\(y\\).\n\n\\includegraphics[width=133px]{consolidation-e57d129b8e4300d11e64dba8.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-201499a575cd9578f716b00f.webp}",
+  "reference_answer": "\\(x = 146^\\circ\\)\n\n\\(y = 112^\\circ\\)"
+ },
+ "C2B-10-S2-Q27": {
+  "language": "en",
+  "question": "In the figure, \\(AE \\parallel CD\\). Find \\(m\\) and \\(n\\).\n\n\\includegraphics[width=161px]{consolidation-d3642bb5c57d9d1e93d5d1f8.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=322px]{consolidation-2f675087b827dc600321c45f.webp}",
+  "reference_answer": "\\(m = 68^\\circ\\)\n\n\\(n = 65^\\circ\\)"
+ },
+ "C2B-10-S2-Q28": {
+  "language": "en",
+  "question": "In the figure, \\(BAG\\), \\(CBH\\), \\(ICFDJ\\) and \\(AEK\\) are all straight lines. It is given that \\(DE = DF\\) and \\(AE = EF\\). Find \\(x\\).\n\n\\includegraphics[width=175px]{consolidation-2bb77582287d2cd822895705.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=318px]{consolidation-884ac44a0c56dd1a69b662ac.webp}",
+  "reference_answer": "\\(x = 48^\\circ\\)"
+ }
+}

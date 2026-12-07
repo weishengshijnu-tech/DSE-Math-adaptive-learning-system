@@ -1,0 +1,198 @@
+{
+ "C2B-12-S2-Q1": {
+  "language": "zh-HK",
+  "question": "求弧 \\(AB\\) 的長度及扇形 \\(OAB\\) 的面積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=105px]{consolidation-df7784404354d2ec3af44bc3.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=280px]{consolidation-2173c31366a8c802cf72460f.webp}",
+  "reference_answer": "弧長 \\(AB = 4\\pi\\mathrm{ cm}\\)\n\n扇形面積 \\(OAB = 20\\pi\\mathrm{ cm}^2\\)"
+ },
+ "C2B-12-S2-Q2": {
+  "language": "zh-HK",
+  "question": "求以下各題中 \\(AB\\) 的長度及扇形 \\(OAB\\) 的面積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=115px]{consolidation-04015fc7c989c8940de2ff19.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=280px]{consolidation-435ca12e84e374efadca4ae9.webp}",
+  "reference_answer": "弧長 \\(AB = 19\\pi\\mathrm{ cm}\\)\n\n扇形面積 \\(OAB = 114\\pi\\mathrm{ cm}^2\\)"
+ },
+ "C2B-12-S2-Q3": {
+  "language": "zh-HK",
+  "question": "求以下各題中 \\(AB\\) 的長度及扇形 \\(OAB\\) 的面積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=106px]{consolidation-ea0614e8471d7cc937a64dc1.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=324px]{consolidation-c27e07f9c9412e7ebf0c8172.webp}",
+  "reference_answer": "弧長 \\(AB = 20\\pi\\mathrm{ cm}\\)\n\n扇形面積 \\(OAB = 160\\pi\\mathrm{ cm}^2\\)"
+ },
+ "C2B-12-S2-Q4": {
+  "language": "zh-HK",
+  "question": "求弧 \\(PQ\\) 所對的圓心角。\n\n\\includegraphics[width=136px]{consolidation-573f6339f3d8c1d7f7f96e7d.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-80ef2b62703cbfd303d396ed.webp}",
+  "reference_answer": "弧 \\(PQ\\) 所對的圓心角是 \\(120^\\circ\\)。"
+ },
+ "C2B-12-S2-Q5": {
+  "language": "zh-HK",
+  "question": "求弧 \\(PQ\\) 所對的圓心角。\n\n\\includegraphics[width=112px]{consolidation-1f98117b61c99496d65fcdb5.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-714052c5fa409349ab6a78d3.webp}",
+  "reference_answer": "弧 \\(PQ\\) 所對的圓心角是 \\(28^\\circ\\)。"
+ },
+ "C2B-12-S2-Q6": {
+  "language": "zh-HK",
+  "question": "求弧 \\(PQ\\) 所對的圓心角。\n\n\\includegraphics[width=122px]{consolidation-5c69c9dfdcbcebf979ef301a.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-ee20e3a955c39e354cf27aa0.webp}",
+  "reference_answer": "弧 \\(PQ\\) 所對的圓心角是 \\(216^\\circ\\)。"
+ },
+ "C2B-12-S2-Q7": {
+  "language": "zh-HK",
+  "question": "求扇形 \\(OMN\\) 的半徑。\n\n\\includegraphics[width=150px]{consolidation-0a2c05b51e9020bf65feb8d2.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-ca89999976f0646fba41937b.webp}",
+  "reference_answer": "扇形 \\(OMN\\) 的半徑是 \\(24\\mathrm{ cm}\\)。"
+ },
+ "C2B-12-S2-Q8": {
+  "language": "zh-HK",
+  "question": "求扇形 \\(OMN\\) 的半徑。\n\n\\includegraphics[width=158px]{consolidation-34b1d0e582300301729630a9.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-380cb017eaefdfd4f6355f59.webp}",
+  "reference_answer": "扇形 \\(OMN\\) 的半徑是 \\(12\\mathrm{ cm}\\)。"
+ },
+ "C2B-12-S2-Q9": {
+  "language": "zh-HK",
+  "question": "求扇形 \\(OMN\\) 的半徑。\n\n\\includegraphics[width=161px]{consolidation-2f1ba73d119d096cbc6c5ffe.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-69967f55a454e2a5f7800ee0.webp}",
+  "reference_answer": "扇形 \\(OMN\\) 的半徑是 \\(9\\mathrm{ cm}\\)。"
+ },
+ "C2B-12-S2-Q10": {
+  "language": "zh-HK",
+  "question": "若圓的一條弧長是其圓周的 \\(65\\%\\)，求該弧所對的圓心角。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-a0ada1d9e718ce97a02ce81e.webp}",
+  "reference_answer": "該弧所對的圓心角是 \\(234^\\circ\\)。"
+ },
+ "C2B-12-S2-Q11": {
+  "language": "zh-HK",
+  "question": "若圓的一個扇形的面積是該圓面積的 \\(90\\%\\)，求該扇形的角。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=313px]{consolidation-cf618731cd6ad88764b0924b.webp}",
+  "reference_answer": "該扇形的角是 \\(324^\\circ\\)。"
+ },
+ "C2B-12-S2-Q12": {
+  "language": "zh-HK",
+  "question": "若扇形面積與圓面積之比是 \\(1 : 15\\)，求該扇形的角。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=313px]{consolidation-41aece282cabf24da1cac069.webp}",
+  "reference_answer": "該扇形的角是 \\(24^\\circ\\)。"
+ },
+ "C2B-12-S2-Q13": {
+  "language": "zh-HK",
+  "question": "下圖所示為一個半徑 \\(9\\mathrm{ cm}\\) 的扇形。\n\n\\includegraphics[width=99px]{consolidation-57f0f4b6a904adeab685a84b.webp}\n\n(a) 求該扇形的周界。\n\n(b) 求該扇形的面積。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=226px]{consolidation-5bb01d22c2602062fe5ef5bb.webp}",
+  "reference_answer": "(a) \\(28.1\\mathrm{ cm}\\)（準確至三位有效數字）\n\n(b) \\(45.2\\mathrm{ cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S2-Q14": {
+  "language": "zh-HK",
+  "question": "下圖所示為一個半徑 \\(16\\mathrm{ cm}\\) 的扇形。該扇形的面積是 \\(160\\pi\\mathrm{ cm}^2\\)。\n\n\\includegraphics[width=124px]{consolidation-ca9c86f33014cc4bb8e9c702.webp}\n\n(a) 求 \\(x\\)。\n\n(b) 由此，求該扇形的周界。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=243px]{consolidation-3f5d587684ce5616b928d1fd.webp}",
+  "reference_answer": "(a) \\(x = 225^\\circ\\)\n\n(b) \\(94.8\\mathrm{ cm}\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S2-Q15": {
+  "language": "zh-HK",
+  "question": "圖中，\\(O\\) 是扇形 \\(OAB\\) 和 \\(OCD\\) 的圓心，其中 \\(OC = 32\\mathrm{ cm}\\)，\\(AC = 12\\mathrm{ cm}\\)，且反角 \\(\\angle AOB = 315^\\circ\\)。\n\n\\includegraphics[width=125px]{consolidation-0a9ba2c55edd6044025f7a87.webp}\n\n(a) 求陰影區域的周界。\n\n(b) 求陰影區域的面積。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=328px]{consolidation-7cafd88c660a1c282cf92d49.webp}",
+  "reference_answer": "(a) \\(310\\mathrm{ cm}\\)（準確至三位有效數字）\n\n(b) \\(1720\\mathrm{ cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S2-Q16": {
+  "language": "zh-HK",
+  "question": "圖中，\\(\\angle AOB\\) 是扇形 \\(OAB\\) 的角，而 \\(OCA\\) 是一個半圓。已知 \\(OB = 30\\mathrm{ cm}\\)。\n\n\\includegraphics[width=146px]{consolidation-2c13d869bd6c3beb98bea4c0.webp}\n\n(a) 求陰影區域的面積。\n\n(b) 求陰影區域的周界。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-e92f493039930364e06814bf.webp}",
+  "reference_answer": "(a) \\(1390\\mathrm{ cm}^2\\)（準確至三位有效數字）\n\n(b) \\(146\\mathrm{ cm}\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S2-Q17": {
+  "language": "zh-HK",
+  "question": "一個扇形的半徑是 \\(27\\mathrm{ cm}\\)，而該扇形的弧長是 \\(6\\pi\\mathrm{ cm}\\)。\n\n(a) 求該扇形的角。\n\n(b) 求該扇形的面積，答案以 \\(\\pi\\) 表示。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-f6aaee8a0fff820831d7ba93.webp}",
+  "reference_answer": "(a) \\(\\theta = 40^\\circ\\)\n\n(b) \\(81\\pi\\mathrm{ cm}^2\\)"
+ },
+ "C2B-12-S2-Q18": {
+  "language": "zh-HK",
+  "question": "一個扇形的半徑和面積分別是 \\(18\\mathrm{ cm}\\) 和 \\(234\\pi\\mathrm{ cm}^2\\)。\n\n(a) 求該扇形的角。\n\n(b) 求該扇形的周界，答案以 \\(\\pi\\) 表示。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-78ce998983d5a9a954ff93db.webp}",
+  "reference_answer": "(a) \\(\\theta = 260^\\circ\\)\n\n(b) \\((26\\pi + 36)\\mathrm{ cm}\\)"
+ },
+ "C2B-12-S2-Q19": {
+  "language": "zh-HK",
+  "question": "一條鐵線圍成一個半徑 \\(30\\mathrm{ cm}\\) 的扇形。該扇形的角是 \\(48^\\circ\\)。\n\n(a) 求該鐵線的長度，答案以 \\(\\pi\\) 表示。\n\n(b) 可否將該鐵線彎成一個半徑 \\(10\\mathrm{ cm}\\) 的新扇形，且不剩餘鐵線？試解釋你的答案。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-a2219bded2f52e8740ac2b8b.webp}",
+  "reference_answer": "(a) \\((8\\pi + 60)\\mathrm{ cm}\\)\n\n(b) 不可以。所需的角是 \\(373^\\circ\\)（準確至三位有效數字）\\(> 360^\\circ\\)，因此不可能將該鐵線彎成一個半徑 \\(10\\mathrm{ cm}\\) 的新扇形而不剩餘鐵線。"
+ },
+ "C2B-12-S2-Q20": {
+  "language": "zh-HK",
+  "question": "若一條弧的長度是其半徑的四倍，求該弧所對的圓心角。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-7af4c08894080b2eb7fb46f1.webp}",
+  "reference_answer": "該弧所對的圓心角是 \\(229^\\circ\\)（準確至三位有效數字）。"
+ },
+ "C2B-12-S2-Q21": {
+  "language": "zh-HK",
+  "question": "圖中，\\(OAB\\) 和 \\(OCD\\) 是兩個半徑分別為 \\(20\\mathrm{ cm}\\) 和 \\(12\\mathrm{ cm}\\) 的扇形。\\(OCB\\) 和 \\(ODA\\) 是直線。已知弧 \\(AB\\) 的長度是 \\(27\\pi\\mathrm{ cm}\\)。\n\n\\includegraphics[width=131px]{consolidation-b3158201561a7c7571082982.webp}\n\n(a) 求 \\(\\angle COD\\)。\n\n(b) 求陰影區域的面積。\n\n(c) 求陰影區域的周界。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=324px]{consolidation-ef5b44f0db7918cc92afb319.webp}",
+  "reference_answer": "(a) \\(\\angle COD = 117^\\circ\\)\n\n(b) \\(995\\mathrm{ cm}^2\\)（準確至三位有效數字）\n\n(c) \\(125\\mathrm{ cm}\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S2-Q22": {
+  "language": "zh-HK",
+  "question": "一條長 \\(48\\pi\\mathrm{ cm}\\) 的鐵線按 \\(1 : 3\\) 的比例剪成兩段。較短的一段彎成一個正方形，而較長的一段彎成一個半徑 \\(20\\mathrm{ cm}\\) 的扇形。\n\n(a) 求該扇形的角。\n\n(b) 求正方形和扇形的總面積。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=326px]{consolidation-ef2bce84d114b0ef42b3c36e.webp}",
+  "reference_answer": "(a) \\(209^\\circ\\)（準確至三位有效數字）\n\n(b) \\(820\\mathrm{ cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S2-Q23": {
+  "language": "zh-HK",
+  "question": "一條長 \\(54\\pi\\mathrm{ cm}\\) 的鐵線按 \\(1 : 2\\) 的比例剪成兩段。較短的一段彎成一個半徑 \\(x\\mathrm{ cm}\\) 的扇形，而較長的一段彎成一個半徑 \\(2x\\mathrm{ cm}\\) 的扇形。嘉欣聲稱兩個扇形的角相同。你是否同意？試解釋你的答案。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-9c24e16dd14b26f0284be9bb.webp}",
+  "reference_answer": "同意該說法。（\\(\\theta = \\phi\\)）"
+ },
+ "C2B-12-S2-Q24": {
+  "language": "zh-HK",
+  "question": "圖中，\\(ABCD\\) 和 \\(CEFD\\) 是兩個邊長 \\(8\\mathrm{ cm}\\) 的相同正方形。\\(G\\) 是位於 \\(CF\\) 上的一點，使得 \\(FGE\\) 是以 \\(F\\) 為圓心的扇形。\\(ADF\\) 和 \\(BCE\\) 是直線。求陰影區域的面積。\n\n\\includegraphics[width=196px]{consolidation-34dafb135d311f632c835bda.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-1d767b00963c38e82cb96a4e.webp}",
+  "reference_answer": "陰影區域的面積 \\(= 52.6\\mathrm{ cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S2-Q25": {
+  "language": "zh-HK",
+  "question": "圖中，\\(ABCD\\) 是一個正方形。\\(O\\) 是半圓 \\(OBEC\\) 的圓心。\\(AEO\\) 是一條直線。已知 \\(AB = 20\\mathrm{ cm}\\)。\n\n\\includegraphics[width=108px]{consolidation-fc2195e29c0247c1f8f320a1.webp}\n\n(a) 求 \\(\\angle AOC\\)。\n\n(b) 求陰影區域的面積。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-a3b5271361ebbff1ce9f33b2.webp}",
+  "reference_answer": "(a) \\(\\angle AOC = 117^\\circ\\)（準確至三位有效數字）\n\n(b) \\(198\\mathrm{ cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S2-Q26": {
+  "language": "zh-HK",
+  "question": "圖中，\\(O\\) 是扇形 \\(OAB\\) 和 \\(OCD\\) 的圓心。已知 \\(OA = 12\\mathrm{ cm}\\)，\\(AC = 10\\mathrm{ cm}\\)。陰影區域 \\(ACDB\\) 的面積是 \\(221\\pi\\mathrm{ cm}^2\\)。\n\n\\includegraphics[width=129px]{consolidation-e5da8e10d95e96075a6807f3.webp}\n\n(a) 求扇形 \\(OAB\\) 的角。\n\n(b) 求陰影區域 \\(ACDB\\) 的周界。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-d68bb7a57132c09bd9e830c7.webp}",
+  "reference_answer": "(a) 扇形 \\(OAB\\) 的角是 \\(234^\\circ\\)。\n\n(b) \\(159\\mathrm{ cm}\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S2-Q27": {
+  "language": "zh-HK",
+  "question": "圖中，\\(O\\) 是扇形 \\(OAB\\) 和 \\(OCD\\) 的圓心。已知 \\(\\angle AOB = 54^\\circ\\)，且扇形 \\(OAB\\) 的面積是 \\(15\\pi\\mathrm{ cm}^2\\)。\n\n\\includegraphics[width=117px]{consolidation-d2a6cfe709a8fb5a3b65a7c9.webp}\n\n(a) 求扇形 \\(OAB\\) 的半徑。\n\n(b) 若扇形 \\(OAB\\) 的面積與陰影區域的面積之比是 \\(3 : 4\\)，求 \\(AC\\)。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=313px]{consolidation-a4f594a98acaee71248737f4.webp}",
+  "reference_answer": "(a) 扇形 \\(OAB\\) 的半徑是 \\(10\\mathrm{ cm}\\)。\n\n(b) \\(AC = 5.28\\mathrm{ cm}\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S2-Q28": {
+  "language": "zh-HK",
+  "question": "下圖所示由以 \\(O\\) 為圓心的扇形 \\(OAB\\) 和直角三角形 \\(OAB\\) 組成，其中 \\(AB = 8\\mathrm{ cm}\\) 且 \\(\\angle AOB = 90^\\circ\\)。\n\n\\includegraphics[width=134px]{consolidation-c291f3ee0acc1927bd70c9c4.webp}\n\n(a) 求扇形 \\(OAB\\) 的半徑。\n\n(b) 求陰影區域的周界。\n\n(c) 求陰影區域的面積。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=341px]{consolidation-ecacfbc16eafbb26d7b32942.webp}",
+  "reference_answer": "(a) 扇形 \\(OAB\\) 的半徑是 \\(5.66\\mathrm{ cm}\\)（準確至三位有效數字）。\n\n(b) \\(34.7\\mathrm{ cm}\\)（準確至三位有效數字）\n\n(c) \\(91.4\\mathrm{ cm}^2\\)（準確至三位有效數字）"
+ }
+}

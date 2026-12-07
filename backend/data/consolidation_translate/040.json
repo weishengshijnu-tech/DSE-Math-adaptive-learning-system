@@ -1,0 +1,198 @@
+{
+ "C2B-10-S1-Q29": {
+  "language": "en",
+  "question": "Find the value of \\(x\\).\n\n\\includegraphics[width=131px]{consolidation-3f42fdf3be456289734efc96.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=349px]{consolidation-370d8a6a2b30beabefff8300.webp}",
+  "reference_answer": "\\(x = 69^\\circ\\)"
+ },
+ "C2B-10-S1-Q30": {
+  "language": "en",
+  "question": "Find the value of \\(x\\).\n\n\\includegraphics[width=132px]{consolidation-c99e3522f5d6dbfbda5b1387.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=319px]{consolidation-7c41293aab21af191455266a.webp}",
+  "reference_answer": "\\(x = 24^\\circ\\)"
+ },
+ "C2B-10-S1-Q31": {
+  "language": "en",
+  "question": "Find the values of \\(x\\) and \\(y\\).\n\n\\includegraphics[width=172px]{consolidation-0ef8613ed15f7c9ff5370c7d.webp}\n\n\\(\\triangle ABC\\) is an equilateral triangle.\n\n\\(AEC\\) and \\(BED\\) are straight lines.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-1dd4986bdb3b712908b954f7.webp}",
+  "reference_answer": "\\(x = 23^\\circ\\), \\(y = 97^\\circ\\)"
+ },
+ "C2B-10-S1-Q32": {
+  "language": "en",
+  "question": "Find the values of \\(x\\) and \\(y\\).\n\n\\includegraphics[width=178px]{consolidation-175dafda302b33692581c5e6.webp}\n\n\\(BED\\) and \\(FAEC\\) are straight lines.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-cd08be70e646588d8aed217e.webp}",
+  "reference_answer": "\\(x = 42^\\circ\\), \\(y = 58^\\circ\\)"
+ },
+ "C2B-10-S1-Q33": {
+  "language": "en",
+  "question": "Find the values of \\(x\\) and \\(y\\).\n\n\\includegraphics[width=161px]{consolidation-972667942ff7bc14491f9321.webp}\n\n\\(BDEC\\) is a straight line.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-9158c45cce5549450185cd50.webp}",
+  "reference_answer": "\\(x = 12\\), \\(y = 11\\)"
+ },
+ "C2B-10-S1-Q34": {
+  "language": "en",
+  "question": "In the figure, \\(AD\\) and \\(BC\\) intersect at \\(E\\) such that \\(AB = AE\\) and \\(CD = DE\\). Prove that \\(AB \\parallel CD\\).\n\n\\includegraphics[width=167px]{consolidation-2936c075a305276d55a4c4df.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-93a5928c18d03aef38cdad40.webp}",
+  "reference_answer": "(Proof question; see the solution.)"
+ },
+ "C2B-10-S1-Q35": {
+  "language": "en",
+  "question": "In the figure, \\(D\\) and \\(E\\) are points on \\(AB\\) and \\(AC\\) respectively such that \\(AC = AD\\) and \\(\\angle ABE = 20^\\circ\\). \\(BE\\) and \\(CD\\) intersect at \\(F\\). If \\(\\angle ACD = 48^\\circ\\), find \\(\\angle BFC\\).\n\n\\includegraphics[width=179px]{consolidation-f151fb559525c302d3bcdde3.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-02bec49d2fbd27c899e51c5b.webp}",
+  "reference_answer": "\\(\\angle BFC = 152^\\circ\\)"
+ },
+ "C2B-10-S1-Q36": {
+  "language": "en",
+  "question": "In the figure, \\(E\\) is a point on \\(CD\\) such that \\(AC = AE\\). \\(AE\\) and \\(BC\\) intersect at \\(F\\). It is given that \\(AB = AC\\) and \\(BC = CD\\). If \\(\\angle BCD = 42^\\circ\\) and \\(\\angle ABD = 106^\\circ\\), find \\(\\angle AFC\\).\n\n\\includegraphics[width=152px]{consolidation-865086dc66596043dab06406.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=309px]{consolidation-ecf8a8c603b7ac01599a00d9.webp}",
+  "reference_answer": "\\(\\angle AFC = 121^\\circ\\)"
+ },
+ "C2B-10-S1-Q37": {
+  "language": "en",
+  "question": "In the figure, \\(\\triangle ABC\\) is an isosceles triangle with \\(AB = AC\\). \\(D\\) and \\(E\\) are points on \\(AC\\) and \\(BC\\) respectively such that \\(AD = BD\\) and \\(BE = DE\\). If \\(\\angle BAC = 40^\\circ\\), find \\(\\angle DEC\\).\n\n\\includegraphics[width=131px]{consolidation-a3d0386df65052eb06cf13aa.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=309px]{consolidation-d5758e0d4d87e65936bfe9af.webp}",
+  "reference_answer": "\\(\\angle DEC = 60^\\circ\\)"
+ },
+ "C2B-10-S1-Q38": {
+  "language": "en",
+  "question": "In the figure, \\(ABCD\\) is a square. \\(BD\\) and \\(CE\\) intersect at \\(F\\) such that \\(\\angle BCE = 54^\\circ\\). If \\(AD = CE\\), find \\(\\angle EDB\\).\n\n\\includegraphics[width=138px]{consolidation-c15112f9a6eb62b6a11d2976.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-b153de190cae227b2cbd5a9f.webp}",
+  "reference_answer": "\\(\\angle EDB = 27^\\circ\\)"
+ },
+ "C2B-10-S1-Q39": {
+  "language": "en",
+  "question": "In the figure, \\(E\\) is a point on \\(CD\\) such that \\(\\angle DBE = \\angle CBE\\). It is given that \\(AB \\parallel DC\\), \\(\\angle BDC = \\angle BCD\\), \\(AB = 18\\ \\mathrm{cm}\\), \\(AE = 30\\ \\mathrm{cm}\\) and \\(BC = 26\\ \\mathrm{cm}\\). Find \\(CD\\).\n\n\\includegraphics[width=124px]{consolidation-d3512a10c70ff9f27666d231.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-8f88fc83dc68288ba05b5c74.webp}",
+  "reference_answer": "\\(CD = 20\\ \\mathrm{cm}\\)"
+ },
+ "C2B-10-S1-Q40": {
+  "language": "en",
+  "question": "In the figure, \\(E\\) is a point on \\(AD\\). \\(BD\\) and \\(CE\\) intersect at \\(F\\). It is given that \\(AB = AD\\) and \\(BF = CF = DF = DE\\). If \\(\\angle BAD = 76^\\circ\\), prove that \\(BC \\perp CD\\).\n\n\\includegraphics[width=130px]{consolidation-0cf25a15575ac7c6cf9ed9f6.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-838beecab2ee1106b17b6f29.webp}",
+  "reference_answer": "(Proof question; see the solution.)"
+ },
+ "C2B-10-S1-Q41": {
+  "language": "en",
+  "question": "In the figure, \\(AD\\) and \\(BC\\) intersect at \\(E\\). It is given that \\(AD = CD\\), \\(AB = AC\\) and \\(\\angle BAD = \\angle BCD\\). Prove that \\(\\triangle AEC\\) is an isosceles triangle.\n\n\\includegraphics[width=155px]{consolidation-7f10e01be58a044bf53a3338.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=318px]{consolidation-0a77600e0fe90e2bc4f60bad.webp}",
+  "reference_answer": "(Proof question; see the solution.)"
+ },
+ "C2B-10-S1-Q42": {
+  "language": "en",
+  "question": "In the figure, \\(AC\\) and \\(BD\\) intersect at \\(E\\). It is given that \\(BD\\) bisects \\(\\angle ABC\\), \\(AB = AC\\) and \\(BC = CD\\).\n\n\\includegraphics[width=135px]{consolidation-576f8776a0a0e91b45991542.webp}\n\n(a) Prove that \\(AB \\parallel DC\\).\n\n(b) If \\(\\angle ACD = 44^\\circ\\), find \\(\\angle AED\\).",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=327px]{consolidation-0952428d7abb8799f93ae572.webp}",
+  "reference_answer": "(a) (Proof question; see the solution.)\n\n(b) \\(\\angle AED = 78^\\circ\\)"
+ },
+ "C2B-10-S1-Q43": {
+  "language": "en",
+  "question": "In the figure, \\(ABCD\\) is a square and \\(\\triangle ECF\\) is an equilateral triangle. \\(C\\) is the midpoint of \\(BF\\). \\(BE\\) and \\(CD\\) intersect at \\(G\\). Prove that \\(\\triangle EGC\\) is an isosceles triangle.\n\n\\includegraphics[width=163px]{consolidation-142ecca0c7bdd68df9541969.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-c23a6aa84d90da55d85ab95b.webp}",
+  "reference_answer": "(Proof question; see the solution.)"
+ },
+ "C2B-10-S1-Q44": {
+  "language": "en",
+  "question": "In the figure, \\(ABCD\\) is a square and \\(\\triangle AEF\\) is an equilateral triangle. \\(G\\) is the midpoint of \\(EF\\). It is given that \\(AD = AF\\). Find \\(\\angle GEB\\).\n\n\\includegraphics[width=148px]{consolidation-e7b3d13cc77112791e5e6f90.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-3c42258e8434e1d6e7ca990e.webp}",
+  "reference_answer": "\\(\\angle GEB = 15^\\circ\\)"
+ },
+ "C2B-10-S1-Q45": {
+  "language": "en",
+  "question": "In the figure, \\(\\triangle ABC\\) and \\(\\triangle CDE\\) are two equilateral triangles of the same size. \\(AC\\) and \\(BE\\) intersect at \\(F\\). If \\(\\angle BCD = 168^\\circ\\), find \\(\\angle AFB\\).\n\n\\includegraphics[width=150px]{consolidation-a812e4d1c9027cbc802833bc.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-5e6befe5f05dd28259bc8026.webp}",
+  "reference_answer": "\\(\\angle AFB = 84^\\circ\\)"
+ },
+ "C2B-10-S1-Q46": {
+  "language": "en",
+  "question": "In the figure, \\(ABCD\\) is a square and \\(\\triangle CEF\\) is an equilateral triangle. \\(BF\\) intersects \\(CD\\) and \\(DE\\) at \\(G\\) and \\(I\\) respectively. \\(CF\\) and \\(DE\\) intersect at \\(H\\). It is given that \\(BC = CE\\) and \\(\\angle DCF = 36^\\circ\\). Find \\(\\angle DIF\\).\n\n\\includegraphics[width=151px]{consolidation-aaabc068c160c4198ae9b9d0.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=309px]{consolidation-1cbb4972e685136549d34696.webp}",
+  "reference_answer": "\\(\\angle DIF = 105^\\circ\\)"
+ },
+ "C2B-10-S1-Q47": {
+  "language": "en",
+  "question": "In the figure, \\(ABCD\\) is a square. \\(E\\) is a point on \\(BD\\) such that \\(BC = BE\\). \\(F\\) is a point on \\(AB\\) such that \\(AE = EF\\).\n\n\\includegraphics[width=136px]{consolidation-18055b1fcc8f1f3854443046.webp}\n\n(a) Gary claims that \\(\\triangle ABE \\sim \\triangle AEF\\). Do you agree? Explain your answer.\n\n(b) Elsa claims that \\(\\triangle AED \\cong \\triangle EFB\\). Do you agree? Explain your answer.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-0578b4b96024994ffbe01095.webp}",
+  "reference_answer": "(a) Agree (\\(\\triangle ABE \\sim \\triangle AEF\\))\n\n(b) Agree (\\(\\triangle AED \\cong \\triangle EFB\\))"
+ },
+ "C2B-10-S1-Q48": {
+  "language": "en",
+  "question": "In the figure, \\(\\triangle AED\\) and \\(\\triangle BCF\\) are two equilateral triangles. \\(CEFD\\) is a straight line. \\(AE\\) and \\(BF\\) intersect at \\(G\\).\n\n\\includegraphics[width=146px]{consolidation-f6985714e3b32c17931abc0f.webp}\n\n(a) (i) Mary claims that \\(\\triangle GEF\\) is an equilateral triangle. Do you agree? Explain your answer.\n\n(ii) Ken claims that there are two pairs of parallel lines in the figure. Do you agree? Explain your answer.\n\n(b) If \\(\\angle CBE = \\angle BAE\\), prove that \\(\\triangle ABE\\) is an isosceles triangle.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-ef236ebf73ccd094d148b2c1.webp}",
+  "reference_answer": "(a)(i) Agree (\\(\\triangle GEF\\) is an equilateral triangle)\n\n(a)(ii) Agree (there are two pairs of parallel lines in the figure: \\(AD \\parallel BF\\), \\(AE \\parallel BC\\))\n\n(b) (Proof question; see the solution.)"
+ },
+ "C2B-10-S1-Q49": {
+  "language": "en",
+  "question": "In the figure, \\(AE\\) and \\(DF\\) intersect at \\(G\\) such that \\(AE \\perp DF\\). \\(B\\) and \\(C\\) are points on \\(DF\\). It is given that \\(\\triangle ABC\\) and \\(\\triangle DEF\\) are two isosceles triangles with \\(AB = AC\\), \\(DE = EF\\) and \\(\\angle BAC = \\angle DEF\\). Prove that \\(\\triangle AGC \\sim \\triangle EGF\\).\n\n\\includegraphics[width=165px]{consolidation-2d8002cc42fc12dae1df00e7.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-7d769c5982687d817e634c70.webp}",
+  "reference_answer": "(Proof question; see the solution.)"
+ },
+ "C2B-10-S1-Q50": {
+  "language": "en",
+  "question": "\\(\\triangle ABC\\) is an isosceles triangle with \\(AB = BC = 13\\ \\mathrm{cm}\\) and \\(AC = 10\\ \\mathrm{cm}\\). Find the area of \\(\\triangle ABC\\).",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-90d6de8d610a93f568f0cd02.webp}",
+  "reference_answer": "Area of \\(\\triangle ABC\\) \\(= 60\\ \\mathrm{cm}^2\\)"
+ },
+ "C2B-10-S1-Q51": {
+  "language": "en",
+  "question": "\\(\\triangle PQR\\) is an isosceles triangle with \\(PR = QR = 17\\ \\mathrm{cm}\\) and \\(PQ = 16\\ \\mathrm{cm}\\). Find the area of \\(\\triangle PQR\\).",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=309px]{consolidation-e3463231749301f7aef9765d.webp}",
+  "reference_answer": "Area of \\(\\triangle PQR\\) \\(= 120\\ \\mathrm{cm}^2\\)"
+ },
+ "C2B-10-S1-Q52": {
+  "language": "en",
+  "question": "The lengths of the three sides of \\(\\triangle CDE\\) are \\(15\\ \\mathrm{cm}\\), \\(15\\ \\mathrm{cm}\\) and \\(18\\ \\mathrm{cm}\\). The lengths of the three sides of \\(\\triangle FGH\\) are \\(15\\ \\mathrm{cm}\\), \\(15\\ \\mathrm{cm}\\) and \\(24\\ \\mathrm{cm}\\). Which triangle has a greater area, \\(\\triangle CDE\\) or \\(\\triangle FGH\\)? Explain your answer.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-dadd1db54670f7bf108ddc92.webp}",
+  "reference_answer": "The two triangles have equal areas: the area of \\(\\triangle CDE\\) \\(= 108\\ \\mathrm{cm}^2\\), the area of \\(\\triangle FGH\\) \\(= 108\\ \\mathrm{cm}^2\\)."
+ },
+ "C2B-10-S1-Q53": {
+  "language": "en",
+  "question": "In the figure, \\(\\triangle ABC\\) and \\(\\triangle CDE\\) are both equilateral triangles. \\(BCD\\) is a straight line. \\(AD\\) and \\(BE\\) intersect at \\(F\\).\n\n\\includegraphics[width=162px]{consolidation-e4408f7fb395d3bdae173731.webp}\n\n(a) Which line segment is longer, \\(AD\\) or \\(BE\\)? Explain your answer.\n\n(b) Find \\(\\angle AFE\\).",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-3040a24e92b2109fc616b8b3.webp}",
+  "reference_answer": "(a) \\(AD = BE\\) (the two line segments are equal in length)\n\n(b) \\(\\angle AFE = 120^\\circ\\)"
+ },
+ "C2B-10-S1-Q54": {
+  "language": "en",
+  "question": "In the figure, \\(D\\) is a point on \\(AC\\) such that \\(BD\\) bisects \\(\\angle ABC\\). \\(E\\) is a point on \\(BC\\) such that \\(AE = BE\\). \\(AE\\) and \\(BD\\) intersect at \\(F\\). It is given that \\(AB = AC\\).\n\n\\includegraphics[width=169px]{consolidation-c1c969614bcb95ff8fd0bf65.webp}\n\n(a) Prove that \\(\\triangle ABC \\sim \\triangle EAB\\).\n\n(b) Prove that \\(\\triangle AFD\\) is an isosceles triangle.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-201f8c3f91df8fe9cce0b64a.webp}",
+  "reference_answer": "(a) (Proof question; see the solution.)\n\n(b) (Proof question; see the solution.)"
+ },
+ "C2B-10-S1-Q55": {
+  "language": "en",
+  "question": "It is given that \\(\\triangle ABC\\) is an isosceles triangle with \\(AB = AC\\). \\(D\\) and \\(E\\) are points on \\(AB\\) and \\(AC\\) respectively such that \\(BE\\) and \\(CD\\) intersect at \\(F\\). If \\(BC = BE\\), \\(AD = CD\\) and \\(\\angle BAC = 40^\\circ\\), find \\(\\angle DFE\\).",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=309px]{consolidation-07fad5bc65e3b5edb3f8c6c9.webp}",
+  "reference_answer": "\\(\\angle DFE = 110^\\circ\\)"
+ },
+ "C2B-10-S1-Q56": {
+  "language": "en",
+  "question": "It is given that \\(\\triangle ABC\\) is an isosceles triangle with \\(AC = BC\\). \\(D\\) is a point on \\(BC\\) such that \\(AB = AD = CD\\). Find \\(\\angle ADB\\).",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-b49b6078b635c18199abbf68.webp}",
+  "reference_answer": "\\(\\angle ADB = 72^\\circ\\)"
+ }
+}

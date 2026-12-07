@@ -1,0 +1,38 @@
+{
+ "C1A-02-S3-Q57": {
+  "language": "zh-HK",
+  "question": "已知x和y是兩個有向數，且x > y。下列哪一項必定是正數？",
+  "options": {
+   "A": "x + y",
+   "B": "x – y",
+   "C": "xy",
+   "D": "\\(\\frac{x}{y}\\)"
+  },
+  "solution": "B",
+  "reference_answer": null
+ },
+ "C1A-02-S3-Q58": {
+  "language": "zh-HK",
+  "question": "嘉怡售出每包朱古力可賺 \\$15，而售出每盒糖果則虧蝕 \\$8。已知她售出了12盒糖果，而整體盈利為 \\$144。嘉怡售出了多少包朱古力？",
+  "options": {
+   "A": "14",
+   "B": "16",
+   "C": "18",
+   "D": "20"
+  },
+  "solution": "B",
+  "reference_answer": null
+ },
+ "C1A-02-S3-Q59": {
+  "language": "zh-HK",
+  "question": "在一個採油場中，石油從海平面下 1500 m 向上抽送至海平面上 50 m 的儲油室。若石油的平均流速為每秒 5 m，求石油到達儲油室所需的時間。",
+  "options": {
+   "A": "290 s",
+   "B": "300 s",
+   "C": "310 s",
+   "D": "320 s"
+  },
+  "solution": "C",
+  "reference_answer": null
+ }
+}

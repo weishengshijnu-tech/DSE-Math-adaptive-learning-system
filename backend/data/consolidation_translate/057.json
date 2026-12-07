@@ -1,0 +1,198 @@
+{
+ "C3A-02-S3-Q1": {
+  "language": "zh-HK",
+  "question": "在下列各數中，寫出每個數字的位值。(1 – 6)\n91",
+  "options": {},
+  "solution": "\\begin{tabular}{ccc}\n數字 & 9 & 1 \\\\\n位值 & 10\\textsuperscript{1} & 10\\textsuperscript{0}\n\\end{tabular}",
+  "reference_answer": "數字 \\(9\\)：位值 \\(10^{1}\\)；數字 \\(1\\)：位值 \\(10^{0}\\)。"
+ },
+ "C3A-02-S3-Q2": {
+  "language": "zh-HK",
+  "question": "在下列各數中，寫出每個數字的位值。(1 – 6)\n1100",
+  "options": {},
+  "solution": "\\begin{tabular}{ccccc}\n數字 & 1 & 1 & 0 & 0 \\\\\n位值 & 10\\textsuperscript{3} & 10\\textsuperscript{2} & 10\\textsuperscript{1} & 10\\textsuperscript{0}\n\\end{tabular}",
+  "reference_answer": "數字 \\(1, 1, 0, 0\\)：位值分別為 \\(10^{3}, 10^{2}, 10^{1}, 10^{0}\\)。"
+ },
+ "C3A-02-S3-Q3": {
+  "language": "zh-HK",
+  "question": "在下列各數中，寫出每個數字的位值。(1 – 6)\n1010\\textsubscript{2}",
+  "options": {},
+  "solution": "\\begin{tabular}{ccccc}\n數字 & 1 & 0 & 1 & 0 \\\\\n位值 & 2\\textsuperscript{3} & 2\\textsuperscript{2} & 2\\textsuperscript{1} & 2\\textsuperscript{0}\n\\end{tabular}",
+  "reference_answer": "數字 \\(1, 0, 1, 0\\)：位值分別為 \\(2^{3}, 2^{2}, 2^{1}, 2^{0}\\)。"
+ },
+ "C3A-02-S3-Q4": {
+  "language": "zh-HK",
+  "question": "在下列各數中，寫出每個數字的位值。(1 – 6)\n10110\\textsubscript{2}",
+  "options": {},
+  "solution": "\\begin{tabular}{cccccc}\n數字 & 1 & 0 & 1 & 1 & 0 \\\\\n位值 & 2\\textsuperscript{4} & 2\\textsuperscript{3} & 2\\textsuperscript{2} & 2\\textsuperscript{1} & 2\\textsuperscript{0}\n\\end{tabular}",
+  "reference_answer": "數字 \\(1, 0, 1, 1, 0\\)：位值分別為 \\(2^{4}, 2^{3}, 2^{2}, 2^{1}, 2^{0}\\)。"
+ },
+ "C3A-02-S3-Q5": {
+  "language": "zh-HK",
+  "question": "在下列各數中，寫出每個數字的位值。(1 – 6)\n0.039\\textsubscript{10}",
+  "options": {},
+  "solution": "\\begin{tabular}{ccccc}\n數字 & 0 & 0 & 3 & 9 \\\\\n位值 & 10\\textsuperscript{0} & 10\\textsuperscript{–1} & 10\\textsuperscript{–2} & 10\\textsuperscript{–3}\n\\end{tabular}",
+  "reference_answer": "數字 \\(0, 0, 3, 9\\)：位值分別為 \\(10^{0}, 10^{-1}, 10^{-2}, 10^{-3}\\)。"
+ },
+ "C3A-02-S3-Q6": {
+  "language": "zh-HK",
+  "question": "在下列各數中，寫出每個數字的位值。(1 – 6)\n10.0011\\textsubscript{2}",
+  "options": {},
+  "solution": "\\begin{tabular}{ccccccc}\n數字 & 1 & 0 & 0 & 0 & 1 & 1 \\\\\n位值 & 2\\textsuperscript{1} & 2\\textsuperscript{0} & 2\\textsuperscript{–1} & 2\\textsuperscript{–2} & 2\\textsuperscript{–3} & 2\\textsuperscript{–4}\n\\end{tabular}",
+  "reference_answer": "數字 \\(1, 0, 0, 0, 1, 1\\)：位值分別為 \\(2^{1}, 2^{0}, 2^{-1}, 2^{-2}, 2^{-3}, 2^{-4}\\)。"
+ },
+ "C3A-02-S3-Q7": {
+  "language": "zh-HK",
+  "question": "以展開式表示下列各數。(7 – 12)\n\\(47 528\\)",
+  "options": {},
+  "solution": "\\(4 \\times  10^{4} + 7 \\times  10^{3} + 5 \\times  10^{2} + 2 \\times  10^{1} + 8 \\times  10^{0}\\)\n\n47 528\n= 4 × 10\\textsuperscript{4} + 7 × 10\\textsuperscript{3} + 5 × 10\\textsuperscript{2} + 2 × 10\\textsuperscript{1} + 8 × 10\\textsuperscript{0}",
+  "reference_answer": "\\(4\\times10^{4}+7\\times10^{3}+5\\times10^{2}+2\\times10^{1}+8\\times10^{0}\\)"
+ },
+ "C3A-02-S3-Q8": {
+  "language": "zh-HK",
+  "question": "以展開式表示下列各數。(7 – 12)\n\\(740 942\\)",
+  "options": {},
+  "solution": "\\(7 \\times  10^{5} + 4 \\times  10^{4} + 0 \\times  10^{3} + 9 \\times  10^{2} + 4 \\times  10^{1}\n+ 2 \\times  10^{0}\\)\n\n740 942\n= 7 × 10\\textsuperscript{5} + 4 × 10\\textsuperscript{4} + 0 × 10\\textsuperscript{3} + 9 × 10\\textsuperscript{2} + 4 × 10\\textsuperscript{1} + 2 × 10\\textsuperscript{0}",
+  "reference_answer": "\\(7\\times10^{5}+4\\times10^{4}+0\\times10^{3}+9\\times10^{2}+4\\times10^{1}+2\\times10^{0}\\)"
+ },
+ "C3A-02-S3-Q9": {
+  "language": "zh-HK",
+  "question": "以展開式表示下列各數。(7 – 12)\n111001\\textsubscript{2}",
+  "options": {},
+  "solution": "1 × 2\\textsuperscript{5} + 1 × 2\\textsuperscript{4} + 1 × 2\\textsuperscript{3} + 0 × 2\\textsuperscript{2} + 0 × 2\\textsuperscript{1} + 1 × 2\\textsuperscript{0}\n\n111001\\textsubscript{2}\n= 1 × 2\\textsuperscript{5} + 1 × 2\\textsuperscript{4} + 1 × 2\\textsuperscript{3} + 0 × 2\\textsuperscript{2} + 0 × 2\\textsuperscript{1} + 1 × 2\\textsuperscript{0}\n\n\\(1\\cdot2^{5}+1\\cdot2^{4}+1\\cdot2^{3}+0\\cdot2^{2}+0\\cdot2^{1}+1\\cdot2^{0}\\)",
+  "reference_answer": "\\(1\\times2^{5}+1\\times2^{4}+1\\times2^{3}+0\\times2^{2}+0\\times2^{1}+1\\times2^{0}\\)"
+ },
+ "C3A-02-S3-Q10": {
+  "language": "zh-HK",
+  "question": "以展開式表示下列各數。(7 – 12)\n11000101\\textsubscript{2}",
+  "options": {},
+  "solution": "1 × 2\\textsuperscript{7} + 1 × 2\\textsuperscript{6} + 0 × 2\\textsuperscript{5} + 0 × 2\\textsuperscript{4} + 0 × 2\\textsuperscript{3} + 1 × 2\\textsuperscript{2}\n+ 0 × 2\\textsuperscript{1} + 1 × 2\\textsuperscript{0}\n\n\\(1\\cdot2^{7}+1\\cdot2^{6}+0\\cdot2^{5}+0\\cdot2^{4}+0\\cdot2^{3}+1\\cdot2^{2}+0\\cdot2^{1}+1\\cdot2^{0}\\)",
+  "reference_answer": "\\(1\\times2^{7}+1\\times2^{6}+0\\times2^{5}+0\\times2^{4}+0\\times2^{3}+1\\times2^{2}+0\\times2^{1}+1\\times2^{0}\\)"
+ },
+ "C3A-02-S3-Q11": {
+  "language": "zh-HK",
+  "question": "以展開式表示下列各數。(7 – 12)\n\\(804.35\\)",
+  "options": {},
+  "solution": "\\(8 \\times  10^{2} + 0 \\times  10^{1} + 4 \\times  10^{0} + 3 \\times  10^{-1} + 5 \\times  10^{-2}\\)\n\n804.35\n= 8 × 10\\textsuperscript{2} + 0 × 10\\textsuperscript{1} + 4 × 10\\textsuperscript{0} + 3 × 10\\textsuperscript{–1} + 5 × 10\\textsuperscript{–2}",
+  "reference_answer": "\\(8\\times10^{2}+0\\times10^{1}+4\\times10^{0}+3\\times10^{-1}+5\\times10^{-2}\\)"
+ },
+ "C3A-02-S3-Q12": {
+  "language": "zh-HK",
+  "question": "以展開式表示下列各數。(7 – 12)\n0.01001\\textsubscript{2}",
+  "options": {},
+  "solution": "0 × 2\\textsuperscript{0} + 0 × 2\\textsuperscript{−1} + 1 × 2\\textsuperscript{−2} + 0 × 2\\textsuperscript{−3} + 0 × 2\\textsuperscript{−4}\n+ 1 × 2\\textsuperscript{−5}\n\n0.01001\\textsubscript{2}\n= 0 × 2\\textsuperscript{0} + 0 × 2\\textsuperscript{–1} + 1 × 2\\textsuperscript{–2} + 0 × 2\\textsuperscript{–3} + 0 × 2\\textsuperscript{–4} + 1 × 2\\textsuperscript{–5}\n\n\\(0\\cdot2^{0}+0\\cdot2^{-1}+1\\cdot2^{-2}+0\\cdot2^{-3}+0\\cdot2^{-4}+1\\cdot2^{-5}\\)",
+  "reference_answer": "\\(0\\times2^{0}+0\\times2^{-1}+1\\times2^{-2}+0\\times2^{-3}+0\\times2^{-4}+1\\times2^{-5}\\)"
+ },
+ "C3A-02-S3-Q13": {
+  "language": "zh-HK",
+  "question": "以十進數表示下列各數。(13 – 18)\n\\(3 \\times  10^{4} + 9 \\times  10^{3} + 6 \\times  10^{2 }+ 1 \\times  10 + 2 \\times  1\\)",
+  "options": {},
+  "solution": "\\(39 612\\)\n\n3 × 10\\textsuperscript{4} + 9 × 10\\textsuperscript{3} + 6 × 10\\textsuperscript{2 }+ 1 × 10\\textsuperscript{1} + 2 × 10\\textsuperscript{0}\n= 39 612",
+  "reference_answer": "\\(39\\,612\\)"
+ },
+ "C3A-02-S3-Q14": {
+  "language": "zh-HK",
+  "question": "以十進數表示下列各數。(13 – 18)\n\\(1 \\times  10^{5} + 7 \\times  10^{2} + 2 \\times  10\\)",
+  "options": {},
+  "solution": "\\(100 720\\)\n\n1 × 10\\textsuperscript{5} + 7 × 10\\textsuperscript{2} + 2 × 10\n= 1 × 10\\textsuperscript{5} + 0 × 10\\textsuperscript{4} + 0 × 10\\textsuperscript{3} + 7 × 10\\textsuperscript{2} + 2 × 10\\textsuperscript{1} + 0 × 10\\textsuperscript{0}\n= 100 720",
+  "reference_answer": "\\(100\\,720\\)"
+ },
+ "C3A-02-S3-Q15": {
+  "language": "zh-HK",
+  "question": "以十進數表示下列各數。(13 – 18)\n\\(8 \\times  10^{6} + 1 \\times  10^{2 }+ 6 \\times  10 + 5\\)",
+  "options": {},
+  "solution": "\\(8 000 165\\)\n\n8 × 10\\textsuperscript{6} + 1 × 10\\textsuperscript{2 }+ 6 × 10 + 5\n= 8 × 10\\textsuperscript{6} + 0 × 10\\textsuperscript{5 }+ 0 × 10\\textsuperscript{4} + 0 × 10\\textsuperscript{3} +1 × 10\\textsuperscript{2}\n+ 6 × 10\\textsuperscript{1} + 5 × 10\\textsuperscript{0}\n= 8 000 165",
+  "reference_answer": "\\(8\\,000\\,165\\)"
+ },
+ "C3A-02-S3-Q16": {
+  "language": "zh-HK",
+  "question": "以十進數表示下列各數。(13 – 18)\n\\(5 \\times  100 000 + 3 \\times  1000 + 4\\)",
+  "options": {},
+  "solution": "\\(503 004\\)\n\n5 × 100 000 + 3 × 1000 + 4\n= 5 × 10\\textsuperscript{5} + 3 × 10\\textsuperscript{3} + 4 × 10\\textsuperscript{0}\n= 5 × 10\\textsuperscript{5} + 0 × 10\\textsuperscript{4} + 3 × 10\\textsuperscript{3} + 0 × 10\\textsuperscript{2} + 0 × 10\\textsuperscript{1} + 4 × 10\\textsuperscript{0}\n= 503 004",
+  "reference_answer": "\\(503\\,004\\)"
+ },
+ "C3A-02-S3-Q17": {
+  "language": "zh-HK",
+  "question": "以十進數表示下列各數。(13 – 18)\n7 × 10\\textsuperscript{4} + 3 × 10\\textsuperscript{–2} + 5 × 10\\textsuperscript{–3}",
+  "options": {},
+  "solution": "\\(70 000.035\\)\n\n7 × 10\\textsuperscript{4} + 3 × 10\\textsuperscript{–2} + 5 × 10\\textsuperscript{–3}\n= 7 × 10\\textsuperscript{4} + 0 × 10\\textsuperscript{3} + 0 × 10\\textsuperscript{2} + 0 × 10\\textsuperscript{1} + 4 × 10\\textsuperscript{0} + 0 × 10\\textsuperscript{–1}\n+ 3 × 10\\textsuperscript{–2} + 5 × 10\\textsuperscript{–3}\n= 70 000.035\n\n\\(7 \\times  10^{4} + 3 \\times  10^{-2} + 5 \\times  10^{-3}=\\frac{14000007}{200}\\)",
+  "reference_answer": "\\(70\\,000.035\\)"
+ },
+ "C3A-02-S3-Q18": {
+  "language": "zh-HK",
+  "question": "以十進數表示下列各數。(13 – 18)\n9 × 10 000 + 2 × 100 + \\(\\frac{1}{10 000}\\)",
+  "options": {},
+  "solution": "\\(90 200.0001\\)\n\n9 × 10 000 + 2 × 100 + \\(\\frac{1}{10\\text{ 000}}\\)\n= 9 × 10\\textsuperscript{4} + 0 × 10\\textsuperscript{3} + 2 × 10\\textsuperscript{2} + 0 × 10\\textsuperscript{1} + 0 × 10\\textsuperscript{0} + 0 × 10\\textsuperscript{–1}\n+ 0 × 10\\textsuperscript{–2} + 0 × 10\\textsuperscript{–3} + 1 × 10\\textsuperscript{–4}\n= 90 200.0001\n\n\\(9 \\times  10 000 + 2 \\times  100 + \\frac{1}{10 000}=\\frac{902000001}{10000}\\)",
+  "reference_answer": "\\(90\\,200.0001\\)"
+ },
+ "C3A-02-S3-Q19": {
+  "language": "zh-HK",
+  "question": "以二進數表示下列各數。(19 – 24)\n\\(1 \\times  2^{5} + 0 \\times  2^{4} + 1 \\times  2^{3} + 0 \\times  2^{2} + 0 \\times  2 + 1 \\times  1\\)",
+  "options": {},
+  "solution": "\\(101001_{2}\\)",
+  "reference_answer": "\\(101001_{2}\\)"
+ },
+ "C3A-02-S3-Q20": {
+  "language": "zh-HK",
+  "question": "以二進數表示下列各數。(19 – 24)\n\\(2^{8} + 2^{4} + 2^{2 }+ 2\\)",
+  "options": {},
+  "solution": "\\(100010110_{2}\\)",
+  "reference_answer": "\\(100010110_{2}\\)"
+ },
+ "C3A-02-S3-Q21": {
+  "language": "zh-HK",
+  "question": "以二進數表示下列各數。(19 – 24)\n\\(1 \\times  16 + 0 \\times  8 + 0 \\times  4 + 1 \\times  2 + 1 \\times  1\\)",
+  "options": {},
+  "solution": "\\(10011_{2}\\)",
+  "reference_answer": "\\(10011_{2}\\)"
+ },
+ "C3A-02-S3-Q22": {
+  "language": "zh-HK",
+  "question": "以二進數表示下列各數。(19 – 24)\n\\(256 + 32 + 8 + 4 + 2 + 1\\)",
+  "options": {},
+  "solution": "\\(100101111_{2}\\)",
+  "reference_answer": "\\(100101111_{2}\\)"
+ },
+ "C3A-02-S3-Q23": {
+  "language": "zh-HK",
+  "question": "以二進數表示下列各數。(19 – 24)\n2\\textsuperscript{4} + 1 + 2\\textsuperscript{–1} + 2\\textsuperscript{–4}",
+  "options": {},
+  "solution": "\\(10001.1001_{2}\\)\n\n\\(2^{4} + 1 + 2^{-1} + 2^{-4}=10001.1001_{2}\\)",
+  "reference_answer": "\\(10001.1001_{2}\\)"
+ },
+ "C3A-02-S3-Q24": {
+  "language": "zh-HK",
+  "question": "以二進數表示下列各數。(19 – 24)\n64 + 16 + 2 + \\(\\frac{1}{8}\\)",
+  "options": {},
+  "solution": "\\(1010010.001_{2}\\)\n\n\\(64 + 16 + 2 + \\frac{1}{8}=1010010.001_{2}\\)",
+  "reference_answer": "\\(1010010.001_{2}\\)"
+ },
+ "C3A-02-S3-Q25": {
+  "language": "zh-HK",
+  "question": "把下列各二進數化為十進數。(25 – 30)\n\\(1010_{2}\\)",
+  "options": {},
+  "solution": "\\(10\\)\n\n1010\\textsubscript{2} = 1 × 2\\textsuperscript{3} + 1 × 2\\textsuperscript{1}\n= 8 + 2\n= 10",
+  "reference_answer": "\\(10\\)"
+ },
+ "C3A-02-S3-Q26": {
+  "language": "zh-HK",
+  "question": "把下列各二進數化為十進數。(25 – 30)\n\\(10011_{2}\\)",
+  "options": {},
+  "solution": "\\(19\\)\n\n10011\\textsubscript{2} = 1 × 2\\textsuperscript{4} + 1 × 2\\textsuperscript{1} + 1 × 2\\textsuperscript{0}\n= 16 + 2 + 1\n= 19",
+  "reference_answer": "\\(19\\)"
+ },
+ "C3A-02-S3-Q27": {
+  "language": "zh-HK",
+  "question": "把下列各二進數化為十進數。(25 – 30)\n\\(11110_{2}\\)",
+  "options": {},
+  "solution": "\\(30\\)\n\n11110\\textsubscript{2} = 1 × 2\\textsuperscript{4} + 1 × 2\\textsuperscript{3} + 1 × 2\\textsuperscript{2} + 1 × 2\\textsuperscript{1}\n= 16 + 8 + 4 + 2\n= 30",
+  "reference_answer": "\\(30\\)"
+ },
+ "C3A-02-S3-Q28": {
+  "language": "zh-HK",
+  "question": "把下列各二進數化為十進數。(25 – 30)\n\\(111100_{2}\\)",
+  "options": {},
+  "solution": "\\(60\\)\n\n111100\\textsubscript{2} = 1 × 2\\textsuperscript{5} + 1 × 2\\textsuperscript{4} + 1 × 2\\textsuperscript{3} + 1 × 2\\textsuperscript{2}\n= 32 + 16 + 8 + 4\n= 60",
+  "reference_answer": "\\(60\\)"
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "C2B-10-S1-Q57": {
+  "language": "en",
+  "question": "In the figure, \\(x =\\)\n\n\\includegraphics[width=102px]{consolidation-03362f1d9da151e1af41663f.webp}",
+  "options": {
+   "A": "\\(58^\\circ\\).",
+   "B": "\\(59^\\circ\\).",
+   "C": "\\(61^\\circ\\).",
+   "D": "\\(62^\\circ\\)."
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-2044d39444fb201a82555330.webp}",
+  "reference_answer": null
+ },
+ "C2B-10-S1-Q58": {
+  "language": "en",
+  "question": "In the figure, \\(D\\) is a point on \\(BC\\). \\(BC =\\)\n\n\\includegraphics[width=112px]{consolidation-ca67eebe7e94a540e4f4d75a.webp}",
+  "options": {
+   "A": "\\(5\\).",
+   "B": "\\(9\\).",
+   "C": "\\(10\\).",
+   "D": "\\(18\\)."
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-62805db0d71262deebfe7760.webp}",
+  "reference_answer": null
+ },
+ "C2B-10-S1-Q59": {
+  "language": "en",
+  "question": "In the figure, \\(\\triangle ABC\\) is an equilateral triangle. \\(D\\) and \\(E\\) are points on \\(BC\\) such that \\(\\angle BAD = \\angle DAE = \\angle EAC\\). \\(x =\\)\n\n\\includegraphics[width=131px]{consolidation-02ae8d780251be35aa73f7bb.webp}",
+  "options": {
+   "A": "\\(60^\\circ\\).",
+   "B": "\\(70^\\circ\\).",
+   "C": "\\(75^\\circ\\).",
+   "D": "\\(80^\\circ\\)."
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-780610823d1716d087e4c8cc.webp}",
+  "reference_answer": null
+ },
+ "C2B-10-S1-Q60": {
+  "language": "en",
+  "question": "In the figure, \\(\\triangle ABC\\) and \\(\\triangle ACD\\) are two isosceles triangles, where \\(AB = BC\\) and \\(AD = CD\\). If \\(\\angle ABC = 100^\\circ\\) and \\(\\angle ADC = 70^\\circ\\), then \\(\\angle BAD =\\)\n\n\\includegraphics[width=145px]{consolidation-6d1b21fdffa0a2a910b0d560.webp}",
+  "options": {
+   "A": "\\(80^\\circ\\).",
+   "B": "\\(85^\\circ\\).",
+   "C": "\\(90^\\circ\\).",
+   "D": "\\(95^\\circ\\)."
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=309px]{consolidation-951e367b5533da4bb44e2f73.webp}",
+  "reference_answer": null
+ },
+ "C2B-10-S1-Q61": {
+  "language": "en",
+  "question": "In the figure, \\(C\\) is a point on \\(BE\\) such that \\(AC = AD\\) and \\(AB = BC\\). If \\(AD \\parallel BE\\) and \\(\\angle ABC = 56^\\circ\\), then \\(x =\\)\n\n\\includegraphics[width=154px]{consolidation-4807daf8eee63f268d3949c2.webp}",
+  "options": {
+   "A": "\\(56^\\circ\\).",
+   "B": "\\(59^\\circ\\).",
+   "C": "\\(61^\\circ\\).",
+   "D": "\\(62^\\circ\\)."
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=328px]{consolidation-6e681d48699fe554e8c58acf.webp}",
+  "reference_answer": null
+ },
+ "C2B-10-S1-Q62": {
+  "language": "en",
+  "question": "In the figure, \\(\\triangle ABE\\) is an equilateral triangle, and \\(BCDE\\) is a square. \\(BE\\) intersects \\(AC\\) and \\(AD\\) at \\(F\\) and \\(G\\) respectively. \\(x =\\)\n\n\\includegraphics[width=93px]{consolidation-e46455dcb475257de920c8b6.webp}",
+  "options": {
+   "A": "\\(15^\\circ\\).",
+   "B": "\\(20^\\circ\\).",
+   "C": "\\(30^\\circ\\).",
+   "D": "\\(40^\\circ\\)."
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=309px]{consolidation-c4bfed6a1d60f5ae5212c29f.webp}",
+  "reference_answer": null
+ },
+ "C2B-10-S1-Q63": {
+  "language": "en",
+  "question": "An equilateral triangle with side length \\(10\\ \\mathrm{cm}\\) has area",
+  "options": {
+   "A": "\\(25\\sqrt{2}\\ \\mathrm{cm}^2\\).",
+   "B": "\\(25\\sqrt{3}\\ \\mathrm{cm}^2\\).",
+   "C": "\\(50\\sqrt{2}\\ \\mathrm{cm}^2\\).",
+   "D": "\\(50\\sqrt{3}\\ \\mathrm{cm}^2\\)."
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-84878c4203d3be8a9a51a5f3.webp}",
+  "reference_answer": null
+ },
+ "C2B-10-S1-Q64": {
+  "language": "en",
+  "question": "In the figure, \\(AC\\) and \\(BD\\) intersect at \\(E\\). It is given that \\(AB \\parallel DC\\), \\(AB = AD\\) and \\(BC = CD\\). Which of the following must be correct?\n\n\\includegraphics[width=154px]{consolidation-e0b8c6646f856d8352119735.webp}\n\n\\(I.\\ \\triangle ABD \\cong \\triangle CBD\\)\n\n\\(II.\\ AD \\parallel BC\\)\n\n\\(III.\\ AC \\perp BD\\)",
+  "options": {
+   "A": "Only \\(I\\) and \\(II\\)",
+   "B": "Only \\(I\\) and \\(III\\)",
+   "C": "Only \\(II\\) and \\(III\\)",
+   "D": "\\(I\\), \\(II\\) and \\(III\\)"
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-14af6d44b216472e36230403.webp}",
+  "reference_answer": null
+ }
+}

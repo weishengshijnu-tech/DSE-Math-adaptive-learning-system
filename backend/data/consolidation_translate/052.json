@@ -1,0 +1,198 @@
+{
+ "C3A-02-S1-Q29": {
+  "language": "zh-HK",
+  "question": "化簡下列各式，並以正指數表示答案。(10 – 36)\n\\((3y^{6})^{-2} \\cdot  y^{8}\\)",
+  "options": {},
+  "solution": "\\(\\frac{1}{9y^{4}}\\)",
+  "reference_answer": "\\(\\frac{1}{9y^{4}}\\)"
+ },
+ "C3A-02-S1-Q30": {
+  "language": "zh-HK",
+  "question": "化簡下列各式，並以正指數表示答案。(10 – 36)\n\\(\\frac{(2a^{-2})^{4}}{8a^{9}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{2}{a^{17}}\\)",
+  "reference_answer": "\\(\\frac{2}{a^{17}}\\)"
+ },
+ "C3A-02-S1-Q31": {
+  "language": "zh-HK",
+  "question": "化簡下列各式，並以正指數表示答案。(10 – 36)\n\\(\\frac{x^{-7}}{(xy^{-2})^{5}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{y^{10}}{x^{12}}\\)",
+  "reference_answer": "\\(\\frac{y^{10}}{x^{12}}\\)"
+ },
+ "C3A-02-S1-Q32": {
+  "language": "zh-HK",
+  "question": "化簡下列各式，並以正指數表示答案。(10 – 36)\n\\(m^{9}\\cdot \\left( \\frac{n^{3}}{m} \\right)^{-5}\\)",
+  "options": {},
+  "solution": "\\(\\frac{m^{14}}{n^{15}}\\)",
+  "reference_answer": "\\(\\frac{m^{14}}{n^{15}}\\)"
+ },
+ "C3A-02-S1-Q33": {
+  "language": "zh-HK",
+  "question": "化簡下列各式，並以正指數表示答案。(10 – 36)\n\\(y^{10}\\div \\left( \\frac{x^{2}}{y^{-4}} \\right)^{-4}\\)",
+  "options": {},
+  "solution": "\\(x^{8}y^{26}\\)\n\n\\(y^{10}\\div \\left( \\frac{x^{2}}{y^{-4}} \\right)^{-4}\\) = y\\textsuperscript{10} ÷ (x\\textsuperscript{2}y\\textsuperscript{4})\\textsuperscript{–4}\n= y\\textsuperscript{10} × (x\\textsuperscript{2}y\\textsuperscript{4})\\textsuperscript{4}\n= x\\textsuperscript{8}y\\textsuperscript{10}y\\textsuperscript{16}\n= x\\textsuperscript{8}y\\textsuperscript{26}",
+  "reference_answer": "\\(x^{8}y^{26}\\)"
+ },
+ "C3A-02-S1-Q34": {
+  "language": "zh-HK",
+  "question": "化簡下列各式，並以正指數表示答案。(10 – 36)\n\\(\\frac{x^{-2}}{x^{-4}\\cdot x^{2}}\\)",
+  "options": {},
+  "solution": "\\(1\\)\n\n\\(\\frac{x^{-2}}{x^{-4}\\cdot x^{2}}\\) = \\(\\frac{x^{4}}{x^{2}\\cdot x^{2}}\\)\n= \\(\\frac{x^{4}}{x^{4}}\\)\n= 1",
+  "reference_answer": "\\(1\\)"
+ },
+ "C3A-02-S1-Q35": {
+  "language": "zh-HK",
+  "question": "化簡下列各式，並以正指數表示答案。(10 – 36)\n\\(\\frac{a^{2}(a^{-9})^{3}}{a^{-5}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{1}{a^{20}}\\)",
+  "reference_answer": "\\(\\frac{1}{a^{20}}\\)"
+ },
+ "C3A-02-S1-Q36": {
+  "language": "zh-HK",
+  "question": "化簡下列各式，並以正指數表示答案。(10 – 36)\n\\(\\frac{27m^{-7}}{(3m^{-5})^{2}\\cdot m^{4}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{3}{m}\\)",
+  "reference_answer": "\\(\\frac{3}{m}\\)"
+ },
+ "C3A-02-S1-Q37": {
+  "language": "zh-HK",
+  "question": "試把下列各數寫成以 2 為底的正指數冪。\n(a) 8\\textsuperscript{–3} (b) \\(\\left( \\frac{1}{16} \\right)^{-5}\\)",
+  "options": {},
+  "solution": "(a) \\(\\frac{1}{2^{9}}\\) (b) 2\\textsuperscript{20}\n\n\\(\\mathrm{(a)}\\quad 8^{-3}=\\frac{1}{2^{9}}\\)\n\n\\(\\mathrm{(b)}\\quad \\left( \\frac{1}{16} \\right)^{-5}=2^{20}\\)",
+  "reference_answer": "(a) \\(\\frac{1}{2^{9}}\\)\n\n(b) \\(2^{20}\\)"
+ },
+ "C3A-02-S1-Q38": {
+  "language": "zh-HK",
+  "question": "試把下列各數寫成以 3 為底的正指數冪。\n(a) (–9)\\textsuperscript{–4} (b) \\(\\left( -\\frac{1}{27} \\right)^{-5}\\)",
+  "options": {},
+  "solution": "(a) \\(\\frac{1}{3^{8}}\\) (b) −3\\textsuperscript{15}\n\n\\(\\mathrm{(a)}\\quad (-9)^{-4}=\\frac{1}{3^{8}}\\)\n\n\\(\\mathrm{(b)}\\quad \\left( -\\frac{1}{27} \\right)^{-5}=-3^{15}\\)",
+  "reference_answer": "(a) \\(\\frac{1}{3^{8}}\\)\n\n(b) \\(-3^{15}\\)"
+ },
+ "C3A-02-S1-Q39": {
+  "language": "zh-HK",
+  "question": "(a) 把 \\(\\left( \\frac{1}{25} \\right)^{-3}\\) 寫成以 5 為底的正指數冪。\n(b) 不使用計算機，求 \\(5^{-4}\\cdot \\left( \\frac{1}{25} \\right)^{-3}\\) 的值。",
+  "options": {},
+  "solution": "(a) 5\\textsuperscript{6} (b) 25\n\n\\(\\mathrm{(a)}\\quad \\left( \\frac{1}{25} \\right)^{-3}=5^{6}\\)\n\n\\(\\mathrm{(b)}\\quad 5^{-4}\\cdot \\left( \\frac{1}{25} \\right)^{-3}=25\\)",
+  "reference_answer": "(a) \\(5^{6}\\)\n\n(b) \\(25\\)"
+ },
+ "C3A-02-S1-Q40": {
+  "language": "zh-HK",
+  "question": "化簡下列各題，並以正指數表示答案。(40 – 51)\n\\(\\frac{x^{4}y}{(x^{3}y^{-1})^{-2}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{x^{10}}{y}\\)",
+  "reference_answer": "\\(\\frac{x^{10}}{y}\\)"
+ },
+ "C3A-02-S1-Q41": {
+  "language": "zh-HK",
+  "question": "化簡下列各題，並以正指數表示答案。(40 – 51)\n\\(\\frac{(a^{2}b^{5})^{-3}}{ab^{-3}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{1}{a^{7}b^{12}}\\)",
+  "reference_answer": "\\(\\frac{1}{a^{7}b^{12}}\\)"
+ },
+ "C3A-02-S1-Q42": {
+  "language": "zh-HK",
+  "question": "化簡下列各題，並以正指數表示答案。(40 – 51)\n\\(\\frac{16h^{9}k^{10}}{(2h^{-3}k^{5})^{2}}\\)",
+  "options": {},
+  "solution": "\\(4h^{15}\\)\n\n\\(\\frac{16h^{9}k^{10}}{(2h^{-3}k^{5})^{2}}\\) = \\(\\frac{16h^{9}k^{10}}{2^{2}h^{-6}k^{10}}\\)\n= \\(\\frac{16h^{9-(-6)}}{4}\\)\n= 4h\\textsuperscript{15}",
+  "reference_answer": "\\(4h^{15}\\)"
+ },
+ "C3A-02-S1-Q43": {
+  "language": "zh-HK",
+  "question": "化簡下列各題，並以正指數表示答案。(40 – 51)\n\\(\\left( \\frac{s^{3}t^{2}}{st^{-3}} \\right)^{-3}\\)",
+  "options": {},
+  "solution": "\\(\\frac{1}{s^{6}t^{15}}\\)",
+  "reference_answer": "\\(\\frac{1}{s^{6}t^{15}}\\)"
+ },
+ "C3A-02-S1-Q44": {
+  "language": "zh-HK",
+  "question": "化簡下列各題，並以正指數表示答案。(40 – 51)\n\\(\\left( \\frac{-2xy^{\\text{0}}}{x^{-3}y^{-6}} \\right)^{3}\\)",
+  "options": {},
+  "solution": "\\(-8x^{12}y^{18}\\)\n\n\\(\\left( \\frac{-2xy^{\\text{0}}}{x^{-3}y^{-6}} \\right)^{3}\\) = (–2x\\textsuperscript{1 + 3}y\\textsuperscript{0 + 6})\\textsuperscript{3}\n= (–2x\\textsuperscript{4}y\\textsuperscript{6})\\textsuperscript{3}\n= –8x\\textsuperscript{12}y\\textsuperscript{18}",
+  "reference_answer": "\\(-8x^{12}y^{18}\\)"
+ },
+ "C3A-02-S1-Q45": {
+  "language": "zh-HK",
+  "question": "化簡下列各題，並以正指數表示答案。(40 – 51)\n\\(\\left[ \\left( \\frac{m^{5}n}{mn^{-2}} \\right)^{3} \\right]^{-2}\\)",
+  "options": {},
+  "solution": "\\(\\frac{1}{m^{24}n^{18}}\\)",
+  "reference_answer": "\\(\\frac{1}{m^{24}n^{18}}\\)"
+ },
+ "C3A-02-S1-Q46": {
+  "language": "zh-HK",
+  "question": "化簡下列各題，並以正指數表示答案。(40 – 51)\n\\(\\left( \\frac{x^{-6}}{y^{-3}} \\right)^{2}\\cdot (x^{4})^{-1}\\)",
+  "options": {},
+  "solution": "\\(\\frac{y^{6}}{x^{16}}\\)",
+  "reference_answer": "\\(\\frac{y^{6}}{x^{16}}\\)"
+ },
+ "C3A-02-S1-Q47": {
+  "language": "zh-HK",
+  "question": "化簡下列各題，並以正指數表示答案。(40 – 51)\n\\(\\frac{(hk^{9})^{-5}}{(h^{-2}k^{-3})^{3}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{h}{k^{36}}\\)",
+  "reference_answer": "\\(\\frac{h}{k^{36}}\\)"
+ },
+ "C3A-02-S1-Q48": {
+  "language": "zh-HK",
+  "question": "化簡下列各題，並以正指數表示答案。(40 – 51)\n\\(\\left( \\frac{k}{h^{-2}} \\right)^{-1}(h^{3}k^{2})^{-2}\\)",
+  "options": {},
+  "solution": "\\(\\frac{1}{h^{8}k^{5}}\\)",
+  "reference_answer": "\\(\\frac{1}{h^{8}k^{5}}\\)"
+ },
+ "C3A-02-S1-Q49": {
+  "language": "zh-HK",
+  "question": "化簡下列各題，並以正指數表示答案。(40 – 51)\n\\((3^{-1}a^{7}b^{2})^{-2}(9a^{3}b^{-1})^{-2}\\)",
+  "options": {},
+  "solution": "\\(\\frac{1}{9a^{20}b^{2}}\\)",
+  "reference_answer": "\\(\\frac{1}{9a^{20}b^{2}}\\)"
+ },
+ "C3A-02-S1-Q50": {
+  "language": "zh-HK",
+  "question": "化簡下列各題，並以正指數表示答案。(40 – 51)\n\\(\\left( \\frac{s^{-2}t^{-3}}{7s^{-3}t^{-4}} \\right)^{-1}\\left( \\frac{t}{s} \\right)^{2}\\)",
+  "options": {},
+  "solution": "\\(\\frac{7t}{s^{3}}\\)",
+  "reference_answer": "\\(\\frac{7t}{s^{3}}\\)"
+ },
+ "C3A-02-S1-Q51": {
+  "language": "zh-HK",
+  "question": "化簡下列各題，並以正指數表示答案。(40 – 51)\n\\(\\frac{(x^{-1}y^{5})^{3}(x^{6}y^{-17})}{(xy^{2})^{-1}}\\)",
+  "options": {},
+  "solution": "\\(x^{4}\\)\n\n\\(\\frac{(x^{-1}y^{5})^{3}(x^{6}y^{-17})}{(xy^{2})^{-1}}\\) = \\(\\frac{x^{-3}y^{15}x^{6}y^{-17}}{x^{-1}y^{-2}}\\)\n= x\\textsuperscript{–3 + 6 – (–1)}y\\textsuperscript{15 – 17 – (–2)}\n= x\\textsuperscript{4}",
+  "reference_answer": "\\(x^{4}\\)"
+ },
+ "C3A-02-S1-Q52": {
+  "language": "zh-HK",
+  "question": "設 n 為正整數，化簡下列各題，並以正指數表示答案。(52 – 54)\n\\(\\frac{16^{3n+2}}{2^{2n-5}}\\)",
+  "options": {},
+  "solution": "2\\textsuperscript{10n + 13}\n\n\\(\\frac{16^{3n+2}}{2^{2n-5}}\\) = \\(\\frac{(2^{4})^{3n+2}}{2^{2n-5}}\\)\n= 2\\textsuperscript{12n + 8 – (2n – 5)}\n= 2\\textsuperscript{10n + 13}\n\n\\(\\frac{16^{3n+2}}{2^{2n-5}}=2^{10n + 13}\\)",
+  "reference_answer": "\\(2^{10n+13}\\)"
+ },
+ "C3A-02-S1-Q53": {
+  "language": "zh-HK",
+  "question": "設 n 為正整數，化簡下列各題，並以正指數表示答案。(52 – 54)\n(8 · 4\\textsuperscript{n – 1})\\textsuperscript{–2}",
+  "options": {},
+  "solution": "\\(\\frac{1}{2^{4n+2}}\\)\n\n\\((8 \\cdot  4^{n - 1})^{-2}=\\frac{1}{2^{4n+2}}\\)",
+  "reference_answer": "\\(\\frac{1}{2^{4n+2}}\\)"
+ },
+ "C3A-02-S1-Q54": {
+  "language": "zh-HK",
+  "question": "設 n 為正整數，化簡下列各題，並以正指數表示答案。(52 – 54)\n\\(\\frac{9^{2n+1}}{3^{n-2}\\cdot 27^{-n}}\\)",
+  "options": {},
+  "solution": "3\\textsuperscript{6n + 4}\n\n\\(\\frac{9^{2n+1}}{3^{n-2}\\cdot 27^{-n}}\\) = \\(\\frac{(3^{2})^{2n+1}}{3^{n-2}\\cdot (3^{3})^{-n}}\\)\n= \\(\\frac{3^{4n+2}}{3^{n-2}\\cdot 3^{-3n}}\\)\n= 3\\textsuperscript{4n + 2 – (n – 2) – (–3n)}\n= 3\\textsuperscript{6n + 4}\n\n\\(\\frac{9^{2n+1}}{3^{n-2}\\cdot 27^{-n}}=3^{6n + 4}\\)",
+  "reference_answer": "\\(3^{6n+4}\\)"
+ },
+ "C3A-02-S1-Q55": {
+  "language": "zh-HK",
+  "question": "試不用計算機計算下列各題。(55 – 60)\n\\(5^{555}\\cdot \\frac{1}{25^{277}}\\)",
+  "options": {},
+  "solution": "\\(5\\)\n\n\\(5^{555}\\cdot \\frac{1}{25^{277}}\\) = \\(\\frac{5^{555}}{(5^{2})^{277}}\\)\n= \\(\\frac{5^{555}}{5^{554}}\\)\n= 5",
+  "reference_answer": "\\(5\\)"
+ },
+ "C3A-02-S1-Q56": {
+  "language": "zh-HK",
+  "question": "試不用計算機計算下列各題。(55 – 60)\n\\(\\frac{27^{-88}}{3^{-260}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{1}{81}\\)",
+  "reference_answer": "\\(\\frac{1}{81}\\)"
+ }
+}

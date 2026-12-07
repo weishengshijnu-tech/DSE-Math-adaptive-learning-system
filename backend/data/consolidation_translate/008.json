@@ -1,0 +1,198 @@
+{
+ "C1A-02-S1-Q1": {
+  "language": "zh-HK",
+  "question": "寫出下列各有向數的絕對值和相反數。\n(a) +15 (b) –9\n(c) +7.5 (d) \\(-\\frac{9}{15}\\)",
+  "options": {},
+  "solution": "(a) 絕對值：15，相反數：–15\n(b) 絕對值：9，相反數：+9\n(c) 絕對值：7.5，相反數：–7.5\n(d) 絕對值：\\(\\frac{9}{15}\\) ，相反數：\\(+\\frac{9}{15}\\)\n\n\\(|d|\\ge0,\\quad d+(-d)=0\\)",
+  "reference_answer": "(a) 絕對值：\\(15\\)，相反數：\\(-15\\)\n\n(b) 絕對值：\\(9\\)，相反數：\\(+9\\)\n\n(c) 絕對值：\\(7.5\\)，相反數：\\(-7.5\\)\n\n(d) 絕對值：\\(\\frac{9}{15}\\)，相反數：\\(+\\frac{9}{15}\\)"
+ },
+ "C1A-02-S1-Q2": {
+  "language": "zh-HK",
+  "question": "假設 +5 表示在智能電話中安裝 5 個應用程式。試以有向數表示下列各項。\n(a) 在智能電話中安裝 8 個應用程式。\n(b) 在智能電話中移除 4 個應用程式。",
+  "options": {},
+  "solution": "(a) +8 (b) –4",
+  "reference_answer": "(a) \\(+8\\)\n\n(b) \\(-4\\)"
+ },
+ "C1A-02-S1-Q3": {
+  "language": "zh-HK",
+  "question": "假設 –\\$400 表示支出 \\$400。試以有向數表示下列各項。\n(a) 支出 \\$1000。\n(b) 收入 \\$500。",
+  "options": {},
+  "solution": "(a) –\\$1000 (b) +\\$500",
+  "reference_answer": "(a) \\(-\\$1000\\)\n\n(b) \\(+\\$500\\)"
+ },
+ "C1A-02-S1-Q4": {
+  "language": "zh-HK",
+  "question": "在股票市場中，–\\$5 表示某股票的價格下跌 \\$5。\n(a) 試以有向數表示下列各項。\n(i) 某股票的價格下跌 \\$3。\n(ii) 某股票的價格上升 \\$8。\n(b) 在股票市場中，+\\$12 是甚麼意思？",
+  "options": {},
+  "solution": "(a) (i) –\\$3\n(ii) +\\$8\n(b) 某股票的價格上升 \\$12。\n\n\\(\\text{下跌 }=-,\\quad\\text{上升 }=+\\)",
+  "reference_answer": "(a)(i) \\(-\\$3\\)\n\n(a)(ii) \\(+\\$8\\)\n\n(b) 某股票的價格上升 \\(\\$12\\)。"
+ },
+ "C1A-02-S1-Q5": {
+  "language": "zh-HK",
+  "question": "假設 +100 m 表示一艘船位於燈塔以北 100 m。\n(a) 試以有向數表示下列各項。\n(i) 一艘船位於燈塔以北 800 m。\n(ii) 一艘船位於燈塔以南 500 m。\n(b) –300 m 是甚麼意思？",
+  "options": {},
+  "solution": "(a) (i) +800 m\n(ii) –500 m\n(b) 一艘船位於燈塔以南 300 m。\n\n\\(\\text{北 }=+,\\quad\\text{南 }=-\\)",
+  "reference_answer": "(a)(i) \\(+800\\ \\text{m}\\)\n\n(a)(ii) \\(-500\\ \\text{m}\\)\n\n(b) 一艘船位於燈塔以南 \\(300\\ \\text{m}\\)。"
+ },
+ "C1A-02-S1-Q6": {
+  "language": "zh-HK",
+  "question": "假設 –3 天表示包裹比預計送達日期早 3 天送達。\n(a) 試以有向數表示下列各項。\n(i) 包裹比預計送達日期遲 5 天送達。\n(ii) 包裹比預計送達日期早 2 天送達。\n(b) +8 天是甚麼意思？",
+  "options": {},
+  "solution": "(a) (i) +5 天\n(ii) –2 天\n(b) 包裹比預計送達日期遲 8 天送達。\n\n\\(\\text{遲 }=+,\\quad\\text{早 }=-\\)",
+  "reference_answer": "(a)(i) \\(+5\\) 天\n\n(a)(ii) \\(-2\\) 天\n\n(b) 包裹比預計送達日期遲 \\(8\\) 天送達。"
+ },
+ "C1A-02-S1-Q7": {
+  "language": "zh-HK",
+  "question": "某大學一幢大樓的樓層指南如右圖所示。地面層以下有 4 層，LG 代表低層地下。假設 –1 代表 LG1，+1 代表 1/F。\n(a) 試以有向數表示下列各項。\n(i) 3/F\n(ii) LG4\n(b) 下列各項是甚麼意思？\n(i) +2\n(ii) –3\n\n\\includegraphics[width=180px]{ms-editable-272807ac08d2796b53026b2e.svg}",
+  "options": {},
+  "solution": "(a) (i) +3\n(ii) –4\n(b) (i) 2/F\n(ii) LG3\n\n\\(\\text{LG1}=-1,\\quad\\text{G/F}=0,\\quad1/F=+1\\)",
+  "reference_answer": "(a)(i) \\(+3\\)\n\n(a)(ii) \\(-4\\)\n\n(b)(i) 2/F\n\n(b)(ii) LG3"
+ },
+ "C1A-02-S1-Q8": {
+  "language": "zh-HK",
+  "question": "寫出下圖數線上各字母所代表的數。\n(a) (b)\n\n\\includegraphics[width=700px]{ms-editable-fc68c1cf3268a5c659ac91ec.svg}",
+  "options": {},
+  "solution": "(a) A: –5, B: –2, C: +3\n(b) X: +4, Y: +2, Z: –1",
+  "reference_answer": "(a) A: \\(-5\\), B: \\(-2\\), C: \\(+3\\)\n\n(b) X: \\(+4\\), Y: \\(+2\\), Z: \\(-1\\)"
+ },
+ "C1A-02-S1-Q9": {
+  "language": "zh-HK",
+  "question": "在下列各題中，把各數標示在給定的數線上。\n(a) –7, +4, –2 (b) –0.5, +4, +1.5\n\n\\includegraphics[width=700px]{ms-editable-b3060c2d6f011076e579b113.svg}",
+  "options": {},
+  "solution": "(a) 已標示點 \\(-7\\)、\\(-2\\) 和 \\(+4\\)。 (b) 已標示點 \\(-0.5\\)、\\(+1.5\\) 和 \\(+4\\)。",
+  "reference_answer": "(a) （見題解中的圖。）\n\n(b) （見題解中的圖。）"
+ },
+ "C1A-02-S1-Q10": {
+  "language": "zh-HK",
+  "question": "畫一條由 –3 至 +5 的鉛垂數線，並在數線上標示下列各數。\n–2, –2.5, +0.5, +4.5",
+  "options": {},
+  "solution": "所求的鉛垂數線包含 \\(-2.5\\)、\\(-2\\)、\\(+0.5\\) 和 \\(+4.5\\)。\n\n\\includegraphics[width=700px]{ms-editable-5cae4cdd3fc57ef5c6d8a7e9.svg}",
+  "reference_answer": "（見題解中的圖。）"
+ },
+ "C1A-02-S1-Q11": {
+  "language": "zh-HK",
+  "question": "畫一條由 –6 至 +4 的水平數線，並在數線上標示下列各數。\n–1.5, +3, –0.5, –5.5",
+  "options": {},
+  "solution": "所求的水平數線包含 \\(-5.5\\)、\\(-1.5\\)、\\(-0.5\\) 和 \\(+3\\)。\n\n\\includegraphics[width=700px]{ms-editable-e1693e3f9ba4fbe0dc7b6d06.svg}",
+  "reference_answer": "（見題解中的圖。）"
+ },
+ "C1A-02-S1-Q12": {
+  "language": "zh-HK",
+  "question": "在下列各題中，用「>」或「<」符號填入空格內。\n(a) –1 \\_\\_\\_\\_\\_ +2 (b) +0.5 \\_\\_\\_\\_\\_ +0.3\n(c) –9 \\_\\_\\_\\_\\_ –4 (d) –6 \\_\\_\\_\\_\\_ 0",
+  "options": {},
+  "solution": "(a) < (b) >\n(c) < (b) <\n\n\\(-a>0>a\\)",
+  "reference_answer": "(a) \\(<\\)\n\n(b) \\(>\\)\n\n(c) \\(<\\)\n\n(d) \\(<\\)"
+ },
+ "C1A-02-S1-Q13": {
+  "language": "zh-HK",
+  "question": "在下列各題中，用「>」或「<」符號填入空格內。\n(a) +10 \\_\\_\\_\\_\\_ –3 (b) –1.2 \\_\\_\\_\\_\\_ +1.1\n(c) –5 \\_\\_\\_\\_\\_ –6 (d) +7 \\_\\_\\_\\_\\_ 0",
+  "options": {},
+  "solution": "(a) > (b) <\n(c) > (b) >\n\n\\(-a>0>a\\)",
+  "reference_answer": "(a) \\(>\\)\n\n(b) \\(<\\)\n\n(c) \\(>\\)\n\n(d) \\(>\\)"
+ },
+ "C1A-02-S1-Q14": {
+  "language": "zh-HK",
+  "question": "在下列各題中，用「<」符號把各數由小至大排列。\n(a) +2, –4, +8, –1\n(b) 0, –3, +5, –6",
+  "options": {},
+  "solution": "(a) –4 < –1 < +2 < +8\n(b) –6 < –3 < 0 < +5\n\n\\(-4<-1<2<8\\)",
+  "reference_answer": "(a) \\(-4 < -1 < +2 < +8\\)\n\n(b) \\(-6 < -3 < 0 < +5\\)"
+ },
+ "C1A-02-S1-Q15": {
+  "language": "zh-HK",
+  "question": "在下列各題中，用「>」符號把各數由大至小排列。\n(a) –0.1, +0.2, –0.4, +0.7\n(b) +10.5, –20.2, –0.8, +0.3",
+  "options": {},
+  "solution": "(a) +0.7 > +0.2 > –0.1 > –0.4\n(b) +10.5 > +0.3 > –0.8 > –20.2\n\n\\(-4<-1<2<8\\)",
+  "reference_answer": "(a) \\(+0.7 > +0.2 > -0.1 > -0.4\\)\n\n(b) \\(+10.5 > +0.3 > -0.8 > -20.2\\)"
+ },
+ "C1A-02-S1-Q16": {
+  "language": "zh-HK",
+  "question": "寫出下圖數線上各字母所代表的數。\n\n\\includegraphics[width=700px]{ms-editable-aa01e193a3aef086463a9c86.svg}",
+  "options": {},
+  "solution": "A: \\(-\\frac{3}{4}\\), B: \\(+\\frac{1}{4}\\), C: \\(+1\\frac{1}{2}\\), D: +2",
+  "reference_answer": "A: \\(-\\frac{3}{4}\\), B: \\(+\\frac{1}{4}\\), C: \\(+1\\frac{1}{2}\\), D: \\(+2\\)"
+ },
+ "C1A-02-S1-Q17": {
+  "language": "zh-HK",
+  "question": "寫出下圖數線上各字母所代表的數。\n\n\\includegraphics[width=700px]{ms-editable-4a6e2043f18f247bc8167ffd.svg}",
+  "options": {},
+  "solution": "A: –160, B: –100, C: –60, D: +60",
+  "reference_answer": "A: \\(-160\\), B: \\(-100\\), C: \\(-60\\), D: \\(+60\\)"
+ },
+ "C1A-02-S1-Q18": {
+  "language": "zh-HK",
+  "question": "在下圖數線上標示數 \\(+\\frac{1}{5}\\)、\\(-\\frac{3}{5}\\)、0 和 –1.6。\n\n\\includegraphics[width=700px]{ms-editable-bad6a89fe896ae5e7135c41a.svg}",
+  "options": {},
+  "solution": "已在數線上標示點 \\(-1.6\\)、\\(-\\frac{3}{5}\\)、\\(0\\) 和 \\(+\\frac{1}{5}\\)。\n\n\\includegraphics[width=700px]{ms-editable-91c995d2d1f414d047d5c3f7.svg}",
+  "reference_answer": "（見題解中的圖。）"
+ },
+ "C1A-02-S1-Q19": {
+  "language": "zh-HK",
+  "question": "在下圖數線上標示數 +2.4、0、–1.2 和 +2.8。\n\n\\includegraphics[width=700px]{ms-editable-180d2c705f6c634d6afcd59b.svg}",
+  "options": {},
+  "solution": "已在數線上標示點 \\(-1.2\\)、\\(0\\)、\\(+2.4\\) 和 \\(+2.8\\)。\n\n\\includegraphics[width=700px]{ms-editable-cb08b563e22b69cd62bd2a2e.svg}",
+  "reference_answer": "（見題解中的圖。）"
+ },
+ "C1A-02-S1-Q20": {
+  "language": "zh-HK",
+  "question": "(a) 畫一條由 –3 至 +9 的水平數線。\n(b) 列出所有小於 +7 但大於 –2 的整數。\n(c) 有多少個大於 –1 但小於 +5 的整數？",
+  "options": {},
+  "solution": "(b) –1, 0, +1, +2, +3, +4, +5, +6\n(c) 5\n\n\\(-2<n<7,\\quad -1<n<5\\)",
+  "reference_answer": "(a) （見題解中的圖。）\n\n(b) \\(-1, 0, +1, +2, +3, +4, +5, +6\\)\n\n(c) \\(5\\)"
+ },
+ "C1A-02-S1-Q21": {
+  "language": "zh-HK",
+  "question": "(a) 畫一條由 –5 至 +4 的鉛垂數線。\n(b) 列出所有大於 –4 但小於 +2 的整數。\n(c) 有多少個大於 –5 的負整數？",
+  "options": {},
+  "solution": "(b) –3, –2, –1, 0, +1\n(c) 4\n\n\\(-4<n<2,\\quad -5<n<0\\)",
+  "reference_answer": "(a) （見題解中的圖。）\n\n(b) \\(-3, -2, -1, 0, +1\\)\n\n(c) \\(4\\)"
+ },
+ "C1A-02-S1-Q22": {
+  "language": "zh-HK",
+  "question": "在下列各題中，用「>」或「<」符號填入空格內。\n(a) \\(-\\frac{1}{6}\\) \\_\\_\\_\\_\\_ \\(+\\frac{1}{9}\\) (b) 0 \\_\\_\\_\\_\\_ \\(-\\frac{4}{3}\\)\n(c) \\(-\\frac{1}{7}\\) \\_\\_\\_\\_\\_ \\(-\\frac{1}{2}\\) (d) \\(-\\frac{1}{8}\\) \\_\\_\\_\\_\\_ –8",
+  "options": {},
+  "solution": "(a) < (b) >\n(c) > (d) >\n\n\\(-a>0>a\\)",
+  "reference_answer": "(a) \\(<\\)\n\n(b) \\(>\\)\n\n(c) \\(>\\)\n\n(d) \\(>\\)"
+ },
+ "C1A-02-S1-Q23": {
+  "language": "zh-HK",
+  "question": "在下列各題中，用「>」或「<」符號填入空格內。\n(a) \\(+\\frac{1}{5}\\) \\_\\_\\_\\_\\_ \\(-\\frac{1}{4}\\) (b) \\(-\\frac{2}{5}\\) \\_\\_\\_\\_\\_ 0\n(c) \\(-\\frac{2}{9}\\) \\_\\_\\_\\_\\_ \\(-\\frac{4}{9}\\) (d) \\(-\\frac{3}{5}\\) \\_\\_\\_\\_\\_ \\(-\\frac{5}{3}\\)",
+  "options": {},
+  "solution": "(a) > (b) <\n(c) > (d) >\n\n\\(-a>0>a\\)",
+  "reference_answer": "(a) \\(>\\)\n\n(b) \\(<\\)\n\n(c) \\(>\\)\n\n(d) \\(>\\)"
+ },
+ "C1A-02-S1-Q24": {
+  "language": "zh-HK",
+  "question": "在下列各題中，用「<」符號把各數由小至大排列。\n(a) \\(-\\frac{2}{3}\\), \\(-2\\frac{2}{3}\\), \\(+3\\frac{2}{3}\\), \\(+\\frac{2}{3}\\)\n(b) \\(-\\frac{1}{2}\\), \\(+\\frac{1}{3}\\), \\(+\\frac{1}{4}\\), \\(-\\frac{1}{5}\\)",
+  "options": {},
+  "solution": "(a) \\(-2\\frac{2}{3}\\) < \\(-\\frac{2}{3}\\) < \\(+\\frac{2}{3}\\) < \\(+3\\frac{2}{3}\\)\n(b) \\(-\\frac{1}{2}\\) < \\(-\\frac{1}{5}\\) < \\(+\\frac{1}{4}\\) < \\(+\\frac{1}{3}\\)\n\n\\(-4<-1<2<8\\)",
+  "reference_answer": "(a) \\(-2\\frac{2}{3} < -\\frac{2}{3} < +\\frac{2}{3} < +3\\frac{2}{3}\\)\n\n(b) \\(-\\frac{1}{2} < -\\frac{1}{5} < +\\frac{1}{4} < +\\frac{1}{3}\\)"
+ },
+ "C1A-02-S1-Q25": {
+  "language": "zh-HK",
+  "question": "在下列各題中，用「>」符號把各數由大至小排列。\n(a) \\(-\\frac{1}{10}\\), +0.1, \\(-\\frac{1}{5}\\), \\(+\\frac{1}{2}\\)\n(b) –0.1, +0.01, –100, +10",
+  "options": {},
+  "solution": "(a) \\(+\\frac{1}{2}\\) > +0.1 > \\(-\\frac{1}{10}\\) > \\(-\\frac{1}{5}\\)\n(b) +10 > +0.01 > –0.1 > –100\n\n\\(-4<-1<2<8\\)",
+  "reference_answer": "(a) \\(+\\frac{1}{2} > +0.1 > -\\frac{1}{10} > -\\frac{1}{5}\\)\n\n(b) \\(+10 > +0.01 > -0.1 > -100\\)"
+ },
+ "C1A-02-S1-Q26": {
+  "language": "zh-HK",
+  "question": "假設 +\\$1 百萬表示增加 \\$1 000 000。下表顯示今年社會服務不同範疇的政府預算與去年比較的變動。\n\\begin{tabular}{ccccc}\n範疇 & 緊急服務 & 社會福利 & 教育 & 新科技發展 \\\\\n預算變動（\\$ 百萬） & +50 & –20 & –60 & +40\n\\end{tabular}\n(a) 今年哪個範疇的政府預算增幅最大？\n(b) 賴恩宣稱「教育」必定是今年上述各範疇中獲得最少預算的範疇。你是否同意？試解釋你的答案。",
+  "options": {},
+  "solution": "(a) 緊急服務\n(b) 不同意\n\n\\(\\max(50,-20,-60,40)=50\\)",
+  "reference_answer": "(a) 緊急服務\n\n(b) 不，我不同意。"
+ },
+ "C1A-02-S1-Q27": {
+  "language": "zh-HK",
+  "question": "假設 –1 km 表示郵局以南 1 km 的位置。已知一間餐廳的位置是 +6 km。試用有向數描述巴士站的位置，該巴士站位於餐廳以北 1 km。",
+  "options": {},
+  "solution": "+7 km",
+  "reference_answer": "\\(+7\\text{ km}\\)"
+ },
+ "C1A-02-S1-Q28": {
+  "language": "zh-HK",
+  "question": "假設 +3 km 表示籃球場以西 3 km 的位置。已知圖書館的位置是 –5 km。試用有向數描述醫院的位置，該醫院位於圖書館以西 1 km。",
+  "options": {},
+  "solution": "–4 km",
+  "reference_answer": "\\(-4\\text{ km}\\)"
+ }
+}

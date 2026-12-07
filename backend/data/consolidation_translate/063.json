@@ -1,0 +1,112 @@
+{
+ "C3A-06-S2-Q29": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(O\\) 是 \\(\\triangle ABC\\) 的外心。\\(D\\)、\\(E\\) 和 \\(F\\) 分別是 \\(AB\\)、\\(BC\\) 和 \\(CA\\) 的中點。延長 \\(DO\\) 和 \\(FO\\) 分別與 \\(BC\\) 相交於 \\(H\\) 和 \\(G\\)。延長 \\(EO\\) 至點 \\(A\\)。已知 \\(AC = 60\\mathrm{\\ cm}\\) 及 \\(BC = 72\\mathrm{\\ cm}\\)。\n\n\\includegraphics[width=140px]{consolidation-6dba660f62880762c9fd1188.webp}\n\n(a) 以分數表示 \\(\\cos\\angle ACE\\)。\n\n(b) 求 \\(GE\\)。\n\n(c) 求 \\(\\triangle OGH\\) 的面積。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-f91f27b6ea9868fc365250b9.webp}",
+  "reference_answer": "(a) \\(\\cos\\angle ACE = \\dfrac{3}{5}\\)\n\n(b) \\(GE = 14\\mathrm{\\ cm}\\)\n\n(c) \\(\\triangle OGH\\) 的面積 = \\(147\\mathrm{\\ cm}^2\\)"
+ },
+ "C3A-06-S2-Q30": {
+  "language": "zh-HK",
+  "question": "在 \\(\\triangle ABC\\) 中，外心 \\(O\\) 位於 \\(BC\\) 上。已知 \\(OB = 16\\mathrm{\\ cm}\\) 及 \\(\\angle ABC = 30^\\circ\\)。\n\n(a) 以根式表示 \\(\\triangle ABC\\) 的面積。\n\n(b) 設 \\(H\\) 為 \\(\\triangle ABC\\) 的垂心。求 \\(OH\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-a367e2eabd0e08bd4067bf46.webp}",
+  "reference_answer": "(a) \\(\\triangle ABC\\) 的面積 = \\(128\\sqrt{3}\\mathrm{\\ cm}^2\\)\n\n(b) \\(OH = 16\\mathrm{\\ cm}\\)"
+ },
+ "C3A-06-S2-Q31": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(I\\) 是 \\(\\triangle ABC\\) 的內心。已知 \\(AB = BC\\) 及 \\(\\angle BAI = 25^\\circ\\)。求 \\(\\angle ABC\\)。\n\n\\includegraphics[width=99px]{consolidation-7f2485749c1422498ae7e61b.webp}",
+  "options": {
+   "A": "\\(50^\\circ\\)",
+   "B": "\\(75^\\circ\\)",
+   "C": "\\(80^\\circ\\)",
+   "D": "\\(100^\\circ\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=326px]{consolidation-07aabda481e28a00ea9dfe5d.webp}",
+  "reference_answer": null
+ },
+ "C3A-06-S2-Q32": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(H\\) 是 \\(\\triangle ABC\\) 的垂心。延長 \\(CH\\)、\\(AH\\) 和 \\(BH\\) 分別與 \\(AB\\)、\\(BC\\) 和 \\(CA\\) 相交於 \\(D\\)、\\(E\\) 和 \\(F\\)。已知 \\(DH = FH\\)。下列何者必為正確？\n\n\\includegraphics[width=130px]{consolidation-8dc8795377c8f318996310c9.webp}\n\nI. \\(\\triangle ABC\\) 是等腰三角形。\n\nII. \\(BH = CH\\)\n\nIII. \\(AE\\) 是 \\(BC\\) 的垂直平分線。",
+  "options": {
+   "A": "只有I及II",
+   "B": "只有I及III",
+   "C": "只有II及III",
+   "D": "I、II及III"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-d199590847b905dceeb90fc3.webp}",
+  "reference_answer": null
+ },
+ "C3A-06-S2-Q33": {
+  "language": "zh-HK",
+  "question": "\\(\\triangle ABC\\) 是一個直角三角形，其中 \\(\\angle ABC = 90^\\circ\\)。\\(D\\) 是位於 \\(AC\\) 上的一點，使得 \\(BD\\) 是 \\(\\triangle ABC\\) 的高。下列何者必為正確？\n\nI. \\(\\triangle ABC\\) 的外心位於 \\(AC\\) 上。\n\nII. \\(\\triangle ABC\\) 的重心位於 \\(\\triangle ABC\\) 之外。\n\nIII. \\(BD = \\dfrac{AB \\times BC}{AC}\\)",
+  "options": {
+   "A": "只有I及II",
+   "B": "只有I及III",
+   "C": "只有II及III",
+   "D": "I、II及III"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-5c83c0bcc96bf62dbd3bdb74.webp}",
+  "reference_answer": null
+ },
+ "C3A-06-S2-Q34": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(O\\) 是 \\(\\triangle ABC\\) 的外心。延長 \\(CO\\) 與 \\(AB\\) 相交於 \\(D\\)。已知 \\(D\\) 是 \\(AB\\) 的中點。下列何者必為正確？\n\n\\includegraphics[width=122px]{consolidation-3514af60d3a220cba7fb9570.webp}\n\nI. \\(AB \\perp CD\\)\n\nII. \\(\\triangle ABC\\) 是等邊三角形。\n\nIII. \\(\\triangle ABC\\) 的內心位於 \\(CD\\) 上。",
+  "options": {
+   "A": "只有I",
+   "B": "只有II",
+   "C": "只有I及III",
+   "D": "只有II及III"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-72ea621bb824cad98fbd8ed8.webp}",
+  "reference_answer": null
+ },
+ "C3A-06-S2-Q35": {
+  "language": "zh-HK",
+  "question": "\\(\\triangle PQR\\) 是一個銳角三角形，其中 \\(PQ = PR\\)。\\(S\\) 是位於 \\(QR\\) 上的一點，使得 \\(PS\\) 是 \\(\\angle QPR\\) 的角平分線。下列哪一點必定位於 \\(PS\\) 上？\n\nI. \\(\\triangle PQR\\) 的垂心\n\nII. \\(\\triangle PQR\\) 的外心\n\nIII. \\(\\triangle PQR\\) 的重心",
+  "options": {
+   "A": "只有I及II",
+   "B": "只有I及III",
+   "C": "只有II及III",
+   "D": "I、II及III"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-81c3b833784b5d895f14703a.webp}",
+  "reference_answer": null
+ },
+ "C3A-06-S2-Q36": {
+  "language": "zh-HK",
+  "question": "若 \\(\\triangle ABC\\) 是一個鈍角三角形，下列哪一點必定位於 \\(\\triangle ABC\\) 之內？\n\nI. \\(\\triangle ABC\\) 的內心\n\nII. \\(\\triangle ABC\\) 的外心\n\nIII. \\(\\triangle ABC\\) 的垂心",
+  "options": {
+   "A": "只有I",
+   "B": "只有II",
+   "C": "只有I及III",
+   "D": "只有II及III"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=324px]{consolidation-0b9d54aff371a738f604422b.webp}",
+  "reference_answer": null
+ },
+ "C3A-06-S2-Q37": {
+  "language": "zh-HK",
+  "question": "下列關於 \\(\\triangle ABC\\) 的敘述，何者必為正確？\n\nI. \\(\\triangle ABC\\) 的重心位於 \\(\\triangle ABC\\) 之內。\n\nII. \\(\\triangle ABC\\) 的外心與頂點 \\(A\\)、\\(B\\) 和 \\(C\\) 的距離相等。\n\nIII. \\(\\triangle ABC\\) 的內心與邊 \\(AB\\)、\\(BC\\) 和 \\(CA\\) 的距離相等。",
+  "options": {
+   "A": "只有I及II",
+   "B": "只有I及III",
+   "C": "只有II及III",
+   "D": "I、II及III"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=340px]{consolidation-b6e232b27549055765351c4c.webp}",
+  "reference_answer": null
+ },
+ "C3A-06-S2-Q38": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(BDC\\) 是一條直線，且 \\(AD\\) 是 \\(BC\\) 的垂直平分線。\\(E\\) 是 \\(AD\\) 上的一點，使得 \\(\\angle ABE = \\angle CBE = 30^\\circ\\)。下列何者正確？\n\n\\includegraphics[width=134px]{consolidation-c5857d30aaab6d29fe90b7be.webp}\n\nI. \\(E\\) 是 \\(\\triangle ABC\\) 的外心。\n\nII. \\(A\\) 是 \\(\\triangle BCE\\) 的垂心。\n\nIII. \\(\\triangle ABE\\) 的面積 = \\(\\triangle BCE\\) 的面積。",
+  "options": {
+   "A": "只有I及II",
+   "B": "只有I及III",
+   "C": "只有II及III",
+   "D": "I、II及III"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-ab79ac1d25c5bbbac97b4e65.webp}",
+  "reference_answer": null
+ }
+}

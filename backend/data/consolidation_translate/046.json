@@ -1,0 +1,165 @@
+{
+ "C2B-12-S1-Q29": {
+  "language": "zh-HK",
+  "question": "一輛貨車的車輪直徑是 \\(1.5\\) m。該車輪每秒轉動 \\(4\\) 次。\n\n(a) 求貨車每秒行駛的距離（以 m 為單位）。\n\n(b) 求貨車的速度，以 km/h 為單位。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-32f7eb8ba795a3f55ece55af.webp}",
+  "reference_answer": "(a) \\(18.8\\) m（準確至三位有效數字）\n\n(b) \\(67.9\\) km/h（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q30": {
+  "language": "zh-HK",
+  "question": "兩個圓的半徑之比是 \\(4 : 3\\)。若小圓的面積是 \\(36\\pi\\ \\mathrm{cm}^2\\)，求大圓的周長（以 \\(\\pi\\) 表示）。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=324px]{consolidation-5d271bf72ac6b187ca7380ff.webp}",
+  "reference_answer": "大圓的半徑 \\(= 8\\) cm\n\n大圓的周長 \\(= 16\\pi\\) cm"
+ },
+ "C2B-12-S1-Q31": {
+  "language": "zh-HK",
+  "question": "兩個圓的面積之比是 \\(4 : 1\\)。若小圓的半徑是 \\(7\\) cm，求大圓的周長（以 \\(\\pi\\) 表示）。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=309px]{consolidation-dac33ed01d1a284e8e5c740b.webp}",
+  "reference_answer": "大圓的半徑 \\(= 14\\) cm\n\n大圓的周長 \\(= 28\\pi\\) cm"
+ },
+ "C2B-12-S1-Q32": {
+  "language": "zh-HK",
+  "question": "下圖顯示兩個同心圓，陰影部分的面積是 \\(91\\pi\\ \\mathrm{cm}^2\\)。若小圓的半徑是 \\(3\\) cm，求大圓的周長（以 \\(\\pi\\) 表示）。\n\n\\includegraphics[width=104px]{consolidation-a238918f7ceb98f86e5d3c77.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=311px]{consolidation-e4bb4f94cc96abfd18891db9.webp}",
+  "reference_answer": "大圓的半徑 \\(= 10\\) cm\n\n大圓的周長 \\(= 20\\pi\\) cm"
+ },
+ "C2B-12-S1-Q33": {
+  "language": "zh-HK",
+  "question": "下圖顯示兩個同心圓，陰影部分的面積是 \\(169\\pi\\ \\mathrm{cm}^2\\)。若小圓的周長是 \\(82.5\\pi\\) cm，求大圓的周長（以 \\(\\pi\\) 表示）。\n\n\\includegraphics[width=89px]{consolidation-e4da8f0a5b4284ccf41b124a.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-0ceb30b5ae47d0bbe6d8b5fa.webp}",
+  "reference_answer": "大圓的半徑 \\(= 43.25\\) cm\n\n大圓的周長 \\(= 86.5\\pi\\) cm"
+ },
+ "C2B-12-S1-Q34": {
+  "language": "zh-HK",
+  "question": "下圖由兩個半圓組成。陰影部分的面積是 \\(40\\pi\\ \\mathrm{cm}^2\\)。\n\n\\includegraphics[width=120px]{consolidation-c5f3e91bac4e7425233a28de.webp}\n\n(a) 求 \\(x\\) 的值。\n\n(b) 求該圖形的周界。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-303b0425a1eefd6de0d90324.webp}",
+  "reference_answer": "(a) \\(x = 8\\)\n\n(b) \\(45.7\\mathrm{ cm}\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q35": {
+  "language": "zh-HK",
+  "question": "一個圓的半徑量得為 \\(36\\) cm，準確至最接近的 cm。\n\n(a) 求該圓可能的最小周長。\n\n(b) 該圓的面積可否是 \\(3950\\ \\mathrm{cm}^2\\)？試解釋你的答案。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-5c4dfe8ac1d3ff5d0db2c8c0.webp}",
+  "reference_answer": "(a) \\(223\\mathrm{ cm}\\)（準確至三位有效數字）\n\n(b) 不可以。可能的最小面積是 \\(3959\\mathrm{ cm}^2 > 3950\\mathrm{ cm}^2\\)，所以該圓的面積不可能是 \\(3950\\mathrm{ cm}^2\\)。"
+ },
+ "C2B-12-S1-Q36": {
+  "language": "zh-HK",
+  "question": "嘉欣把一條鐵線屈成一個圓。然後她把該圓屈成一個正方形。求所得圖形的面積的百分變化。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-a555e0c78472fdd0e4b11af0.webp}",
+  "reference_answer": "面積的百分變化 \\(= -21.5\\%\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q37": {
+  "language": "zh-HK",
+  "question": "考慮三個圓 \\(P\\)、\\(Q\\) 和 \\(R\\)。已知 \\(P\\) 的周長等於 \\(Q\\) 和 \\(R\\) 的周長之和。美玲聲稱 \\(P\\) 的面積小於 \\(Q\\) 和 \\(R\\) 的面積之和。你是否同意？試解釋你的答案。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-184759c456d02f22855d50d2.webp}",
+  "reference_answer": "不同意該聲稱。（\\(P = \\pi(q^2 + 2qr + r^2) > \\pi(q^2 + r^2)\\)，即 \\(P\\) 的面積大於 \\(Q\\) 和 \\(R\\) 的面積之和。）"
+ },
+ "C2B-12-S1-Q38": {
+  "language": "zh-HK",
+  "question": "下圖顯示兩條同心圓形跑道。詠詩和嘉豪分別沿着外圈跑道和內圈跑道緩步跑。兩人跑完一圈所需的時間相同。若外圈跑道的半徑與內圈跑道的半徑之比是 \\(5 : 4\\)，求詠詩與嘉豪的平均速率之比。\n\n\\includegraphics[width=101px]{consolidation-87151eb1b29a5ffc98938a79.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-6f85d137b31b463e876072e4.webp}",
+  "reference_answer": "\\(5 : 4\\)"
+ },
+ "C2B-12-S1-Q39": {
+  "language": "zh-HK",
+  "question": "下圖中，\\(\\triangle ABC\\) 是一個直角三角形，其中 \\(\\angle ABC = 90^\\circ\\)。\\(AB\\)、\\(AC\\) 和 \\(BC\\) 分別是半圓 \\(ADB\\)、\\(ABC\\) 和 \\(BEC\\) 的直徑。若 \\(AC = 10\\) cm 且 \\(BC = 8\\) cm，求陰影部分的面積。\n\n\\includegraphics[width=151px]{consolidation-eccd545fcb30955583230c2c.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=314px]{consolidation-38b7d30235e63fd22fb60eab.webp}",
+  "reference_answer": "陰影部分的面積 \\(= 24\\mathrm{ cm}^2\\)"
+ },
+ "C2B-12-S1-Q40": {
+  "language": "zh-HK",
+  "question": "下圖中，一個圓內切於一個較大的正方形，而圓內畫有一個較小的正方形，其四個頂點均在圓周上。設較小正方形、圓和較大正方形的面積分別為 \\(A\\)、\\(B\\) 和 \\(C\\)。求 \\(A : B : C\\)。（答案以 \\(\\pi\\) 表示。）\n\n\\includegraphics[width=104px]{consolidation-2adacda215e3c20c96bfce31.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=278px]{consolidation-8353580aad486f3960e67401.webp}",
+  "reference_answer": "\\(A : B : C = 2 : \\pi : 4\\)"
+ },
+ "C2B-12-S1-Q41": {
+  "language": "zh-HK",
+  "question": "下圖中，一個正方形內畫有兩個互相相切的相同圓。正方形的一條對角線穿過這兩個圓的圓心。設正方形的邊長和圓的半徑分別為 \\(d\\) 和 \\(r\\)。求 \\(d : r\\)。（答案以 \\(n : 1\\) 的形式表示，其中 \\(n\\) 為根式。）\n\n\\includegraphics[width=102px]{consolidation-3221b3735fb5b0e2526ace46.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-d03d5288c2365fa7c1709e05.webp}",
+  "reference_answer": "\\(d : r = (2 + \\sqrt{2}) : 1\\)"
+ },
+ "C2B-12-S1-Q42": {
+  "language": "zh-HK",
+  "question": "一個直徑為 \\(8\\) cm 的圓，其周長是",
+  "options": {
+   "A": "\\(4\\pi\\ \\mathrm{cm}\\)",
+   "B": "\\(8\\pi\\ \\mathrm{cm}\\)",
+   "C": "\\(16\\pi\\ \\mathrm{cm}\\)",
+   "D": "\\(64\\pi\\ \\mathrm{cm}\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-38ec26785947dceeef9b6853.webp}",
+  "reference_answer": null
+ },
+ "C2B-12-S1-Q43": {
+  "language": "zh-HK",
+  "question": "下圖中，從一個較大的半圓中剪去三個相同的半圓。求陰影部分的周界。\n\n\\includegraphics[width=137px]{consolidation-0a425d751b51bc28d3954952.webp}",
+  "options": {
+   "A": "\\(12\\pi\\ \\mathrm{cm}\\)",
+   "B": "\\(24\\pi\\ \\mathrm{cm}\\)",
+   "C": "\\(36\\pi\\ \\mathrm{cm}\\)",
+   "D": "\\(48\\pi\\ \\mathrm{cm}\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-36b8093817fa19519260f5d3.webp}",
+  "reference_answer": null
+ },
+ "C2B-12-S1-Q44": {
+  "language": "zh-HK",
+  "question": "下圖中，\\(AB = 6\\) cm 且 \\(AC = 10\\) cm。求陰影部分的面積，準確至三位有效數字。\n\n\\includegraphics[width=137px]{consolidation-c71feb797eb27ae47c172ccf.webp}",
+  "options": {
+   "A": "\\(88.4\\ \\mathrm{cm}^2\\)",
+   "B": "\\(112\\ \\mathrm{cm}^2\\)",
+   "C": "\\(153\\ \\mathrm{cm}^2\\)",
+   "D": "\\(179\\ \\mathrm{cm}^2\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-8e692569106ac565f5255272.webp}",
+  "reference_answer": null
+ },
+ "C2B-12-S1-Q45": {
+  "language": "zh-HK",
+  "question": "下圖顯示一個圓和一個等腰直角三角形，其中 \\(AB = BC = 16\\) cm。已知該圓的直徑是 \\(16\\) cm。\n\n\\includegraphics[width=109px]{consolidation-fa3f67dd81f5900e61b66619.webp}\n\n陰影部分的面積是",
+  "options": {
+   "A": "\\((128 - 16\\pi)\\ \\mathrm{cm}^2\\)",
+   "B": "\\((128 - 32\\pi)\\ \\mathrm{cm}^2\\)",
+   "C": "\\((256 - 16\\pi)\\ \\mathrm{cm}^2\\)",
+   "D": "\\((256 - 32\\pi)\\ \\mathrm{cm}^2\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-a26ab5501257fe6ab0d79798.webp}",
+  "reference_answer": null
+ },
+ "C2B-12-S1-Q46": {
+  "language": "zh-HK",
+  "question": "下圖顯示兩個互相相切的圓。\n\n\\includegraphics[width=102px]{consolidation-c6ce33870189c1fdfb5b1ffd.webp}\n\n若 \\(a : b = 2 : 3\\)，則小圓的面積與大圓的面積之比是",
+  "options": {
+   "A": "\\(2 : 3\\)",
+   "B": "\\(2 : 5\\)",
+   "C": "\\(4 : 9\\)",
+   "D": "\\(4 : 25\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-fd3ce6fb41066533ca9af198.webp}",
+  "reference_answer": null
+ },
+ "C2B-12-S1-Q47": {
+  "language": "zh-HK",
+  "question": "一輛汽車的車輪半徑是 \\(0.4\\) m。若該車輪每秒轉動 \\(8\\) 次，求汽車的速度，準確至三位有效數字。",
+  "options": {
+   "A": "\\(20.1\\ \\mathrm{km/h}\\)",
+   "B": "\\(36.2\\ \\mathrm{km/h}\\)",
+   "C": "\\(72.4\\ \\mathrm{km/h}\\)",
+   "D": "\\(80.4\\ \\mathrm{km/h}\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=289px]{consolidation-1081d07114df9f1d0b3a2d4b.webp}",
+  "reference_answer": null
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "C1A-05-S1-Q1": {
+  "language": "zh-HK",
+  "question": "把以下各數捨入至最接近的千位。\n(a) 8703 (b) 5469\n(c) 635 (d) 13 082",
+  "options": {},
+  "solution": "(a) 9000 (b) 5000\n(c) 1000 (d) 13 000\n\n\\(8703\\longmapsto 9000\\)\n\n\\(5469\\longmapsto 5000\\)\n\n\\(635\\longmapsto 1000\\)\n\n\\(13082\\longmapsto 13000\\)",
+  "reference_answer": "(a) \\(9000\\)\n\n(b) \\(5000\\)\n\n(c) \\(1000\\)\n\n(d) \\(13\\,000\\)"
+ },
+ "C1A-05-S1-Q2": {
+  "language": "zh-HK",
+  "question": "把以下各數捨入至最接近的百位。\n(a) 428 (b) 776\n(c) 52 089 (d) 68",
+  "options": {},
+  "solution": "(a) 400 (b) 800\n(c) 52 100 (d) 100\n\n\\(428\\longmapsto 400\\)\n\n\\(776\\longmapsto 800\\)\n\n\\(52089\\longmapsto 52100\\)\n\n\\(68\\longmapsto 100\\)",
+  "reference_answer": "(a) \\(400\\)\n\n(b) \\(800\\)\n\n(c) \\(52\\,100\\)\n\n(d) \\(100\\)"
+ },
+ "C1A-05-S1-Q3": {
+  "language": "zh-HK",
+  "question": "把以下各數捨入至最接近的十位。\n(a) 63 (b) 98\n(c) 157 (d) 10 542",
+  "options": {},
+  "solution": "(a) 60 (b) 100\n(c) 160 (d) 10 540\n\n\\(63\\longmapsto 60\\)\n\n\\(98\\longmapsto 100\\)\n\n\\(157\\longmapsto 160\\)\n\n\\(10542\\longmapsto 10540\\)",
+  "reference_answer": "(a) \\(60\\)\n\n(b) \\(100\\)\n\n(c) \\(160\\)\n\n(d) \\(10\\,540\\)"
+ },
+ "C1A-05-S1-Q4": {
+  "language": "zh-HK",
+  "question": "把以下各數捨入至最接近的整數。\n(a) 1.4 (b) 0.77\n(c) 10.53 (d) 210.28",
+  "options": {},
+  "solution": "(a) 1 (b) 1\n(c) 11 (d) 210\n\n\\(1.4\\longmapsto 1\\)\n\n\\(0.77\\longmapsto 1\\)\n\n\\(10.53\\longmapsto 11\\)\n\n\\(210.28\\longmapsto 210\\)",
+  "reference_answer": "(a) \\(1\\)\n\n(b) \\(1\\)\n\n(c) \\(11\\)\n\n(d) \\(210\\)"
+ },
+ "C1A-05-S1-Q5": {
+  "language": "zh-HK",
+  "question": "把以下各數捨入至最接近的十分位。\n(a) 23.84 (b) 15.96\n(c) 0.759 (d) 0.0564",
+  "options": {},
+  "solution": "(a) 23.8 (b) 16.0\n(c) 0.8 (d) 0.1\n\n\\(23.84\\longmapsto 23.8\\)\n\n\\(15.96\\longmapsto 16.0\\)\n\n\\(0.759\\longmapsto 0.8\\)\n\n\\(0.0564\\longmapsto 0.1\\)",
+  "reference_answer": "(a) \\(23.8\\)\n\n(b) \\(16.0\\)\n\n(c) \\(0.8\\)\n\n(d) \\(0.1\\)"
+ },
+ "C1A-05-S1-Q6": {
+  "language": "zh-HK",
+  "question": "把以下各數捨入至最接近的百分位。\n(a) 250.435 (b) 116.072\n(c) 1.0681 (d) 0.0098",
+  "options": {},
+  "solution": "(a) 250.44 (b) 116.07\n(c) 1.07 (d) 0.01\n\n\\(250.435\\longmapsto 250.44\\)\n\n\\(116.072\\longmapsto 116.07\\)\n\n\\(1.0681\\longmapsto 1.07\\)\n\n\\(0.0098\\longmapsto 0.01\\)",
+  "reference_answer": "(a) \\(250.44\\)\n\n(b) \\(116.07\\)\n\n(c) \\(1.07\\)\n\n(d) \\(0.01\\)"
+ },
+ "C1A-05-S1-Q7": {
+  "language": "zh-HK",
+  "question": "把 1.084 79 捨入至\n(a) 1 個小數位，\n(b) 2 個小數位，\n(c) 3 個小數位。",
+  "options": {},
+  "solution": "(a) 1.1 (b) 1.08\n(c) 1.085\n\n\\(1.08479\\longmapsto 1.1\\)\n\n\\(1.08479\\longmapsto 1.08\\)\n\n\\(1.08479\\longmapsto 1.085\\)",
+  "reference_answer": "(a) \\(1.1\\)\n\n(b) \\(1.08\\)\n\n(c) \\(1.085\\)"
+ },
+ "C1A-05-S1-Q8": {
+  "language": "zh-HK",
+  "question": "就以下各數，寫出有效數字的數目。\n(a) 103 257 (b) 9801.48\n(c) 20.010 (d) 0.087 63",
+  "options": {},
+  "solution": "(a) 6 (b) 6\n(c) 5 (d) 4",
+  "reference_answer": "(a) \\(6\\)\n\n(b) \\(6\\)\n\n(c) \\(5\\)\n\n(d) \\(4\\)"
+ },
+ "C1A-05-S1-Q9": {
+  "language": "zh-HK",
+  "question": "就以下各數，寫出\n(i) 第一個有效數字，\n(ii) 第二個有效數字，\n(iii) 第三個有效數字。\n(a) 425 031 (b) 10.436\n(c) 0.530 29 (d) 0.072 80",
+  "options": {},
+  "solution": "(a) (i) 4 (ii) 2\n(iii) 5\n(b) (i) 1 (ii) 0\n(iii) 4\n(c) (i) 5 (ii) 3\n(iii) 0\n(d) (i) 7 (ii) 2\n(iii) 8",
+  "reference_answer": "(a)(i) \\(4\\)\n\n(a)(ii) \\(2\\)\n\n(a)(iii) \\(5\\)\n\n(b)(i) \\(1\\)\n\n(b)(ii) \\(0\\)\n\n(b)(iii) \\(4\\)\n\n(c)(i) \\(5\\)\n\n(c)(ii) \\(3\\)\n\n(c)(iii) \\(0\\)\n\n(d)(i) \\(7\\)\n\n(d)(ii) \\(2\\)\n\n(d)(iii) \\(8\\)"
+ },
+ "C1A-05-S1-Q10": {
+  "language": "zh-HK",
+  "question": "把 310 875 捨入至\n(a) 1 個有效數字，\n(b) 2 個有效數字，\n(c) 3 個有效數字。",
+  "options": {},
+  "solution": "(a) 300 000 (b) 310 000\n(c) 311 000\n\n\\(310875\\longmapsto 300000\\)\n\n\\(310875\\longmapsto 310000\\)\n\n\\(310875\\longmapsto 311000\\)",
+  "reference_answer": "(a) \\(300\\,000\\)\n\n(b) \\(310\\,000\\)\n\n(c) \\(311\\,000\\)"
+ },
+ "C1A-05-S1-Q11": {
+  "language": "zh-HK",
+  "question": "把 0.030 912 捨入至\n(a) 1 個有效數字，\n(b) 2 個有效數字，\n(c) 3 個有效數字。",
+  "options": {},
+  "solution": "(a) 0.03 (b) 0.031\n(c) 0.0309\n\n\\(0.030912\\longmapsto 0.03\\)\n\n\\(0.030912\\longmapsto 0.031\\)\n\n\\(0.030912\\longmapsto 0.0309\\)",
+  "reference_answer": "(a) \\(0.03\\)\n\n(b) \\(0.031\\)\n\n(c) \\(0.0309\\)"
+ },
+ "C1A-05-S1-Q12": {
+  "language": "zh-HK",
+  "question": "把 500.0836 捨入至\n(a) 3 個有效數字，\n(b) 4 個有效數字，\n(c) 5 個有效數字。",
+  "options": {},
+  "solution": "(a) 500 (b) 500.1\n(c) 500.08\n\n\\(500.0836\\longmapsto 500\\)\n\n\\(500.0836\\longmapsto 500.1\\)\n\n\\(500.0836\\longmapsto 500.08\\)",
+  "reference_answer": "(a) \\(500\\)\n\n(b) \\(500.1\\)\n\n(c) \\(500.08\\)"
+ },
+ "C1A-05-S1-Q13": {
+  "language": "zh-HK",
+  "question": "把 199.9999 捨入至\n(a) 3 個有效數字，\n(b) 4 個有效數字，\n(c) 6 個有效數字。",
+  "options": {},
+  "solution": "(a) 200 (b) 200.0\n(c) 200.000\n\n\\(199.9999\\longmapsto 200\\)\n\n\\(199.9999\\longmapsto 200.0\\)\n\n\\(199.9999\\longmapsto 200.000\\)",
+  "reference_answer": "(a) \\(200\\)\n\n(b) \\(200.0\\)\n\n(c) \\(200.000\\)"
+ },
+ "C1A-05-S1-Q14": {
+  "language": "zh-HK",
+  "question": "某主題公園上月的入場人次為 852 091。把入場人次捨入至\n(a) 4 個有效數字，\n(b) 3 個有效數字。",
+  "options": {},
+  "solution": "(a) 852 100 (b) 852 000\n\n\\(852091\\longmapsto 852100\\)\n\n\\(852091\\longmapsto 852000\\)",
+  "reference_answer": "(a) \\(852\\,100\\)\n\n(b) \\(852\\,000\\)"
+ },
+ "C1A-05-S1-Q15": {
+  "language": "zh-HK",
+  "question": "某網頁上週的點擊次數為 16 905 427。把點擊次數捨入至\n(a) 4 個有效數字，\n(b) 3 個有效數字。",
+  "options": {},
+  "solution": "(a) 16 910 000 (b) 16 900 000\n\n\\(16905427\\longmapsto 16910000\\)\n\n\\(16905427\\longmapsto 16900000\\)",
+  "reference_answer": "(a) \\(16\\,910\\,000\\)\n\n(b) \\(16\\,900\\,000\\)"
+ },
+ "C1A-05-S1-Q16": {
+  "language": "zh-HK",
+  "question": "一粒糖的重量是 0.000 000 625 03 g。把該重量捨入至\n(a) 4 個有效數字，\n(b) 2 個有效數字。",
+  "options": {},
+  "solution": "(a) 0.000 000 625 0 g (b) 0.000 000 63 g\n\n\\(0.00000062503\\longmapsto 0.0000006250\\)\n\n\\(0.00000062503\\longmapsto 0.00000063\\)",
+  "reference_answer": "(a) \\(0.000\\,000\\,625\\,0\\mathrm{\\ g}\\)\n\n(b) \\(0.000\\,000\\,63\\mathrm{\\ g}\\)"
+ },
+ "C1A-05-S1-Q17": {
+  "language": "zh-HK",
+  "question": "一粒沙的體積是 0.009 476 14 mm\\textsuperscript{3}。把該體積捨入至\n(a) 5 個有效數字，\n(b) 3 個有效數字。",
+  "options": {},
+  "solution": "(a) 0.009 476 1 mm\\textsuperscript{3} (b) 0.009 48 mm\\textsuperscript{3}\n\n\\(0.00947614\\longmapsto 0.0094761\\)\n\n\\(0.00947614\\longmapsto 0.00948\\)",
+  "reference_answer": "(a) \\(0.009\\,476\\,1\\mathrm{\\ mm}^{3}\\)\n\n(b) \\(0.009\\,48\\mathrm{\\ mm}^{3}\\)"
+ },
+ "C1A-05-S1-Q18": {
+  "language": "zh-HK",
+  "question": "求以下各式的值。（答案準確至最接近的百位。）\n(a) 4752 + 5490 − 3681 (b) 8073 − 1951 − 2094\n(c) 76 × (22 + 67) + 3450 (d) (834 − 779) × 32 + 6016",
+  "options": {},
+  "solution": "(a) 6600 (b) 4000\n(c) 10 200 (d) 7800\n\n\\(4752 + 5490 - 3681\\longmapsto 6600\\)\n\n\\(8073 - 1951 - 2094\\longmapsto 4000\\)\n\n\\(76 × (22 + 67) + 3450\\longmapsto 10200\\)\n\n\\((834 - 779) × 32 + 6016\\longmapsto 7800\\)",
+  "reference_answer": "(a) \\(6600\\)\n\n(b) \\(4000\\)\n\n(c) \\(10\\,200\\)\n\n(d) \\(7800\\)"
+ },
+ "C1A-05-S1-Q19": {
+  "language": "zh-HK",
+  "question": "求以下各式的值。（答案準確至最接近的整數。）\n(a) 5.12 + 6.75 − 4.03 − 0.58 (b) 13.46 − 4.97 + (3.14 × 2)\n(c) (8.4 − 3.5) × (2.1 + 4.6) (d) (9.07 − 5.92) × 2.4 ÷ 3.2",
+  "options": {},
+  "solution": "(a) 7 (b) 15\n(c) 33 (d) 2\n\n\\(5.12 + 6.75 - 4.03 - 0.58\\longmapsto 7\\)\n\n\\(13.46 - 4.97 + (3.14 × 2)\\longmapsto 15\\)\n\n\\((8.4 - 3.5) × (2.1 + 4.6)\\longmapsto 33\\)\n\n\\((9.07 - 5.92) × 2.4 ÷ 3.2\\longmapsto 2\\)",
+  "reference_answer": "(a) \\(7\\)\n\n(b) \\(15\\)\n\n(c) \\(33\\)\n\n(d) \\(2\\)"
+ },
+ "C1A-05-S1-Q20": {
+  "language": "zh-HK",
+  "question": "求以下各式的值。（答案準確至 1 個有效數字。）\n(a) 3532 − 1958 + 4321 (b) 5071 + 4987 − 7453 + 8361\n(c) 14.23 − 6.07 + 9.58 + 0.76 (d) (4.75 − 2.61) × (5.2 − 3.7)",
+  "options": {},
+  "solution": "(a) 6000 (b) 10 000\n(c) 20 (d) 3\n\n\\(3532 - 1958 + 4321\\longmapsto 6000\\)\n\n\\(5071 + 4987 - 7453 + 8361\\longmapsto 10000\\)\n\n\\(14.23 - 6.07 + 9.58 + 0.76\\longmapsto 20\\)\n\n\\((4.75 - 2.61) × (5.2 - 3.7)\\longmapsto 3\\)",
+  "reference_answer": "(a) \\(6000\\)\n\n(b) \\(10\\,000\\)\n\n(c) \\(20\\)\n\n(d) \\(3\\)"
+ },
+ "C1A-05-S1-Q21": {
+  "language": "zh-HK",
+  "question": "求以下各式的值。（答案準確至 3 個有效數字。）\n(a) 52 × 31 + (4759 − 1638) (b) (361 − 281) × (237 + 165)\n(c) (5.1 − 1.9) × (0.8 + 2.6) (d) 3.14 × 22 ÷ 7",
+  "options": {},
+  "solution": "(a) 4730 (b) 32 200\n(c) 10.9 (d) 9.87\n\n\\(52 × 31 + (4759 - 1638)\\longmapsto 4730\\)\n\n\\((361 - 281) × (237 + 165)\\longmapsto 32200\\)\n\n\\((5.1 - 1.9) × (0.8 + 2.6)\\longmapsto 10.9\\)\n\n\\(3.14 × 22 ÷ 7\\longmapsto 9.87\\)",
+  "reference_answer": "(a) \\(4730\\)\n\n(b) \\(32\\,200\\)\n\n(c) \\(10.9\\)\n\n(d) \\(9.87\\)"
+ },
+ "C1A-05-S1-Q22": {
+  "language": "zh-HK",
+  "question": "把每個數捨入至\n(a) 最接近的萬位，\n(b) 最接近的千位，\n(c) 最接近的百位，以估算 71 042 − 20 961 + 34 159 − 43 778 的值。",
+  "options": {},
+  "solution": "(a) 40 000 (b) 40 000\n(c) 40 400\n\n\\(70000-20000+30000-40000=40000\\)\n\n\\(71000-21000+34000-44000=40000\\)\n\n\\(71000-21000+34200-43800=40400\\)",
+  "reference_answer": "(a) \\(40\\,000\\)\n\n(b) \\(40\\,000\\)\n\n(c) \\(40\\,400\\)"
+ },
+ "C1A-05-S1-Q23": {
+  "language": "zh-HK",
+  "question": "把每個數捨入至\n(a) 最接近的整數，\n(b) 1 個小數位，\n(c) 2 個小數位，以估算 14.561 − 5.872 + 2.439 − 6.711 的值。",
+  "options": {},
+  "solution": "(a) 4 (b) 4.4\n(c) 4.42\n\n\\(15-6+2-7=4\\)\n\n\\(14.6-5.9+2.4-6.7=4.4\\)\n\n\\(14.56-5.87+2.44-6.71=4.42\\)",
+  "reference_answer": "(a) \\(4\\)\n\n(b) \\(4.4\\)\n\n(c) \\(4.42\\)"
+ },
+ "C1A-05-S1-Q24": {
+  "language": "zh-HK",
+  "question": "把每個數捨入至\n(a) 1 個有效數字，\n(b) 2 個有效數字，\n(c) 3 個有效數字，以估算 52.145 + 24.691 − 10.516 − 31.987 的值。",
+  "options": {},
+  "solution": "(a) 30 (b) 34\n(c) 34.3\n\n\\(50+20-10-30=30\\)\n\n\\(52+25-11-32=34\\)\n\n\\(52.1+24.7-10.5-32=34.3\\)",
+  "reference_answer": "(a) \\(30\\)\n\n(b) \\(34\\)\n\n(c) \\(34.3\\)"
+ },
+ "C1A-05-S1-Q25": {
+  "language": "zh-HK",
+  "question": "把每個數捨入至\n(a) 1 個有效數字，\n(b) 2 個有效數字，\n(c) 3 個有效數字，以估算 0.9456 − 0.1723 − 0.3638 + 0.4582 的值。",
+  "options": {},
+  "solution": "(a) 0.8 (b) 0.88\n(c) 0.868\n\n\\(0.9-0.2-0.4+0.5=0.8\\)\n\n\\(0.95-0.17-0.36+0.46=0.88\\)\n\n\\(0.946-0.172-0.364+0.458=0.868\\)",
+  "reference_answer": "(a) \\(0.8\\)\n\n(b) \\(0.88\\)\n\n(c) \\(0.868\\)"
+ },
+ "C1A-05-S1-Q26": {
+  "language": "zh-HK",
+  "question": "某博物館過去 3 個月的總入場人次為 368 732。求該博物館每月的平均入場人次，答案準確至\n(a) 最接近的千位，\n(b) 2 個有效數字，\n(c) 3 個有效數字。",
+  "options": {},
+  "solution": "(a) 123 000 (b) 120 000\n(c) 123 000\n\n\\(368732/3\\longmapsto 123000\\)\n\n\\(368732/3\\longmapsto 120000\\)\n\n\\(368732/3\\longmapsto 123000\\)",
+  "reference_answer": "(a) \\(123\\,000\\)\n\n(b) \\(120\\,000\\)\n\n(c) \\(123\\,000\\)"
+ },
+ "C1A-05-S1-Q27": {
+  "language": "zh-HK",
+  "question": "5 個相同金屬球的總重量是 2.536 kg。求一個金屬球的重量，答案準確至\n(a) 2 個小數位，\n(b) 1 個有效數字，\n(c) 3 個有效數字。",
+  "options": {},
+  "solution": "(a) 0.51 kg (b) 0.5 kg\n(c) 0.507 kg\n\n\\(2.536/5\\longmapsto 0.51\\)\n\n\\(2.536/5\\longmapsto 0.5\\)\n\n\\(2.536/5\\longmapsto 0.507\\)",
+  "reference_answer": "(a) \\(0.51\\mathrm{\\ kg}\\)\n\n(b) \\(0.5\\mathrm{\\ kg}\\)\n\n(c) \\(0.507\\mathrm{\\ kg}\\)"
+ },
+ "C1A-05-S1-Q28": {
+  "language": "zh-HK",
+  "question": "一盒橙汁的體積是 975 mL。8 名兒童平均分享 5 盒橙汁。求每名兒童分得橙汁的體積（以 L 為單位），答案準確至\n(a) 3 個小數位，\n(b) 2 個有效數字，\n(c) 4 個有效數字。",
+  "options": {},
+  "solution": "(a) 0.609 L (b) 0.61 L\n(c) 0.6094 L\n\n\\(975 \\times 5/(8 \\times 1000)\\longmapsto 0.609\\)\n\n\\(975 \\times 5/(8 \\times 1000)\\longmapsto 0.61\\)\n\n\\(975 \\times 5/(8 \\times 1000)\\longmapsto 0.6094\\)",
+  "reference_answer": "(a) \\(0.609\\mathrm{\\ L}\\)\n\n(b) \\(0.61\\mathrm{\\ L}\\)\n\n(c) \\(0.6094\\mathrm{\\ L}\\)"
+ }
+}

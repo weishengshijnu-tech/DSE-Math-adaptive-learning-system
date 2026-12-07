@@ -1,0 +1,226 @@
+{
+ "C1B-12-S1-Q1": {
+  "language": "en",
+  "question": "Determine whether each of the following data is numerical data or non-numerical data.\n\n(a) the number of words in different storybooks\n\n(b) the favourite movies of \\(20\\) students\n\n(c) the height of a mountain\n\n(d) the click rates of videos\n\n(e) the brands of smartphones owned by a group of people\n\n(f) the taste of different foods",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-95c34958009a5bc8e386a212.webp}",
+  "reference_answer": "(a) Numerical data\n\n(b) Non-numerical data\n\n(c) Numerical data\n\n(d) Numerical data\n\n(e) Non-numerical data\n\n(f) Non-numerical data"
+ },
+ "C1B-12-S1-Q2": {
+  "language": "en",
+  "question": "Determine whether each of the following data is discrete data or continuous data.\n\n(a) the number of classrooms in \\(12\\) schools\n\n(b) the diameter of a ball\n\n(c) the weights of \\(10\\) students\n\n(d) the temperature over \\(30\\) days\n\n(e) the average speed of cars\n\n(f) the number of customers in different shopping malls",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-0162069bf78d51e56f12d28b.webp}",
+  "reference_answer": "(a) Discrete data\n\n(b) Continuous data\n\n(c) Continuous data\n\n(d) Continuous data\n\n(e) Continuous data\n\n(f) Discrete data"
+ },
+ "C1B-12-S1-Q3": {
+  "language": "en",
+  "question": "The following data show the number of siblings of a group of students:\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline \\(0\\) & \\(1\\) & \\(3\\) & \\(1\\) & \\(0\\) & \\(0\\) & \\(2\\) & \\(3\\) \\\\ \\hline \\(0\\) & \\(2\\) & \\(0\\) & \\(1\\) & \\(1\\) & \\(2\\) & \\(1\\) & \\(1\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a frequency distribution table for the above data.\n\n(b) How many students have no siblings?\n\n(c) How many students have at least \\(2\\) siblings?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-84568902f2fe8c5f62b0700f.webp}",
+  "reference_answer": "(a) Frequency: 0 siblings: \\(5\\); 1 sibling: \\(6\\); 2 siblings: \\(3\\); 3 siblings: \\(2\\) (tally table in the solution)\n\n(b) \\(5\\) students have no siblings.\n\n(c) \\(5\\)"
+ },
+ "C1B-12-S1-Q4": {
+  "language": "en",
+  "question": "The following data show the clothing sizes worn by a group of respondents (S stands for small, M stands for medium, L stands for large and XL stands for extra large):\n\n\\begin{tabular}{|c|c|c|c|c|c|}\\hline S & L & M & S & L & M \\\\ \\hline L & S & M & XL & L & M \\\\ \\hline XL & M & L & M & M & S \\\\ \\hline\\end{tabular}\n\n(a) Construct a frequency distribution table for the above data.\n\n(b) How many respondents wore small-sized clothing?\n\n(c) How many respondents did not wear medium-sized clothing?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-2608eb2275d0f7bbec88b8a6.webp}",
+  "reference_answer": "(a) Frequency: S \\(4\\), M \\(7\\), L \\(5\\), XL \\(2\\) (tally table in the solution)\n\n(b) \\(4\\) respondents wore small-sized clothing.\n\n(c) \\(11\\)"
+ },
+ "C1B-12-S1-Q5": {
+  "language": "en",
+  "question": "The following data show the number of movies watched by \\(20\\) teenagers last month:\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}\\hline \\(1\\) & \\(3\\) & \\(1\\) & \\(6\\) & \\(2\\) & \\(0\\) & \\(1\\) & \\(2\\) & \\(3\\) & \\(4\\) \\\\ \\hline \\(3\\) & \\(4\\) & \\(2\\) & \\(5\\) & \\(3\\) & \\(1\\) & \\(4\\) & \\(2\\) & \\(1\\) & \\(2\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a frequency distribution table for the above data.\n\n(b) How many teenagers watched \\(2\\) movies last month?\n\n(c) What percentage of the teenagers watched more than \\(2\\) movies last month?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-ce7fa58e71f1d0221e536530.webp}",
+  "reference_answer": "(a) Frequency: 0 movies: \\(1\\); 1 movie: \\(5\\); 2 movies: \\(5\\); 3 movies: \\(4\\); 4 movies: \\(3\\); 5 movies: \\(1\\); 6 movies: \\(1\\) (tally table in the solution)\n\n(b) \\(5\\) teenagers watched \\(2\\) movies last month.\n\n(c) \\(45\\%\\)"
+ },
+ "C1B-12-S1-Q6": {
+  "language": "en",
+  "question": "The frequency distribution table below shows the daily number of visitors to a zoo over \\(30\\) days:\n\n\\includegraphics[width=532px]{consolidation-050d42461b4bc3946733e56b.webp}\n\n(a) Complete the table above.\n\n(b) On how many days were there fewer than \\(1400\\) visitors to the zoo?\n\n(c) What percentage of the days had at least \\(1600\\) visitors?\n\n(Words in the figure: 入場人數 = Number of visitors; 劃記 = Tally; 頻數 = Frequency)",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=321px]{consolidation-baf8ac686e11a2b418052ffc.webp}",
+  "reference_answer": "(a) Frequency: \\(1000-1199\\): \\(5\\); \\(1200-1399\\): \\(7\\); \\(1400-1599\\): \\(9\\); \\(1600-1799\\): \\(9\\)\n\n(b) \\(12\\) days\n\n(c) \\(30\\%\\)"
+ },
+ "C1B-12-S1-Q7": {
+  "language": "en",
+  "question": "The frequency distribution table below shows the number of goals scored by a footballer in \\(15\\) seasons:\n\n\\includegraphics[width=532px]{consolidation-4adfe9f710f521d87dd02d3e.webp}\n\n(a) Complete the table above.\n\n(b) In how many seasons did the player score fewer than \\(15\\) goals?\n\n(c) What percentage of the seasons did the player score at least \\(20\\) goals?\n\n(Words in the figure: 入球數目 = Number of goals; 劃記 = Tally; 頻數 = Frequency)",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=339px]{consolidation-973c841e6bba2004b3ab3d65.webp}",
+  "reference_answer": "(a) Frequency: \\(0-4\\): \\(1\\); \\(5-9\\): \\(1\\); \\(10-14\\): \\(2\\); \\(15-19\\): \\(5\\); \\(20-24\\): \\(3\\); \\(25-29\\): \\(3\\)\n\n(b) \\(4\\) seasons\n\n(c) \\(40\\%\\)"
+ },
+ "C1B-12-S1-Q8": {
+  "language": "en",
+  "question": "The following data show the number of hours of voluntary service completed by \\(20\\) students during the summer holiday:\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}\\hline \\(8\\) & \\(13\\) & \\(11\\) & \\(9\\) & \\(21\\) & \\(20\\) & \\(11\\) & \\(14\\) & \\(23\\) & \\(7\\) \\\\ \\hline \\(11\\) & \\(12\\) & \\(10\\) & \\(10\\) & \\(15\\) & \\(17\\) & \\(13\\) & \\(18\\) & \\(17\\) & \\(15\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a frequency distribution table for the above data. Take \\(5\\) hours \\(-\\) \\(9\\) hours as the first class, \\(10\\) hours \\(-\\) \\(14\\) hours as the second class, and so on.\n\n(b) Which class has the highest frequency?\n\n(c) Students who completed at least \\(15\\) hours of voluntary service during the summer holiday will receive a certificate. How many students will receive a certificate?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-4e32899db6739dce07ce9f71.webp}",
+  "reference_answer": "(a) Frequency: \\(5-9\\): \\(3\\); \\(10-14\\): \\(9\\); \\(15-19\\): \\(5\\); \\(20-24\\): \\(3\\)\n\n(b) \\(10\\) hours \\(-\\) \\(14\\) hours\n\n(c) \\(8\\)"
+ },
+ "C1B-12-S1-Q9": {
+  "language": "en",
+  "question": "The following data show the amounts spent on lunch by a group of students last month (in \\(\\$\\)):\n\n\\begin{tabular}{|c|c|c|c|c|c|}\\hline \\(950\\) & \\(1086\\) & \\(890\\) & \\(928\\) & \\(868\\) & \\(994\\) \\\\ \\hline \\(1108\\) & \\(995\\) & \\(1025\\) & \\(1111\\) & \\(1010\\) & \\(1150\\) \\\\ \\hline \\(1175\\) & \\(1365\\) & \\(865\\) & \\(932\\) & \\(1007\\) & \\(1350\\) \\\\ \\hline \\(1228\\) & \\(1234\\) & \\(917\\) & \\(831\\) & \\(999\\) & \\(1144\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a frequency distribution table for the above data. Take \\(\\$801-\\$900\\) as the first class, \\(\\$901-\\$1000\\) as the second class, and so on.\n\n(b) Which class has the highest frequency?\n\n(c) Among the students in this group, how much did the student who spent the most on lunch spend?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-6a134237169914fbbcdb2c23.webp}",
+  "reference_answer": "(a) Frequency: \\(801-900\\): \\(4\\); \\(901-1000\\): \\(7\\); \\(1001-1100\\): \\(4\\); \\(1101-1200\\): \\(5\\); \\(1201-1300\\): \\(2\\); \\(1301-1400\\): \\(2\\)\n\n(b) \\(\\$901 - \\$1000\\)\n\n(c) \\(\\$1365\\)"
+ },
+ "C1B-12-S1-Q10": {
+  "language": "en",
+  "question": "The following data show the number of pets owned by \\(20\\) families:\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}\\hline \\(0\\) & \\(2\\) & \\(1\\) & \\(1\\) & \\(2\\) & \\(3\\) & \\(2\\) & \\(1\\) & \\(2\\) & \\(0\\) \\\\ \\hline \\(2\\) & \\(3\\) & \\(1\\) & \\(0\\) & \\(4\\) & \\(0\\) & \\(1\\) & \\(1\\) & \\(0\\) & \\(4\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a frequency distribution table for the above data.\n\n(b) What percentage of the families own at least \\(1\\) pet?\n\n(c) What percentage of the families own more than \\(2\\) pets?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-21696fa053d1ebf9d0d594a2.webp}",
+  "reference_answer": "(a) Frequency: number of pets \\(0\\): \\(5\\); \\(1\\): \\(6\\); \\(2\\): \\(5\\); \\(3\\): \\(2\\); \\(4\\): \\(2\\)\n\n(b) \\(75\\%\\)\n\n(c) \\(20\\%\\)"
+ },
+ "C1B-12-S1-Q11": {
+  "language": "en",
+  "question": "The following are the grades obtained by \\(20\\) students in a certain examination:\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}\\hline \\(A\\) & \\(C\\) & \\(C\\) & \\(B\\) & \\(C\\) & \\(A\\) & \\(D\\) & \\(B\\) & \\(E\\) & \\(D\\) \\\\ \\hline \\(C\\) & \\(D\\) & \\(E\\) & \\(B\\) & \\(A\\) & \\(B\\) & \\(E\\) & \\(A\\) & \\(F\\) & \\(C\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a frequency distribution table for the above data.\n\n(b) What percentage of the students obtained grade D or below?\n\n(c) Students who obtained grade B or grade C are considered to have good results. What percentage of the students have good results?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-46f707791887f260139bfcea.webp}",
+  "reference_answer": "(a) Frequency: A: \\(4\\); B: \\(4\\); C: \\(5\\); D: \\(3\\); E: \\(3\\); F: \\(1\\)\n\n(b) \\(35\\%\\)\n\n(c) \\(45\\%\\)"
+ },
+ "C1B-12-S1-Q12": {
+  "language": "en",
+  "question": "The following two frequency distribution tables were constructed from the records of the daily profit of a shop over \\(40\\) days:\n\n\\begin{tabular}{|c|c|}\\hline Daily profit (\\$) & Frequency \\\\ \\hline \\(0 - 499\\) & \\(4\\) \\\\ \\hline \\(500 - 999\\) & \\(a\\) \\\\ \\hline \\(1000 - 1499\\) & \\(9\\) \\\\ \\hline \\(1500 - 1999\\) & \\(c\\) \\\\ \\hline \\(2000 - 2499\\) & \\(6\\) \\\\ \\hline \\(2500 - 2999\\) & \\(d\\) \\\\ \\hline\\end{tabular}\n\n\\begin{tabular}{|c|c|}\\hline Daily profit (\\$) & Frequency \\\\ \\hline \\(0 - 999\\) & \\(11\\) \\\\ \\hline \\(1000 - 1999\\) & \\(b\\) \\\\ \\hline \\(2000 - 2999\\) & \\(12\\) \\\\ \\hline\\end{tabular}\n\n(a) Find the values of \\(a\\), \\(b\\), \\(c\\) and \\(d\\).\n\n(b) What percentage of the days did the shop make a profit of \\$1500 or more?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=173px]{consolidation-f3477a8b313f81a8d9d1a78b.webp}",
+  "reference_answer": "(a) \\(a = 7\\), \\(b = 17\\), \\(c = 8\\), \\(d = 6\\)\n\n(b) \\(50\\%\\)"
+ },
+ "C1B-12-S1-Q13": {
+  "language": "en",
+  "question": "The following two frequency distribution tables were constructed from the records of the time taken by \\(50\\) participants in a time challenge to complete a task:\n\n\\begin{tabular}{|c|c|}\\hline Time taken (seconds) & Frequency \\\\ \\hline \\(61 - 90\\) & \\(a\\) \\\\ \\hline \\(91 - 120\\) & \\(10\\) \\\\ \\hline \\(121 - 150\\) & \\(17\\) \\\\ \\hline \\(151 - 180\\) & \\(c\\) \\\\ \\hline \\(181 - 210\\) & \\(c\\) \\\\ \\hline \\(211 - 240\\) & \\(3\\) \\\\ \\hline\\end{tabular}\n\n\\begin{tabular}{|c|c|}\\hline Time taken (seconds) & Frequency \\\\ \\hline \\(61 - 150\\) & \\(29\\) \\\\ \\hline \\(151 - 240\\) & \\(b\\) \\\\ \\hline\\end{tabular}\n\n(a) Find the values of \\(a\\), \\(b\\) and \\(c\\).\n\n(b) If a participant completes the task within \\(2\\) minutes, the participant will receive a gift. What percentage of the participants will receive a gift?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=160px]{consolidation-a9453a74e9e74aeeb3c22c13.webp}",
+  "reference_answer": "(a) \\(a = 2\\), \\(b = 21\\), \\(c = 9\\)\n\n(b) \\(24\\%\\)"
+ },
+ "C1B-12-S1-Q14": {
+  "language": "en",
+  "question": "The following data show the areas of \\(30\\) theme parks (in hectares):\n\n\\begin{tabular}{|c|c|c|c|c|c|}\\hline \\(65.8\\) & \\(74.3\\) & \\(59.4\\) & \\(105.7\\) & \\(88.6\\) & \\(74.9\\) \\\\ \\hline \\(93.1\\) & \\(77.9\\) & \\(61.6\\) & \\(100.0\\) & \\(54.8\\) & \\(86.4\\) \\\\ \\hline \\(116.4\\) & \\(67.1\\) & \\(84.0\\) & \\(107.1\\) & \\(58.7\\) & \\(72.1\\) \\\\ \\hline \\(98.9\\) & \\(119.1\\) & \\(53.0\\) & \\(64.3\\) & \\(54.4\\) & \\(100.0\\) \\\\ \\hline \\(93.4\\) & \\(61.3\\) & \\(83.4\\) & \\(70.8\\) & \\(91.4\\) & \\(74.6\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a frequency distribution table for the above data. Take \\(50.0\\) hectares \\(-\\) \\(59.9\\) hectares as the first class.\n\n(b) What percentage of the theme parks have an area of \\(100\\) hectares or more?\n\n(c) A theme park with an area less than \\(80\\) hectares is considered small. Ken claims that more than half of the theme parks are considered small. Do you agree? Explain your answer.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-970df023ad65624ac250cb01.webp}",
+  "reference_answer": "(a) Frequency: \\(50.0-59.9\\): \\(5\\); \\(60.0-69.9\\): \\(5\\); \\(70.0-79.9\\): \\(6\\); \\(80.0-89.9\\): \\(4\\); \\(90.0-99.9\\): \\(4\\); \\(100.0-109.9\\): \\(4\\); \\(110.0-119.9\\): \\(2\\)\n\n(b) \\(20\\%\\)\n\n(c) Agree. The theme parks considered small account for \\(53\\frac{1}{3}\\%\\), which is greater than \\(50\\%\\)."
+ },
+ "C1B-12-S1-Q15": {
+  "language": "en",
+  "question": "In a performance survey of a company, customers rated the company's performance (in marks), where \\(0\\) marks means poor performance and \\(100\\) marks means excellent performance. The data obtained from the survey are as follows:\n\n\\begin{tabular}{|c|c|c|c|c|c|}\\hline \\(82\\) & \\(68\\) & \\(52\\) & \\(42\\) & \\(57\\) & \\(55\\) \\\\ \\hline \\(93\\) & \\(76\\) & \\(85\\) & \\(80\\) & \\(75\\) & \\(56\\) \\\\ \\hline \\(45\\) & \\(54\\) & \\(86\\) & \\(61\\) & \\(72\\) & \\(90\\) \\\\ \\hline \\(77\\) & \\(64\\) & \\(78\\) & \\(75\\) & \\(49\\) & \\(81\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a frequency distribution table for the above data. Take \\(40\\) marks \\(-\\) \\(49\\) marks as the first class.\n\n(b) What percentage of the customers gave \\(50\\) marks or more?\n\n(c) In the survey, ratings of \\(70\\) marks or more are considered positive feedback. The manager claims that the company has a positive image. Do you agree? Explain your answer.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-1911745b70512431d91fe0f5.webp}",
+  "reference_answer": "(a) Frequency: \\(40-49\\): \\(3\\); \\(50-59\\): \\(5\\); \\(60-69\\): \\(3\\); \\(70-79\\): \\(6\\); \\(80-89\\): \\(5\\); \\(90-99\\): \\(2\\)\n\n(b) \\(87.5\\%\\)\n\n(c) Agree. Ratings of \\(70\\) marks or more account for \\(50\\frac{1}{24}\\%\\), which is greater than \\(50\\%\\)."
+ },
+ "C1B-12-S1-Q16": {
+  "language": "en",
+  "question": "The following data show the time taken by \\(20\\) teams of students to give a presentation in a project (in minutes):\n\n\\begin{tabular}{|c|c|c|c|c|}\\hline \\(8.6\\) & \\(10.5\\) & \\(12.0\\) & \\(8.2\\) & \\(10.4\\) \\\\ \\hline \\(9.2\\) & \\(8.9\\) & \\(11.1\\) & \\(7.7\\) & \\(9.0\\) \\\\ \\hline \\(9.1\\) & \\(8.8\\) & \\(9.8\\) & \\(7.6\\) & \\(8.3\\) \\\\ \\hline \\(7.5\\) & \\(10.6\\) & \\(9.6\\) & \\(10.3\\) & \\(7.8\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a frequency distribution table for the above data. Take \\(7.1\\) minutes \\(-\\) \\(8.0\\) minutes as the first class.\n\n(b) Which class has the highest frequency? How many teams of students belong to this class?\n\n(c) If the presentation time exceeds \\(10\\) minutes, the team's marks will be deducted. Mary claims that more than one quarter of the teams will have their marks deducted. Do you agree? Explain your answer.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-47b6cbc4030828262e2c2f0d.webp}",
+  "reference_answer": "(a) Frequency: \\(7.1-8.0\\): \\(4\\); \\(8.1-9.0\\): \\(6\\); \\(9.1-10.0\\): \\(4\\); \\(10.1-11.0\\): \\(4\\); \\(11.1-12.0\\): \\(2\\)\n\n(b) The class with the highest frequency is \\(8.1\\) minutes \\(-\\) \\(9.0\\) minutes; the percentage is \\(30\\%\\)\n\n(c) Agree. The teams that have their marks deducted account for \\(30\\%\\), which is greater than \\(25\\%\\)."
+ },
+ "C1B-12-S1-Q17": {
+  "language": "en",
+  "question": "Based on the records of the average speeds of \\(40\\) cars on a road, Gary and Jason each constructed a frequency distribution table as follows. Whose frequency distribution table presents the data more effectively? Explain your answer.\n\n\\textbf{Gary's frequency distribution table}\n\n\\begin{tabular}{|c|c|}\\hline \\textbf{Average speed (km/h)} & \\textbf{Frequency} \\\\ \\hline \\(0-49\\) & \\(3\\) \\\\ \\hline \\(50-99\\) & \\(37\\) \\\\ \\hline\\end{tabular}\n\n\\textbf{Jason's frequency distribution table}\n\n\\begin{tabular}{|c|c|}\\hline \\textbf{Average speed (km/h)} & \\textbf{Frequency} \\\\ \\hline \\(40-49\\) & \\(3\\) \\\\ \\hline \\(50-59\\) & \\(6\\) \\\\ \\hline \\(60-69\\) & \\(17\\) \\\\ \\hline \\(70-79\\) & \\(14\\) \\\\ \\hline\\end{tabular}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=345px]{consolidation-f18b7d2733e47ba009ee5e00.webp}",
+  "reference_answer": "Jason's frequency distribution table presents the data more effectively. Gary has too few classes, so the distribution of the data cannot be reflected effectively; Jason divides the data into \\(4\\) classes, which clearly shows the distribution."
+ },
+ "C1B-12-S1-Q18": {
+  "language": "en",
+  "question": "The following data show the ages of the members of a sports team (in years):\n\n\\begin{tabular}{|c|c|c|c|c|}\\hline \\(18\\) & \\(20\\) & \\(18\\) & \\(19\\) & \\(18\\) \\\\ \\hline \\(19\\) & \\(21\\) & \\(20\\) & \\(24\\) & \\(21\\) \\\\ \\hline \\(19\\) & \\(19\\) & \\(20\\) & \\(26\\) & \\(22\\) \\\\ \\hline \\(23\\) & \\(22\\) & \\(21\\) & \\(19\\) & \\(26\\) \\\\ \\hline\\end{tabular}\n\nElsa constructed a frequency distribution table for the above data with \\(0\\) years \\(-\\) \\(9\\) years as the first class. Does her frequency distribution table present the data effectively? Explain your answer. If not, construct a suitable frequency distribution table for Elsa.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=342px]{consolidation-8777dcae970afed29822e571.webp}",
+  "reference_answer": "A more suitable frequency distribution table: Age \\(18-19\\): \\(8\\); \\(20-21\\): \\(6\\); \\(22-23\\): \\(3\\); \\(24-25\\): \\(1\\); \\(26-27\\): \\(2\\)"
+ },
+ "C1B-12-S1-Q19": {
+  "language": "en",
+  "question": "The frequency distribution table below shows the weights of \\(50\\) students. It is known that more than \\(20\\%\\) of the students weigh less than \\(50\\) kg, and more than \\(25\\%\\) of the students weigh at least \\(60\\) kg.\n\n\\begin{tabular}{|c|c|}\\hline \\textbf{Weight (kg)} & \\textbf{Frequency} \\\\ \\hline \\(45-49\\) & \\(x\\) \\\\ \\hline \\(50-54\\) & \\(12\\) \\\\ \\hline \\(55-59\\) & \\(11\\) \\\\ \\hline \\(60-64\\) & \\(y\\) \\\\ \\hline\\end{tabular}\n\nWrite down the maximum possible value and the minimum possible value of \\(x\\) and \\(y\\).",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=343px]{consolidation-c7b7786e29e35196b3fd22f1.webp}",
+  "reference_answer": "The maximum possible value and the minimum possible value of \\(x\\) are \\(14\\) and \\(11\\) respectively; the maximum possible value and the minimum possible value of \\(y\\) are \\(16\\) and \\(13\\) respectively."
+ },
+ "C1B-12-S1-Q20": {
+  "language": "en",
+  "question": "The frequency distribution table below shows the marks of \\(40\\) candidates in a test. It is known that candidates who obtain \\(60\\) marks or more pass the test.\n\n\\begin{tabular}{|c|c|}\\hline \\textbf{Score (marks)} & \\textbf{Frequency} \\\\ \\hline \\(1-25\\) & \\(0\\) \\\\ \\hline \\(26-50\\) & \\(a\\) \\\\ \\hline \\(51-75\\) & \\(b\\) \\\\ \\hline \\(76-100\\) & \\(8\\) \\\\ \\hline\\end{tabular}\n\n(a) Find the maximum and minimum possible values of the percentage of candidates who pass.\n\n(b) If the teacher wants to find the percentage of candidates who pass, does the frequency distribution table above present the data effectively? Explain your answer.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-773c1d867d49cf5263f4d6fb.webp}",
+  "reference_answer": "(a) The minimum possible value of the percentage of candidates who pass is \\(20\\%\\), and the maximum possible value is \\(100\\%\\).\n\n(b) No. The passing mark of \\(60\\) marks lies in the class \\(51\\) marks \\(-\\) \\(75\\) marks, so the number of candidates who obtain \\(60\\) marks or more cannot be known."
+ },
+ "C1B-12-S1-Q21": {
+  "language": "en",
+  "question": "Which of the following is numerical data?",
+  "options": {
+   "A": "the material of clothes",
+   "B": "the scent of flowers",
+   "C": "IQ",
+   "D": "the surnames of a group of people"
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-c5cc7746cdd335e63a91ccf8.webp}",
+  "reference_answer": null
+ },
+ "C1B-12-S1-Q22": {
+  "language": "en",
+  "question": "Which of the following is continuous data?",
+  "options": {
+   "A": "the distance between two plants",
+   "B": "the number of storeys of a building",
+   "C": "the number of votes obtained by a candidate in a certain election",
+   "D": "the average score of students"
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-1b2f7c40ae80522f20e4138f.webp}",
+  "reference_answer": null
+ },
+ "C1B-12-S1-Q23": {
+  "language": "en",
+  "question": "The following is the distribution of the number of toys sold by a shop on certain days:\n\n\\begin{tabular}{|c|c|c|c|c|c|}\\hline \\textbf{Number of toys sold (pieces)} & \\(13\\) & \\(14\\) & \\(15\\) & \\(16\\) & \\(17\\) \\\\ \\hline \\textbf{Number of days} & \\(3\\) & \\(3\\) & \\(4\\) & \\(2\\) & \\(1\\) \\\\ \\hline\\end{tabular}\n\nOn how many days did the shop sell more than \\(15\\) toys?",
+  "options": {
+   "A": "\\(3\\) days",
+   "B": "\\(4\\) days",
+   "C": "\\(6\\) days",
+   "D": "\\(7\\) days"
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-4007605cf31ffa874a622326.webp}",
+  "reference_answer": null
+ },
+ "C1B-12-S1-Q24": {
+  "language": "en",
+  "question": "The following data show the volumes of water contained in \\(20\\) bottles (in mL):\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}\\hline \\(368\\) & \\(479\\) & \\(721\\) & \\(354\\) & \\(597\\) & \\(1007\\) & \\(256\\) & \\(664\\) & \\(547\\) & \\(1058\\) \\\\ \\hline \\(465\\) & \\(697\\) & \\(778\\) & \\(564\\) & \\(974\\) & \\(953\\) & \\(476\\) & \\(872\\) & \\(508\\) & \\(600\\) \\\\ \\hline\\end{tabular}\n\nWhat percentage of the bottles contain more than \\(700\\) mL of water?",
+  "options": {
+   "A": "\\(30\\%\\)",
+   "B": "\\(35\\%\\)",
+   "C": "\\(65\\%\\)",
+   "D": "\\(70\\%\\)"
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-8cd52a99040c75b7cbb4584b.webp}",
+  "reference_answer": null
+ },
+ "C1B-12-S1-Q25": {
+  "language": "en",
+  "question": "The frequency distribution table below shows the distribution of the number of questions in some exercises:\n\n\\begin{tabular}{|c|c|}\\hline \\textbf{Number of questions} & \\textbf{Frequency} \\\\ \\hline \\(0-9\\) & \\(2\\) \\\\ \\hline \\(10-19\\) & \\(9\\) \\\\ \\hline \\(20-29\\) & \\(15\\) \\\\ \\hline \\(30-39\\) & \\(13\\) \\\\ \\hline \\(40-49\\) & \\(11\\) \\\\ \\hline \\end{tabular}\n\nWhat percentage of the exercises have at least \\(20\\) questions?",
+  "options": {
+   "A": "\\(22\\%\\)",
+   "B": "\\(30\\%\\)",
+   "C": "\\(52\\%\\)",
+   "D": "\\(78\\%\\)"
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-67c44b6c940aae90d7d4913d.webp}",
+  "reference_answer": null
+ },
+ "C1B-12-S1-Q26": {
+  "language": "en",
+  "question": "The frequency distribution table below shows the prices of birthday cakes in \\(40\\) cake shops:\n\n\\begin{tabular}{|c|c|}\\hline \\textbf{Price (\\$)} & \\textbf{Frequency} \\\\ \\hline \\(100-149\\) & \\(4\\) \\\\ \\hline \\(150-199\\) & \\(a\\) \\\\ \\hline \\(200-249\\) & \\(19\\) \\\\ \\hline \\(250-299\\) & \\(7\\) \\\\ \\hline \\end{tabular}\n\nWhat percentage of the birthday cakes are priced below \\(\\$200\\)?",
+  "options": {
+   "A": "\\(10\\%\\)",
+   "B": "\\(35\\%\\)",
+   "C": "\\(65\\%\\)",
+   "D": "\\(82.5\\%\\)"
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-45b85521f01f865c4599f407.webp}",
+  "reference_answer": null
+ },
+ "C1B-12-S1-Q27": {
+  "language": "en",
+  "question": "The frequency distribution table below shows the monthly rents of \\(100\\) residential units. It is known that not less than \\(70\\%\\) of the residential units have a monthly rent of not less than \\(\\$10\\ 000\\).\n\n\\begin{tabular}{|c|c|}\\hline \\textbf{Monthly rent (\\$)} & \\textbf{Frequency} \\\\ \\hline \\(5000-9999\\) & \\(a\\) \\\\ \\hline \\(10\\ 000-14\\ 999\\) & \\(46\\) \\\\ \\hline \\(15\\ 000-19\\ 999\\) & \\(b\\) \\\\ \\hline \\end{tabular}\n\nFind the maximum possible value of the percentage of residential units with a monthly rent below \\(\\$15\\ 000\\).",
+  "options": {
+   "A": "\\(46\\%\\)",
+   "B": "\\(54\\%\\)",
+   "C": "\\(70\\%\\)",
+   "D": "\\(76\\%\\)"
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-e821519b33a88e25360024b3.webp}",
+  "reference_answer": null
+ }
+}

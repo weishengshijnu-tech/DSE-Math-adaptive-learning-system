@@ -1,0 +1,14 @@
+{
+ "C2B-10-S2-Q57": {
+  "language": "en",
+  "question": "Let the size of each exterior angle of a regular \\(m\\)-sided polygon and a regular \\(n\\)-sided polygon be \\(a\\) and \\(b\\) respectively. If \\(m:n=3:4\\), then \\(a:b=\\)",
+  "options": {
+   "A": "\\(3:4\\)",
+   "B": "\\(4:3\\)",
+   "C": "\\(3:1\\)",
+   "D": "\\(4:1\\)"
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=319px]{consolidation-7e50a6dfd836a7e2d653b097.webp}",
+  "reference_answer": null
+ }
+}

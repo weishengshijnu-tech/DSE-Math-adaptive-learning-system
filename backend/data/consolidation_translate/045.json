@@ -1,0 +1,198 @@
+{
+ "C2B-12-S1-Q1": {
+  "language": "zh-HK",
+  "question": "某圓的直徑為 \\(12\\ \\mathrm{m}\\)。求該圓的圓周和面積，答案以 \\(\\pi\\) 表示。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-3ce6dbd27ba17d9aba2efb0c.webp}",
+  "reference_answer": "圓周 \\(= 12\\pi\\) m\n\n面積 \\(= 36\\pi\\) \\(\\mathrm{m}^2\\)"
+ },
+ "C2B-12-S1-Q2": {
+  "language": "zh-HK",
+  "question": "一條膠布剛好足夠圍繞直徑為 \\(150\\) cm 的圓形桌面兩圈。\n\n(a) 求該膠布的長度。\n\n(b) 求桌面的面積。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-a154804886933b275fa611fb.webp}",
+  "reference_answer": "(a) \\(942\\) cm（準確至三位有效數字）\n\n(b) \\(17\\,700\\) \\(\\mathrm{cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q3": {
+  "language": "zh-HK",
+  "question": "求陰影部分的周界和面積。\n\n\\includegraphics[width=147px]{consolidation-57a616ea79a44f337395d411.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-00c5344755f15bb523cb91e8.webp}",
+  "reference_answer": "周界 \\(= 257\\) m（準確至三位有效數字）\n\n面積 \\(= 4440\\) \\(\\mathrm{m}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q4": {
+  "language": "zh-HK",
+  "question": "求陰影部分的周界和面積。\n\n\\includegraphics[width=150px]{consolidation-aadb8205124453c366d4dd1a.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-5f1eb9c717ea8ad57bd52a81.webp}",
+  "reference_answer": "周界 \\(= 89.1\\) m（準確至三位有效數字）\n\n面積 \\(= 138\\) \\(\\mathrm{m}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q5": {
+  "language": "zh-HK",
+  "question": "求陰影部分的周界和面積。\n\n\\includegraphics[width=147px]{consolidation-e70d21b3b30e5b11d052830b.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-a33fc89e995e018b88f770ea.webp}",
+  "reference_answer": "周界 \\(= 69.1\\) cm（準確至三位有效數字）\n\n面積 \\(= 126\\) \\(\\mathrm{cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q6": {
+  "language": "zh-HK",
+  "question": "求陰影部分的周界和面積。\n\n\\includegraphics[width=161px]{consolidation-bb320afceede80c38beb6659.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-e21320f1f69444d6361f3be3.webp}",
+  "reference_answer": "周界 \\(= 61.1\\) cm（準確至三位有效數字）\n\n面積 \\(= 110\\) \\(\\mathrm{cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q7": {
+  "language": "zh-HK",
+  "question": "求陰影部分的周界和面積。\n\n\\includegraphics[width=133px]{consolidation-1e20ae1512fe8676b02953e2.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=287px]{consolidation-15ecca5d7f15dd69f8e7fa62.webp}",
+  "reference_answer": "周界 \\(= 50.3\\) cm（準確至三位有效數字）\n\n面積 \\(= 126\\) \\(\\mathrm{cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q8": {
+  "language": "zh-HK",
+  "question": "求陰影部分的周界和面積。\n\n\\includegraphics[width=139px]{consolidation-413183c53f4ba2ab31fcc060.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=316px]{consolidation-c97a1ebbb76d4dcec3105ab3.webp}",
+  "reference_answer": "周界 \\(= 91.1\\) cm（準確至三位有效數字）\n\n面積 \\(= 296\\) \\(\\mathrm{cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q9": {
+  "language": "zh-HK",
+  "question": "求陰影部分的面積。\n\n\\includegraphics[width=139px]{consolidation-c1b6f07b1c033ff3afbacc95.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=249px]{consolidation-c3296e5774e7c22a49326f5e.webp}",
+  "reference_answer": "面積 \\(= 133\\) \\(\\mathrm{cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q10": {
+  "language": "zh-HK",
+  "question": "在以下各題中，求陰影部分的面積。\n\n\\includegraphics[width=126px]{consolidation-485ab1d4ef8884ee86dbde86.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=243px]{consolidation-7d03d00eef32831e6e4fff8f.webp}",
+  "reference_answer": "面積 \\(= 164\\) \\(\\mathrm{cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q11": {
+  "language": "zh-HK",
+  "question": "在以下各題中，求陰影部分的面積。\n\n\\includegraphics[width=102px]{consolidation-c94eb4986980f472b040f77d.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=231px]{consolidation-b92c67f8a3778ef23b91c7f7.webp}",
+  "reference_answer": "面積 \\(= 155\\) \\(\\mathrm{cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q12": {
+  "language": "zh-HK",
+  "question": "\\(P\\) 和 \\(Q\\) 是兩個圓。\\(P\\) 的圓周是 \\(17\\pi\\ \\mathrm{cm}\\)。\\(Q\\) 的圓周比 \\(P\\) 的長 \\(8\\pi\\ \\mathrm{cm}\\)。求 \\(Q\\) 的直徑。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=225px]{consolidation-d42ddc9d84fae9797a69b866.webp}",
+  "reference_answer": "Q 的直徑是 \\(25\\) cm。"
+ },
+ "C2B-12-S1-Q13": {
+  "language": "zh-HK",
+  "question": "\\(A\\) 和 \\(B\\) 是兩個圓。\\(A\\) 的圓周是 \\(32\\pi\\ \\mathrm{cm}\\)。\\(B\\) 的圓周比 \\(A\\) 的短 \\(14\\pi\\ \\mathrm{cm}\\)。求 \\(B\\) 的半徑。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=204px]{consolidation-89d88dca1e9396a7028b9ffb.webp}",
+  "reference_answer": "B 的半徑是 \\(9\\) cm。"
+ },
+ "C2B-12-S1-Q14": {
+  "language": "zh-HK",
+  "question": "一個圓形杯墊的圓周是 \\(8\\pi\\ \\mathrm{cm}\\)。求該杯墊的面積，答案以 \\(\\pi\\) 表示。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-f7ff0a1182d647cb31301c8b.webp}",
+  "reference_answer": "半徑 \\(= 4\\) cm\n\n面積 \\(= 16\\pi\\) \\(\\mathrm{cm}^2\\)"
+ },
+ "C2B-12-S1-Q15": {
+  "language": "zh-HK",
+  "question": "若把一條長 \\(68\\pi\\ \\mathrm{cm}\\) 的鐵線彎成一個圓，求該圓的面積，答案以 \\(\\pi\\) 表示。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-fee0502c0c0e8b7ea1cf8a28.webp}",
+  "reference_answer": "半徑 \\(= 34\\) cm\n\n面積 \\(= 1156\\pi\\) \\(\\mathrm{cm}^2\\)"
+ },
+ "C2B-12-S1-Q16": {
+  "language": "zh-HK",
+  "question": "把一條鐵線剪成兩段，並把每段彎成一個圓。若所得兩個圓的面積分別是 \\(169\\pi\\ \\mathrm{cm}^2\\) 和 \\(225\\pi\\ \\mathrm{cm}^2\\)，求原來鐵線的長度，答案以 \\(\\pi\\) 表示。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-2acf269317d7478d03990f49.webp}",
+  "reference_answer": "直徑：\\(26\\) cm 和 \\(30\\) cm\n\n原來鐵線的長度 \\(= 56\\pi\\) cm"
+ },
+ "C2B-12-S1-Q17": {
+  "language": "zh-HK",
+  "question": "圖中，半圓的周界是 \\(27\\) cm。\n\n\\includegraphics[width=105px]{consolidation-5121290cd06e9e7cfb8e0967.webp}\n\n(a) 設半圓的半徑為 \\(r\\) cm，求 \\(r\\) 的值。\n\n(b) 求該半圓的面積。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-410248ae283a879f1c7a180c.webp}",
+  "reference_answer": "(a) \\(r = 5.25\\) cm（準確至三位有效數字）\n\n(b) \\(43.3\\) \\(\\mathrm{cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q18": {
+  "language": "zh-HK",
+  "question": "下圖所示圖形由一個半圓和一個正方形組成。該圖形的周界是 \\(68\\) cm。\n\n\\includegraphics[width=125px]{consolidation-a2bda6a0b0294afbbd18bd37.webp}\n\n(a) 設正方形的邊長為 \\(d\\) cm，求 \\(d\\) 的值。\n\n(b) 求該圖形的面積。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-b8a79a90abe0f252cf6c8ef4.webp}",
+  "reference_answer": "(a) \\(d = 14.9\\) cm（準確至三位有效數字）\n\n(b) \\(308\\) \\(\\mathrm{cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q19": {
+  "language": "zh-HK",
+  "question": "一張圓形地氈的面積是 \\(441\\pi\\ \\mathrm{cm}^2\\)。求該地氈的圓周，答案以 \\(\\pi\\) 表示。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=290px]{consolidation-9b78ea723b665d1e89e9c458.webp}",
+  "reference_answer": "直徑 \\(= 42\\) cm\n\n圓周 \\(= 42\\pi\\) cm"
+ },
+ "C2B-12-S1-Q20": {
+  "language": "zh-HK",
+  "question": "一輛貨車車輪的半徑是 \\(0.7\\) m。若車輪每秒轉動 \\(5\\) 次，求貨車在一秒內行駛的距離。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=264px]{consolidation-d443c1fb63cbf3e6c1656449.webp}",
+  "reference_answer": "\\(22.0\\) m（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q21": {
+  "language": "zh-HK",
+  "question": "求陰影部分的周界和面積。\n\n\\includegraphics[width=113px]{consolidation-db5d7f096f201aac1a2ad21f.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=236px]{consolidation-043c670831fb659c1db4b366.webp}",
+  "reference_answer": "周界 \\(= 104\\) cm（準確至三位有效數字）\n\n面積 \\(= 653\\) \\(\\mathrm{cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q22": {
+  "language": "zh-HK",
+  "question": "求陰影部分的周界和面積。\n\n\\includegraphics[width=158px]{consolidation-f5363e176adc431387fc0d08.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=230px]{consolidation-29b15b7b3854779e02036fe1.webp}",
+  "reference_answer": "周界 \\(= 45.7\\) cm（準確至三位有效數字）\n\n面積 \\(= 70.9\\) \\(\\mathrm{cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q23": {
+  "language": "zh-HK",
+  "question": "求陰影部分的周界和面積。\n\n\\includegraphics[width=148px]{consolidation-82280ee050fd2691a3de5058.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-13cbd7d63195129f891cbfba.webp}",
+  "reference_answer": "半圓的直徑 \\(= 17\\) cm\n\n周界 \\(= 49.7\\) cm（準確至三位有效數字）\n\n面積 \\(= 173\\) \\(\\mathrm{cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q24": {
+  "language": "zh-HK",
+  "question": "下圖所示圖形由一個四分之三圓和一個正方形組成。\n\n\\includegraphics[width=98px]{consolidation-a58b0f2fcf4aceced252cabb.webp}\n\n(a) 求正方形的邊長。\n\n(b) 求該圖形的周界。\n\n(c) 求該圖形的面積。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-290cb09f5e9e219905362ddc.webp}",
+  "reference_answer": "(a) \\(12\\) cm\n\n(b) \\(80.5\\) cm（準確至三位有效數字）\n\n(c) \\(483\\) \\(\\mathrm{cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q25": {
+  "language": "zh-HK",
+  "question": "圖中，\\(POR\\) 是半圓的直徑。求陰影部分的面積。\n\n\\includegraphics[width=157px]{consolidation-1e9160d2861806d5dcdf2fa2.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-0e915513cc1cf9317728682f.webp}",
+  "reference_answer": "\\(PR = 29\\) cm\n\n陰影部分的面積 \\(= 120\\) \\(\\mathrm{cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q26": {
+  "language": "zh-HK",
+  "question": "圖中，\\(ABCD\\) 是一個長方形。已知 \\(BD\\) 是該圓的直徑。若 \\(AB = 24\\) cm 及 \\(BC = 18\\) cm，求陰影部分的面積。\n\n\\includegraphics[width=110px]{consolidation-924c49543d1e09f84cc2281a.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-9a9059b34a44f88a3e1381a7.webp}",
+  "reference_answer": "\\(BD = 30\\) cm\n\n陰影部分的面積 \\(= 275\\) \\(\\mathrm{cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q27": {
+  "language": "zh-HK",
+  "question": "一輛汽車車輪的直徑是 \\(0.5\\) m。車輪每秒轉動 \\(16\\) 次。求汽車行駛 \\(50\\) km 所需的時間（以小時計）。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-60ae715293c672289d4c99e7.webp}",
+  "reference_answer": "速率 \\(= 28.8\\pi\\) km/h\n\n所需時間 \\(= 0.553\\) 小時（準確至三位有效數字）"
+ },
+ "C2B-12-S1-Q28": {
+  "language": "zh-HK",
+  "question": "已知圓 \\(P\\) 的面積是圓 \\(Q\\) 與圓 \\(R\\) 的面積之差。若圓 \\(Q\\) 和圓 \\(R\\) 的半徑分別是 \\(9\\) cm 和 \\(15\\) cm，求圓 \\(P\\) 的半徑。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-54b58c98104d9366d0afe31a.webp}",
+  "reference_answer": "圓 P 的半徑是 \\(12\\) cm。"
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "C2B-09-S4-Q1": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 9)\n\\(\\sqrt{400}\\)",
+  "options": {},
+  "solution": "\\(20\\)\n\n\\(\\sqrt{400}\\)\n=\\(\\sqrt{2^{4}\\times 5^{2}}\\)\n=\\(\\sqrt{(2^{2})^{2}}\\times \\sqrt{5^{2}}\\)\n= \\(2^{2}\\times 5\\)\n= 20",
+  "reference_answer": "\\(20\\)"
+ },
+ "C2B-09-S4-Q2": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 9)\n\\(\\sqrt{729}\\)",
+  "options": {},
+  "solution": "\\(27\\)\n\n\\(\\sqrt{729}\\)\n=\\(\\sqrt{3^{6}}\\)\n=\\(\\sqrt{(3^{3})^{2}}\\)\n= 3\\textsuperscript{3}\n= 27",
+  "reference_answer": "\\(27\\)"
+ },
+ "C2B-09-S4-Q3": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 9)\n\\(\\sqrt{1.96}\\)",
+  "options": {},
+  "solution": "\\(1.4\\)\n\n\\(\\sqrt{1.96}\\)\n=\\(\\sqrt{2^{2}\\times 7^{2}\\times 0.1^{2}}\\)\n=\\(\\sqrt{2^{2}}\\times \\sqrt{7^{2}}\\times \\sqrt{0.1^{2}}\\)\n= 2 × 7 × 0.1\n= 1.4",
+  "reference_answer": "\\(1.4\\)"
+ },
+ "C2B-09-S4-Q4": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 9)\n\\(\\sqrt{3.24}\\)",
+  "options": {},
+  "solution": "\\(1.8\\)\n\n\\(\\sqrt{3.24}\\)\n=\\(\\sqrt{2^{2}\\times 3^{4}\\times 0.1^{2}}\\)\n=\\(\\sqrt{2^{2}}\\times \\sqrt{(3^{2})^{2}}\\times \\sqrt{0.1^{2}}\\)\n= 2 × 9 × 0.1\n= 1.8",
+  "reference_answer": "\\(1.8\\)"
+ },
+ "C2B-09-S4-Q5": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 9)\n\\(\\sqrt{8.41}\\)",
+  "options": {},
+  "solution": "\\(2.9\\)\n\n\\(\\sqrt{8.41}\\)\n=\\(\\sqrt{29^{2}\\times 0.1^{2}}\\)\n=\\(\\sqrt{29^{2}}\\times \\sqrt{0.1^{2}}\\)\n= 29 × 0.1\n= 2.9",
+  "reference_answer": "\\(2.9\\)"
+ },
+ "C2B-09-S4-Q6": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 9)\n\\(\\sqrt{\\frac{25}{36}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{5}{6}\\)\n\n\\(\\sqrt{\\frac{25}{36}}\\)\n=\\(\\sqrt{\\frac{5^{2}}{6^{2}}}\\)\n=\\(\\frac{\\sqrt{5^{2}}}{\\sqrt{6^{2}}}\\)\n=\\(\\frac{5}{6}\\)",
+  "reference_answer": "\\(\\frac{5}{6}\\)"
+ },
+ "C2B-09-S4-Q7": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 9)\n\\(\\sqrt{\\frac{64}{121}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{8}{11}\\)\n\n\\(\\sqrt{\\frac{64}{121}}\\)\n=\\(\\sqrt{\\frac{8^{2}}{11^{2}}}\\)\n=\\(\\frac{\\sqrt{8^{2}}}{\\sqrt{11^{2}}}\\)\n=\\(\\frac{8}{11}\\)",
+  "reference_answer": "\\(\\frac{8}{11}\\)"
+ },
+ "C2B-09-S4-Q8": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 9)\n\\(\\sqrt{2\\frac{14}{25}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{8}{5}\\)\n\n\\(\\sqrt{2\\frac{14}{25}}\\)\n=\\(\\sqrt{\\frac{64}{25}}\\)\n=\\(\\sqrt{\\frac{8^{2}}{5^{2}}}\\)\n=\\(\\frac{\\sqrt{8^{2}}}{\\sqrt{5^{2}}}\\)\n=\\(\\frac{8}{5}\\)",
+  "reference_answer": "\\(\\frac{8}{5}\\)"
+ },
+ "C2B-09-S4-Q9": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 9)\n\\(\\sqrt{3\\frac{13}{36}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{11}{6}\\)\n\n\\(\\sqrt{3\\frac{13}{36}}\\)\n=\\(\\sqrt{\\frac{121}{36}}\\)\n=\\(\\sqrt{\\frac{11^{2}}{6^{2}}}\\)\n=\\(\\frac{\\sqrt{11^{2}}}{\\sqrt{6^{2}}}\\)\n=\\(\\frac{11}{6}\\)",
+  "reference_answer": "\\(\\frac{11}{6}\\)"
+ },
+ "C2B-09-S4-Q10": {
+  "language": "zh-HK",
+  "question": "把以下各根式化為最簡形式。(10 – 18)\n\\(\\sqrt{72}\\)",
+  "options": {},
+  "solution": "\\(6\\sqrt{2}\\)\n\n\\(\\sqrt{72}\\)\n=\\(\\sqrt{2^{2}\\times 2\\times 3^{2}}\\)\n=\\(\\sqrt{2^{2}}\\times \\sqrt{2}\\times \\sqrt{3^{2}}\\)\n=\\(2\\times \\sqrt{2}\\times 3\\)\n=\\(6\\sqrt{2}\\)",
+  "reference_answer": "\\(6\\sqrt{2}\\)"
+ },
+ "C2B-09-S4-Q11": {
+  "language": "zh-HK",
+  "question": "把以下各根式化為最簡形式。(10 – 18)\n\\(\\sqrt{135}\\)",
+  "options": {},
+  "solution": "\\(3\\sqrt{15}\\)\n\n\\(\\sqrt{135}\\)\n=\\(\\sqrt{3^{2}\\times 3\\times 5}\\)\n=\\(\\sqrt{3^{2}}\\times \\sqrt{3}\\times \\sqrt{5}\\)\n=\\(3\\sqrt{15}\\)",
+  "reference_answer": "\\(3\\sqrt{15}\\)"
+ },
+ "C2B-09-S4-Q12": {
+  "language": "zh-HK",
+  "question": "把以下各根式化為最簡形式。(10 – 18)\n\\(\\sqrt{648}\\)",
+  "options": {},
+  "solution": "\\(18\\sqrt{2}\\)\n\n\\(\\sqrt{648}\\)\n=\\(\\sqrt{2^{2}\\times 2\\times 3^{4}}\\)\n=\\(\\sqrt{2^{2}}\\times \\sqrt{2}\\times \\sqrt{(3^{2})^{2}}\\)\n=\\(2\\times \\sqrt{2}\\times 3^{2}\\)\n=\\(18\\sqrt{2}\\)",
+  "reference_answer": "\\(18\\sqrt{2}\\)"
+ },
+ "C2B-09-S4-Q13": {
+  "language": "zh-HK",
+  "question": "把以下各根式化為最簡形式。(10 – 18)\n\\(\\sqrt{3\\frac{5}{9}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{4\\sqrt{2}}{3}\\)\n\n\\(\\sqrt{3\\frac{5}{9}}\\)\n=\\(\\sqrt{\\frac{32}{9}}\\)\n=\\(\\sqrt{\\frac{2^{\\text{4}}\\times 2}{3^{2}}}\\)\n=\\(\\frac{\\sqrt{(2^{\\text{2}})^{2}}\\times \\sqrt{2}}{\\sqrt{3^{2}}}\\)\n=\\(\\frac{4\\sqrt{2}}{3}\\)",
+  "reference_answer": "\\(\\frac{4\\sqrt{2}}{3}\\)"
+ },
+ "C2B-09-S4-Q14": {
+  "language": "zh-HK",
+  "question": "把以下各根式化為最簡形式。(10 – 18)\n\\(\\sqrt{18\\frac{3}{4}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{5\\sqrt{3}}{2}\\)\n\n\\(\\sqrt{18\\frac{3}{4}}\\)\n=\\(\\sqrt{\\frac{75}{4}}\\)\n=\\(\\sqrt{\\frac{5^{2}\\times 3}{2^{2}}}\\)\n=\\(\\frac{\\sqrt{5^{2}}\\times \\sqrt{3}}{\\sqrt{2^{2}}}\\)\n=\\(\\frac{5\\sqrt{3}}{2}\\)",
+  "reference_answer": "\\(\\frac{5\\sqrt{3}}{2}\\)"
+ },
+ "C2B-09-S4-Q15": {
+  "language": "zh-HK",
+  "question": "把以下各根式化為最簡形式。(10 – 18)\n\\(\\sqrt{3\\frac{45}{49}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{8\\sqrt{3}}{7}\\)\n\n\\(\\sqrt{3\\frac{45}{49}}\\)\n=\\(\\sqrt{\\frac{192}{49}}\\)\n=\\(\\sqrt{\\frac{2^{6}\\times 3}{7^{2}}}\\)\n=\\(\\frac{\\sqrt{(2^{3})^{2}}\\times \\sqrt{3}}{\\sqrt{7^{2}}}\\)\n=\\(\\frac{8\\sqrt{3}}{7}\\)",
+  "reference_answer": "\\(\\frac{8\\sqrt{3}}{7}\\)"
+ },
+ "C2B-09-S4-Q16": {
+  "language": "zh-HK",
+  "question": "把以下各根式化為最簡形式。(10 – 18)\n\\(\\sqrt{0.48}\\)",
+  "options": {},
+  "solution": "\\(\\frac{2\\sqrt{3}}{5}\\)\n\n\\(\\sqrt{0.48}\\)\n=\\(\\sqrt{2^{4}\\times 3\\times 0.1^{2}}\\)\n=\\(\\sqrt{\\text{(2}^{\\text{2}})^{2}}\\times \\sqrt{3}\\times \\sqrt{0.1^{2}}\\)\n=\\(4\\times \\sqrt{3}\\times \\frac{1}{10}\\)\n=\\(\\frac{2\\sqrt{3}}{5}\\)",
+  "reference_answer": "\\(\\frac{2\\sqrt{3}}{5}\\)"
+ },
+ "C2B-09-S4-Q17": {
+  "language": "zh-HK",
+  "question": "把以下各根式化為最簡形式。(10 – 18)\n\\(\\sqrt{1.08}\\)",
+  "options": {},
+  "solution": "\\(\\frac{3\\sqrt{3}}{5}\\)\n\n\\(\\sqrt{1.08}\\)\n=\\(\\sqrt{2^{2}\\times 3^{2}\\times 3\\times 0.1^{2}}\\)\n=\\(\\sqrt{2^{2}}\\times \\sqrt{3^{2}}\\times \\sqrt{3}\\times \\sqrt{0.1^{2}}\\)\n=\\(2\\times 3\\times \\sqrt{3}\\times \\frac{1}{10}\\)\n=\\(\\frac{3\\sqrt{3}}{5}\\)",
+  "reference_answer": "\\(\\frac{3\\sqrt{3}}{5}\\)"
+ },
+ "C2B-09-S4-Q18": {
+  "language": "zh-HK",
+  "question": "把以下各根式化為最簡形式。(10 – 18)\n\\(\\sqrt{2.16}\\)",
+  "options": {},
+  "solution": "\\(\\frac{3\\sqrt{6}}{5}\\)\n\n\\(\\sqrt{2.16}\\)\n=\\(\\sqrt{2^{2}\\times 3^{2}\\times 2\\times 3\\times 0.1^{2}}\\)\n=\\(\\sqrt{2^{2}}\\times \\sqrt{3^{2}}\\times \\sqrt{2}\\times \\sqrt{3}\\times \\sqrt{0.1^{2}}\\)\n=\\(2\\times 3\\times \\sqrt{2}\\times \\sqrt{3}\\times \\frac{1}{10}\\)\n=\\(\\frac{3\\sqrt{6}}{5}\\)",
+  "reference_answer": "\\(\\frac{3\\sqrt{6}}{5}\\)"
+ },
+ "C2B-09-S4-Q19": {
+  "language": "zh-HK",
+  "question": "把以下各數式的分母有理化。(19 – 27)\n\\(\\sqrt{\\frac{5}{2}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{\\sqrt{10}}{2}\\)\n\n\\(\\sqrt{\\frac{5}{2}}\\)\n=\\(\\frac{\\sqrt{5}}{\\sqrt{2}}\\times \\frac{\\sqrt{2}}{\\sqrt{2}}\\)\n=\\(\\frac{\\sqrt{10}}{2}\\)",
+  "reference_answer": "\\(\\frac{\\sqrt{10}}{2}\\)"
+ },
+ "C2B-09-S4-Q20": {
+  "language": "zh-HK",
+  "question": "把以下各數式的分母有理化。(19 – 27)\n\\(\\sqrt{\\frac{3}{7}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{\\sqrt{21}}{7}\\)\n\n\\(\\sqrt{\\frac{3}{7}}\\)\n=\\(\\frac{\\sqrt{3}}{\\sqrt{7}}\\times \\frac{\\sqrt{7}}{\\sqrt{7}}\\)\n=\\(\\frac{\\sqrt{21}}{7}\\)",
+  "reference_answer": "\\(\\frac{\\sqrt{21}}{7}\\)"
+ },
+ "C2B-09-S4-Q21": {
+  "language": "zh-HK",
+  "question": "把以下各數式的分母有理化。(19 – 27)\n\\(\\frac{36}{\\sqrt{6}}\\)",
+  "options": {},
+  "solution": "\\(6\\sqrt{6}\\)\n\n\\(\\frac{36}{\\sqrt{6}}\\)\n=\\(\\frac{36}{\\sqrt{6}}\\times \\frac{\\sqrt{6}}{\\sqrt{6}}\\)\n=\\(\\frac{36\\sqrt{6}}{6}\\)\n=\\(6\\sqrt{6}\\)",
+  "reference_answer": "\\(6\\sqrt{6}\\)"
+ },
+ "C2B-09-S4-Q22": {
+  "language": "zh-HK",
+  "question": "把以下各數式的分母有理化。(19 – 27)\n\\(\\frac{27}{\\sqrt{3}}\\)",
+  "options": {},
+  "solution": "\\(9\\sqrt{3}\\)\n\n\\(\\frac{27}{\\sqrt{3}}\\)\n=\\(\\frac{27}{\\sqrt{3}}\\times \\frac{\\sqrt{3}}{\\sqrt{3}}\\)\n=\\(\\frac{27\\sqrt{3}}{3}\\)\n=\\(9\\sqrt{3}\\)",
+  "reference_answer": "\\(9\\sqrt{3}\\)"
+ },
+ "C2B-09-S4-Q23": {
+  "language": "zh-HK",
+  "question": "把以下各數式的分母有理化。(19 – 27)\n\\(\\frac{4}{\\sqrt{6}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{2\\sqrt{6}}{3}\\)\n\n\\(\\frac{4}{\\sqrt{6}}\\)\n=\\(\\frac{4}{\\sqrt{6}}\\times \\frac{\\sqrt{6}}{\\sqrt{6}}\\)\n=\\(\\frac{4\\sqrt{6}}{6}\\)\n=\\(\\frac{2\\sqrt{6}}{3}\\)",
+  "reference_answer": "\\(\\frac{2\\sqrt{6}}{3}\\)"
+ },
+ "C2B-09-S4-Q24": {
+  "language": "zh-HK",
+  "question": "把以下各數式的分母有理化。(19 – 27)\n\\(\\frac{28}{\\sqrt{8}}\\)",
+  "options": {},
+  "solution": "\\(7\\sqrt{2}\\)\n\n\\(\\frac{28}{\\sqrt{8}}\\)\n=\\(\\frac{28}{\\sqrt{8}}\\times \\frac{\\sqrt{8}}{\\sqrt{8}}\\)\n=\\(\\frac{28\\sqrt{8}}{8}\\)\n=\\(\\frac{28\\sqrt{2^{2}\\times 2}}{8}\\)\n=\\(\\frac{28\\times 2\\times \\sqrt{2}}{8}\\)\n=\\(7\\sqrt{2}\\)",
+  "reference_answer": "\\(7\\sqrt{2}\\)"
+ },
+ "C2B-09-S4-Q25": {
+  "language": "zh-HK",
+  "question": "把以下各數式的分母有理化。(19 – 27)\n\\(\\sqrt{\\frac{1}{50}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{\\sqrt{2}}{10}\\)\n\n\\(\\sqrt{\\frac{1}{50}}\\)\n=\\(\\frac{\\sqrt{1}}{\\sqrt{50}}\\times \\frac{\\sqrt{50}}{\\sqrt{50}}\\)\n=\\(\\frac{\\sqrt{50}}{50}\\)\n=\\(\\frac{\\sqrt{5^{2}\\times 2}}{50}\\)\n=\\(\\frac{\\sqrt{5^{2}}\\times \\sqrt{2}}{50}\\)\n=\\(\\frac{5\\sqrt{2}}{50}\\)\n=\\(\\frac{\\sqrt{2}}{10}\\)",
+  "reference_answer": "\\(\\frac{\\sqrt{2}}{10}\\)"
+ },
+ "C2B-09-S4-Q26": {
+  "language": "zh-HK",
+  "question": "把以下各數式的分母有理化。(19 – 27)\n\\(\\sqrt{\\frac{3}{40}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{\\sqrt{30}}{20}\\)\n\n\\(\\sqrt{\\frac{3}{40}}\\)\n=\\(\\frac{\\sqrt{3}}{\\sqrt{40}}\\times \\frac{\\sqrt{40}}{\\sqrt{40}}\\)\n=\\(\\frac{\\sqrt{3}\\times \\sqrt{2^{2}\\times 2\\times 5}}{40}\\)\n=\\(\\frac{\\sqrt{3}\\times \\sqrt{2^{2}}\\times \\sqrt{2}\\times \\sqrt{5}}{40}\\)\n=\\(\\frac{2\\sqrt{30}}{40}\\)\n=\\(\\frac{\\sqrt{30}}{20}\\)",
+  "reference_answer": "\\(\\frac{\\sqrt{30}}{20}\\)"
+ },
+ "C2B-09-S4-Q27": {
+  "language": "zh-HK",
+  "question": "把以下各數式的分母有理化。(19 – 27)\n\\(\\sqrt{\\frac{8}{63}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{2\\sqrt{14}}{21}\\)\n\n\\(\\sqrt{\\frac{8}{63}}\\)\n=\\(\\frac{\\sqrt{8}}{\\sqrt{63}}\\times \\frac{\\sqrt{63}}{\\sqrt{63}}\\)\n=\\(\\frac{\\sqrt{2^{2}\\times 2}\\times \\sqrt{3^{2}\\times 7}}{63}\\)\n=\\(\\frac{\\sqrt{2^{2}}\\times \\sqrt{2}\\times \\sqrt{3^{2}}\\times \\sqrt{7}}{63}\\)\n=\\(\\frac{6\\sqrt{14}}{63}\\)\n=\\(\\frac{2\\sqrt{14}}{21}\\)",
+  "reference_answer": "\\(\\frac{2\\sqrt{14}}{21}\\)"
+ },
+ "C2B-09-S4-Q28": {
+  "language": "zh-HK",
+  "question": "化簡以下各數式。(28 – 42)\n\\(3\\sqrt{2}-7\\sqrt{2}\\)",
+  "options": {},
+  "solution": "\\(-4\\sqrt{2}\\)\n\n\\(3\\sqrt{2}-7\\sqrt{2}\\)\n=\\(-4\\sqrt{2}\\)",
+  "reference_answer": "\\(-4\\sqrt{2}\\)"
+ }
+}

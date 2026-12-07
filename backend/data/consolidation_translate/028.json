@@ -1,0 +1,198 @@
+{
+ "C1B-12-S2-Q1": {
+  "language": "en",
+  "question": "A restaurant offers several kinds of student set meals during lunchtime. The following frequency distribution table shows the number of each kind of student set meal sold by the restaurant on a certain day.\n\n\\begin{tabular}{|c|c|}\\hline \\textbf{Student set meal} & \\textbf{Frequency} \\\\ \\hline \\(A\\) & \\(25\\) \\\\ \\hline \\(B\\) & \\(30\\) \\\\ \\hline \\(C\\) & \\(15\\) \\\\ \\hline \\(D\\) & \\(20\\) \\\\ \\hline \\end{tabular}\n\nConstruct a bar chart to represent the above data.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=285px]{consolidation-e8a86dda493c131d277fcdae.webp}",
+  "reference_answer": "(See the figure in the solution)"
+ },
+ "C1B-12-S2-Q2": {
+  "language": "en",
+  "question": "A company conducted a vote to decide the location of its next branch. The following table shows the results of the vote:\n\n\\begin{tabular}{|c|c|c|c|c|c|}\\hline  & \\textbf{Mong Kok} & \\textbf{Sha Tin} & \\textbf{Tsuen Wan} & \\textbf{Tuen Mun} & \\textbf{Wan Chai} \\\\ \\hline \\textbf{Percentage of votes obtained} & \\(35\\%\\) & \\(10\\%\\) & \\(15\\%\\) & \\(20\\%\\) & \\(20\\%\\) \\\\ \\hline\\end{tabular}\n\nConstruct a pie chart to represent the above data.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=257px]{consolidation-f8cd9f1c3a1d900bbf805b08.webp}",
+  "reference_answer": "(See the figure in the solution)"
+ },
+ "C1B-12-S2-Q3": {
+  "language": "en",
+  "question": "The following table shows the number of takeaway orders received by a restaurant last week:\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline Day & Mon & Tue & Wed & Thu & Fri & Sat & Sun \\\\ \\hline Number of takeaway orders & \\(260\\) & \\(280\\) & \\(250\\) & \\(190\\) & \\(320\\) & \\(440\\) & \\(380\\) \\\\ \\hline\\end{tabular}\n\nConstruct a line graph to represent the above data.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=342px]{consolidation-96474a968bbb29647d9e2733.webp}",
+  "reference_answer": "(See the figure in the solution)"
+ },
+ "C1B-12-S2-Q4": {
+  "language": "en",
+  "question": "The following bar chart shows the number of votes received by each candidate in an election:\n\n\\includegraphics[width=500px]{ms-editable-59403fbebcac277948c6f806.svg}\n\n(a) The candidate who receives the most votes wins the election. Which candidate won the election? How many votes did that candidate receive?\n(b) It is given that each voter can cast only one vote and all the votes in the election are valid. How many voters voted in the election?\n\n(Words in the figure: 候選人的得票數目 = Number of votes received by candidates; 候選人 = Candidate; 得票數目（張） = Number of votes)",
+  "options": {},
+  "solution": "(a) Candidate D; 800 votes\n(b) 3500\n\n\\(400+700+500+800+600+500=3500\\)",
+  "reference_answer": "(a) Candidate D; \\(800\\) votes\n\n(b) \\(3500\\)"
+ },
+ "C1B-12-S2-Q5": {
+  "language": "en",
+  "question": "The following pie chart shows the distribution of the expenses of a coffee shop last month. It is given that the rent of the coffee shop last month was \\$60 000.\n\n\\includegraphics[width=330px]{ms-editable-3a828be3a2a5f721907897d0.svg}\n\n(a) Find the total expenses of the coffee shop last month.\n(b) Find the maintenance expenses of the coffee shop last month.\n(c) The owner of the coffee shop claims that the rent last month was twice the material expenses. Do you agree? Explain your answer.\n\n(Words in the figure: 某咖啡店上月的開支分佈 = Distribution of the expenses of a coffee shop last month; 材料支出 = Material expenses; 薪金 = Salaries; 租金 = Rent; 維修支出 = Maintenance expenses)",
+  "options": {},
+  "solution": "(a) \\$180 000\n(b) \\$40 000\n(c) Agree\n\n\\(\\frac{360}{120}\\times60000=180000\\)\n\n\\(\\frac{80}{360}\\times180000=40000\\)\n\n\\(\\frac{120}{60}=2\\)",
+  "reference_answer": "(a) \\(\\$180\\,000\\)\n\n(b) \\(\\$40\\,000\\)\n\n(c) Agree"
+ },
+ "C1B-12-S2-Q6": {
+  "language": "en",
+  "question": "The following line graph shows the birth rate of a country during the period from 2016 to 2021:\n\n\\includegraphics[width=500px]{ms-editable-1d74ba0d19a90bd17b308e33.svg}\n\n(a) In which year was the birth rate the highest? What was the birth rate in that year?\n(b) In which year was the birth rate the lowest? What was the birth rate in that year?\n\n(Words in the figure: 某國家從 2016 至 2021 年期間的出生率 = Birth rate of a country from 2016 to 2021; 年份 = Year; 出生率（%） = Birth rate (%))",
+  "options": {},
+  "solution": "(a) 2020; 4.5\\%\n(b) 2018; 1\\%",
+  "reference_answer": "(a) \\(2020\\); \\(4.5\\%\\)\n\n(b) \\(2018\\); \\(1\\%\\)"
+ },
+ "C1B-12-S2-Q7": {
+  "language": "en",
+  "question": "The following stem-and-leaf diagram shows the weights of a group of people:\n\n\\textbf{Weights of a group of people}\n\n\\begin{tabular}{r|l}Stem (\\(10\\) kg) & Leaf (\\(1\\) kg) \\\\ \\hline \\(4\\) & \\(0\\ 3\\ 5\\) \\\\ \\(5\\) & \\(2\\ 6\\ 6\\ 7\\ 9\\) \\\\ \\(6\\) & \\(1\\ 1\\ 3\\ 6\\ 8\\ 7\\) \\\\ \\(7\\) & \\(0\\ 0\\ 4\\ 7\\ 8\\ 8\\) \\\\ \\(8\\) & \\(2\\ 3\\) \\end{tabular}\n\n(a) How many people in the group weigh less than \\(60\\) kg?\n\n(b) Find the difference between the weights of the heaviest and the lightest people.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-dc65c9662e8b58c31351c6b0.webp}",
+  "reference_answer": "(a) \\(8\\) people\n\n(b) \\(43\\text{ kg}\\)"
+ },
+ "C1B-12-S2-Q8": {
+  "language": "en",
+  "question": "The following stem-and-leaf diagram shows the inflation rates of some countries this year:\n\n\\includegraphics[width=224px]{consolidation-9effe0ec0a73aa52e5c7daff.webp}\n\n(a) How many countries have an inflation rate higher than \\(3\\%\\) this year?\n\n(b) How many countries have an inflation rate lower than \\(1.5\\%\\) this year?\n\n(Words in the figure: 某些國家今年的通脹率 = Inflation rates of some countries this year; 幹 (1%) = Stem (1%); 葉 (0.1%) = Leaf (0.1%))",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-2d29c134af0d48ae1c8f661c.webp}",
+  "reference_answer": "(a) \\(6\\) countries\n\n(b) \\(7\\) countries"
+ },
+ "C1B-12-S2-Q9": {
+  "language": "en",
+  "question": "The following statistical chart shows the profit of a shop and the average temperature during the period from May to September last year:\n\n\\includegraphics[width=508px]{consolidation-6a77ddfdef8e61f839302443.webp}\n\n(a) In which month was the profit of the shop the highest? What was the profit in that month?\n\n(b) In which month was the average temperature the highest? What was the average temperature in that month?\n\n(c) Suggest one kind of goods mainly sold by the shop and explain your answer.\n\n(Words in the figure: 某店的盈利與平均氣溫 = Profit and average temperature of a shop; 盈利 ($) = Profit ($); 氣溫 (°C) = Temperature (°C); 月份 = Month; 五月 = May; 六月 = June; 七月 = July; 八月 = August; 九月 = September; 盈利 = Profit; 氣溫 = Temperature)",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-b2c855d4654a45364fa4056a.webp}",
+  "reference_answer": "(a) August; the profit was \\(\\$45\\,000\\)\n\n(b) August; the average temperature was \\(36^\\circ\\text{C}\\)\n\n(c) The shop mainly sells ice cream. (or other reasonable answers)"
+ },
+ "C1B-12-S2-Q10": {
+  "language": "en",
+  "question": "The following data are the lunch expenses (in \\(\\$\\)) of \\(20\\) employees on a certain day:\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}\\hline \\(68\\) & \\(72\\) & \\(60\\) & \\(88\\) & \\(86\\) & \\(64\\) & \\(63\\) & \\(75\\) & \\(80\\) & \\(78\\) \\\\ \\hline \\(54\\) & \\(59\\) & \\(63\\) & \\(79\\) & \\(59\\) & \\(56\\) & \\(71\\) & \\(70\\) & \\(66\\) & \\(62\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a stem-and-leaf diagram to represent the above data.\n\n(b) How many employees spent more than \\(\\$70\\) on lunch on that day?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-fe0277205cc5f7315f8a4871.webp}",
+  "reference_answer": "(a) (See the figure in the solution)\n\n(b) \\(8\\) employees"
+ },
+ "C1B-12-S2-Q11": {
+  "language": "en",
+  "question": "The following data are the heights (in m) of \\(16\\) mountain peaks in a city:\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline \\(1358\\) & \\(769\\) & \\(883\\) & \\(1135\\) & \\(741\\) & \\(952\\) & \\(655\\) & \\(1094\\) \\\\ \\hline \\(1023\\) & \\(996\\) & \\(647\\) & \\(808\\) & \\(709\\) & \\(678\\) & \\(823\\) & \\(746\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a stem-and-leaf diagram to represent the above data.\n\n(b) How many mountain peaks have a height between \\(800\\) m and \\(1000\\) m?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-f4c8371a6e8ecbad44dd28db.webp}",
+  "reference_answer": "(a) (See the figure in the solution)\n\n(b) \\(5\\) mountain peaks"
+ },
+ "C1B-12-S2-Q12": {
+  "language": "en",
+  "question": "The following data are the numbers of working hours (in hours) of \\(18\\) workers last month:\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|}\\hline \\(175\\) & \\(179\\) & \\(142\\) & \\(159\\) & \\(193\\) & \\(152\\) & \\(170\\) & \\(179\\) & \\(140\\) \\\\ \\hline \\(186\\) & \\(166\\) & \\(150\\) & \\(187\\) & \\(185\\) & \\(167\\) & \\(163\\) & \\(165\\) & \\(166\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a stem-and-leaf diagram to represent the above data.\n\n(b) If the hourly wage of each worker is \\(\\$60\\), how many workers earned more than \\(\\$10\\ 000\\) last month?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-2489178088335881c4556acb.webp}",
+  "reference_answer": "(a) (See the figure in the solution)\n\n(b) \\(9\\)"
+ },
+ "C1B-12-S2-Q13": {
+  "language": "en",
+  "question": "The following back-to-back stem-and-leaf diagram shows the daily numbers of visitors to theme parks \\(A\\) and \\(B\\) in the past two weeks:\n\n\\textbf{Number of visitors}\n\n\\begin{tabular}{r|c|l}Theme park \\(A\\): Leaf (\\(100\\) people) & Stem (\\(1000\\) people) & Theme park \\(B\\): Leaf (\\(100\\) people) \\\\ \\hline \\(8\\ 6\\ 5\\ 1\\ 1\\) & \\(2\\) & \\(8\\) \\\\ \\(7\\ 3\\ 2\\ 0\\ 0\\ 0\\) & \\(3\\) & \\(0\\ 1\\ 5\\ 6\\ 6\\ 7\\ 8\\) \\\\ \\(5\\ 3\\ 3\\) & \\(4\\) & \\(1\\ 2\\ 5\\ 8\\ 9\\) \\\\  & \\(5\\) & \\(3\\) \\\\ \\end{tabular}\n\nFind the total number of visitors to each theme park in the past two weeks.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=336px]{consolidation-f18f2e18f0add44155d15833.webp}",
+  "reference_answer": "Theme park \\(A\\): \\(44\\,400\\) people\n\nTheme park \\(B\\): \\(54\\,900\\) people"
+ },
+ "C1B-12-S2-Q14": {
+  "language": "en",
+  "question": "The following back-to-back stem-and-leaf diagram shows the scores of all the students in classes \\(1\\)A and \\(1\\)B in a test:\n\n\\textbf{Scores of students in classes \\(1\\)A and \\(1\\)B in a test}\n\n\\begin{tabular}{r|c|l}Class \\(1\\)A: Leaf (\\(1\\) mark) & Stem (\\(10\\) marks) & Class \\(1\\)B: Leaf (\\(1\\) mark) \\\\ \\hline  & \\(4\\) & \\(3\\ 4\\ 8\\ 9\\) \\\\ \\(8\\ 1\\ 0\\) & \\(5\\) & \\(1\\ 5\\ 6\\ 6\\ 7\\ 9\\ 9\\) \\\\ \\(9\\ 7\\ 7\\ 6\\ 3\\ 1\\) & \\(6\\) & \\(0\\ 1\\ 3\\ 3\\ 4\\ 6\\ 7\\ 8\\ 8\\) \\\\ \\(8\\ 5\\ 5\\ 4\\ 2\\ 0\\ 0\\) & \\(7\\) & \\(1\\ 4\\ 8\\ 9\\) \\\\ \\(7\\ 7\\ 7\\ 6\\ 6\\ 4\\ 4\\ 1\\ 0\\) & \\(8\\) & \\(0\\ 7\\) \\\\ \\(9\\ 8\\ 7\\ 2\\ 2\\) & \\(9\\) & \\(8\\ 9\\) \\\\ \\end{tabular}\n\n(a) Which class has more students?\n\n(b) What percentage of the students in class \\(1\\)A scored below \\(70\\) marks?\n\n(c) What percentage of the total number of students in classes \\(1\\)A and \\(1\\)B scored below \\(70\\) marks?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=343px]{consolidation-fe2ccac2d42fb874f9e556cb.webp}",
+  "reference_answer": "(a) Class \\(1A\\) has more students (\\(30\\) in class \\(1A\\), \\(28\\) in class \\(1B\\))\n\n(b) \\(30\\%\\)\n\n(c) \\(50\\%\\)"
+ },
+ "C1B-12-S2-Q15": {
+  "language": "en",
+  "question": "The following data are the selling prices (in \\(\\$\\)) of \\(24\\) kinds of soft drinks in a shop:\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline \\(6.2\\) & \\(6.5\\) & \\(7.2\\) & \\(7.5\\) & \\(8.0\\) & \\(5.4\\) & \\(6.5\\) & \\(6.0\\) \\\\ \\hline \\(6.8\\) & \\(7.6\\) & \\(7.5\\) & \\(5.0\\) & \\(5.8\\) & \\(7.0\\) & \\(7.7\\) & \\(7.5\\) \\\\ \\hline \\(5.5\\) & \\(8.9\\) & \\(10.8\\) & \\(10.0\\) & \\(5.2\\) & \\(11.0\\) & \\(9.8\\) & \\(9.5\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a stem-and-leaf diagram to represent the above data.\n\n(b) What percentage of the soft drinks cost more than \\(\\$6\\)?\n\n(c) What percentage of the soft drinks cost less than \\(\\$7.5\\)?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=315px]{consolidation-f16d519f76a92e2236c75c63.webp}",
+  "reference_answer": "(a) (See the figure in the solution)\n\n(b) \\(75\\%\\)\n\n(c) \\(50\\%\\)"
+ },
+ "C1B-12-S2-Q16": {
+  "language": "en",
+  "question": "The following data are the numbers of floors of \\(20\\) residential buildings:\n\n\\begin{tabular}{|c|c|c|c|c|}\\hline \\(18\\) & \\(19\\) & \\(25\\) & \\(38\\) & \\(40\\) \\\\ \\hline \\(32\\) & \\(20\\) & \\(25\\) & \\(29\\) & \\(30\\) \\\\ \\hline \\(20\\) & \\(15\\) & \\(18\\) & \\(28\\) & \\(36\\) \\\\ \\hline \\(38\\) & \\(30\\) & \\(35\\) & \\(21\\) & \\(19\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a stem-and-leaf diagram to represent the above data.\n\n(b) What percentage of the residential buildings have at least \\(20\\) floors?\n\n(c) What percentage of the residential buildings have at most \\(30\\) floors?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-30ca2a60a24d00d15f71df9d.webp}",
+  "reference_answer": "(a) (See the figure in the solution)\n\n(b) \\(75\\%\\)\n\n(c) \\(70\\%\\)"
+ },
+ "C1B-12-S2-Q17": {
+  "language": "en",
+  "question": "The following data are the numbers of words in the examination essays submitted by \\(20\\) students. It is given that students who submitted essays with fewer than \\(800\\) words must receive a grade F.\n\n\\begin{tabular}{|c|c|c|c|c|}\\hline \\(1038\\) & \\(972\\) & \\(886\\) & \\(852\\) & \\(758\\) \\\\ \\hline \\(928\\) & \\(769\\) & \\(845\\) & \\(806\\) & \\(878\\) \\\\ \\hline \\(1125\\) & \\(1006\\) & \\(1025\\) & \\(1111\\) & \\(823\\) \\\\ \\hline \\(769\\) & \\(741\\) & \\(827\\) & \\(1021\\) & \\(904\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a stem-and-leaf diagram to represent the above data.\n\n(b) What percentage of the essays contain more than \\(900\\) words?\n\n(c) At least how many students will receive grade F?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-4281f2c892cb522e9b7da1f5.webp}",
+  "reference_answer": "(a) (See the figure in the solution)\n\n(b) \\(45\\%\\)\n\n(c) \\(4\\)"
+ },
+ "C1B-12-S2-Q18": {
+  "language": "en",
+  "question": "The following data are the scores (in marks) obtained by \\(20\\) players in the first round of a game. It is given that players who obtain at least \\(1000\\) marks can enter the second round of the game.\n\n\\begin{tabular}{|c|c|c|c|c|}\\hline \\(901\\) & \\(726\\) & \\(754\\) & \\(1003\\) & \\(1105\\) \\\\ \\hline \\(724\\) & \\(758\\) & \\(938\\) & \\(894\\) & \\(1068\\) \\\\ \\hline \\(1072\\) & \\(887\\) & \\(997\\) & \\(806\\) & \\(724\\) \\\\ \\hline \\(861\\) & \\(1201\\) & \\(625\\) & \\(910\\) & \\(733\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a stem-and-leaf diagram to represent the above data.\n\n(b) What percentage of the players obtained fewer than \\(800\\) marks?\n\n(c) What percentage of the players can enter the second round of the game?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-0150fd75f07249507c93c429.webp}",
+  "reference_answer": "(a) (See the figure in the solution)\n\n(b) \\(35\\%\\)\n\n(c) \\(25\\%\\)"
+ },
+ "C1B-12-S2-Q19": {
+  "language": "en",
+  "question": "The following data are the distances (in m) completed by \\(30\\) students in a \\(9\\)-minute running test:\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}\\hline \\(2050\\) & \\(1860\\) & \\(1728\\) & \\(1538\\) & \\(1924\\) & \\(1766\\) & \\(1773\\) & \\(1620\\) & \\(1931\\) & \\(2044\\) \\\\ \\hline \\(1641\\) & \\(2134\\) & \\(2269\\) & \\(2157\\) & \\(1732\\) & \\(1844\\) & \\(1804\\) & \\(1995\\) & \\(2078\\) & \\(1922\\) \\\\ \\hline \\(1811\\) & \\(1699\\) & \\(1714\\) & \\(2232\\) & \\(2047\\) & \\(2170\\) & \\(1917\\) & \\(1869\\) & \\(1756\\) & \\(1947\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a stem-and-leaf diagram to represent the above data.\n\n(b) What percentage of the students ran more than \\(2\\) km in \\(9\\) minutes?\n\n(c) Ken claims that more than \\(90\\%\\) of the students ran more than \\(1.6\\) km in \\(9\\) minutes. Do you agree? Explain your answer.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-cff22b17dda85a135b05947c.webp}",
+  "reference_answer": "(a) (See the figure in the solution)\n\n(b) \\(30\\%\\)\n\n(c) Agree. \\(96\\frac{2}{3}\\%\\) of the students ran more than \\(1.6\\text{ km}\\), which is more than \\(90\\%\\)."
+ },
+ "C1B-12-S2-Q20": {
+  "language": "en",
+  "question": "The following data are the times taken by some students to complete a \\(1000\\) m race:\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline \\(181\\) & \\(178\\) & \\(230\\) & \\(226\\) & \\(233\\) & \\(186\\) & \\(213\\) & \\(214\\) \\\\ \\hline \\(198\\) & \\(206\\) & \\(232\\) & \\(220\\) & \\(239\\) & \\(221\\) & \\(196\\) & \\(174\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a stem-and-leaf diagram to represent the above data.\n\n(b) What percentage of the students completed the race within \\(3\\) minutes?\n\n(c) Mary claims that fewer than half of the students took more than \\(3.5\\) minutes to complete the race. Do you agree? Explain your answer.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=347px]{consolidation-9d7b36f9adfd7fc2b265e537.webp}",
+  "reference_answer": "(a) (See the figure in the solution)\n\n(b) \\(12.5\\%\\)\n\n(c) Disagree. The students who took more than \\(3.5\\) minutes to complete the race account for \\(56.25\\%\\), which is more than half."
+ },
+ "C1B-12-S2-Q21": {
+  "language": "en",
+  "question": "The following data are the long jump results (in m) of a group of students in practice. Among these students, those whose long jump results are in the top \\(20\\%\\) will be selected for the school team.\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}\\hline \\(4.32\\) & \\(3.28\\) & \\(3.76\\) & \\(5.03\\) & \\(5.12\\) & \\(4.29\\) & \\(3.66\\) & \\(3.87\\) & \\(4.20\\) & \\(4.98\\) \\\\ \\hline \\(5.33\\) & \\(2.96\\) & \\(3.74\\) & \\(4.14\\) & \\(2.85\\) & \\(5.07\\) & \\(3.95\\) & \\(4.01\\) & \\(4.39\\) & \\(3.63\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a stem-and-leaf diagram to represent the above data.\n\n(b) What percentage of the students have a long jump result over \\(4\\) m?\n\n(c) Amy is one of the students selected for the school team. What is the minimum possible value of her result?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-19a017947b58bfcd013d124d.webp}",
+  "reference_answer": "(a) (See the figure in the solution)\n\n(b) \\(55\\%\\)\n\n(c) \\(5.03\\text{ m}\\)"
+ },
+ "C1B-12-S2-Q22": {
+  "language": "en",
+  "question": "The happiness index is an index measuring the level of happiness of a country. The higher the happiness index of a country, the happier the country is. The following are the happiness indices of \\(24\\) countries:\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline \\(3.48\\) & \\(5.69\\) & \\(7.02\\) & \\(6.44\\) & \\(5.32\\) & \\(4.21\\) & \\(5.69\\) & \\(5.43\\) \\\\ \\hline \\(3.99\\) & \\(3.76\\) & \\(4.58\\) & \\(5.72\\) & \\(6.30\\) & \\(6.89\\) & \\(5.17\\) & \\(4.74\\) \\\\ \\hline \\(5.02\\) & \\(5.30\\) & \\(6.08\\) & \\(7.11\\) & \\(4.80\\) & \\(4.56\\) & \\(5.27\\) & \\(6.11\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a stem-and-leaf diagram to represent the above data.\n\n(b) What percentage of the countries have a happiness index of \\(6.5\\) or above?\n\n(c) Country \\(P\\) is one of the above countries and its happiness index is \\(6.11\\). Among these countries, is country \\(P\\) among the top \\(25\\%\\) happiest countries? Explain your answer.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-85614d5a0a9705eb9095c420.webp}",
+  "reference_answer": "(a) (See the figure in the solution)\n\n(b) \\(12.5\\%\\)\n\n(c) Yes. There are \\(6\\) countries among the top \\(25\\%\\) happiest countries, and the happiness index of the one ranked sixth is \\(6.11\\)."
+ },
+ "C1B-12-S2-Q23": {
+  "language": "en",
+  "question": "The following data are the heights (in cm) of a group of students:\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|}\\hline \\(162\\) & \\(168\\) & \\(159\\) & \\(155\\) & \\(173\\) & \\(148\\) & \\(154\\) & \\(163\\) \\\\ \\hline \\(150\\) & \\(155\\) & \\(165\\) & \\(175\\) & \\(172\\) & \\(162\\) & \\(157\\) & \\(152\\) \\\\ \\hline \\(161\\) & \\(176\\) & \\(168\\) & \\(166\\) & \\(153\\) & \\(180\\) & \\(172\\) & \\(165\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a stem-and-leaf diagram to represent the above data.\n\n(b) What percentage of the students are taller than \\(1.6\\) m?\n\n(c) Ivy is one of the students in the group and her height is \\(1.57\\) m. She claims that she is shorter than \\(70\\%\\) of the students in the group. Do you agree? Explain your answer.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-cc539eb29e6f6f6bfa679e33.webp}",
+  "reference_answer": "(a) (See the figure in the solution)\n\n(b) \\(62.5\\%\\)\n\n(c) Disagree. Ivy is shorter than \\(66\\frac{2}{3}\\%\\) of the students."
+ },
+ "C1B-12-S2-Q24": {
+  "language": "en",
+  "question": "The following stem-and-leaf diagram shows the distribution of the numbers of restaurants in \\(16\\) districts:\n\n\\textbf{Numbers of restaurants in \\(16\\) districts}\n\n\\begin{tabular}{r|l}Stem (\\(10\\) restaurants) & Leaf (\\(1\\) restaurant) \\\\ \\hline \\(0\\) & \\(5\\ a\\ b\\ 9\\) \\\\ \\(1\\) & \\(0\\ 2\\ 2\\ 4\\ 6\\ 6\\ 8\\) \\\\ \\(2\\) & \\(a\\ 6\\ b\\ 8\\) \\\\ \\(3\\) & \\(0\\) \\end{tabular}\n\n(a) Write down all possible values of \\(a\\) and \\(b\\).\n\n(b) How many districts have at least \\(25\\) restaurants?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-642ee0b9cd0afe2842309f38.webp}",
+  "reference_answer": "(a) \\(a = 5\\) or \\(6\\); \\(b = 6\\), \\(7\\) or \\(8\\)\n\n(b) \\(5\\) districts"
+ },
+ "C1B-12-S2-Q25": {
+  "language": "en",
+  "question": "The following stem-and-leaf diagram shows the distribution of the numbers of underground railway stations in \\(20\\) cities:\n\n\\textbf{Numbers of underground railway stations in \\(20\\) cities}\n\n\\begin{tabular}{r|l}Stem (\\(10\\) stations) & Leaf (\\(1\\) station) \\\\ \\hline \\(3\\) & \\(a\\ 3\\ 4\\) \\\\ \\(4\\) & \\(0\\ 1\\ 5\\ b\\ 8\\) \\\\ \\(5\\) & \\(2\\ a\\ 7\\ 7\\ 8\\ 9\\) \\\\ \\(6\\) & \\(a\\ b\\ 6\\ 6\\ 9\\) \\\\ \\(7\\) & \\(a\\) \\end{tabular}\n\n(a) Write down all possible values of \\(a\\) and \\(b\\).\n\n(b) How many cities have at least \\(65\\) underground railway stations?\n\n(c) Find the difference between the numbers of underground railway stations in the cities with the most and the fewest stations.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-1a437e2d784a6365ad68ce10.webp}",
+  "reference_answer": "(a) \\(a = 2\\) or \\(3\\); \\(b = 5\\) or \\(6\\)\n\n(b) \\(5\\) cities\n\n(c) \\(40\\)"
+ },
+ "C1B-12-S2-Q26": {
+  "language": "en",
+  "question": "The following back-to-back stem-and-leaf diagram shows the ages of the male and female trainees in a first aid course:\n\n\\textbf{Ages of the male and female trainees in a first aid course}\n\n\\begin{tabular}{r|c|l}Male trainees: Leaf (\\(1\\) year) & Stem (\\(10\\) years) & Female trainees: Leaf (\\(1\\) year) \\\\ \\hline \\(9\\ 8\\ 8\\ 6\\ a\\) & \\(1\\) & \\(7\\ 8\\ 9\\ 9\\) \\\\ \\(9\\ a\\ 6\\ b\\ 3\\ 3\\ 2\\ 2\\ 1\\ 0\\ 0\\) & \\(2\\) & \\(0\\ 0\\ 0\\ 1\\ 2\\ 2\\ 2\\ b\\ 4\\ 5\\ 7\\) \\\\ \\(1\\) & \\(3\\) & \\(5\\ 8\\) \\\\ \\(2\\ 0\\) & \\(4\\) & \\(b\\ 3\\) \\\\ \\(b\\) & \\(5\\) & \\(1\\) \\end{tabular}\n\n(a) Find the ages of the oldest and the youngest trainees.\n\n(b) What percentage of the male trainees are younger than \\(25\\) years old?\n\n(c) What percentage of the trainees are older than \\(25\\) years old?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=340px]{consolidation-d3f14a99a8ad9387358f7ee1.webp}",
+  "reference_answer": "(a) \\(a = 6\\), \\(b = 3\\); the ages of the oldest and the youngest trainees are \\(53\\) and \\(16\\) respectively\n\n(b) \\(65\\%\\)\n\n(c) \\(32.5\\%\\)"
+ },
+ "C1B-12-S2-Q27": {
+  "language": "en",
+  "question": "The following data are the weights (in kg) of two groups of students:\n\n\\textbf{Group \\(A\\)}\n\n\\begin{tabular}{|c|c|c|c|}\\hline \\(56\\) & \\(52\\) & \\(68\\) & \\(67\\) \\\\ \\hline \\(71\\) & \\(80\\) & \\(82\\) & \\(57\\) \\\\ \\hline \\(66\\) & \\(85\\) & \\(64\\) & \\(63\\) \\\\ \\hline\\end{tabular}\n\n\\textbf{Group \\(B\\)}\n\n\\begin{tabular}{|c|c|c|c|}\\hline \\(70\\) & \\(75\\) & \\(65\\) & \\(66\\) \\\\ \\hline \\(59\\) & \\(82\\) & \\(73\\) & \\(85\\) \\\\ \\hline \\(88\\) & \\(74\\) & \\(69\\) & \\(84\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a back-to-back stem-and-leaf diagram to represent the above data.\n\n(b) A rugby team recruits new members whose weights are between \\(65\\) kg and \\(75\\) kg (inclusive) from these two groups of students. What is the maximum number of new members the rugby team can recruit?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=341px]{consolidation-eadf75da2fcc0786112b1a28.webp}",
+  "reference_answer": "(a) (See the figure in the solution)\n\n(b) At most \\(11\\) new members can be recruited"
+ },
+ "C1B-12-S2-Q28": {
+  "language": "en",
+  "question": "The following data are the numbers of mobile apps installed on the smartphones of a group of elderly people and young people:\n\n\\textbf{Elderly people}\n\n\\begin{tabular}{|c|c|c|c|}\\hline \\(79\\) & \\(45\\) & \\(68\\) & \\(62\\) \\\\ \\hline \\(55\\) & \\(56\\) & \\(47\\) & \\(70\\) \\\\ \\hline \\(68\\) & \\(59\\) & \\(50\\) & \\(57\\) \\\\ \\hline \\(65\\) & \\(49\\) & \\(46\\) & \\(51\\) \\\\ \\hline\\end{tabular}\n\n\\textbf{Young people}\n\n\\begin{tabular}{|c|c|c|c|}\\hline \\(105\\) & \\(98\\) & \\(93\\) & \\(125\\) \\\\ \\hline \\(130\\) & \\(132\\) & \\(98\\) & \\(92\\) \\\\ \\hline \\(115\\) & \\(107\\) & \\(101\\) & \\(126\\) \\\\ \\hline \\(124\\) & \\(113\\) & \\(104\\) & \\(100\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a back-to-back stem-and-leaf diagram to represent the above data.\n\n(b) What percentage of the elderly people have more than \\(60\\) mobile apps installed on their smartphones?\n\n(c) What percentage of all the people have more than \\(60\\) mobile apps installed on their smartphones?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-3773bef2c439ae53bc866982.webp}",
+  "reference_answer": "(a) (See the figure in the solution)\n\n(b) \\(37.5\\%\\)\n\n(c) \\(68.75\\%\\)"
+ }
+}

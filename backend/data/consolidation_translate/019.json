@@ -1,0 +1,205 @@
+{
+ "C1A-03-S2-Q29": {
+  "language": "zh-HK",
+  "question": "考慮公式 \\(A=\\frac{1}{2}bh+l^{2}\\)。\n(a) 若 b = 4、h = 6 且 l = 8，求 A。\n(b) 若 A = 120、h = 14 且 l = 6，求 b。",
+  "options": {},
+  "solution": "(a) 76 (b) 12\n\n\\(A=76\\)\n\n\\(120=7 b + 36,\\quad b=12\\)",
+  "reference_answer": "(a) \\(A=76\\)\n\n(b) \\(b=12\\)"
+ },
+ "C1A-03-S2-Q30": {
+  "language": "zh-HK",
+  "question": "考慮公式 Q = k(x + 2y)(x – 2y)。\n(a) 若 k = 2、x = 8 且 y = –3，求 Q。\n(b) 若 Q = 65、x = –9 且 y = 2，求 k。",
+  "options": {},
+  "solution": "(a) 56 (b) 1\n\n\\(Q=56\\)\n\n\\(65=65 k,\\quad k=1\\)",
+  "reference_answer": "(a) \\(Q=56\\)\n\n(b) \\(k=1\\)"
+ },
+ "C1A-03-S2-Q31": {
+  "language": "zh-HK",
+  "question": "考慮公式 F = n(n – 1) + bv。\n(a) 若 n = 9、b = –5 且 v = 12，求 F。\n(b) 若 F = 62、n = 7 且 b = 4，求 v。",
+  "options": {},
+  "solution": "(a) 12 (b) 5\n\n\\(F=12\\)\n\n\\(62=4 v + 42,\\quad v=5\\)",
+  "reference_answer": "(a) \\(F=12\\)\n\n(b) \\(v=5\\)"
+ },
+ "C1A-03-S2-Q32": {
+  "language": "zh-HK",
+  "question": "考慮公式 \\(P=\\frac{na-n}{k}\\)。\n(a) 若 n = 16、\\(a=\\frac{1}{2}\\) 且 k = –4，求 P。\n(b) 若 P = 8、n = 28 且 k = 7，求 a。",
+  "options": {},
+  "solution": "(a) 2 (b) 3\n\n\\(P=2\\)\n\n\\(8=4 a - 4,\\quad a=3\\)",
+  "reference_answer": "(a) \\(P=2\\)\n\n(b) \\(a=3\\)"
+ },
+ "C1A-03-S2-Q33": {
+  "language": "zh-HK",
+  "question": "考慮公式 y = a + bc + ac。\n(a) 若 a = –3、b = 9 且 c = 4，求 y。\n(b) 若 y = 42、a = 10 且 c = 2，求 b。\n(c) 若 y = 99、a = 8 且 b = 5，求 c。",
+  "options": {},
+  "solution": "(a) 21 (b) 6\n(c) 7\n\n\\(y=21\\)\n\n\\(42=2 b + 30,\\quad b=6\\)\n\n\\(99=13 c + 8,\\quad c=7\\)",
+  "reference_answer": "(a) \\(y=21\\)\n\n(b) \\(b=6\\)\n\n(c) \\(c=7\\)"
+ },
+ "C1A-03-S2-Q34": {
+  "language": "zh-HK",
+  "question": "購買 k 包每包售 \\$n 的麵條的總價（\\$P）可用公式 P = kn 計算。嘉怡以 \\$45.6 購買 6 包麵條。求嘉怡所買麵條每包的價錢。",
+  "options": {},
+  "solution": "\\$7.6\n\n\\(\\left(45.6/6\\right)=7.6\\)",
+  "reference_answer": "\\$\\(7.6\\)"
+ },
+ "C1A-03-S2-Q35": {
+  "language": "zh-HK",
+  "question": "某學生在期末考試的平均分（S 分）可用公式 \\(S=\\frac{6C+7E+5M}{18}\\) 計算，其中 C、E 和 M 分別是該學生在期末考試中中文、英文和數學所得的分數。平均分高於 90 分的學生會獲得 A 級成績。若奧斯卡在中文、英文和數學期末考試中分別得 84 分、94 分和 88 分，他會獲得 A 級成績嗎？試解釋你的答案。",
+  "options": {},
+  "solution": "否\n\n\\((6 \\times 84+7 \\times 94+5 \\times 88)/18 < 90\\)",
+  "reference_answer": "否，因為 \\(S=\\frac{6(84)+7(94)+5(88)}{18}<90\\)。"
+ },
+ "C1A-03-S2-Q36": {
+  "language": "zh-HK",
+  "question": "鄧肯的錢包內只有 x 張 \\$20 紙幣和 y 張 \\$50 紙幣。\n(a) 寫出表示鄧肯錢包內總金額（\\$A）的公式。\n(b) 若鄧肯的錢包內有八張 \\$20 紙幣和五張 \\$50 紙幣，利用 (a) 的結果，求他錢包內的總金額。",
+  "options": {},
+  "solution": "(a) A = 20x + 50y (b) \\$410\n\n\\(A=20 \\times x+50 \\times y\\)\n\n\\(\\left(20 \\times 8+50 \\times 5\\right)=410\\)",
+  "reference_answer": "(a) \\(A=20x+50y\\)\n\n(b) \\$\\(410\\)"
+ },
+ "C1A-03-S2-Q37": {
+  "language": "zh-HK",
+  "question": "泰德和莎倫的身高分別是 a m 和 b m。已知泰德比莎倫高。\n(a) 寫出表示泰德和莎倫身高之差（D cm）的公式。\n(b) 假設泰德和莎倫的身高分別是 1.85 m 和 1.68 m。利用 (a) 的結果，泰德比莎倫高多少 cm？",
+  "options": {},
+  "solution": "(a) D = 100(a – b) 或 D = 100a – 100b\n(b) 17 cm\n\n\\(D=100 \\times (a-b)\\)\n\n\\(\\left(100 \\times (1.85-1.68)\\right)=17\\)",
+  "reference_answer": "(a) \\(D=100(a-b)\\) 或 \\(D=100a-100b\\)\n\n(b) \\(17\\ \\mathrm{cm}\\)"
+ },
+ "C1A-03-S2-Q38": {
+  "language": "zh-HK",
+  "question": "k 小時共有 n 秒。\n(a) 以 k 表示 n。\n(b) 利用 (a) 的結果，5.5 小時共有多少秒？",
+  "options": {},
+  "solution": "(a) n = 3600k (b) 19 800 秒\n\n\\(n=3600 \\times k\\)\n\n\\(\\left(3600 \\times 5.5\\right)=19800\\)",
+  "reference_answer": "(a) \\(n = 3600k\\)\n\n(b) \\(19800\\) 秒"
+ },
+ "C1A-03-S2-Q39": {
+  "language": "zh-HK",
+  "question": "一個有蓋長方體盒子的長、闊和高分別是 l cm、w cm 和 h cm。該盒子用來存放一些邊長為 k cm 的正方體。\n(a) 寫出表示該盒子最多可存放正方體數目（N）的公式。\n(b) 若 l = 100、w = 80、h = 120 且 k = 20，利用 (a) 的結果，求該盒子最多可存放的正方體數目。\n把 l、w 和 h 視作內部尺寸，並假設每個都是 k 的整數倍。",
+  "options": {},
+  "solution": "(a) \\(N=\\frac{lwh}{k^{3}}\\) (b) 120\n\n\\(N=l \\times w \\times h/k^{3}\\)\n\n\\(\\left((100/20) \\times (80/20) \\times (120/20)\\right)=120\\)",
+  "reference_answer": "(a) \\(N=\\frac{lwh}{k^{3}}\\)\n\n(b) \\(120\\)"
+ },
+ "C1A-03-S2-Q40": {
+  "language": "zh-HK",
+  "question": "售出每瓶水和每罐汽水分別可獲利 \\$8 和 \\$12。\n(a) 寫出表示售出 m 瓶水和 n 罐汽水的總利潤（\\$P）的公式。\n(b) 愛德華售出 60 瓶水和 50 罐汽水。他所得的總利潤會超過 \\$1000 嗎？試解釋你的答案。",
+  "options": {},
+  "solution": "(a) P = 8m + 12n (b) 是\n\n\\(P=8 \\times m+12 \\times n\\)\n\n\\(8 \\times 60+12 \\times 50 > 1000\\)",
+  "reference_answer": "(a) \\(P = 8m + 12n\\)\n\n(b) 是"
+ },
+ "C1A-03-S2-Q41": {
+  "language": "zh-HK",
+  "question": "一個三角形的底和高分別是 b cm 和 h cm。\n(a) 寫出表示該三角形面積（A cm\\textsuperscript{2}）的公式。\n(b) 若 A = 144 且 b = 32，利用 (a) 的結果，求 h。",
+  "options": {},
+  "solution": "(a) \\(A=\\frac{1}{2}bh\\) 或 \\(A=\\frac{bh}{2}\\)\n(b) 9\n\n\\(A=b \\times h/2\\)\n\n\\(\\left(2 \\times 144/32\\right)=9\\)",
+  "reference_answer": "(a) \\(A=\\frac{1}{2}bh\\)\n\n(b) \\(h = 9\\)"
+ },
+ "C1A-03-S2-Q42": {
+  "language": "zh-HK",
+  "question": "主題公園成人票和兒童票的票價分別是 \\$380 和 \\$180。安娜支付 \\$P 購買 x 張成人票和 y 張兒童票。\n(a) 寫出表示找續（\\$C）的公式。\n(b) 安娜支付若干金額購買 5 張成人票和 6 張兒童票，找續為 \\$20。利用 (a) 的結果，求安娜支付的金額。",
+  "options": {},
+  "solution": "(a) C = P – (380x + 180y)\n(b) \\$3000\n\n\\(C=P-(380 \\times x+180 \\times y)\\)\n\n\\(\\left(380 \\times 5+180 \\times 6+20\\right)=3000\\)",
+  "reference_answer": "(a) \\(C = P - (380x + 180y)\\)\n\n(b) \\(\\$3000\\)"
+ },
+ "C1A-03-S2-Q43": {
+  "language": "zh-HK",
+  "question": "一群學生被分成 A、B 和 C 三隊。B 隊的人數是 A 隊的一半。C 隊的人數比 B 隊的兩倍多 30 人。假設 A 隊的人數是 a。\n(a) 寫出表示該群學生總人數（T）的公式。\n(b) 若 C 隊有 120 名學生，求該群學生的總人數。",
+  "options": {},
+  "solution": "(a) \\(T=\\frac{5a}{2}+30\\) (b) 255\n\n\\(T=a+a/2+(2 \\times (a/2)+30)\\)\n\n\\(\\left((120-30)+(120-30)/2+120\\right)=255\\)",
+  "reference_answer": "(a) \\(T=\\frac{5a}{2}+30\\)\n\n(b) \\(255\\)"
+ },
+ "C1A-03-S2-Q44": {
+  "language": "zh-HK",
+  "question": "考慮兩個長方形 P 和 Q。長方形 P 的長（l cm）是長方形 Q 的闊的兩倍。長方形 Q 的長是長方形 P 的闊（w cm）的六倍。\n(a) 以 l 和 w 表示長方形 P 和 Q 的面積之差（D cm\\textsuperscript{2}）。\n(b) 若 D = 60，求長方形 Q 的面積。",
+  "options": {},
+  "solution": "(a) D = 2lw (b) 90 cm\\textsuperscript{2}\n\n\\(D=(l/2) \\times (6 \\times w)-l \\times w\\)\n\n\\(\\left(60 \\times 3/2\\right)=90\\)",
+  "reference_answer": "(a) \\(D = 2lw\\)\n\n(b) \\(90\\mathrm{\\ cm}^{2}\\)"
+ },
+ "C1A-03-S2-Q45": {
+  "language": "zh-HK",
+  "question": "在某遊戲中，玩家有三種技能 A、B 和 C 來對抗怪物。視乎玩家的等級，三種技能會對怪物造成不同的傷害。技能 A 和技能 B 分別對怪物造成 a 點和 b 點傷害，而技能 C 會把怪物的生命值變為其剩餘生命值的 \\(\\frac{1}{c}\\) 倍。假設每種技能在每場怪物戰鬥中只可使用一次，且怪物的初始生命值為 M 點。注意：當怪物的生命值降至 0 點時，怪物便被打敗。\n(a) 假設怪物在受到技能 A 和 B 攻擊後仍然生存。若玩家先對怪物使用技能 A，然後使用技能 B，最後使用技能 C，寫出表示怪物剩餘生命值（R 點）的公式。\n(b) 假設在尼爾遜的等級，技能 A 和 B 分別可對怪物造成 1000 點和 800 點傷害，而技能 C 可把怪物的生命值變為其剩餘生命值的一半。尼爾遜能否打敗初始生命值為 3000 點的怪物？試解釋你的答案。",
+  "options": {},
+  "solution": "(a) \\(R=\\frac{M-a-b}{c}\\) (b) 是\n\n\\(R=(M-a-b)/c\\)\n\n\\(3000/2 < 1000+800\\)\n\n就 (b) 而言，先使用技能 C 把怪物的生命值降至 1500。然後技能 A 和 B 共可造成 1800 點傷害。",
+  "reference_answer": "(a) \\(R=\\frac{M-a-b}{c}\\)\n\n(b) 是"
+ },
+ "C1A-03-S2-Q46": {
+  "language": "zh-HK",
+  "question": "下列哪一項是公式？",
+  "options": {
+   "A": "1 + 2 + 3 = 6",
+   "B": "a + b + c",
+   "C": "a + b + c = d",
+   "D": "a + a + a = 3a"
+  },
+  "solution": "C",
+  "reference_answer": null
+ },
+ "C1A-03-S2-Q47": {
+  "language": "zh-HK",
+  "question": "考慮公式 \\(A=\\frac{b}{c}\\)。若 \\(b=\\frac{1}{2}\\) 且 \\(c=\\frac{1}{3}\\)，則 A =",
+  "options": {
+   "A": "\\(\\frac{2}{3}\\)。",
+   "B": "\\(\\frac{3}{2}\\)。",
+   "C": "\\(\\frac{1}{6}\\)。",
+   "D": "6。"
+  },
+  "solution": "B\n\n\\(A=\\frac{3}{2}\\)",
+  "reference_answer": null
+ },
+ "C1A-03-S2-Q48": {
+  "language": "zh-HK",
+  "question": "考慮公式 B = –x\\textsuperscript{2} + xy + y\\textsuperscript{2}。若 x = –1 且 y = –2，則 B =",
+  "options": {
+   "A": "–3。",
+   "B": "–1。",
+   "C": "5。",
+   "D": "7。"
+  },
+  "solution": "C\n\n\\(B=5\\)",
+  "reference_answer": null
+ },
+ "C1A-03-S2-Q49": {
+  "language": "zh-HK",
+  "question": "考慮公式 C = ac – bc – ab。若 a = –1、b = 1 且 c = –2，則 C =",
+  "options": {
+   "A": "–3。",
+   "B": "–1。",
+   "C": "5。",
+   "D": "7。"
+  },
+  "solution": "C\n\n\\(C=5\\)",
+  "reference_answer": null
+ },
+ "C1A-03-S2-Q50": {
+  "language": "zh-HK",
+  "question": "考慮公式 \\(D=a-\\frac{x}{y}\\)。若 D = 9、x = –16 且 y = 2，則 a =",
+  "options": {
+   "A": "–17。",
+   "B": "–1。",
+   "C": "1。",
+   "D": "17。"
+  },
+  "solution": "C\n\n\\(9=a + 8,\\quad a=1\\)",
+  "reference_answer": null
+ },
+ "C1A-03-S2-Q51": {
+  "language": "zh-HK",
+  "question": "把 N 包糖果（每包有 x 粒糖果）平均分給 y 名學生，剩下 k 粒糖果。求每名學生所得糖果數目（n）的公式是",
+  "options": {
+   "A": "\\(n=\\frac{Nx}{y}+k\\)。",
+   "B": "\\(n=\\frac{Nx}{y}-k\\)。",
+   "C": "\\(n=\\frac{Nx+k}{y}\\)。",
+   "D": "\\(n=\\frac{Nx-k}{y}\\)。"
+  },
+  "solution": "D\n\n\\(n=(N \\times x-k)/y\\)",
+  "reference_answer": null
+ },
+ "C1A-03-S2-Q52": {
+  "language": "zh-HK",
+  "question": "一輛汽車以 km/h 為單位的平均速度可用公式 \\(v=\\frac{5s}{18}\\) 換算為 m/s，其中 v 是以 m/s 為單位的平均速度，s 是以 km/h 為單位的平均速度。若一輛汽車以 18 m/s 的平均速度行駛，則其平均速度相等於",
+  "options": {
+   "A": "5 km/h。",
+   "B": "18 km/h。",
+   "C": "64.8 km/h。",
+   "D": "90 km/h。"
+  },
+  "solution": "C\n\n\\(\\left(18 \\times 18/5\\right)=64.8\\)",
+  "reference_answer": null
+ }
+}

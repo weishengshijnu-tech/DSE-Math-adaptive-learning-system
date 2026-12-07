@@ -1,0 +1,198 @@
+{
+ "C1A-01-S2-Q1": {
+  "language": "en",
+  "question": "Express each of the following in index notation.\n(a) 3 × 3 × 7 × 7 × 7 × 7 (b) 3 × 5 × 5 × 7 × 7 × 7 × 7 × 7",
+  "options": {},
+  "solution": "(a) 3\\textsuperscript{2} × 7\\textsuperscript{4} (b) 3 × 5\\textsuperscript{2} × 7\\textsuperscript{5}\n\n\\(3\\times3\\times7^4=3^2\\times7^4\\)",
+  "reference_answer": "(a) \\(3^2 \\times 7^4\\)\n\n(b) \\(3 \\times 5^2 \\times 7^5\\)"
+ },
+ "C1A-01-S2-Q2": {
+  "language": "en",
+  "question": "Determine whether each of the following integers is a prime number or a composite number.\n(a) 23 (b) 153",
+  "options": {},
+  "solution": "(a) prime number (b) composite number\n\n\\(23\\text{ prime},\\quad153=3^2\\times17\\)",
+  "reference_answer": "(a) prime number\n\n(b) composite number"
+ },
+ "C1A-01-S2-Q3": {
+  "language": "en",
+  "question": "Using short division, find the prime factorisation of each of the following integers.\n(a) 56 (b) 210",
+  "options": {},
+  "solution": "(a) 2\\textsuperscript{3} × 7 (b) 2 × 3 × 5 × 7\n\n\\(a=56=2^{3}\\times 7\\)\n\n\\(b=210=2\\times 3\\times 5\\times 7\\)",
+  "reference_answer": "(a) \\(2^3 \\times 7\\)\n\n(b) \\(2 \\times 3 \\times 5 \\times 7\\)"
+ },
+ "C1A-01-S2-Q4": {
+  "language": "en",
+  "question": "Using short division, find the prime factorisation of each of the following integers.\n(a) 384 (b) 576",
+  "options": {},
+  "solution": "(a) 2\\textsuperscript{7} × 3 (b) 2\\textsuperscript{6} × 3\\textsuperscript{2}\n\n\\(a=384=2^{7}\\times 3\\)\n\n\\(b=576=2^{6}\\times 3^{2}\\)",
+  "reference_answer": "(a) \\(2^7 \\times 3\\)\n\n(b) \\(2^6 \\times 3^2\\)"
+ },
+ "C1A-01-S2-Q5": {
+  "language": "en",
+  "question": "(a) Find the prime factorisation of 28.\n(b) Hence, express all the factors of 28 in prime factorisation form.",
+  "options": {},
+  "solution": "(a) 2\\textsuperscript{2} × 7 (b) 1, 2, 2\\textsuperscript{2}, 7, 2 × 7, 2\\textsuperscript{2} × 7\n\n\\(28=2^{2}\\times 7\\)",
+  "reference_answer": "(a) \\(2^2 \\times 7\\)\n\n(b) \\(1\\), \\(2\\), \\(2^2\\), \\(7\\), \\(2 \\times 7\\), \\(2^2 \\times 7\\)"
+ },
+ "C1A-01-S2-Q6": {
+  "language": "en",
+  "question": "(a) Find the prime factorisation of 54.\n(b) Hence, express all the factors of 54 in prime factorisation form.",
+  "options": {},
+  "solution": "(a) 2 × 3\\textsuperscript{3}\n(b) 1, 2, 3, 3\\textsuperscript{2}, 3\\textsuperscript{3}, 2 × 3, 2 × 3\\textsuperscript{2}, 2 × 3\\textsuperscript{3}\n\n\\(54=2\\times 3^{3}\\)",
+  "reference_answer": "(a) \\(2 \\times 3^3\\)\n\n(b) \\(1\\), \\(2\\), \\(3\\), \\(3^2\\), \\(3^3\\), \\(2 \\times 3\\), \\(2 \\times 3^2\\), \\(2 \\times 3^3\\)"
+ },
+ "C1A-01-S2-Q7": {
+  "language": "en",
+  "question": "Using prime factorisation, find the H.C.F. of each of the following groups of integers.\n(a) 24, 36 (b) 50, 120",
+  "options": {},
+  "solution": "(a) 12 (b) 10",
+  "reference_answer": "(a) \\(12\\)\n\n(b) \\(10\\)"
+ },
+ "C1A-01-S2-Q8": {
+  "language": "en",
+  "question": "Using short division, find the H.C.F. of each of the following groups of integers.\n(a) 45, 60 (b) 72, 126",
+  "options": {},
+  "solution": "(a) 15 (b) 18",
+  "reference_answer": "(a) \\(15\\)\n\n(b) \\(18\\)"
+ },
+ "C1A-01-S2-Q9": {
+  "language": "en",
+  "question": "Using prime factorisation, find the L.C.M. of each of the following groups of integers.\n(a) 18, 54 (b) 32, 48",
+  "options": {},
+  "solution": "(a) 54 (b) 96",
+  "reference_answer": "(a) \\(54\\)\n\n(b) \\(96\\)"
+ },
+ "C1A-01-S2-Q10": {
+  "language": "en",
+  "question": "Using short division, find the L.C.M. of each of the following groups of integers.\n(a) 12, 30 (b) 75, 120",
+  "options": {},
+  "solution": "(a) 60 (b) 600",
+  "reference_answer": "(a) \\(60\\)\n\n(b) \\(600\\)"
+ },
+ "C1A-01-S2-Q11": {
+  "language": "en",
+  "question": "Express the H.C.F. of each of the following groups of integers in prime factorisation form.\n(a) 18, 27 (b) 60, 90",
+  "options": {},
+  "solution": "(a) 3\\textsuperscript{2} (b) 2 × 3 × 5\n\n\\(a=9=3^{2}\\)\n\n\\(b=30=2\\times 3\\times 5\\)",
+  "reference_answer": "(a) \\(3^{2}\\)\n\n(b) \\(2\\times 3\\times 5\\)"
+ },
+ "C1A-01-S2-Q12": {
+  "language": "en",
+  "question": "Express the L.C.M. of each of the following groups of integers in prime factorisation form.\n(a) 20, 25 (b) 42, 147",
+  "options": {},
+  "solution": "(a) 2\\textsuperscript{2} × 5\\textsuperscript{2} (b) 2 × 3 × 7\\textsuperscript{2}\n\n\\(a=100=2^{2}\\times 5^{2}\\)\n\n\\(b=294=2\\times 3\\times 7^{2}\\)",
+  "reference_answer": "(a) \\(2^{2}\\times 5^{2}\\)\n\n(b) \\(2\\times 3\\times 7^{2}\\)"
+ },
+ "C1A-01-S2-Q13": {
+  "language": "en",
+  "question": "Express the H.C.F. of each of the following groups of integers in prime factorisation form.\n(a) 40, 60, 120 (b) 24, 32, 96",
+  "options": {},
+  "solution": "(a) 2\\textsuperscript{2} × 5 (b) 2\\textsuperscript{3}\n\n\\(a=20=2^{2}\\times 5\\)\n\n\\(b=8=2^{3}\\)",
+  "reference_answer": "(a) \\(2^{2}\\times 5\\)\n\n(b) \\(2^{3}\\)"
+ },
+ "C1A-01-S2-Q14": {
+  "language": "en",
+  "question": "Express the H.C.F. of each of the following groups of integers in prime factorisation form.\n(a) 14, 56, 98 (b) 27, 63, 126",
+  "options": {},
+  "solution": "(a) 2 × 7 (b) 3\\textsuperscript{2}\n\n\\(a=14=2\\times 7\\)\n\n\\(b=9=3^{2}\\)",
+  "reference_answer": "(a) \\(2\\times 7\\)\n\n(b) \\(3^{2}\\)"
+ },
+ "C1A-01-S2-Q15": {
+  "language": "en",
+  "question": "Express the L.C.M. of each of the following groups of integers in prime factorisation form.\n(a) 33, 54, 216 (b) 35, 105, 189",
+  "options": {},
+  "solution": "(a) 2\\textsuperscript{3} × 3\\textsuperscript{3} × 11 (b) 3\\textsuperscript{3} × 5 × 7\n\n\\(a=2376=2^{3}\\times 3^{3}\\times 11\\)\n\n\\(b=945=3^{3}\\times 5\\times 7\\)",
+  "reference_answer": "(a) \\(2^{3}\\times 3^{3}\\times 11\\)\n\n(b) \\(3^{3}\\times 5\\times 7\\)"
+ },
+ "C1A-01-S2-Q16": {
+  "language": "en",
+  "question": "Express the L.C.M. of each of the following groups of integers in prime factorisation form.\n(a) 42, 168, 196 (b) 175, 490, 756",
+  "options": {},
+  "solution": "(a) 2\\textsuperscript{3} × 3 × 7\\textsuperscript{2} (b) 2\\textsuperscript{2} × 3\\textsuperscript{3} × 5\\textsuperscript{2} × 7\\textsuperscript{2}\n\n\\(a=1176=2^{3}\\times 3\\times 7^{2}\\)\n\n\\(b=132300=2^{2}\\times 3^{3}\\times 5^{2}\\times 7^{2}\\)",
+  "reference_answer": "(a) \\(2^{3}\\times 3\\times 7^{2}\\)\n\n(b) \\(2^{2}\\times 3^{3}\\times 5^{2}\\times 7^{2}\\)"
+ },
+ "C1A-01-S2-Q17": {
+  "language": "en",
+  "question": "(a) Find the prime factorisation of 144 and 216.\n(b) Hence, express all the common factors of 144 and 216 in prime factorisation form.",
+  "options": {},
+  "solution": "(a) 144 = 2\\textsuperscript{4} × 3\\textsuperscript{2}, 216 = 2\\textsuperscript{3} × 3\\textsuperscript{3}\n(b) 1, 2, 3, 2\\textsuperscript{2}, 2\\textsuperscript{3}, 3\\textsuperscript{2}, 2 × 3, 2\\textsuperscript{2} × 3, 2\\textsuperscript{3} × 3, 2 × 3\\textsuperscript{2}, 2\\textsuperscript{2} × 3\\textsuperscript{2}, 2\\textsuperscript{3} × 3\\textsuperscript{2}\n\n\\(144=2^{4}\\times 3^{2},\\quad 216=2^{3}\\times 3^{3}\\)",
+  "reference_answer": "(a) \\(144=2^{4}\\times 3^{2}\\), \\(216=2^{3}\\times 3^{3}\\)\n\n(b) \\(1\\), \\(2\\), \\(3\\), \\(2^{2}\\), \\(2^{3}\\), \\(3^{2}\\), \\(2\\times 3\\), \\(2^{2}\\times 3\\), \\(2^{3}\\times 3\\), \\(2\\times 3^{2}\\), \\(2^{2}\\times 3^{2}\\), \\(2^{3}\\times 3^{2}\\)"
+ },
+ "C1A-01-S2-Q18": {
+  "language": "en",
+  "question": "(a) Find the prime factorisation of 189 and 441.\n(b) Hence, express all the common factors of 189 and 441 in prime factorisation form.",
+  "options": {},
+  "solution": "(a) 189 = 3\\textsuperscript{3} × 7, 441 = 3\\textsuperscript{2} × 7\\textsuperscript{2}\n(b) 1, 3, 7, 3\\textsuperscript{2}, 3 × 7, 3\\textsuperscript{2} × 7\n\n\\(189=3^{3}\\times 7,\\quad 441=3^{2}\\times 7^{2}\\)",
+  "reference_answer": "(a) \\(189=3^{3}\\times 7\\), \\(441=3^{2}\\times 7^{2}\\)\n\n(b) \\(1\\), \\(3\\), \\(7\\), \\(3^{2}\\), \\(3\\times 7\\), \\(3^{2}\\times 7\\)"
+ },
+ "C1A-01-S2-Q19": {
+  "language": "en",
+  "question": "(a) Find the prime factorisation of 168, 252 and 882.\n(b) Hence, express all the common factors of 168, 252 and 882 in prime factorisation form.",
+  "options": {},
+  "solution": "(a) 168 = 2\\textsuperscript{3} × 3 × 7, 252 = 2\\textsuperscript{2} × 3\\textsuperscript{2} × 7, 882 = 2 × 3\\textsuperscript{2} × 7\\textsuperscript{2}\n(b) 1, 2, 3, 7, 2 × 3, 2 × 7, 3 × 7, 2 × 3 × 7\n\n\\(168=2^{3}\\times 3\\times 7,\\quad 252=2^{2}\\times 3^{2}\\times 7,\\quad 882=2\\times 3^{2}\\times 7^{2}\\)",
+  "reference_answer": "(a) \\(168=2^{3}\\times 3\\times 7\\), \\(252=2^{2}\\times 3^{2}\\times 7\\), \\(882=2\\times 3^{2}\\times 7^{2}\\)\n\n(b) \\(1\\), \\(2\\), \\(3\\), \\(7\\), \\(2\\times 3\\), \\(2\\times 7\\), \\(3\\times 7\\), \\(2\\times 3\\times 7\\)"
+ },
+ "C1A-01-S2-Q20": {
+  "language": "en",
+  "question": "(a) Find the prime factorisation of 108, 162 and 336.\n(b) Hence, express the H.C.F. and L.C.M. of 108, 162 and 336 in prime factorisation form.",
+  "options": {},
+  "solution": "(a) 108 = 2\\textsuperscript{2} × 3\\textsuperscript{3}, 162 = 2 × 3\\textsuperscript{4}, 336 = 2\\textsuperscript{4} × 3 × 7\n(b) H.C.F. = 2 × 3, L.C.M. = 2\\textsuperscript{4} × 3\\textsuperscript{4} × 7\n\n\\(108=2^{2}\\times 3^{3},\\quad 162=2\\times 3^{4},\\quad 336=2^{4}\\times 3\\times 7\\)",
+  "reference_answer": "(a) \\(108=2^{2}\\times 3^{3}\\), \\(162=2\\times 3^{4}\\), \\(336=2^{4}\\times 3\\times 7\\)\n\n(b) H.C.F. \\(=2\\times 3\\), L.C.M. \\(=2^{4}\\times 3^{4}\\times 7\\)"
+ },
+ "C1A-01-S2-Q21": {
+  "language": "en",
+  "question": "(a) Find the prime factorisation of 175, 375 and 625.\n(b) Hence, express the H.C.F. and L.C.M. of 175, 375 and 625 in prime factorisation form.",
+  "options": {},
+  "solution": "(a) 175 = 5\\textsuperscript{2} × 7, 375 = 3 × 5\\textsuperscript{3}, 625 = 5\\textsuperscript{4}\n(b) H.C.F. = 5\\textsuperscript{2}, L.C.M. = 3 × 5\\textsuperscript{4} × 7\n\n\\(175=5^{2}\\times 7,\\quad 375=3\\times 5^{3},\\quad 625=5^{4}\\)",
+  "reference_answer": "(a) \\(175=5^{2}\\times 7\\), \\(375=3\\times 5^{3}\\), \\(625=5^{4}\\)\n\n(b) H.C.F. \\(=5^{2}\\), L.C.M. \\(=3\\times 5^{4}\\times 7\\)"
+ },
+ "C1A-01-S2-Q22": {
+  "language": "en",
+  "question": "(a) Find the prime factorisation of 132, 363 and 594.\n(b) Hence, express the H.C.F. and L.C.M. of 132, 363 and 594 in prime factorisation form.",
+  "options": {},
+  "solution": "(a) 132 = 2\\textsuperscript{2} × 3 × 11, 363 = 3 × 11\\textsuperscript{2}, 594 = 2 × 3\\textsuperscript{3} × 11\n(b) H.C.F. = 3 × 11, L.C.M. = 2\\textsuperscript{2} × 3\\textsuperscript{3} × 11\\textsuperscript{2}\n\n\\(132=2^{2}\\times 3\\times 11,\\quad 363=3\\times 11^{2},\\quad 594=2\\times 3^{3}\\times 11\\)",
+  "reference_answer": "(a) \\(132=2^{2}\\times 3\\times 11\\), \\(363=3\\times 11^{2}\\), \\(594=2\\times 3^{3}\\times 11\\)\n\n(b) H.C.F. \\(=3\\times 11\\), L.C.M. \\(=2^{2}\\times 3^{3}\\times 11^{2}\\)"
+ },
+ "C1A-01-S2-Q23": {
+  "language": "en",
+  "question": "It is given that the H.C.F. and L.C.M. of two integers A and B are 2\\textsuperscript{2} × 3 × 5 and 2\\textsuperscript{3} × 3 × 5\\textsuperscript{2} respectively. If A = 2\\textsuperscript{2} × 3 × 5\\textsuperscript{2}, find B. (Express the answer in prime factorisation form.)",
+  "options": {},
+  "solution": "2\\textsuperscript{3} × 3 × 5\n\n\\(B=\\frac{\\operatorname{HCF}\\cdot\\operatorname{LCM}}{A}\\)\n\n\\(B=120=2^{3}\\times 3\\times 5\\)",
+  "reference_answer": "\\(B=2^{3}\\times 3\\times 5\\)"
+ },
+ "C1A-01-S2-Q24": {
+  "language": "en",
+  "question": "It is given that the H.C.F. and L.C.M. of two integers C and D are 2\\textsuperscript{2} × 5 × 7\\textsuperscript{2} and 2\\textsuperscript{2} × 5\\textsuperscript{2} × 7\\textsuperscript{3} × 11 respectively. If D = 2\\textsuperscript{2} × 5\\textsuperscript{2} × 7\\textsuperscript{3}, which integer, C or D, is larger? Explain your answer.",
+  "options": {},
+  "solution": "D\n\n\\(C=10780<D=34300\\)",
+  "reference_answer": "\\(D\\) is larger (\\(C=10780\\), \\(D=34300\\))"
+ },
+ "C1A-01-S2-Q25": {
+  "language": "en",
+  "question": "The length and width of the floor of a rectangular room are 30 ft and 24 ft respectively. The owner plans to cover the whole floor with square carpets of the same size without cutting the carpets.\n(a) What is the maximum length of a side of each square carpet?\n(b) What is the minimum number of square carpets needed to cover the whole floor?",
+  "options": {},
+  "solution": "(a) 6 ft\n(b) 20 pieces",
+  "reference_answer": "(a) \\(6\\) ft\n\n(b) \\(20\\) pieces"
+ },
+ "C1A-01-S2-Q26": {
+  "language": "en",
+  "question": "The length and width of a football field to be built are 110 m and 75 m respectively. The whole field needs to be covered with square turfs of the same size. What is the minimum number of square turfs needed to cover the whole field?",
+  "options": {},
+  "solution": "330 pieces",
+  "reference_answer": "\\(330\\) pieces"
+ },
+ "C1A-01-S2-Q27": {
+  "language": "en",
+  "question": "It is given that magazines A and B are published every 16 days and every 28 days respectively. If both magazines are published today, after how many days will they be published on the same day again?",
+  "options": {},
+  "solution": "112 days",
+  "reference_answer": "\\(112\\) days"
+ },
+ "C1A-01-S2-Q28": {
+  "language": "en",
+  "question": "Ken and Mary share some egg tarts equally. Ken distributes his egg tarts equally into 8 boxes, while Mary distributes her egg tarts equally into 10 boxes, and neither of them has any egg tarts left over. What is the minimum number of egg tarts they had originally?",
+  "options": {},
+  "solution": "80 egg tarts",
+  "reference_answer": "\\(80\\) egg tarts"
+ }
+}

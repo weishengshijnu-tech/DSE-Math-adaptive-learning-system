@@ -1,0 +1,98 @@
+{
+ "C1A-01-S3-Q57": {
+  "language": "en",
+  "question": "Which of the following gives a result of 5?",
+  "options": {
+   "A": "Subtract 2 from 20, then multiply the difference by 10.",
+   "B": "Subtract 10 from 20, then divide the difference by 2.",
+   "C": "Subtract 10 from the product of 20 and 2.",
+   "D": "Divide 20 by 10, then add 2 to the quotient obtained."
+  },
+  "solution": "B",
+  "reference_answer": null
+ },
+ "C1A-01-S3-Q58": {
+  "language": "en",
+  "question": "Which of the following expressions has a result different from the others?",
+  "options": {
+   "A": "12.2 – 1.8 × 3.5 + 2.6",
+   "B": "12.2 – (1.8 × 3.5) + 2.6",
+   "C": "12.2 – (1.8 × 3.5 + 2.6)",
+   "D": "(12.2 – 1.8 × 3.5) + 2.6"
+  },
+  "solution": "C",
+  "reference_answer": null
+ },
+ "C1A-01-S3-Q59": {
+  "language": "en",
+  "question": "75 ÷ (15 + 2 × 5) =",
+  "options": {
+   "A": "3.",
+   "B": "5.",
+   "C": "15.",
+   "D": "35."
+  },
+  "solution": "A",
+  "reference_answer": null
+ },
+ "C1A-01-S3-Q60": {
+  "language": "en",
+  "question": "\\(\\left[ \\frac{1}{2}-\\left( \\frac{1}{4}+\\frac{1}{8} \\right) \\right]\\div \\frac{1}{4}=\\)",
+  "options": {
+   "A": "\\(\\frac{1}{32}\\).",
+   "B": "\\(\\frac{3}{32}\\).",
+   "C": "\\(\\frac{1}{2}\\).",
+   "D": "\\(1\\frac{1}{2}\\)."
+  },
+  "solution": "\\(C\\)\n\n\\(\\frac{1}{2}\\)",
+  "reference_answer": null
+ },
+ "C1A-01-S3-Q61": {
+  "language": "en",
+  "question": "1.5 × (1.5 – 0.5) ÷ 0.5 =",
+  "options": {
+   "A": "0.75.",
+   "B": "1.25.",
+   "C": "3.",
+   "D": "3.5."
+  },
+  "solution": "C",
+  "reference_answer": null
+ },
+ "C1A-01-S3-Q62": {
+  "language": "en",
+  "question": "\\(10\\div \\left[ \\left( \\frac{1}{2}+\\frac{1}{4} \\right)\\times 0.2 \\right]=\\)",
+  "options": {
+   "A": "\\(1\\frac{1}{2}\\).",
+   "B": "\\(18\\frac{2}{11}\\).",
+   "C": "\\(20\\frac{1}{20}\\).",
+   "D": "\\(66\\frac{2}{3}\\)."
+  },
+  "solution": "\\(D\\)\n\n\\(\\frac{200}{3}\\)",
+  "reference_answer": null
+ },
+ "C1A-01-S3-Q63": {
+  "language": "en",
+  "question": "Ken has only five \\$20 notes, six \\$10 notes, four \\$2 coins and seven \\$0.5 coins in his wallet. The total amount of money in Ken's wallet is",
+  "options": {
+   "A": "\\$163.5.",
+   "B": "\\$171.5.",
+   "C": "\\$175.",
+   "D": "\\$203."
+  },
+  "solution": "B\n\n\\(5\\cdot20+6\\cdot10+4\\cdot2+7\\cdot0.5=171.5\\)",
+  "reference_answer": null
+ },
+ "C1A-01-S3-Q64": {
+  "language": "en",
+  "question": "A straight road to be built is 1.2 km long. Lamp posts are set up every 40 m along the road. If a lamp post is set up at the starting point of the road, at most how many lamp posts will be erected along the whole road?",
+  "options": {
+   "A": "29",
+   "B": "30",
+   "C": "31",
+   "D": "32"
+  },
+  "solution": "C\n\n\\(1200/40+1=31\\)",
+  "reference_answer": null
+ }
+}

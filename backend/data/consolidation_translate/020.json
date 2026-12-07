@@ -1,0 +1,198 @@
+{
+ "C1A-03-S3-Q1": {
+  "language": "zh-HK",
+  "question": "試猜以下各數列的下兩個項，並解釋你的答案。(1 – 6)\n3, 7, 11, 15, …",
+  "options": {},
+  "solution": "19, 23\n\n\\(a_n=3+4 \\times (n-1),\\quad a_{5}=19,\\quad a_{6}=23\\)",
+  "reference_answer": "\\(19, 23\\)"
+ },
+ "C1A-03-S3-Q2": {
+  "language": "zh-HK",
+  "question": "試猜以下各數列的下兩個項，並解釋你的答案。(1 – 6)\n19, 10, 1, –8, …",
+  "options": {},
+  "solution": "–17, –26\n\n\\(a_n=19-9 \\times (n-1),\\quad a_{5}=-17,\\quad a_{6}=-26\\)",
+  "reference_answer": "\\(-17, -26\\)"
+ },
+ "C1A-03-S3-Q3": {
+  "language": "zh-HK",
+  "question": "試猜以下各數列的下兩個項，並解釋你的答案。(1 – 6)\n\\(\\frac{1}{3}\\), \\(\\frac{3}{5}\\), \\(\\frac{5}{7}\\), \\(\\frac{7}{9}\\), …",
+  "options": {},
+  "solution": "\\(\\frac{9}{11}\\), \\(\\frac{11}{13}\\)\n\n\\(a_n=(2 \\times n-1)/(2 \\times n+1),\\quad a_{5}=\\frac{9}{11},\\quad a_{6}=\\frac{11}{13}\\)",
+  "reference_answer": "\\(\\frac{9}{11}, \\frac{11}{13}\\)"
+ },
+ "C1A-03-S3-Q4": {
+  "language": "zh-HK",
+  "question": "試猜以下各數列的下兩個項，並解釋你的答案。(1 – 6)\n\\(-\\frac{1}{5}\\), \\(\\frac{1}{6}\\), \\(-\\frac{1}{7}\\), \\(\\frac{1}{8}\\), …",
+  "options": {},
+  "solution": "\\(-\\frac{1}{9}\\), \\(\\frac{1}{10}\\)\n\n\\(a_n=(-1)^n/(n+4),\\quad a_{5}=- \\frac{1}{9},\\quad a_{6}=\\frac{1}{10}\\)",
+  "reference_answer": "\\(-\\frac{1}{9}, \\frac{1}{10}\\)"
+ },
+ "C1A-03-S3-Q5": {
+  "language": "zh-HK",
+  "question": "試猜以下各數列的下兩個項，並解釋你的答案。(1 – 6)\n1, –3, 9, –27, …",
+  "options": {},
+  "solution": "81, –243\n\n\\(a_n=(-3)^{n-1},\\quad a_{5}=81,\\quad a_{6}=-243\\)",
+  "reference_answer": "\\(81, -243\\)"
+ },
+ "C1A-03-S3-Q6": {
+  "language": "zh-HK",
+  "question": "試猜以下各數列的下兩個項，並解釋你的答案。(1 – 6)\n64, 32, 16, 8, …",
+  "options": {},
+  "solution": "4, 2\n\n\\(a_n=64/2^{n-1},\\quad a_{5}=4,\\quad a_{6}=2\\)",
+  "reference_answer": "\\(4, 2\\)"
+ },
+ "C1A-03-S3-Q7": {
+  "language": "zh-HK",
+  "question": "在以下各題中，a\\textsubscript{n} 是一個數列的通項。求該數列的首3項。(7 – 12)\na\\textsubscript{n} = n + 6",
+  "options": {},
+  "solution": "7, 8, 9\n\n\\(a_n=n+6,\\quad a_{1}=7,\\quad a_{2}=8,\\quad a_{3}=9\\)",
+  "reference_answer": "\\(7, 8, 9\\)"
+ },
+ "C1A-03-S3-Q8": {
+  "language": "zh-HK",
+  "question": "在以下各題中，a\\textsubscript{n} 是一個數列的通項。求該數列的首3項。(7 – 12)\na\\textsubscript{n} = 5n – 1",
+  "options": {},
+  "solution": "4, 9, 14\n\n\\(a_n=5 \\times n-1,\\quad a_{1}=4,\\quad a_{2}=9,\\quad a_{3}=14\\)",
+  "reference_answer": "\\(4, 9, 14\\)"
+ },
+ "C1A-03-S3-Q9": {
+  "language": "zh-HK",
+  "question": "在以下各題中，a\\textsubscript{n} 是一個數列的通項。求該數列的首3項。(7 – 12)\na\\textsubscript{n} = 8(n – 2)",
+  "options": {},
+  "solution": "–8, 0, 8\n\n\\(a_n=8 \\times (n-2),\\quad a_{1}=-8,\\quad a_{2}=0,\\quad a_{3}=8\\)",
+  "reference_answer": "\\(-8, 0, 8\\)"
+ },
+ "C1A-03-S3-Q10": {
+  "language": "zh-HK",
+  "question": "在以下各題中，a\\textsubscript{n} 是一個數列的通項。求該數列的首3項。(7 – 12)\n\\(a_{n}=\\frac{3n+2}{5}\\)",
+  "options": {},
+  "solution": "1, \\(\\frac{8}{5}\\), \\(\\frac{11}{5}\\)\n\n\\(a_n=(3 \\times n+2)/5,\\quad a_{1}=1,\\quad a_{2}=\\frac{8}{5},\\quad a_{3}=\\frac{11}{5}\\)",
+  "reference_answer": "\\(1, \\frac{8}{5}, \\frac{11}{5}\\)"
+ },
+ "C1A-03-S3-Q11": {
+  "language": "zh-HK",
+  "question": "在以下各題中，a\\textsubscript{n} 是一個數列的通項。求該數列的首3項。(7 – 12)\n\\(a_{n}=\\frac{3n}{2}-1\\)",
+  "options": {},
+  "solution": "\\(\\frac{1}{2}\\), 2, \\(\\frac{7}{2}\\)\n\n\\(a_n=3 \\times n/2-1,\\quad a_{1}=\\frac{1}{2},\\quad a_{2}=2,\\quad a_{3}=\\frac{7}{2}\\)",
+  "reference_answer": "\\(\\frac{1}{2}, 2, \\frac{7}{2}\\)"
+ },
+ "C1A-03-S3-Q12": {
+  "language": "zh-HK",
+  "question": "在以下各題中，a\\textsubscript{n} 是一個數列的通項。求該數列的首3項。(7 – 12)\na\\textsubscript{n} = –2(–n + 5)",
+  "options": {},
+  "solution": "–8, –6, –4\n\n\\(a_n=-2 \\times (-n+5),\\quad a_{1}=-8,\\quad a_{2}=-6,\\quad a_{3}=-4\\)",
+  "reference_answer": "\\(-8, -6, -4\\)"
+ },
+ "C1A-03-S3-Q13": {
+  "language": "zh-HK",
+  "question": "已知 –4, –9, –14, –19, a, b, … 是一個數列。試猜 a 和 b 的值，並解釋你的答案。",
+  "options": {},
+  "solution": "a = –24, b = –29\n\n\\(a_n=-4-5 \\times (n-1),\\quad a_{5}=-24,\\quad a_{6}=-29\\)",
+  "reference_answer": "\\(a = -24\\), \\(b = -29\\)"
+ },
+ "C1A-03-S3-Q14": {
+  "language": "zh-HK",
+  "question": "已知 2, –3, 4, –5, c, d, … 是一個數列。試猜 c 和 d 的值，並解釋你的答案。",
+  "options": {},
+  "solution": "c = 6, d = –7\n\n\\(a_n=(-1)^{n-1} \\times (n+1),\\quad a_{5}=6,\\quad a_{6}=-7\\)",
+  "reference_answer": "\\(c = 6\\), \\(d = -7\\)"
+ },
+ "C1A-03-S3-Q15": {
+  "language": "zh-HK",
+  "question": "試猜數列 5, 10, 20, 40, … 的第6項，並解釋你的答案。",
+  "options": {},
+  "solution": "160\n\n由第二項起，每一項等於它的\n前一項乘以2。\n∴ 第5項 = 40(2)\n= 80\n∴ 第6項 = 80(2)\n= 160\n另解\n我們觀察到\n第1項 = 5\n第2項 = 10 = 5 × 2\\textsuperscript{2 – 1}\n第3項 = 20 = 5 × 2\\textsuperscript{3 – 1}\n第4項 = 40 = 5 × 2\\textsuperscript{4 – 1}\n∴ 第5項 = 5 × 2\\textsuperscript{5 – 1} = 80\n第6項 = 5 × 2\\textsuperscript{6 – 1} = 160\n\n\\(a_n=5 \\times 2^{n-1},\\quad a_{6}=160\\)",
+  "reference_answer": "\\(160\\)"
+ },
+ "C1A-03-S3-Q16": {
+  "language": "zh-HK",
+  "question": "試猜數列 6, 2, \\(\\frac{2}{3}\\), \\(\\frac{2}{9}\\), … 的第6項，並解釋你的答案。",
+  "options": {},
+  "solution": "\\(\\frac{2}{81}\\)\n\n由第二項起，每一項等於它的\n前一項除以3。\n∴ 第5項 = \\(\\frac{2}{9}\\)÷ 3\n= \\(\\frac{2}{27}\\)\n第6項 = \\(\\frac{2}{27}\\)÷ 3\n= \\(\\frac{2}{81}\\)\n另解\n我們觀察到\n第1項 = 6\n第2項 = 2 = 6 ÷ 3\\textsuperscript{2 – 1}\n第3項 =\\(\\frac{2}{3}\\)= 6 ÷ 3\\textsuperscript{3 – 1}\n第4項 =\\(\\frac{2}{9}\\)= 6 ÷ 3\\textsuperscript{4 – 1}\n∴ 第5項 = 6 ÷ 3\\textsuperscript{5 – 1} = \\(\\frac{2}{27}\\)\n第6項 = 6 ÷ 3\\textsuperscript{6 – 1} = \\(\\frac{2}{81}\\)\n\n\\(a_n=6/3^{n-1},\\quad a_{6}=\\frac{2}{81}\\)",
+  "reference_answer": "\\(\\frac{2}{81}\\)"
+ },
+ "C1A-03-S3-Q17": {
+  "language": "zh-HK",
+  "question": "試猜數列 \\(-\\frac{1}{12}\\), \\(\\frac{1}{4}\\), \\(-\\frac{3}{4}\\), \\(\\frac{9}{4}\\), … 的第7項，並解釋你的答案。",
+  "options": {},
+  "solution": "\\(-\\frac{243}{4}\\)\n\n由第二項起，每一項等於它的\n前一項乘以–3。\n∴ 第5項 = \\(\\frac{9}{4}\\)× (–3)\n= \\(-\\frac{27}{4}\\)\n第6項 = \\(-\\frac{27}{4}\\)× (–3)\n= \\(\\frac{81}{4}\\)\n第7項 = \\(\\frac{81}{4}\\)× (–3)\n= \\(-\\frac{243}{4}\\)\n另解\n我們觀察到\n第1項 = \\(-\\frac{1}{12}\\)\n第2項 = \\(\\frac{1}{4}\\) = \\(-\\frac{1}{12}\\)× (–3)\\textsuperscript{2 – 1}\n第3項 = \\(-\\frac{3}{4}\\) = \\(-\\frac{1}{12}\\)× (–3)\\textsuperscript{3 – 1}\n第4項 = \\(\\frac{9}{4}\\) = \\(-\\frac{1}{12}\\)× (–3)\\textsuperscript{4 – 1}\n∴ 第5項 = \\(-\\frac{1}{12}\\)× (–3)\\textsuperscript{5 – 1} = \\(-\\frac{27}{4}\\)\n第6項 = \\(-\\frac{1}{12}\\)× (–3)\\textsuperscript{6 – 1} = \\(\\frac{81}{4}\\)\n第7項 = \\(-\\frac{1}{12}\\)× (–3)\\textsuperscript{7 – 1} = \\(-\\frac{243}{4}\\)\n\n\\(a_n=(-1/12) \\times (-3)^{n-1},\\quad a_{7}=- \\frac{243}{4}\\)",
+  "reference_answer": "\\(-\\frac{243}{4}\\)"
+ },
+ "C1A-03-S3-Q18": {
+  "language": "zh-HK",
+  "question": "一個數列的通項是 a\\textsubscript{n} = 3n\\textsuperscript{2} + 1。求該數列的首3項。",
+  "options": {},
+  "solution": "4, 13, 28\n\n\\(a_n=3 \\times n^{2}+1,\\quad a_{1}=4,\\quad a_{2}=13,\\quad a_{3}=28\\)",
+  "reference_answer": "\\(4, 13, 28\\)"
+ },
+ "C1A-03-S3-Q19": {
+  "language": "zh-HK",
+  "question": "一個數列的通項是 \\(a_{n}=\\frac{10-5n}{2}\\)。求該數列的第8項和第10項。",
+  "options": {},
+  "solution": "第8項 = –15，第10項 = –20\n\n\\(a_n=(10-5 \\times n)/2,\\quad a_{8}=-15,\\quad a_{10}=-20\\)",
+  "reference_answer": "第8項 \\(= -15\\)，第10項 \\(= -20\\)"
+ },
+ "C1A-03-S3-Q20": {
+  "language": "zh-HK",
+  "question": "一個數列的第n項是 6 – 8n\\textsuperscript{2}。求該數列的首3項。",
+  "options": {},
+  "solution": "–2, –26, –66\n\n\\(a_n=6-8 \\times n^{2},\\quad a_{1}=-2,\\quad a_{2}=-26,\\quad a_{3}=-66\\)",
+  "reference_answer": "\\(-2, -26, -66\\)"
+ },
+ "C1A-03-S3-Q21": {
+  "language": "zh-HK",
+  "question": "一個數列的第n項是 \\(\\frac{4}{1-3n}\\)。求該數列的第7項和第12項。",
+  "options": {},
+  "solution": "第7項 = \\(-\\frac{1}{5}\\)，第12項 = \\(-\\frac{4}{35}\\)\n\n\\(a_n=4/(1-3 \\times n),\\quad a_{7}=- \\frac{1}{5},\\quad a_{12}=- \\frac{4}{35}\\)",
+  "reference_answer": "第7項 \\(= -\\frac{1}{5}\\)，第12項 \\(= -\\frac{4}{35}\\)"
+ },
+ "C1A-03-S3-Q22": {
+  "language": "zh-HK",
+  "question": "已知 y 是 x 的函數，且 y = x\\textsuperscript{2} – 3x + 1。當 x = –2 時，求 y。",
+  "options": {},
+  "solution": "11\n\n把 x = –2 代入 y = x\\textsuperscript{2} – 3x + 1。\ny = (–2)\\textsuperscript{2} – 3(–2) + 1\n= 4 + 6 + 1\n= 11\n\n\\(\\left((-2)^{2}-3 \\times (-2)+1\\right)=11\\)",
+  "reference_answer": "\\(y = 11\\)"
+ },
+ "C1A-03-S3-Q23": {
+  "language": "zh-HK",
+  "question": "已知 y 是 x 的函數，且 \\(y=\\frac{6x-1}{x}\\)。當 x = 5 時，求 y。",
+  "options": {},
+  "solution": "\\(\\frac{29}{5}\\)\n\n把 x = 5 代入 y =\\(\\frac{6x-1}{x}\\)。\ny = \\(\\frac{6(5)-1}{5}\\)\n= \\(\\frac{29}{5}\\)\n\n\\(\\left((6 \\times 5-1)/5\\right)=5.8\\)",
+  "reference_answer": "\\(y = \\frac{29}{5}\\)"
+ },
+ "C1A-03-S3-Q24": {
+  "language": "zh-HK",
+  "question": "試猜以下各數列的下兩個項，並解釋你的答案。(24 – 29)\n2, 0, –3, –7, …",
+  "options": {},
+  "solution": "–12, –18\n\n\\(a_n=3-n \\times (n+1)/2,\\quad a_{5}=-12,\\quad a_{6}=-18\\)",
+  "reference_answer": "\\(-12, -18\\)"
+ },
+ "C1A-03-S3-Q25": {
+  "language": "zh-HK",
+  "question": "試猜以下各數列的下兩個項，並解釋你的答案。(24 – 29)\n2, 8, 18, 32, …",
+  "options": {},
+  "solution": "50, 72\n\n\\(a_n=2 \\times n^{2},\\quad a_{5}=50,\\quad a_{6}=72\\)",
+  "reference_answer": "\\(50, 72\\)"
+ },
+ "C1A-03-S3-Q26": {
+  "language": "zh-HK",
+  "question": "試猜以下各數列的下兩個項，並解釋你的答案。(24 – 29)\n\\(\\frac{1}{6}\\), \\(\\frac{1}{3}\\), 1, 4, …",
+  "options": {},
+  "solution": "20, 120\n\n\\(a_n=n!/6,\\quad a_{5}=20,\\quad a_{6}=120\\)",
+  "reference_answer": "\\(20, 120\\)"
+ },
+ "C1A-03-S3-Q27": {
+  "language": "zh-HK",
+  "question": "試猜以下各數列的下兩個項，並解釋你的答案。(24 – 29)\n0, \\(\\frac{1}{3}\\), \\(\\frac{1}{2}\\), \\(\\frac{3}{5}\\), …",
+  "options": {},
+  "solution": "\\(\\frac{2}{3}\\), \\(\\frac{5}{7}\\)\n\n\\(a_n=(n-1)/(n+1),\\quad a_{5}=\\frac{2}{3},\\quad a_{6}=\\frac{5}{7}\\)",
+  "reference_answer": "\\(\\frac{2}{3}, \\frac{5}{7}\\)"
+ },
+ "C1A-03-S3-Q28": {
+  "language": "zh-HK",
+  "question": "試猜以下各數列的下兩個項，並解釋你的答案。(24 – 29)\n\\(\\frac{1}{2}\\), \\(\\frac{3}{4}\\), 1, \\(\\frac{5}{4}\\), …",
+  "options": {},
+  "solution": "\\(\\frac{3}{2}\\), \\(\\frac{7}{4}\\)\n\n\\(a_n=(n+1)/4,\\quad a_{5}=\\frac{3}{2},\\quad a_{6}=\\frac{7}{4}\\)",
+  "reference_answer": "\\(\\frac{3}{2}, \\frac{7}{4}\\)"
+ }
+}

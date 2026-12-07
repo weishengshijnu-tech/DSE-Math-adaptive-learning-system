@@ -1,0 +1,198 @@
+{
+ "C2B-10-S1-Q1": {
+  "language": "en",
+  "question": "In each of the following, find the unknown(s).\\textbf{(\\(1 - 15\\))}\n\n\\includegraphics[width=121px]{consolidation-c5ed43b5a043683446b9efed.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-a1591a1c63403f84fd901316.webp}",
+  "reference_answer": "\\(x = 52^\\circ\\)"
+ },
+ "C2B-10-S1-Q2": {
+  "language": "en",
+  "question": "Find the value of \\(x\\).\n\n\\includegraphics[width=96px]{consolidation-e4d15a1e932ee38eb81564dc.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-d2a414263b8f472541524fcb.webp}",
+  "reference_answer": "\\(x = 45^\\circ\\)"
+ },
+ "C2B-10-S1-Q3": {
+  "language": "en",
+  "question": "Find the value of \\(x\\).\n\n\\includegraphics[width=133px]{consolidation-e12d99ea8f65aa5d5f70345c.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-ae16086915f4b0b8a4744451.webp}",
+  "reference_answer": "\\(x = 70^\\circ\\)"
+ },
+ "C2B-10-S1-Q4": {
+  "language": "en",
+  "question": "Find the value of \\(x\\).\n\n\\includegraphics[width=129px]{consolidation-0f559828b82a6fbb3728d841.webp}\n\n\\(BCD\\) is a straight line.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-2c280888b9241e9d8ce3811a.webp}",
+  "reference_answer": "\\(x = 80^\\circ\\)"
+ },
+ "C2B-10-S1-Q5": {
+  "language": "en",
+  "question": "Find the unknown(s).\n\n\\includegraphics[width=170px]{consolidation-b94bfa0e77c6eb67fd3b5061.webp}\n\n\\(DBC\\) is a straight line.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-02fcd6b4b6676dc4be73a51e.webp}",
+  "reference_answer": "\\(x = 137^\\circ\\)"
+ },
+ "C2B-10-S1-Q6": {
+  "language": "en",
+  "question": "Find the unknown(s).\n\n\\includegraphics[width=121px]{consolidation-034bab3859d923f6b2feffbd.webp}\n\n\\(DBC\\) is a straight line.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-8267a52aa3a7fe6a47fc093a.webp}",
+  "reference_answer": "\\(x = 68^\\circ\\)"
+ },
+ "C2B-10-S1-Q7": {
+  "language": "en",
+  "question": "Find the unknown(s).\n\n\\includegraphics[width=154px]{consolidation-2b9779331f0021ba3a666854.webp}\n\n\\(ADC\\) is a straight line.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-736ca4e5d806166a752413d0.webp}",
+  "reference_answer": "\\(x = 83^\\circ\\)"
+ },
+ "C2B-10-S1-Q8": {
+  "language": "en",
+  "question": "Find the unknown(s).\n\n\\includegraphics[width=158px]{consolidation-16e0b99b764bbeb70e00fd56.webp}\n\n\\(BDC\\) is a straight line.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=310px]{consolidation-c51d3ff4d1b225ecef09edea.webp}",
+  "reference_answer": "\\(x = 58^\\circ\\)"
+ },
+ "C2B-10-S1-Q9": {
+  "language": "en",
+  "question": "Find the unknown(s).\n\n\\includegraphics[width=94px]{consolidation-8650fb04c2b367172c2bb85b.webp}\n\n\\(ADC\\) is a straight line.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=310px]{consolidation-4d0ac47a0208560c489ee791.webp}",
+  "reference_answer": "\\(x = 76^\\circ\\)"
+ },
+ "C2B-10-S1-Q10": {
+  "language": "en",
+  "question": "In each of the following, find the unknown(s).\\textbf{(\\(1 - 15\\))}\n\n\\includegraphics[width=175px]{consolidation-304da5fc7e47c2ddf42b2879.webp}\n\n\\(BDC\\) is a straight line.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=309px]{consolidation-966a03842fe94718c6333245.webp}",
+  "reference_answer": "\\(x = 30^\\circ\\)"
+ },
+ "C2B-10-S1-Q11": {
+  "language": "en",
+  "question": "In each of the following, find the unknown(s).\\textbf{(\\(1 - 15\\))}\n\n\\includegraphics[width=150px]{consolidation-b37afa8ac3ff4859f45b3e77.webp}\n\n\\(ACD\\) is a straight line.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=309px]{consolidation-e2e9c59825bcd971239f51d3.webp}",
+  "reference_answer": "\\(x = 40^\\circ\\)"
+ },
+ "C2B-10-S1-Q12": {
+  "language": "en",
+  "question": "In each of the following, find the unknown(s).\\textbf{(\\(1 - 15\\))}\n\n\\includegraphics[width=105px]{consolidation-0f09b5a34a0ef967cde5cce7.webp}\n\n\\(BDC\\) is a straight line.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=309px]{consolidation-0f0e2daac06f42b7ab6261b2.webp}",
+  "reference_answer": "\\(x = 22^\\circ\\) and \\(y = 6\\)"
+ },
+ "C2B-10-S1-Q13": {
+  "language": "en",
+  "question": "In each of the following, find the unknown(s).\\textbf{(\\(1 - 15\\))}\n\n\\includegraphics[width=98px]{consolidation-4c62216f6ee21d20e10bd962.webp}\n\n\\(ADC\\) is a straight line.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-6874000571a1a897c7047ae2.webp}",
+  "reference_answer": "\\(x = 90^\\circ\\) and \\(y = 18^\\circ\\)"
+ },
+ "C2B-10-S1-Q14": {
+  "language": "en",
+  "question": "In each of the following, find the unknown(s).\\textbf{(\\(1 - 15\\))}\n\n\\includegraphics[width=168px]{consolidation-2467fe94ed665cc240b4768a.webp}\n\n\\(BDC\\) is a straight line.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-2ae659a463c4f94fa8059d7f.webp}",
+  "reference_answer": "\\(x = 4\\) and \\(y = 90^\\circ\\)"
+ },
+ "C2B-10-S1-Q15": {
+  "language": "en",
+  "question": "In each of the following, find the unknown(s).\\textbf{(\\(1 - 15\\))}\n\n\\includegraphics[width=105px]{consolidation-a7ebdc6a73601dad733c53c4.webp}\n\n\\(ADB\\) is a straight line.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-9cd1fb3949bfe6d254749aa1.webp}",
+  "reference_answer": "\\(x = 90^\\circ\\) and \\(y = 40^\\circ\\)"
+ },
+ "C2B-10-S1-Q16": {
+  "language": "en",
+  "question": "In each of the following, prove that \\(\\triangle ABC\\) is an isosceles triangle.\\textbf{(\\(16 - 24\\))}\n\n\\includegraphics[width=164px]{consolidation-17d16b9248d32a5971f73b50.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-d7fcb49f8a6c7519ebd3d498.webp}",
+  "reference_answer": "(Proof question, see solution)"
+ },
+ "C2B-10-S1-Q17": {
+  "language": "en",
+  "question": "Prove that \\(\\triangle ABC\\) is an isosceles triangle.\n\n\\includegraphics[width=144px]{consolidation-5493af0f7e61db106650e506.webp}\n\n\\(ACD\\) is a straight line.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-ece1a1d33e791bb162d6c619.webp}",
+  "reference_answer": "(Proof question, see solution)"
+ },
+ "C2B-10-S1-Q18": {
+  "language": "en",
+  "question": "Prove that \\(\\triangle ABC\\) is an isosceles triangle.\n\n\\includegraphics[width=172px]{consolidation-5081b4d00bcef383d2082097.webp}\n\n\\(DCE\\) is a straight line.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-7429b4aa9a318e929855f8ba.webp}",
+  "reference_answer": "(Proof question, see solution)"
+ },
+ "C2B-10-S1-Q19": {
+  "language": "en",
+  "question": "Prove that \\(\\triangle ABC\\) is an isosceles triangle.\n\n\\includegraphics[width=130px]{consolidation-568916ab80d5ff993e8c06ea.webp}\n\n\\(DBCE\\) is a straight line.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-39c537e3b8135faa8d854ac5.webp}",
+  "reference_answer": "(Proof question, see solution)"
+ },
+ "C2B-10-S1-Q20": {
+  "language": "en",
+  "question": "Prove that \\(\\triangle ABC\\) is an isosceles triangle.\n\n\\includegraphics[width=164px]{consolidation-ad7efa8871828585318ae207.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=348px]{consolidation-fec291c1d9267c5b17d6cdc0.webp}",
+  "reference_answer": "(Proof question, see solution)"
+ },
+ "C2B-10-S1-Q21": {
+  "language": "en",
+  "question": "Prove that \\(\\triangle ABC\\) is an isosceles triangle.\n\n\\includegraphics[width=130px]{consolidation-636d4bdb5748b99137145bcd.webp}\n\n\\(ADB\\) is a straight line.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=318px]{consolidation-bf889898a03f571d4b6e4d47.webp}",
+  "reference_answer": "(Proof question, see solution)"
+ },
+ "C2B-10-S1-Q22": {
+  "language": "en",
+  "question": "Prove that \\(\\triangle ABC\\) is an isosceles triangle.\n\n\\includegraphics[width=158px]{consolidation-43feaf31a7ab29588abf0f93.webp}\n\n\\(ADC\\) is a straight line.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=324px]{consolidation-d7e59fc2f9516c64fa78402b.webp}",
+  "reference_answer": "(Proof question, see solution)"
+ },
+ "C2B-10-S1-Q23": {
+  "language": "en",
+  "question": "Prove that \\(\\triangle ABC\\) is an isosceles triangle.\n\n\\includegraphics[width=122px]{consolidation-61695807f9d8b91c7b191c19.webp}\n\n\\(BAE\\) is a straight line.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=327px]{consolidation-7dbd2d5ebfe4aa5a0dbdb221.webp}",
+  "reference_answer": "(Proof question, see solution)"
+ },
+ "C2B-10-S1-Q24": {
+  "language": "en",
+  "question": "Prove that \\(\\triangle ABC\\) is an isosceles triangle.\n\n\\includegraphics[width=105px]{consolidation-3ac56af7e2bd1339e2009890.webp}\n\n\\(ADB\\) is a straight line.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=318px]{consolidation-14f6a3e06dc699d0ae5e97a5.webp}",
+  "reference_answer": "(Proof question, see solution)"
+ },
+ "C2B-10-S1-Q25": {
+  "language": "en",
+  "question": "Find the value of \\(x\\).\n\n\\includegraphics[width=158px]{consolidation-b3a781e950d61f5c1057b746.webp}\n\n\\(ACD\\) and \\(BCE\\) are straight lines.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-b4bf88c0e2d4e8b1a48f77e0.webp}",
+  "reference_answer": "\\(x = 69^\\circ\\)"
+ },
+ "C2B-10-S1-Q26": {
+  "language": "en",
+  "question": "Find the value of \\(x\\).\n\n\\includegraphics[width=156px]{consolidation-c3564d6da3af1b6ac82d86ec.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-22864d297faf3a622b7679f8.webp}",
+  "reference_answer": "\\(x = 40^\\circ\\)"
+ },
+ "C2B-10-S1-Q27": {
+  "language": "en",
+  "question": "Find the value of \\(x\\).\n\n\\includegraphics[width=178px]{consolidation-e51b8444e7654d70fb9c965b.webp}\n\n\\(EBDC\\) is a straight line.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-273e44ae6333a17653c4d856.webp}",
+  "reference_answer": "\\(x = 34^\\circ\\)"
+ },
+ "C2B-10-S1-Q28": {
+  "language": "en",
+  "question": "Find the value of \\(x\\).\n\n\\includegraphics[width=195px]{consolidation-d6530324c605ec1f043fa6fe.webp}\n\n\\(BCE\\) is a straight line.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-2d71f8dd6cf2e2cca0fa0470.webp}",
+  "reference_answer": "\\(x = 59^\\circ\\)"
+ }
+}

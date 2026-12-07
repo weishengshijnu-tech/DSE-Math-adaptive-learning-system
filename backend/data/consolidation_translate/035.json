@@ -1,0 +1,125 @@
+{
+ "C2B-09-S3-Q29": {
+  "language": "zh-HK",
+  "question": "圖中所示為 \\(\\triangle ACD\\)，其中 \\(AD = 3\\mathrm{ cm}\\)。\n\n\\includegraphics[width=231px]{consolidation-8934c00a95e713267e585ef9.webp}\n\n\\(B\\) 是位於 \\(AC\\) 上的一點，使得 \\(AB = 1.8\\mathrm{ cm}\\) 及 \\(BD = 2.4\\mathrm{ cm}\\)。已知 \\(\\triangle ADB ∼ \\triangle ACD\\)。求 \\(\\triangle BCD\\) 的面積。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-3f2e2fe318c7695893be7140.webp}",
+  "reference_answer": "\\(3.84 \\mathrm{ cm}^2\\)"
+ },
+ "C2B-09-S3-Q30": {
+  "language": "zh-HK",
+  "question": "圖中所示為 \\(\\triangle ABC\\)，其中 \\(AB = 82 \\mathrm{ cm}\\) 及 \\(AC = 36 \\mathrm{ cm}\\)。\\(D\\) 是 \\(AC\\) 的中點，且 \\(BD = 80 \\mathrm{ cm}\\)。\n\n\\includegraphics[width=192px]{consolidation-793abf72a00be92a87fb1017.webp}\n\n(a) 證明 \\(\\triangle ABC\\) 是等腰三角形。\n\n(b) 求\n\n(i) \\(\\triangle ABC\\) 的周長，\n\n(ii) \\(\\triangle ABC\\) 的面積。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=339px]{consolidation-fb71a22d49a0d4f59f78a2c5.webp}",
+  "reference_answer": "(a) （證明：見解答。）\n\n(b)(i) \\(200 \\mathrm{ cm}\\)\n\n(b)(ii) \\(1440 \\mathrm{ cm}^2\\)"
+ },
+ "C2B-09-S3-Q31": {
+  "language": "zh-HK",
+  "question": "圖中所示為平行四邊形 \\(ABCD\\)，其中 \\(AD = 60 \\mathrm{ cm}\\)，\\(CD = 109 \\mathrm{ cm}\\) 及 \\(BD = 91 \\mathrm{ cm}\\)。\n\n\\includegraphics[width=196px]{consolidation-9f69176dfaf6d4a914ec75fb.webp}\n\n(a) 證明 \\(\\triangle ABD\\) 是直角三角形。\n\n(b) 求平行四邊形 \\(ABCD\\) 的面積。\n\n(c) 求 \\(AC\\) 的長度。\n\n（答案準確至一位小數。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-0c62f4df460756940624a4c1.webp}",
+  "reference_answer": "(a) （證明：見解答。）\n\n(b) \\(5460 \\mathrm{ cm}^2\\)\n\n(c) \\(150.6 \\mathrm{ cm}\\)"
+ },
+ "C2B-09-S3-Q32": {
+  "language": "zh-HK",
+  "question": "志明和嘉欣駕駛汽車，於下午 \\(1{:}00 \\mathrm{ pm}\\) 一同離開點 \\(A\\)。志明以平均速率 \\(60 \\mathrm{ km/h}\\) 沿直路從 \\(A\\) 駛往 \\(B\\)，而嘉欣則以平均速率 \\(45 \\mathrm{ km/h}\\) 沿直路從 \\(A\\) 駛往 \\(C\\)。\\(1.5\\) 小時後，志明和嘉欣相距 \\(112.5 \\mathrm{ km}\\)。\n\n(a) 道路 \\(AB\\) 與 \\(AC\\) 是否互相垂直？試解釋你的答案。\n\n(b) 若志明和嘉欣分別於下午 \\(2{:}30 \\mathrm{ pm}\\) 離開 \\(B\\) 和 \\(C\\)，並以各自的平均速率沿直路 \\(BC\\) 相向而行，他們會在何時相遇？\n\n（答案準確至最接近的分鐘。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-b320228be54ac97778ce58de.webp}",
+  "reference_answer": "(a) 是，道路 \\(AB\\) 與 \\(AC\\) 互相垂直。\n\n(b) 下午 3:34"
+ },
+ "C2B-09-S3-Q33": {
+  "language": "zh-HK",
+  "question": "俊軒和曉樂一起踏單車。他們同時離開點 \\(P\\)。俊軒以平均速率 \\(6 \\mathrm{ m/s}\\) 用 \\(55\\) 秒沿直線從 \\(P\\) 踏至 \\(Q\\)，而曉樂則以平均速率 \\(6.1 \\mathrm{ m/s}\\) 用 \\(55\\) 秒沿直線從 \\(P\\) 踏至 \\(R\\)。然後他們以各自的速率直接相向而行，並在 \\(5\\) 秒後相遇。\n\n\\includegraphics[width=265px]{consolidation-6f6f478a9c8c7115c32f26fc.webp}\n\n(a) 求 \\(QR\\) 的長度。\n\n(b) 證明 \\(\\triangle PQR\\) 是直角三角形。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=333px]{consolidation-6a3ff10dedf8e14f5f7bb5a8.webp}",
+  "reference_answer": "(a) \\(60.5 \\mathrm{ m}\\)\n\n(b) （證明：見解答。）"
+ },
+ "C2B-09-S3-Q34": {
+  "language": "zh-HK",
+  "question": "圖中所示為四邊形 \\(PQRS\\)，它是某直立稜柱的底。已知該稜柱的高為 \\(15 \\mathrm{ cm}\\)。求該稜柱的體積。\n\n\\includegraphics[width=234px]{consolidation-085e853caddead93f31314cb.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=333px]{consolidation-7184ac7da395e1015a76aeb4.webp}",
+  "reference_answer": "\\(432.9 \\mathrm{ cm}^3\\)"
+ },
+ "C2B-09-S3-Q35": {
+  "language": "zh-HK",
+  "question": "\\(A\\)、\\(B\\)、\\(C\\)、\\(D\\) 和 \\(E\\) 是平面上的五點。\n\n\\includegraphics[width=238px]{consolidation-79d70afcb95acd274e740ac1.webp}\n\n(a) 求五邊形 \\(ABCDE\\) 的周長。\n\n(b) 求五邊形 \\(ABCDE\\) 的面積。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-95699578133f4effa26e3c1a.webp}",
+  "reference_answer": "(a) \\(266 \\mathrm{ m}\\)\n\n(b) \\(3420 \\mathrm{ m}^2\\)"
+ },
+ "C2B-09-S3-Q36": {
+  "language": "zh-HK",
+  "question": "圖中所示為三角形公園 \\(PQR\\)，其中 \\(PQ = 117 \\mathrm{ m}\\)，\\(QR = 240 \\mathrm{ m}\\) 及 \\(RP = 267 \\mathrm{ m}\\)。\\(M\\) 是 \\(PQ\\) 的中點。\n\n\\includegraphics[width=206px]{consolidation-11ebae6fa02303521e8f8331.webp}\n\n(a) 求 \\(MR\\) 的長度。\n\n(b) \\(S\\) 是位於 \\(PR\\) 上的一點，使得 \\(MS \\perp PR\\)。求 \\(MS\\) 的長度。\n\n（答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-5aa7f611b318ecba9e7694c0.webp}",
+  "reference_answer": "(a) \\(247 \\mathrm{ m}\\)\n\n(b) \\(52.6 \\mathrm{ m}\\)"
+ },
+ "C2B-09-S3-Q37": {
+  "language": "zh-HK",
+  "question": "\\(\\triangle ABC\\) 的三條邊長分別為 \\(m^2 - n^2\\)、\\(2mn\\) 及 \\(m^2 + n^2\\)，其中 \\(m\\) 和 \\(n\\) 為正整數，且 \\(m > n\\)。\n\n(a) 證明 \\(\\triangle ABC\\) 是直角三角形。\n\n(b) 假設 \\(\\triangle PQR\\) 的三條邊長分別為 \\(6x\\)、\\(x^2 - 9\\) 及 \\(x^2 + 9\\)，其中 \\(x\\) 是大於 \\(3\\) 的整數。\n\n(i) \\(\\triangle PQR\\) 是否直角三角形？試解釋你的答案。\n\n(ii) 嘉欣聲稱 \\(\\triangle PQR\\) 的面積永遠不會小於 \\(90\\)。你是否同意？試解釋你的答案。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-06131af4b46102f9fb1bc72e.webp}",
+  "reference_answer": "(a) （證明：見解答。）\n\n(b)(i) 是，\\(\\triangle PQR\\) 是直角三角形。\n\n(b)(ii) 否，我不同意。當 \\(x = 4\\) 時，面積為 \\(84 < 90\\)。"
+ },
+ "C2B-09-S3-Q38": {
+  "language": "zh-HK",
+  "question": "以下哪一個\\textbf{不是}直角三角形？",
+  "options": {
+   "A": "\\includegraphics[width=102px]{consolidation-07719fdd33d7a6fe06e723b9.webp}",
+   "B": "\\includegraphics[width=136px]{consolidation-f9cccc8b21fe04a83d7eac4a.webp}",
+   "C": "\\includegraphics[width=108px]{consolidation-96b55a02f2b0e93c74c10b0d.webp}",
+   "D": "\\includegraphics[width=161px]{consolidation-777982161d16bd419f607031.webp}"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=333px]{consolidation-cc5f060a9a08246f0bd0cf8d.webp}",
+  "reference_answer": null
+ },
+ "C2B-09-S3-Q39": {
+  "language": "zh-HK",
+  "question": "在 \\(\\triangle ABC\\) 中，\\(AB = 8\\)，\\(BC = 17\\) 及 \\(AC = 15\\)。以下哪一項必定正確？\n\nI. \\(\\angle A = 90^\\circ\\)\n\nII. \\(\\angle A = \\angle B + \\angle C\\)\n\nIII. \\(\\triangle ABC\\) 的面積是 \\(60\\)。",
+  "options": {
+   "A": "只有 I 及 II",
+   "B": "只有 I 及 III",
+   "C": "只有 II 及 III",
+   "D": "I、II 及 III"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-1f143ecef98b517008b3874a.webp}",
+  "reference_answer": null
+ },
+ "C2B-09-S3-Q40": {
+  "language": "zh-HK",
+  "question": "圖中，\\(ABC\\) 是一條直線。若 \\(BC = 14 \\mathrm{ cm}\\)，\\(BD = 48 \\mathrm{ cm}\\)，\\(CD = 50 \\mathrm{ cm}\\) 及 \\(AD = 73 \\mathrm{ cm}\\)，則 \\(AB =\\)\n\n\\includegraphics[width=138px]{consolidation-93865f3595c717f6c68dc9ca.webp}",
+  "options": {
+   "A": "\\(50 \\mathrm{ cm}\\)",
+   "B": "\\(53 \\mathrm{ cm}\\)",
+   "C": "\\(55 \\mathrm{ cm}\\)",
+   "D": "\\(59 \\mathrm{ cm}\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-c7e94ccb07401242e6a7ca7e.webp}",
+  "reference_answer": null
+ },
+ "C2B-09-S3-Q41": {
+  "language": "zh-HK",
+  "question": "圖中所示為四邊形 \\(ABCD\\)。若 \\(AB = 89 \\mathrm{ cm}\\)，\\(BC = 15 \\mathrm{ cm}\\)，\\(CD = 36 \\mathrm{ cm}\\)，\\(AD = 80 \\mathrm{ cm}\\) 及 \\(\\angle ADB = 90^\\circ\\)，求四邊形 \\(ABCD\\) 的面積。\n\n\\includegraphics[width=156px]{consolidation-d2e9aa542e3d63fcfad75621.webp}",
+  "options": {
+   "A": "\\(1302 \\mathrm{ cm}^2\\)",
+   "B": "\\(1830 \\mathrm{ cm}^2\\)",
+   "C": "\\(2604 \\mathrm{ cm}^2\\)",
+   "D": "\\(3660 \\mathrm{ cm}^2\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-b82171a68cbf87793743566a.webp}",
+  "reference_answer": null
+ },
+ "C2B-09-S3-Q42": {
+  "language": "zh-HK",
+  "question": "圖中所示為梯形 \\(ABCD\\)，其中 \\(AD \\parallel BC\\)。若 \\(AB = 105 \\mathrm{ cm}\\)，\\(BC = 43 \\mathrm{ cm}\\)，\\(CD = 88 \\mathrm{ cm}\\) 及 \\(AD = 180 \\mathrm{ cm}\\)，求梯形 \\(ABCD\\) 的面積。\n\n\\includegraphics[width=265px]{consolidation-860f29fff95807a0d4054f94.webp}",
+  "options": {
+   "A": "\\(7520\\frac{20}{137} \\mathrm{ cm}^2\\)",
+   "B": "\\(8404 \\mathrm{ cm}^2\\)",
+   "C": "\\(9031\\frac{1}{2} \\mathrm{ cm}^2\\)",
+   "D": "無法確定。"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=330px]{consolidation-60c33c69e32e229797f46378.webp}",
+  "reference_answer": null
+ }
+}

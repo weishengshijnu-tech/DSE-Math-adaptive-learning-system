@@ -1,0 +1,198 @@
+{
+ "C3A-06-S1-Q1": {
+  "language": "zh-HK",
+  "question": "\\includegraphics[width=162px]{consolidation-2e147123a853a44496348e7b.webp}\n\n圖中，\\(D\\) 是 \\(AB\\) 上的一點，使 \\(CD\\) 為 \\(\\triangle ABC\\) 的中線。若 \\(AB = BC\\)、\\(AC = 14 \\text{ cm}\\) 及 \\(AD = 9 \\text{ cm}\\)，求 \\(\\triangle ABC\\) 的周界。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-dfef7fe4ab2b27846e7af6b3.webp}",
+  "reference_answer": "\\(50 \\text{ cm}\\)"
+ },
+ "C3A-06-S1-Q2": {
+  "language": "zh-HK",
+  "question": "\\includegraphics[width=177px]{consolidation-5be5d448116167d68cf28153.webp}\n\n圖中，\\(D\\) 是 \\(AC\\) 上的一點，使 \\(BD\\) 為 \\(\\triangle ABC\\) 的中線。已知 \\(\\triangle ABC\\) 的周界為 \\(33 \\text{ cm}\\)。若 \\(AC = BC\\) 及 \\(AB = 15 \\text{ cm}\\)，求 \\(AD\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-6e12fa34f80e8731f98f0676.webp}",
+  "reference_answer": "\\(4.5 \\text{ cm}\\)"
+ },
+ "C3A-06-S1-Q3": {
+  "language": "zh-HK",
+  "question": "圖中，\\(S\\) 是 \\(QR\\) 上的一點，使 \\(PS\\) 為 \\(\\triangle PQR\\) 的中線。若 \\(\\triangle PRS\\) 的面積為 \\(19\\text{ cm}^2\\)，求 \\(\\triangle PQR\\) 的面積。\n\n\\includegraphics[width=152px]{consolidation-4c2424ba73f49dae66dd17d1.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-d9f18c9af42cc6236c008c10.webp}",
+  "reference_answer": "\\(38\\text{ cm}^2\\)"
+ },
+ "C3A-06-S1-Q4": {
+  "language": "zh-HK",
+  "question": "圖中，\\(D\\) 是 \\(AB\\) 上的一點，使 \\(CD\\) 為 \\(\\triangle ABC\\) 的高。若 \\(BD = CD\\) 及 \\(\\angle BAC = 34^\\circ\\)，求 \\(\\angle ACB\\)。\n\n\\includegraphics[width=134px]{consolidation-ef02f8cbec7bb0af2222636e.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-49540b0a529066ebca6378eb.webp}",
+  "reference_answer": "\\(\\angle ACB = 101^\\circ\\)"
+ },
+ "C3A-06-S1-Q5": {
+  "language": "zh-HK",
+  "question": "圖中，\\(D\\) 是 \\(BC\\) 上的一點，使 \\(AD\\) 為 \\(\\triangle ABC\\) 的高。若 \\(AC = BC\\) 及 \\(\\angle BAD = 25^\\circ\\)，求 \\(\\angle ACB\\)。\n\n\\includegraphics[width=170px]{consolidation-83a88474e35ca5c4f138faaa.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-0b45d45f2253f51d29e790f3.webp}",
+  "reference_answer": "\\(\\angle ACB = 50^\\circ\\)"
+ },
+ "C3A-06-S1-Q6": {
+  "language": "zh-HK",
+  "question": "圖中，\\(D\\) 是 \\(AC\\) 上的一點，使 \\(BD\\) 為 \\(\\angle ABC\\) 的角平分線。若 \\(\\angle ACB = 65^\\circ\\) 及 \\(\\angle BAC = 77^\\circ\\)，求 \\(\\angle BDC\\)。\n\n\\includegraphics[width=168px]{consolidation-2ee5e018113f7b626845e1f9.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=303px]{consolidation-84e0db95e43d31b4b7bf597b.webp}",
+  "reference_answer": "\\(\\angle BDC = 96^\\circ\\)"
+ },
+ "C3A-06-S1-Q7": {
+  "language": "zh-HK",
+  "question": "圖中，\\(\\triangle PRS\\) 是等邊三角形。\\(T\\) 是 \\(QR\\) 上的一點，使 \\(PT\\) 為 \\(\\angle QPR\\) 的角平分線。若 \\(PS \\parallel QR\\) 及 \\(\\angle PTR = 92^\\circ\\)，求 \\(\\angle PQR\\)。\n\n\\includegraphics[width=182px]{consolidation-82a5b7837f5325a4a17dd25e.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=303px]{consolidation-3e01f8658d1b342ef0c189ba.webp}",
+  "reference_answer": "\\(\\angle PQR = 64^\\circ\\)"
+ },
+ "C3A-06-S1-Q8": {
+  "language": "zh-HK",
+  "question": "圖中，\\(AD\\) 是 \\(BC\\) 的垂直平分線。若 \\(AD = 24\\text{ cm}\\) 及 \\(BC = 20\\text{ cm}\\)，求 \\(AC\\)。\n\n\\includegraphics[width=161px]{consolidation-eefa348257bf62dbbcecb09d.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=272px]{consolidation-1074449d1f3e10be56e8cd72.webp}",
+  "reference_answer": "\\(AC = 26\\text{ cm}\\)"
+ },
+ "C3A-06-S1-Q9": {
+  "language": "zh-HK",
+  "question": "圖中，\\(D\\) 是 \\(BC\\) 上的一點，使 \\(AD\\) 為 \\(\\triangle ABC\\) 的高。\\(E\\) 是 \\(AC\\) 上的一點，使 \\(BE\\) 為 \\(\\angle ABC\\) 的角平分線。\\(AD\\) 與 \\(BE\\) 相交於點 \\(F\\)。若 \\(\\angle BAC = 71^\\circ\\) 及 \\(\\angle ACB = 47^\\circ\\)，求 \\(\\angle DFE\\)。\n\n\\includegraphics[width=164px]{consolidation-af244d5eba41a0cdcbb4f55d.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-ff926a31c32eba74bf42826b.webp}",
+  "reference_answer": "\\(\\angle DFE = 121^\\circ\\)"
+ },
+ "C3A-06-S1-Q10": {
+  "language": "zh-HK",
+  "question": "\\includegraphics[width=174px]{consolidation-cf1e2d79551eea6e018a564b.webp}\n\n圖中，\\(D\\) 是 \\(BC\\) 上的一點，使 \\(AD\\) 為 \\(\\triangle ABC\\) 的高。若 \\(AB\\) 為 \\(\\triangle ABC\\) 的高，證明 \\(\\angle ACB = \\angle BAD\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-6a34f7aec1c78f64daa2c0ac.webp}",
+  "reference_answer": "（證明：見解答。）"
+ },
+ "C3A-06-S1-Q11": {
+  "language": "zh-HK",
+  "question": "\\includegraphics[width=180px]{consolidation-eecfb2429bf1570062c5d621.webp}\n\n圖中，\\(D\\) 是 \\(BC\\) 上的一點，使 \\(AD\\) 為 \\(\\triangle ABC\\) 的中線。已知 \\(\\angle ABD = \\angle BAD\\)。證明 \\(AB\\) 為 \\(\\triangle ABC\\) 的高。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-6a90f28c014c855afd9e4dd3.webp}",
+  "reference_answer": "（證明：見解答。）"
+ },
+ "C3A-06-S1-Q12": {
+  "language": "zh-HK",
+  "question": "\\includegraphics[width=157px]{consolidation-6044ed4189c93a119fa66f35.webp}\n\n圖中，\\(AD \\parallel BC\\) 及 \\(AD = CD\\)。\n\n(a) 證明 \\(AC\\) 為 \\(\\angle BCD\\) 的角平分線。\n\n(b) 若 \\(\\angle ADC = 112^\\circ\\) 及 \\(\\angle BAC = 56^\\circ\\)，求 \\(\\angle ABC\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-770c56d871df9bb91be3629b.webp}",
+  "reference_answer": "(a) （證明：見解答。）\n\n(b) \\(\\angle ABC = 90^\\circ\\)"
+ },
+ "C3A-06-S1-Q13": {
+  "language": "zh-HK",
+  "question": "\\includegraphics[width=101px]{consolidation-96084dbbd109446d3a35b524.webp}\n\n圖中，\\(\\triangle ABC\\) 是直角三角形，其中 \\(\\angle ACB = 90^\\circ\\)。\\(D\\) 是 \\(AB\\) 上的一點，使 \\(\\triangle BDC\\) 為等邊三角形。\\(CD\\) 是否 \\(\\triangle ABC\\) 的中線？試解釋你的答案。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=348px]{consolidation-a76ee755bbb867e78bca9c7d.webp}",
+  "reference_answer": "是，\\(CD\\) 是 \\(\\triangle ABC\\) 的中線（因為 \\(AD = CD = BD\\)）。"
+ },
+ "C3A-06-S1-Q14": {
+  "language": "zh-HK",
+  "question": "\\includegraphics[width=201px]{consolidation-b61787d85b4fe80261a02e66.webp}\n\n圖中，\\(D\\) 是 \\(AC\\) 上的一點，使 \\(BD\\) 為 \\(\\angle ABC\\) 的角平分線。已知 \\(AC = BC\\) 及 \\(BD = CD\\)。證明 \\(\\triangle ABD\\) 是等腰三角形。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=341px]{consolidation-483914a424e6598a24bed905.webp}",
+  "reference_answer": "（證明：見解答。）"
+ },
+ "C3A-06-S1-Q15": {
+  "language": "zh-HK",
+  "question": "\\includegraphics[width=139px]{consolidation-cb5073ec73f652f673ee33a8.webp}\n\n圖中，\\(AC\\) 與 \\(DF\\) 相交於 \\(E\\)。\\(B\\) 是 \\(DF\\) 上的一點，使 \\(BE = DE\\) 及 \\(AD \\parallel BC\\)。\n\n(a) 證明 \\(\\triangle AED \\cong \\triangle CEB\\)。\n\n(b) 證明 \\(EF\\) 為 \\(\\triangle AFC\\) 的中線。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=325px]{consolidation-ce5a0532fba966f15aa4ee57.webp}",
+  "reference_answer": "(a) （證明：見解答。）\n\n(b) （證明：見解答。）"
+ },
+ "C3A-06-S1-Q16": {
+  "language": "zh-HK",
+  "question": "\\includegraphics[width=162px]{consolidation-84db624bdd4caa0c96d97fdd.webp}\n\n圖中，\\(D\\) 是 \\(AC\\) 上的一點，使 \\(BD\\) 為 \\(\\angle ABC\\) 的角平分線。已知 \\(\\angle ADB = \\angle CDB\\)。證明 \\(BD\\) 為 \\(AC\\) 的垂直平分線。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-84efc5b4ee963d8e45f87284.webp}",
+  "reference_answer": "（證明：見解答。）"
+ },
+ "C3A-06-S1-Q17": {
+  "language": "zh-HK",
+  "question": "\\includegraphics[width=180px]{consolidation-87016d855ad767abd46e5b8d.webp}\n\n圖中，\\(D\\) 是 \\(AB\\) 上的一點，使 \\(CD\\) 為 \\(\\angle ACB\\) 的角平分線。\\(E\\) 是 \\(BC\\) 上的一點，使 \\(AE\\) 為 \\(\\triangle ABC\\) 的高。\\(AE\\) 與 \\(CD\\) 相交於 \\(F\\)。已知 \\(\\angle ABC = 57^\\circ\\) 及 \\(\\angle AFC = 124^\\circ\\)，求 \\(\\angle BAC\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-bd22f7c8351d0ac017257ed3.webp}",
+  "reference_answer": "\\(\\angle BAC = 55^\\circ\\)"
+ },
+ "C3A-06-S1-Q18": {
+  "language": "zh-HK",
+  "question": "\\includegraphics[width=178px]{consolidation-adabe041c76b58f465d06dc9.webp}\n\n圖中，\\(D\\) 是 \\(AB\\) 上的一點，使 \\(CD\\) 為 \\(\\angle ACB\\) 的角平分線。\\(E\\) 是 \\(BC\\) 上的一點，使 \\(\\angle BDE = 46^\\circ\\)。若 \\(\\angle ACD = 37^\\circ\\) 及 \\(\\angle BAC = 62^\\circ\\)，\\(DE\\) 是否 \\(\\triangle BCD\\) 的高？試解釋你的答案。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-66a1e5a8a963c73f61ba35a2.webp}",
+  "reference_answer": "是，\\(DE\\) 是 \\(\\triangle BCD\\) 的高（因為 \\(\\angle DEC = 90^\\circ\\)）。"
+ },
+ "C3A-06-S1-Q19": {
+  "language": "zh-HK",
+  "question": "\\includegraphics[width=183px]{consolidation-62055feeae49e58031625e11.webp}\n\n圖中，\\(AD\\) 與 \\(BD\\) 分別為 \\(\\angle BAC\\) 及 \\(\\angle ABC\\) 的角平分線。若 \\(\\angle ACB = 48^\\circ\\)，求 \\(\\angle ADB\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-d28846a5e1849dcc15fc7fe2.webp}",
+  "reference_answer": "\\(\\angle ADB = 114^\\circ\\)"
+ },
+ "C3A-06-S1-Q20": {
+  "language": "zh-HK",
+  "question": "圖中，\\(AB\\) 為 \\(\\triangle ABC\\) 的高。\\(D\\) 與 \\(E\\) 分別是 \\(AC\\) 與 \\(BC\\) 上的點，使 \\(DE\\) 為 \\(AC\\) 的垂直平分線。\n\n\\includegraphics[width=154px]{consolidation-4706054a06b9a54a42b47738.webp}\n\n(a) 證明 \\(AE = CE\\)。\n\n(b) 若 \\(\\angle AEC = 122^\\circ\\)，求 \\(\\angle BAC\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-733ea505e7480539109cd20d.webp}",
+  "reference_answer": "(a) （證明：見解答。）\n\n(b) \\(\\angle BAC = 61^\\circ\\)"
+ },
+ "C3A-06-S1-Q21": {
+  "language": "zh-HK",
+  "question": "圖中，\\(D\\) 是 \\(AB\\) 上的一點，使 \\(CD\\) 為 \\(\\angle ACB\\) 的角平分線。\\(E\\) 是 \\(AC\\) 上的一點，使 \\(CE = DE\\)。已知 \\(AD = CD\\)。證明 \\(\\triangle ADE \\sim \\triangle CBD\\)。\n\n\\includegraphics[width=167px]{consolidation-6f8e51726d1d355d49349e91.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=326px]{consolidation-d424adf227bc991724fc4f52.webp}",
+  "reference_answer": "（證明：見解答。）"
+ },
+ "C3A-06-S1-Q22": {
+  "language": "zh-HK",
+  "question": "圖中，\\(E\\) 是 \\(AB\\) 上的一點，使 \\(AD \\parallel EC\\)。\\(BD\\) 與 \\(CE\\) 相交於 \\(F\\)。已知 \\(AB = BD\\) 及 \\(\\angle ABC = \\angle BDC\\)。證明 \\(CE\\) 為 \\(\\angle BCD\\) 的角平分線。\n\n\\includegraphics[width=137px]{consolidation-0ee58698f8f38163fea23ff6.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=326px]{consolidation-80907b897873472f609000f6.webp}",
+  "reference_answer": "（證明：見解答。）"
+ },
+ "C3A-06-S1-Q23": {
+  "language": "zh-HK",
+  "question": "圖中，\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\)。已知 \\(AB = AD\\) 及 \\(AE\\) 為 \\(\\triangle BAD\\) 的中線。\\(\\triangle BCD\\) 是否等腰三角形？試解釋你的答案。\n\n\\includegraphics[width=140px]{consolidation-616691e40e0f440cec9880d4.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-e4ed3abfdffcbd85371fd758.webp}",
+  "reference_answer": "是，\\(\\triangle BCD\\) 是等腰三角形（因為 \\(CB = CD\\)）。"
+ },
+ "C3A-06-S1-Q24": {
+  "language": "zh-HK",
+  "question": "圖中，\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\)。已知 \\(\\angle ACB = \\angle CAB\\) 及 \\(AC\\) 為 \\(BD\\) 的垂直平分線。若 \\(AC = 32\\text{ cm}\\) 及 \\(BD = 60\\text{ cm}\\)，求四邊形 \\(ABCD\\) 的周界。\n\n\\includegraphics[width=166px]{consolidation-2abb6e581ee1f11d8e58a4f1.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-b6f08ed8fbdaec819b40bf9a.webp}",
+  "reference_answer": "\\(136\\text{ cm}\\)"
+ },
+ "C3A-06-S1-Q25": {
+  "language": "zh-HK",
+  "question": "圖中，\\(D\\) 是 \\(\\triangle ABC\\) 內的一點，使 \\(AD = BD\\)。已知 \\(AC = BC\\)。\n\n\\includegraphics[width=150px]{consolidation-2690d9a3b5c90d5ea6fe1f17.webp}\n\n(a) 證明 \\(CD\\) 為 \\(\\angle ACB\\) 的角平分線。\n\n(b) 假設 \\(\\angle ACB = 36^\\circ\\) 及 \\(\\angle ADC = 122^\\circ\\)。求 \\(\\angle ABD\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-da20945adf18d71c74142e74.webp}",
+  "reference_answer": "(a) （證明：見解答。）\n\n(b) \\(\\angle ABD = 32^\\circ\\)"
+ },
+ "C3A-06-S1-Q26": {
+  "language": "zh-HK",
+  "question": "圖中，\\(ABC\\) 與 \\(CFD\\) 是直線。\\(BE\\) 與 \\(BF\\) 分別為 \\(\\angle ABD\\) 及 \\(\\angle CBD\\) 的角平分線。已知 \\(BE \\parallel CD\\)。證明 \\(BF\\) 為 \\(CD\\) 的垂直平分線。\n\n\\includegraphics[width=170px]{consolidation-16bdb0c3b55a27ac300ebd4b.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=341px]{consolidation-1af539b2dea8dd46d06ab34b.webp}",
+  "reference_answer": "（證明：見解答。）"
+ },
+ "C3A-06-S1-Q27": {
+  "language": "zh-HK",
+  "question": "圖中所示為 \\(\\triangle ABC\\)。\\(D\\) 與 \\(E\\) 分別是 \\(AC\\) 與 \\(BC\\) 上的點，使 \\(DE\\) 為 \\(AC\\) 的垂直平分線。已知 \\(CE = 75\\text{ cm}\\) 及 \\(DE = 45\\text{ cm}\\)。\n\n\\includegraphics[width=161px]{consolidation-c5c8e6ee5df2b81ecd4e29fb.webp}\n\n(a) 求 \\(AC\\)。\n\n(b) 假設 \\(AB\\) 為 \\(\\triangle ABC\\) 的高。求 \\(BE\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-e48fd11aff65b8d1f6f11d8a.webp}",
+  "reference_answer": "(a) \\(AC = 120\\text{ cm}\\)\n\n(b) \\(BE = 21\\text{ cm}\\)"
+ },
+ "C3A-06-S1-Q28": {
+  "language": "zh-HK",
+  "question": "圖中，\\(AB = BC = CD\\)。\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\)。已知 \\(BD\\) 為 \\(\\angle ABC\\) 的角平分線。\n\n\\includegraphics[width=158px]{consolidation-9c6c30e3264381cd899c440b.webp}\n\n(a) 證明 \\(AC\\) 為 \\(\\angle BCD\\) 的角平分線。\n\n(b) 有人聲稱 \\(ABCD\\) 是菱形。你是否同意？試解釋你的答案。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-c9015afa7014a1601735f2d5.webp}",
+  "reference_answer": "(a) （證明：見解答。）\n\n(b) 是，我同意：\\(ABCD\\) 是菱形（\\(AB = BC = CD = DA\\)）。"
+ }
+}

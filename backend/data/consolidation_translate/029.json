@@ -1,0 +1,147 @@
+{
+ "C1B-12-S2-Q29": {
+  "language": "en",
+  "question": "The following are the monthly salaries (in \\$) of the employees of two companies:\n\n\\textbf{Company \\(P\\)}\n\n\\begin{tabular}{|c|c|c|c|}\\hline \\(18\\,000\\) & \\(18\\,000\\) & \\(23\\,000\\) & \\(14\\,000\\) \\\\ \\hline \\(26\\,000\\) & \\(33\\,000\\) & \\(15\\,000\\) & \\(18\\,000\\) \\\\ \\hline \\(19\\,000\\) & \\(45\\,000\\) & \\(32\\,000\\) & \\(15\\,000\\) \\\\ \\hline \\(18\\,000\\) & \\(17\\,000\\) & \\(25\\,000\\) & \\(26\\,000\\) \\\\ \\hline \\(12\\,000\\) & \\(15\\,000\\) & \\(12\\,000\\) & \\(26\\,000\\) \\\\ \\hline\\end{tabular}\n\n\\textbf{Company \\(Q\\)}\n\n\\begin{tabular}{|c|c|c|c|}\\hline \\(9000\\) & \\(16\\,000\\) & \\(14\\,000\\) & \\(12\\,000\\) \\\\ \\hline \\(9000\\) & \\(10\\,000\\) & \\(9000\\) & \\(13\\,000\\) \\\\ \\hline \\(16\\,000\\) & \\(15\\,000\\) & \\(62\\,000\\) & \\(14\\,000\\) \\\\ \\hline \\(18\\,000\\) & \\(16\\,000\\) & \\(8000\\) & \\(9000\\) \\\\ \\hline \\(11\\,000\\) & \\(19\\,000\\) & \\(12\\,000\\) & \\(58\\,000\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a back-to-back stem-and-leaf diagram to represent the above data.\n\n(b) For each company, find the percentage of the employees whose monthly salaries are higher than \\$40 000.\n\n(c) Ho-yi claims that the monthly salaries of the employees of company \\(Q\\) are generally higher than those of the employees of company \\(P\\). Do you agree? Explain your answer.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-3edfa467141868673dc3c661.webp}",
+  "reference_answer": "(a) (See the figure in the solution)\n\n(b) Company \\(P\\): \\(5\\%\\); Company \\(Q\\): \\(10\\%\\)\n\n(c) Disagree with the claim. The monthly salaries of the employees of company \\(P\\) are generally higher than those of the employees of company \\(Q\\)."
+ },
+ "C1B-12-S2-Q30": {
+  "language": "en",
+  "question": "The following are the scores (in marks) of the participants in an inter-team competition. The organiser will also present individual awards to the three participants with the highest scores.\n\n\\textbf{Red team}\n\n\\begin{tabular}{|c|c|c|c|}\\hline \\(78\\) & \\(76\\) & \\(70\\) & \\(65\\) \\\\ \\hline \\(68\\) & \\(59\\) & \\(72\\) & \\(86\\) \\\\ \\hline \\(85\\) & \\(84\\) & \\(69\\) & \\(77\\) \\\\ \\hline \\(78\\) & \\(69\\) & \\(68\\) & \\(88\\) \\\\ \\hline \\(87\\) & \\(71\\) & \\(81\\) & \\(85\\) \\\\ \\hline\\end{tabular}\n\n\\textbf{Green team}\n\n\\begin{tabular}{|c|c|c|c|}\\hline \\(54\\) & \\(42\\) & \\(43\\) & \\(51\\) \\\\ \\hline \\(60\\) & \\(62\\) & \\(36\\) & \\(35\\) \\\\ \\hline \\(41\\) & \\(49\\) & \\(50\\) & \\(44\\) \\\\ \\hline \\(98\\) & \\(62\\) & \\(68\\) & \\(96\\) \\\\ \\hline \\(37\\) & \\(42\\) & \\(93\\) & \\(66\\) \\\\ \\hline\\end{tabular}\n\n(a) Construct a back-to-back stem-and-leaf diagram to represent the above data.\n\n(b) For each team, find the percentage of the participants who scored not less than \\(70\\) marks.\n\n(c) Which team's participants receive more awards?\n\n(d) Which team has a better overall performance? Explain your answer.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-199b449db76343cbbaec4dd8.webp}",
+  "reference_answer": "(a) (See the figure in the solution)\n\n(b) Red team: \\(70\\%\\); Green team: \\(15\\%\\)\n\n(c) The participants of the green team receive more awards (the three highest scores, \\(98\\), \\(96\\) and \\(93\\), are all obtained by participants of the green team)\n\n(d) The red team has a better overall performance."
+ },
+ "C1B-12-S2-Q31": {
+  "language": "en",
+  "question": "The following stem-and-leaf diagram shows the scores (in marks) of a group of teenagers in a psychological test:\n\n\\textbf{Scores of a group of teenagers in a psychological test}\n\n\\begin{tabular}{r|l}Stem (\\(10\\) marks) & Leaf (\\(1\\) mark) \\\\ \\hline \\(5\\) & \\(3\\ 5\\ 8\\) \\\\ \\(6\\) & \\(0\\ 1\\ 5\\ a\\ 7\\) \\\\ \\(7\\) & \\(0\\ b\\ 3\\ 7\\ 8\\ 9\\) \\\\ \\(8\\) & \\(4\\ 6\\ 6\\ 9\\) \\\\ \\(9\\) & \\(b\\ a\\) \\end{tabular}\n\n(a) Write down all possible values of \\(a\\) and \\(b\\).\n\n(b) The teenagers in the group can be divided into \\(5\\) categories according to their scores, as shown in the table below:\n\n\\begin{tabular}{|c|c|}\\hline Category & Score (marks) \\\\ \\hline \\(A\\) & \\(60\\) or below \\\\ \\hline \\(B\\) & \\(61 - 70\\) \\\\ \\hline \\(C\\) & \\(71 - 80\\) \\\\ \\hline \\(D\\) & \\(81 - 90\\) \\\\ \\hline \\(E\\) & \\(91\\) or above \\\\ \\hline\\end{tabular}\n\nConstruct a pie chart to represent the classification of the teenagers.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=299px]{consolidation-861c8e4532f374af37dd10d1.webp}",
+  "reference_answer": "(a) \\(a = 5\\), \\(6\\) or \\(7\\); \\(b = 0\\), \\(1\\), \\(2\\) or \\(3\\)\n\n(b) (See the figure in the solution)\n\nCase 1 (\\(b = 1\\), \\(2\\) or \\(3\\)): A \\(20\\%\\), B \\(25\\%\\), C \\(25\\%\\), D \\(20\\%\\), E \\(10\\%\\)\n\nCase 2 (\\(b = 0\\)): A \\(20\\%\\), B \\(30\\%\\), C \\(20\\%\\), D \\(25\\%\\), E \\(5\\%\\)"
+ },
+ "C1B-12-S2-Q32": {
+  "language": "en",
+  "question": "The following back-to-back stem-and-leaf diagram shows the time spent by \\(20\\) students on reading and on playing video games in a certain month:\n\n\\textbf{Time spent by \\(20\\) students on reading and on playing video games in a certain month}\n\n\\begin{tabular}{r|c|l}Reading leaf (\\(1\\) hour) & Stem (\\(10\\) hours) & Playing video games leaf (\\(1\\) hour) \\\\ \\hline \\(9\\ 8\\ 8\\ 6\\ 5\\ 3\\ 2\\) & \\(0\\) & \\(1\\ 6\\ 9\\) \\\\ \\(9\\ 8\\ 7\\ 7\\ 6\\ 4\\ 2\\ 2\\ 1\\ 1\\) & \\(1\\) & \\(0\\ 1\\ 8\\ 9\\) \\\\ \\(8\\ 0\\) & \\(2\\) & \\(1\\ 4\\ 5\\ 5\\ 6\\ 8\\ 9\\) \\\\ \\(6\\) & \\(3\\) & \\(0\\ 1\\ 1\\ 4\\ 5\\ 5\\) \\end{tabular}\n\n(a) Find the maximum and the minimum time spent by the students on the following activities.\n\n(i) Reading\n\n(ii) Playing video games\n\n(b) Cindy claims that most students spend more time on playing video games than on reading. Hung-ming claims that most students spend more time on reading than on playing video games. Whose claim do you agree with? Or do you disagree with both claims? Explain your answer.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-612776b3257da652e349723e.webp}",
+  "reference_answer": "(a)(i) Maximum \\(36\\) hours, minimum \\(2\\) hours\n\n(a)(ii) Maximum \\(35\\) hours, minimum \\(1\\) hour\n\n(b) Disagree with both claims. A back-to-back stem-and-leaf diagram cannot clearly show the time spent by an individual student on reading and on playing video games."
+ },
+ "C1B-12-S2-Q33": {
+  "language": "en",
+  "question": "The following back-to-back stem-and-leaf diagram shows the ratings given by players before and after an update of a game. The higher the rating, the higher the satisfaction of the players.\n\n\\textbf{Ratings given by players for a certain game}\n\n\\begin{tabular}{r|c|l}Leaf before update (\\(0.1\\) marks) & Stem (\\(1\\) mark) & Leaf after update (\\(0.1\\) marks) \\\\ \\hline \\(a\\ 4\\) & \\(4\\) & \\(b\\) \\\\ \\(9\\ 8\\ b\\ 5\\ 3\\) & \\(5\\) & \\(3\\ 4\\ 6\\) \\\\ \\(8\\ 7\\ 6\\ 6\\ 4\\ 2\\ 1\\ 0\\) & \\(6\\) & \\(0\\ 2\\ 2\\ 3\\ 5\\ a\\) \\\\ \\(a\\ b\\ 6\\ 2\\) & \\(7\\) & \\(1\\ b\\ 7\\ 8\\ 9\\ 9\\) \\\\ \\(9\\) & \\(8\\) & \\(a\\ 8\\ 8\\ 9\\) \\end{tabular}\n\n(a) List all possible combinations of \\(a\\) and \\(b\\).\n\n(b) Find the minimum possible value of the difference between the highest and the lowest ratings after the game is updated.\n\n(c) Find the percentage of the players who gave a rating higher than \\(7.5\\) marks in the following situations.\n\n(i) Before the game is updated\n\n(ii) After the game is updated\n\n(d) The game developer claims that the update of the game generally improved the satisfaction of the players. Do you agree? Explain your answer.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-272b522c3c546dda1b354bfe.webp}",
+  "reference_answer": "(a) \\(a = 6, b = 6\\); \\(a = 7, b = 6\\); \\(a = 7, b = 7\\); \\(a = 8, b = 6\\); \\(a = 8, b = 7\\)\n\n(b) \\(4.2\\) marks\n\n(c)(i) \\(20\\%\\)\n\n(c)(ii) \\(45\\%\\)\n\n(d) Agree with the claim."
+ },
+ "C1B-12-S2-Q34": {
+  "language": "en",
+  "question": "The following stem-and-leaf diagram shows the ages of the members of a committee:\n\n\\textbf{Ages of the members of a committee}\n\n\\begin{tabular}{r|l}Stem (\\(10\\) years) & Leaf (\\(1\\) year) \\\\ \\hline \\(2\\) & \\(a\\ b\\) \\\\ \\(b\\) & \\(0\\ 4\\ 5\\ 8\\) \\\\ \\(4\\) & \\(2\\ 6\\ 6\\) \\\\ \\(5\\) & \\(c\\) \\end{tabular}\n\nIt is known that the difference between the ages of the oldest and the youngest members of the committee is \\(28\\) years.\n\n(a) List all possible combinations of \\(a\\) and \\(c\\).\n\n(b) Find the percentage of the members who are older than \\(40\\) years.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-4874720fb1377f9db3628698.webp}",
+  "reference_answer": "(a) \\(a = 2,\\ c = 0\\) and \\(a = 3,\\ c = 1\\)\n\n(b) \\(40\\%\\)"
+ },
+ "C1B-12-S2-Q35": {
+  "language": "en",
+  "question": "The following back-to-back stem-and-leaf diagram shows the ages of the members of a choir:\n\n\\textbf{Ages of the members of a choir}\n\n\\begin{tabular}{r|c|l}Male member leaf (\\(1\\) year) & Stem (\\(10\\) years) & Female member leaf (\\(1\\) year) \\\\ \\hline \\(8\\ 8\\) & \\(1\\) & \\(8\\ 9\\) \\\\ \\(8\\ 4\\ 1\\ 0\\) & \\(2\\) & \\(0\\ 5\\ 5\\ 7\\ 8\\) \\\\ \\(4\\ 2\\ 2\\) & \\(3\\) & \\(4\\ 6\\) \\\\ \\(5\\) & \\(4\\) & \\(1\\) \\end{tabular}\n\nNow one male member and one female member are selected to sing in a duet. How many combinations are there such that the difference between the ages of the two selected members is \\(20\\) years or more?",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-00bdd3469d91e2e55b688cf2.webp}",
+  "reference_answer": "\\(9\\) ways"
+ },
+ "C1B-12-S2-Q36": {
+  "language": "en",
+  "question": "The following bar chart shows the numbers of views of \\(6\\) videos on a social networking website. Which of the following must be true?\n\n\\includegraphics[width=318px]{consolidation-90ff4a94a0b503f3172caa82.webp}\n\n\\(\\mathrm{I}\\). The number of views of video \\(D\\) is twice that of video \\(E\\).\n\n\\(\\mathrm{II}\\). The number of views of video \\(F\\) is greater than that of video \\(A\\).\n\n\\(\\mathrm{III}\\). The numbers of views of more than half of the videos are greater than \\(40\\,000\\).\n\n(Words in the figure: 6段影片的點擊播放次數 = Number of views of the 6 videos; 點擊播放次數 = Number of views; 影片 = Video)",
+  "options": {
+   "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+   "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+   "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+   "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=335px]{consolidation-136104f942144efbdc320b6a.webp}",
+  "reference_answer": null
+ },
+ "C1B-12-S2-Q37": {
+  "language": "en",
+  "question": "The following pie chart shows the distribution of the grades obtained by students in a Mathematics examination. It is known that \\(40\\) students obtained Grade \\(A\\). Which of the following must be true?\n\n\\includegraphics[width=251px]{consolidation-3fcbce83fbda506125115653.webp}\n\n\\(\\mathrm{I}\\). \\(480\\) students took the examination.\n\n\\(\\mathrm{II}\\). \\(80\\) students obtained Grade \\(D\\).\n\n\\(\\mathrm{III}\\). More than \\(90\\%\\) of the students obtained Grade \\(D\\) or above.\n\n(Words in the figure: 數學科考試中學生獲得的等級分佈 = Distribution of grades obtained by students in the Mathematics examination; E 或 F = E or F)",
+  "options": {
+   "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+   "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+   "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+   "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=289px]{consolidation-1a7eab23211280ec3797243f.webp}",
+  "reference_answer": null
+ },
+ "C1B-12-S2-Q38": {
+  "language": "en",
+  "question": "The following line graph shows the closing prices of a certain stock over the past \\(5\\) days. Which of the following must be true?\n\n\\includegraphics[width=315px]{consolidation-a9ef56bce5de9ba7f7feb76c.webp}\n\n\\(\\mathrm{I}\\). The rise in the closing price of the stock was the greatest on Wednesday.\n\n\\(\\mathrm{II}\\). The percentage decrease in the closing price of the stock was the greatest on Friday.\n\n\\(\\mathrm{III}\\). The overall percentage change in the closing price of the stock from Monday to Friday was \\(-50\\%\\).\n\n(Words in the figure: 某股票在過去 5 天的收市價 = Closing prices of a certain stock over the past 5 days; 收市價 = Closing price; 星期 = Day of the week; 一 = Monday; 二 = Tuesday; 三 = Wednesday; 四 = Thursday; 五 = Friday)",
+  "options": {
+   "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+   "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+   "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+   "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-252c97418654ab10f76bc014.webp}",
+  "reference_answer": null
+ },
+ "C1B-12-S2-Q39": {
+  "language": "en",
+  "question": "Car \\(A\\) and car \\(B\\) start travelling from the same point on a straight road at \\(1\\) p.m. The following statistical graph shows the distances travelled by the two cars between \\(1\\) p.m. and \\(5\\) p.m. Which of the following must be true?\n\n\\includegraphics[width=346px]{consolidation-4b29c0874c982128661f0766.webp}\n\n\\(\\mathrm{I}\\). The average speed of car \\(B\\) between \\(1\\) p.m. and \\(3\\) p.m. is \\(75\\ \\text{km/h}\\).\n\n\\(\\mathrm{II}\\). Car \\(B\\) remains stationary between \\(3\\) p.m. and \\(5\\) p.m.\n\n\\(\\mathrm{III}\\). Car \\(A\\) and car \\(B\\) meet at \\(4\\) p.m.\n\n(Words in the figure: 兩輛汽車在下午1時至下午5時期間的行駛距離 = Distances travelled by the two cars between 1 p.m. and 5 p.m.; 離開距離 = Distance from the starting point; 時間 = Time; 汽車 = Car; 下午 = p.m.; 時 = o'clock)",
+  "options": {
+   "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+   "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+   "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+   "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-3d1a32c64abad47fb0bcd80c.webp}",
+  "reference_answer": null
+ },
+ "C1B-12-S2-Q40": {
+  "language": "en",
+  "question": "The following back-to-back stem-and-leaf diagram shows the pocket money spent by some students of classes \\(1A\\) and \\(1B\\) last week:\n\n\\textbf{Pocket money spent by students last week}\n\n\\begin{tabular}{r|c|l}Class \\(1A\\) leaf (\\$\\(10\\)) & Stem (\\$\\(100\\)) & Class \\(1B\\) leaf (\\$\\(10\\)) \\\\ \\hline \\(4\\ 2\\ 1\\) & \\(4\\) & \\(8\\) \\\\ \\(8\\ 6\\ 5\\ 4\\ 0\\) & \\(5\\) & \\(3\\ 4\\ 8\\ 9\\) \\\\ \\(2\\ 1\\) & \\(6\\) & \\(3\\ 4\\ 5\\) \\\\  & \\(7\\) & \\(0\\ 8\\) \\end{tabular}\n\nWhat percentage of the above students spent at least \\$550 of pocket money last week?",
+  "options": {
+   "A": "\\(40\\%\\)",
+   "B": "\\(50\\%\\)",
+   "C": "\\(60\\%\\)",
+   "D": "\\(70\\%\\)"
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-33a41d33c948694d3e83a7b7.webp}",
+  "reference_answer": null
+ },
+ "C1B-12-S2-Q41": {
+  "language": "en",
+  "question": "The following stem-and-leaf diagram shows the distribution of the number of hours spent on transport by \\(20\\) respondents in a certain month:\n\n\\textbf{Number of hours spent on transport by \\(20\\) respondents in a certain month}\n\n\\begin{tabular}{r|l}Stem (\\(10\\) hours) & Leaf (\\(1\\) hour) \\\\ \\hline \\(2\\) & \\(a\\ 1\\ 9\\) \\\\ \\(3\\) & \\(3\\ b\\ 4\\ 6\\ 7\\ 9\\ 9\\) \\\\ \\(4\\) & \\(0\\ a\\ a\\ b\\ 4\\) \\\\ \\(5\\) & \\(4\\ 5\\ 7\\ 8\\ 8\\) \\end{tabular}\n\nWhat percentage of the respondents spent more than \\(42\\) hours on transport in that month?",
+  "options": {
+   "A": "\\(30\\%\\)",
+   "B": "\\(35\\%\\)",
+   "C": "\\(40\\%\\)",
+   "D": "\\(45\\%\\)"
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-cc9760d844ae4ccb18bc7e40.webp}",
+  "reference_answer": null
+ },
+ "C1B-12-S2-Q42": {
+  "language": "en",
+  "question": "The following back-to-back stem-and-leaf diagram shows the amounts spent on online shopping by the respondents in a survey on online shopping in a certain month:\n\n\\textbf{Amounts spent on online shopping by the respondents in a certain month}\n\n\\begin{tabular}{r|c|l}Male respondent leaf (\\$\\(100\\)) & Stem (\\$\\(1000\\)) & Female respondent leaf (\\$\\(100\\)) \\\\ \\hline \\(3\\ 2\\ 0\\) & \\(1\\) & \\(8\\) \\\\ \\(9\\ 7\\ 6\\ 5\\ 5\\) & \\(2\\) & \\(2\\ 3\\ 8\\) \\\\ \\(1\\ 0\\) & \\(3\\) & \\(0\\ 1\\ 5\\ 9\\) \\\\  & \\(4\\) & \\(5\\ 9\\) \\end{tabular}\n\nWhich of the following must be true?\n\n\\(\\mathrm{I}\\). Female respondents generally spent more on online shopping than male respondents.\n\n\\(\\mathrm{II}\\). \\(60\\%\\) of the female respondents spent at least \\$3000 on online shopping in that month.\n\n\\(\\mathrm{III}\\). \\(60\\%\\) of the respondents spent more than \\$2500 on online shopping in that month.",
+  "options": {
+   "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only",
+   "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only",
+   "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only",
+   "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)"
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-8b0c796508f8c397dc919757.webp}",
+  "reference_answer": null
+ },
+ "C1B-12-S2-Q43": {
+  "language": "en",
+  "question": "The following bar chart shows the favourite subjects of a group of students.\n\n\\includegraphics[width=287px]{consolidation-ae9fb3f824f931fdadaa85c6.webp}\n\nWhich of the following pie charts can represent the distribution of the favourite subjects of the group of students?\n\n(Words in the figure: 科目 = Subject; 學生數目 = Number of students)",
+  "options": {
+   "A": "\\includegraphics[width=158px]{consolidation-b9ff42f0efe413dac89cd23c.webp}",
+   "B": "\\includegraphics[width=158px]{consolidation-2fe92c14aff8cdf6471ba8f8.webp}",
+   "C": "\\includegraphics[width=158px]{consolidation-667a5ba09f9cb340cb98ceb9.webp}",
+   "D": "\\includegraphics[width=158px]{consolidation-1e5783f5b200a84f24183929.webp}"
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=342px]{consolidation-4f863af08f9da445d4a0fce4.webp}",
+  "reference_answer": null
+ }
+}

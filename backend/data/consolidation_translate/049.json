@@ -1,0 +1,198 @@
+{
+ "C2B-12-S3-Q1": {
+  "language": "zh-HK",
+  "question": "下圖所示為一個直圓柱體。求該圓柱體的體積和總表面積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=112px]{consolidation-1dec7284c028db68018dca70.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=289px]{consolidation-9a2ab637333826bc52ce1d37.webp}",
+  "reference_answer": "體積 \\(= 160\\pi\\mathrm{ cm}^3\\)\n\n總表面積 \\(= 112\\pi\\mathrm{ cm}^2\\)"
+ },
+ "C2B-12-S3-Q2": {
+  "language": "zh-HK",
+  "question": "下圖所示為一個直圓柱體。求該圓柱體的體積和總表面積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=111px]{consolidation-b3e89bd6b6f3fd79f5b77f23.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=289px]{consolidation-c3fdcb3c669bb9132c0c9128.webp}",
+  "reference_answer": "體積 \\(= 12\\pi\\mathrm{ cm}^3\\)\n\n總表面積 \\(= 20\\pi\\mathrm{ cm}^2\\)"
+ },
+ "C2B-12-S3-Q3": {
+  "language": "zh-HK",
+  "question": "求圖中圓柱體的體積和總表面積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=167px]{consolidation-e8ef14a3351e49ae263e2311.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=289px]{consolidation-251d725d17f2b1f237729b99.webp}",
+  "reference_answer": "體積 \\(= 225\\pi \\mathrm{cm}^3\\)\n\n總表面積 \\(= 168\\pi \\mathrm{cm}^2\\)"
+ },
+ "C2B-12-S3-Q4": {
+  "language": "zh-HK",
+  "question": "下圖所示為一個直圓柱體。求該圓柱體的體積和總表面積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=122px]{consolidation-eb88ed1233338867d19d1ed6.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=289px]{consolidation-0afada7dbe37f9f82e46ae97.webp}",
+  "reference_answer": "體積 \\(= 1584\\pi \\mathrm{cm}^3\\)\n\n總表面積 \\(= 552\\pi \\mathrm{cm}^2\\)"
+ },
+ "C2B-12-S3-Q5": {
+  "language": "zh-HK",
+  "question": "求圖中圓柱體的體積和總表面積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=143px]{consolidation-f96d0db360868b5d13688816.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-e970f3df8e4b8701d017fd07.webp}",
+  "reference_answer": "體積 \\(= 80\\pi \\mathrm{cm}^3\\)\n\n總表面積 \\(= 72\\pi \\mathrm{cm}^2\\)"
+ },
+ "C2B-12-S3-Q6": {
+  "language": "zh-HK",
+  "question": "求圖中圓柱體的體積和總表面積，答案以 \\(\\pi\\) 表示。\n\n\\includegraphics[width=122px]{consolidation-7afbdf3c3e1d7b06ec54d9ad.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-8d4138f3ba49392ddbae48b3.webp}",
+  "reference_answer": "體積 \\(= 0.036\\pi \\mathrm{m}^3\\)\n\n總表面積 \\(= 0.42\\pi \\mathrm{m}^2\\)"
+ },
+ "C2B-12-S3-Q7": {
+  "language": "zh-HK",
+  "question": "一個圓柱體的底半徑和體積分別為 \\(3 \\mathrm{m}\\) 和 \\(72\\pi \\mathrm{m}^3\\)。該圓柱體的高為 \\(h \\mathrm{m}\\)。求 \\(h\\) 的值。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-11159c0dc5600e3c5ed3d897.webp}",
+  "reference_answer": "\\(h = 8\\)"
+ },
+ "C2B-12-S3-Q8": {
+  "language": "zh-HK",
+  "question": "一個圓柱體的高和體積分別為 \\(8 \\mathrm{cm}\\) 和 \\(200\\pi \\mathrm{cm}^3\\)。該圓柱體的底半徑為 \\(r \\mathrm{cm}\\)。求 \\(r\\) 的值。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-9a1fbf0c6952c7113afddde0.webp}",
+  "reference_answer": "\\(r = 5\\)"
+ },
+ "C2B-12-S3-Q9": {
+  "language": "zh-HK",
+  "question": "一個直圓柱體的高和曲面面積分別為 \\(8 \\mathrm{cm}\\) 和 \\(80\\pi \\mathrm{cm}^2\\)。該圓柱體的體積為 \\(V \\mathrm{cm}^3\\)。求 \\(V\\) 的值，答案以 \\(\\pi\\) 表示。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-1e01cf3e8881a88b0aa5c784.webp}",
+  "reference_answer": "體積 \\(= 200\\pi \\mathrm{cm}^3\\)"
+ },
+ "C2B-12-S3-Q10": {
+  "language": "zh-HK",
+  "question": "一個直圓柱體的底半徑和體積分別為 \\(30\\ \\mathrm{mm}\\) 和 \\(63\\pi\\ \\mathrm{cm}^2\\)。求該圓柱體的曲面面積，答案以 \\(\\pi\\) 表示。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-a92c3373c4d58ba0b25d97f7.webp}",
+  "reference_answer": "高 \\(= 7 \\mathrm{cm}\\)\n\n曲面面積 \\(= 42\\pi \\mathrm{cm}^2\\)（或 \\(4200\\pi \\mathrm{mm}^2\\)）"
+ },
+ "C2B-12-S3-Q11": {
+  "language": "zh-HK",
+  "question": "一個直圓柱體的底面積和曲面面積分別為 \\(49\\pi\\ \\mathrm{cm}^2\\) 和 \\(98\\pi\\ \\mathrm{cm}^2\\)。求該圓柱體的體積，答案以 \\(\\pi\\) 表示。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-da4971f44b7ec993a79d7a30.webp}",
+  "reference_answer": "體積 \\(= 343\\pi \\mathrm{cm}^3\\)"
+ },
+ "C2B-12-S3-Q12": {
+  "language": "zh-HK",
+  "question": "一個直圓柱體的曲面面積和底的圓周分別為 \\(15\\pi\\ \\mathrm{cm}^2\\) 和 \\(6\\pi\\ \\mathrm{cm}\\)。\n\n(a) 求該圓柱體的總表面積，答案以 \\(\\pi\\) 表示。\n\n(b) 求該圓柱體的體積，答案以 \\(\\pi\\) 表示。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-7c66220c56cd87a0f3212022.webp}",
+  "reference_answer": "(a) \\(33\\pi \\mathrm{cm}^2\\)\n\n(b) \\(22.5\\pi \\mathrm{cm}^3\\)"
+ },
+ "C2B-12-S3-Q13": {
+  "language": "zh-HK",
+  "question": "一個直圓柱體的總表面積和底的圓周分別為 \\(240\\pi\\ \\mathrm{cm}^2\\) 和 \\(16\\pi\\ \\mathrm{cm}\\)。\n\n(a) 求該圓柱體的高。\n\n(b) 求該圓柱體的體積，答案以 \\(\\pi\\) 表示。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=327px]{consolidation-f4b48d26d647c0fca28d4006.webp}",
+  "reference_answer": "(a) \\(7 \\mathrm{cm}\\)\n\n(b) \\(448\\pi \\mathrm{cm}^3\\)"
+ },
+ "C2B-12-S3-Q14": {
+  "language": "zh-HK",
+  "question": "圖中，一個底半徑為 \\(8\\ \\mathrm{cm}\\) 的直圓柱形容器內載有 \\(384\\pi\\ \\mathrm{cm}^3\\) 的水。把一塊物件放入容器內，使它完全浸沒在水中。水位上升了 \\(0.5\\ \\mathrm{cm}\\)。\n\n\\includegraphics[width=119px]{consolidation-7511cd37febe583f9e7c3ca4.webp}\n\n(a) 求容器內現時的水深。\n\n(b) 求該物件的體積。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=331px]{consolidation-9f809135f4c95a9e7e3bd10e.webp}",
+  "reference_answer": "(a) \\(6.5 \\mathrm{cm}\\)\n\n(b) \\(101 \\mathrm{cm}^3\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S3-Q15": {
+  "language": "zh-HK",
+  "question": "圖中，一個底半徑為 \\(5\\ \\mathrm{cm}\\)、高為 \\(9\\ \\mathrm{cm}\\) 的直圓柱體從一個高度相同的長方體中切割出來。該長方體的底是邊長為 \\(14\\ \\mathrm{cm}\\) 的正方形。製作該立體的材料成本為 \\$0.8/\\(\\mathrm{cm}^3\\)。求製作該立體的材料成本。\n\n\\includegraphics[width=127px]{consolidation-ac8aa2dc756ea090de727854.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=321px]{consolidation-f09233bc909a35f277c56b77.webp}",
+  "reference_answer": "\\$\\(846\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S3-Q16": {
+  "language": "zh-HK",
+  "question": "兩個直圓柱體 \\(A\\) 和 \\(B\\) 的體積相同。圓柱體 \\(A\\) 的高和底半徑分別為 \\(12\\ \\mathrm{cm}\\) 和 \\(9\\ \\mathrm{cm}\\)。若圓柱體 \\(B\\) 的高為 \\(27\\ \\mathrm{cm}\\)，求圓柱體 \\(B\\) 的總表面積，答案以 \\(\\pi\\) 表示。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=284px]{consolidation-07df5735948a3971a111a275.webp}",
+  "reference_answer": "圓柱體 \\(B\\) 的總表面積 \\(= 396\\pi \\mathrm{cm}^2\\)"
+ },
+ "C2B-12-S3-Q17": {
+  "language": "zh-HK",
+  "question": "一個直圓柱體的底半徑和高相同。若該圓柱體的總表面積為 \\(100\\pi\\ \\mathrm{cm}^2\\)，求該圓柱體的高。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-4597652995559119a32d68c0.webp}",
+  "reference_answer": "高 \\(= 5 \\mathrm{cm}\\)"
+ },
+ "C2B-12-S3-Q18": {
+  "language": "zh-HK",
+  "question": "設直圓柱體的底半徑和高分別為 \\(r\\ \\mathrm{cm}\\) 和 \\(h\\ \\mathrm{cm}\\)。若該圓柱體兩個底的面積之和是其曲面面積的兩倍，證明 \\(r : h = 2 : 1\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-153bbe66cb2198a846a79548.webp}",
+  "reference_answer": "\\(r : h = 2 : 1\\)"
+ },
+ "C2B-12-S3-Q19": {
+  "language": "zh-HK",
+  "question": "一個直圓柱體的底面積與曲面面積之比為 \\(1 : 4\\)。求該圓柱體的底半徑與高之比。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-7096a56e1f3a54607caa4092.webp}",
+  "reference_answer": "\\(r : h = 1 : 2\\)"
+ },
+ "C2B-12-S3-Q20": {
+  "language": "zh-HK",
+  "question": "水流入一個底半徑為 \\(24\\ \\mathrm{cm}\\)、高為 \\(50\\ \\mathrm{cm}\\) 的空直圓柱形水箱。若水流速率為 \\(30\\pi\\ \\mathrm{cm}^3/\\mathrm{s}\\)，求注滿該水箱所需的時間（以分鐘計）。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-66972a0cf1e7838b9292ca2e.webp}",
+  "reference_answer": "\\(16\\) 分鐘"
+ },
+ "C2B-12-S3-Q21": {
+  "language": "zh-HK",
+  "question": "\\includegraphics[width=122px]{consolidation-a147ec8ed17c46c2d22b4bb3.webp}\n\n下圖所示為一個立體，它由兩個底半徑分別為 \\(16\\ \\mathrm{cm}\\) 和 \\(5\\ \\mathrm{cm}\\) 的直圓柱體組成。上方圓柱體和下方圓柱體的高分別為 \\(5\\ \\mathrm{cm}\\) 和 \\(16\\ \\mathrm{cm}\\)。求該立體的總表面積，答案以 \\(\\pi\\) 表示。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-ad12edf1cba66cd5cc718b02.webp}",
+  "reference_answer": "總表面積 \\(= 832\\pi \\mathrm{cm}^2\\)"
+ },
+ "C2B-12-S3-Q22": {
+  "language": "zh-HK",
+  "question": "\\includegraphics[width=143px]{consolidation-8bee0bafee8b2658bcde8cc8.webp}\n\n下圖所示為一個立體，它由兩個底半徑分別為 \\(12\\ \\mathrm{cm}\\) 和 \\(24\\ \\mathrm{cm}\\) 的直圓柱體組成。已知上方圓柱體的高與下方圓柱體的高之比為 \\(3 : 4\\)，且該立體的體積為 \\(8208\\pi\\ \\mathrm{cm}^3\\)。\n\n(a) 求 \\(h\\) 的值。\n\n(b) 求該立體的總表面積，答案以 \\(\\pi\\) 表示。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-8a0aff57319fd9792dec27fd.webp}",
+  "reference_answer": "(a) \\(h = 21\\)\n\n(b) \\(1944\\pi \\mathrm{cm}^2\\)"
+ },
+ "C2B-12-S3-Q23": {
+  "language": "zh-HK",
+  "question": "下圖所示為一個橫截面均勻的立體，它由一個邊長為 \\(10\\ \\mathrm{cm}\\) 的正方體切去半個直圓柱體而成。\n\n\\includegraphics[width=115px]{consolidation-96dcad8ef92938893c738dc9.webp}\n\n(a) 求該立體的總表面積。\n\n(b) 求該立體的體積。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-ea904e97c13d616292a51029.webp}",
+  "reference_answer": "(a) \\(579 \\mathrm{cm}^2\\)（準確至三位有效數字）\n\n(b) \\(607 \\mathrm{cm}^3\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S3-Q24": {
+  "language": "zh-HK",
+  "question": "下圖所示為一個橫截面均勻的立體。該立體的底是由一個邊長為 \\(6\\ \\mathrm{cm}\\) 的正六邊形切去 \\(6\\) 個相同的扇形而成。\n\n\\includegraphics[width=153px]{consolidation-690d182e9c56cf3036db3697.webp}\n\n(a) 求該立體底的周界。\n\n(b) 求該立體的曲面面積。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-cb3689830cf21cac1b94a6da.webp}",
+  "reference_answer": "(a) \\(37.7 \\mathrm{cm}\\)（準確至三位有效數字）\n\n(b) \\(452 \\mathrm{cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S3-Q25": {
+  "language": "zh-HK",
+  "question": "下圖所示為一條直圓柱形水管。水管的外半徑為 \\(8\\ \\mathrm{cm}\\)，厚度為 \\(1\\ \\mathrm{cm}\\)。水以 \\(20\\ \\mathrm{cm/s}\\) 的勻速流經水管。\n\n\\includegraphics[width=102px]{consolidation-c33256c3660de05b5e11718f.webp}\n\n(a) 求 3 分鐘內流經該水管的水的體積（以 L 為單位）。\n\n(b) 志明聲稱，若水管的厚度增加 \\(1\\ \\mathrm{cm}\\) 而外半徑保持不變，則 3 分鐘內流經該水管的水的體積會減少超過 \\(30\\%\\)。你是否同意？試解釋你的答案。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=327px]{consolidation-79ce782e9b152743787936a5.webp}",
+  "reference_answer": "(a) \\(554 \\mathrm{L}\\)（準確至三位有效數字）\n\n(b) 不同意該聲稱：體積的減幅約為 \\(26.5\\%\\)，少於 \\(30\\%\\)。"
+ },
+ "C2B-12-S3-Q26": {
+  "language": "zh-HK",
+  "question": "一個底半徑為 \\(15\\ \\mathrm{cm}\\) 的直圓柱形容器載有一些水。把七枚相同的硬幣放入容器內，它們完全浸沒在水中。水位上升了 \\(0.14\\ \\mathrm{cm}\\)，且沒有水溢出。求每枚硬幣的體積。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=196px]{consolidation-7260a498785851d404115457.webp}",
+  "reference_answer": "每枚硬幣的體積 \\(= 14.1 \\mathrm{cm}^3\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S3-Q27": {
+  "language": "zh-HK",
+  "question": "一個直圓柱形容器的底半徑和高分別為 \\(8\\ \\mathrm{cm}\\) 和 \\(10\\ \\mathrm{cm}\\)。容器內有 \\(576\\pi\\ \\mathrm{cm}^3\\) 的水。把一塊石塊放入容器內，使它完全浸沒在水中，並有 \\(32\\pi\\ \\mathrm{cm}^3\\) 的水溢出。\n\n(a) 求該石塊的體積。\n\n(b) 若把該石塊從容器中取出，求容器內的水深。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=333px]{consolidation-116236577ff768f11995a9b2.webp}",
+  "reference_answer": "(a) \\(302 \\mathrm{cm}^3\\)（準確至三位有效數字）\n\n(b) \\(8.5 \\mathrm{cm}\\)"
+ },
+ "C2B-12-S3-Q28": {
+  "language": "zh-HK",
+  "question": "考慮兩個高分別為 \\(12\\ \\mathrm{cm}\\) 和 \\(15\\ \\mathrm{cm}\\) 的直圓柱形容器 \\(A\\) 和 \\(B\\)。容器 \\(A\\) 的底半徑為 \\(5\\ \\mathrm{cm}\\)，並且注滿水。嘉豪把容器 \\(A\\) 內全部的水倒入容器 \\(B\\)，使容器 \\(B\\) 的水深為 \\(3\\ \\mathrm{cm}\\)。\n\n(a) 求容器 \\(B\\) 的底半徑。\n\n(b) 求容器 \\(B\\) 的濕表面面積。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=307px]{consolidation-f8ac29725f761e35c8df5e36.webp}",
+  "reference_answer": "(a) \\(10 \\mathrm{cm}\\)\n\n(b) \\(503 \\mathrm{cm}^2\\)（準確至三位有效數字）"
+ }
+}

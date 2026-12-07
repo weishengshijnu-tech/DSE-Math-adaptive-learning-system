@@ -1,0 +1,198 @@
+{
+ "C2B-09-S2-Q1": {
+  "language": "zh-HK",
+  "question": "求以下各三角形中的未知數。\n\n\\includegraphics[width=115px]{consolidation-348d9c48081ab84cfc560d34.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=272px]{consolidation-a233c0c2b7661590f6591d0c.webp}",
+  "reference_answer": "\\(y = 5\\)"
+ },
+ "C2B-09-S2-Q2": {
+  "language": "zh-HK",
+  "question": "求以下三角形中的未知數。\n\n\\includegraphics[width=189px]{consolidation-4c5041b94206d4efa4f13611.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=272px]{consolidation-f60353851253509abef1ee91.webp}",
+  "reference_answer": "\\(x = 17\\)"
+ },
+ "C2B-09-S2-Q3": {
+  "language": "zh-HK",
+  "question": "求以下三角形中的未知數。\n\n\\includegraphics[width=175px]{consolidation-7f731aed4149966c4a49d349.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-e8f17bb4546e5d36923072b1.webp}",
+  "reference_answer": "\\(x = 50\\)"
+ },
+ "C2B-09-S2-Q4": {
+  "language": "zh-HK",
+  "question": "求以下三角形中的未知數。\n\n\\includegraphics[width=168px]{consolidation-e618e2f0ddb85bf9d03ac9ab.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-719565c4e4b60630c718f51c.webp}",
+  "reference_answer": "\\(a = 8.06\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S2-Q5": {
+  "language": "zh-HK",
+  "question": "求以下各三角形中的未知數。\n\n\\includegraphics[width=154px]{consolidation-f1d4f82919e6934ef4b757a9.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-2acffcf3bb0a58ce2e91dbfd.webp}",
+  "reference_answer": "\\(x = 5.39\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S2-Q6": {
+  "language": "zh-HK",
+  "question": "求以下各三角形中的未知數。\n\n\\includegraphics[width=163px]{consolidation-3d9326d4a344b34b9429bafd.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-55054a0d7ea69c96e3050103.webp}",
+  "reference_answer": "\\(b = 20.2\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S2-Q7": {
+  "language": "zh-HK",
+  "question": "求以下各三角形中的未知數。\n\n\\includegraphics[width=112px]{consolidation-ce4a09cded682f0293f0629f.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-9e453aa024b03b9062cabca4.webp}",
+  "reference_answer": "\\(x = 12\\)"
+ },
+ "C2B-09-S2-Q8": {
+  "language": "zh-HK",
+  "question": "求以下各三角形中的未知數。\n\n\\includegraphics[width=164px]{consolidation-0cfbe8c297448ec37601573e.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-cb1c170a8a5cfa5f15587975.webp}",
+  "reference_answer": "\\(y = 24\\)"
+ },
+ "C2B-09-S2-Q9": {
+  "language": "zh-HK",
+  "question": "求以下各三角形中的未知數。\n\n\\includegraphics[width=182px]{consolidation-dc317b8af39fe2fe6aaf5190.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-b553594d57bc4d078656ef8b.webp}",
+  "reference_answer": "\\(a = 12\\)"
+ },
+ "C2B-09-S2-Q10": {
+  "language": "zh-HK",
+  "question": "求以下各三角形中的未知數。\n\n\\includegraphics[width=230px]{consolidation-f4f8571f6685b415e205fa7f.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-26cf906bfd31df3bed40457b.webp}",
+  "reference_answer": "\\(x = 17.3\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S2-Q11": {
+  "language": "zh-HK",
+  "question": "求以下各三角形中的未知數。\n\n\\includegraphics[width=134px]{consolidation-8dcee629e97c93b4be01ceba.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-b8dadc4f8f14a9b0e127cecd.webp}",
+  "reference_answer": "\\(a = 20.5\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S2-Q12": {
+  "language": "zh-HK",
+  "question": "求以下各三角形中的未知數。\n\n\\includegraphics[width=154px]{consolidation-ccba9c714809af4db3e7e42b.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-cd32a16848eeb97b0f53b0a6.webp}",
+  "reference_answer": "\\(b = 19.6\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S2-Q13": {
+  "language": "zh-HK",
+  "question": "求以下各三角形中的未知數。\n\n\\includegraphics[width=182px]{consolidation-34e967e54d877de982f920c2.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-b652d9caa1f19c9bf00bca6a.webp}",
+  "reference_answer": "\\(y = 10.4\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S2-Q14": {
+  "language": "zh-HK",
+  "question": "求以下各三角形中的未知數。\n\n\\includegraphics[width=210px]{consolidation-ff23fd0e33122794eea66a9d.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-382544f523b8a5b9333c6960.webp}",
+  "reference_answer": "\\(a = 21.0\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S2-Q15": {
+  "language": "zh-HK",
+  "question": "求以下三角形中的未知數。\n\n\\includegraphics[width=227px]{consolidation-08611b605bc925e9608c3053.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=272px]{consolidation-5e1d8326550c1a54e5e22997.webp}",
+  "reference_answer": "\\(b = 25.7\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S2-Q16": {
+  "language": "zh-HK",
+  "question": "求以下三角形中的未知數。\n\n\\includegraphics[width=158px]{consolidation-4902f519402931cd88c16cee.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=272px]{consolidation-5a62f6746c1a7c61d4395408.webp}",
+  "reference_answer": "\\(x = 9\\)"
+ },
+ "C2B-09-S2-Q17": {
+  "language": "zh-HK",
+  "question": "求以下三角形中的未知數。\n\n\\includegraphics[width=175px]{consolidation-69becd9b19dcab9d05cd1b47.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=272px]{consolidation-338affcdda1cc4969ed743d9.webp}",
+  "reference_answer": "\\(a = 2\\)"
+ },
+ "C2B-09-S2-Q18": {
+  "language": "zh-HK",
+  "question": "求以下三角形中的未知數。\n\n\\includegraphics[width=186px]{consolidation-b32c1d2ed97828be6dde8d1d.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=272px]{consolidation-61221e8d2857a816eacc2721.webp}",
+  "reference_answer": "\\(x = 2.83\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S2-Q19": {
+  "language": "zh-HK",
+  "question": "圖中，\\(ABCD\\) 是正方形。若 \\(BD = \\sqrt{50}\\) cm，求正方形 \\(ABCD\\) 的周界。\n\n\\includegraphics[width=130px]{consolidation-617ee3232ad28416d3ecab8a.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=272px]{consolidation-8d1de467cbf1048f67d5f9bc.webp}",
+  "reference_answer": "正方形 \\(ABCD\\) 的周界 \\(= 20\\) cm"
+ },
+ "C2B-09-S2-Q20": {
+  "language": "zh-HK",
+  "question": "圖中，\\(PQRS\\) 是長方形。求長方形 \\(PQRS\\) 的周界。\n\n\\includegraphics[width=197px]{consolidation-65ce7a968adfc4d5ab627a8d.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=272px]{consolidation-2f5f89acb0f885cb408f268c.webp}",
+  "reference_answer": "長方形 \\(PQRS\\) 的周界 \\(= 98\\) cm"
+ },
+ "C2B-09-S2-Q21": {
+  "language": "zh-HK",
+  "question": "圖中，\\(PQ\\) 是一根直立於水平地面、高 \\(7\\) m 的垂直柱。一條鋼線把柱頂 \\(P\\) 與地面上的點 \\(R\\) 連接，以固定該柱。若 \\(Q\\) 與 \\(R\\) 相距 \\(3\\) m，求鋼線的長度。\n\n\\includegraphics[width=187px]{consolidation-cd213453eba76c9a534306d8.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-d0f517171d3e0ba9d5fddcaf.webp}",
+  "reference_answer": "鋼線的長度為 \\(7.62\\) m。"
+ },
+ "C2B-09-S2-Q22": {
+  "language": "zh-HK",
+  "question": "圖中，一把長 \\(3\\) m 的梯 \\(AB\\) 斜靠在垂直的牆上。若梯頂 \\(A\\) 距地面 \\(2.4\\) m，求梯腳 \\(B\\) 與牆之間的距離。\n\n\\includegraphics[width=192px]{consolidation-208b68e25b79f854e79c8322.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-081aa2b16aebb5285f418679.webp}",
+  "reference_answer": "梯腳 \\(B\\) 與牆之間的距離為 \\(1.8\\) m。"
+ },
+ "C2B-09-S2-Q23": {
+  "language": "zh-HK",
+  "question": "志明在水平地面上以平均速率 \\(15\\) km/h 踏單車。他向南行 \\(1\\) 小時，由 \\(A\\) 到達 \\(B\\)，然後向東行 \\(\\dfrac{1}{3}\\) 小時到達 \\(C\\)。求 \\(A\\) 與 \\(C\\) 之間的距離。\n\n\\includegraphics[width=126px]{consolidation-85aa90b5c586f57dec1070ef.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-3509a6d797a63faa5cf8ae5d.webp}",
+  "reference_answer": "\\(A\\) 與 \\(C\\) 之間的距離為 \\(15.8\\) km。"
+ },
+ "C2B-09-S2-Q24": {
+  "language": "zh-HK",
+  "question": "美玲在公園的水平地面上以平均速率 \\(6\\) km/h 跑步。她向西跑 \\(\\dfrac{1}{2}\\) 小時，由 \\(P\\) 到達 \\(Q\\)，然後向北跑 \\(2\\) 小時到達 \\(R\\)。求 \\(P\\) 與 \\(R\\) 之間的距離。\n\n\\includegraphics[width=118px]{consolidation-027a873d43e4908a29961bf8.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-c0d85510dc3b380d208981f2.webp}",
+  "reference_answer": "\\(P\\) 與 \\(R\\) 之間的距離為 \\(12.4\\) km。"
+ },
+ "C2B-09-S2-Q25": {
+  "language": "zh-HK",
+  "question": "俊軒與志強在水平地面上踏單車。他們同時由同一點 \\(A\\) 出發。俊軒以平均速率 \\(15\\) km/h 向南行，而志強則以平均速率 \\(8\\) km/h 向東行。\\(x\\) 小時後，兩人相距 \\(51\\) km。求 \\(x\\)。\n\n\\includegraphics[width=140px]{consolidation-bbf099c97e301945a7cf15ac.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-6ebdd0c175acf2d56d9141d0.webp}",
+  "reference_answer": "\\(x = 3\\)"
+ },
+ "C2B-09-S2-Q26": {
+  "language": "zh-HK",
+  "question": "嘉欣與詠詩在公園的水平地面上做運動。她們同時由同一點 \\(P\\) 出發。嘉欣以平均速率 \\(12\\) km/h 向北跑，而詠詩則以平均速率 \\(9\\) km/h 向東跑。\\(y\\) 小時後，兩人相距 \\(5\\) km。求 \\(y\\)。\n\n\\includegraphics[width=161px]{consolidation-2d30bf4a7d259103335e4bbe.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-2368a1a6b7e9fde5c45c4d65.webp}",
+  "reference_answer": "\\(y = \\dfrac{1}{3}\\)"
+ },
+ "C2B-09-S2-Q27": {
+  "language": "zh-HK",
+  "question": "求以下圖中的未知數。\n\n\\includegraphics[width=133px]{consolidation-93d506aa8b0b5a20479a6785.webp}\n\n\\(BCD\\) 是一直線。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=272px]{consolidation-af5ff5bb6eb02548bb2124eb.webp}",
+  "reference_answer": "\\(x = 5\\)，\\(y = 13\\)"
+ },
+ "C2B-09-S2-Q28": {
+  "language": "zh-HK",
+  "question": "求以下圖中的未知數。\n\n\\includegraphics[width=167px]{consolidation-c267a033e4815edc18a06759.webp}\n\n\\(QRS\\) 是一直線。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=272px]{consolidation-2ac4c19830423f1ce625d6ae.webp}",
+  "reference_answer": "\\(x = 20\\)，\\(y = 25\\)"
+ }
+}

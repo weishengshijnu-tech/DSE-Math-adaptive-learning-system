@@ -1,0 +1,203 @@
+{
+ "C1A-01-S1-Q29": {
+  "language": "en",
+  "question": "What is the least number that should be added to 5372 so that the sum is divisible by 6?",
+  "options": {},
+  "solution": "4\n\n∵ 5 + 3 + 7 + 2 = 17, and 17 is not a multiple of 3.\n∴ The next multiple of 3 is 5373.\n∵ 5373 is not divisible by 2.\n∴ The next multiple of 3 is 5376.\n∵ 5376 is divisible by 2.\n∴ 5376 is divisible by 6.\n∴ The required least number = 5376 – 5372 = 4",
+  "reference_answer": "\\(4\\)"
+ },
+ "C1A-01-S1-Q30": {
+  "language": "en",
+  "question": "What is the least number that should be subtracted from 6778 so that the difference is divisible by 9?",
+  "options": {},
+  "solution": "1\n\n∵ 6 + 7 + 7 + 8 = 28, and 28 is not a multiple of 9.\n∴ 6778 is not divisible by 9.\n∵ 6 + 7 + 7 + 7 = 27, and 27 is a multiple of 9.\n∴ The previous multiple of 9 is 6777.\n∴ The required least number = 6778 – 6777 = 1",
+  "reference_answer": "\\(1\\)"
+ },
+ "C1A-01-S1-Q31": {
+  "language": "en",
+  "question": "It is given that P is a 4-digit number divisible by 10, and the hundreds digit of P is 0. If P is also divisible by 8, write down all possible values of the last three digits of P.",
+  "options": {},
+  "solution": "000, 040, 080\n\n\\(P=\\_\\,0\\square0,\\quad 8\\mid P\\)",
+  "reference_answer": "\\(000\\), \\(040\\), \\(080\\)"
+ },
+ "C1A-01-S1-Q32": {
+  "language": "en",
+  "question": "Consider the 6-digit number Q = 729 4A6, where A is an integer from 0 to 9 (including 0 and 9). If Q is divisible by 4, find all possible values of A.",
+  "options": {},
+  "solution": "1, 3, 5, 7, 9\n\n\\(729406+10A\\equiv0\\pmod{4}\\)",
+  "reference_answer": "\\(A = 1\\), \\(3\\), \\(5\\), \\(7\\), \\(9\\)"
+ },
+ "C1A-01-S1-Q33": {
+  "language": "en",
+  "question": "Consider the 6-digit number R = 2B6 750, where B is an integer from 0 to 9 (including 0 and 9). If R is divisible by 6, find all possible values of B.",
+  "options": {},
+  "solution": "1, 4, 7\n\n\\(206750+10000A\\equiv0\\pmod{6}\\)",
+  "reference_answer": "\\(B = 1\\), \\(4\\), \\(7\\)"
+ },
+ "C1A-01-S1-Q34": {
+  "language": "en",
+  "question": "It is given that X is a 5-digit number divisible by 8. What is the greatest possible value of X?",
+  "options": {},
+  "solution": "99 992",
+  "reference_answer": "\\(99\\,992\\)"
+ },
+ "C1A-01-S1-Q35": {
+  "language": "en",
+  "question": "It is given that Y is a 5-digit number divisible by 9. What is the least possible value of Y?",
+  "options": {},
+  "solution": "10 008",
+  "reference_answer": "\\(10\\,008\\)"
+ },
+ "C1A-01-S1-Q36": {
+  "language": "en",
+  "question": "It is given that Z is a 5-digit even number divisible by 3. What is the greatest possible value of Z?",
+  "options": {},
+  "solution": "99 996\n\n\\(99996\\equiv0\\pmod6\\)",
+  "reference_answer": "\\(99\\,996\\)"
+ },
+ "C1A-01-S1-Q37": {
+  "language": "en",
+  "question": "Consider the 5-digit number S = 65 C00, where C is an integer from 0 to 9 (including 0 and 9). It is given that S is divisible by 8. Elsa claims that C must be 0. Do you agree? Explain your answer.",
+  "options": {},
+  "solution": "Disagree\n\n\\(\\text{permitting digits }=[0, 2, 4, 6, 8]\\)",
+  "reference_answer": "Disagree (\\(C\\) can be \\(0\\), \\(2\\), \\(4\\), \\(6\\) or \\(8\\))"
+ },
+ "C1A-01-S1-Q38": {
+  "language": "en",
+  "question": "Consider the 6-digit number T = 39D 258, where D is an integer from 0 to 9 (including 0 and 9). It is given that T is divisible by 9. Gary claims that D must be 9. Do you agree? Explain your answer.",
+  "options": {},
+  "solution": "Disagree\n\n\\(\\text{permitting digits }=[0, 9]\\)",
+  "reference_answer": "Disagree (\\(D\\) can be \\(0\\) or \\(9\\))"
+ },
+ "C1A-01-S1-Q39": {
+  "language": "en",
+  "question": "Consider the integer N = 333…3. Write down two possible values of N such that it is divisible by 9.",
+  "options": {},
+  "solution": "333, 333 333 (or other reasonable answers)\n\n\\(3n\\equiv0\\pmod9\\Rightarrow9\\mid n\\)",
+  "reference_answer": "\\(333\\), \\(333\\,333\\) (or other reasonable answers)"
+ },
+ "C1A-01-S1-Q40": {
+  "language": "en",
+  "question": "What is the least 5-digit number that is divisible by 4, 6 and 9?",
+  "options": {},
+  "solution": "10 008",
+  "reference_answer": "\\(10\\,008\\)"
+ },
+ "C1A-01-S1-Q41": {
+  "language": "en",
+  "question": "Consider the 6-digit number X = 650 2A6, where A is an integer from 0 to 9 (including 0 and 9). Mary claims that no value of A can make X divisible by both 4 and 9. Do you agree? Explain your answer.",
+  "options": {},
+  "solution": "Agree\n\n\\(\\text{permitting digits }=[]\\)",
+  "reference_answer": "Agree"
+ },
+ "C1A-01-S1-Q42": {
+  "language": "en",
+  "question": "Consider the 6-digit number Y = 123 B5C, where B and C are integers from 0 to 9 (including 0 and 9). If Y is divisible by both 6 and 8, find all possible values of Y.",
+  "options": {},
+  "solution": "123 456, 123 552\n\n\\(6\\mid Y,\\quad 8\\mid Y\\)",
+  "reference_answer": "\\(123\\,456\\), \\(123\\,552\\)"
+ },
+ "C1A-01-S1-Q43": {
+  "language": "en",
+  "question": "It is given that C = A + B, where A, B and C are three different 3-digit numbers. It is given that A is divisible by 4 and B is divisible by 6. What is the greatest possible value of C?",
+  "options": {},
+  "solution": "998\n\n∵ A is divisible by 4.\n∴ The last two digits must be a multiple of 4.\n∴ The possible values of A are 104, 108, 112, 116, 120, …, 988, 992 and 996.\n∵ B is divisible by 6.\n∴ The sum of all digits of B must be a multiple of 3 and the number itself is even.\n∴ The possible values of B are 102, 108, 114, 120, 126, …, 984, 990 and 996.\n∴ When A = 104 and B = 894, the value of C is the greatest.\n∴ The greatest possible value of C = 104 + 894\n= 998\n\n\\(998=104+894\\)",
+  "reference_answer": "\\(998\\)"
+ },
+ "C1A-01-S1-Q44": {
+  "language": "en",
+  "question": "Which of the following integers is divisible by both 4 and 6?",
+  "options": {
+   "A": "145 182",
+   "B": "293 048",
+   "C": "310 236",
+   "D": "479 404"
+  },
+  "solution": "C",
+  "reference_answer": null
+ },
+ "C1A-01-S1-Q45": {
+  "language": "en",
+  "question": "Which of the following integers is divisible by both 8 and 9?",
+  "options": {
+   "A": "133 048",
+   "B": "383 328",
+   "C": "547 104",
+   "D": "693 468"
+  },
+  "solution": "B",
+  "reference_answer": null
+ },
+ "C1A-01-S1-Q46": {
+  "language": "en",
+  "question": "The greatest 4-digit number divisible by both 4 and 9 is",
+  "options": {
+   "A": "9998.",
+   "B": "9990.",
+   "C": "9972.",
+   "D": "9964."
+  },
+  "solution": "C",
+  "reference_answer": null
+ },
+ "C1A-01-S1-Q47": {
+  "language": "en",
+  "question": "The least 4-digit number divisible by both 6 and 8 is",
+  "options": {
+   "A": "1000.",
+   "B": "1002.",
+   "C": "1006.",
+   "D": "1008."
+  },
+  "solution": "D",
+  "reference_answer": null
+ },
+ "C1A-01-S1-Q48": {
+  "language": "en",
+  "question": "It is given that A is a 5-digit number divisible by 8, and its units digit is 0. Which of the following must be true?\nI. A is divisible by 4.\nII. The last three digits of A are 000.\nIII. The possible values of the tens digit of A are 0, 2, 4, 6 and 8.",
+  "options": {
+   "A": "I and II only",
+   "B": "I and III only",
+   "C": "II and III only",
+   "D": "I, II and III"
+  },
+  "solution": "B\n\n\\(\\text{True claims: }I,\\ III\\)",
+  "reference_answer": null
+ },
+ "C1A-01-S1-Q49": {
+  "language": "en",
+  "question": "Consider the 5-digit number Q = 92 34B, where B is an integer from 0 to 9 (including 0 and 9). If Q is divisible by 10, which of the following must be true?\nI. Q is divisible by 4.\nII. Q is divisible by 8.\nIII. Q is divisible by 9.",
+  "options": {
+   "A": "I and II only",
+   "B": "I and III only",
+   "C": "II and III only",
+   "D": "I, II and III"
+  },
+  "solution": "B\n\n\\(\\text{True claims: }I,\\ III\\)",
+  "reference_answer": null
+ },
+ "C1A-01-S1-Q50": {
+  "language": "en",
+  "question": "It is given that B is a 3-digit even number divisible by 9. Which of the following must be true?\nI. B is divisible by 2.\nII. B is divisible by 3.\nIII. B is divisible by 6.",
+  "options": {
+   "A": "I and II only",
+   "B": "I and III only",
+   "C": "II and III only",
+   "D": "I, II and III"
+  },
+  "solution": "D\n\n\\(\\text{True claims: }I,\\ II,\\ III\\)",
+  "reference_answer": null
+ },
+ "C1A-01-S1-Q51": {
+  "language": "en",
+  "question": "Consider the 5-digit number P = 7A 400, where A is an integer from 0 to 9 (including 0 and 9). If P is divisible by 3, which of the following must be true?\nI. P is divisible by 4.\nII. P is divisible by 6.\nIII. P is divisible by 8.",
+  "options": {
+   "A": "I and II only",
+   "B": "I and III only",
+   "C": "II and III only",
+   "D": "I, II and III"
+  },
+  "solution": "D\n\n\\(\\text{True claims: }I,\\ II,\\ III\\)",
+  "reference_answer": null
+ }
+}

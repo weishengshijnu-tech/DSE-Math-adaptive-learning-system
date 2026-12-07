@@ -1,0 +1,172 @@
+{
+ "C2B-12-S3-Q29": {
+  "language": "zh-HK",
+  "question": "一條圓柱形金屬線的直徑和長度分別為 \\(4\\ \\mathrm{mm}\\) 和 \\(50\\ \\mathrm{m}\\)。它被熔化並重鑄成一個底直徑為 \\(20\\ \\mathrm{cm}\\) 的實心圓柱體。\n\n(a) 求該圓柱體的體積，以 \\(\\mathrm{cm}^3\\) 為單位。\n\n(b) 求該圓柱體的高，以 \\(\\mathrm{cm}\\) 為單位。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-48baf1a154e52f3ce4e0adf2.webp}",
+  "reference_answer": "(a) \\(628 \\mathrm{cm}^3\\)（準確至三位有效數字）\n\n(b) \\(2 \\mathrm{cm}\\)"
+ },
+ "C2B-12-S3-Q30": {
+  "language": "zh-HK",
+  "question": "一個直圓柱形水箱的底半徑和高分別為 \\(2\\ \\mathrm{m}\\) 和 \\(2.5\\ \\mathrm{m}\\)。\n\n(a) 求水箱的容量。\n\n(b) 水以 \\(1200\\ \\mathrm{cm}^3/\\mathrm{s}\\) 的速率泵入水箱。若水箱開始時是空的，水箱能否在 \\(7\\) 小時內注滿？試解釋你的答案。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-fde91c6018e488fe713dd2fe.webp}",
+  "reference_answer": "(a) \\(31.4 \\mathrm{m}^3\\)（準確至三位有效數字）\n\n(b) 否，水箱不能在 7 小時內注滿（所需時間 \\(= 7.27\\) 小時，準確至三位有效數字）。"
+ },
+ "C2B-12-S3-Q31": {
+  "language": "zh-HK",
+  "question": "一個直圓柱形水箱的高和底半徑分別為 \\(2.4\\ \\mathrm{m}\\) 和 \\(5\\ \\mathrm{m}\\)。油先以 \\(3000\\ \\mathrm{cm}^3/\\mathrm{s}\\) 的速率泵入水箱 \\(3\\) 小時，其後以 \\(1000\\ \\mathrm{cm}^3/\\mathrm{s}\\) 的速率泵入，直至水箱注滿油。注滿水箱需要多少小時？",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-4e201b0f223d19dea38efbd7.webp}",
+  "reference_answer": "\\(46.4\\) 小時"
+ },
+ "C2B-12-S3-Q32": {
+  "language": "zh-HK",
+  "question": "若一個直圓柱體的底半徑和高分別量得為 \\(11\\ \\mathrm{cm}\\) 和 \\(30\\ \\mathrm{cm}\\)（準確至最接近的 \\(\\mathrm{cm}\\)），該圓柱體的實際體積可否為 \\(10\\,500\\ \\mathrm{cm}^3\\)？試解釋你的答案。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-9e17433fe19d445ff602cb0d.webp}",
+  "reference_answer": "\\(10\\,218 \\mathrm{cm}^3 < \\) 實際體積 \\( < 12\\,672 \\mathrm{cm}^3\\)；實際體積可以為 \\(10\\,500 \\mathrm{cm}^3\\)。"
+ },
+ "C2B-12-S3-Q33": {
+  "language": "zh-HK",
+  "question": "一個直圓柱體的底半徑和高均量得為 \\(14.0 \\mathrm{m}\\)（準確至最接近的 \\(0.1 \\mathrm{m}\\)）。該圓柱體的實際總表面積可否超過 \\(2500 \\mathrm{m}^2\\)？試解釋你的答案。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-347768e6f9a1ed33e13f237f.webp}",
+  "reference_answer": "實際總表面積 \\(< 2480 \\mathrm{m}^2\\)（準確至三位有效數字），因此不能超過 \\(2500 \\mathrm{m}^2\\)。"
+ },
+ "C2B-12-S3-Q34": {
+  "language": "zh-HK",
+  "question": "一個底半徑為 \\(R\\) 的圓柱體的體積是另一個底半徑為 \\(r\\) 的圓柱體的體積的十倍。若較大圓柱體的高是較小圓柱體的高兩倍，試以根式表示 \\(R : r\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-8af56adf0a3ac5709bafc361.webp}",
+  "reference_answer": "\\(R : r = \\sqrt{5} : 1\\)"
+ },
+ "C2B-12-S3-Q35": {
+  "language": "zh-HK",
+  "question": "在圖中，一個空心直圓柱體 \\(P\\) 沿其高剪開，然後展開成一個長方形。接着，該長方形被摺成另一個直圓柱體 \\(Q\\)。已知 \\(d : h = 2 : 3\\)。\n\n\\includegraphics[width=542px]{consolidation-d160118f2a529f52630a903a.webp}\n\n(a) 以 \\(h\\) 表示圓柱體 \\(Q\\) 的體積。\n\n(b) 若圓柱體 \\(Q\\) 的體積為 \\(36 \\mathrm{cm}^3\\)，求 \\(d\\) 和 \\(h\\) 的值。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-95c230bba67113139ecc9173.webp}",
+  "reference_answer": "(a) 圓柱體 \\(Q\\) 的體積 \\(= \\dfrac{h^3}{6} \\mathrm{cm}^3\\)\n\n(b) \\(h = 6\\)，\\(d = 4\\)"
+ },
+ "C2B-12-S3-Q36": {
+  "language": "zh-HK",
+  "question": "圖中所示為一個立體，它是由一個邊長為 \\(k \\mathrm{cm}\\) 的立方體挖去一個直圓柱形部分而成。被挖去部分的底半徑和高分別為 \\(r \\mathrm{cm}\\) 和 \\(h \\mathrm{cm}\\)。已知 \\(k : r : h = 4 : 2 : 1\\)。\n\n\\includegraphics[width=106px]{consolidation-e844014628b66aaad3208f68.webp}\n\n(a) 以 \\(k\\) 和 \\(\\pi\\) 表示該立體的體積。\n\n(b) 以 \\(k\\) 和 \\(\\pi\\) 表示該立體的總表面積。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=224px]{consolidation-3740d8fe5a236dd319d63ab9.webp}",
+  "reference_answer": "(a) 該立體的體積 \\(= \\left(1 - \\dfrac{\\pi}{16}\\right)k^3 \\mathrm{cm}^3\\)\n\n(b) 總表面積 \\(= \\left(6 + \\dfrac{\\pi}{4}\\right)k^2 \\mathrm{cm}^2\\)"
+ },
+ "C2B-12-S3-Q37": {
+  "language": "zh-HK",
+  "question": "圖中所示為一個由 3 個直圓柱體組成的啞鈴。頂部和底部的圓柱體相同。中間圓柱體的底半徑是頂部圓柱體的一半，而中間圓柱體的高是頂部圓柱體的兩倍。設頂部圓柱體的底半徑和高分別為 \\(r\\) 和 \\(h\\)，且 \\(r : h = 2 : 1\\)。\n\n\\includegraphics[width=113px]{consolidation-222bb0a6f861ab5768d421cc.webp}\n\n(a) 以 \\(r\\) 和 \\(\\pi\\) 表示該啞鈴的體積。\n\n(b) 以 \\(r\\) 和 \\(\\pi\\) 表示該啞鈴的曲面面積。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-6bb7f61e4410fc7ec2cffe1d.webp}",
+  "reference_answer": "(a) 該啞鈴的體積 \\(= \\dfrac{5\\pi r^3}{4}\\)\n\n(b) 曲面面積 \\(= 3\\pi r^2\\)"
+ },
+ "C2B-12-S3-Q38": {
+  "language": "zh-HK",
+  "question": "在圖中，一個底半徑為 \\(20 \\mathrm{cm}\\)、高為 \\(40 \\mathrm{cm}\\) 的直圓柱形水箱載有一些水。一根底半徑為 \\(4 \\mathrm{cm}\\)、高為 \\(60 \\mathrm{cm}\\) 的直圓柱形金屬棒垂直放入水箱中。設放入金屬棒前和後的水深分別為 \\(a \\mathrm{cm}\\) 和 \\(b \\mathrm{cm}\\)。求 \\(a : b\\)。\n\n\\includegraphics[width=105px]{consolidation-d9ab5842b871bf24302833f7.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-1fe7a354168a7180bec993bf.webp}",
+  "reference_answer": "\\(a : b = 24 : 25\\)"
+ },
+ "C2B-12-S3-Q39": {
+  "language": "zh-HK",
+  "question": "在圖中，一個底半徑為 \\(20 \\mathrm{cm}\\)、高為 \\(25 \\mathrm{cm}\\) 的直圓柱體沿一平面切開，形成兩個具有均勻橫截面的立體 \\(P\\) 和 \\(Q\\)。已知 \\(AB = 32 \\mathrm{cm}\\)。\n\n\\includegraphics[width=343px]{consolidation-ce4170884a37acc75adbc4d9.webp}\n\n(a) 求立體 \\(P\\) 和 \\(Q\\) 的體積之差。\n\n(b) 求立體 \\(P\\) 和 \\(Q\\) 的曲面面積之差。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-f34d47375143740d0764e811.webp}",
+  "reference_answer": "(a) \\(22\\,500 \\mathrm{cm}^3\\)（準確至三位有效數字）\n\n(b) \\(1290 \\mathrm{cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S3-Q40": {
+  "language": "zh-HK",
+  "question": "圖中所示為一個具有均勻橫截面的立體的底。該立體是由一個直圓柱體切去一個正三稜柱而成。已知圓柱體底面的半徑為 \\(16 \\mathrm{cm}\\)，圓柱體的高為 \\(20 \\mathrm{cm}\\)。\n\n\\includegraphics[width=104px]{consolidation-ab0002949d02b8d5b6bb4e9c.webp}\n\n\\includegraphics[width=79px]{consolidation-e78b74a8390e8ca790189d71.webp}\n\n(a) 求陰影區域的面積。\n\n(b) 求該立體的總表面積。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-9f3fd70c3bb2d25bdd5df85d.webp}",
+  "reference_answer": "(a) \\(472 \\mathrm{cm}^2\\)（準確至三位有效數字）\n\n(b) \\(4620 \\mathrm{cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S3-Q41": {
+  "language": "zh-HK",
+  "question": "圖中所示為一個由兩部分組成的容器。頂部和底部的部分均為直圓柱形。水以固定速率 \\(k \\mathrm{cm}^3/\\mathrm{s}\\) 注入容器。頂部和底部部分的水深分別以 \\(a \\mathrm{cm/s}\\) 和 \\(b \\mathrm{cm/s}\\) 的速率增加。設容器頂部和底部部分的底半徑分別為 \\(r\\) 和 \\(R\\)。若 \\(a : b = 5 : 3\\)，求 \\(r : R\\)。\n\n\\includegraphics[width=105px]{consolidation-e91439b3ae76e01db8c780d4.webp}\n\n（以根式表示答案。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=321px]{consolidation-292a86b437992cefd4aad220.webp}",
+  "reference_answer": "\\(r : R = \\sqrt{3} : \\sqrt{5}\\)"
+ },
+ "C2B-12-S3-Q42": {
+  "language": "zh-HK",
+  "question": "兩個數列的通項分別為 \\(r_n = 2^n\\) 和 \\(h_n = \\dfrac{1}{4^n}\\)，其中 \\(r_n\\) 和 \\(h_n\\) 分別為第 \\(n\\) 個直圓柱體的底半徑和高。\n\n(a) 證明數列中所有圓柱體的體積都相同。\n\n(b) 設 \\(C_n\\) 為第 \\(n\\) 個直圓柱體的曲面面積。\n\n(i) 以 \\(n\\) 和 \\(\\pi\\) 表示 \\(C_n\\)。\n\n(ii) 求 \\(C_{n+1} : C_n\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-ab580c48cf26ba4a314b327c.webp}",
+  "reference_answer": "(a)（證明：見解答。）\n\n(b)(i) \\(C_n = \\dfrac{\\pi}{2^{n-1}}\\)\n\n(b)(ii) \\(C_{n+1} : C_n = 1 : 2\\)"
+ },
+ "C2B-12-S3-Q43": {
+  "language": "zh-HK",
+  "question": "若一個直圓柱體的底面積和高分別為 \\(6 \\mathrm{cm}^2\\) 和 \\(5 \\mathrm{cm}\\)，則該圓柱體的體積是",
+  "options": {
+   "A": "\\(30 \\mathrm{cm}^3\\)",
+   "B": "\\(45 \\mathrm{cm}^3\\)",
+   "C": "\\(30\\pi \\mathrm{cm}^3\\)",
+   "D": "\\(45\\pi \\mathrm{cm}^3\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-688e4f1b8134c0cb1bd1726a.webp}",
+  "reference_answer": null
+ },
+ "C2B-12-S3-Q44": {
+  "language": "zh-HK",
+  "question": "若一個直圓柱體的底半徑和體積分別為 \\(4 \\mathrm{cm}\\) 和 \\(16\\pi \\mathrm{cm}^3\\)，則該圓柱體的曲面面積是",
+  "options": {
+   "A": "\\(4\\pi \\mathrm{cm}^2\\)",
+   "B": "\\(8\\pi \\mathrm{cm}^2\\)",
+   "C": "\\(16\\pi \\mathrm{cm}^2\\)",
+   "D": "\\(32\\pi \\mathrm{cm}^2\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-3e923d1007a3550ec9d6acc6.webp}",
+  "reference_answer": null
+ },
+ "C2B-12-S3-Q45": {
+  "language": "zh-HK",
+  "question": "考慮兩個體積相等的直圓柱體 \\(P\\) 和 \\(Q\\)。若 \\(P\\) 的底面積是 \\(Q\\) 的底面積的兩倍，則 \\(P\\) 的高與 \\(Q\\) 的高的比是",
+  "options": {
+   "A": "\\(1 : 2\\)",
+   "B": "\\(1 : \\sqrt{2}\\)",
+   "C": "\\(\\sqrt{2} : 1\\)",
+   "D": "\\(2 : 1\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-641b5c254e60675ba129e6ae.webp}",
+  "reference_answer": null
+ },
+ "C2B-12-S3-Q46": {
+  "language": "zh-HK",
+  "question": "一個底半徑為 \\(6 \\mathrm{cm}\\)、高為 \\(6 \\mathrm{cm}\\) 的金屬直圓柱體被熔化並重鑄成 \\(18\\) 個相同的小直圓柱體，每個小圓柱體的高為 \\(3 \\mathrm{cm}\\)。每個小圓柱體的曲面面積是",
+  "options": {
+   "A": "\\(3\\pi \\mathrm{cm}^2\\)",
+   "B": "\\(6\\pi \\mathrm{cm}^2\\)",
+   "C": "\\(12\\pi \\mathrm{cm}^2\\)",
+   "D": "\\(18\\pi \\mathrm{cm}^2\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-9b3967fe4d4f0756c62e4da5.webp}",
+  "reference_answer": null
+ },
+ "C2B-12-S3-Q47": {
+  "language": "zh-HK",
+  "question": "考慮一個直圓柱體 \\(P\\)。若其底半徑加倍而高減半，下列哪項必定正確？\n\nI. \\(P\\) 的底面積加倍。\n\nII. \\(P\\) 的曲面面積保持不變。\n\nIII. \\(P\\) 的體積加倍。",
+  "options": {
+   "A": "只有 I",
+   "B": "只有 II",
+   "C": "只有 I 及 III",
+   "D": "只有 II 及 III"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-f047728a369757732dbc138c.webp}",
+  "reference_answer": null
+ },
+ "C2B-12-S3-Q48": {
+  "language": "zh-HK",
+  "question": "圖中所示為一個具有均勻橫截面的立體，其底是圓心為 \\(O\\)、半徑為 \\(4 \\mathrm{cm}\\) 的圓的一部分。\\(A\\) 和 \\(B\\) 是圓周上的點，使得 \\(\\angle AOB = 135^\\circ\\)。求該立體的總表面積，準確至三位有效數字。\n\n\\includegraphics[width=170px]{consolidation-60fa470ca531e7ae46eead1d.webp}",
+  "options": {
+   "A": "\\(74.1 \\mathrm{cm}^2\\)",
+   "B": "\\(94.2 \\mathrm{cm}^2\\)",
+   "C": "\\(168 \\mathrm{cm}^2\\)",
+   "D": "\\(213 \\mathrm{cm}^2\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-33dc51ff1784870e3f3d916b.webp}",
+  "reference_answer": null
+ }
+}

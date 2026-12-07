@@ -1,0 +1,85 @@
+{
+ "C2B-09-S4-Q57": {
+  "language": "zh-HK",
+  "question": "(a) 將 \\(\\dfrac{16}{3\\sqrt{2}}\\) 的分母有理化。\n\n(b) 由此，化簡 \\(\\dfrac{16}{3\\sqrt{2}} - \\sqrt{32} + \\dfrac{\\sqrt{98}}{2}\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-80eb65f326eb245ad1f05a19.webp}",
+  "reference_answer": "(a) \\(\\dfrac{8\\sqrt{2}}{3}\\)\n\n(b) \\(\\dfrac{13\\sqrt{2}}{6}\\)"
+ },
+ "C2B-09-S4-Q58": {
+  "language": "zh-HK",
+  "question": "(a) 化簡 \\((1 + \\sqrt{2})(1 - \\sqrt{2})\\)。\n\n(b) 由此，將 \\(\\dfrac{1}{1 - \\sqrt{2}}\\) 的分母有理化。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-90b0ebec4d4fdc5099ded725.webp}",
+  "reference_answer": "(a) \\(-1\\)\n\n(b) \\(-(1+\\sqrt{2})\\)"
+ },
+ "C2B-09-S4-Q59": {
+  "language": "zh-HK",
+  "question": "已知 \\(x = \\sqrt{8} \\times \\sqrt{10} \\times \\sqrt{y}\\)，其中 \\(y\\) 是有理數。就以下各情況，求 \\(y\\) 的一個可能值。\n\n(a) \\(x\\) 是整數。\n\n(b) \\(x\\) 是真分數。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=280px]{consolidation-65318f4f792314e066d23e53.webp}",
+  "reference_answer": "(a) 取 \\(y = 80\\)；則 \\(x = 80\\)，是整數。\n\n(b) 取 \\(y = \\dfrac{1}{125}\\)；則 \\(x = \\dfrac{4}{5}\\)，是真分數。"
+ },
+ "C2B-09-S4-Q60": {
+  "language": "zh-HK",
+  "question": "已知 \\((\\sqrt{a} + \\sqrt{b})^2 = 9 + 6\\sqrt{2}\\)，其中 \\(a\\) 和 \\(b\\) 是正整數且 \\(a > b > 0\\)。求 \\(a\\) 和 \\(b\\) 的值。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=304px]{consolidation-1d732a0bcd80eaacbb4d0ebf.webp}",
+  "reference_answer": "\\(a = 6\\)，\\(b = 3\\)"
+ },
+ "C2B-09-S4-Q61": {
+  "language": "zh-HK",
+  "question": "圖中所示為一個梯形，其中 \\(AB = \\dfrac{(\\sqrt{x} + \\sqrt{y})^2}{54}\\)，\\(BC = \\sqrt{y}\\)，\\(AD = \\sqrt{x}\\) 且 \\(CD = 4\\)。已知梯形 \\(ABCD\\) 的面積為 \\(\\sqrt{108}\\)。\n\n\\includegraphics[width=262px]{consolidation-879ba4dfdf5a63bb18068d1c.webp}\n\n(a) 證明\n\n(i) \\(\\sqrt{x} + \\sqrt{y} = \\sqrt{108}\\)，\n\n(ii) \\(\\sqrt{x} - \\sqrt{y} = \\sqrt{12}\\)。\n\n(b) 是否可以求得 \\(x\\) 和 \\(y\\) 的值？試解釋你的答案。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-6b2aa3e8b90b74759dd952f8.webp}",
+  "reference_answer": "(a) （證明：見解答。）\n\n(b) 是，可以求得 \\(x\\) 和 \\(y\\) 的值：\\(x = 48\\)，\\(y = 12\\)。"
+ },
+ "C2B-09-S4-Q62": {
+  "language": "zh-HK",
+  "question": "下列何者正確？",
+  "options": {
+   "A": "\\(\\sqrt{8} = 4\\sqrt{2}\\)",
+   "B": "\\(-\\sqrt{486} = -18\\sqrt{6}\\)",
+   "C": "\\(-\\sqrt{112} = -4\\sqrt{7}\\)",
+   "D": "\\(\\sqrt{56} = 6\\sqrt{7}\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-6c66c2e1059b8bf3f57d67c0.webp}",
+  "reference_answer": null
+ },
+ "C2B-09-S4-Q63": {
+  "language": "zh-HK",
+  "question": "\\(\\dfrac{\\sqrt{147}}{3} - \\sqrt{\\dfrac{108}{49}} =\\)",
+  "options": {
+   "A": "\\(\\dfrac{\\sqrt{3}}{7}\\)",
+   "B": "\\(\\dfrac{43\\sqrt{3}}{7}\\)",
+   "C": "\\(\\dfrac{10\\sqrt{3}}{21}\\)",
+   "D": "\\(\\dfrac{31\\sqrt{3}}{21}\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=255px]{consolidation-c179c3de2bca0d755438e57c.webp}",
+  "reference_answer": null
+ },
+ "C2B-09-S4-Q64": {
+  "language": "zh-HK",
+  "question": "\\(\\dfrac{\\sqrt{112}}{3} + \\dfrac{14}{\\sqrt{63}} =\\)",
+  "options": {
+   "A": "\\(7\\sqrt{2}\\)",
+   "B": "\\(\\dfrac{7\\sqrt{2}}{3}\\)",
+   "C": "\\(2\\sqrt{7}\\)",
+   "D": "\\(\\dfrac{2\\sqrt{7}}{21}\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=244px]{consolidation-7a98cb7e503d895853650d0a.webp}",
+  "reference_answer": null
+ },
+ "C2B-09-S4-Q65": {
+  "language": "zh-HK",
+  "question": "已知 \\(a\\) 和 \\(b\\) 是兩個正數。下列何者必定正確？",
+  "options": {
+   "A": "\\(\\sqrt{a + b} = \\sqrt{a} + \\sqrt{b}\\)",
+   "B": "\\(\\sqrt{a} - \\sqrt{b} = (\\sqrt{a} + \\sqrt{b})(\\sqrt{a} - \\sqrt{b})\\)",
+   "C": "\\(\\dfrac{\\sqrt{a}}{\\sqrt{b}} = \\dfrac{a}{b}\\)",
+   "D": "\\(\\sqrt{\\dfrac{a}{b}} = \\dfrac{\\sqrt{ab}}{b}\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-dc5dac9801c22f70886d2a7e.webp}",
+  "reference_answer": null
+ }
+}

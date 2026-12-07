@@ -1,0 +1,198 @@
+{
+ "C1A-01-S3-Q1": {
+  "language": "en",
+  "question": "Find the results of each of the following. (1 – 4)\n(a) 5 plus 9. (b) 6 plus 10.",
+  "options": {},
+  "solution": "(a) 9 + 5 = 14 (b) 6 + 10 = 16",
+  "reference_answer": "(a) \\(14\\)\n\n(b) \\(16\\)"
+ },
+ "C1A-01-S3-Q2": {
+  "language": "en",
+  "question": "Find the results of each of the following. (1 – 4)\n(a) Subtract 22 from 28. (b) 20 minus 6.",
+  "options": {},
+  "solution": "(a) 28 – 22 = 6 (b) 20 – 6 = 14",
+  "reference_answer": "(a) \\(6\\)\n\n(b) \\(14\\)"
+ },
+ "C1A-01-S3-Q3": {
+  "language": "en",
+  "question": "Find the results of each of the following. (1 – 4)\n(a) 12 multiplied by 5. (b) 4 multiplied by 9.",
+  "options": {},
+  "solution": "(a) 12 × 5 = 60 (b) 4 × 9 = 36",
+  "reference_answer": "(a) \\(60\\)\n\n(b) \\(36\\)"
+ },
+ "C1A-01-S3-Q4": {
+  "language": "en",
+  "question": "Find the results of each of the following. (1 – 4)\n(a) 50 divided by 10. (b) 32 divided by 4.",
+  "options": {},
+  "solution": "(a) 50 ÷ 10 = 5 (b) 32 ÷ 4 = 8",
+  "reference_answer": "(a) \\(5\\)\n\n(b) \\(8\\)"
+ },
+ "C1A-01-S3-Q5": {
+  "language": "en",
+  "question": "Change the following mixed numbers into improper fractions. (5 – 7)\n\\(3\\frac{3}{4}\\)",
+  "options": {},
+  "solution": "\\(\\frac{15}{4}\\)\n\n\\(3\\frac{3}{4}\\) =\\(\\frac{4\\times 3+3}{4}\\)\n=\\(\\frac{15}{4}\\)",
+  "reference_answer": "\\(\\frac{15}{4}\\)"
+ },
+ "C1A-01-S3-Q6": {
+  "language": "en",
+  "question": "Change the following mixed numbers into improper fractions. (5 – 7)\n\\(5\\frac{1}{6}\\)",
+  "options": {},
+  "solution": "\\(\\frac{31}{6}\\)\n\n\\(5\\frac{1}{6}\\) =\\(\\frac{6\\times 5+1}{6}\\)\n=\\(\\frac{31}{6}\\)",
+  "reference_answer": "\\(\\frac{31}{6}\\)"
+ },
+ "C1A-01-S3-Q7": {
+  "language": "en",
+  "question": "Change the following mixed numbers into improper fractions. (5 – 7)\n\\(2\\frac{2}{15}\\)",
+  "options": {},
+  "solution": "\\(\\frac{32}{15}\\)\n\n\\(2\\frac{2}{15}\\) =\\(\\frac{15\\times 2+2}{15}\\)\n=\\(\\frac{32}{15}\\)",
+  "reference_answer": "\\(\\frac{32}{15}\\)"
+ },
+ "C1A-01-S3-Q8": {
+  "language": "en",
+  "question": "Change the following improper fractions into mixed numbers. (8 – 10)\n\\(\\frac{13}{8}\\)",
+  "options": {},
+  "solution": "\\(1\\frac{5}{8}\\)",
+  "reference_answer": "\\(1\\frac{5}{8}\\)"
+ },
+ "C1A-01-S3-Q9": {
+  "language": "en",
+  "question": "Change the following improper fractions into mixed numbers. (8 – 10)\n\\(\\frac{23}{9}\\)",
+  "options": {},
+  "solution": "\\(2\\frac{5}{9}\\)",
+  "reference_answer": "\\(2\\frac{5}{9}\\)"
+ },
+ "C1A-01-S3-Q10": {
+  "language": "en",
+  "question": "Change the following improper fractions into mixed numbers. (8 – 10)\n\\(\\frac{60}{13}\\)",
+  "options": {},
+  "solution": "\\(4\\frac{8}{13}\\)",
+  "reference_answer": "\\(4\\frac{8}{13}\\)"
+ },
+ "C1A-01-S3-Q11": {
+  "language": "en",
+  "question": "Reduce the following fractions to their simplest form. (11 – 13)\n\\(\\frac{6}{24}\\)",
+  "options": {},
+  "solution": "\\(\\frac{1}{4}\\)\n\n\\(\\frac{6}{24}\\)=\\(\\frac{1}{4}\\)",
+  "reference_answer": "\\(\\frac{1}{4}\\)"
+ },
+ "C1A-01-S3-Q12": {
+  "language": "en",
+  "question": "Reduce the following fractions to their simplest form. (11 – 13)\n\\(\\frac{18}{42}\\)",
+  "options": {},
+  "solution": "\\(\\frac{3}{7}\\)\n\n\\(\\frac{18}{42}\\)=\\(\\frac{3}{7}\\)",
+  "reference_answer": "\\(\\frac{3}{7}\\)"
+ },
+ "C1A-01-S3-Q13": {
+  "language": "en",
+  "question": "Reduce the following fractions to their simplest form. (11 – 13)\n\\(\\frac{105}{25}\\)",
+  "options": {},
+  "solution": "\\(\\frac{21}{5}\\)\n\n\\(\\frac{105}{25}\\)=\\(\\frac{21}{5}\\)",
+  "reference_answer": "\\(\\frac{21}{5}\\)"
+ },
+ "C1A-01-S3-Q14": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (14 – 25)\n\\(14 + 20 \\div  5 - 12\\)",
+  "options": {},
+  "solution": "\\(6\\)\n\n14 + 20 ÷ 5 – 12\n= 14 + 4 – 12\n= 6",
+  "reference_answer": "\\(6\\)"
+ },
+ "C1A-01-S3-Q15": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (14 – 25)\n\\(28 \\div  (12 - 5) \\times  6\\)",
+  "options": {},
+  "solution": "\\(24\\)\n\n28 ÷ (12 – 5) × 6\n= 28 ÷ 7 × 6\n= 4 × 6\n= 24",
+  "reference_answer": "\\(24\\)"
+ },
+ "C1A-01-S3-Q16": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (14 – 25)\n\\((65 + 35) \\div  (32 - 7)\\)",
+  "options": {},
+  "solution": "\\(4\\)\n\n(65 + 35) ÷ (32 – 7)\n= 100 ÷ 25\n= 4",
+  "reference_answer": "\\(4\\)"
+ },
+ "C1A-01-S3-Q17": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (14 – 25)\n\\(4 \\times  (20 - 2 \\times  4)\\)",
+  "options": {},
+  "solution": "\\(48\\)\n\n4 × (20 – 2 × 4)\n= 4 × (20 – 8)\n= 4 × 12\n= 48",
+  "reference_answer": "\\(48\\)"
+ },
+ "C1A-01-S3-Q18": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (14 – 25)\n\\(\\frac{5}{8}-\\frac{3}{4}\\div 1\\frac{1}{5}\\)",
+  "options": {},
+  "solution": "\\(0\\)\n\n\\(\\frac{5}{8}\\)–\\(\\frac{3}{4}\\)÷\\(1\\frac{1}{5}\\)\n= \\(\\frac{5}{8}\\)–\\(\\frac{3}{4}\\)÷\\(\\frac{6}{5}\\)\n= \\(\\frac{5}{8}\\)–\\(\\frac{3}{4}\\)×\\(\\frac{5}{6}\\)\n= \\(\\frac{5}{8}\\)–\\(\\frac{5}{8}\\)\n= 0",
+  "reference_answer": "\\(0\\)"
+ },
+ "C1A-01-S3-Q19": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (14 – 25)\n\\(\\left( 2\\frac{2}{3}+\\frac{1}{2} \\right)\\div 6\\frac{1}{3}\\)",
+  "options": {},
+  "solution": "\\(\\frac{1}{2}\\)\n\n\\(\\left( 2\\frac{2}{3}+\\frac{1}{2} \\right)\\)÷\\(6\\frac{1}{3}\\)\n= \\(\\left( \\frac{8}{3}+\\frac{1}{2} \\right)\\)÷\\(\\frac{19}{3}\\)\n= \\(\\left( \\frac{16}{6}+\\frac{3}{6} \\right)\\)÷\\(\\frac{19}{3}\\)\n= \\(\\frac{19}{6}\\)÷\\(\\frac{19}{3}\\)\n= \\(\\frac{19}{6}\\)×\\(\\frac{3}{19}\\)\n= \\(\\frac{1}{2}\\)",
+  "reference_answer": "\\(\\frac{1}{2}\\)"
+ },
+ "C1A-01-S3-Q20": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (14 – 25)\n\\(\\left( 3\\frac{1}{4}-1\\frac{3}{8}\\div 1\\frac{1}{2} \\right)\\times \\frac{3}{7}\\)",
+  "options": {},
+  "solution": "\\(1\\)\n\n\\(\\left( 3\\frac{1}{4}-1\\frac{3}{8}\\div 1\\frac{1}{2} \\right)\\)×\\(\\frac{3}{7}\\)\n= \\(\\left( \\frac{13}{4}-\\frac{11}{8}\\div \\frac{3}{2} \\right)\\)×\\(\\frac{3}{7}\\)\n= \\(\\left( \\frac{13}{4}-\\frac{11}{8}\\times \\frac{2}{3} \\right)\\)×\\(\\frac{3}{7}\\)\n= \\(\\left( \\frac{13}{4}-\\frac{11}{12} \\right)\\)×\\(\\frac{3}{7}\\)\n= \\(\\left( \\frac{39}{12}-\\frac{11}{12} \\right)\\)×\\(\\frac{3}{7}\\)\n= \\(\\frac{28}{12}\\)×\\(\\frac{3}{7}\\)\n= 1",
+  "reference_answer": "\\(1\\)"
+ },
+ "C1A-01-S3-Q21": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (14 – 25)\n\\(3\\frac{3}{5}\\div \\left[ \\frac{4}{5}\\times \\left( 2\\frac{5}{6}+\\frac{2}{3} \\right) \\right]\\)",
+  "options": {},
+  "solution": "\\(\\frac{9}{7}\\)\n\n\\(3\\frac{3}{5}\\)÷\\(\\left[ \\frac{4}{5}\\times \\left( 2\\frac{5}{6}+\\frac{2}{3} \\right) \\right]\\)\n= \\(\\frac{18}{5}\\)÷\\(\\left[ \\frac{4}{5}\\times \\left( \\frac{17}{6}+\\frac{4}{6} \\right) \\right]\\)\n= \\(\\frac{18}{5}\\)÷\\(\\left( \\frac{4}{5}\\times \\frac{21}{6} \\right)\\)\n= \\(\\frac{18}{5}\\)÷\\(\\frac{14}{5}\\)\n= \\(\\frac{18}{5}\\)×\\(\\frac{5}{14}\\)\n= \\(\\frac{9}{7}\\)",
+  "reference_answer": "\\(\\frac{9}{7}\\)"
+ },
+ "C1A-01-S3-Q22": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (14 – 25)\n\\(5.6 - 6.4 \\div  0.8 \\times  0.2\\)",
+  "options": {},
+  "solution": "\\(4\\)\n\n5.6 – 6.4 ÷ 0.8 × 0.2\n= 5.6 – 8 × 0.2\n= 5.6 – 1.6\n= 4",
+  "reference_answer": "\\(4\\)"
+ },
+ "C1A-01-S3-Q23": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (14 – 25)\n\\((2.3 + 6.5) \\div  2.2 - 1.5\\)",
+  "options": {},
+  "solution": "\\(2.5\\)\n\n(2.3 + 6.5) ÷ 2.2 – 1.5\n= 8.8 ÷ 2.2 – 1.5\n= 4 – 1.5\n= 2.5",
+  "reference_answer": "\\(2.5\\)"
+ },
+ "C1A-01-S3-Q24": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (14 – 25)\n\\((4.8 + 5.2) \\times  (2.5 - 1.7)\\)",
+  "options": {},
+  "solution": "\\(8\\)\n\n(4.8 + 5.2) × (2.5 – 1.7)\n= 10 × 0.8\n= 8",
+  "reference_answer": "\\(8\\)"
+ },
+ "C1A-01-S3-Q25": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (14 – 25)\n\\([9.2 - (3.2 + 2.5)] \\times  0.6\\)",
+  "options": {},
+  "solution": "\\(2.1\\)\n\n[9.2 – (3.2 + 2.5)] × 0.6\n= (9.2 – 5.7) × 0.6\n= 3.5 × 0.6\n= 2.1",
+  "reference_answer": "\\(2.1\\)"
+ },
+ "C1A-01-S3-Q26": {
+  "language": "en",
+  "question": "Find the results of each of the following. (26 – 29)\n(a) Add 3 to the product of 2 and 5.\n(b) Add 9 to 6, then divide the sum obtained by 5.",
+  "options": {},
+  "solution": "(a) 2 × 5 + 3 = 13 (b) (6 + 9) ÷ 5 = 3",
+  "reference_answer": "(a) \\(13\\)\n\n(b) \\(3\\)"
+ },
+ "C1A-01-S3-Q27": {
+  "language": "en",
+  "question": "Find the results of each of the following. (26 – 29)\n(a) Subtract the sum of 4 and 7 from 16.\n(b) Multiply 2 by 8, then subtract the product obtained from 18.",
+  "options": {},
+  "solution": "(a) 16 – (4 + 7) = 5 (b) 18 – 2 × 8 = 2",
+  "reference_answer": "(a) \\(5\\)\n\n(b) \\(2\\)"
+ },
+ "C1A-01-S3-Q28": {
+  "language": "en",
+  "question": "Find the results of each of the following. (26 – 29)\n(a) Multiply 3 by 4, then divide 36 by the product obtained.\n(b) Add 4 to 5, then multiply 3 by the sum obtained.",
+  "options": {},
+  "solution": "(a) 36 ÷ (3 × 4) = 3 (b) 3 × (5 + 4) = 27",
+  "reference_answer": "(a) \\(3\\)\n\n(b) \\(27\\)"
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "C1A-01-S3-Q29": {
+  "language": "en",
+  "question": "Find the results of each of the following. (26 – 29)\n(a) Divide 45 by 9, then add 6 to the quotient obtained.\n(b) Divide the product of 8 and 3 by 2.",
+  "options": {},
+  "solution": "(a) 6 + 45 ÷ 9 = 11 (b) 8 × 3 ÷ 2 = 12",
+  "reference_answer": "(a) \\(11\\)\n\n(b) \\(12\\)"
+ },
+ "C1A-01-S3-Q30": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (30 – 45)\n\\(26 - 2 \\times  11 + 24 \\div  8\\)",
+  "options": {},
+  "solution": "\\(7\\)\n\n26 – 2 × 11 + 24 ÷ 8\n= 26 – 22 + 3\n= 7",
+  "reference_answer": "\\(7\\)"
+ },
+ "C1A-01-S3-Q31": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (30 – 45)\n\\((18 + 3 \\times  12) \\div  9 + 24\\)",
+  "options": {},
+  "solution": "\\(30\\)\n\n(18 + 3 × 12) ÷ 9 + 24\n= (18 + 36) ÷ 9 + 24\n= 54 ÷ 9 + 24\n= 6 + 24\n= 30",
+  "reference_answer": "\\(30\\)"
+ },
+ "C1A-01-S3-Q32": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (30 – 45)\n\\(48 \\div  [15 - (11 - 32 \\div  4)]\\)",
+  "options": {},
+  "solution": "\\(4\\)\n\n48 ÷ [15 – (11 – 32 ÷ 4)]\n= 48 ÷ [15 – (11 – 8)]\n= 48 ÷ (15 – 3)\n= 48 ÷ 12\n= 4",
+  "reference_answer": "\\(4\\)"
+ },
+ "C1A-01-S3-Q33": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (30 – 45)\n\\((29 + 35) \\div  [8 \\times  (27 - 23)]\\)",
+  "options": {},
+  "solution": "\\(2\\)\n\n(29 + 35) ÷ [8 × (27 – 23)]\n= 64 ÷ (8 × 4)\n= 64 ÷ 32\n= 2",
+  "reference_answer": "\\(2\\)"
+ },
+ "C1A-01-S3-Q34": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (30 – 45)\n\\(\\frac{3}{5}+\\frac{2}{3}\\div \\frac{4}{9}\\times \\frac{1}{2}-\\frac{3}{4}\\)",
+  "options": {},
+  "solution": "\\(\\frac{3}{5}\\)\n\n\\(\\frac{3}{5}\\)+\\(\\frac{2}{3}\\)÷\\(\\frac{4}{9}\\)×\\(\\frac{1}{2}\\)–\\(\\frac{3}{4}\\)\n= \\(\\frac{3}{5}\\)+\\(\\frac{2}{3}\\)×\\(\\frac{9}{4}\\)×\\(\\frac{1}{2}\\)–\\(\\frac{3}{4}\\)\n= \\(\\frac{3}{5}\\)+\\(\\frac{3}{4}\\)–\\(\\frac{3}{4}\\)\n= \\(\\frac{3}{5}\\)",
+  "reference_answer": "\\(\\frac{3}{5}\\)"
+ },
+ "C1A-01-S3-Q35": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (30 – 45)\n\\(3\\frac{1}{3}-\\left( 3\\frac{1}{4}-\\frac{5}{6}\\times 1\\frac{3}{4} \\right)\\div \\frac{5}{8}\\)",
+  "options": {},
+  "solution": "\\(\\frac{7}{15}\\)\n\n\\(3\\frac{1}{3}\\)–\\(\\left( 3\\frac{1}{4}-\\frac{5}{6}\\times 1\\frac{3}{4} \\right)\\)÷\\(\\frac{5}{8}\\)\n= \\(\\frac{10}{3}\\)–\\(\\left( \\frac{13}{4}-\\frac{5}{6}\\times \\frac{7}{4} \\right)\\)÷\\(\\frac{5}{8}\\)\n= \\(\\frac{10}{3}\\)–\\(\\left( \\frac{13}{4}-\\frac{35}{24} \\right)\\)÷\\(\\frac{5}{8}\\)\n= \\(\\frac{10}{3}\\)–\\(\\left( \\frac{78}{24}-\\frac{35}{24} \\right)\\)÷\\(\\frac{5}{8}\\)\n= \\(\\frac{10}{3}\\)–\\(\\frac{43}{24}\\)÷\\(\\frac{5}{8}\\)\n= \\(\\frac{10}{3}\\)–\\(\\frac{43}{24}\\)×\\(\\frac{8}{5}\\)\n= \\(\\frac{10}{3}\\)–\\(\\frac{43}{15}\\)\n= \\(\\frac{50}{15}\\)–\\(\\frac{43}{15}\\)\n= \\(\\frac{7}{15}\\)",
+  "reference_answer": "\\(\\frac{7}{15}\\)"
+ },
+ "C1A-01-S3-Q36": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (30 – 45)\n\\(\\left[ \\frac{3}{8}+\\left( 2\\frac{1}{5}-1\\frac{1}{2} \\right)\\div 1\\frac{2}{5} \\right]\\times \\frac{4}{7}\\)",
+  "options": {},
+  "solution": "\\(\\frac{1}{2}\\)\n\n\\(\\left[ \\frac{3}{8}+\\left( 2\\frac{1}{5}-1\\frac{1}{2} \\right)\\div 1\\frac{2}{5} \\right]\\)×\\(\\frac{4}{7}\\)\n= \\(\\left[ \\frac{3}{8}+\\left( \\frac{11}{5}-\\frac{3}{2} \\right)\\div \\frac{7}{5} \\right]\\)×\\(\\frac{4}{7}\\)\n= \\(\\left[ \\frac{3}{8}+\\left( \\frac{22}{10}-\\frac{15}{10} \\right)\\div \\frac{7}{5} \\right]\\)×\\(\\frac{4}{7}\\)\n= \\(\\left( \\frac{3}{8}+\\frac{7}{10}\\div \\frac{7}{5} \\right)\\)×\\(\\frac{4}{7}\\)\n= \\(\\left( \\frac{3}{8}+\\frac{7}{10}\\times \\frac{5}{7} \\right)\\)×\\(\\frac{4}{7}\\)\n= \\(\\left( \\frac{3}{8}+\\frac{1}{2} \\right)\\)×\\(\\frac{4}{7}\\)\n= \\(\\left( \\frac{3}{8}+\\frac{4}{8} \\right)\\)×\\(\\frac{4}{7}\\)\n= \\(\\frac{7}{8}\\)×\\(\\frac{4}{7}\\)\n= \\(\\frac{1}{2}\\)",
+  "reference_answer": "\\(\\frac{1}{2}\\)"
+ },
+ "C1A-01-S3-Q37": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (30 – 45)\n\\(\\left[ 4\\frac{1}{2}-\\left( 2\\frac{3}{4}+1\\frac{1}{6} \\right) \\right]\\div \\left( 1\\frac{2}{3}+\\frac{5}{6} \\right)\\)",
+  "options": {},
+  "solution": "\\(\\frac{7}{30}\\)\n\n\\(\\left[ 4\\frac{1}{2}-\\left( 2\\frac{3}{4}+1\\frac{1}{6} \\right) \\right]\\)÷\\(\\left( 1\\frac{2}{3}+\\frac{5}{6} \\right)\\)\n= \\(\\left[ \\frac{9}{2}-\\left( \\frac{11}{4}+\\frac{7}{6} \\right) \\right]\\)÷\\(\\left( \\frac{5}{3}+\\frac{5}{6} \\right)\\)\n= \\(\\left[ \\frac{9}{2}-\\left( \\frac{33}{12}+\\frac{14}{12} \\right) \\right]\\)÷\\(\\left( \\frac{10}{6}+\\frac{5}{6} \\right)\\)\n= \\(\\left( \\frac{9}{2}-\\frac{47}{12} \\right)\\)÷\\(\\frac{15}{6}\\)\n= \\(\\left( \\frac{54}{12}-\\frac{47}{12} \\right)\\)÷\\(\\frac{15}{6}\\)\n= \\(\\frac{7}{12}\\)÷\\(\\frac{15}{6}\\)\n= \\(\\frac{7}{12}\\)×\\(\\frac{6}{15}\\)\n= \\(\\frac{7}{30}\\)",
+  "reference_answer": "\\(\\frac{7}{30}\\)"
+ },
+ "C1A-01-S3-Q38": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (30 – 45)\n\\(4.2 + 6.2 \\times  1.5 - 7.5 \\div  2.5\\)",
+  "options": {},
+  "solution": "\\(10.5\\)\n\n4.2 + 6.2 × 1.5 – 7.5 ÷ 2.5\n= 4.2 + 9.3 – 3\n= 13.5 – 3\n= 10.5",
+  "reference_answer": "\\(10.5\\)"
+ },
+ "C1A-01-S3-Q39": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (30 – 45)\n\\(3.6 \\div  (0.2 + 1.4 \\div  0.2) - 0.3\\)",
+  "options": {},
+  "solution": "\\(0.2\\)\n\n3.6 ÷ (0.2 + 1.4 ÷ 0.2) – 0.3\n= 3.6 ÷ (0.2 + 7) – 0.3\n= 3.6 ÷ 7.2 – 0.3\n= 0.5 – 0.3\n= 0.2",
+  "reference_answer": "\\(0.2\\)"
+ },
+ "C1A-01-S3-Q40": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (30 – 45)\n\\(8.3 + 6.6 \\div  [4.4 \\times  (0.6 + 0.9)]\\)",
+  "options": {},
+  "solution": "\\(9.3\\)\n\n8.3 + 6.6 ÷ [4.4 × (0.6 + 0.9)]\n= 8.3 + 6.6 ÷ (4.4 × 1.5)\n= 8.3 + 6.6 ÷ 6.6\n= 8.3 + 1\n= 9.3",
+  "reference_answer": "\\(9.3\\)"
+ },
+ "C1A-01-S3-Q41": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (30 – 45)\n\\([17.1 - (5.6 + 5.2)] \\div  (3.5 \\times  1.2)\\)",
+  "options": {},
+  "solution": "\\(1.5\\)\n\n[17.1 – (5.6 + 5.2)] ÷ (3.5 × 1.2)\n= (17.1 – 10.8) ÷ 4.2\n= 6.3 ÷ 4.2\n= 1.5",
+  "reference_answer": "\\(1.5\\)"
+ },
+ "C1A-01-S3-Q42": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (30 – 45)\n\\(1\\frac{4}{5}\\div 1.5+\\frac{1}{2}\\times 4\\)",
+  "options": {},
+  "solution": "\\(3.2\\)\n\n\\(1\\frac{4}{5}\\)÷ 1.5 +\\(\\frac{1}{2}\\)× 4\n= 1.8 ÷ 1.5 + 0.5 × 4\n= 1.2 + 2\n= 3.2",
+  "reference_answer": "\\(3.2\\)"
+ },
+ "C1A-01-S3-Q43": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (30 – 45)\n\\((6+1.2)\\times 2\\frac{1}{4}-3.8\\)",
+  "options": {},
+  "solution": "\\(12.4\\)\n\n(6 + 1.2) ×\\(2\\frac{1}{4}\\)– 3.8\n= 7.2 × 2.25 – 3.8\n= 16.2 – 3.8\n= 12.4",
+  "reference_answer": "\\(12.4\\)"
+ },
+ "C1A-01-S3-Q44": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (30 – 45)\n\\(\\left[ 2\\frac{8}{9}-\\left( 1\\frac{1}{5}+0.6 \\right) \\right]\\div 1\\frac{2}{5}\\)",
+  "options": {},
+  "solution": "\\(\\frac{7}{9}\\)\n\n\\(\\left[ 2\\frac{8}{9}-\\left( 1\\frac{1}{5}+0.6 \\right) \\right]\\)÷\\(1\\frac{2}{5}\\)\n= \\(\\left[ \\frac{26}{9}-\\left( \\frac{6}{5}+\\frac{3}{5} \\right) \\right]\\)÷\\(\\frac{7}{5}\\)\n= \\(\\left( \\frac{26}{9}-\\frac{9}{5} \\right)\\)÷\\(\\frac{7}{5}\\)\n= \\(\\left( \\frac{130}{45}-\\frac{81}{45} \\right)\\)÷\\(\\frac{7}{5}\\)\n= \\(\\frac{49}{45}\\)÷\\(\\frac{7}{5}\\)\n= \\(\\frac{49}{45}\\)×\\(\\frac{5}{7}\\)\n= \\(\\frac{7}{9}\\)",
+  "reference_answer": "\\(\\frac{7}{9}\\)"
+ },
+ "C1A-01-S3-Q45": {
+  "language": "en",
+  "question": "Find the value of each of the following expressions. (30 – 45)\n\\(1.7\\div \\left[ \\left( 4\\div \\frac{2}{3}+0.8 \\right)\\times 2\\frac{1}{2} \\right]\\)",
+  "options": {},
+  "solution": "\\(0.1\\)\n\n1.7 ÷\\(\\left[ \\left( 4\\div \\frac{2}{3}+0.8 \\right)\\times 2\\frac{1}{2} \\right]\\)\n= 1.7 ÷\\(\\left[ \\left( 4\\times \\frac{3}{2}+0.8 \\right)\\times 2.5 \\right]\\)\n= 1.7 ÷ [(6 + 0.8) × 2.5]\n= 1.7 ÷ (6.8 × 2.5)\n= 1.7 ÷ 17\n= 0.1",
+  "reference_answer": "\\(0.1\\)"
+ },
+ "C1A-01-S3-Q46": {
+  "language": "en",
+  "question": "Ken has 3.2 kg of rice at home. He buys 4 more bags of rice, each of 5 kg. How many kg of rice does Ken have now?",
+  "options": {},
+  "solution": "23.2 kg\n\nWeight of rice Ken has now\n= (3.2 + 5 × 4) kg\n= (3.2 + 20) kg\n= 23.2 kg",
+  "reference_answer": "\\(23.2\\ \\text{kg}\\)"
+ },
+ "C1A-01-S3-Q47": {
+  "language": "en",
+  "question": "The prices of an apple and an orange are \\$3.5 and \\$4.2 respectively. Find the total selling price of 6 apples and 5 oranges.",
+  "options": {},
+  "solution": "\\$42",
+  "reference_answer": "\\(\\$42\\)"
+ },
+ "C1A-01-S3-Q48": {
+  "language": "en",
+  "question": "If 9 people share 8 boxes of green tea and 10 boxes of lemon tea equally with no remainder, find the number of boxes of drinks each person gets.",
+  "options": {},
+  "solution": "2 boxes",
+  "reference_answer": "\\(2\\) boxes"
+ },
+ "C1A-01-S3-Q49": {
+  "language": "en",
+  "question": "The price of a box of chocolates is \\$8.8. Mary pays \\$50 to buy 4 boxes of chocolates. How much change should she receive?",
+  "options": {},
+  "solution": "\\$14.8",
+  "reference_answer": "\\(\\$14.8\\)"
+ },
+ "C1A-01-S3-Q50": {
+  "language": "en",
+  "question": "Elsa buys 6 bottles of orange juice, each containing 800 mL. She pours the orange juice equally into 12 identical cups, and the capacity of each cup is 350 mL. Does she have any orange juice left? Explain your answer.",
+  "options": {},
+  "solution": "Yes\n\n\\(6\\cdot800-12\\cdot350=600>0\\)",
+  "reference_answer": "Yes, \\(6 \\times 800 - 12 \\times 350 = 600 > 0\\)"
+ },
+ "C1A-01-S3-Q51": {
+  "language": "en",
+  "question": "The original balance in Karen's account was \\$800. She withdrew \\$50 on Monday. On Tuesday, she withdrew \\$50 more than on Monday. On Wednesday, she withdrew \\$50 more than on Tuesday. Find the balance in Karen's account at the end of Wednesday.",
+  "options": {},
+  "solution": "\\$500",
+  "reference_answer": "\\(\\$500\\)"
+ },
+ "C1A-01-S3-Q52": {
+  "language": "en",
+  "question": "Calculate 4.2 ÷ 14.7 + (8.2 – 1.9) ÷ 9.8.",
+  "options": {},
+  "solution": "\\(\\frac{13}{14}\\)\n\n4.2 ÷ 14.7 + (8.2 – 1.9) ÷ 9.8\n= \\(4\\frac{1}{5}\\div 14\\frac{7}{10}+\\left( 8\\frac{1}{5}-1\\frac{9}{10} \\right)\\div 9\\frac{4}{5}\\)\n= \\(\\frac{21}{5}\\div \\frac{147}{10}+\\left( \\frac{41}{5}-\\frac{19}{10} \\right)\\div \\frac{49}{5}\\)\n= \\(\\frac{21}{5}\\times \\frac{10}{147}+\\left( \\frac{82}{10}-\\frac{19}{10} \\right)\\times \\frac{5}{49}\\)\n= \\(\\frac{2}{7}+\\frac{63}{10}\\times \\frac{5}{49}\\)\n= \\(\\frac{2}{7}\\)+\\(\\frac{9}{14}\\)\n= \\(\\frac{4}{14}\\)+\\(\\frac{9}{14}\\)\n= \\(\\frac{13}{14}\\)",
+  "reference_answer": "\\(\\frac{13}{14}\\)"
+ },
+ "C1A-01-S3-Q53": {
+  "language": "en",
+  "question": "A truck takes 100 minutes to travel from city P to city Q, covering a distance of 130 km. It then takes another 140 minutes to travel from city Q to city R, covering a distance of 150 km. Find the average speed of the truck for the whole journey, with the answer expressed in km/h.",
+  "options": {},
+  "solution": "70 km/h\n\nRequired average speed\n= (130 + 150) ÷ [(100 + 140) ÷ 60] km/h\n= 280 ÷ (240 ÷ 60) km/h\n= 280 ÷ 4 km/h\n= 70 km/h",
+  "reference_answer": "\\(70\\ \\text{km/h}\\)"
+ },
+ "C1A-01-S3-Q54": {
+  "language": "en",
+  "question": "56 pieces of cake are shared equally among a class of students. Each student gets half a piece of cake and 2 pieces of cake are left. Find the number of students in the class.",
+  "options": {},
+  "solution": "108 students",
+  "reference_answer": "\\(108\\) students"
+ },
+ "C1A-01-S3-Q55": {
+  "language": "en",
+  "question": "The capacity of a water tank is 270 L. There are three inlets A, B and C that fill the water tank. The volume of water passing through inlets A, B and C each second is 0.1 L, 0.8 L and 1.2 L respectively. For safety reasons, inlets C and B will close automatically 1 minute and 2 minutes respectively after being opened. If the three inlets are opened at the same time initially, how long does it take to fill an empty water tank?",
+  "options": {},
+  "solution": "17 minutes",
+  "reference_answer": "\\(17\\) minutes"
+ },
+ "C1A-01-S3-Q56": {
+  "language": "en",
+  "question": "The result of \"the sum of 5.5 and 1.7 divided by 1.2\" is",
+  "options": {
+   "A": "6.",
+   "B": "7.2.",
+   "C": "8.",
+   "D": "9.6."
+  },
+  "solution": "A\n\n\\(\\frac{5.5+1.7}{1.2}=6\\)",
+  "reference_answer": null
+ }
+}

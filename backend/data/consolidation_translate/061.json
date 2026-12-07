@@ -1,0 +1,145 @@
+{
+ "C3A-06-S1-Q29": {
+  "language": "zh-HK",
+  "question": "如圖所示，\\(ABCD\\) 是一個平行四邊形。對角線 \\(AC\\) 與 \\(BD\\) 相交於 \\(E\\)。已知 \\(EM\\) 是 \\(\\triangle ADE\\) 的中線。\n\n\\includegraphics[width=157px]{consolidation-3a57fce39f091a855ed49a6f.webp}\n\n(a) 證明 \\(AB \\parallel ME\\)。\n\n(b) 延長 \\(ME\\) 至與 \\(BC\\) 相交於 \\(N\\)。證明 \\(EN\\) 是 \\(\\triangle BCE\\) 的中線。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-903e9d6f9a29ced2ba848cde.webp}",
+  "reference_answer": "(a)（證明見解答。）\n\n(b)（證明見解答。）"
+ },
+ "C3A-06-S1-Q30": {
+  "language": "zh-HK",
+  "question": "如圖所示，\\(D\\) 是 \\(AB\\) 上的一點，使得 \\(CD\\) 是 \\(\\triangle ABC\\) 的中線。\\(E\\) 是 \\(BC\\) 上的一點，使得 \\(DE\\) 是 \\(BC\\) 的垂直平分線。證明 \\(AC\\) 是 \\(\\triangle ABC\\) 的高。\n\n\\includegraphics[width=157px]{consolidation-c602ebac4aa3161005f80ee8.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-df0daf575a017d06d9992e31.webp}",
+  "reference_answer": "（證明見解答。）"
+ },
+ "C3A-06-S1-Q31": {
+  "language": "zh-HK",
+  "question": "如圖所示，\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\)。\\(F\\) 是 \\(BC\\) 上的一點，使得 \\(EF\\) 是 \\(BC\\) 的垂直平分線。已知 \\(AC = BD\\)。\n\n\\includegraphics[width=159px]{consolidation-53863c4cfdb86f09f8335cd0.webp}\n\n(a) 證明 \\(\\angle BAC = \\angle BDC\\)。\n\n(b) 若 \\(\\angle BEF = 57^\\circ\\) 且 \\(\\angle BAC = 36^\\circ\\)，求 \\(\\angle BCD\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=333px]{consolidation-08a8ad56479e9c672a373fe7.webp}",
+  "reference_answer": "(a)（證明見解答。）\n\n(b) \\(\\angle BCD = 111^\\circ\\)"
+ },
+ "C3A-06-S1-Q32": {
+  "language": "zh-HK",
+  "question": "如圖所示，\\(BG\\) 和 \\(CF\\) 分別是 \\(\\angle ABC\\) 和 \\(\\angle ACB\\) 的角平分線。\\(D\\) 和 \\(E\\) 分別是 \\(AB\\) 和 \\(AC\\) 上的一點，使得 \\(DG\\) 是 \\(\\triangle BDG\\) 的高，而 \\(EF\\) 是 \\(\\triangle CEF\\) 的高。\\(DG\\) 和 \\(EF\\) 相交於 \\(H\\)。\\(BG\\) 和 \\(CF\\) 相交於 \\(I\\)。\\(AHIJ\\) 和 \\(BJC\\) 是直線。已知 \\(BD = CE\\) 且 \\(DG = EF\\)。\n\n\\includegraphics[width=152px]{consolidation-d486a7c047979cd1a655314d.webp}\n\n(a) 證明 \\(IJ\\) 是 \\(BC\\) 的垂直平分線。\n\n(b) 證明 \\(AJ\\) 是 \\(\\angle BAC\\) 的角平分線。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-b3ff4d4e3605cd2f235f7762.webp}",
+  "reference_answer": "(a)（證明見解答。）\n\n(b)（證明見解答。）"
+ },
+ "C3A-06-S1-Q33": {
+  "language": "zh-HK",
+  "question": "如圖所示，\\(D\\) 和 \\(E\\) 分別是 \\(AB\\) 和 \\(BC\\) 上的一點，使得 \\(CD\\) 和 \\(AE\\) 是 \\(\\triangle ABC\\) 的高，且相交於 \\(F\\)。已知 \\(DF = EF\\)。\n\n\\includegraphics[width=170px]{consolidation-ec2ccee25417d0e227ec3778.webp}\n\n(a) 證明 \\(BF\\) 是 \\(\\angle ABC\\) 的角平分線。\n\n(b) 有人聲稱 \\(\\angle BAC\\) 的角平分線必定經過 \\(F\\)。你是否同意？試解釋你的答案。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-2fe8806e7ae3767299af8f78.webp}",
+  "reference_answer": "(a)（證明見解答。）\n\n(b) 不，我不同意。\\(\\angle BAC\\) 的角平分線未必經過 \\(F\\)，因為 \\(\\angle ABE\\) 未必等於 \\(\\angle ACE\\)。"
+ },
+ "C3A-06-S1-Q34": {
+  "language": "zh-HK",
+  "question": "如圖所示，\\(D\\) 是 \\(BC\\) 上的一點，使得 \\(AD\\) 是 \\(\\angle BAC\\) 的角平分線。\\(E\\) 是 \\(AB\\) 上的一點，使得 \\(AD = DE\\)。已知 \\(\\angle ADC = 84^\\circ\\) 且 \\(\\angle BDE = 26^\\circ\\)。求 \\(\\angle ACB\\)。\n\n\\includegraphics[width=155px]{consolidation-19d24f9e0d802e21d29fe149.webp}",
+  "options": {
+   "A": "\\(34^\\circ\\)",
+   "B": "\\(41^\\circ\\)",
+   "C": "\\(42^\\circ\\)",
+   "D": "\\(55^\\circ\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-deeab2ea4d80fadb5be760cf.webp}",
+  "reference_answer": null
+ },
+ "C3A-06-S1-Q35": {
+  "language": "zh-HK",
+  "question": "如圖所示，\\(D\\) 是 \\(AB\\) 上的一點，使得 \\(CD\\) 是 \\(\\angle ACB\\) 的角平分線。\\(E\\) 是 \\(BC\\) 上的一點，使得 \\(AE\\) 是 \\(\\triangle ABC\\) 的高。\\(AE\\) 和 \\(CD\\) 相交於 \\(F\\)。已知 \\(AF = CF\\) 且 \\(\\angle ABC = 65^\\circ\\)，則 \\(\\angle BAC =\\)\n\n\\includegraphics[width=153px]{consolidation-35651d91eda819c287356ced.webp}",
+  "options": {
+   "A": "\\(40^\\circ\\)",
+   "B": "\\(50^\\circ\\)",
+   "C": "\\(55^\\circ\\)",
+   "D": "\\(65^\\circ\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-47d68b539b82d6a51bf824a7.webp}",
+  "reference_answer": null
+ },
+ "C3A-06-S1-Q36": {
+  "language": "zh-HK",
+  "question": "在 \\(\\triangle ABC\\) 中，\\(D\\) 是 \\(BC\\) 上的一點，使得 \\(AD\\) 是 \\(\\angle BAC\\) 的角平分線。已知 \\(AC = BC\\) 且 \\(\\angle ADC = 111^\\circ\\)。求 \\(\\angle ACB\\)。",
+  "options": {
+   "A": "\\(32^\\circ\\)",
+   "B": "\\(37^\\circ\\)",
+   "C": "\\(48^\\circ\\)",
+   "D": "\\(74^\\circ\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=325px]{consolidation-df06e5e61d5c5896c980203d.webp}",
+  "reference_answer": null
+ },
+ "C3A-06-S1-Q37": {
+  "language": "zh-HK",
+  "question": "如圖所示，\\(D\\) 和 \\(E\\) 分別是 \\(AB\\) 和 \\(AC\\) 上的一點，使得 \\(DE\\) 是 \\(AB\\) 的垂直平分線。已知 \\(\\angle ACB = 90^\\circ\\)、\\(AE = 25\\text{ cm}\\) 及 \\(CE = 7\\text{ cm}\\)。求 \\(BC\\)。\n\n\\includegraphics[width=166px]{consolidation-999ab0e2459a3a323a6a541e.webp}",
+  "options": {
+   "A": "\\(18\\text{ cm}\\)",
+   "B": "\\(20\\text{ cm}\\)",
+   "C": "\\(24\\text{ cm}\\)",
+   "D": "\\(40\\text{ cm}\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-1cd70074241480b5059e042b.webp}",
+  "reference_answer": null
+ },
+ "C3A-06-S1-Q38": {
+  "language": "zh-HK",
+  "question": "如圖所示，\\(AC\\) 與 \\(BD\\) 相交於 \\(E\\)。已知 \\(\\angle ACD = \\angle CAD\\) 且 \\(DE\\) 是 \\(\\triangle ACD\\) 的中線。下列何者必為正確？\n\n\\includegraphics[width=160px]{consolidation-223a1b370e4cdedc1cb36663.webp}\n\nI. \\(AD = CD\\)\n\nII. \\(BE\\) 是 \\(\\triangle ABC\\) 的高。\n\nIII. \\(AC\\) 是 \\(BD\\) 的垂直平分線。",
+  "options": {
+   "A": "只有I及II",
+   "B": "只有I及III",
+   "C": "只有II及III",
+   "D": "I、II及III"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-6d52877198d93e9e0ebb9def.webp}",
+  "reference_answer": null
+ },
+ "C3A-06-S1-Q39": {
+  "language": "zh-HK",
+  "question": "如圖所示，\\(D\\) 是 \\(AB\\) 上的一點，使得 \\(CD\\) 是 \\(\\angle ACB\\) 的角平分線。\\(F\\) 是 \\(AC\\) 上的一點，使得 \\(BF\\) 是 \\(\\angle ABC\\) 的角平分線。\\(BF\\) 和 \\(CD\\) 相交於 \\(G\\)。延長 \\(AG\\) 至與 \\(BC\\) 相交於 \\(E\\)。已知 \\(AB = AC\\)。下列何者必為正確？\n\n\\includegraphics[width=159px]{consolidation-8cb4803ce465b4348bde1bf9.webp}\n\nI. \\(\\triangle BCD \\cong \\triangle CBF\\)\n\nII. \\(AE\\) 是 \\(\\angle BAC\\) 的角平分線。\n\nIII. \\(AE\\) 是 \\(BC\\) 的垂直平分線。",
+  "options": {
+   "A": "只有I及II",
+   "B": "只有I及III",
+   "C": "只有II及III",
+   "D": "I、II及III"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-b161cbe6c908e0eb5481982c.webp}",
+  "reference_answer": null
+ },
+ "C3A-06-S1-Q40": {
+  "language": "zh-HK",
+  "question": "如圖所示，\\(AC\\) 與 \\(BD\\) 相交於 \\(F\\)。\\(E\\) 是 \\(AF\\) 上的一點，使得 \\(BE\\) 和 \\(DE\\) 分別是 \\(\\triangle ABF\\) 和 \\(\\triangle ADF\\) 的中線。已知 \\(AB = AD\\) 且 \\(BE = DE\\)。下列何者必為正確？\n\n\\includegraphics[width=166px]{consolidation-b3cd50010552633863d74f2e.webp}\n\nI. \\(DE\\) 是 \\(\\angle ADF\\) 的角平分線。\n\nII. \\(AC\\) 是 \\(BD\\) 的垂直平分線。\n\nIII. \\(\\triangle BCD\\) 是等腰三角形。",
+  "options": {
+   "A": "只有I",
+   "B": "只有II",
+   "C": "只有I及III",
+   "D": "只有II及III"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-a30b33e75d1c2d2b02cfaac7.webp}",
+  "reference_answer": null
+ },
+ "C3A-06-S1-Q41": {
+  "language": "zh-HK",
+  "question": "如圖所示，\\(Q\\) 是 \\(BC\\) 上的一點，使得 \\(AQ\\) 是 \\(\\triangle ABC\\) 的高，也是 \\(\\angle BAC\\) 的角平分線。\\(P\\) 和 \\(R\\) 分別是 \\(AB\\) 和 \\(AC\\) 上的一點，使得 \\(BC \\parallel PR\\)。下列何者必為正確？\n\n\\includegraphics[width=148px]{consolidation-b3932dba9ebff6277f1da306.webp}\n\nI. \\(\\triangle PQS \\cong \\triangle RQS\\)\n\nII. \\(\\triangle PQR\\) 是等邊三角形。\n\nIII. \\(PR\\) 是 \\(AQ\\) 的垂直平分線。",
+  "options": {
+   "A": "只有I",
+   "B": "只有II",
+   "C": "只有I及III",
+   "D": "只有II及III"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-187e33cf221c4361d771c48d.webp}",
+  "reference_answer": null
+ },
+ "C3A-06-S1-Q42": {
+  "language": "zh-HK",
+  "question": "若 \\(\\triangle PQR\\) 是鈍角三角形，下列哪條直線可能位於 \\(\\triangle PQR\\) 之外？\n\nI. \\(\\triangle PQR\\) 的高\n\nII. \\(\\triangle PQR\\) 一個內角的角平分線\n\nIII. \\(\\triangle PQR\\) 的中線",
+  "options": {
+   "A": "只有I",
+   "B": "只有II",
+   "C": "只有I及III",
+   "D": "只有II及III"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-0e6b91c9fcdc8f60a3a35379.webp}",
+  "reference_answer": null
+ }
+}

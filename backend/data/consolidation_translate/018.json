@@ -1,0 +1,198 @@
+{
+ "C1A-03-S2-Q1": {
+  "language": "zh-HK",
+  "question": "判斷以下各項是否公式。(1 – 4)\n(a) S = b + 1 (b) 2b + 2c (c) a = b",
+  "options": {},
+  "solution": "(a) 是 (b) 否\n(c) 是",
+  "reference_answer": "(a) 是\n\n(b) 否\n\n(c) 是"
+ },
+ "C1A-03-S2-Q2": {
+  "language": "zh-HK",
+  "question": "判斷以下各項是否公式。(1 – 4)\n(a) –8 – 5 = –13 (b) –8x – 5y (c) x = 5y",
+  "options": {},
+  "solution": "(a) 否 (b) 否\n(c) 是",
+  "reference_answer": "(a) 否\n\n(b) 否\n\n(c) 是"
+ },
+ "C1A-03-S2-Q3": {
+  "language": "zh-HK",
+  "question": "判斷以下各項是否公式。(1 – 4)\n(a) abc = def (b) abc – def (c) c = 1 – ab",
+  "options": {},
+  "solution": "(a) 是 (b) 否\n(c) 是",
+  "reference_answer": "(a) 是\n\n(b) 否\n\n(c) 是"
+ },
+ "C1A-03-S2-Q4": {
+  "language": "zh-HK",
+  "question": "判斷以下各項是否公式。(1 – 4)\n(a) y = x\\textsuperscript{2} – 2x + 1 (b) (x – y)(x + y) = 6 (c) y = 4 + 1",
+  "options": {},
+  "solution": "(a) 是 (b) 是\n(c) 否",
+  "reference_answer": "(a) 是\n\n(b) 是\n\n(c) 否"
+ },
+ "C1A-03-S2-Q5": {
+  "language": "zh-HK",
+  "question": "考慮公式 A = a – 2。若 a = 8，求 A。",
+  "options": {},
+  "solution": "6\n\n把 a = 8 代入 A = a – 2。\nA = 8 – 2\n= 6\n\n\\(A=6\\)",
+  "reference_answer": "\\(A=6\\)"
+ },
+ "C1A-03-S2-Q6": {
+  "language": "zh-HK",
+  "question": "考慮公式 B = 6b + 3。若 b = 4，求 B。",
+  "options": {},
+  "solution": "27\n\n把 b = 4 代入 B = 6b + 3。\nB = 6(4) + 3\n= 24 + 3\n= 27\n\n\\(B=27\\)",
+  "reference_answer": "\\(B=27\\)"
+ },
+ "C1A-03-S2-Q7": {
+  "language": "zh-HK",
+  "question": "考慮公式 \\(c=\\frac{7x-3}{9}\\)。若 x = 3，求 c。",
+  "options": {},
+  "solution": "2\n\n把 x = 3 代入\\(c=\\frac{7x-3}{9}\\)。\nc = \\(\\frac{7(3)-3}{9}\\)\n= \\(\\frac{21-3}{9}\\)\n= 2\n\n\\(c=2\\)",
+  "reference_answer": "\\(c=2\\)"
+ },
+ "C1A-03-S2-Q8": {
+  "language": "zh-HK",
+  "question": "考慮公式 \\(d=\\frac{5-2y}{y+4}\\)。若 y = –5，求 d。",
+  "options": {},
+  "solution": "–15\n\n把 y = –5 代入 d = \\(\\frac{5-2y}{y+4}\\)。\nd = \\(\\frac{5-2(-5)}{(-5)+4}\\)\n= \\(\\frac{5+10}{-1}\\)\n= –15\n\n\\(d=-15\\)",
+  "reference_answer": "\\(d=-15\\)"
+ },
+ "C1A-03-S2-Q9": {
+  "language": "zh-HK",
+  "question": "考慮公式 E = 9 – e\\textsuperscript{3}。若 e = –2，求 E。",
+  "options": {},
+  "solution": "17\n\n把 e = –2 代入 E = 9 – e\\textsuperscript{3}。\nE = 9 – (–2)\\textsuperscript{3}\n= 9 + 8\n= 17\n\n\\(E=17\\)",
+  "reference_answer": "\\(E=17\\)"
+ },
+ "C1A-03-S2-Q10": {
+  "language": "zh-HK",
+  "question": "考慮公式 F = –f \\textsuperscript{2} + 4f – 6。若 f = 5，求 F。",
+  "options": {},
+  "solution": "–11\n\n把 f = 5 代入 F = –f\\textsuperscript{2} + 4f – 6。\nF = –(5)\\textsuperscript{2} + 4(5) – 6\n= –25 + 20 – 6\n= –11\n\n\\(F=-11\\)",
+  "reference_answer": "\\(F=-11\\)"
+ },
+ "C1A-03-S2-Q11": {
+  "language": "zh-HK",
+  "question": "考慮公式 g = 6x – 5y。若 x = 2 及 y = –4，求 g。",
+  "options": {},
+  "solution": "32\n\n把 x = 2 及 y = –4 代入 g = 6x – 5y。\ng = 6(2) – 5(–4)\n= 12 + 20\n= 32\n\n\\(g=32\\)",
+  "reference_answer": "\\(g=32\\)"
+ },
+ "C1A-03-S2-Q12": {
+  "language": "zh-HK",
+  "question": "考慮公式 h = –x(3 – 2y)。若 x = –1 及 y = 6，求 h。",
+  "options": {},
+  "solution": "–9\n\n把 x = –1 及 y = 6 代入 h = –x(3 – 2y)。\nh = –(–1)[3 – 2(6)]\n= 3 – 12\n= –9\n\n\\(h=-9\\)",
+  "reference_answer": "\\(h=-9\\)"
+ },
+ "C1A-03-S2-Q13": {
+  "language": "zh-HK",
+  "question": "考慮公式 I = mn – 9m\\textsuperscript{2}。若 m = 4 及 n = –1，求 I。",
+  "options": {},
+  "solution": "–148\n\n把 m = 4 及 n = –1 代入 I = mn – 9m\\textsuperscript{2}。\nI = 4(–1) – 9(4)\\textsuperscript{2}\n= –4 – 9(16)\n= –4 – 144\n= –148\n\n\\(I=-148\\)",
+  "reference_answer": "\\(I=-148\\)"
+ },
+ "C1A-03-S2-Q14": {
+  "language": "zh-HK",
+  "question": "考慮公式 J = (h + k)\\textsuperscript{2}。若 h = 4 及 k = –1，求 J。",
+  "options": {},
+  "solution": "9\n\n把 h = 4 及 k = –1 代入 J = (h + k)\\textsuperscript{2}。\nJ = [4 + (–1)]\\textsuperscript{2}\n= 3\\textsuperscript{2}\n= 9\n\n\\(J=9\\)",
+  "reference_answer": "\\(J=9\\)"
+ },
+ "C1A-03-S2-Q15": {
+  "language": "zh-HK",
+  "question": "考慮公式 K = 2a\\textsuperscript{2} – 7b\\textsuperscript{2}。若 a = 6 及 b = –3，求 K。",
+  "options": {},
+  "solution": "9\n\n把 a = 6 及 b = –3 代入 K = 2a\\textsuperscript{2} – 7b\\textsuperscript{2}。\nK = 2(6)\\textsuperscript{2} – 7(–3)\\textsuperscript{2}\n= 2(36) – 7(9)\n= 72 – 63\n= 9\n\n\\(K=9\\)",
+  "reference_answer": "\\(K=9\\)"
+ },
+ "C1A-03-S2-Q16": {
+  "language": "zh-HK",
+  "question": "考慮公式 L = –x\\textsuperscript{2} – 4xy + 3y\\textsuperscript{2}。若 x = –3 及 y = –2，求 L。",
+  "options": {},
+  "solution": "–21\n\n把 x = –3 及 y = –2 代入 L = –x\\textsuperscript{2} – 4xy + 3y\\textsuperscript{2}。\nL = –(–3)\\textsuperscript{2} – 4(–3)(–2) + 3(–2)\\textsuperscript{2}\n= –9 – 4(6) + 3(4)\n= –9 – 24 + 12\n= –21\n\n\\(L=-21\\)",
+  "reference_answer": "\\(L=-21\\)"
+ },
+ "C1A-03-S2-Q17": {
+  "language": "zh-HK",
+  "question": "希素的月薪（\\$S）可用公式 S = 15 000 + T 計算，其中 T 是超時工作津貼。若她該月的超時工作津貼為 \\$1200，求她的月薪。",
+  "options": {},
+  "solution": "\\$16 200\n\n\\(\\left(15000+1200\\right)=16200\\)",
+  "reference_answer": "\\$\\(16\\,200\\)"
+ },
+ "C1A-03-S2-Q18": {
+  "language": "zh-HK",
+  "question": "一座有 n 層的建築物的高度（h m）可用公式 h = 5 + 3n 計算。求一座有 30 層的建築物的高度。",
+  "options": {},
+  "solution": "95 m\n\n\\(\\left(5+3 \\times 30\\right)=95\\)",
+  "reference_answer": "\\(95\\ \\mathrm{m}\\)"
+ },
+ "C1A-03-S2-Q19": {
+  "language": "zh-HK",
+  "question": "每天售出 x 部智能電話的盈利或虧損（\\$D）可用 D = 2000x – 5000 計算。求每天售出 8 部智能電話的盈利或虧損。",
+  "options": {},
+  "solution": "每日盈利 = \\$11 000\n\n\\(\\left(2000 \\times 8-5000\\right)=11000\\)",
+  "reference_answer": "每日盈利 = \\$\\(11\\,000\\)"
+ },
+ "C1A-03-S2-Q20": {
+  "language": "zh-HK",
+  "question": "妮歌每天飲用水的體積（V mL）可用 V = 300k 計算，其中 k 是妮歌每天飲用水的杯數。若她每天飲用 8 杯水，求她每天飲用水的體積。",
+  "options": {},
+  "solution": "2400 mL 或 2.4 L\n\n\\(\\left(300 \\times 8\\right)=2400\\)",
+  "reference_answer": "\\(2400\\ \\mathrm{mL}\\) 或 \\(2.4\\ \\mathrm{L}\\)"
+ },
+ "C1A-03-S2-Q21": {
+  "language": "zh-HK",
+  "question": "馬田的數學總分（M 分）可用公式 \\(M=\\frac{a+3b}{4}\\) 計算，其中 a 是他期中考試的分數，b 是他期末考試的分數。若他在期中考試和期末考試分別取得 60 分和 72 分，求馬田的數學總分。",
+  "options": {},
+  "solution": "69 分\n\n\\(\\left((60+3 \\times 72)/4\\right)=69\\)",
+  "reference_answer": "\\(69\\) 分"
+ },
+ "C1A-03-S2-Q22": {
+  "language": "zh-HK",
+  "question": "考慮一個長 l m、闊 w m 的長方形公園。\n(a) 寫出該公園面積（A m\\textsuperscript{2}）的公式。\n(b) 利用 (a) 的結果，求當 l = 800 及 w = 600 時公園的面積。",
+  "options": {},
+  "solution": "(a) A = lw (b) 480 000 m\\textsuperscript{2}\n\n\\(A=l \\times w\\)\n\n\\(\\left(800 \\times 600\\right)=480000\\)",
+  "reference_answer": "(a) \\(A=lw\\)\n\n(b) \\(480\\,000\\ \\mathrm{m}^2\\)"
+ },
+ "C1A-03-S2-Q23": {
+  "language": "zh-HK",
+  "question": "考慮公式 M = yz + x。若 x = –10、y = 5 及 z = 8，求 M。",
+  "options": {},
+  "solution": "30\n\n把 x = –10、y = 5 及 z = 8 代入 M = yz + x。\nM = (5)(8) + (–10)\n= 40 – 10\n= 30\n\n\\(M=30\\)",
+  "reference_answer": "\\(M=30\\)"
+ },
+ "C1A-03-S2-Q24": {
+  "language": "zh-HK",
+  "question": "考慮公式 N = a(b\\textsuperscript{2}c – ac)。若 a = 5、b = –2 及 c = 6，求 N。",
+  "options": {},
+  "solution": "–30\n\n把 a = 5、b = –2 及 c = 6 代入 N = a(b\\textsuperscript{2}c – ac)。\nN = 5[(–2)\\textsuperscript{2}(6) – (5)(6)]\n= 5[4(6) – 30]\n= 5(24 – 30)\n= 5(–6)\n= –30\n\n\\(N=-30\\)",
+  "reference_answer": "\\(N=-30\\)"
+ },
+ "C1A-03-S2-Q25": {
+  "language": "zh-HK",
+  "question": "考慮公式 \\(p=\\frac{ax+bx+cx}{abc}\\)。若 a = 2、b = –10、c = –8 及 x = –1，求 p。",
+  "options": {},
+  "solution": "\\(\\frac{1}{10}\\) 或 0.1\n\n把 a = 2、b = –10、c = –8 及 x = –1 代入 p =\\(\\frac{ax+bx+cx}{abc}\\)。\np = \\(\\frac{2(-1)+(-10)(-1)+(-8)(-1)}{2(-10)(-8)}\\)\n= \\(\\frac{-2+10+8}{(-20)(-8)}\\)\n= \\(\\frac{16}{160}\\)\n= \\(\\frac{1}{10}\\) 或 0.1\n\n\\(p=\\frac{1}{10}\\)",
+  "reference_answer": "\\(p=\\frac{1}{10}\\) 或 \\(0.1\\)"
+ },
+ "C1A-03-S2-Q26": {
+  "language": "zh-HK",
+  "question": "考慮公式 \\(q=\\frac{mct}{k}\\)。若 \\(m=\\frac{1}{2}\\)、c = 5000、t = 60 及 \\(k=-\\frac{5}{4}\\)，求 q。",
+  "options": {},
+  "solution": "–120 000\n\n把 m =\\(\\frac{1}{2}\\)、c = 5000、t = 60 及 k =\\(-\\frac{5}{4}\\)代入 q =\\(\\frac{mct}{k}\\)。\nq = \\(\\frac{\\frac{1}{2}(5000)(60)}{-\\frac{5}{4}}\\)\n=\\((2500)(60)\\times \\left( -\\frac{5}{4} \\right)\\)\n= –120 000\n\n\\(q=-120000\\)",
+  "reference_answer": "\\(q=-120\\,000\\)"
+ },
+ "C1A-03-S2-Q27": {
+  "language": "zh-HK",
+  "question": "考慮公式 R = A – s – t。若 R = 8000、s = 5000 及 t = 1500，求 A。",
+  "options": {},
+  "solution": "14 500\n\n把 R = 8000、s = 5000 及 t = 1500 代入 R = A – s – t。\n8000 = A – 5000 – 1500\nA = 8000 + 5000 + 1500\n= 14 500\n\n\\(8000=A - 6500,\\quad A=14500\\)",
+  "reference_answer": "\\(A=14\\,500\\)"
+ },
+ "C1A-03-S2-Q28": {
+  "language": "zh-HK",
+  "question": "考慮公式 \\(S=\\frac{a}{t}+d\\)。若 S = 600、t = 12 及 d = 300，求 a。",
+  "options": {},
+  "solution": "3600\n\n把 S = 600、t = 12 及 d = 300 代入 S =\\(\\frac{a}{t}+d\\)。\n600 = \\(\\frac{a}{12}+300\\)\n300 = \\(\\frac{a}{12}\\)\na = 3600\n\n\\(600=\\frac{a}{12} + 300,\\quad a=3600\\)",
+  "reference_answer": "\\(a=3600\\)"
+ }
+}

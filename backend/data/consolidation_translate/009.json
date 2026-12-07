@@ -1,0 +1,102 @@
+{
+ "C1A-02-S1-Q29": {
+  "language": "zh-HK",
+  "question": "在一條由東向西的直路上，有四幢建築物A、B、C和D。假設+2 km代表建築物A以東2 km的位置。已知建築物B、C和D的位置分別是+5 km、–3 km和–4 km。\n(a) 畫一條由+6至–5的水平數線（以1單位代表1 km），並在數線上標示該四幢建築物。\n(b) (i) 哪幢建築物最接近建築物A？\n(ii) 哪幢建築物最接近建築物C？\n(c) 若郵差需要把一些包裹送到建築物A、B、C和D，而他由建築物D出發，求郵差所走的最短距離。",
+  "options": {},
+  "solution": "(b) (i) 建築物C\n(ii) 建築物D\n(c) 9 km\n\n\\(D\\to C\\to B:\\quad1+8=9\\)\n\n\\includegraphics[width=700px]{ms-editable-8641914268b95c0fca96effe.svg}",
+  "reference_answer": "(a) （見解答中的圖。）\n\n(b)(i) 建築物C\n\n(b)(ii) 建築物D\n\n(c) \\(9\\text{ km}\\)"
+ },
+ "C1A-02-S1-Q30": {
+  "language": "zh-HK",
+  "question": "假設在地圖上–4 cm代表學校以西4 cm。\n(a) 用有向數表示地圖上位於學校以東2 cm的食堂。\n(b) 地圖上一間教堂的位置是–1 cm。該教堂與食堂在地圖上相距多遠？\n(c) 已知地圖上三個巴士站A、B和C的位置分別是+1.5 cm、+2.8 cm和–0.9 cm。\n(i) 哪個巴士站最接近學校？\n(ii) 哪個巴士站最接近教堂？",
+  "options": {},
+  "solution": "(a) +2 cm\n(b) 3 cm\n(c) (i) 巴士站C\n(ii) 巴士站C\n\n\\(+2-(-1)=3\\)",
+  "reference_answer": "(a) \\(+2\\text{ cm}\\)\n\n(b) \\(3\\text{ cm}\\)\n\n(c)(i) 巴士站C\n\n(c)(ii) 巴士站C"
+ },
+ "C1A-02-S1-Q31": {
+  "language": "zh-HK",
+  "question": "(a) 畫一條由–5至+5的水平數線。\n(b) 在(a)的數線上標示兩個有向數，使它們與–1的距離都等於3。",
+  "options": {},
+  "solution": "(b) +2和–4\n\n\\(-1\\pm3=-4,2\\)",
+  "reference_answer": "(a) （見解答中的圖。）\n\n(b) \\(+2\\) 和 \\(-4\\)"
+ },
+ "C1A-02-S1-Q32": {
+  "language": "zh-HK",
+  "question": "寫出數線上與–7和+4等距的有向數。",
+  "options": {},
+  "solution": "–1.5\n\n\\(\\frac{-7+4}{2}=- \\frac{3}{2}\\)",
+  "reference_answer": "\\(-1.5\\)"
+ },
+ "C1A-02-S1-Q33": {
+  "language": "zh-HK",
+  "question": "下列哪個數的絕對值最大？",
+  "options": {
+   "A": "–100",
+   "B": "+10",
+   "C": "–1",
+   "D": "+0.1"
+  },
+  "solution": "A",
+  "reference_answer": null
+ },
+ "C1A-02-S1-Q34": {
+  "language": "zh-HK",
+  "question": "下列哪個數最大？",
+  "options": {
+   "A": "–100",
+   "B": "+10",
+   "C": "–1",
+   "D": "+0.1"
+  },
+  "solution": "B",
+  "reference_answer": null
+ },
+ "C1A-02-S1-Q35": {
+  "language": "zh-HK",
+  "question": "圖中，A和B是數線上的兩個有向數。下列哪些正確？\nI. A > B\nII. A的絕對值 > B的絕對值\nIII. A和B的符號不同。\n\n\\includegraphics[width=700px]{ms-editable-26c5838f5299a77986ec56f3.svg}",
+  "options": {
+   "A": "只有I和II",
+   "B": "只有I和III",
+   "C": "只有II和III",
+   "D": "I、II和III"
+  },
+  "solution": "C\n\n\\(\\text{正確的敘述：}II,\\ III\\)",
+  "reference_answer": null
+ },
+ "C1A-02-S1-Q36": {
+  "language": "zh-HK",
+  "question": "已知P和Q是兩個有向數，且P > Q > 0。下列哪些正確？\nI. P – 1 > Q – 1\nII. P – Q > Q – P\nIII. \\(\\frac{P}{2}>\\frac{Q}{2}\\)",
+  "options": {
+   "A": "只有I和II",
+   "B": "只有I和III",
+   "C": "只有II和III",
+   "D": "I、II和III"
+  },
+  "solution": "D\n\n\\(\\text{正確的敘述：}I,\\ II,\\ III\\)",
+  "reference_answer": null
+ },
+ "C1A-02-S1-Q37": {
+  "language": "zh-HK",
+  "question": "下表顯示一間公司旗下四間商店昨日的盈利和虧損。假設+\\$10 000代表每日盈利\\$10 000。\n\\begin{tabular}{ccccc}\n商店 & A & B & C & D \\\\\n盈利/虧損 & –\\$20 000 & +\\$5000 & –\\$10 000 & +\\$2000\n\\end{tabular}\n哪間商店昨日賺取的盈利最多？",
+  "options": {
+   "A": "商店A",
+   "B": "商店B",
+   "C": "商店C",
+   "D": "商店D"
+  },
+  "solution": "B",
+  "reference_answer": null
+ },
+ "C1A-02-S1-Q38": {
+  "language": "zh-HK",
+  "question": "下表顯示浩然和嘉欣明年月薪的變化。假設+\\$100代表增加\\$100。\n\\begin{tabular}{ccc}\n& 浩然 & 嘉欣 \\\\\n月薪的變化 & +\\$1000 & +\\$500\n\\end{tabular}\n下列哪些必定正確？\nI. 明年浩然的月薪會高於嘉欣的。\nII. 浩然月薪的變化大於嘉欣的。\nIII. 浩然明年的月薪會高於今年的。",
+  "options": {
+   "A": "只有I和II",
+   "B": "只有I和III",
+   "C": "只有II和III",
+   "D": "I、II和III"
+  },
+  "solution": "C\n\n\\(\\text{正確的敘述：}II,\\ III\\)",
+  "reference_answer": null
+ }
+}

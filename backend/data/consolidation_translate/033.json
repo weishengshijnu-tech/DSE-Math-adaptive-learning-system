@@ -1,0 +1,221 @@
+{
+ "C2B-09-S2-Q29": {
+  "language": "zh-HK",
+  "question": "求下圖中的未知數。\n\n\\includegraphics[width=168px]{consolidation-4799f401673fe87908b2f4c6.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=272px]{consolidation-cd0cdbaf0dce3d66098900d2.webp}",
+  "reference_answer": "\\(x = 32\\)，\\(y = 11.1\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S2-Q30": {
+  "language": "zh-HK",
+  "question": "求下圖中的未知數。\n\n\\includegraphics[width=164px]{consolidation-6f072bd14732771c6f23b3fc.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=272px]{consolidation-dc5818f760738e5ce30238aa.webp}",
+  "reference_answer": "\\(x = 85.8\\)，\\(y = 81.1\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S2-Q31": {
+  "language": "zh-HK",
+  "question": "求下圖中的未知數。\n\n\\includegraphics[width=140px]{consolidation-0a0647055ba315efe3c57993.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-ca2862a4a5737e39421f8009.webp}",
+  "reference_answer": "\\(x = 25.4\\)，\\(y = 17.9\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S2-Q32": {
+  "language": "zh-HK",
+  "question": "求下圖中的未知數。\n\n\\includegraphics[width=175px]{consolidation-2460103e4d19ef96388835a4.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-ed88164e7d151ea964c26828.webp}",
+  "reference_answer": "\\(x = 12\\)，\\(y = 13\\)"
+ },
+ "C2B-09-S2-Q33": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(C\\) 是位於 \\(BD\\) 上的一點，使得 \\(AB = BC\\)。已知 \\(BC : CD = 8 : 7\\)。\n\n\\includegraphics[width=192px]{consolidation-6735309a42196addccd0367b.webp}\n\n(a) 求 \\(AB\\) 和 \\(CD\\) 的長度。\n\n(b) 求以下各三角形的面積：\n\n(i) \\(\\triangle ACD\\)，\n\n(ii) \\(\\triangle ABD\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-5fccb4751ad7e7bb5343d3e1.webp}",
+  "reference_answer": "(a) \\(AB = 16\\mathrm{ cm}\\)，\\(CD = 14\\mathrm{ cm}\\)\n\n(b)(i) \\(112\\mathrm{ cm}^2\\)\n\n(b)(ii) \\(240\\mathrm{ cm}^2\\)"
+ },
+ "C2B-09-S2-Q34": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(ABFG\\) 和 \\(BCDE\\) 是兩個相鄰的正方形，使得 \\(ABC\\) 和 \\(BFE\\) 均為直線。已知 \\(AG = 16\\) cm 及 \\(FE = 8\\) cm。\n\n\\includegraphics[width=138px]{consolidation-4691449bdf5b9dde67220223.webp}\n\n求以下各線段的長度：\n\n(a) \\(AF\\)，\n\n(b) \\(AD\\)。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-79213dc3b4ecaa173f0d4303.webp}",
+  "reference_answer": "(a) \\(AF = 22.6\\mathrm{ cm}\\)（準確至三位有效數字）\n\n(b) \\(AD = 46.6\\mathrm{ cm}\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S2-Q35": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(PRSQ\\) 和 \\(STUV\\) 是兩個正方形，使得 \\(PSU\\)、\\(QST\\) 和 \\(RSV\\) 均為直線。已知 \\(QV = 25\\) cm 及 \\(ST = 7\\) cm。求 \\(PU\\) 的長度。\n\n\\includegraphics[width=198px]{consolidation-f3165759f79eee2d48818df4.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-3a453158b310ebc1206cb390.webp}",
+  "reference_answer": "\\(PU = 43.8\\mathrm{ cm}\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S2-Q36": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(AB\\) 和 \\(CD\\) 是兩根豎立於水平地面上的柱。兩根柱的頂部由一條長 \\(8\\) m 的電線連接。求以下各對點之間的距離：\n\n(a) \\(B\\) 和 \\(D\\)，\n\n(b) \\(B\\) 和 \\(C\\)。\n\n\\includegraphics[width=283px]{consolidation-dfe5b579da12083f9ce49112.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=292px]{consolidation-dd4f17be951934ecb8e4c71f.webp}",
+  "reference_answer": "(a) \\(7.42\\mathrm{ m}\\)（準確至三位有效數字）\n\n(b) \\(7.68\\mathrm{ m}\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S2-Q37": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(PQRS\\) 是一個梯形。已知 \\(PS = 11\\) cm、\\(QR = 9\\) cm 及 \\(SR = 13\\) cm。求 \\(QS\\) 的長度。\n\n\\includegraphics[width=150px]{consolidation-33dd9bfaf2fbbfcffc633cb7.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-b151fbd3c349c6ddb626fca5.webp}",
+  "reference_answer": "\\(QS = 16.9\\mathrm{ cm}\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S2-Q38": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(ABCDEFGH\\) 是一個長方體。已知 \\(AF = 4\\) m、\\(AB = 12\\) m 及 \\(BC = 6\\) m。求 \\(\\triangle ACE\\) 的周界。\n\n\\includegraphics[width=227px]{consolidation-47112871593601da59cbe9c4.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-7ecfb1842f416e1a4c7f23b7.webp}",
+  "reference_answer": "\\(\\triangle ACE\\) 的周界為 \\(33.3\\mathrm{ m}\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S2-Q39": {
+  "language": "zh-HK",
+  "question": "佩詩和嘉欣以不同的路線由 \\(A\\) 跑至 \\(D\\)。佩詩和嘉欣的平均跑步速度分別為 \\(12\\) km/h 和 \\(7\\) km/h。佩詩由 \\(A\\) 向東跑至 \\(B\\)，然後向南跑至 \\(C\\)，最後向東跑至 \\(D\\)，而嘉欣則由 \\(A\\) 直接跑至 \\(D\\)。若她們同時由 \\(A\\) 出發，誰會先到達 \\(D\\)？\n\n\\includegraphics[width=203px]{consolidation-49cd5256814fabf5e9c03c0b.webp}\n\n試解釋你的答案。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-acc76f5107531982247a5a6e.webp}",
+  "reference_answer": "嘉欣跑了 \\(\\sqrt{116}\\mathrm{ km}\\)，約需 \\(1.54\\mathrm{ h}\\)；佩詩約需 \\(1.17\\mathrm{ h}\\)。佩詩會先到達 \\(D\\)。"
+ },
+ "C2B-09-S2-Q40": {
+  "language": "zh-HK",
+  "question": "一條長 \\(81\\) cm 的鐵線被屈曲成如圖所示的等腰直角三角形 \\(PQR\\)。\n\n\\includegraphics[width=108px]{consolidation-8e74e98e05d37ddb93dbcc2f.webp}\n\n求以下各線段的長度：\n\n(a) \\(PQ\\)，\n\n(b) \\(PR\\)。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-77fa639502dddbd5e537c662.webp}",
+  "reference_answer": "(a) \\(PQ = 23.7\\mathrm{ cm}\\)（準確至三位有效數字）\n\n(b) \\(PR = 33.6\\mathrm{ cm}\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S2-Q41": {
+  "language": "zh-HK",
+  "question": "一條長 \\(120\\) cm 的鐵線被屈曲成如圖所示的直角三角形 \\(ABC\\)。\n\n\\includegraphics[width=105px]{consolidation-3dcbbe49c5fdfc6e3df57c44.webp}\n\n已知 \\(AB : BC = 12 : 7\\)。求 \\(AC\\) 的長度。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=272px]{consolidation-52a99686b79bf709db18de87.webp}",
+  "reference_answer": "\\(AC = 50.7\\mathrm{ cm}\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S2-Q42": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(PQRU\\) 和 \\(URST\\) 是兩個相鄰的全等正方形，使得 \\(QRS\\) 和 \\(PUT\\) 均為直線。\\(PS\\) 與 \\(UR\\) 相交於點 \\(V\\)。\n\n\\includegraphics[width=189px]{consolidation-4f185a6a604f48c25021e5fa.webp}\n\n試證明 \\(PQ^2 + PV^2 + VR^2 = \\dfrac{PS^2}{2}\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-96136f6758f511930836582f.webp}",
+  "reference_answer": "（證明：見解答。）"
+ },
+ "C2B-09-S2-Q43": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(ABCD\\) 是一個長方形。\\(E\\) 是位於 \\(BC\\) 上的一點，使得 \\(\\angle AED\\) 為直角。若 \\(AE = 12\\) cm 及 \\(DE = 35\\) cm。\n\n\\includegraphics[width=217px]{consolidation-ccb7f847769f9e89499a3bdb.webp}\n\n求以下各線段的長度：\n\n(a) \\(AD\\)，\n\n(b) \\(CD\\)。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-c8b555c20351f9fa7a8882c9.webp}",
+  "reference_answer": "(a) \\(AD = 37\\mathrm{ cm}\\)\n\n(b) \\(CD = 11.4\\mathrm{ cm}\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S2-Q44": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(ABCD\\) 是一個正方形。正方形內畫有一個最大的圓。若 \\(AC = \\sqrt{500}\\) cm，求陰影部分的面積。\n\n\\includegraphics[width=131px]{consolidation-81964971de19c6f55107c396.webp}\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-57deb3a8d2943943dd9da649.webp}",
+  "reference_answer": "陰影部分的面積 \\(= 53.7\\mathrm{ cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S2-Q45": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(M\\) 和 \\(N\\) 分別是 \\(AB\\) 和 \\(BC\\) 的中點。\n\n\\includegraphics[width=158px]{consolidation-91f61b7e73fc379e2efcee6f.webp}\n\n(a) 試證明 \\(MN^2 + AC^2 = AN^2 + MC^2\\)。\n\n(b) 若 \\(MN = 10\\)，能否求出 \\(AN^2 + MC^2\\) 的值？試解釋你的答案。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-d7569c6e83ac32958a909eef.webp}",
+  "reference_answer": "(a)（證明：見解答。）\n\n(b) 能，可以求出：\\(AN^2 + MC^2 = 500\\)。"
+ },
+ "C2B-09-S2-Q46": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(\\triangle PQS\\) 是一個直角三角形，其中 \\(\\angle PQS = 90^\\circ\\)。\\(R\\) 是位於 \\(QS\\) 上的一點。已知 \\(RS = 120\\) cm、\\(PR = 137\\) cm 及 \\(PS = 233\\) cm。\n\n\\includegraphics[width=210px]{consolidation-870099dc8e751d8b11165ac0.webp}\n\n求以下各線段的長度：\n\n(a) \\(QR\\)，\n\n(b) \\(PQ\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=324px]{consolidation-ce5c323f05ead1c1a6718ad9.webp}",
+  "reference_answer": "(a) \\(QR = 88\\mathrm{ cm}\\)\n\n(b) \\(PQ = 105\\mathrm{ cm}\\)"
+ },
+ "C2B-09-S2-Q47": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(R\\) 是位於 \\(QS\\) 上的一點，使得 \\(PR \\perp QS\\)。已知 \\(\\angle QPS = 90^\\circ\\)、\\(PR = 12\\) cm 及 \\(PS = 15\\) cm。\n\n\\includegraphics[width=199px]{consolidation-1c61c32f54a7a572f9fbbf50.webp}\n\n(a) 試證明\n\n(i) \\(\\triangle PQR \\sim \\triangle SQP\\)，\n\n(ii) \\(\\triangle PRS \\sim \\triangle QPS\\)。\n\n(b) 求 \\(PQ\\) 和 \\(QR\\) 的長度。\n\n(c) 由此，求 \\(\\triangle PQR\\) 的面積。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-e152189f3f43aa51eb575b0c.webp}",
+  "reference_answer": "(a)(i)（證明：見解答。）\n\n(a)(ii)（證明：見解答。）\n\n(b) \\(PQ = 20\\mathrm{ cm}\\)，\\(QR = 16\\mathrm{ cm}\\)\n\n(c) \\(96\\mathrm{ cm}^2\\)"
+ },
+ "C2B-09-S2-Q48": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(\\triangle PQR\\) 是一個直角三角形。\\(U\\)、\\(S\\) 和 \\(T\\) 分別是位於 \\(PQ\\)、\\(PR\\) 和 \\(QR\\) 上的點，使得 \\(UQTS\\) 是一個正方形。\n\n\\includegraphics[width=192px]{consolidation-1368fe8b4dead4b14fd3400d.webp}\n\n若 \\(PQ = 28\\mathrm{ cm}\\) 及 \\(QR = 45\\mathrm{ cm}\\)，求以下各線段的長度：\n\n(a) \\(QT\\)，\n\n(b) \\(SR\\)。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-20ae662ee7a1104798d61b58.webp}",
+  "reference_answer": "(a) \\(QT = 17.3\\mathrm{ cm}\\)（準確至三位有效數字）\n\n(b) \\(SR = 32.7\\mathrm{ cm}\\)"
+ },
+ "C2B-09-S2-Q49": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(AB\\)、\\(CD\\) 和 \\(EF\\) 是三根豎立於水平地面上的柱。兩條電線 \\(AED\\) 和 \\(BEC\\) 用來固定這些柱。已知 \\(AED\\)、\\(BEC\\) 和 \\(BFD\\) 為直線，\\(AB = 15\\mathrm{ m}\\)、\\(CD = 10\\mathrm{ m}\\) 及 \\(BD = 20\\mathrm{ m}\\)。\n\n\\includegraphics[width=226px]{consolidation-24d8718b58e227f189bee01c.webp}\n\n(a) 求柱 \\(EF\\) 的高度。\n\n(b) 電線的哪一部分較長：\\(AE\\) 還是 \\(BE\\)？試解釋你的答案。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-b00737cb52b2477230ca9404.webp}",
+  "reference_answer": "(a) 柱 \\(EF\\) 的高度為 \\(6\\mathrm{ m}\\)。\n\n(b) \\(AE\\) 較長（\\(AE = 15\\mathrm{ m}\\)，\\(BE \\approx 13.4\\mathrm{ m}\\)）。"
+ },
+ "C2B-09-S2-Q50": {
+  "language": "zh-HK",
+  "question": "已知一個直角三角形其中一條邊的長度為 \\(65\\mathrm{ cm}\\)。以下哪項可能是其餘兩條邊的長度？\n\nI. \\(25\\mathrm{ cm}\\) 和 \\(50\\mathrm{ cm}\\)\n\nII. \\(56\\mathrm{ cm}\\) 和 \\(33\\mathrm{ cm}\\)\n\nIII. \\(72\\mathrm{ cm}\\) 和 \\(97\\mathrm{ cm}\\)",
+  "options": {
+   "A": "只有 I",
+   "B": "只有 II",
+   "C": "只有 I 和 III",
+   "D": "只有 II 和 III"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=340px]{consolidation-8f41b1a96d918d10ea6e7e31.webp}",
+  "reference_answer": null
+ },
+ "C2B-09-S2-Q51": {
+  "language": "zh-HK",
+  "question": "已知 \\(\\triangle ABC\\) 是一個直角三角形，其中 \\(\\angle ABC = 90^\\circ\\)。以下哪項必定正確？\n\nI. \\(AC\\) 是 \\(\\triangle ABC\\) 中最長的邊。\n\nII. \\(AB + BC = AC\\)\n\nIII. \\(AB^2 + BC^2 = AC^2\\)",
+  "options": {
+   "A": "只有 I",
+   "B": "只有 III",
+   "C": "只有 I 和 II",
+   "D": "只有 I 和 III"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-390af8ef440cde588b8f764f.webp}",
+  "reference_answer": null
+ },
+ "C2B-09-S2-Q52": {
+  "language": "zh-HK",
+  "question": "在圖中，連接 \\(A\\) 和 \\(I\\) 的線段的長度是\n\n\\includegraphics[width=225px]{consolidation-9269f9bf85800d88e3488300.webp}",
+  "options": {
+   "A": "\\(12\\)",
+   "B": "\\(15\\)",
+   "C": "\\(17\\)",
+   "D": "\\(19\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-35d84caf00d53e33ebfbb0fc.webp}",
+  "reference_answer": null
+ },
+ "C2B-09-S2-Q53": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(\\triangle ABC\\) 是一個直角三角形，其中 \\(\\angle ABC = 90^\\circ\\)。\\(D\\) 是 \\(BC\\) 的中點。\n\n\\includegraphics[width=137px]{consolidation-dfe54f72283c22b0fc170049.webp}\n\n若 \\(AB : BC = 3 : 4\\)，則 \\(AD^2 : AC^2 =\\)",
+  "options": {
+   "A": "\\(3 : 4\\)",
+   "B": "\\(7 : 10\\)",
+   "C": "\\(9 : 16\\)",
+   "D": "\\(13 : 25\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-7a65e17da7fd8fa2762f219e.webp}",
+  "reference_answer": null
+ },
+ "C2B-09-S2-Q54": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(D\\) 是位於 \\(AC\\) 上的一點，使得 \\(BD\\) 垂直於 \\(AC\\)。\n\n\\includegraphics[width=223px]{consolidation-7d43fb97fa12dc907ce88a6f.webp}\n\n已知 \\(AC = 56\\mathrm{ cm}\\) 及 \\(BD = 30\\mathrm{ cm}\\)。若 \\(\\triangle ABD\\) 的面積比 \\(\\triangle BCD\\) 的面積大 \\(360\\mathrm{ cm}^2\\)，則 \\(\\triangle ABC\\) 的周界是",
+  "options": {
+   "A": "\\(120\\mathrm{ cm}\\)",
+   "B": "\\(140\\mathrm{ cm}\\)",
+   "C": "\\(160\\mathrm{ cm}\\)",
+   "D": "\\(180\\mathrm{ cm}\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-7358b92e4ba387f90a418136.webp}",
+  "reference_answer": null
+ },
+ "C2B-09-S2-Q55": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(F\\) 是位於 \\(AC\\) 上的一點，而 \\(E\\) 是位於 \\(DF\\) 上的一點。\n\n\\includegraphics[width=200px]{consolidation-9c2df4dfa6abe4014b6ad088.webp}\n\n若 \\(DE = 68\\mathrm{ cm}\\) 及 \\(DF = 180\\mathrm{ cm}\\)，則 \\(\\triangle ABC\\) 的面積是",
+  "options": {
+   "A": "\\(1040\\mathrm{ cm}^2\\)",
+   "B": "\\(5440\\mathrm{ cm}^2\\)",
+   "C": "\\(6240\\mathrm{ cm}^2\\)",
+   "D": "\\(14\\,400\\mathrm{ cm}^2\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=292px]{consolidation-1f1dd596107647b70716d55c.webp}",
+  "reference_answer": null
+ }
+}

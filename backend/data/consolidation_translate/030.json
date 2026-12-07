@@ -1,0 +1,198 @@
+{
+ "C2B-09-S1-Q1": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 15)\n\\(\\sqrt{16}\\)",
+  "options": {},
+  "solution": "\\(4\\)\n\n\\(\\sqrt{16}\\)\n=\\(\\sqrt{4^{2}}\\)\n= 4",
+  "reference_answer": "\\(4\\)"
+ },
+ "C2B-09-S1-Q2": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 15)\n\\(-\\sqrt{36}\\)",
+  "options": {},
+  "solution": "\\(-6\\)\n\n\\(-\\sqrt{36}\\)\n=\\(-\\sqrt{6^{2}}\\)\n= –6",
+  "reference_answer": "\\(-6\\)"
+ },
+ "C2B-09-S1-Q3": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 15)\n\\(\\sqrt{49}\\)",
+  "options": {},
+  "solution": "\\(7\\)\n\n\\(\\sqrt{49}\\)\n=\\(\\sqrt{7^{2}}\\)\n= 7",
+  "reference_answer": "\\(7\\)"
+ },
+ "C2B-09-S1-Q4": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 15)\n\\(-\\sqrt{64}\\)",
+  "options": {},
+  "solution": "\\(-8\\)\n\n\\(-\\sqrt{64}\\)\n=\\(-\\sqrt{8^{2}}\\)\n= –8",
+  "reference_answer": "\\(-8\\)"
+ },
+ "C2B-09-S1-Q5": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 15)\n\\(\\sqrt{1\\text{69}}\\)",
+  "options": {},
+  "solution": "\\(13\\)\n\n\\(\\sqrt{169}\\)\n=\\(\\sqrt{13^{2}}\\)\n= 13",
+  "reference_answer": "\\(13\\)"
+ },
+ "C2B-09-S1-Q6": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 15)\n\\(-\\sqrt{225}\\)",
+  "options": {},
+  "solution": "\\(-15\\)\n\n\\(-\\sqrt{225}\\)\n=\\(-\\sqrt{15^{2}}\\)\n= –15",
+  "reference_answer": "\\(-15\\)"
+ },
+ "C2B-09-S1-Q7": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 15)\n\\(\\sqrt[3]{64}\\)",
+  "options": {},
+  "solution": "\\(4\\)\n\n\\(\\sqrt[3]{64}\\)\n=\\(\\sqrt[3]{4^{3}}\\)\n= 4",
+  "reference_answer": "\\(4\\)"
+ },
+ "C2B-09-S1-Q8": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 15)\n\\(\\sqrt[3]{-8}\\)",
+  "options": {},
+  "solution": "\\(-2\\)\n\n\\(\\sqrt[3]{-8}\\)\n=\\(\\sqrt[3]{(-2)^{3}}\\)\n= –2",
+  "reference_answer": "\\(-2\\)"
+ },
+ "C2B-09-S1-Q9": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 15)\n\\(\\sqrt[3]{27}\\)",
+  "options": {},
+  "solution": "\\(3\\)\n\n\\(\\sqrt[3]{27}\\)\n=\\(\\sqrt[3]{3^{3}}\\)\n= 3",
+  "reference_answer": "\\(3\\)"
+ },
+ "C2B-09-S1-Q10": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 15)\n\\(-\\sqrt[4]{16}\\)",
+  "options": {},
+  "solution": "\\(-2\\)\n\n\\(-\\sqrt[4]{16}\\)\n=\\(-\\sqrt[4]{2^{4}}\\)\n= –2",
+  "reference_answer": "\\(-2\\)"
+ },
+ "C2B-09-S1-Q11": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 15)\n\\(\\sqrt[4]{81}\\)",
+  "options": {},
+  "solution": "\\(3\\)\n\n\\(\\sqrt[4]{81}\\)\n=\\(\\sqrt[4]{3^{4}}\\)\n= 3",
+  "reference_answer": "\\(3\\)"
+ },
+ "C2B-09-S1-Q12": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 15)\n\\(\\sqrt[4]{64\\times 4}\\)",
+  "options": {},
+  "solution": "\\(4\\)\n\n\\(\\sqrt[4]{64\\times 4}\\)\n=\\(\\sqrt[4]{4^{3}\\times 4}\\)\n=\\(\\sqrt[4]{4^{4}}\\)\n= 4",
+  "reference_answer": "\\(4\\)"
+ },
+ "C2B-09-S1-Q13": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 15)\n\\(\\sqrt{6^{2}+45}\\)",
+  "options": {},
+  "solution": "\\(9\\)\n\n\\(\\sqrt{6^{2}+45}\\)\n=\\(\\sqrt{81}\\)\n=\\(\\sqrt{9^{2}}\\)\n= 9",
+  "reference_answer": "\\(9\\)"
+ },
+ "C2B-09-S1-Q14": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 15)\n\\(\\sqrt{8^{2}+15^{2}}\\)",
+  "options": {},
+  "solution": "\\(17\\)\n\n\\(\\sqrt{8^{2}+15^{2}}\\)\n=\\(\\sqrt{289}\\)\n=\\(\\sqrt{17^{2}}\\)\n= 17",
+  "reference_answer": "\\(17\\)"
+ },
+ "C2B-09-S1-Q15": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(1 – 15)\n\\(-\\sqrt{5^{3}-2^{2}}\\)",
+  "options": {},
+  "solution": "\\(-11\\)\n\n\\(-\\sqrt{5^{3}-2^{2}}\\)\n=\\(-\\sqrt{121}\\)\n=\\(-\\sqrt{11^{2}}\\)\n= –11",
+  "reference_answer": "\\(-11\\)"
+ },
+ "C2B-09-S1-Q16": {
+  "language": "zh-HK",
+  "question": "求以下各數式的值，答案準確至三位有效數字。(16 – 24)\n\\(\\sqrt{5}\\)",
+  "options": {},
+  "solution": "\\(2.24\\)",
+  "reference_answer": "\\(2.24\\)"
+ },
+ "C2B-09-S1-Q17": {
+  "language": "zh-HK",
+  "question": "求以下各數式的值，答案準確至三位有效數字。(16 – 24)\n\\(-\\sqrt{20}\\)",
+  "options": {},
+  "solution": "\\(-4.47\\)",
+  "reference_answer": "\\(-4.47\\)"
+ },
+ "C2B-09-S1-Q18": {
+  "language": "zh-HK",
+  "question": "求以下各數式的值，答案準確至三位有效數字。(16 – 24)\n\\(\\sqrt{44}\\)",
+  "options": {},
+  "solution": "\\(6.63\\)",
+  "reference_answer": "\\(6.63\\)"
+ },
+ "C2B-09-S1-Q19": {
+  "language": "zh-HK",
+  "question": "求以下各數式的值，答案準確至三位有效數字。(16 – 24)\n\\(\\sqrt{3+15}\\)",
+  "options": {},
+  "solution": "\\(4.24\\)",
+  "reference_answer": "\\(4.24\\)"
+ },
+ "C2B-09-S1-Q20": {
+  "language": "zh-HK",
+  "question": "求以下各數式的值，答案準確至三位有效數字。(16 – 24)\n\\(\\sqrt{96-29}\\)",
+  "options": {},
+  "solution": "\\(8.19\\)",
+  "reference_answer": "\\(8.19\\)"
+ },
+ "C2B-09-S1-Q21": {
+  "language": "zh-HK",
+  "question": "求以下各數式的值，答案準確至三位有效數字。(16 – 24)\n\\(\\sqrt{57+45}\\)",
+  "options": {},
+  "solution": "\\(10.1\\)",
+  "reference_answer": "\\(10.1\\)"
+ },
+ "C2B-09-S1-Q22": {
+  "language": "zh-HK",
+  "question": "求以下各數式的值，答案準確至三位有效數字。(16 – 24)\n\\(\\sqrt{7^{2}+3^{2}}\\)",
+  "options": {},
+  "solution": "\\(7.62\\)",
+  "reference_answer": "\\(7.62\\)"
+ },
+ "C2B-09-S1-Q23": {
+  "language": "zh-HK",
+  "question": "求以下各數式的值，答案準確至三位有效數字。(16 – 24)\n\\(\\sqrt{8^{2}-3^{2}}\\)",
+  "options": {},
+  "solution": "\\(7.42\\)",
+  "reference_answer": "\\(7.42\\)"
+ },
+ "C2B-09-S1-Q24": {
+  "language": "zh-HK",
+  "question": "求以下各數式的值，答案準確至三位有效數字。(16 – 24)\n\\(\\sqrt{6^{3}-4^{2}}\\)",
+  "options": {},
+  "solution": "\\(14.1\\)",
+  "reference_answer": "\\(14.1\\)"
+ },
+ "C2B-09-S1-Q25": {
+  "language": "zh-HK",
+  "question": "正方形的邊長為 \\(3x\\) cm。若正方形的面積為 \\(81\\) cm\\(^2\\)，求 \\(x\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-93868d9afe101c74b07b2f64.webp}",
+  "reference_answer": "\\(x = 3\\)"
+ },
+ "C2B-09-S1-Q26": {
+  "language": "zh-HK",
+  "question": "長方形的長和闊分別為 \\(7x\\) cm 和 \\(x\\) cm。若長方形的面積為 \\(343\\) cm\\(^2\\)，求 \\(x\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-80eb905d075307a88cbdd5f2.webp}",
+  "reference_answer": "\\(x = 7\\)"
+ },
+ "C2B-09-S1-Q27": {
+  "language": "zh-HK",
+  "question": "下圖所示為一個梯形。若梯形的面積為 \\(144\\) cm\\(^2\\)，求 \\(x\\)。\n\n\\includegraphics[width=167px]{consolidation-f2ed28fa16a0499a705ff714.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-6edb44b484b96fe3c9c6e25f.webp}",
+  "reference_answer": "\\(x = 2\\)"
+ },
+ "C2B-09-S1-Q28": {
+  "language": "zh-HK",
+  "question": "一個長方形由兩個邊長為 \\(x\\) cm 的相同正方形組成。已知長方形的面積為 \\(69\\) cm\\(^2\\)，求 \\(x\\)。（答案準確至兩位小數。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-78d98eecc8ccf631df5056c2.webp}",
+  "reference_answer": "\\(x = 5.87\\)（準確至兩位小數）"
+ }
+}

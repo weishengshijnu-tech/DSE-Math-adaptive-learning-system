@@ -1,0 +1,198 @@
+{
+ "C2B-09-S3-Q1": {
+  "language": "zh-HK",
+  "question": "判斷以下各三角形是否直角三角形。若是，指出哪一個角是直角。\n\n\\includegraphics[width=211px]{consolidation-09ad45066330f68c22b3bd7d.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-d0cea23c7c0dd96cd55c6993.webp}",
+  "reference_answer": "否，\\(\\triangle ABC\\) 不是直角三角形。"
+ },
+ "C2B-09-S3-Q2": {
+  "language": "zh-HK",
+  "question": "判斷以下各三角形是否直角三角形。若是，指出哪一個角是直角。\n\n\\includegraphics[width=172px]{consolidation-02b7e5ce938d7304de96c4ad.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-6626fa9cfc04bee97a4393c2.webp}",
+  "reference_answer": "是，\\(\\triangle PQR\\) 是直角三角形，其中 \\(\\angle R = 90^\\circ\\)。"
+ },
+ "C2B-09-S3-Q3": {
+  "language": "zh-HK",
+  "question": "判斷以下各三角形是否直角三角形。若是，指出哪一個角是直角。\n\n\\includegraphics[width=178px]{consolidation-0aa4025d1ab841f8cf3146b9.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-1ba2deeea50133947fd467e0.webp}",
+  "reference_answer": "是，\\(\\triangle ABC\\) 是直角三角形，其中 \\(\\angle A = 90^\\circ\\)。"
+ },
+ "C2B-09-S3-Q4": {
+  "language": "zh-HK",
+  "question": "判斷以下各三角形是否直角三角形。若是，指出哪一個角是直角。 \\textbf{(\\(1 - 9\\))}\n\n\\includegraphics[width=192px]{consolidation-71d8b3946892e86113ce12fa.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-2e3990a3f8057a0eeda1876f.webp}",
+  "reference_answer": "否，\\(\\triangle ABC\\) 不是直角三角形。"
+ },
+ "C2B-09-S3-Q5": {
+  "language": "zh-HK",
+  "question": "判斷以下各三角形是否直角三角形。若是，指出哪一個角是直角。 \\textbf{(\\(1 - 9\\))}\n\n\\includegraphics[width=189px]{consolidation-d2225d125d36cea780a9f359.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-37e77a2ff72c63a9de67411f.webp}",
+  "reference_answer": "是，\\(\\triangle PQR\\) 是直角三角形，其中 \\(\\angle P = 90^\\circ\\)。"
+ },
+ "C2B-09-S3-Q6": {
+  "language": "zh-HK",
+  "question": "判斷以下各三角形是否直角三角形。若是，指出哪一個角是直角。 \\textbf{(\\(1 - 9\\))}\n\n\\includegraphics[width=186px]{consolidation-e723b4e84a45d2ddbe6be2bf.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-6906cf7e86fc8a310563bd0d.webp}",
+  "reference_answer": "否，\\(\\triangle PQR\\) 不是直角三角形。"
+ },
+ "C2B-09-S3-Q7": {
+  "language": "zh-HK",
+  "question": "判斷以下各三角形是否直角三角形。若是，指出哪一個角是直角。 \\textbf{(\\(1 - 9\\))}\n\n\\includegraphics[width=178px]{consolidation-eda32abc110edc57058f0a83.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-38a7089e3fddb2a84f20a8d5.webp}",
+  "reference_answer": "是，\\(\\triangle ABC\\) 是直角三角形，其中 \\(\\angle C = 90^\\circ\\)。"
+ },
+ "C2B-09-S3-Q8": {
+  "language": "zh-HK",
+  "question": "判斷以下各三角形是否直角三角形。若是，指出哪一個角是直角。 \\textbf{(\\(1 - 9\\))}\n\n\\includegraphics[width=178px]{consolidation-a141001035882b62ddee32fe.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-60d46746b24529f7d3f09a35.webp}",
+  "reference_answer": "是，\\(\\triangle ABC\\) 是直角三角形，其中 \\(\\angle B = 90^\\circ\\)。"
+ },
+ "C2B-09-S3-Q9": {
+  "language": "zh-HK",
+  "question": "判斷以下各三角形是否直角三角形。若是，指出哪一個角是直角。 \\textbf{(\\(1 - 9\\))}\n\n\\includegraphics[width=172px]{consolidation-258db3fa48c02a1f98ff4bb7.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=256px]{consolidation-5307f7d302c9562ca5726bdb.webp}",
+  "reference_answer": "否，\\(\\triangle PQR\\) 不是直角三角形。"
+ },
+ "C2B-09-S3-Q10": {
+  "language": "zh-HK",
+  "question": "在以下各題中，已知 \\(\\triangle ABC\\) 三條邊的長度。判斷 \\(\\triangle ABC\\) 是否直角三角形。\n\n\\(AB = 7\\)，\\(BC = 23\\)，\\(AC = 24\\)",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=257px]{consolidation-e96874bb21a9eb35af91876b.webp}",
+  "reference_answer": "否，\\(\\triangle ABC\\) 不是直角三角形。"
+ },
+ "C2B-09-S3-Q11": {
+  "language": "zh-HK",
+  "question": "在以下各題中，已知 \\(\\triangle ABC\\) 三條邊的長度。判斷 \\(\\triangle ABC\\) 是否直角三角形。\n\n\\(AB = 15\\)，\\(BC = 113\\)，\\(AC = 112\\)",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=333px]{consolidation-43fd81ca4e581edf8c7b616d.webp}",
+  "reference_answer": "是，\\(\\triangle ABC\\) 是直角三角形。"
+ },
+ "C2B-09-S3-Q12": {
+  "language": "zh-HK",
+  "question": "在以下各題中，已知 \\(\\triangle ABC\\) 三條邊的長度。判斷 \\(\\triangle ABC\\) 是否直角三角形。\n\n\\(AB = 15\\)，\\(BC = 16\\)，\\(AC = \\sqrt{31}\\)",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=333px]{consolidation-bc6e5d79aa3a0cb080f6275e.webp}",
+  "reference_answer": "是，\\(\\triangle ABC\\) 是直角三角形。"
+ },
+ "C2B-09-S3-Q13": {
+  "language": "zh-HK",
+  "question": "在以下各題中，已知 \\(\\triangle ABC\\) 三條邊的長度。判斷 \\(\\triangle ABC\\) 是否直角三角形。\n\n\\(AB = \\sqrt{117}\\)，\\(BC = 22\\)，\\(AC = 18\\)",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=257px]{consolidation-004c68b0a7f802b360ce8d9a.webp}",
+  "reference_answer": "否，\\(\\triangle ABC\\) 不是直角三角形。"
+ },
+ "C2B-09-S3-Q14": {
+  "language": "zh-HK",
+  "question": "下圖所示為三角形 \\(PQR\\)。\n\n\\includegraphics[width=188px]{consolidation-d195634f04522b32e66e8901.webp}\n\n(a) 證明 \\(\\triangle PQR\\) 是直角三角形。\n\n(b) 求 \\(\\triangle PQR\\) 的面積。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=333px]{consolidation-32cfb99de153f45a4fdcc7b0.webp}",
+  "reference_answer": "(a) 是，\\(\\triangle PQR\\) 是直角三角形。\n\n(b) \\(15.6\\) 平方單位"
+ },
+ "C2B-09-S3-Q15": {
+  "language": "zh-HK",
+  "question": "在 \\(\\triangle XYZ\\) 中，\\(XY = 12\\mathrm{ cm}\\)、\\(YZ = 37\\mathrm{ cm}\\) 及 \\(XZ = 35\\mathrm{ cm}\\)。\n\n(a) 證明 \\(\\triangle XYZ\\) 是直角三角形。\n\n(b) 求 \\(\\triangle XYZ\\) 的面積。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-c401ef4b9d21d08a3afc54eb.webp}",
+  "reference_answer": "(a) 是，\\(\\triangle XYZ\\) 是直角三角形。\n\n(b) \\(210\\mathrm{ cm}^2\\)"
+ },
+ "C2B-09-S3-Q16": {
+  "language": "zh-HK",
+  "question": "在 \\(\\triangle ABC\\) 中，\\(AB = 9a\\)、\\(BC = 15a\\) 及 \\(AC = 12a\\)。\n\n(a) 證明 \\(\\triangle ABC\\) 是直角三角形。\n\n(b) 以 \\(a\\) 表示 \\(\\triangle ABC\\) 的面積。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-6ebd47731a6b12387c941ce1.webp}",
+  "reference_answer": "(a) 是，\\(\\triangle ABC\\) 是直角三角形。\n\n(b) \\(54a^2\\) 平方單位"
+ },
+ "C2B-09-S3-Q17": {
+  "language": "zh-HK",
+  "question": "三名工人分別站在水平地面上的 \\(A\\)、\\(B\\) 及 \\(C\\) 三點，他們之間的距離如下圖所示。\n\n\\includegraphics[width=215px]{consolidation-d8ee2842c4371838aca19c35.webp}\n\n(a) 證明 \\(\\triangle ABC\\) 是直角三角形。\n\n(b) 求 \\(\\triangle ABC\\) 的面積。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-3d9b8c1780c5a26f406930cb.webp}",
+  "reference_answer": "(a) 是，\\(\\triangle ABC\\) 是直角三角形。\n\n(b) \\(924\\mathrm{ m}^2\\)"
+ },
+ "C2B-09-S3-Q18": {
+  "language": "zh-HK",
+  "question": "嘉欣由 \\(A\\) 沿直線跑至 \\(B\\)，需時 58 秒；然後由 \\(B\\) 跑至 \\(C\\)，需時 42 秒；再由 \\(C\\) 跑回 \\(A\\)，需時 40 秒。已知她跑步的平均速率為 \\(2.4\\mathrm{ m/s}\\)，而 \\(A\\)、\\(B\\) 及 \\(C\\) 位於水平地面上。\n\n\\includegraphics[width=204px]{consolidation-7627514466a0768b857d7e65.webp}\n\n(a) 求嘉欣跑步的總距離。\n\n(b) 證明 \\(\\triangle ABC\\) 是直角三角形。\n\n(c) 求 \\(\\triangle ABC\\) 的面積。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-b251e869187ba8c3e01096ba.webp}",
+  "reference_answer": "(a) \\(336\\mathrm{ m}\\)\n\n(b) 是，\\(\\triangle ABC\\) 是直角三角形。\n\n(c) \\(4838.4\\mathrm{ m}^2\\)"
+ },
+ "C2B-09-S3-Q19": {
+  "language": "zh-HK",
+  "question": "一隻龜由 \\(P\\) 沿直線爬行至 \\(Q\\)，需時 \\(1.5\\) 小時；然後由 \\(Q\\) 爬行至 \\(R\\)，需時 \\(2.5\\) 小時。已知該龜的平均速率為 \\(178\\mathrm{ m/h}\\)，\\(P\\) 與 \\(R\\) 之間的距離為 \\(356\\mathrm{ m}\\)，而 \\(P\\)、\\(Q\\) 及 \\(R\\) 位於水平地面上。\n\n\\includegraphics[width=225px]{consolidation-e004646ddd464bb62032c4f4.webp}\n\n(a) 若該龜沿直線直接由 \\(P\\) 爬行至 \\(R\\)，可節省多少距離？\n\n(b) 證明 \\(\\triangle PQR\\) 是直角三角形。\n\n(c) 求 \\(\\triangle PQR\\) 的面積。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-8bcabafd55d50f018ed5fed2.webp}",
+  "reference_answer": "(a) \\(356\\mathrm{ m}\\)\n\n(b) 是，\\(\\triangle PQR\\) 是直角三角形。\n\n(c) \\(47\\,526\\mathrm{ m}^2\\)"
+ },
+ "C2B-09-S3-Q20": {
+  "language": "zh-HK",
+  "question": "下圖所示為高 \\(15\\mathrm{ cm}\\) 的直角三角柱 \\(ABCDEF\\)。其底 \\(\\triangle ABC\\) 三條邊的長度分別為 \\(26\\mathrm{ cm}\\)、\\(24\\mathrm{ cm}\\) 及 \\(10\\mathrm{ cm}\\)。\n\n\\includegraphics[width=170px]{consolidation-9b1dd4a8f0e277eb0b72dd4b.webp}\n\n(a) 證明 \\(\\triangle ABC\\) 是直角三角形。\n\n(b) 由此，求\n\n(i) 該角柱的體積，\n\n(ii) 該角柱的總表面面積。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=333px]{consolidation-50a96bf0a637860394f9ddb3.webp}",
+  "reference_answer": "(a) 是，\\(\\triangle ABC\\) 是直角三角形。\n\n(b)(i) \\(1800\\mathrm{ cm}^3\\)\n\n(b)(ii) \\(1140\\mathrm{ cm}^2\\)"
+ },
+ "C2B-09-S3-Q21": {
+  "language": "zh-HK",
+  "question": "下圖所示為四邊形 \\(ABCD\\)，其中 \\(AB = 3.6\\mathrm{ cm}\\)、\\(BC = 8.4\\mathrm{ cm}\\)、\\(CD = 1.3\\mathrm{ cm}\\) 及 \\(DA = 7.7\\mathrm{ cm}\\)。\n\n\\includegraphics[width=216px]{consolidation-fbf33faddf0de51e4fced41f.webp}\n\n(a) 求 \\(BD\\) 的長度。\n\n(b) 證明 \\(\\triangle BCD\\) 是直角三角形。\n\n(c) 求四邊形 \\(ABCD\\) 的面積。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=333px]{consolidation-3ae783d01b17eb37fce13ce4.webp}",
+  "reference_answer": "(a) \\(BD = 8.5\\mathrm{ cm}\\)\n\n(b) 是，\\(\\triangle ABC\\) 是直角三角形。\n\n(c) \\(19.32\\mathrm{ cm}^2\\)"
+ },
+ "C2B-09-S3-Q22": {
+  "language": "zh-HK",
+  "question": "下圖所示為 \\(\\triangle ABD\\)，其中 \\(AB = 25\\mathrm{ cm}\\)。\\(C\\) 是 \\(BD\\) 上的一點，使得 \\(BC = 7\\mathrm{ cm}\\)、\\(CD = 10\\mathrm{ cm}\\) 及 \\(AC = 24\\mathrm{ cm}\\)。\n\n\\includegraphics[width=164px]{consolidation-7c4946947cb9daaa83ec6016.webp}\n\n(a) 證明 \\(AC \\perp BD\\)。\n\n(b) (i) 求 \\(AD\\) 的長度。\n\n(ii) 求 \\(\\triangle ABD\\) 的面積。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-58d3fc4294a35a8ec8ae50d6.webp}",
+  "reference_answer": "(a) 是，\\(\\triangle ACB\\) 是直角三角形，其中 \\(\\angle ACB = 90^\\circ\\)，所以 \\(AC \\perp BD\\)。\n\n(b)(i) \\(AD = 26\\mathrm{ cm}\\)\n\n(b)(ii) \\(204\\mathrm{ cm}^2\\)"
+ },
+ "C2B-09-S3-Q23": {
+  "language": "zh-HK",
+  "question": "下圖所示為 \\(\\triangle ABD\\)，其中 \\(AD = 4\\mathrm{ cm}\\)。\\(C\\) 是 \\(BD\\) 上的一點，使得 \\(AC = 4.1\\mathrm{ cm}\\) 及 \\(CD = 0.9\\mathrm{ cm}\\)。\n\n\\includegraphics[width=190px]{consolidation-debae8c9392195c722f2d576.webp}\n\n(a) 證明 \\(\\triangle ACD\\) 是直角三角形。\n\n(b) 若 \\(BD : BC = 14 : 11\\)，求\n\n(i) \\(BC\\) 的長度，\n\n(ii) \\(AB\\) 的長度，\n\n(iii) \\(\\triangle ABC\\) 的面積。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-88ebd965eb2532f2eddcf86d.webp}",
+  "reference_answer": "(a) 是，\\(\\triangle ACD\\) 是直角三角形。\n\n(b)(i) \\(BC = 3.3\\mathrm{ cm}\\)\n\n(b)(ii) \\(AB = 5.8\\mathrm{ cm}\\)\n\n(b)(iii) \\(6.6\\mathrm{ cm}^2\\)"
+ },
+ "C2B-09-S3-Q24": {
+  "language": "zh-HK",
+  "question": "下圖所示為 \\(\\triangle ABD\\)，其中 \\(AB = 4.5\\mathrm{ cm}\\)。\\(C\\) 是 \\(BD\\) 上的一點，使得 \\(BC = 2.8\\mathrm{ cm}\\) 及 \\(AC = 5.3\\mathrm{ cm}\\)。\n\n\\includegraphics[width=219px]{consolidation-8d9dd1141b064284c277606c.webp}\n\n(a) 證明 \\(\\triangle ABD\\) 是直角三角形。\n\n(b) 志明聲稱：若 \\(\\triangle ABD\\) 的面積為 \\(12.6\\mathrm{ cm}^2\\)，則 \\(C\\) 是 \\(BD\\) 的中點。你是否同意？試解釋你的答案。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-196ad0bfb56557587c2cb5d4.webp}",
+  "reference_answer": "(a) 是，\\(\\triangle ABC\\) 是直角三角形，其中 \\(\\angle ABC = 90^\\circ\\)，所以 \\(\\triangle ABD\\) 是直角三角形。\n\n(b) 同意此說法：\\(BD = 5.6\\mathrm{ cm} = 2BC\\)，所以 \\(C\\) 是 \\(BD\\) 的中點。"
+ },
+ "C2B-09-S3-Q25": {
+  "language": "zh-HK",
+  "question": "下圖所示為梯形 \\(ABDE\\)，其中 \\(AB \\parallel ED\\)，\\(AB = 6\\mathrm{ cm}\\) 及 \\(DE = 12\\mathrm{ cm}\\)。\\(C\\) 是 \\(BD\\) 上的一點，使得 \\(BC = 8\\mathrm{ cm}\\) 及 \\(CD = 9\\mathrm{ cm}\\)。\n\n\\includegraphics[width=202px]{consolidation-941dfde7cdb0a430bd6a07a6.webp}\n\n(a) 求 \\(AE\\) 的長度。（答案以根式表示。）\n\n(b) 證明 \\(\\triangle ACE\\) 是直角三角形。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-1a48e412d3cf87831632c995.webp}",
+  "reference_answer": "(a) \\(AE = \\sqrt{325}\\mathrm{ cm}\\)（或 \\(5\\sqrt{13}\\mathrm{ cm}\\)）\n\n(b) （證明：請參閱解答。）"
+ },
+ "C2B-09-S3-Q26": {
+  "language": "zh-HK",
+  "question": "下圖所示為四邊形 \\(ABDE\\)。已知 \\(AB = 9.6\\mathrm{ cm}\\)、\\(BD = 11.2\\mathrm{ cm}\\)、\\(ED = 3\\mathrm{ cm}\\) 及 \\(AE = 13\\mathrm{ cm}\\)。\\(C\\) 是 \\(BD\\) 上的一點，使得 \\(CE \\perp AC\\)，\\(BC = 7.2\\mathrm{ cm}\\) 及 \\(AC = 12\\mathrm{ cm}\\)。\n\n\\includegraphics[width=153px]{consolidation-80b26387365df9d7d242ea85.webp}\n\n(a) 證明 \\(\\triangle ABC\\) 是直角三角形。\n\n(b) \\(AB\\) 是否與 \\(ED\\) 平行？試解釋你的答案。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=333px]{consolidation-70105894855f5ad6b4a9a979.webp}",
+  "reference_answer": "(a) （證明：請參閱解答。）\n\n(b) 是，\\(AB \\parallel ED\\)。"
+ },
+ "C2B-09-S3-Q27": {
+  "language": "zh-HK",
+  "question": "下圖所示為 \\(\\triangle ABD\\)，其中 \\(BD = 18\\mathrm{ cm}\\) 及 \\(AD = 24\\mathrm{ cm}\\)。\\(E\\) 是 \\(AD\\) 的中點。\\(C\\) 是 \\(BD\\) 上的一點，使得 \\(BC = 2\\mathrm{ cm}\\)。已知 \\(CE = 20\\mathrm{ cm}\\)。\n\n\\includegraphics[width=160px]{consolidation-113d6c4c236dd1c472907536.webp}\n\n(a) 證明 \\(\\triangle CED\\) 是直角三角形。\n\n(b) 求四邊形 \\(ABCE\\) 的面積。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-9f88be3a041beab61b929af7.webp}",
+  "reference_answer": "(a) （證明：請參閱解答。）\n\n(b) \\(120 \\mathrm{ cm}^2\\)"
+ },
+ "C2B-09-S3-Q28": {
+  "language": "zh-HK",
+  "question": "下圖所示為 \\(\\triangle ABC\\)，其中 \\(AB = 26\\mathrm{ cm}\\)。\\(D\\) 是 \\(AC\\) 上的一點，使得 \\(AD = 10\\mathrm{ cm}\\) 及 \\(BD = 24\\mathrm{ cm}\\)。\n\n\\includegraphics[width=190px]{consolidation-88ee8dbffd9eb6489ef39e0e.webp}\n\n(a) 證明 \\(\\triangle ADB ∼ \\triangle ABC\\)。\n\n(b) 求 \\(\\triangle ABC\\) 的面積。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-3f2d0a5dc707349b3a824ee6.webp}",
+  "reference_answer": "(a) （證明：請參閱解答。）\n\n(b) \\(811.2 \\mathrm{ cm}^2\\)"
+ }
+}

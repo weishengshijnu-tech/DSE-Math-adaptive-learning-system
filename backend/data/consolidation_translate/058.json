@@ -1,0 +1,208 @@
+{
+ "C3A-02-S3-Q29": {
+  "language": "zh-HK",
+  "question": "把下列各二進數化為十進數。(25 – 30)\n\\(1011111_{2}\\)",
+  "options": {},
+  "solution": "\\(95\\)\n\n1011111\\textsubscript{2}\n= 1 × 2\\textsuperscript{6} + 1 × 2\\textsuperscript{4} + 1 × 2\\textsuperscript{3} + 1 × 2\\textsuperscript{2} + 1 × 2\\textsuperscript{1} + 1 × 2\\textsuperscript{0}\n= 64 + 16 + 8 + 4 + 2 + 1\n= 95",
+  "reference_answer": "\\(95\\)"
+ },
+ "C3A-02-S3-Q30": {
+  "language": "zh-HK",
+  "question": "把下列各二進數化為十進數。(25 – 30)\n\\(10010101_{2}\\)",
+  "options": {},
+  "solution": "\\(149\\)\n\n10010101\\textsubscript{2} = 1 × 2\\textsuperscript{7} + 1 × 2\\textsuperscript{4} + 1 × 2\\textsuperscript{2} + 1 × 2\\textsuperscript{0}\n= 128 + 16 + 4 + 1\n= 149",
+  "reference_answer": "\\(149\\)"
+ },
+ "C3A-02-S3-Q31": {
+  "language": "zh-HK",
+  "question": "(a) 寫出由四個「0」和三個「1」組成的最大七位二進數。\n(b) 將 (a) 中的二進數轉換為十進數。",
+  "options": {},
+  "solution": "(a) 1110000\\textsubscript{2} (b) 112\n\n\\(1110000_2=2^6+2^5+2^4=112\\)",
+  "reference_answer": "(a) \\(1110000_2\\)\n\n(b) \\(112\\)"
+ },
+ "C3A-02-S3-Q32": {
+  "language": "zh-HK",
+  "question": "將下列各十進數轉換為二進數。(32 – 37)\n18",
+  "options": {},
+  "solution": "\\(10010_{2}\\)\n\n\\(18=10010_{2}\\)",
+  "reference_answer": "\\(10010_2\\)"
+ },
+ "C3A-02-S3-Q33": {
+  "language": "zh-HK",
+  "question": "將下列各十進數轉換為二進數。(32 – 37)\n41",
+  "options": {},
+  "solution": "\\(101001_{2}\\)\n\n\\(41=101001_{2}\\)",
+  "reference_answer": "\\(101001_2\\)"
+ },
+ "C3A-02-S3-Q34": {
+  "language": "zh-HK",
+  "question": "將下列各十進數轉換為二進數。(32 – 37)\n67",
+  "options": {},
+  "solution": "\\(1000011_{2}\\)\n\n\\(67=1000011_{2}\\)",
+  "reference_answer": "\\(1000011_2\\)"
+ },
+ "C3A-02-S3-Q35": {
+  "language": "zh-HK",
+  "question": "將下列各十進數轉換為二進數。(32 – 37)\n103",
+  "options": {},
+  "solution": "\\(1100111_{2}\\)\n\n\\(103=1100111_{2}\\)",
+  "reference_answer": "\\(1100111_2\\)"
+ },
+ "C3A-02-S3-Q36": {
+  "language": "zh-HK",
+  "question": "將下列各十進數轉換為二進數。(32 – 37)\n305",
+  "options": {},
+  "solution": "\\(100110001_{2}\\)\n\n\\(305=100110001_{2}\\)",
+  "reference_answer": "\\(100110001_2\\)"
+ },
+ "C3A-02-S3-Q37": {
+  "language": "zh-HK",
+  "question": "將下列各十進數轉換為二進數。(32 – 37)\n412",
+  "options": {},
+  "solution": "\\(110011100_{2}\\)\n\n\\(412=110011100_{2}\\)",
+  "reference_answer": "\\(110011100_2\\)"
+ },
+ "C3A-02-S3-Q38": {
+  "language": "zh-HK",
+  "question": "若計算機的螢幕最多只能顯示九個數字，它能否以單一結果顯示 600 的二進制表示？試解釋你的答案。",
+  "options": {},
+  "solution": "否\n\n\\(2^9\\le600<2^{10},\\quad 600=1001011000_2\\)",
+  "reference_answer": "否。\\(600=1001011000_2\\)"
+ },
+ "C3A-02-S3-Q39": {
+  "language": "zh-HK",
+  "question": "把下列各數由小至大排列。\n101101101\\textsubscript{2},  354,  101010111\\textsubscript{2}",
+  "options": {},
+  "solution": "\\(101010111_{2} < 354 < 101101101_{2}\\)\n\n\\(101010111_{2}<354<101101101_{2}\\)",
+  "reference_answer": "\\(101010111_2 < 354 < 101101101_2\\)"
+ },
+ "C3A-02-S3-Q40": {
+  "language": "zh-HK",
+  "question": "(a) 將十進數 6 轉換為二進數。\n(b) 以二進數表示 2\\textsuperscript{4} + 2\\textsuperscript{3} + 6。",
+  "options": {},
+  "solution": "(a) 110\\textsubscript{2} (b) 11110\\textsubscript{2}\n\n\\(6=110_{2}\\)\n\n\\(30=11110_{2}\\)",
+  "reference_answer": "(a) \\(110_2\\)\n\n(b) \\(11110_2\\)"
+ },
+ "C3A-02-S3-Q41": {
+  "language": "zh-HK",
+  "question": "以二進數表示下列各數。(41 – 52)\n\\(2^{6} + 2^{5} + 15\\)",
+  "options": {},
+  "solution": "\\(1101111_{2}\\)",
+  "reference_answer": "\\(1101111_2\\)"
+ },
+ "C3A-02-S3-Q42": {
+  "language": "zh-HK",
+  "question": "以二進數表示下列各數。(41 – 52)\n\\(2^{9} + 2^{6} + 2^{5} + 13\\)",
+  "options": {},
+  "solution": "\\(1001101101_{2}\\)",
+  "reference_answer": "\\(1001101101_2\\)"
+ },
+ "C3A-02-S3-Q43": {
+  "language": "zh-HK",
+  "question": "以二進數表示下列各數。(41 – 52)\n\\(256 + 64 + 19\\)",
+  "options": {},
+  "solution": "\\(101010011_{2}\\)",
+  "reference_answer": "\\(101010011_2\\)"
+ },
+ "C3A-02-S3-Q44": {
+  "language": "zh-HK",
+  "question": "以二進數表示下列各數。(41 – 52)\n\\(512 + 128 +32 + 20\\)",
+  "options": {},
+  "solution": "\\(1010110100_{2}\\)",
+  "reference_answer": "\\(1010110100_2\\)"
+ },
+ "C3A-02-S3-Q45": {
+  "language": "zh-HK",
+  "question": "以二進數表示下列各數。(41 – 52)\n\\(2^{8} + 16 \\times  2^{2} + 2^{2} + 2\\)",
+  "options": {},
+  "solution": "\\(101000110_{2}\\)",
+  "reference_answer": "\\(101000110_2\\)"
+ },
+ "C3A-02-S3-Q46": {
+  "language": "zh-HK",
+  "question": "以二進數表示下列各數。(41 – 52)\n\\(32 \\times  2^{3} + 8 \\times  2^{2} + 1\\)",
+  "options": {},
+  "solution": "\\(100100001_{2}\\)",
+  "reference_answer": "\\(100100001_2\\)"
+ },
+ "C3A-02-S3-Q47": {
+  "language": "zh-HK",
+  "question": "以二進數表示下列各數。(41 – 52)\n\\(8^{3} + 1\\)",
+  "options": {},
+  "solution": "\\(1000000001_{2}\\)",
+  "reference_answer": "\\(1000000001_2\\)"
+ },
+ "C3A-02-S3-Q48": {
+  "language": "zh-HK",
+  "question": "以二進數表示下列各數。(41 – 52)\n\\(16^{2} + 4^{5}\\)",
+  "options": {},
+  "solution": "\\(10100000000_{2}\\)",
+  "reference_answer": "\\(10100000000_2\\)"
+ },
+ "C3A-02-S3-Q49": {
+  "language": "zh-HK",
+  "question": "以二進數表示下列各數。(41 – 52)\n\\(6 \\times  2^{4} + 13\\)",
+  "options": {},
+  "solution": "\\(1101101_{2}\\)",
+  "reference_answer": "\\(1101101_2\\)"
+ },
+ "C3A-02-S3-Q50": {
+  "language": "zh-HK",
+  "question": "以二進數表示下列各數。(41 – 52)\n\\(10 \\times  2^{4} - 2^{5} + 5\\)",
+  "options": {},
+  "solution": "\\(10000101_{2}\\)",
+  "reference_answer": "\\(10000101_2\\)"
+ },
+ "C3A-02-S3-Q51": {
+  "language": "zh-HK",
+  "question": "以二進數表示下列各數。(41 – 52)\n\\(5 \\times  2^{4} + 7 \\times  2^{2} + 2\\)",
+  "options": {},
+  "solution": "\\(1101110_{2}\\)",
+  "reference_answer": "\\(1101110_2\\)"
+ },
+ "C3A-02-S3-Q52": {
+  "language": "zh-HK",
+  "question": "以二進數表示下列各數。(41 – 52)\n\\(9 \\times  2^{4} + 3 \\times  2^{3} - 2^{3}\\)",
+  "options": {},
+  "solution": "\\(10100000_{2}\\)",
+  "reference_answer": "\\(10100000_2\\)"
+ },
+ "C3A-02-S3-Q53": {
+  "language": "zh-HK",
+  "question": "考慮二進數 111…111\\textsubscript{2}，它由 n 個「1」組成。若將它轉換為十進數，所得的是奇數還是偶數？試解釋你的答案。",
+  "options": {},
+  "solution": "奇數\n\n\\((\\underbrace{11\\ldots1}_{n})_2=2^n-1\\equiv1\\pmod2\\)",
+  "reference_answer": "奇數。"
+ },
+ "C3A-02-S3-Q54": {
+  "language": "zh-HK",
+  "question": "設 \\(n\\) 為正整數。某二進數由 \\(n+1\\) 個連續的 1 組成，另一個二進數由 \\(n\\) 個連續的 1 組成。它們的和以二進數表示時，共有多少個 1？",
+  "options": {},
+  "solution": "n\n\n\\((2^{n+1}-1)+(2^n-1)=2^{n+1}+\\sum_{j=1}^{n-1}2^j\\)\n\n\\(1+(n-1)=n\\)",
+  "reference_answer": "\\(n\\)"
+ },
+ "C3A-02-S3-Q55": {
+  "language": "zh-HK",
+  "question": "在數 912.3045 中，數字「4」的位值是",
+  "options": {
+   "A": "10\\textsuperscript{–2} 。",
+   "B": "10\\textsuperscript{–3}。",
+   "C": "4 × 10\\textsuperscript{–2}。",
+   "D": "4 × 10\\textsuperscript{–3}。"
+  },
+  "solution": "B\n\n\\(10^{-3}\\)",
+  "reference_answer": null
+ },
+ "C3A-02-S3-Q56": {
+  "language": "zh-HK",
+  "question": "10110\\textsubscript{2} =",
+  "options": {
+   "A": "1 × 2\\textsuperscript{4} + 0 × 2\\textsuperscript{3} + 1 × 2\\textsuperscript{2} + 1 × 2\\textsuperscript{1} + 0 × 2\\textsuperscript{0}。",
+   "B": "1 × 2\\textsuperscript{5} + 0 × 2\\textsuperscript{4} + 1 × 2\\textsuperscript{3} + 1 × 2\\textsuperscript{2} + 0 × 2\\textsuperscript{1}。",
+   "C": "1 × 10\\textsuperscript{4} + 0 × 10\\textsuperscript{3} + 1 × 10\\textsuperscript{2} + 1 × 10\\textsuperscript{1} + 0 × 10\\textsuperscript{0}。",
+   "D": "1 × 10\\textsuperscript{5} + 0 × 10\\textsuperscript{4} + 1 × 10\\textsuperscript{3} + 1 × 10\\textsuperscript{2} + 0 × 10\\textsuperscript{1}。"
+  },
+  "solution": "A\n\n\\(1\\cdot2^{4}+0\\cdot2^{3}+1\\cdot2^{2}+1\\cdot2^{1}+0\\cdot2^{0}\\)",
+  "reference_answer": null
+ }
+}

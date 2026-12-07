@@ -1,0 +1,198 @@
+{
+ "C3A-06-S2-Q1": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(I\\) 是 \\(\\triangle ABC\\) 的內心。若 \\(\\angle ABI = 21^\\circ\\) 及 \\(\\angle ACI = 27^\\circ\\)，求 \\(\\angle BIC\\)。\n\n\\includegraphics[width=161px]{consolidation-cbeb03b4be8e8b8598db10ac.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=303px]{consolidation-f873ce414064ea9399169158.webp}",
+  "reference_answer": "\\(\\angle BIC = 132^\\circ\\)"
+ },
+ "C3A-06-S2-Q2": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(I\\) 是 \\(\\triangle ABC\\) 的內心。若 \\(\\angle ABC = 54^\\circ\\) 及 \\(\\angle ACB = 66^\\circ\\)，求 \\(\\angle AIB\\)。\n\n\\includegraphics[width=129px]{consolidation-27ce9c434a83930684f1ca84.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=304px]{consolidation-07e145d7f367bfe03ca9decf.webp}",
+  "reference_answer": "\\(\\angle AIB = 123^\\circ\\)"
+ },
+ "C3A-06-S2-Q3": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(O\\) 是 \\(\\triangle ABC\\) 的外心。\\(D\\) 和 \\(E\\) 分別是 \\(AB\\) 和 \\(BC\\) 的中點。若 \\(\\angle ACB = 48^\\circ\\) 及 \\(\\angle BAC = 68^\\circ\\)，求 \\(\\angle DOE\\)。\n\n\\includegraphics[width=133px]{consolidation-2fbf32313c8fa42f5b128d00.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=341px]{consolidation-0c4f86ef6de870f34ba1dbc8.webp}",
+  "reference_answer": "\\(\\angle DOE = 116^\\circ\\)"
+ },
+ "C3A-06-S2-Q4": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(G\\) 是 \\(\\triangle ABC\\) 的重心。延長 \\(CG\\) 和 \\(BG\\) 分別與 \\(AB\\) 和 \\(AC\\) 相交於 \\(D\\) 和 \\(E\\)。已知 \\(AB = AC\\)、\\(AD = 7\\mathrm{\\ cm}\\) 及 \\(\\triangle ABC\\) 的周界為 \\(40\\mathrm{\\ cm}\\)。求 \\(BC\\)。\n\n\\includegraphics[width=140px]{consolidation-e03af9ed213b776a3bff4192.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=228px]{consolidation-ddd57b61f3c7f04afd51a0a0.webp}",
+  "reference_answer": "\\(BC = 12\\text{ cm}\\)"
+ },
+ "C3A-06-S2-Q5": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(H\\) 是 \\(\\triangle ABC\\) 的垂心。若 \\(\\angle ACH = 36^\\circ\\)，求 \\(\\angle BAC\\)。\n\n\\includegraphics[width=146px]{consolidation-c86b0851fbbf96faf9fa20de.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-68a5ce332253143c98279f48.webp}",
+  "reference_answer": "\\(\\angle BAC = 54^\\circ\\)"
+ },
+ "C3A-06-S2-Q6": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(O\\) 是 \\(\\triangle ABC\\) 的外心。\\(D\\) 和 \\(E\\) 分別是 \\(AB\\) 和 \\(BC\\) 的中點。若 \\(AD = 60\\mathrm{\\ cm}\\)、\\(OD = 25\\mathrm{\\ cm}\\) 及 \\(OE = 33\\mathrm{\\ cm}\\)，求 \\(CE\\)。\n\n\\includegraphics[width=138px]{consolidation-18261167f7f89b6500609b52.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-ee150fdaf3e43c0b7919d462.webp}",
+  "reference_answer": "\\(CE = 56\\text{ cm}\\)"
+ },
+ "C3A-06-S2-Q7": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(H\\) 是 \\(\\triangle ABC\\) 的垂心。延長 \\(CH\\) 和 \\(BH\\) 分別與 \\(AB\\) 和 \\(AC\\) 相交於 \\(D\\) 和 \\(E\\)。若 \\(DH = EH\\)，證明 \\(\\triangle BCH\\) 是一個等腰三角形。\n\n\\includegraphics[width=140px]{consolidation-e7025ac72429b3274413a562.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-57c51d31019a4a8699cc2539.webp}",
+  "reference_answer": "（證明見解答。）"
+ },
+ "C3A-06-S2-Q8": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(G\\) 是 \\(\\triangle PQR\\) 的重心。延長 \\(PG\\)、\\(QG\\) 和 \\(RG\\) 分別與 \\(QR\\)、\\(PR\\) 和 \\(PQ\\) 相交於 \\(X\\)、\\(Y\\) 和 \\(Z\\)。若 \\(PY = 24\\mathrm{\\ cm}\\)、\\(XR = 26\\mathrm{\\ cm}\\) 及 \\(\\angle QPR = 90^\\circ\\)，求 \\(PZ\\)。\n\n\\includegraphics[width=182px]{consolidation-a380980d2581f1a2de85e42b.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-e577eae39e997701a4a25f47.webp}",
+  "reference_answer": "\\(PZ = 10\\text{ cm}\\)"
+ },
+ "C3A-06-S2-Q9": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(G\\) 是 \\(\\triangle ABC\\) 的重心。延長 \\(AG\\) 至與 \\(BC\\) 相交於 \\(D\\)。已知 \\(BG = CG\\)。\\(\\triangle ABC\\) 是否一個等腰三角形？試解釋你的答案。\n\n\\includegraphics[width=136px]{consolidation-b2edaba377e95eded4ddb3f1.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-2799edca7f11386574f2ed17.webp}",
+  "reference_answer": "是，\\(\\triangle ABC\\) 是一個等腰三角形（因為 \\(BA = CA\\)）。"
+ },
+ "C3A-06-S2-Q10": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(O\\) 是 \\(\\triangle ABC\\) 的外心。已知 \\(\\angle OCA = \\angle OCB = 30^\\circ\\)。\\(\\triangle ABC\\) 是否一個等邊三角形？試解釋你的答案。\n\n\\includegraphics[width=158px]{consolidation-bab99a6cd936770199189f84.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=325px]{consolidation-3e90c6594c1a3bab8eab8e68.webp}",
+  "reference_answer": "是，\\(\\triangle ABC\\) 是一個等邊三角形（因為 \\(\\angle ACB = \\angle BAC = \\angle ABC = 60^\\circ\\)）。"
+ },
+ "C3A-06-S2-Q11": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(ADB\\) 和 \\(AEC\\) 是直線。\\(BE\\) 和 \\(CD\\) 相交於 \\(F\\)。已知 \\(AD = AE\\) 及 \\(\\angle ABC = \\angle ACB\\)。若 \\(BD \\perp CD\\)，證明 \\(A\\) 是 \\(\\triangle BFC\\) 的垂心。\n\n\\includegraphics[width=166px]{consolidation-f5d2fab1381fa52f21363204.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=301px]{consolidation-1aea52664ec652339696c252.webp}",
+  "reference_answer": "（證明見解答。）"
+ },
+ "C3A-06-S2-Q12": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(I\\) 是 \\(\\triangle ABC\\) 的內心。若 \\(\\angle AIC = 128^\\circ\\)，求 \\(\\angle ABC\\)。\n\n\\includegraphics[width=182px]{consolidation-5181967a91b9351d0a3ab512.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-02921a5a001db34b30060fb9.webp}",
+  "reference_answer": "\\(\\angle ABC = 76^\\circ\\)"
+ },
+ "C3A-06-S2-Q13": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(I_1\\) 和 \\(I_2\\) 分別是 \\(\\triangle ABC\\) 和 \\(\\triangle ADC\\) 的內心。\\(AC\\) 是四邊形 \\(ABCD\\) 的對角線。\\(E\\) 是 \\(AC\\) 上的一點，使得 \\(BE\\) 和 \\(DE\\) 分別經過 \\(I_1\\) 和 \\(I_2\\)。已知 \\(\\angle BAD = 57^\\circ\\) 及 \\(\\angle BCD = 105^\\circ\\)。求 \\(\\angle BED\\)。\n\n\\includegraphics[width=160px]{consolidation-3b6648118eead5d79636d1ef.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-05b9e7b08c83634118cd2b34.webp}",
+  "reference_answer": "\\(\\angle BED = 156^\\circ\\)"
+ },
+ "C3A-06-S2-Q14": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(G\\) 是 \\(\\triangle ABC\\) 的重心。\\(D\\) 是 \\(AC\\) 上的一點，使得 \\(BD\\) 經過 \\(G\\)。已知 \\(\\angle BAC = \\angle BCA\\)、\\(AB = 16\\text{ cm}\\) 及 \\(\\angle ABC = 120^\\circ\\)。以根式表示 \\(\\triangle ABC\\) 的面積。\n\n\\includegraphics[width=140px]{consolidation-5c379597e434957425c294a1.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-fd88a80c8266af0026c31e1c.webp}",
+  "reference_answer": "\\(\\triangle ABC\\) 的面積 = \\(64\\sqrt{3}\\text{ cm}^2\\)"
+ },
+ "C3A-06-S2-Q15": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(G\\) 是 \\(\\triangle ABC\\) 的重心。延長 \\(CG\\) 和 \\(AG\\) 分別與 \\(AB\\) 和 \\(BC\\) 相交於 \\(D\\) 和 \\(E\\)。已知 \\(AD = 18\\mathrm{\\ cm}\\)、\\(CE = 15\\mathrm{\\ cm}\\) 及 \\(EG = 13\\mathrm{\\ cm}\\)。\n\n\\includegraphics[width=124px]{consolidation-62d66dc32b19b5553e93e4b2.webp}\n\n(a) \\(\\triangle ABC\\) 是否一個直角三角形？試解釋你的答案。\n\n(b) 求 \\(\\triangle ACE\\) 的面積。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-54dffdcc5753d0f0d5ac9b52.webp}",
+  "reference_answer": "(a) 是，\\(\\triangle ABC\\) 是一個直角三角形（\\(\\angle ABE = 90^\\circ\\)）。\n\n(b) \\(270\\mathrm{\\ cm}^2\\)"
+ },
+ "C3A-06-S2-Q16": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(I\\) 是 \\(\\triangle ABC\\) 的內心。\\(D\\) 是 \\(AB\\) 上的一點，使得 \\(AB \\perp ID\\)。已知 \\(\\angle ABC = 72^\\circ\\)、\\(\\angle ACB = 68^\\circ\\) 及 \\(DI = 10\\mathrm{\\ cm}\\)。\n\n\\includegraphics[width=114px]{consolidation-1da19b10b92f52043bdd0ee4.webp}\n\n(a) 求 \\(AB\\)，準確至三位有效數字。\n\n(b) 有人聲稱 \\(\\triangle ABC\\) 的周界大於 \\(120\\mathrm{\\ cm}\\)。該聲稱是否正確？試解釋你的答案。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-0288d13b24a562e6a9fdb4f6.webp}",
+  "reference_answer": "(a) \\(AB = 41.2\\mathrm{\\ cm}\\)\n\n(b) 否，該聲稱不正確：周界約為 \\(112.1\\mathrm{\\ cm}\\)，小於 \\(120\\mathrm{\\ cm}\\)。"
+ },
+ "C3A-06-S2-Q17": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(H\\) 是 \\(\\triangle ABC\\) 的垂心。延長 \\(AH\\) 至與 \\(BC\\) 相交於 \\(D\\)。已知 \\(AC = 9\\mathrm{\\ cm}\\)、\\(\\angle ABC = 48^\\circ\\) 及 \\(\\angle ACB = 64^\\circ\\)。求 \\(\\triangle ABC\\) 的面積，準確至三位有效數字。\n\n\\includegraphics[width=135px]{consolidation-faf9cbc04d9465195f7fbed8.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-6e0701338ff93e6788dd3521.webp}",
+  "reference_answer": "\\(\\triangle ABC\\) 的面積 = \\(45.4\\mathrm{\\ cm}^2\\)"
+ },
+ "C3A-06-S2-Q18": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(I\\) 是 \\(\\triangle ABC\\) 的內心。延長 \\(CI\\) 和 \\(BI\\) 分別與 \\(AB\\) 和 \\(AC\\) 相交於 \\(D\\) 和 \\(E\\)。已知 \\(\\angle BDC = 95^\\circ\\) 及 \\(\\angle BEC = 79^\\circ\\)。\n\n\\includegraphics[width=144px]{consolidation-99c81ec524e6ceb2e1dd9419.webp}\n\n(a) 求 \\(\\angle BCD\\) 和 \\(\\angle CBE\\)。\n\n(b) 由此，求 \\(\\angle BAC\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=333px]{consolidation-ad6834a588f19f8afa0c2c7d.webp}",
+  "reference_answer": "(a) \\(\\angle BCD = 39^\\circ\\)，\\(\\angle CBE = 23^\\circ\\)\n\n(b) \\(\\angle BAC = 56^\\circ\\)"
+ },
+ "C3A-06-S2-Q19": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(O\\) 是 \\(\\triangle ABC\\) 的外心。已知 \\(\\angle ABC = 54^\\circ\\) 及 \\(\\angle ACB = 69^\\circ\\)。\n\n\\includegraphics[width=121px]{consolidation-b4dcdc7142186bc1a0774581.webp}\n\n(a) \\(\\triangle OAB\\) 是否一個等腰三角形？試解釋你的答案。\n\n(b) 設 \\(\\angle OBC = \\theta\\)。\n\n(i) 證明 \\(\\angle BAC = 123^\\circ - 2\\theta\\)。\n\n(ii) 由此，求 \\(\\theta\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-7b2ba8a1c75e5c7476597df7.webp}",
+  "reference_answer": "(a) 是，\\(\\triangle OAB\\) 是一個等腰三角形（\\(OA = OB\\)）。\n\n(b)(i)（證明見解答。）\n\n(b)(ii) \\(\\theta = 33^\\circ\\)"
+ },
+ "C3A-06-S2-Q20": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(O\\) 是 \\(\\triangle ABC\\) 的外心。延長 \\(CO\\) 和 \\(AO\\) 分別與 \\(AB\\) 和 \\(BC\\) 相交於 \\(D\\) 和 \\(E\\)。\n\n\\includegraphics[width=123px]{consolidation-d1b89b3785daf077706f8854.webp}\n\n(a) 假設 \\(\\angle OAB = x\\) 及 \\(\\angle OBC = y\\)。以 \\(x\\) 和 \\(y\\) 表示 \\(\\angle ADC\\) 和 \\(\\angle AEC\\)。\n\n(b) 若 \\(\\angle ADC = 85^\\circ\\) 及 \\(\\angle AEC = 80^\\circ\\)，求 \\(\\angle AOC\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-5ace7ad3a4de43d58141dbc3.webp}",
+  "reference_answer": "(a) \\(\\angle ADC = x + 2y\\)，\\(\\angle AEC = 2x + y\\)\n\n(b) \\(\\angle AOC = 110^\\circ\\)"
+ },
+ "C3A-06-S2-Q21": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(O\\) 是 \\(\\triangle ABC\\) 的外心。\\(D\\) 是 \\(AC\\) 上的一點，使得 \\(OD \\perp AC\\)。已知 \\(\\angle ACB = 50^\\circ\\) 及 \\(\\angle BAC = 70^\\circ\\)。\n\n\\includegraphics[width=133px]{consolidation-8b9734564f28188e9c030aca.webp}\n\n(a) 證明 \\(OA = \\dfrac{2}{\\sqrt{3}}AD\\)。\n\n(b) 若 \\(AC = 8\\sqrt{3}\\mathrm{\\ cm}\\)，求 \\(\\triangle ABC\\) 的外接圓的圓周（以 \\(\\pi\\) 表示）。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-fd50aff8401e387c1e1f4daa.webp}",
+  "reference_answer": "(a)（證明見解答。）\n\n(b) \\(16\\pi\\mathrm{\\ cm}\\)"
+ },
+ "C3A-06-S2-Q22": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(G\\) 是 \\(\\triangle PQR\\) 的重心。延長 \\(QG\\) 至與 \\(PR\\) 相交於 \\(S\\)。已知 \\(\\triangle PGS\\) 的面積為 \\(22\\mathrm{\\ cm}^2\\)。求 \\(\\triangle QGR\\) 的面積。\n\n\\includegraphics[width=155px]{consolidation-2052c0a0498f749e51ff0887.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=331px]{consolidation-56ee22abc9f85ac17d3153d3.webp}",
+  "reference_answer": "\\(\\triangle QGR\\) 的面積 = \\(44\\mathrm{\\ cm}^2\\)"
+ },
+ "C3A-06-S2-Q23": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(G\\) 是 \\(\\triangle ABC\\) 的重心。延長 \\(AG\\) 至與 \\(BC\\) 相交於 \\(D\\)。已知 \\(AB = AC = 17\\mathrm{\\ cm}\\) 及 \\(BC = 16\\mathrm{\\ cm}\\)。求 \\(CG\\)，準確至三位有效數字。\n\n\\includegraphics[width=138px]{consolidation-eb02da0650f5ed6996d51e2f.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-05cada8b530ab1298fde105b.webp}",
+  "reference_answer": "\\(CG = 9.43\\mathrm{\\ cm}\\)"
+ },
+ "C3A-06-S2-Q24": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(E\\) 和 \\(F\\) 分別是 \\(AC\\) 和 \\(CD\\) 的中點。\\(AC\\) 是 \\(\\angle BAD\\) 的角平分線。\\(B\\) 是 \\(\\triangle ACD\\) 的外心。\n\n\\includegraphics[width=223px]{consolidation-9ae3d96fd5f001682233b4f4.webp}\n\n(a) 證明 \\(AD \\parallel BC\\)。\n\n(b) 若 \\(\\angle ADC = 112^\\circ\\)，求 \\(\\angle CBF\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-c468a3c52ee601e535eee0bd.webp}",
+  "reference_answer": "(a)（證明見解答。）\n\n(b) \\(\\angle CBF = 22^\\circ\\)"
+ },
+ "C3A-06-S2-Q25": {
+  "language": "zh-HK",
+  "question": "下圖所示為一個等邊三角形 \\(XYZ\\)。\\(O\\) 是 \\(\\triangle XYZ\\) 內的一點，使得 \\(OX = OY = OZ\\)。\n\n\\includegraphics[width=131px]{consolidation-6ce737756da46c64ca7cbf7b.webp}\n\n(a) 證明 \\(O\\) 是 \\(\\triangle XYZ\\) 的內心。\n\n(b) \\(O\\) 是否也是 \\(\\triangle XYZ\\) 的重心？試解釋你的答案。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-e7aaec120fbe533255a4d3c8.webp}",
+  "reference_answer": "(a)（證明見解答。）\n\n(b) 是，\\(O\\) 也是 \\(\\triangle XYZ\\) 的重心。"
+ },
+ "C3A-06-S2-Q26": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(P\\) 是 \\(\\triangle PQR\\) 的垂心。\\(S\\) 是 \\(QR\\) 上的一點，使得 \\(\\triangle PSR\\) 是一個等邊三角形。\n\n\\includegraphics[width=171px]{consolidation-1e31ce2e332c6fb237723424.webp}\n\n(a) 證明 \\(PS\\) 是 \\(\\triangle PQR\\) 的中線。\n\n(b) 有人聲稱 \\(S\\) 是 \\(\\triangle PQR\\) 的外心。你是否同意？試解釋你的答案。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-42244d9794bbf3b640111e86.webp}",
+  "reference_answer": "(a)（證明見解答。）\n\n(b) 是，同意該聲稱（\\(SQ = SP = SR\\)，所以 \\(S\\) 是外心）。"
+ },
+ "C3A-06-S2-Q27": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(O\\) 是 \\(\\triangle ABC\\) 的外心。已知 \\(\\angle ABC = 45^\\circ\\) 及 \\(\\angle ACB = 60^\\circ\\)。求 \\(\\triangle OAB\\) 的面積與 \\(\\triangle OAC\\) 的面積之比。（答案以根式表示。）\n\n\\includegraphics[width=153px]{consolidation-3eee9aa6f2e67533d1fb8a1a.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-b673fe5f12bc156276b7160e.webp}",
+  "reference_answer": "\\(\\triangle OAB\\) 的面積 : \\(\\triangle OAC\\) 的面積 = \\(\\sqrt{3} : 2\\)"
+ },
+ "C3A-06-S2-Q28": {
+  "language": "zh-HK",
+  "question": "在圖中，\\(D\\) 和 \\(E\\) 是 \\(BC\\) 上的點，使得 \\(\\triangle ABE\\) 的重心 \\(G_1\\) 和 \\(\\triangle ACD\\) 的重心 \\(G_2\\) 分別位於 \\(AD\\) 和 \\(AE\\) 上。若 \\(BC = 297\\mathrm{\\ cm}\\)，求 \\(G_1G_2\\)。\n\n\\includegraphics[width=147px]{consolidation-e45c9becaaec22a66a1693c8.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-53ef4a3c62e69c4c58c8b558.webp}",
+  "reference_answer": "\\(G_1G_2 = 66\\mathrm{\\ cm}\\)"
+ }
+}

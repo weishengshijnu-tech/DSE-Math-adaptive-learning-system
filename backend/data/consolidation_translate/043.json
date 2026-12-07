@@ -1,0 +1,238 @@
+{
+ "C2B-10-S2-Q29": {
+  "language": "en",
+  "question": "In the figure, \\(ABCDE\\) is a regular pentagon. Prove that \\(BE \\parallel CD\\).\n\n\\includegraphics[width=114px]{consolidation-0d35997ec9d4f0c83b25f806.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-7549cfd981d22ee434658493.webp}",
+  "reference_answer": "(Proof question, see the solution)"
+ },
+ "C2B-10-S2-Q30": {
+  "language": "en",
+  "question": "In the figure, \\(ABCDE\\) is a regular pentagon. Prove that \\(\\triangle BCE\\) is an isosceles triangle.\n\n\\includegraphics[width=112px]{consolidation-a223e31b9fbbc80b69f91057.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-4902b0b70b7e0318b7267301.webp}",
+  "reference_answer": "(Proof question, see the solution)"
+ },
+ "C2B-10-S2-Q31": {
+  "language": "en",
+  "question": "In the figure, \\(ABCDEF\\) is a regular hexagon. Prove that \\(BF \\parallel CE\\).\n\n\\includegraphics[width=122px]{consolidation-fa64dcb5cf738c8d1af90d64.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-27a137d16ba79ae703731356.webp}",
+  "reference_answer": "(Proof question, see the solution)"
+ },
+ "C2B-10-S2-Q32": {
+  "language": "en",
+  "question": "In the figure, \\(ABCDEF\\) is a regular hexagon. \\underline{Jason} claims that \\(\\triangle BDF\\) is an equilateral triangle. Do you agree? Explain your answer.\n\n\\includegraphics[width=112px]{consolidation-d2e77ba5135a4a4f9bc175c6.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=335px]{consolidation-0a4a7ffca73c853853dcc4dd.webp}",
+  "reference_answer": "(Proof question, see the solution)"
+ },
+ "C2B-10-S2-Q33": {
+  "language": "en",
+  "question": "In the figure, \\(ABCDE\\) is a regular pentagon and \\(CDGF\\) is a square. \\(AC\\) and \\(FG\\) intersect at \\(H\\). Prove that \\(CF\\) bisects \\(\\angle BCA\\).\n\n\\includegraphics[width=113px]{consolidation-9cac50d4df41513caa41c8ba.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-49db080b1e87fe4ae8ebaad5.webp}",
+  "reference_answer": "(Proof question, see the solution)"
+ },
+ "C2B-10-S2-Q34": {
+  "language": "en",
+  "question": "In the figure, \\(ABCDEF\\) is a regular hexagon and \\(AHIFG\\) is a regular pentagon. Find \\(\\angle BAH\\).\n\n\\includegraphics[width=119px]{consolidation-b837f72e6cdbce72634467d7.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-8d686ac7b4b0e746c4a60f47.webp}",
+  "reference_answer": "\\(\\angle BAH = 48^\\circ\\)"
+ },
+ "C2B-10-S2-Q35": {
+  "language": "en",
+  "question": "In the figure, \\(ABCDEF\\) is a regular hexagon and \\(CGHIJKLD\\) is a regular octagon. Find \\(\\angle BCG\\).\n\n\\includegraphics[width=101px]{consolidation-716265e05371d805c7ff6ff9.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-e8cf5758234c0cd4f6c10e99.webp}",
+  "reference_answer": "\\(\\angle BCG = 105^\\circ\\)"
+ },
+ "C2B-10-S2-Q36": {
+  "language": "en",
+  "question": "In the figure, \\(ABCD\\) is a square and \\(BEFGHIJC\\) is a regular octagon. Find \\(\\angle EAB\\).\n\n\\includegraphics[width=97px]{consolidation-d2f60eb4008a8bc4825b3944.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-ff76ffadd83a7aebd113c5e1.webp}",
+  "reference_answer": "\\(\\angle EAB = 22.5^\\circ\\)"
+ },
+ "C2B-10-S2-Q37": {
+  "language": "en",
+  "question": "In the figure, \\(ABCDE\\) is a regular pentagon and \\(FGHIJKLMC\\) is a regular nonagon. \\(C\\) is the mid-point of \\(FD\\). Find \\(m : n\\).\n\n\\includegraphics[width=124px]{consolidation-2aa67bfff46262c47217b380.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=318px]{consolidation-0476cb5f368c2025248468b5.webp}",
+  "reference_answer": "\\(m : n = 27 : 35\\)"
+ },
+ "C2B-10-S2-Q38": {
+  "language": "en",
+  "question": "In the figure, \\(ABCDEFGH\\) is a regular octagon. Extend \\(DE\\) and \\(DG\\) to \\(M\\) and \\(N\\) respectively such that \\(\\triangle DMN\\) is an isosceles right-angled triangle, where \\(MD = MN\\) and \\(\\angle DMN = 90^\\circ\\).\n\n\\textbf{(a)} Prove that \\(DN \\parallel EF\\).\n\n\\textbf{(b)} Find \\(a : b\\).\n\n\\includegraphics[width=130px]{consolidation-c99459258e867c1a2db00852.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-3b59f25801f54266dd9b6f42.webp}",
+  "reference_answer": "(a) (Proof question, see the solution)\n\n(b) \\(a : b = 2 : 3\\)"
+ },
+ "C2B-10-S2-Q39": {
+  "language": "en",
+  "question": "Is it possible for each interior angle of a regular polygon to be equal to \\(110^\\circ\\)? Explain your answer.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-b169892767010dc7ca835c52.webp}",
+  "reference_answer": "Impossible. \\(n = \\dfrac{36}{7}\\) is not an integer, so each interior angle of a regular polygon cannot be equal to \\(110^\\circ\\)."
+ },
+ "C2B-10-S2-Q40": {
+  "language": "en",
+  "question": "\\underline{Mary} claims that each exterior angle of a regular nonagon is greater than \\(30^\\circ\\). Do you agree? Explain your answer.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-a216e1943f8f5065dd4bf8cc.webp}",
+  "reference_answer": "Agree. \\(x = 40^\\circ > 30^\\circ\\)"
+ },
+ "C2B-10-S2-Q41": {
+  "language": "en",
+  "question": "Is it possible for 10 of the interior angles of a 12-sided polygon to all be right angles? Explain your answer.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-d33443b4685f32bdf3224069.webp}",
+  "reference_answer": "The 10 interior angles of a 12-sided polygon cannot all be right angles (the sum of the remaining 2 interior angles is \\(900^\\circ > 2 \\times 360^\\circ\\))."
+ },
+ "C2B-10-S2-Q42": {
+  "language": "en",
+  "question": "It is given that the size of each exterior angle of a regular \\(m\\)-sided polygon is \\(x\\), and the size of each exterior angle of a regular \\(n\\)-sided polygon is \\(y\\). If \\(x : y = 2 : 3\\), find \\(m : n\\).",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-56ccaa80063c726184ea238a.webp}",
+  "reference_answer": "\\(m : n = 3 : 2\\)"
+ },
+ "C2B-10-S2-Q43": {
+  "language": "en",
+  "question": "Ken claims that the ratio of the size of each interior angle of a regular \\(m\\)-sided polygon to the size of each interior angle of a regular \\(n\\)-sided polygon can be \\(1 : 4\\). Do you agree? Explain your answer.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-682f45e87c41c4b6e32679cb.webp}",
+  "reference_answer": "Disagree with the claim."
+ },
+ "C2B-10-S2-Q44": {
+  "language": "en",
+  "question": "\\textbf{(a)} Is it possible for the six interior angles of a convex hexagon to be equal to \\(x\\), \\(2x\\), \\(3x\\), \\(4x\\), \\(5x\\) and \\(6x\\)? Explain your answer.\n\n\\textbf{(b)} Is it possible for the seven exterior angles of a convex heptagon to be equal to \\(x\\), \\(2x\\), \\(3x\\), \\(4x\\), \\(5x\\), \\(6x\\) and \\(7x\\)? Explain your answer.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=340px]{consolidation-cce38377327da4ea26f60001.webp}",
+  "reference_answer": "(a) Impossible (the sum of the six interior angles is about \\(206^\\circ > 180^\\circ\\)).\n\n(b) Possible (the interior angle corresponding to the smallest exterior angle is about \\(167^\\circ < 180^\\circ\\))."
+ },
+ "C2B-10-S2-Q45": {
+  "language": "en",
+  "question": "The ratio of the sizes of the five interior angles of a pentagon is \\(2 : 3 : 4 : 5 : 6\\). \\underline{Elsa} claims that it is a concave pentagon. Do you agree? Explain your answer.",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=329px]{consolidation-9d9859b91c6bc519d02a0b81.webp}",
+  "reference_answer": "Agree with the claim. (\\(x = 27^\\circ\\), the largest interior angle is \\(162^\\circ < 180^\\circ\\))"
+ },
+ "C2B-10-S2-Q46": {
+  "language": "en",
+  "question": "In the figure, \\(ABCDE\\) is a regular pentagon and \\(\\triangle CGF\\) is an equilateral triangle. \\(AE\\) and \\(CF\\) intersect at \\(H\\). It is given that \\(CDG\\) and \\(FEG\\) are straight lines. Find \\(a : b : c\\).\n\n\\includegraphics[width=147px]{consolidation-fa46a0a128d2d63246914d37.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-5a28f0b7b3387f1cc1f5989b.webp}",
+  "reference_answer": "\\(a : b : c = 1 : 2 : 4\\)"
+ },
+ "C2B-10-S2-Q47": {
+  "language": "en",
+  "question": "In the figure, \\(ABCDE\\) is a regular pentagon. \\(F\\), \\(G\\), \\(H\\), \\(I\\) and \\(J\\) are the mid-points of \\(AB\\), \\(BC\\), \\(CD\\), \\(DE\\) and \\(AE\\) respectively, such that \\(FGHIJ\\) is also a regular pentagon. Extend \\(CD\\) to \\(K\\) such that \\(GH = IK\\) and \\(GH \\parallel IK\\). Prove that \\(\\triangle DKI\\) is an isosceles triangle.\n\n\\includegraphics[width=169px]{consolidation-6b030ad1b5c7125a734b2ca4.webp}",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-4f0d2dc68673bfa7a832be1d.webp}",
+  "reference_answer": "(Proof question, see the solution)"
+ },
+ "C2B-10-S2-Q48": {
+  "language": "en",
+  "question": "In the figure, \\(ABCDEF\\) is a regular hexagon. Extend \\(CD\\) and \\(AE\\) respectively so that they intersect at \\(G\\). It is given that \\(AF \\parallel CG\\) and \\(BC \\parallel AD \\parallel FE\\).\n\n\\includegraphics[width=192px]{consolidation-65dfdefec9d1d0c28352dffa.webp}\n\n\\textbf{(a)} Prove\n\n\\textbf{(i)} \\(\\triangle ACG \\sim \\triangle DEG\\);\n\n\\textbf{(ii)} \\(\\triangle DEA \\cong \\triangle DEG\\).\n\n\\textbf{(b)} Extend \\(FE\\) to intersect \\(DG\\) at \\(H\\). Using the result of part \\((a)\\) or otherwise, prove that \\(H\\) is the mid-point of \\(DG\\).",
+  "options": {},
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-1aa20d4135ff657d4bc42ab6.webp}",
+  "reference_answer": "(Proof question, see the solution)"
+ },
+ "C2B-10-S2-Q49": {
+  "language": "en",
+  "question": "The sum of the interior angles of an 11-sided polygon is",
+  "options": {
+   "A": "\\(1620^\\circ\\).",
+   "B": "\\(1980^\\circ\\).",
+   "C": "\\(2340^\\circ\\).",
+   "D": "\\(2700^\\circ\\)."
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-81e188ed120393c1db64431c.webp}",
+  "reference_answer": null
+ },
+ "C2B-10-S2-Q50": {
+  "language": "en",
+  "question": "The size of each interior angle of a regular 15-sided polygon is",
+  "options": {
+   "A": "\\(150^\\circ\\).",
+   "B": "\\(156^\\circ\\).",
+   "C": "\\(159^\\circ\\).",
+   "D": "\\(164^\\circ\\)."
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-9ab778edd057aecd6aa2e668.webp}",
+  "reference_answer": null
+ },
+ "C2B-10-S2-Q51": {
+  "language": "en",
+  "question": "The size of each exterior angle of a regular 20-sided polygon is",
+  "options": {
+   "A": "\\(15^\\circ\\).",
+   "B": "\\(16^\\circ\\).",
+   "C": "\\(18^\\circ\\).",
+   "D": "\\(20^\\circ\\)."
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-4a0a79fdbfedc319b0d24451.webp}",
+  "reference_answer": null
+ },
+ "C2B-10-S2-Q52": {
+  "language": "en",
+  "question": "If the sum of the interior angles of a regular \\(n\\)-sided polygon is \\(3600^\\circ\\), then \\(n =\\)",
+  "options": {
+   "A": "\\(18\\).",
+   "B": "\\(20\\).",
+   "C": "\\(22\\).",
+   "D": "\\(24\\)."
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-8508a5aebac9302b247fad6a.webp}",
+  "reference_answer": null
+ },
+ "C2B-10-S2-Q53": {
+  "language": "en",
+  "question": "If the size of each interior angle of a regular \\(n\\)-sided polygon is \\(165^\\circ\\), then \\(n =\\)",
+  "options": {
+   "A": "\\(22\\).",
+   "B": "\\(24\\).",
+   "C": "\\(26\\).",
+   "D": "\\(28\\)."
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-ffd0e0f4dc23345ad78d0485.webp}",
+  "reference_answer": null
+ },
+ "C2B-10-S2-Q54": {
+  "language": "en",
+  "question": "If the size of each exterior angle of a regular \\(n\\)-sided polygon is \\(12^\\circ\\), then \\(n =\\)",
+  "options": {
+   "A": "\\(28\\).",
+   "B": "\\(30\\).",
+   "C": "\\(32\\).",
+   "D": "\\(34\\)."
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-b9a02ae8416c10436820805b.webp}",
+  "reference_answer": null
+ },
+ "C2B-10-S2-Q55": {
+  "language": "en",
+  "question": "In a regular \\(m\\)-sided polygon, each interior angle is \\(108^\\circ\\) greater than each exterior angle. Which of the following is correct?\n\n\\(\\mathrm{I}.\\)\\quad It is a convex polygon.\n\n\\(\\mathrm{II}.\\)\\quad \\(m = 8\\)\n\n\\(\\mathrm{III}.\\)\\quad Each exterior angle is \\(36^\\circ\\).",
+  "options": {
+   "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only.",
+   "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only.",
+   "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only.",
+   "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)."
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-fa6c8265c81d8d784186b906.webp}",
+  "reference_answer": null
+ },
+ "C2B-10-S2-Q56": {
+  "language": "en",
+  "question": "In a regular \\(n\\)-sided polygon, each interior angle is twice each exterior angle. Which of the following is correct?\n\n\\(\\mathrm{I}.\\)\\quad \\(n = 6\\)\n\n\\(\\mathrm{II}.\\)\\quad The sum of the interior angles is \\(720^\\circ\\).\n\n\\(\\mathrm{III}.\\)\\quad Each exterior angle is \\(60^\\circ\\).",
+  "options": {
+   "A": "\\(\\mathrm{I}\\) and \\(\\mathrm{II}\\) only.",
+   "B": "\\(\\mathrm{I}\\) and \\(\\mathrm{III}\\) only.",
+   "C": "\\(\\mathrm{II}\\) and \\(\\mathrm{III}\\) only.",
+   "D": "\\(\\mathrm{I}\\), \\(\\mathrm{II}\\) and \\(\\mathrm{III}\\)."
+  },
+  "solution": "Worked solution from the Chinese edition.\n\n\\includegraphics[width=387px]{consolidation-9556c2fcb4e05b37290cce42.webp}",
+  "reference_answer": null
+ }
+}

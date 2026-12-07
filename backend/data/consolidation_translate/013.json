@@ -1,0 +1,233 @@
+{
+ "C1A-02-S3-Q29": {
+  "language": "zh-HK",
+  "question": "求以下各式的值。(26 – 42)\n(a) \\(\\left( -\\frac{5}{8} \\right)\\div \\left( -\\frac{4}{5} \\right)\\div \\left( -\\frac{1}{4} \\right)\\)\n(b) \\(\\left( +2\\frac{1}{3} \\right)\\div \\left( -\\frac{7}{8} \\right)\\div \\left( -1\\frac{1}{6} \\right)\\)",
+  "options": {},
+  "solution": "(a) \\(-\\frac{25}{8}\\)\n(b) \\(\\frac{16}{7}\\)",
+  "reference_answer": "(a) \\(-\\frac{25}{8}\\)\n\n(b) \\(\\frac{16}{7}\\)"
+ },
+ "C1A-02-S3-Q30": {
+  "language": "zh-HK",
+  "question": "求以下各式的值。(26 – 42)\n(a) \\([(-7) - (+6)](-4)\\)\n(b) \\((-5)[(-1) - (-8)]\\)",
+  "options": {},
+  "solution": "(a) \\(52\\)\n(b) \\(-35\\)",
+  "reference_answer": "(a) \\(52\\)\n\n(b) \\(-35\\)"
+ },
+ "C1A-02-S3-Q31": {
+  "language": "zh-HK",
+  "question": "求以下各式的值。(26 – 42)\n(a) \\((-16) \\div  [(+4) - (-4)]\\)\n(b) \\([(-20) - (+8)] \\div  (-7)\\)",
+  "options": {},
+  "solution": "(a) \\(-2\\)\n(b) \\(4\\)",
+  "reference_answer": "(a) \\(-2\\)\n\n(b) \\(4\\)"
+ },
+ "C1A-02-S3-Q32": {
+  "language": "zh-HK",
+  "question": "求以下各式的值。(26 – 42)\n(a) \\((-12) \\div  (-3) - (-18) \\div  (+9)\\)\n(b) \\((+24) \\div  (-6) + (-60) \\div  (+12)\\)",
+  "options": {},
+  "solution": "(a) \\(6\\)\n(b) \\(-9\\)",
+  "reference_answer": "(a) \\(6\\)\n\n(b) \\(-9\\)"
+ },
+ "C1A-02-S3-Q33": {
+  "language": "zh-HK",
+  "question": "求以下各式的值。(26 – 42)\n(a) \\([(+15) \\times  (-4) + (-20)] \\div  (-8)\\)\n(b) \\([(-27) \\div  (-3) - (+7)] \\times  (-5)\\)",
+  "options": {},
+  "solution": "(a) \\(10\\)\n(b) \\(-10\\)",
+  "reference_answer": "(a) \\(10\\)\n\n(b) \\(-10\\)"
+ },
+ "C1A-02-S3-Q34": {
+  "language": "zh-HK",
+  "question": "求以下各式的值。(26 – 42)\n(a) \\((-120) \\div  [(-4) + (-6) \\times  (+6)]\\)\n(b) \\((+11) \\times  [(-3) + (+25) \\div  (-5)]\\)",
+  "options": {},
+  "solution": "(a) \\(3\\)\n(b) \\(-88\\)",
+  "reference_answer": "(a) \\(3\\)\n\n(b) \\(-88\\)"
+ },
+ "C1A-02-S3-Q35": {
+  "language": "zh-HK",
+  "question": "求以下各式的值。(26 – 42)\n(a) \\(\\left( +\\frac{1}{3} \\right)\\times \\left( -\\frac{5}{6} \\right)\\div \\left( -\\frac{4}{9} \\right)\\)\n(b) \\(\\left( -2\\frac{5}{8} \\right)\\div \\left( -1\\frac{1}{3} \\right)\\times \\left( -\\frac{4}{7} \\right)\\)",
+  "options": {},
+  "solution": "(a) \\(\\frac{5}{8}\\)\n(b) \\(-\\frac{9}{8}\\)",
+  "reference_answer": "(a) \\(\\frac{5}{8}\\)\n\n(b) \\(-\\frac{9}{8}\\)"
+ },
+ "C1A-02-S3-Q36": {
+  "language": "zh-HK",
+  "question": "求以下各式的值。(26 – 42)\n(a) \\(\\frac{-4(-7-9)}{16(-2)}\\)\n(b) \\(\\frac{(+3)(-8)}{(-9)(-5+7)}\\)",
+  "options": {},
+  "solution": "(a) \\(-2\\)\n(b) \\(\\frac{4}{3}\\)",
+  "reference_answer": "(a) \\(-2\\)\n\n(b) \\(\\frac{4}{3}\\)"
+ },
+ "C1A-02-S3-Q37": {
+  "language": "zh-HK",
+  "question": "求以下各式的值。(26 – 42)\n(a) \\(\\frac{-15-(-5)}{-7+2}+(-3)\\)\n(b) \\(\\frac{1}{2}-\\frac{14+(-8)}{9-17}\\)",
+  "options": {},
+  "solution": "(a) \\(-1\\)\n(b) \\(\\frac{5}{4}\\)",
+  "reference_answer": "(a) \\(-1\\)\n\n(b) \\(\\frac{5}{4}\\)"
+ },
+ "C1A-02-S3-Q38": {
+  "language": "zh-HK",
+  "question": "求以下各式的值。(26 – 42)\n(a) \\((+2)\\div \\left( -1\\frac{2}{3} \\right)+\\left( +\\frac{1}{4} \\right)\\times (-5)\\)\n(b) \\(\\left( +2\\frac{2}{3} \\right)-\\left( -1\\frac{5}{9} \\right)\\div \\left( -\\frac{7}{8} \\right)\\times (-3)\\)",
+  "options": {},
+  "solution": "(a) \\(-\\frac{49}{20}\\)\n(b) \\(8\\)",
+  "reference_answer": "(a) \\(-\\frac{49}{20}\\)\n\n(b) \\(8\\)"
+ },
+ "C1A-02-S3-Q39": {
+  "language": "zh-HK",
+  "question": "求以下各式的值。(26 – 42)\n(a) \\(\\left( \\frac{7}{9}-\\frac{3}{4}\\times 1\\frac{1}{2} \\right)\\div \\left( -\\frac{5}{8} \\right)\\)\n(b) \\(\\left[ \\left( -\\frac{2}{9} \\right)+\\left( -2\\frac{2}{3} \\right)\\div \\left( -1\\frac{3}{5} \\right) \\right]\\times \\left( -3\\frac{3}{8} \\right)\\)",
+  "options": {},
+  "solution": "(a) \\(\\frac{5}{9}\\)\n(b) \\(-\\frac{39}{8}\\)",
+  "reference_answer": "(a) \\(\\frac{5}{9}\\)\n\n(b) \\(-\\frac{39}{8}\\)"
+ },
+ "C1A-02-S3-Q40": {
+  "language": "zh-HK",
+  "question": "求以下各式的值。(26 – 42)\n(a) \\(\\left( -2\\frac{1}{6} \\right)\\div \\left[ \\left( -\\frac{1}{4}-\\frac{5}{6} \\right)\\times 1\\frac{1}{3} \\right]\\)\n(b) \\(\\left( -3\\frac{3}{4} \\right)\\times \\left[ \\left( -1\\frac{1}{2}+\\frac{2}{3} \\right)\\div \\left( -\\frac{5}{9} \\right) \\right]\\)",
+  "options": {},
+  "solution": "(a) \\(\\frac{3}{2}\\)\n(b) \\(-\\frac{45}{8}\\)",
+  "reference_answer": "(a) \\(\\frac{3}{2}\\)\n\n(b) \\(-\\frac{45}{8}\\)"
+ },
+ "C1A-02-S3-Q41": {
+  "language": "zh-HK",
+  "question": "求以下各式的值。(26 – 42)\n(a) \\((-1)+\\left( -1\\frac{1}{5} \\right)-\\left( +\\frac{3}{7} \\right)\\times (-2.1)\\)\n(b) \\(\\left( -2\\frac{1}{4} \\right)\\div \\left( +1.8 \\right)+(-4)\\times \\left( -\\frac{9}{16} \\right)\\)",
+  "options": {},
+  "solution": "(a) \\(-\\frac{13}{10}\\)\n(b) \\(1\\)",
+  "reference_answer": "(a) \\(-\\frac{13}{10}\\)\n\n(b) \\(1\\)"
+ },
+ "C1A-02-S3-Q42": {
+  "language": "zh-HK",
+  "question": "求以下各式的值。(26 – 42)\n(a) \\(\\left[ (-3)+\\left( -\\frac{5}{12} \\right)\\times (-2.8) \\right]\\div \\left( -\\frac{1}{3} \\right)\\)\n(b) \\(\\left[ \\left( +2\\frac{3}{8} \\right)-(-7.2)\\div (-3.2) \\right]\\times \\left( -2\\frac{2}{7} \\right)\\)",
+  "options": {},
+  "solution": "(a) \\(\\frac{11}{2}\\)\n(b) \\(-\\frac{2}{7}\\)",
+  "reference_answer": "(a) \\(\\frac{11}{2}\\)\n\n(b) \\(-\\frac{2}{7}\\)"
+ },
+ "C1A-02-S3-Q43": {
+  "language": "zh-HK",
+  "question": "在四月，安東尼的店鋪有12天每日盈利 \\$400，而在該月其餘日子每日虧損 \\$300。已知他的店鋪在四月每天都營業。求安東尼的店鋪在四月的平均每日盈利或虧損。",
+  "options": {},
+  "solution": "–\\$20",
+  "reference_answer": "\\(-\\$20\\)（平均每日虧損 \\(\\$20\\)）"
+ },
+ "C1A-02-S3-Q44": {
+  "language": "zh-HK",
+  "question": "在某遊戲中，參加者抽取15張點數介乎 –3 至 +3 的卡。總分為正數的參加者可獲贈禮物。森姆抽到四張「–3分」卡、六張「+2分」卡和四張「–1分」卡。他宣稱抽完最後一張卡後不能獲得禮物。你是否同意？試解釋你的答案。",
+  "options": {},
+  "solution": "同意\n\n\\(4(-3)+6(2)+4(-1)=-4<0\\)",
+  "reference_answer": "同意。"
+ },
+ "C1A-02-S3-Q45": {
+  "language": "zh-HK",
+  "question": "某測驗有20道是非題，每答對一題得3分，每答錯一題及漏答一題分別扣3分和1分。已知露娜答對12題。\n(a) 求露娜可能得到的最高和最低分數。\n(b) 若露娜在測驗中作答15題並答對12題，求她每題的平均得分。",
+  "options": {},
+  "solution": "(a) 最高：28分，最低：12分\n(b) 1.1分\n\n\\(36-8=28,\\quad36-24=12,\\quad(36-9-5)/20=1.1\\)",
+  "reference_answer": "(a) 最高：\\(28\\)分；最低：\\(12\\)分\n\n(b) \\(1.1\\)分"
+ },
+ "C1A-02-S3-Q46": {
+  "language": "zh-HK",
+  "question": "奧菲莉亞的店鋪每個工作日的日常開支為 \\$800，而每月租金為 \\$75 000。假設她的店鋪每月營業20天。若她希望每月獲得 \\$20 000 的淨利潤，求她的店鋪每個工作日的平均收入。",
+  "options": {},
+  "solution": "\\$5550",
+  "reference_answer": "\\(\\$5550\\)"
+ },
+ "C1A-02-S3-Q47": {
+  "language": "zh-HK",
+  "question": "一列直通車沿筆直的道路由A市經B市前往C市。該列車全程以固定速度 180 km/h 行駛。假設 +800 km 表示B市以東 800 km。A市和C市的位置分別為 –700 km 和 +1000 km。\n(a) 試以有向數表示下列各項。\n(i) 列車駛經B市3小時後的位置。\n(ii) 列車駛經B市2小時前的位置。\n(b) 列車由A市開出後，需多少小時才駛經位於 +380 km 的檢查站？",
+  "options": {},
+  "solution": "(a) (i) +540 km\n(ii) –360 km\n(b) 6小時\n\n\\(3\\cdot180=540,\\quad-2\\cdot180=-360\\)\n\n\\((380-(-700))/180=6\\)",
+  "reference_answer": "(a)(i) \\(+540\\) km\n\n(a)(ii) \\(-360\\) km\n\n(b) \\(6\\)小時"
+ },
+ "C1A-02-S3-Q48": {
+  "language": "zh-HK",
+  "question": "四個檢查站A、B、C和D位於同一條筆直的道路上。假設 –300 m 表示檢查站A以南 300 m。檢查站B的位置是 –400 m。檢查站B與C之間的距離是檢查站A與B之間的距離的兩倍。\n(a) 試以有向數表示檢查站C可能的位置。\n(b) 已知檢查站C與D之間的距離是檢查站B與C之間的距離的兩倍。試以有向數表示檢查站D可能的位置。\n(c) 丹尼斯宣稱檢查站B與D之間的距離是檢查站A與B之間的距離的4倍。你是否同意？試解釋你的答案。",
+  "options": {},
+  "solution": "(a) –1200 m 和 +400 m\n(b) –2800 m、–1200 m、+400 m 和 +2000 m\n(c) 不同意\n\n\\(B=-400,\\quad C=-1200,400\\)\n\n\\(D=-2800,-1200,400,2000\\)",
+  "reference_answer": "(a) \\(-1200\\) m 和 \\(+400\\) m\n\n(b) \\(-2800\\) m、\\(-1200\\) m、\\(+400\\) m 和 \\(+2000\\) m\n\n(c) 不同意。"
+ },
+ "C1A-02-S3-Q49": {
+  "language": "zh-HK",
+  "question": "已知a和b是兩個有向數，且a < b及\\(\\frac{a}{b}<0\\)。奧斯卡宣稱a必定是負數。你是否同意？試解釋你的答案。",
+  "options": {},
+  "solution": "同意\n\n\\(\\frac ab<0\\Rightarrow ab<0\\)\n\n\\(a<b\\Rightarrow a<0<b\\)",
+  "reference_answer": "同意。（\\(a\\)必定是負數。）"
+ },
+ "C1A-02-S3-Q50": {
+  "language": "zh-HK",
+  "question": "以下哪個式子的結果與其他不同？",
+  "options": {
+   "A": "(+3) × (–3) ÷ (+3)",
+   "B": "(–3) × (–3) ÷ (–3)",
+   "C": "(+3) ÷ (–3) × (–3)",
+   "D": "(–3) ÷ (+3) × (+3)"
+  },
+  "solution": "C",
+  "reference_answer": null
+ },
+ "C1A-02-S3-Q51": {
+  "language": "zh-HK",
+  "question": "以下哪個式子所得的結果最大？",
+  "options": {
+   "A": "(+10) × (+5) ÷ (–2)",
+   "B": "(–10) × (–5) ÷ (+2)",
+   "C": "(+10) ÷ (+5) × (–2)",
+   "D": "(–10) ÷ (–5) × (+2)"
+  },
+  "solution": "B",
+  "reference_answer": null
+ },
+ "C1A-02-S3-Q52": {
+  "language": "zh-HK",
+  "question": "以下哪個式子所得的結果最小？",
+  "options": {
+   "A": "(+2) × (–2) ÷ (–2)",
+   "B": "(–2) × (+2) ÷ (–2)",
+   "C": "(–2) ÷ (–2) × (+2)",
+   "D": "(–2) ÷ (–2) × (–2)"
+  },
+  "solution": "D",
+  "reference_answer": null
+ },
+ "C1A-02-S3-Q53": {
+  "language": "zh-HK",
+  "question": "以下哪個式子所得的結果是正數？",
+  "options": {
+   "A": "(+3.2) × (+1.5) ÷ (–0.5)",
+   "B": "(+3.2) × (–1.5) ÷ (+0.5)",
+   "C": "(–3.2) ÷ (–1.5) × (–0.5)",
+   "D": "(–3.2) ÷ (+1.5) × (–0.5)"
+  },
+  "solution": "D",
+  "reference_answer": null
+ },
+ "C1A-02-S3-Q54": {
+  "language": "zh-HK",
+  "question": "以下哪個式子所得的結果是負數？",
+  "options": {
+   "A": "\\(\\left( -\\frac{1}{2} \\right)\\times \\left( -\\frac{1}{4} \\right)\\div \\left( +\\frac{1}{6} \\right)\\)",
+   "B": "\\(\\left( -\\frac{1}{2} \\right)\\times \\left( +\\frac{1}{4} \\right)\\div \\left( -\\frac{1}{6} \\right)\\)",
+   "C": "\\(\\left( +\\frac{1}{2} \\right)\\div \\left( -\\frac{1}{4} \\right)\\times \\left( +\\frac{1}{6} \\right)\\)",
+   "D": "\\(\\left( +\\frac{1}{2} \\right)\\div \\left( -\\frac{1}{4} \\right)\\times \\left( -\\frac{1}{6} \\right)\\)"
+  },
+  "solution": "C",
+  "reference_answer": null
+ },
+ "C1A-02-S3-Q55": {
+  "language": "zh-HK",
+  "question": "(–36) ÷ [(+6) ÷ (–3)] =",
+  "options": {
+   "A": "2。",
+   "B": "–2。",
+   "C": "18。",
+   "D": "–18。"
+  },
+  "solution": "C",
+  "reference_answer": null
+ },
+ "C1A-02-S3-Q56": {
+  "language": "zh-HK",
+  "question": "\\((-2)\\times \\left( +\\frac{1}{4} \\right)\\div \\left( -\\frac{1}{2} \\right)\\times (+4)=\\)",
+  "options": {
+   "A": "1。",
+   "B": "–1。",
+   "C": "4。",
+   "D": "–4。"
+  },
+  "solution": "C",
+  "reference_answer": null
+ }
+}

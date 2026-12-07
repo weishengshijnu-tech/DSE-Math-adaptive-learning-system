@@ -1,0 +1,74 @@
+{
+ "C1A-03-S3-Q57": {
+  "language": "zh-HK",
+  "question": "圖中所示，第1個圖案由8個點組成，第2個圖案由17個點組成，第3個圖案由28個點組成，如此類推。求第7個圖案中點的數目。\n\n\\includegraphics[width=390px]{ms-editable-de0f50216427067922635af1.svg}",
+  "options": {
+   "A": "77",
+   "B": "81",
+   "C": "92",
+   "D": "96"
+  },
+  "solution": "C\n\n\\(a_n=(n+1)^{2}+4 \\times n,\\quad a_{7}=92\\)\n\n第\\(n\\)個圖案有一個 \\((n+1)\\)乘\\((n+1)\\) 的正方形，並在其四條臂上各有\\(n\\)個額外的點。",
+  "reference_answer": null
+ },
+ "C1A-03-S3-Q58": {
+  "language": "zh-HK",
+  "question": "設 a\\textsubscript{n} 為數列的第n項。若 a\\textsubscript{2} = –10，a\\textsubscript{3} = 18，且對任意正整數n，a\\textsubscript{n }\\textsubscript{+ 2} = 2a\\textsubscript{n }\\textsubscript{+}\\textsubscript{ 1} – a\\textsubscript{n}，則 a\\textsubscript{5} =",
+  "options": {
+   "A": "26。",
+   "B": "34。",
+   "C": "46。",
+   "D": "74。"
+  },
+  "solution": "D\n\n\\(\\left(18+2 \\times (18-(-10))\\right)=74\\)",
+  "reference_answer": null
+ },
+ "C1A-03-S3-Q59": {
+  "language": "zh-HK",
+  "question": "設 a\\textsubscript{n} 為數列的第n項。若 a\\textsubscript{4} = 14，a\\textsubscript{3} = 26，且對任意正整數n，a\\textsubscript{n }\\textsubscript{+ 2} = –a\\textsubscript{n }\\textsubscript{+}\\textsubscript{ 1} + 2a\\textsubscript{n}，則 a\\textsubscript{1} =",
+  "options": {
+   "A": "–6。",
+   "B": "16。",
+   "C": "20。",
+   "D": "23。"
+  },
+  "solution": "D\n\n\\(\\left((26+(14+26)/2)/2\\right)=23\\)",
+  "reference_answer": null
+ },
+ "C1A-03-S3-Q60": {
+  "language": "zh-HK",
+  "question": "已知y是x的函數，且 y = 4x – 3。若 x = –3，則 y =",
+  "options": {
+   "A": "–15。",
+   "B": "–12。",
+   "C": "–6。",
+   "D": "9。"
+  },
+  "solution": "A\n\n\\(\\left(4 \\times (-3)-3\\right)=-15\\)",
+  "reference_answer": null
+ },
+ "C1A-03-S3-Q61": {
+  "language": "zh-HK",
+  "question": "已知y是x的函數，且 y = x\\textsuperscript{3} – 2x\\textsuperscript{2} + 3x。若 x = –1，則 y =",
+  "options": {
+   "A": "–6。",
+   "B": "–2。",
+   "C": "0。",
+   "D": "2。"
+  },
+  "solution": "A\n\n\\(\\left((-1)^{3}-2 \\times (-1)^{2}+3 \\times (-1)\\right)=-6\\)",
+  "reference_answer": null
+ },
+ "C1A-03-S3-Q62": {
+  "language": "zh-HK",
+  "question": "已知y是x的函數，且 y = (x – 1)\\textsuperscript{2}(x + 2)\\textsuperscript{2} + 1。以下哪幾項是正確的？\nI. 當 x = 2 時，y = 17。\nII. 把不同的x值代入該函數，可能得出相同的y值。\nIII. y必定是正數。",
+  "options": {
+   "A": "只有 I 和 II",
+   "B": "只有 I 和 III",
+   "C": "只有 II 和 III",
+   "D": "I、II 和 III"
+  },
+  "solution": "D\n\n\\(y(2)=17,\\quad y(1)=y(-2)=1,\\quad (x-1)^2(x+2)^2\\ge0\\)",
+  "reference_answer": null
+ }
+}

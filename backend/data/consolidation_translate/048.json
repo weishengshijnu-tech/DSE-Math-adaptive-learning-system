@@ -1,0 +1,135 @@
+{
+ "C2B-12-S2-Q29": {
+  "language": "zh-HK",
+  "question": "圖中，\\(O\\) 是扇形 \\(OBCA\\) 的圓心。\\(\\triangle AOB\\) 是邊長為 \\(12\\mathrm{ cm}\\) 的等邊三角形。\n\n\\includegraphics[width=119px]{consolidation-40931cac4c3cf41521497b03.webp}\n\n(a) 求陰影部分的周界。\n\n(b) 求陰影部分的面積。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-f094f32647494c76ead2cf19.webp}",
+  "reference_answer": "(a) \\(24.6\\mathrm{ cm}\\)（準確至三位有效數字）\n\n(b) \\(13.0\\mathrm{ cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S2-Q30": {
+  "language": "zh-HK",
+  "question": "圖中，\\(O\\) 是扇形 \\(OAB\\) 的圓心。\\(C\\) 是 \\(OA\\) 上的一點，使得 \\(BC \\perp OA\\) 及 \\(BC : OA = 1 : 2\\)。已知 \\(OB = 36\\mathrm{ cm}\\)。\n\n\\includegraphics[width=137px]{consolidation-c85ff2f0f3a6fe9e92844f95.webp}\n\n(a) 求 \\(\\angle AOB\\)。\n\n(b) 求陰影部分的面積。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-618b213ddc5611f1b00df454.webp}",
+  "reference_answer": "(a) \\(\\angle AOB = 30^\\circ\\)\n\n(b) \\(58.7\\mathrm{ cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S2-Q31": {
+  "language": "zh-HK",
+  "question": "圖中，\\(O\\) 是扇形 \\(OACB\\) 的圓心。\\(AB\\) 是半圓 \\(ADB\\) 的直徑。已知 \\(OA = 9\\mathrm{ cm}\\) 及 \\(\\angle AOB = 80^\\circ\\)。\n\n\\includegraphics[width=135px]{consolidation-d50902f52bebda070e01b3be.webp}\n\n(a) 求半圓 \\(ADB\\) 的半徑。\n\n(b) 求陰影部分的面積。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-873d0d70bdb56c82584f5c39.webp}",
+  "reference_answer": "(a) 半圓 \\(ADB\\) 的半徑為 \\(5.79\\mathrm{ cm}\\)。\n\n(b) \\(35.9\\mathrm{ cm}^2\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S2-Q32": {
+  "language": "zh-HK",
+  "question": "圖中，\\(ABCD\\) 是一個長方形。\\(O\\)、\\(P\\)、\\(Q\\) 及 \\(R\\) 分別是 \\(AB\\)、\\(BC\\)、\\(CD\\) 及 \\(AD\\) 上的點，使得 \\(O\\) 是扇形 \\(OPQR\\) 的圓心。已知 \\(AB : AD = 3 : 4\\)。志明聲稱陰影部分的面積大於扇形 \\(OPQR\\) 的面積。你是否同意？試解釋你的答案。\n\n\\includegraphics[width=213px]{consolidation-19c2d9ee2d52cc9b30748271.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=270px]{consolidation-32722e8f7f3e5f7d0b7b1ec8.webp}",
+  "reference_answer": "不同意此說法。"
+ },
+ "C2B-12-S2-Q33": {
+  "language": "zh-HK",
+  "question": "圖中，\\(O\\) 是圓 \\(ABCD\\) 的圓心。\\(E\\) 是 \\(BD\\) 上的一點。\\(B\\) 是扇形 \\(BCEA\\) 的圓心。已知 \\(AC \\perp BD\\)。設圓 \\(ABCD\\) 的半徑為 \\(r\\mathrm{ cm}\\)。\n\n\\includegraphics[width=157px]{consolidation-d467f20d68a7d1ddcc95eb8c.webp}\n\n(a) 以 \\(r\\) 表示 \\(BE\\)。\n\n(b) 若 \\(OA = 4\\mathrm{ cm}\\)，求陰影部分的面積。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-87bef0c536915f659e24a512.webp}",
+  "reference_answer": "(a) \\(BE = \\sqrt{2}r\\mathrm{ cm}\\)\n\n(b) \\(16\\mathrm{ cm}^2\\)"
+ },
+ "C2B-12-S2-Q34": {
+  "language": "zh-HK",
+  "question": "圖中，\\(\\triangle ABC\\) 的頂點 \\(A\\)、\\(B\\) 及 \\(C\\) 位於以 \\(AB\\) 為直徑的圓的圓周上。已知 \\(\\angle ACB = 90^\\circ\\) 及 \\(BC : AB = 1 : 2\\)。\n\n\\includegraphics[width=138px]{consolidation-df2f6c4720e5d9b65dec6db8.webp}\n\n求 \\(\\overset{\\frown}{BPC} : \\overset{\\frown}{AQC} : \\overset{\\frown}{ARB}\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-090f41cc6e4cc7e0ea02ad0f.webp}",
+  "reference_answer": "弧 \\(BPC\\) : 弧 \\(AQC\\) : 弧 \\(ARB = 1 : 2 : 3\\)"
+ },
+ "C2B-12-S2-Q35": {
+  "language": "zh-HK",
+  "question": "圖中，\\(A\\)、\\(B\\)、\\(C\\) 及 \\(D\\) 是半徑為 \\(10\\mathrm{ cm}\\) 的圓周上的點。已知 \\(\\overset{\\frown}{AB} : \\overset{\\frown}{CD} : \\overset{\\frown}{AD} : \\overset{\\frown}{BC} = 1 : 2 : 3 : 4\\)。\n\n\\includegraphics[width=150px]{consolidation-383b3269165f4ee29a155e73.webp}\n\n求四邊形 \\(ABCD\\) 的周界。\n\n（如有需要，答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-f1c9bde593e2d543a0cbcbe8.webp}",
+  "reference_answer": "四邊形 \\(ABCD\\) 的周界 = \\(53.1\\mathrm{ cm}\\)（準確至三位有效數字）"
+ },
+ "C2B-12-S2-Q36": {
+  "language": "zh-HK",
+  "question": "圖中，扇形的半徑及圓心角分別為 \\(9\\mathrm{ cm}\\) 及 \\(120^\\circ\\)。\n\n\\includegraphics[width=125px]{consolidation-9b72c16e1ad6a47100fece8e.webp}\n\n該扇形的弧長是",
+  "options": {
+   "A": "\\(3\\pi\\mathrm{ cm}\\)",
+   "B": "\\(6\\pi\\mathrm{ cm}\\)",
+   "C": "\\(18\\pi\\mathrm{ cm}\\)",
+   "D": "\\(27\\pi\\mathrm{ cm}\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=271px]{consolidation-8cb90d5092e2d5a12e8a2819.webp}",
+  "reference_answer": null
+ },
+ "C2B-12-S2-Q37": {
+  "language": "zh-HK",
+  "question": "圖中，扇形的半徑及圓心角分別為 \\(10\\mathrm{ cm}\\) 及 \\(288^\\circ\\)。\n\n\\includegraphics[width=117px]{consolidation-126c01022ce2203c3c185c78.webp}\n\n該扇形的面積是",
+  "options": {
+   "A": "\\(8\\pi\\mathrm{ cm}^2\\)",
+   "B": "\\(16\\pi\\mathrm{ cm}^2\\)",
+   "C": "\\(80\\pi\\mathrm{ cm}^2\\)",
+   "D": "\\(160\\pi\\mathrm{ cm}^2\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=251px]{consolidation-ebd63132ad6039f20974068a.webp}",
+  "reference_answer": null
+ },
+ "C2B-12-S2-Q38": {
+  "language": "zh-HK",
+  "question": "若某扇形的圓心角減少 \\(20\\%\\)，則該扇形的面積會減少",
+  "options": {
+   "A": "\\(10\\%\\)",
+   "B": "\\(20\\%\\)",
+   "C": "\\(36\\%\\)",
+   "D": "\\(40\\%\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=322px]{consolidation-1f9833a137db0b7b8741c1c2.webp}",
+  "reference_answer": null
+ },
+ "C2B-12-S2-Q39": {
+  "language": "zh-HK",
+  "question": "圖中，\\(O\\) 是扇形 \\(OAB\\) 及 \\(OCD\\) 的圓心。\n\n\\includegraphics[width=133px]{consolidation-010f6c6078eab8d87866c510.webp}\n\n若 \\(OA : AC = 1 : 2\\)，則 \\(\\overset{\\frown}{AB} : \\overset{\\frown}{CD} =\\)",
+  "options": {
+   "A": "\\(1 : 2\\)",
+   "B": "\\(1 : 3\\)",
+   "C": "\\(1 : 4\\)",
+   "D": "\\(1 : 8\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-c47882b4379eedcf3c47f01c.webp}",
+  "reference_answer": null
+ },
+ "C2B-12-S2-Q40": {
+  "language": "zh-HK",
+  "question": "圖中，\\(O\\) 是扇形 \\(OAB\\) 及 \\(OCD\\) 的圓心。\n\n\\includegraphics[width=168px]{consolidation-27cc8a71cb8d9251a1f4b2fe.webp}\n\n若 \\(BD : OB = 1 : 2\\)，則扇形 \\(OAB\\) 的面積與陰影部分的面積之比是",
+  "options": {
+   "A": "\\(1 : 1\\)",
+   "B": "\\(1 : 2\\)",
+   "C": "\\(2 : 3\\)",
+   "D": "\\(4 : 5\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-f6b406c57f87ea3c92155d28.webp}",
+  "reference_answer": null
+ },
+ "C2B-12-S2-Q41": {
+  "language": "zh-HK",
+  "question": "圖中，\\(OAB\\) 及 \\(OCD\\) 是以 \\(O\\) 為圓心的扇形。已知 \\(OA = 10\\ \\mathrm{cm}\\) 及 \\(AC = 15\\ \\mathrm{cm}\\)。陰影部分的面積為 \\(105\\pi\\ \\mathrm{cm}^2\\)。下列哪一項必定正確？\n\n\\includegraphics[width=147px]{consolidation-a82e96c88d6620120c2886a2.webp}\n\nI. 扇形 \\(OAB\\) 的圓心角為 \\(72^\\circ\\)。\n\nII. 扇形 \\(OCD\\) 的面積為 \\(45\\pi\\ \\mathrm{cm}^2\\)。\n\nIII. \\(\\overset{\\frown}{CD}\\) 的長度為 \\(10\\pi\\ \\mathrm{cm}\\)。",
+  "options": {
+   "A": "只有 I 及 II",
+   "B": "只有 I 及 III",
+   "C": "只有 II 及 III",
+   "D": "I、II 及 III"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-63b1afa851e3b53fc75d05c4.webp}",
+  "reference_answer": null
+ },
+ "C2B-12-S2-Q42": {
+  "language": "zh-HK",
+  "question": "圖中，半圓 \\(ABC\\) 的直徑為 \\(10\\ \\mathrm{cm}\\)。\n\n\\includegraphics[width=162px]{consolidation-78d7e8bccdbd05b04f93e420.webp}\n\n若 \\(BC = 6\\ \\mathrm{cm}\\)，求陰影部分的面積，準確至三位有效數字。",
+  "options": {
+   "A": "\\(4.09\\ \\mathrm{cm}^2\\)",
+   "B": "\\(6.07\\ \\mathrm{cm}^2\\)",
+   "C": "\\(9.20\\ \\mathrm{cm}^2\\)",
+   "D": "\\(11.2\\ \\mathrm{cm}^2\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-ca728c62d1d24b110b78c3c8.webp}",
+  "reference_answer": null
+ }
+}

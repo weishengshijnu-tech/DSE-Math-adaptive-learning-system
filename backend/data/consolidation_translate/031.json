@@ -1,0 +1,172 @@
+{
+ "C2B-09-S1-Q29": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(29 – 34)\n\\(\\sqrt{\\frac{49}{81}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{7}{9}\\)\n\n\\(\\sqrt{\\frac{49}{81}}\\)\n=\\(\\sqrt{\\frac{7^{2}}{9^{2}}}\\)\n=\\(\\sqrt{\\left( \\frac{7}{9} \\right)^{2}}\\)\n=\\(\\frac{7}{9}\\)",
+  "reference_answer": "\\(\\frac{7}{9}\\)"
+ },
+ "C2B-09-S1-Q30": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(29 – 34)\n\\(\\sqrt{\\frac{121}{36}}\\)",
+  "options": {},
+  "solution": "\\(\\frac{11}{6}\\)\n\n\\(\\sqrt{\\frac{121}{36}}\\)\n=\\(\\sqrt{\\frac{11^{2}}{6^{2}}}\\)\n=\\(\\sqrt{\\left( \\frac{11}{6} \\right)^{2}}\\)\n=\\(\\frac{11}{6}\\)",
+  "reference_answer": "\\(\\frac{11}{6}\\)"
+ },
+ "C2B-09-S1-Q31": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(29 – 34)\n\\(\\sqrt[3]{-\\frac{1}{27}}\\)",
+  "options": {},
+  "solution": "\\(-\\frac{1}{3}\\)\n\n\\(\\sqrt[3]{-\\frac{1}{27}}\\)\n=\\(\\sqrt[3]{\\left( -\\frac{1}{3} \\right)^{3}}\\)\n=\\(-\\frac{1}{3}\\)",
+  "reference_answer": "\\(-\\frac{1}{3}\\)"
+ },
+ "C2B-09-S1-Q32": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(29 – 34)\n\\(\\sqrt{0.25}\\)",
+  "options": {},
+  "solution": "\\(0.5\\)\n\n\\(\\sqrt{0.25}\\)\n=\\(\\sqrt{0.5^{2}}\\)\n= 0.5",
+  "reference_answer": "\\(0.5\\)"
+ },
+ "C2B-09-S1-Q33": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(29 – 34)\n\\(\\sqrt{\\sqrt{144}-\\sqrt{64}}\\)",
+  "options": {},
+  "solution": "\\(2\\)\n\n\\(\\sqrt{\\sqrt{144}-\\sqrt{64}}\\)\n=\\(\\sqrt{\\sqrt{12^{2}}-\\sqrt{8^{2}}}\\)\n=\\(\\sqrt{12-8}\\)\n=\\(\\sqrt{4}\\)\n=\\(\\sqrt{2^{2}}\\)\n= 2",
+  "reference_answer": "\\(2\\)"
+ },
+ "C2B-09-S1-Q34": {
+  "language": "zh-HK",
+  "question": "不使用計算機，求以下各數式的值。(29 – 34)\n\\(\\sqrt[3]{\\sqrt{4}-\\sqrt{100}}\\)",
+  "options": {},
+  "solution": "\\(-2\\)\n\n\\(\\sqrt[3]{\\sqrt{4}-\\sqrt{100}}\\)\n=\\(\\sqrt[3]{\\sqrt{2^{2}}-\\sqrt{10^{2}}}\\)\n=\\(\\sqrt[3]{2-10}\\)\n=\\(\\sqrt[3]{-8}\\)\n=\\(\\sqrt[3]{(-2)^{3}}\\)\n= –2",
+  "reference_answer": "\\(-2\\)"
+ },
+ "C2B-09-S1-Q35": {
+  "language": "zh-HK",
+  "question": "一個正方形的周界是 \\(8x\\) cm。若該正方形的面積是 \\(36\\) cm\\(^2\\)，求 \\(x\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=119px]{consolidation-851f843be27272fdda55d213.webp}",
+  "reference_answer": "\\(x = 3\\)"
+ },
+ "C2B-09-S1-Q36": {
+  "language": "zh-HK",
+  "question": "圖中，從一個邊長 \\(2x\\) cm 的大正方形中剪出一個邊長 \\(x\\) cm 的小正方形。已知剩餘部分的面積是 \\(147\\) cm\\(^2\\)。\n\n\\includegraphics[width=107px]{consolidation-f1364d090d885605fdc019b7.webp}\n\n(a) 求 \\(x\\)。\n\n(b) 求剩餘部分的周界。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=208px]{consolidation-d4da8961042e60b97fff17a7.webp}",
+  "reference_answer": "(a) \\(x = 7\\)\n\n(b) \\(70\\) cm"
+ },
+ "C2B-09-S1-Q37": {
+  "language": "zh-HK",
+  "question": "一個圓的面積和直徑分別是 \\(640\\) cm\\(^2\\) 和 \\(3d\\) cm。求 \\(d\\)。（答案準確至三位有效數字。）",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=229px]{consolidation-4f14590808f2498f9a3a7b79.webp}",
+  "reference_answer": "\\(d = 9.52\\)（準確至三位有效數字）"
+ },
+ "C2B-09-S1-Q38": {
+  "language": "zh-HK",
+  "question": "一個長方體的長、闊和高分別是 \\(3x\\) cm、\\(x\\) cm 和 \\(\\frac{8}{9}x\\) cm。若該長方體的體積是 \\(576\\) cm\\(^3\\)，求 \\(x\\)。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=145px]{consolidation-994cb4fe496efe84bcca6685.webp}",
+  "reference_answer": "\\(x = 6\\)"
+ },
+ "C2B-09-S1-Q39": {
+  "language": "zh-HK",
+  "question": "有一個沒有蓋的立方體容器。已知該容器的總內表面面積是 \\(180\\) cm\\(^2\\)。志明宣稱該立方體容器可盛載 \\(200\\) cm\\(^3\\) 的水。你是否同意？試解釋你的答案。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-9059c315689573b2352af20d.webp}",
+  "reference_answer": "\\(x = 6\\)；立方體容器的容量 \\(= 216\\) cm\\(^3\\) \\(> 200\\) cm\\(^3\\)。同意該宣稱。"
+ },
+ "C2B-09-S1-Q40": {
+  "language": "zh-HK",
+  "question": "一個長方形的長和闊分別是 \\((7x + 1)\\) cm 和 \\((7x - 1)\\) cm。已知該長方形的面積是 \\(195\\) cm\\(^2\\)。嘉欣宣稱 \\(x\\) 可以是 \\(2\\) 或 \\(-2\\)。你是否同意？試解釋你的答案。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-2574958726c1dd3497a0055f.webp}",
+  "reference_answer": "\\(x = 2\\)。不同意該宣稱。"
+ },
+ "C2B-09-S1-Q41": {
+  "language": "zh-HK",
+  "question": "圖中，\\(ABCD\\) 是一個邊長 \\(4x\\) cm 的正方形。\\(E\\)、\\(F\\)、\\(G\\) 和 \\(H\\) 分別是 \\(AD\\)、\\(AB\\)、\\(BC\\) 和 \\(CD\\) 的中點，且 \\(EFGH\\) 是一個正方形。已知 \\(EFGH\\) 的面積是 \\(200\\) cm\\(^2\\)。求 \\(x\\)。\n\n\\includegraphics[width=137px]{consolidation-605771d94dc4e7eb4e15140e.webp}",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-8cf0a4d11803fd1811af8ae7.webp}",
+  "reference_answer": "\\(x = 5\\)"
+ },
+ "C2B-09-S1-Q42": {
+  "language": "zh-HK",
+  "question": "美玲從一張長 \\(50\\) cm、闊 \\(40\\) cm 的紙的四角剪出 \\(4\\) 個邊長 \\(x\\) cm 的相同正方形。她然後把該展開圖摺成一個無蓋長方體盒子。已知該盒子的總外表面面積是 \\(1600\\) cm\\(^2\\)。\n\n\\includegraphics[width=189px]{consolidation-8f6d1cd6b47f88861b96465b.webp}\n\n(a)\n\n(i) 求 \\(x\\)。\n\n(ii) 由此，求盒子的容量（以 cm\\(^3\\) 為單位）。\n\n(b) 美玲宣稱若她改為從同一張紙的四角剪出 \\(4\\) 個邊長 \\(\\frac{x}{2}\\) cm 的相同正方形，盒子的容量會小於 (a)(ii) 的容量。你是否同意？試解釋你的答案。",
+  "options": {},
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-03052ba6f28d7147180502ef.webp}",
+  "reference_answer": "(a)(i) \\(x = 10\\)\n\n(a)(ii) \\(6000\\) cm\\(^3\\)\n\n(b) 新的容量 \\(= 6000\\) cm\\(^3\\)，與 (a)(ii) 的結果相同。不同意該宣稱。"
+ },
+ "C2B-09-S1-Q43": {
+  "language": "zh-HK",
+  "question": "以下哪一項\\textbf{不}正確？",
+  "options": {
+   "A": "\\(\\sqrt{9^2} = 9\\)",
+   "B": "\\(\\sqrt{(-9)^2} = 9\\)",
+   "C": "\\(-\\sqrt{9^2} = -9\\)",
+   "D": "\\(\\sqrt{-9^2} = -9\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=387px]{consolidation-c49c9ccafd521ab64d2d26f2.webp}",
+  "reference_answer": null
+ },
+ "C2B-09-S1-Q44": {
+  "language": "zh-HK",
+  "question": "\\(-512\\) 的立方根是",
+  "options": {
+   "A": "\\(16\\)",
+   "B": "\\(8\\)",
+   "C": "\\(-8\\)",
+   "D": "\\(-2\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=154px]{consolidation-c8ddb3962748d83cbdd9f3ec.webp}",
+  "reference_answer": null
+ },
+ "C2B-09-S1-Q45": {
+  "language": "zh-HK",
+  "question": "\\(\\sqrt[4]{81}\\)=",
+  "options": {
+   "A": "9。",
+   "B": "–9 或 9。",
+   "C": "3。",
+   "D": "–3 或 3。"
+  },
+  "solution": "C",
+  "reference_answer": null
+ },
+ "C2B-09-S1-Q46": {
+  "language": "zh-HK",
+  "question": "\\(\\sqrt[5]{-1024}\\)=",
+  "options": {
+   "A": "–4。",
+   "B": "–2。",
+   "C": "2。",
+   "D": "4。"
+  },
+  "solution": "A",
+  "reference_answer": null
+ },
+ "C2B-09-S1-Q47": {
+  "language": "zh-HK",
+  "question": "以下哪一項是 \\(9\\) 的平方根？\n\nI. \\(3\\)\n\nII. \\(-3\\)\n\nIII. \\(81\\)",
+  "options": {
+   "A": "只有 I",
+   "B": "只有 II",
+   "C": "只有 III",
+   "D": "只有 I 和 II"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=207px]{consolidation-09600b2f609769cfa2cf9c0a.webp}",
+  "reference_answer": null
+ },
+ "C2B-09-S1-Q48": {
+  "language": "zh-HK",
+  "question": "圖中，三角形的面積是 \\(480\\)。求 \\(x\\)。\n\n\\includegraphics[width=152px]{consolidation-7d0eea77fc4f4f726de76365.webp}",
+  "options": {
+   "A": "\\(4\\)",
+   "B": "\\(4\\) 或 \\(-4\\)",
+   "C": "\\(8\\)",
+   "D": "\\(8\\) 或 \\(-8\\)"
+  },
+  "solution": "以下為原書英文版題解。\n\n\\includegraphics[width=154px]{consolidation-bccf8a260d084d914be81cc5.webp}",
+  "reference_answer": null
+ }
+}

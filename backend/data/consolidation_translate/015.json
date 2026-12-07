@@ -1,0 +1,198 @@
+{
+ "C1A-03-S1-Q1": {
+  "language": "zh-HK",
+  "question": "以代數式表示以下各項。(1 – 4)\n(a) 將4a除以5b。 (b) 將x乘以7y。",
+  "options": {},
+  "solution": "(a) \\(\\frac{4a}{5b}\\) (b) 7xy\n\n\\(4 \\times a/(5 \\times b)\\)\n\n\\(x \\times 7 \\times y\\)",
+  "reference_answer": "(a) \\(\\frac{4a}{5b}\\)\n\n(b) \\(7xy\\)"
+ },
+ "C1A-03-S1-Q2": {
+  "language": "zh-HK",
+  "question": "以代數式表示以下各項。(1 – 4)\n(a) 將a與2b的積加上6。 (b) 從x的立方減去y的平方。",
+  "options": {},
+  "solution": "(a) 6 + 2ab (b) x\\textsuperscript{3} – y\\textsuperscript{2}\n\n\\(6+a \\times 2 \\times b\\)\n\n\\(x^{3}-y^{2}\\)",
+  "reference_answer": "(a) \\(6+2ab\\)\n\n(b) \\(x^{3}-y^{2}\\)"
+ },
+ "C1A-03-S1-Q3": {
+  "language": "zh-HK",
+  "question": "以代數式表示以下各項。(1 – 4)\n(a) 將7乘以a與b的和。 (b) 8除以3x與y的積。",
+  "options": {},
+  "solution": "(a) 7(a + b) (b) \\(\\frac{8}{3xy}\\)\n\n\\(7 \\times (a+b)\\)\n\n\\(8/(3 \\times x \\times y)\\)",
+  "reference_answer": "(a) \\(7(a+b)\\)\n\n(b) \\(\\frac{8}{3xy}\\)"
+ },
+ "C1A-03-S1-Q4": {
+  "language": "zh-HK",
+  "question": "以代數式表示以下各項。(1 – 4)\n(a) 從9減去a與8b的和。 (b) 將4x與4y的和乘以3。",
+  "options": {},
+  "solution": "(a) 9 – (a + 8b) (b) 3(4x + 4y)\n\n\\(9-(a+8 \\times b)\\)\n\n\\(3 \\times (4 \\times x+4 \\times y)\\)",
+  "reference_answer": "(a) \\(9-(a+8b)\\)\n\n(b) \\(3(4x+4y)\\)"
+ },
+ "C1A-03-S1-Q5": {
+  "language": "zh-HK",
+  "question": "以文字式表示以下各項。(5 – 8)\n(a) 2 + a (b) y – x",
+  "options": {},
+  "solution": "(a) 將a加到2。（或其他合理的答案）\n(b) 從y減去x。（或其他合理的答案）\n\n\\(2+a\\)\n\n\\(y-x\\)",
+  "reference_answer": "(a) 將\\(a\\)加到\\(2\\)。（或其他合理的答案）\n\n(b) 從\\(y\\)減去\\(x\\)。（或其他合理的答案）"
+ },
+ "C1A-03-S1-Q6": {
+  "language": "zh-HK",
+  "question": "以文字式表示以下各項。(5 – 8)\n(a) a\\textsuperscript{2}b\\textsuperscript{2} (b) \\(\\frac{3xy}{5}\\)",
+  "options": {},
+  "solution": "(a) 將a的平方乘以b的平方。\n（或其他合理的答案）\n(b) 將3x與y的積除以5。\n（或其他合理的答案）\n\n\\(a^{2} \\times b^{2}\\)\n\n\\(3 \\times x \\times y/5\\)",
+  "reference_answer": "(a) 將\\(a\\)的平方乘以\\(b\\)的平方。（或其他合理的答案）\n\n(b) 將\\(3x\\)與\\(y\\)的積除以\\(5\\)。（或其他合理的答案）"
+ },
+ "C1A-03-S1-Q7": {
+  "language": "zh-HK",
+  "question": "以文字式表示以下各項。(5 – 8)\n(a) a(4b – 1) (b) (4xy)\\textsuperscript{2}",
+  "options": {},
+  "solution": "(a) 從4b減去1，然後將a乘以所得的差。\n（或其他合理的答案）\n(b) 4x與y的積的平方。\n（或其他合理的答案）\n\n\\(a \\times (4 \\times b-1)\\)\n\n\\((4 \\times x \\times y)^{2}\\)",
+  "reference_answer": "(a) 從\\(4b\\)減去\\(1\\)，然後將\\(a\\)乘以所得的差。（或其他合理的答案）\n\n(b) \\(4x\\)與\\(y\\)的積的平方。（或其他合理的答案）"
+ },
+ "C1A-03-S1-Q8": {
+  "language": "zh-HK",
+  "question": "以文字式表示以下各項。(5 – 8)\n(a) \\(-\\frac{a}{b}\\) (b) 1 – (x + y)",
+  "options": {},
+  "solution": "(a) 將a除以b，然後將–1乘以所得的商。\n（或其他合理的答案）\n(b) 從1減去x與y的和。\n（或其他合理的答案）\n\n\\(-1 \\times (a/b)\\)\n\n\\(1-(x+y)\\)",
+  "reference_answer": "(a) 將\\(a\\)除以\\(b\\)，然後將\\(-1\\)乘以所得的商。（或其他合理的答案）\n\n(b) 從\\(1\\)減去\\(x\\)與\\(y\\)的和。（或其他合理的答案）"
+ },
+ "C1A-03-S1-Q9": {
+  "language": "zh-HK",
+  "question": "在以下各代數式中，寫出項的數目。(9 – 10)\n(a) x\\textsuperscript{2} – x + 9 (b) x\\textsuperscript{3} + xy + y\\textsuperscript{2} – 6y + 2",
+  "options": {},
+  "solution": "(a) 3 (b) 5\n\n\\(\\left(3\\right)=3\\)\n\n\\(\\left(5\\right)=5\\)",
+  "reference_answer": "(a) \\(3\\)\n\n(b) \\(5\\)"
+ },
+ "C1A-03-S1-Q10": {
+  "language": "zh-HK",
+  "question": "在以下各代數式中，寫出項的數目。(9 – 10)\n(a) \\(-\\frac{a}{2}-\\frac{2b}{3}\\) (b) \\(\\frac{1}{2}ab-\\frac{3}{4}abc+\\frac{1}{5}c^{2}-7\\)",
+  "options": {},
+  "solution": "(a) 2 (b) 4\n\n\\(\\left(2\\right)=2\\)\n\n\\(\\left(4\\right)=4\\)",
+  "reference_answer": "(a) \\(2\\)\n\n(b) \\(4\\)"
+ },
+ "C1A-03-S1-Q11": {
+  "language": "zh-HK",
+  "question": "就以下代數式，寫出\n(a) 常數項， (b) 所有同類項， (c) 一對異類項。(11 – 16)\n2x + x + 2y + 1",
+  "options": {},
+  "solution": "(a) 1 (b) 2x和x\n(c) 2x和2y、2x和1、x和2y、x和1、2y和1\n（任何一對）",
+  "reference_answer": "(a) \\(1\\)\n\n(b) \\(2x\\)和\\(x\\)\n\n(c) \\(2x\\)和\\(2y\\)、\\(2x\\)和\\(1\\)、\\(x\\)和\\(2y\\)、\\(x\\)和\\(1\\)、\\(2y\\)和\\(1\\)（任何一對）"
+ },
+ "C1A-03-S1-Q12": {
+  "language": "zh-HK",
+  "question": "就以下代數式，寫出\n(a) 常數項， (b) 所有同類項， (c) 一對異類項。(11 – 16)\n–x\\textsuperscript{2} + 3x\\textsuperscript{2} – 3 + y\\textsuperscript{2} + 4y",
+  "options": {},
+  "solution": "(a) –3 (b) –x\\textsuperscript{2}和3x\\textsuperscript{2}\n(c) –x\\textsuperscript{2}和–3、–x\\textsuperscript{2}和y\\textsuperscript{2}、–x\\textsuperscript{2}和4y、3x\\textsuperscript{2}和–3、3x\\textsuperscript{2}\n和y\\textsuperscript{2}、3x\\textsuperscript{2}和4y、–3和y\\textsuperscript{2}、–3和4y、y\\textsuperscript{2}和4y（任何一對）",
+  "reference_answer": "(a) \\(-3\\)\n\n(b) \\(-x^{2}\\)和\\(3x^{2}\\)\n\n(c) \\(-x^{2}\\)和\\(-3\\)、\\(-x^{2}\\)和\\(y^{2}\\)、\\(-x^{2}\\)和\\(4y\\)、\\(3x^{2}\\)和\\(-3\\)、\\(3x^{2}\\)和\\(y^{2}\\)、\\(3x^{2}\\)和\\(4y\\)、\\(-3\\)和\\(y^{2}\\)、\\(-3\\)和\\(4y\\)、\\(y^{2}\\)和\\(4y\\)（任何一對）"
+ },
+ "C1A-03-S1-Q13": {
+  "language": "zh-HK",
+  "question": "就以下代數式，寫出\n(a) 常數項， (b) 所有同類項， (c) 一對異類項。(11 – 16)\n9 – 2x\\textsuperscript{2} + 3x + 5x – y\\textsuperscript{2}",
+  "options": {},
+  "solution": "(a) 9 (b) 3x和5x\n(c) 9和–2x\\textsuperscript{2}、9和3x、9和5x、9和–y\\textsuperscript{2}、\n–2x\\textsuperscript{2}和3x、–2x\\textsuperscript{2}和5x、–2x\\textsuperscript{2}和–y\\textsuperscript{2}、3x和–y\\textsuperscript{2}、\n5x和–y\\textsuperscript{2}（任何一對）",
+  "reference_answer": "(a) \\(9\\)\n\n(b) \\(3x\\)和\\(5x\\)\n\n(c) \\(9\\)和\\(-2x^{2}\\)、\\(9\\)和\\(3x\\)、\\(9\\)和\\(5x\\)、\\(9\\)和\\(-y^{2}\\)、\\(-2x^{2}\\)和\\(3x\\)、\\(-2x^{2}\\)和\\(5x\\)、\\(-2x^{2}\\)和\\(-y^{2}\\)、\\(3x\\)和\\(-y^{2}\\)、\\(5x\\)和\\(-y^{2}\\)（任何一對）"
+ },
+ "C1A-03-S1-Q14": {
+  "language": "zh-HK",
+  "question": "就以下代數式，寫出\n(a) 常數項， (b) 所有同類項， (c) 一對異類項。(11 – 16)\nx\\textsuperscript{2}y + xy\\textsuperscript{2} – 2xy + 2x\\textsuperscript{2}y",
+  "options": {},
+  "solution": "(a) 0 (b) x\\textsuperscript{2}y和2x\\textsuperscript{2}y\n(c) x\\textsuperscript{2}y和xy\\textsuperscript{2}、x\\textsuperscript{2}y和–2xy、xy\\textsuperscript{2}和–2xy、xy\\textsuperscript{2}和2x\\textsuperscript{2}y、–2xy和2x\\textsuperscript{2}y（任何一對）",
+  "reference_answer": "(a) \\(0\\)\n\n(b) \\(x^{2}y\\)和\\(2x^{2}y\\)\n\n(c) \\(x^{2}y\\)和\\(xy^{2}\\)、\\(x^{2}y\\)和\\(-2xy\\)、\\(xy^{2}\\)和\\(-2xy\\)、\\(xy^{2}\\)和\\(2x^{2}y\\)、\\(-2xy\\)和\\(2x^{2}y\\)（任何一對）"
+ },
+ "C1A-03-S1-Q15": {
+  "language": "zh-HK",
+  "question": "就以下代數式，寫出\n(a) 常數項， (b) 所有同類項， (c) 一對異類項。(11 – 16)\n\\(\\frac{2x^{2}y}{3}-xy^{2}+\\frac{xy^{2}}{2}\\)",
+  "options": {},
+  "solution": "(a) 0 (b) –xy\\textsuperscript{2}和\\(\\frac{xy^{2}}{2}\\)\n(c) \\(\\frac{2x^{2}y}{3}\\)和–xy\\textsuperscript{2}、\\(\\frac{2x^{2}y}{3}\\)和\\(\\frac{xy^{2}}{2}\\)（任何一對）",
+  "reference_answer": "(a) \\(0\\)\n\n(b) \\(-xy^{2}\\)和\\(\\frac{xy^{2}}{2}\\)\n\n(c) \\(\\frac{2x^{2}y}{3}\\)和\\(-xy^{2}\\)、\\(\\frac{2x^{2}y}{3}\\)和\\(\\frac{xy^{2}}{2}\\)（任何一對）"
+ },
+ "C1A-03-S1-Q16": {
+  "language": "zh-HK",
+  "question": "就以下代數式，寫出\n(a) 常數項， (b) 所有同類項， (c) 一對異類項。(11 – 16)\n\\(\\frac{xy}{2}+3xy-\\frac{xy}{4}-\\frac{1}{3}\\)",
+  "options": {},
+  "solution": "(a) \\(-\\frac{1}{3}\\) (b) \\(\\frac{xy}{2}\\)、3xy和\\(-\\frac{xy}{4}\\)\n(c) \\(\\frac{xy}{2}\\)和\\(-\\frac{1}{3}\\)、3xy和\\(-\\frac{1}{3}\\)、\\(-\\frac{xy}{4}\\)和\\(-\\frac{1}{3}\\)\n（任何一對）",
+  "reference_answer": "(a) \\(-\\frac{1}{3}\\)\n\n(b) \\(\\frac{xy}{2}\\)、\\(3xy\\)和\\(-\\frac{xy}{4}\\)\n\n(c) \\(\\frac{xy}{2}\\)和\\(-\\frac{1}{3}\\)、\\(3xy\\)和\\(-\\frac{1}{3}\\)、\\(-\\frac{xy}{4}\\)和\\(-\\frac{1}{3}\\)（任何一對）"
+ },
+ "C1A-03-S1-Q17": {
+  "language": "zh-HK",
+  "question": "化簡以下各代數式。(17 – 23)\n(a) \\(2a - 3b + a\\)\n(b) \\(4ab - 3a + b - 2a\\)",
+  "options": {},
+  "solution": "(a) \\(3a - 3b\\)\n(b) \\(4ab - 5a + b\\)",
+  "reference_answer": "(a) \\(3a-3b\\)\n\n(b) \\(4ab-5a+b\\)"
+ },
+ "C1A-03-S1-Q18": {
+  "language": "zh-HK",
+  "question": "化簡以下各代數式。(17 – 23)\n(a) \\(5x - 2y + y - 8x\\)\n(b) \\(-x - y + 3x - 4y\\)",
+  "options": {},
+  "solution": "(a) \\(-3x - y\\)\n(b) \\(2x - 5y\\)",
+  "reference_answer": "(a) \\(-3x-y\\)\n\n(b) \\(2x-5y\\)"
+ },
+ "C1A-03-S1-Q19": {
+  "language": "zh-HK",
+  "question": "化簡以下各代數式。(17 – 23)\n(a) \\(-2n - 1 + m + 4n - 6m\\)\n(b) \\(3m - 8 - 2m + 5n - 4\\)",
+  "options": {},
+  "solution": "(a) \\(-5m + 2n - 1\\)\n(b) \\(m + 5n - 12\\)",
+  "reference_answer": "(a) \\(-5m+2n-1\\)\n\n(b) \\(m+5n-12\\)"
+ },
+ "C1A-03-S1-Q20": {
+  "language": "zh-HK",
+  "question": "化簡以下各代數式。(17 – 23)\n(a) \\(-7h + 6h - 2h\\)\n(b) \\(5k - 3h + 2k - k - 3h\\)",
+  "options": {},
+  "solution": "(a) \\(-3h\\)\n(b) \\(-6h + 6k\\)",
+  "reference_answer": "(a) \\(-3h\\)\n\n(b) \\(-6h+6k\\)"
+ },
+ "C1A-03-S1-Q21": {
+  "language": "zh-HK",
+  "question": "化簡以下各代數式。(17 – 23)\n(a) \\(4r \\times  6 + r\\)\n(b) \\(6r - 2r \\div  2\\)",
+  "options": {},
+  "solution": "(a) \\(25r\\)\n(b) \\(5r\\)",
+  "reference_answer": "(a) \\(25r\\)\n\n(b) \\(5r\\)"
+ },
+ "C1A-03-S1-Q22": {
+  "language": "zh-HK",
+  "question": "化簡以下各代數式。(17 – 23)\n(a) \\(8s \\div  (12t) \\times  6\\)\n(b) \\(3 \\times  3t \\div  (3s)\\)",
+  "options": {},
+  "solution": "(a) \\(\\frac{4s}{t}\\)\n(b) \\(\\frac{3t}{s}\\)",
+  "reference_answer": "(a) \\(\\frac{4s}{t}\\)\n\n(b) \\(\\frac{3t}{s}\\)"
+ },
+ "C1A-03-S1-Q23": {
+  "language": "zh-HK",
+  "question": "化簡以下各代數式。(17 – 23)\n(a) \\(-p \\times  2p \\times  3q\\)\n(b) \\(q \\div  4 + 6q \\div  8\\)",
+  "options": {},
+  "solution": "(a) \\(-6p^{2}q\\)\n(b) \\(q\\)",
+  "reference_answer": "(a) \\(-6p^{2}q\\)\n\n(b) \\(q\\)"
+ },
+ "C1A-03-S1-Q24": {
+  "language": "zh-HK",
+  "question": "潔怡付 \\$a 買一瓶售價 \\$b 的酒，其中 a > b。找回多少錢？",
+  "options": {},
+  "solution": "\\$(a – b)\n\n\\(a-b\\)",
+  "reference_answer": "\\$\\((a-b)\\)"
+ },
+ "C1A-03-S1-Q25": {
+  "language": "zh-HK",
+  "question": "書架上有y本書。若把所有書平均分給x名學生而沒有剩餘，每名學生可得多少本書？",
+  "options": {},
+  "solution": "\\(\\frac{y}{x}\\)\n\n每名學生所得的書本數目\n= y ÷ x\n= \\(\\frac{y}{x}\\)\n\n\\(y/x\\)",
+  "reference_answer": "\\(\\frac{y}{x}\\)"
+ },
+ "C1A-03-S1-Q26": {
+  "language": "zh-HK",
+  "question": "一個水果撻和一個班戟的售價分別是 \\$m 和 \\$n。若美君買6個水果撻和8個班戟，她應付多少錢？",
+  "options": {},
+  "solution": "\\$(6m + 8n)\n\n\\(6 \\times m+8 \\times n\\)",
+  "reference_answer": "\\$\\((6m+8n)\\)"
+ },
+ "C1A-03-S1-Q27": {
+  "language": "zh-HK",
+  "question": "浩明買了3包發粉，每包重 r g。他把全部發粉平均分放入t個相同的杯中，沒有剩餘。以代數式表示每個杯中發粉的重量。",
+  "options": {},
+  "solution": "\\(\\frac{3r}{t}\\) g\n\n每個杯中發粉的重量\n= (r × 3 ÷ t) g\n= \\(\\frac{3r}{t}\\text{ g}\\)\n\n\\(3 \\times r/t\\)",
+  "reference_answer": "\\(\\frac{3r}{t}\\) g"
+ },
+ "C1A-03-S1-Q28": {
+  "language": "zh-HK",
+  "question": "一個正方形的邊長是 k cm。以代數式表示以下各項。\n(a) 該正方形的周界。\n(b) 該正方形的面積。",
+  "options": {},
+  "solution": "(a) 4k cm (b) k\\textsuperscript{2} cm\\textsuperscript{2}\n\n\\(4 \\times k\\)\n\n\\(k^{2}\\)",
+  "reference_answer": "(a) \\(4k\\) cm\n\n(b) \\(k^{2}\\) cm\\(^{2}\\)"
+ }
+}
